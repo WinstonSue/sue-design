@@ -26,7 +26,7 @@ const semantics = computed(() => [
     <template #default="{ classes }">
       <div style="width: 100%">
         <sue-textarea
-          default-value="Hello, Antdv-Next"
+          default-value="Hello, Sue Design"
           :maxlength="100"
           show-count
           :classes="classes"

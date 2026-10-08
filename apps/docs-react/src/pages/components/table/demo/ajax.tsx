@@ -43,50 +43,15 @@ const columns: ColumnsType<DataType> = [
   },
 ];
 
-const isNonNullable = <T,>(val: T): val is NonNullable<T> => {
-  return val !== undefined && val !== null;
-};
-
-const toURLSearchParams = <T extends Record<PropertyKey, any>>(record: T) => {
-  const params = new URLSearchParams();
-  for (const [key, value] of Object.entries(record)) {
-    params.append(key, value);
-  }
-  return params;
-};
-
-const getRandomuserParams = (params: TableParams) => {
-  const { pagination, filters, sortField, sortOrder, ...restParams } = params;
-  const result: Record<string, any> = {};
-
-  // https://github.com/mockapi-io/docs/wiki/Code-examples#pagination
-  result.limit = pagination?.pageSize;
-  result.page = pagination?.current;
-
-  // https://github.com/mockapi-io/docs/wiki/Code-examples#filtering
-  if (filters) {
-    Object.entries(filters).forEach(([key, value]) => {
-      if (isNonNullable(value)) {
-        result[key] = value;
-      }
-    });
-  }
-
-  // https://github.com/mockapi-io/docs/wiki/Code-examples#sorting
-  if (sortField) {
-    result.orderby = sortField;
-    result.order = sortOrder === 'ascend' ? 'asc' : 'desc';
-  }
-
-  // 处理其他参数
-  Object.entries(restParams).forEach(([key, value]) => {
-    if (isNonNullable(value)) {
-      result[key] = value;
-    }
-  });
-
-  return result;
-};
+const MOCK_USERS: DataType[] = Array.from({ length: 100 }, (_, index) => {
+  const id = String(index + 1);
+  return {
+    id,
+    name: `User ${id}`,
+    gender: index % 2 === 0 ? 'male' : 'female',
+    email: `user${id}@design.example`,
+  };
+});
 
 const App: React.FC = () => {
   const [data, setData] = useState<DataType[]>();
@@ -98,28 +63,34 @@ const App: React.FC = () => {
     },
   });
 
-  const params = toURLSearchParams(getRandomuserParams(tableParams));
-
   const fetchData = () => {
     setLoading(true);
-    fetch(`https://660d2bd96ddfa2943b33731c.mockapi.io/api/users?${params.toString()}`)
-      .then((res) => res.json())
-      .then((res) => {
-        setData(Array.isArray(res) ? res : []);
-        setLoading(false);
-        setTableParams({
-          ...tableParams,
-          pagination: {
-            ...tableParams.pagination,
-            total: 100,
-            // 100 is mock data, you should read it from server
-            // total: data.totalCount,
-          },
-        });
-      })
-      .catch(() => {
-        console.log('fetch mock data failed');
+    window.setTimeout(() => {
+      const pageSize = tableParams.pagination?.pageSize ?? 10;
+      const current = tableParams.pagination?.current ?? 1;
+      let rows = [...MOCK_USERS];
+      const gender = tableParams.filters?.gender;
+      if (Array.isArray(gender) && gender.length) {
+        rows = rows.filter((item) => gender.includes(item.gender));
+      }
+      if (tableParams.sortField === 'name' && tableParams.sortOrder) {
+        rows.sort((a, b) =>
+          tableParams.sortOrder === 'ascend'
+            ? a.name.localeCompare(b.name)
+            : b.name.localeCompare(a.name),
+        );
+      }
+      const start = (current - 1) * pageSize;
+      setData(rows.slice(start, start + pageSize));
+      setLoading(false);
+      setTableParams({
+        ...tableParams,
+        pagination: {
+          ...tableParams.pagination,
+          total: rows.length,
+        },
       });
+    }, 240);
   };
 
   useEffect(fetchData, [

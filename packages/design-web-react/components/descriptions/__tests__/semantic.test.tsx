@@ -58,15 +58,15 @@ describe('Descriptions.Semantic', () => {
       />,
     );
 
-    const rootElement = container.querySelector<HTMLElement>('.ant-descriptions');
-    const headerElement = container.querySelector<HTMLElement>('.ant-descriptions-header');
-    const titleElement = container.querySelector<HTMLElement>('.ant-descriptions-title');
-    const extraElement = container.querySelector<HTMLElement>('.ant-descriptions-extra');
-    const labelElement = container.querySelector<HTMLElement>('.ant-descriptions-item-label');
-    const contentElement = container.querySelector<HTMLElement>('.ant-descriptions-item-content');
-    const labelElements = container.querySelectorAll<HTMLElement>('.ant-descriptions-item-label');
+    const rootElement = container.querySelector<HTMLElement>('.sue-descriptions');
+    const headerElement = container.querySelector<HTMLElement>('.sue-descriptions-header');
+    const titleElement = container.querySelector<HTMLElement>('.sue-descriptions-title');
+    const extraElement = container.querySelector<HTMLElement>('.sue-descriptions-extra');
+    const labelElement = container.querySelector<HTMLElement>('.sue-descriptions-item-label');
+    const contentElement = container.querySelector<HTMLElement>('.sue-descriptions-item-content');
+    const labelElements = container.querySelectorAll<HTMLElement>('.sue-descriptions-item-label');
     const contentElements = container.querySelectorAll<HTMLElement>(
-      '.ant-descriptions-item-content',
+      '.sue-descriptions-item-content',
     );
 
     // check classNames
@@ -112,9 +112,9 @@ describe('Descriptions.Semantic', () => {
 
     const classNames: DescriptionsProps['classNames'] = (info) => {
       if (info.props.bordered) {
-        return { root: 'test-ant-root', label: 'test-ant-label', title: 'test-ant-title' };
+        return { root: 'test-sue-root', label: 'test-sue-label', title: 'test-sue-title' };
       } else {
-        return { extra: 'test-ant-extra', content: 'test-ant-content' };
+        return { extra: 'test-sue-extra', content: 'test-sue-content' };
       }
     };
     const styles: DescriptionsProps['styles'] = (info) => {
@@ -135,10 +135,10 @@ describe('Descriptions.Semantic', () => {
       />,
     );
 
-    expect(container.querySelector('.ant-descriptions')).toHaveClass('test-ant-root');
-    expect(container.querySelector('.ant-descriptions-title')).toHaveClass('test-ant-title');
-    expect(container.querySelector('.ant-descriptions-item-label')).toHaveClass('test-ant-label');
-    expect(container.querySelector('.ant-descriptions-item-content')).toHaveStyle({
+    expect(container.querySelector('.sue-descriptions')).toHaveClass('test-sue-root');
+    expect(container.querySelector('.sue-descriptions-title')).toHaveClass('test-sue-title');
+    expect(container.querySelector('.sue-descriptions-item-label')).toHaveClass('test-sue-label');
+    expect(container.querySelector('.sue-descriptions-item-content')).toHaveStyle({
       background: 'red',
     });
 
@@ -152,11 +152,11 @@ describe('Descriptions.Semantic', () => {
       />,
     );
 
-    expect(container.querySelector('.ant-descriptions-extra')).toHaveClass('test-ant-extra');
-    expect(container.querySelector('.ant-descriptions-item-content')).toHaveClass(
-      'test-ant-content',
+    expect(container.querySelector('.sue-descriptions-extra')).toHaveClass('test-sue-extra');
+    expect(container.querySelector('.sue-descriptions-item-content')).toHaveClass(
+      'test-sue-content',
     );
-    expect(container.querySelector('.ant-descriptions-item-content')).toHaveStyle({
+    expect(container.querySelector('.sue-descriptions-item-content')).toHaveStyle({
       background: 'blue',
     });
   });
@@ -176,6 +176,6 @@ describe('Descriptions.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-descriptions'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-descriptions'));
   });
 });

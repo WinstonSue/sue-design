@@ -3,23 +3,23 @@
 exports[`TextArea allowClear classNames and styles should work 1`] = `
 <div>
   <textarea
-    class="ant-input custom-textarea ant-input-outlined css-var-root ant-input-css-var custom-class custom-root"
+    class="sue-input custom-textarea sue-input-outlined css-var-root sue-input-css-var custom-class custom-root"
     style="color: red; background: red;"
   />
   <span
-    class="ant-input-affix-wrapper ant-input-textarea-affix-wrapper ant-input-textarea-show-count ant-input-show-count ant-input-outlined css-var-root ant-input-css-var custom-class custom-root"
+    class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-show-count sue-input-show-count sue-input-outlined css-var-root sue-input-css-var custom-class custom-root"
     data-count="0"
     style="color: red; background: red;"
   >
     <textarea
-      class="ant-input custom-textarea"
+      class="sue-input custom-textarea"
       style="color: red;"
     />
     <span
-      class="ant-input-suffix"
+      class="sue-input-suffix"
     >
       <span
-        class="ant-input-data-count custom-count"
+        class="sue-input-data-count custom-count"
         style="color: blue;"
       >
         0
@@ -31,23 +31,23 @@ exports[`TextArea allowClear classNames and styles should work 1`] = `
 
 exports[`TextArea allowClear should change type when click 1`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-textarea-affix-wrapper ant-input-textarea-allow-clear ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
 >
   <textarea
-    class="ant-input"
+    class="sue-input"
   >
     111
   </textarea>
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon"
+      class="sue-input-clear-icon"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -72,21 +72,21 @@ exports[`TextArea allowClear should change type when click 1`] = `
 
 exports[`TextArea allowClear should change type when click 2`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-affix-wrapper-focused ant-input-textarea-affix-wrapper ant-input-textarea-allow-clear ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-affix-wrapper-focused sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
 >
   <textarea
-    class="ant-input"
+    class="sue-input"
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -111,21 +111,21 @@ exports[`TextArea allowClear should change type when click 2`] = `
 
 exports[`TextArea allowClear should not show icon if defaultValue is undefined, null or empty string 1`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-textarea-affix-wrapper ant-input-textarea-allow-clear ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
 >
   <textarea
-    class="ant-input"
+    class="sue-input"
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -150,21 +150,21 @@ exports[`TextArea allowClear should not show icon if defaultValue is undefined, 
 
 exports[`TextArea allowClear should not show icon if defaultValue is undefined, null or empty string 2`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-textarea-affix-wrapper ant-input-textarea-allow-clear ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
 >
   <textarea
-    class="ant-input"
+    class="sue-input"
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -189,21 +189,21 @@ exports[`TextArea allowClear should not show icon if defaultValue is undefined, 
 
 exports[`TextArea allowClear should not show icon if defaultValue is undefined, null or empty string 3`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-textarea-affix-wrapper ant-input-textarea-allow-clear ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
 >
   <textarea
-    class="ant-input"
+    class="sue-input"
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -228,21 +228,21 @@ exports[`TextArea allowClear should not show icon if defaultValue is undefined, 
 
 exports[`TextArea allowClear should not show icon if value is undefined, null or empty string 1`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-textarea-affix-wrapper ant-input-textarea-allow-clear ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
 >
   <textarea
-    class="ant-input"
+    class="sue-input"
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -267,21 +267,21 @@ exports[`TextArea allowClear should not show icon if value is undefined, null or
 
 exports[`TextArea allowClear should not show icon if value is undefined, null or empty string 2`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-textarea-affix-wrapper ant-input-textarea-allow-clear ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
 >
   <textarea
-    class="ant-input"
+    class="sue-input"
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -306,21 +306,21 @@ exports[`TextArea allowClear should not show icon if value is undefined, null or
 
 exports[`TextArea allowClear should not show icon if value is undefined, null or empty string 3`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-textarea-affix-wrapper ant-input-textarea-allow-clear ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
 >
   <textarea
-    class="ant-input"
+    class="sue-input"
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -345,20 +345,20 @@ exports[`TextArea allowClear should not show icon if value is undefined, null or
 
 exports[`TextArea maxLength should support maxLength 1`] = `
 <textarea
-  class="ant-input ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input sue-input-outlined css-var-root sue-input-css-var"
   maxlength="10"
 />
 `;
 
 exports[`TextArea should support disabled 1`] = `
 <textarea
-  class="ant-input ant-input-outlined css-var-root ant-input-css-var ant-input-disabled"
+  class="sue-input sue-input-outlined css-var-root sue-input-css-var sue-input-disabled"
   disabled=""
 />
 `;
 
 exports[`TextArea should support size 1`] = `
 <textarea
-  class="ant-input ant-input-lg ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input sue-input-lg sue-input-outlined css-var-root sue-input-css-var"
 />
 `;

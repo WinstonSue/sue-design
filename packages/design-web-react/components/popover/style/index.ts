@@ -85,7 +85,7 @@ const genBaseStyle: GenerateStyle<PopoverToken> = (token) => {
         ...resetComponent(token),
         position: 'absolute',
         top: 0,
-        // use `left` to fix https://github.com/ant-design/ant-design/issues/39195
+ // use `left` to fix
         left: {
           _skip_check_: true,
           value: 0,

@@ -12,9 +12,9 @@ Before anything else, wrap the `App.vue` entry with `sue-app` so the runtime has
 </template>
 ```
 
-If you want to keep using Tailwind CSS in an `@sue/design-web-vue` project while aligning utility classes with Ant Design design tokens, use `@sue/design-web-vue/tailwind`.
+If you want to keep using Tailwind CSS in an `@sue/design-web-vue` project while aligning utility classes with Sue Design design tokens, use `@sue/design-web-vue/tailwind`.
 
-This plugin maps Ant Design CSS variables into Tailwind's theme system, so utilities like `bg-primary`, `shadow-card`, and `text-h1` can still follow `@sue/design-web-vue` runtime theming.
+This plugin maps Sue Design CSS variables into Tailwind's theme system, so utilities like `bg-primary`, `shadow-card`, and `text-h1` can still follow `@sue/design-web-vue` runtime theming.
 
 ## Version Compatibility
 
@@ -22,7 +22,7 @@ This plugin maps Ant Design CSS variables into Tailwind's theme system, so utili
 
 | `@sue/design-web-vue` | `@sue/design-web-vue/tailwind` | Notes |
 | --- | --- | --- |
-| `>=1.3.0` | `^1.1.0` | **Current recommended.** Spacing tokens are aligned with antdv 1.3.0 (`p-xxl`, `p-xxxl`, `m-xxxl` are removed) and many new semantic tokens are added (`primary-text`, `success-bg-hover`, `text-placeholder`, `bg-solid`, …). Also introduces the v4 namespace-safe entry `compat.css`. |
+| `>=1.3.0` | `^1.1.0` | **Current recommended.** Spacing tokens are aligned with Sue Design 1.3.0 (`p-xxl`, `p-xxxl`, `m-xxxl` are removed) and many new semantic tokens are added (`primary-text`, `success-bg-hover`, `text-placeholder`, `bg-solid`, …). Also introduces the v4 namespace-safe entry `compat.css`. |
 | `<1.3.0` | `<1.1.0` | antdv before 1.3.0 still exposes the old spacing tokens. Pinning `@sue/design-web-vue/tailwind@<1.1.0` avoids referencing variables that no longer exist. |
 
 > When you bump `@sue/design-web-vue` to 1.3.0, bump `@sue/design-web-vue/tailwind` to `>=1.1.0` together. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/tailwind` to the 1.0.x line.
@@ -51,7 +51,7 @@ pnpm add -D tailwindcss @sue/design-web-vue/tailwind@~1.0
 This package is a good fit when:
 
 - your project already uses Tailwind CSS
-- you want utilities aligned with Ant Design design tokens
+- you want utilities aligned with Sue Design design tokens
 - you want to keep the Tailwind workflow while integrating `@sue/design-web-vue` theme variables
 - you need runtime theme switching instead of fixed build-time colors
 
@@ -149,7 +149,7 @@ export default {
   <div class="bg-primary text-white p-lg rounded-lg shadow-card">
     <h1 class="text-h1 text-primary">Classic theme.css</h1>
     <p class="text-text-secondary mt-sm">
-      Tailwind utilities powered by Ant Design theme variables
+      Tailwind utilities powered by Sue Design theme variables
     </p>
   </div>
 
@@ -214,16 +214,16 @@ export default {
 | `shadow-sec` | `shadow-ant-sec` | Secondary shadow |
 | `shadow-ter` | `shadow-ant-ter` | Tertiary shadow |
 
-## Spacing Tokens (aligned with antdv 1.3.0)
+## Spacing Tokens (aligned with Sue Design 1.3.0)
 
 - Padding: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`
 - Margin: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`, `xxl`
 
-> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because antdv 1.3.0 removed the underlying CSS variables. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/tailwind` to the 1.0.x line.
+> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because Sue Design 1.3.0 removed the underlying CSS variables. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/tailwind` to the 1.0.x line.
 
 ## New Tokens Added in 1.3.0 (available since 1.1.0)
 
-The semantic token set is now fully aligned with antdv 1.3.0:
+The semantic token set is now fully aligned with Sue Design 1.3.0:
 
 - Primary / Success / Warning / Error / Info each provide ten steps: `*-bg`, `*-bg-hover`, `*-border`, `*-border-hover`, `*-hover`, `*`, `*-active`, `*-text`, `*-text-hover`, `*-text-active`
 - Error extras: `error-bg-filled-hover`, `error-bg-active`, `error-affix`
@@ -237,7 +237,7 @@ The semantic token set is now fully aligned with antdv 1.3.0:
 
 ## Relation to Theming
 
-This plugin relies on Ant Design CSS variables, so your app should already be wrapped with `ConfigProvider`. Combine it with [Customize Theme](/docs/vue/customize-theme) when you need to adjust tokens.
+This plugin relies on Sue Design CSS variables, so your app should already be wrapped with `ConfigProvider`. Combine it with [Customize Theme](/docs/vue/customize-theme) when you need to adjust tokens.
 
 ```vue
 <script setup lang="ts">
@@ -254,7 +254,7 @@ import { ConfigProvider } from '@sue/design-web-vue'
 ## Notes
 
 - For v4 the recommended path is importing `compat.css`: namespace-safe, no collisions with Tailwind built-in utilities. You can keep `theme.css` for existing projects.
-- Starting from 1.1.0, `theme.css` no longer emits `p-xxl` / `p-xxxl` / `m-xxxl` so it stays consistent with antdv 1.3.0's actual CSS variables.
+- Starting from 1.1.0, `theme.css` no longer emits `p-xxl` / `p-xxxl` / `m-xxxl` so it stays consistent with Sue Design 1.3.0's actual CSS variables.
 - Both v3 and v4 keep Tailwind global spacing behavior intact, so classes like `gap-*` and `max-w-*` still follow Tailwind defaults.
 - If you change the CSS variable prefix, keep `antPrefix` aligned in the plugin / generator config.
 - `compat.css`'s namespace defaults to `ant` (i.e. `bg-ant-primary`). Override it via `generateCompatThemeCSS({ tokenPrefix: 'antd' })` to get `bg-antd-primary` style utilities.

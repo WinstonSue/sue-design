@@ -43,11 +43,11 @@ describe('Transfer.Search', () => {
         showSearch
       />,
     );
-    fireEvent.change(container.querySelectorAll('.ant-input').item(0), { target: { value: 'a' } });
+    fireEvent.change(container.querySelectorAll('.sue-input').item(0), { target: { value: 'a' } });
 
     expect(onSearch).toHaveBeenCalledWith('left', 'a');
     onSearch.mockReset();
-    fireEvent.click(container.querySelectorAll('.ant-input-clear-icon').item(0));
+    fireEvent.click(container.querySelectorAll('.sue-input-clear-icon').item(0));
     expect(onSearch).toHaveBeenCalledWith('left', '');
     jest.useRealTimers();
   });
@@ -56,12 +56,11 @@ describe('Transfer.Search', () => {
     const onSearchChange = jest.fn();
     const props = { onSearchChange };
     const { container } = render(<Transfer render={(item) => item.title!} {...props} showSearch />);
-    fireEvent.change(container.querySelector('.ant-input')!, { target: { value: 'a' } });
+    fireEvent.change(container.querySelector('.sue-input')!, { target: { value: 'a' } });
     expect(errorSpy).not.toHaveBeenCalled();
     expect(onSearchChange).not.toHaveBeenCalled();
   });
 
-  // https://github.com/ant-design/ant-design/issues/26208
   it('typing space should trigger filterOption', () => {
     const filterOption = jest.fn();
 
@@ -70,7 +69,7 @@ describe('Transfer.Search', () => {
       <Transfer filterOption={filterOption} dataSource={dataSource} showSearch />,
     );
 
-    fireEvent.change(container.querySelector('.ant-input')!, { target: { value: ' ' } });
+    fireEvent.change(container.querySelector('.sue-input')!, { target: { value: ' ' } });
 
     expect(filterOption).toHaveBeenCalledTimes(dataSource.length);
   });
@@ -89,7 +88,7 @@ describe('Transfer.Search', () => {
 
     fireEvent.change(
       container
-        ?.querySelectorAll('.ant-transfer-section')
+        ?.querySelectorAll('.sue-transfer-section')
         ?.item(0)
         ?.querySelector('input[type="text"]')!,
       { target: { value: 'a' } },
@@ -108,7 +107,7 @@ describe('Transfer.Search', () => {
     filterOption.mockReset();
     fireEvent.change(
       container
-        ?.querySelectorAll('.ant-transfer-section')
+        ?.querySelectorAll('.sue-transfer-section')
         ?.item(1)
         ?.querySelector('input[type="text"]')!,
       { target: { value: 'b' } },

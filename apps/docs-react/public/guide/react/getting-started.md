@@ -4,7 +4,7 @@ Sue Design React is dedicated to providing a **good development experience** for
 
 The official guide also assumes that you have intermediate knowledge about HTML, CSS, and JavaScript, and React. If you are just starting to learn front-end or React, it may not be the best idea to use the UI framework as your first step.
 
-Finally, if you are working in a local development environment, please refer to [Scaffolding Guide](https://u.ant.design/guide) to create a new project.
+Finally, if you are working in a local development environment, please refer to Scaffolding Guide to create a new project.
 
 ---
 
@@ -19,11 +19,11 @@ Follow the steps below to play around with Sue Design yourself:
 
 ### 1. Create a codesandbox
 
-Visit https://u.ant.design/reproduce to create a codesandbox -- don't forget to press the save button as well to create a new instance.
+Visit  to create a codesandbox -- don't forget to press the save button as well to create a new instance.
 
-### 2. Use and modify an antd component
+### 2. Use and modify an Sue Design component
 
-Replace the contents of `index.js` with the following code. As you can see, there is no difference between antd's components and typical React components.
+Replace the contents of `index.js` with the following code. As you can see, there is no difference between Sue Design's components and typical React components.
 
 If you have already set things up by following the [Use with create-react-app](/docs/react/use-with-create-react-app), replace the content of `/src/index.js` as follows:
 
@@ -80,15 +80,15 @@ Select a date, and you can see the effect in the preview area on the right:
 
 <img width="420" src="https://gw.alipayobjects.com/zos/antfincdn/JrXptUm1Nz/6b50edc4-3a3c-4b2a-843e-f9f0af2c4667.png" alt="codesandbox screenshot" />
 
-OK! Now that you know the basics of using antd components, you are welcome to explore more components in the codesandbox. When reporting a bug with ant design, we also strongly recommend using codesandbox to provide a reproducible demo as well.
+OK! Now that you know the basics of using Sue Design components, you are welcome to explore more components in the codesandbox. When reporting a bug with ant design, we also strongly recommend using codesandbox to provide a reproducible demo as well.
 
 ### 4. Next Steps
 
 During actual real-world project development, you will most likely need a development workflow consisting of `compile/build/deploy/lint/debug/` deployment. You can read the following documents on the subject or use the following scaffolds and examples provided below:
 
-- [Sue Design Pro](https://pro.ant.design/)
-- [create-next-app](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)
-- More scaffolds at [Scaffold Market](https://scaffold.ant.design/)
+- Sue Design Pro
+- create-next-app
+- More scaffolds at Scaffold Market
 
 ## Test with Jest
 
@@ -102,10 +102,10 @@ Jest does not support `esm` modules, and Sue Design uses them. In order to test 
 
 ## Import on Demand
 
-`antd` supports tree shaking of ES modules, so using `import { Button } from '@sue/design-web-react';` would drop js code you didn't use.
+`Sue Design` supports tree shaking of ES modules, so using `import { Button } from '@sue/design-web-react';` would drop js code you didn't use.
 
 ## Customize your Workflow
 
-If you want to customize your workflow, we recommend using [webpack](https://webpack.js.org) or [vite](https://vite.dev/) to build and debug code. You can try out plenty of [boilerplates](https://github.com/enaqx/awesome-react#react-tools) available in the React ecosystem.
+If you want to customize your workflow, we recommend using [webpack](https://webpack.js.org) or [vite](https://vite.dev/) to build and debug code. You can try out plenty of boilerplates available in the React ecosystem.
 
-There are also some [scaffolds](https://scaffold.ant.design/) which have already been integrated into antd, so you can try and start with one of these and even contribute.
+There are also some scaffolds which have already been integrated into Sue Design, so you can try and start with one of these and even contribute.

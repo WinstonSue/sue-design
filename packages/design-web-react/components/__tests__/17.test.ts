@@ -11,7 +11,7 @@ describe('antd legacy', () => {
     });
 
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: version] @sue/design-web-react no longer supports React versions below 18. Please upgrade to React 18 or higher.',
+      'Warning: [sue: version] @sue/design-web-react no longer supports React versions below 18. Please upgrade to React 18 or higher.',
     );
   });
 });

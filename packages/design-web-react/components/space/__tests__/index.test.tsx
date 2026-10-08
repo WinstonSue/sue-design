@@ -48,7 +48,7 @@ describe('Space', () => {
       </ConfigProvider>,
     );
 
-    const item = container.querySelector('.ant-space-gap-row-small.ant-space-gap-col-small');
+    const item = container.querySelector('.sue-space-gap-row-small.sue-space-gap-col-small');
     expect(item).toBe(null);
   });
 
@@ -81,7 +81,7 @@ describe('Space', () => {
       </Space>,
     );
 
-    const items = container.querySelectorAll<HTMLDivElement>('div.ant-space-item');
+    const items = container.querySelectorAll<HTMLDivElement>('div.sue-space-item');
     expect(items[0]).toHaveStyle({ marginRight: '' });
     expect(items[1]).toHaveStyle({ marginRight: '' });
   });
@@ -93,7 +93,7 @@ describe('Space', () => {
         <span>2</span>
       </Space>,
     );
-    const items = container.querySelectorAll<HTMLDivElement>('div.ant-space-item');
+    const items = container.querySelectorAll<HTMLDivElement>('div.sue-space-item');
     expect(items[0]).toHaveStyle({ marginBottom: '' });
     expect(items[1]).toHaveStyle({ marginBottom: '' });
   });
@@ -117,7 +117,7 @@ describe('Space', () => {
       </Space>,
     );
 
-    expect(container.querySelectorAll('div.ant-space-item').length).toBe(3);
+    expect(container.querySelectorAll('div.sue-space-item').length).toBe(3);
   });
 
   it('should be keep store', () => {
@@ -172,7 +172,6 @@ describe('Space', () => {
     expect(container.children[0]).toMatchSnapshot();
   });
 
-  // https://github.com/ant-design/ant-design/issues/35305
   it('should not throw duplicated key warning', () => {
     const spy = jest.spyOn(console, 'error').mockImplementation(() => {});
     render(
@@ -198,7 +197,7 @@ describe('Space', () => {
         <Null />
       </Space>,
     );
-    const element = container.querySelector<HTMLDivElement>('div.ant-space-item')!;
+    const element = container.querySelector<HTMLDivElement>('div.sue-space-item')!;
     expect(element).toBeEmptyDOMElement();
     expect(element).toHaveStyle({ display: 'none' });
   });
@@ -235,9 +234,9 @@ describe('Space', () => {
       </Space>,
     );
 
-    const rootElement = container.querySelector<HTMLElement>('.ant-space');
-    const itemElement = container.querySelector<HTMLElement>('.ant-space-item');
-    const separatorElement = container.querySelector<HTMLElement>('.ant-space-item-separator');
+    const rootElement = container.querySelector<HTMLElement>('.sue-space');
+    const itemElement = container.querySelector<HTMLElement>('.sue-space-item');
+    const separatorElement = container.querySelector<HTMLElement>('.sue-space-item-separator');
 
     // Check classNames
     expect(rootElement).toHaveClass('custom-root');
@@ -266,7 +265,7 @@ describe('Space', () => {
         </Space>,
       );
 
-      expect(container.querySelector<HTMLDivElement>(`.ant-space-${expected}`)).toBeTruthy();
+      expect(container.querySelector<HTMLDivElement>(`.sue-space-${expected}`)).toBeTruthy();
     });
     it.each(testCases)('with args %j should have %s node', (params, expected) => {
       const { container } = render(
@@ -277,12 +276,12 @@ describe('Space', () => {
       );
       if (expected === 'vertical') {
         expect(
-          container.querySelector<HTMLDivElement>(`.ant-space-compact-${expected}`),
+          container.querySelector<HTMLDivElement>(`.sue-space-compact-${expected}`),
         ).toBeTruthy();
       } else {
-        expect(container.querySelector<HTMLDivElement>(`.ant-space-compact-vertical`)).toBeFalsy();
+        expect(container.querySelector<HTMLDivElement>(`.sue-space-compact-vertical`)).toBeFalsy();
         expect(
-          container.querySelector<HTMLDivElement>(`.ant-space-compact-horizontal`),
+          container.querySelector<HTMLDivElement>(`.sue-space-compact-horizontal`),
         ).toBeFalsy();
       }
     });

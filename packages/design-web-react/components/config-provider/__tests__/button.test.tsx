@@ -37,7 +37,7 @@ describe('ConfigProvider.button', () => {
         <Button icon={<SearchIcon  />} />
       </ConfigProvider>,
     );
-    const item = container.querySelector<HTMLElement>('.ant-btn-icon');
+    const item = container.querySelector<HTMLElement>('.sue-btn-icon');
     expect(item).toHaveStyle({ fontSize: '14px' });
   });
 
@@ -48,6 +48,6 @@ describe('ConfigProvider.button', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-btn-icon')?.className.includes('custom-class')).toBe(true);
+    expect(container.querySelector('.sue-btn-icon')?.className.includes('custom-class')).toBe(true);
   });
 });

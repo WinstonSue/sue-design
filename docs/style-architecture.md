@@ -18,26 +18,62 @@
         │
 @sue/design-web-*  build:style → dist/sue.css
         │
-apps / business → import reset + (optional) sue.css
+apps / business → reset.css + runtime CSS-in-JS, or sue.css when zeroRuntime
 ```
 
 ## Consumer contract
 
-**Default (runtime CSS-in-JS)**
+Runtime CSS-in-JS is the default source. It covers every component. Those rules are unlayered unless the app turns on `StyleProvider` `layer`; the layer name is then `sue`.
+
+`dist/sue.css` is a separate static extract, published already wrapped in `@layer sue`, with `hashed: false`.
+
+- Vue's file includes date, time, and calendar styles.
+- React's file does not. The extract entry cannot load `@rc-component/picker` under Node ESM, so DatePicker, TimePicker, and Calendar are absent.
+
+Do not write `@import ".../sue.css" layer(sue)`. The file is already in `@layer sue`; another `layer()` nests it as `sue.sue` and misses the runtime layer. `reset.css` is still assigned with `layer(reset)`.
+
+**Runtime only**
 
 ```ts
 import '@sue/design-spec/reset.css'
-// components inject styles via ConfigProvider
+// do not import sue.css
 ```
 
-**zeroRuntime / static CSS**
+Date, time, and calendar styles come from runtime.
+
+**zeroRuntime**
+
+Turn on `theme.zeroRuntime` and import that package's `sue.css`. Runtime injection stops.
+
+- Vue: the static file is the full component set.
+- React: DatePicker, TimePicker, and Calendar have no styles.
+
+**Both (True North today, React)**
+
+Import React `sue.css` and leave runtime on. This is not zeroRuntime. Date, time, and calendar styles come only from runtime. Every other component is styled twice. Without `StyleProvider layer`, unlayered runtime rules beat `@layer sue`, so the file neither overrides mounted components nor fills the picker gap. With `layer`, both live in `sue`; equal specificity follows source order, and non-picker components are still duplicate CSS.
+
+**Tailwind v4**
+
+Declare order before any `@layer sue` rule, including SSR-injected runtime styles. `sue` sits after `base` and before `utilities`.
 
 ```css
-@layer reset, sue;
+@layer theme, base, reset, sue, components, utilities;
+
+@import "tailwindcss";
 @import "@sue/design-spec/reset.css" layer(reset);
-@import "@sue/design-web-vue/dist/sue.css" layer(sue);
-/* or @sue/design-web-react/dist/sue.css */
+@import "@sue/design-web-react/dist/sue.css";
+/* Vue: @sue/design-web-vue/dist/sue.css */
 ```
+
+```tsx
+import { ConfigProvider, StyleProvider } from '@sue/design-web-react'
+
+<StyleProvider layer>
+  <ConfigProvider>{children}</ConfigProvider>
+</StyleProvider>
+```
+
+`layer` is a boolean. The name `sue` comes from `genStyleUtils`. The subtree must include `ConfigProvider` so icon reset styles join the same layer. Vue already exports `StyleProvider`.
 
 - Vue and React each ship their own `dist/sue.css` (same filename, **not** shared content).
 - Do not mix the two framework CSS files.

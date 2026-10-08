@@ -34,7 +34,7 @@ describe('Layout', () => {
         <Content>Content</Content>
       </Layout>,
     );
-    expect(container.querySelector('.ant-layout')?.className.includes('ant-layout-has-sider')).toBe(
+    expect(container.querySelector('.sue-layout')?.className.includes('sue-layout-has-sider')).toBe(
       true,
     );
     unmount();
@@ -60,15 +60,15 @@ describe('Layout', () => {
       );
     };
     const { container } = render(<App />);
-    expect(container.querySelector('.ant-layout')?.className.includes('ant-layout-has-sider')).toBe(
+    expect(container.querySelector('.sue-layout')?.className.includes('sue-layout-has-sider')).toBe(
       true,
     );
     fireEvent.click(container.querySelectorAll('button')[0]);
-    expect(container.querySelector('.ant-layout')?.className.includes('ant-layout-has-sider')).toBe(
+    expect(container.querySelector('.sue-layout')?.className.includes('sue-layout-has-sider')).toBe(
       true,
     );
     fireEvent.click(container.querySelectorAll('button')[1]);
-    expect(container.querySelector('.ant-layout')?.className.includes('ant-layout-has-sider')).toBe(
+    expect(container.querySelector('.sue-layout')?.className.includes('sue-layout-has-sider')).toBe(
       false,
     );
   });
@@ -82,12 +82,12 @@ describe('Layout', () => {
         <Content>Content</Content>
       </Layout>,
     );
-    expect(container.querySelector('.ant-layout')?.className.includes('ant-layout-has-sider')).toBe(
+    expect(container.querySelector('.sue-layout')?.className.includes('sue-layout-has-sider')).toBe(
       true,
     );
   });
 
-  it('detect ant-layout-sider-has-trigger class in sider when ant-layout-sider-trigger div tag exists', async () => {
+  it('detect sue-layout-sider-has-trigger class in sider when sue-layout-sider-trigger div tag exists', async () => {
     const { container } = render(
       <Layout>
         <div>
@@ -98,8 +98,8 @@ describe('Layout', () => {
     );
     expect(
       container
-        .querySelector('.ant-layout-sider')
-        ?.className.includes('ant-layout-sider-has-trigger'),
+        .querySelector('.sue-layout-sider')
+        ?.className.includes('sue-layout-sider-has-trigger'),
     ).toBe(true);
   });
 
@@ -112,14 +112,14 @@ describe('Layout', () => {
         <Content>Content</Content>
       </Layout>,
     );
-    expect(container.querySelector<HTMLElement>('.ant-layout-sider')).toHaveStyle({
+    expect(container.querySelector<HTMLElement>('.sue-layout-sider')).toHaveStyle({
       width: '50%',
       flex: '0 0 50%',
     });
   });
 
   describe('zeroWidth', () => {
-    it('detect ant-layout-sider-zero-width class in sider when its width is 0%', async () => {
+    it('detect sue-layout-sider-zero-width class in sider when its width is 0%', async () => {
       const { container } = render(
         <Layout>
           <div>
@@ -130,8 +130,8 @@ describe('Layout', () => {
       );
       expect(
         container
-          .querySelector('.ant-layout-sider')
-          ?.className.includes('ant-layout-sider-zero-width'),
+          .querySelector('.sue-layout-sider')
+          ?.className.includes('sue-layout-sider-zero-width'),
       ).toBe(true);
     });
 
@@ -149,7 +149,7 @@ describe('Layout', () => {
         );
 
         onCollapse.mockReset();
-        fireEvent.click(container.querySelector('.ant-layout-sider-zero-width-trigger')!);
+        fireEvent.click(container.querySelector('.sue-layout-sider-zero-width-trigger')!);
         expect(onCollapse).toHaveBeenCalledTimes(1);
       });
 
@@ -174,24 +174,24 @@ describe('Layout', () => {
         };
 
         const { container } = render(<Demo />);
-        expect(container.querySelector('.ant-layout-sider-collapsed')).toBeTruthy();
-        fireEvent.click(container.querySelector('.ant-layout-sider-zero-width-trigger')!);
-        expect(container.querySelector('.ant-layout-sider-collapsed')).toBeFalsy();
+        expect(container.querySelector('.sue-layout-sider-collapsed')).toBeTruthy();
+        fireEvent.click(container.querySelector('.sue-layout-sider-zero-width-trigger')!);
+        expect(container.querySelector('.sue-layout-sider-collapsed')).toBeFalsy();
       });
     });
   });
 
-  it('detect ant-layout-sider-dark as default theme', async () => {
+  it('detect sue-layout-sider-dark as default theme', async () => {
     const { container } = render(<Sider>Sider</Sider>);
     expect(
-      container.querySelector('.ant-layout-sider')?.className.includes('ant-layout-sider-dark'),
+      container.querySelector('.sue-layout-sider')?.className.includes('sue-layout-sider-dark'),
     ).toBe(true);
   });
 
-  it('detect ant-layout-sider-light when set light theme', async () => {
+  it('detect sue-layout-sider-light when set light theme', async () => {
     const { container } = render(<Sider theme="light">Sider</Sider>);
     expect(
-      container.querySelector('.ant-layout-sider')?.className.includes('ant-layout-sider-light'),
+      container.querySelector('.sue-layout-sider')?.className.includes('sue-layout-sider-light'),
     ).toBe(true);
   });
 
@@ -219,8 +219,8 @@ describe('Layout', () => {
         Sider
       </Sider>,
     );
-    const sider = container.querySelector<HTMLElement>('.ant-layout-sider')!;
-    const body = container.querySelector<HTMLElement>('.ant-layout-sider-children')!;
+    const sider = container.querySelector<HTMLElement>('.sue-layout-sider')!;
+    const body = container.querySelector<HTMLElement>('.sue-layout-sider-children')!;
 
     expect(sider).toHaveClass('custom-sider-root');
     expect(sider).toHaveStyle({ backgroundColor: 'rgb(1, 2, 3)' });
@@ -246,8 +246,8 @@ describe('Layout', () => {
         Sider
       </Sider>,
     );
-    const body = container.querySelector<HTMLElement>('.ant-layout-sider-children')!;
-    const trigger = container.querySelector<HTMLElement>('.ant-layout-sider-trigger')!;
+    const body = container.querySelector<HTMLElement>('.sue-layout-sider-children')!;
+    const trigger = container.querySelector<HTMLElement>('.sue-layout-sider-trigger')!;
 
     expect(body).toHaveClass('body-expanded');
     expect(body).toHaveStyle({ opacity: '1' });
@@ -258,13 +258,13 @@ describe('Layout', () => {
     expect(body).toHaveStyle({ opacity: '0.5' });
   });
 
-  it('should not add ant-layout-has-sider when `hasSider` is `false`', () => {
+  it('should not add sue-layout-has-sider when `hasSider` is `false`', () => {
     const { container } = render(
       <Layout hasSider={false}>
         <Sider>Sider</Sider>
       </Layout>,
     );
-    expect(container.querySelector('.ant-layout')?.className.includes('ant-layout-has-sider')).toBe(
+    expect(container.querySelector('.sue-layout')?.className.includes('sue-layout-has-sider')).toBe(
       false,
     );
   });
@@ -282,11 +282,11 @@ describe('Layout', () => {
       </Sider>,
     );
 
-    fireEvent.mouseEnter(container.querySelector('.ant-menu-item')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-menu-item')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-container')).toBeFalsy();
+    expect(container.querySelector('.sue-tooltip-container')).toBeFalsy();
     rerender(
       <Sider collapsible collapsed>
         <Menu mode="inline">
@@ -297,16 +297,15 @@ describe('Layout', () => {
         </Menu>
       </Sider>,
     );
-    fireEvent.mouseEnter(container.querySelector('.ant-menu-item')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-menu-item')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-container')).toBeTruthy();
+    expect(container.querySelector('.sue-tooltip-container')).toBeTruthy();
 
     jest.useRealTimers();
   });
 
-  // https://github.com/ant-design/ant-design/issues/55603
   it('Header used standalone should apply cssVar class', () => {
     const { container } = render(
       <ConfigProvider theme={{ cssVar: { key: 'foo' } }}>
@@ -375,7 +374,7 @@ describe('Sider', () => {
     const { getByRole, queryByRole } = render(<Demo />);
 
     const menu = queryByRole('menu');
-    expect(menu).toHaveClass('ant-menu-inline');
+    expect(menu).toHaveClass('sue-menu-inline');
 
     const button = getByRole('button');
     fireEvent.click(button);
@@ -384,11 +383,11 @@ describe('Sider', () => {
       jest.runAllTimers();
     });
 
-    expect(menu).toHaveClass('ant-menu-inline-collapsed');
+    expect(menu).toHaveClass('sue-menu-inline-collapsed');
 
     fireEvent.click(button);
 
-    expect(menu).not.toHaveClass('ant-menu-inline-collapsed');
+    expect(menu).not.toHaveClass('sue-menu-inline-collapsed');
   });
 
   it('zeroWidthTriggerStyle should work', () => {
@@ -403,7 +402,7 @@ describe('Sider', () => {
       </Sider>,
     );
     expect(
-      container.querySelector<HTMLDivElement>('.ant-layout-sider-zero-width-trigger')?.style
+      container.querySelector<HTMLDivElement>('.sue-layout-sider-zero-width-trigger')?.style
         .background,
     ).toBe('rgb(255, 153, 102)');
   });
@@ -420,7 +419,7 @@ describe('Sider', () => {
       </Sider>,
     );
     expect(
-      container.querySelector('.ant-layout-sider-zero-width-trigger')?.querySelector('.my-trigger'),
+      container.querySelector('.sue-layout-sider-zero-width-trigger')?.querySelector('.my-trigger'),
     ).toBeTruthy();
   });
 
@@ -449,6 +448,6 @@ describe('Sider', () => {
       </Layout>,
     );
 
-    expect(htmlContent).toContain('ant-layout-has-sider');
+    expect(htmlContent).toContain('sue-layout-has-sider');
   });
 });

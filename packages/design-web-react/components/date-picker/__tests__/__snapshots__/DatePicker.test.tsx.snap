@@ -3,10 +3,10 @@
 exports[`DatePicker prop locale should works 1`] = `
 Array [
   <div
-    class="ant-picker ant-picker-outlined css-var-root ant-picker-css-var"
+    class="sue-picker sue-picker-outlined css-var-root sue-picker-css-var"
   >
     <div
-      class="ant-picker-input"
+      class="sue-picker-input"
     >
       <input
         aria-invalid="false"
@@ -16,12 +16,12 @@ Array [
         value="2000-01-01"
       />
       <span
-        class="ant-picker-suffix"
+        class="sue-picker-suffix"
       >
         <span
           aria-hidden="true"
           aria-label="calendar"
-          class="anticon anticon-calendar"
+          class="sue-icon sue-icon-calendar"
           role="img"
         >
           <svg
@@ -41,12 +41,12 @@ Array [
       </span>
       <button
         aria-label="Изчистване"
-        class="ant-picker-clear"
+        class="sue-picker-clear"
         type="button"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -68,54 +68,54 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-picker-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-root ant-picker-css-var ant-picker-dropdown-placement-bottomLeft"
+    class="sue-picker-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-root sue-picker-css-var sue-picker-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div
-      class="ant-picker-panel-container ant-picker-date-panel-container"
+      class="sue-picker-panel-container sue-picker-date-panel-container"
       style="margin-left: 0px; margin-right: auto;"
       tabindex="-1"
     >
       <div
-        class="ant-picker-panel-layout"
+        class="sue-picker-panel-layout"
       >
         <div>
           <div
-            class="ant-picker-panel"
+            class="sue-picker-panel"
             tabindex="0"
           >
             <div
-              class="ant-picker-date-panel"
+              class="sue-picker-date-panel"
             >
               <div
-                class="ant-picker-header"
+                class="sue-picker-header"
               >
                 <button
                   aria-label="Последна година (Control + left)"
-                  class="ant-picker-header-super-prev-btn"
+                  class="sue-picker-header-super-prev-btn"
                   tabindex="-1"
                   type="button"
                 >
                   <span
-                    class="ant-picker-super-prev-icon"
+                    class="sue-picker-super-prev-icon"
                   />
                 </button>
                 <button
                   aria-label="Предишен месец (PageUp)"
-                  class="ant-picker-header-prev-btn"
+                  class="sue-picker-header-prev-btn"
                   tabindex="-1"
                   type="button"
                 >
                   <span
-                    class="ant-picker-prev-icon"
+                    class="sue-picker-prev-icon"
                   />
                 </button>
                 <div
-                  class="ant-picker-header-view"
+                  class="sue-picker-header-view"
                 >
                   <button
                     aria-label="Избор на месец"
-                    class="ant-picker-month-btn"
+                    class="sue-picker-month-btn"
                     tabindex="-1"
                     type="button"
                   >
@@ -123,7 +123,7 @@ Array [
                   </button>
                   <button
                     aria-label="Избор на година"
-                    class="ant-picker-year-btn"
+                    class="sue-picker-year-btn"
                     tabindex="-1"
                     type="button"
                   >
@@ -132,30 +132,30 @@ Array [
                 </div>
                 <button
                   aria-label="Следващ месец (PageDown)"
-                  class="ant-picker-header-next-btn"
+                  class="sue-picker-header-next-btn"
                   tabindex="-1"
                   type="button"
                 >
                   <span
-                    class="ant-picker-next-icon"
+                    class="sue-picker-next-icon"
                   />
                 </button>
                 <button
                   aria-label="Следваща година (Control + right)"
-                  class="ant-picker-header-super-next-btn"
+                  class="sue-picker-header-super-next-btn"
                   tabindex="-1"
                   type="button"
                 >
                   <span
-                    class="ant-picker-super-next-icon"
+                    class="sue-picker-super-next-icon"
                   />
                 </button>
               </div>
               <div
-                class="ant-picker-body"
+                class="sue-picker-body"
               >
                 <table
-                  class="ant-picker-content"
+                  class="sue-picker-content"
                 >
                   <thead>
                     <tr>
@@ -185,71 +185,71 @@ Array [
                   <tbody>
                     <tr>
                       <td
-                        class="ant-picker-cell"
+                        class="sue-picker-cell"
                         title="1999-12-27"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           27
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell"
+                        class="sue-picker-cell"
                         title="1999-12-28"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           28
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell"
+                        class="sue-picker-cell"
                         title="1999-12-29"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           29
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell"
+                        class="sue-picker-cell"
                         title="1999-12-30"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           30
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell"
+                        class="sue-picker-cell"
                         title="1999-12-31"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           31
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-hover ant-picker-cell-selected ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-hover sue-picker-cell-selected sue-picker-cell-in-view"
                         title="2000-01-01"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           1
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-02"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           2
                         </div>
@@ -257,71 +257,71 @@ Array [
                     </tr>
                     <tr>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-03"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           3
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-04"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           4
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-05"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           5
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-06"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           6
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-07"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           7
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-08"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           8
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-09"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           9
                         </div>
@@ -329,71 +329,71 @@ Array [
                     </tr>
                     <tr>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-10"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           10
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-11"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           11
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-12"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           12
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-13"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           13
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-14"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           14
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-15"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           15
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-16"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           16
                         </div>
@@ -401,71 +401,71 @@ Array [
                     </tr>
                     <tr>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-17"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           17
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-18"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           18
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-19"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           19
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-20"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           20
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-21"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           21
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-22"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           22
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-23"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           23
                         </div>
@@ -473,71 +473,71 @@ Array [
                     </tr>
                     <tr>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-24"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           24
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-25"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           25
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-26"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           26
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-27"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           27
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-28"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           28
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-29"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           29
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-30"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           30
                         </div>
@@ -545,71 +545,71 @@ Array [
                     </tr>
                     <tr>
                       <td
-                        class="ant-picker-cell ant-picker-cell-in-view"
+                        class="sue-picker-cell sue-picker-cell-in-view"
                         title="2000-01-31"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           31
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell"
+                        class="sue-picker-cell"
                         title="2000-02-01"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           1
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell"
+                        class="sue-picker-cell"
                         title="2000-02-02"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           2
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell"
+                        class="sue-picker-cell"
                         title="2000-02-03"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           3
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell"
+                        class="sue-picker-cell"
                         title="2000-02-04"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           4
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell"
+                        class="sue-picker-cell"
                         title="2000-02-05"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           5
                         </div>
                       </td>
                       <td
-                        class="ant-picker-cell"
+                        class="sue-picker-cell"
                         title="2000-02-06"
                       >
                         <div
-                          class="ant-picker-cell-inner"
+                          class="sue-picker-cell-inner"
                         >
                           6
                         </div>
@@ -621,17 +621,17 @@ Array [
             </div>
           </div>
           <div
-            class="ant-picker-footer"
+            class="sue-picker-footer"
           >
             <ul
-              class="ant-picker-ranges"
+              class="sue-picker-ranges"
             >
               <li
-                class="ant-picker-now"
+                class="sue-picker-now"
               >
                 <a
                   aria-disabled="false"
-                  class="ant-picker-now-btn"
+                  class="sue-picker-now-btn"
                 >
                   Днес
                 </a>
@@ -648,10 +648,10 @@ Array [
 exports[`DatePicker suffixIcon 1`] = `
 Array [
   <div
-    class="ant-picker ant-picker-outlined css-var-root ant-picker-css-var"
+    class="sue-picker sue-picker-outlined css-var-root sue-picker-css-var"
   >
     <div
-      class="ant-picker-input"
+      class="sue-picker-input"
     >
       <input
         aria-invalid="false"
@@ -661,7 +661,7 @@ Array [
         value=""
       />
       <span
-        class="ant-picker-suffix"
+        class="sue-picker-suffix"
       >
         123
       </span>
@@ -672,10 +672,10 @@ Array [
 
 exports[`DatePicker support DatePicker.generatePicker 1`] = `
 <div
-  class="ant-picker ant-picker-outlined css-var-root ant-picker-css-var"
+  class="sue-picker sue-picker-outlined css-var-root sue-picker-css-var"
 >
   <div
-    class="ant-picker-input"
+    class="sue-picker-input"
   >
     <input
       aria-invalid="false"
@@ -685,12 +685,12 @@ exports[`DatePicker support DatePicker.generatePicker 1`] = `
       value=""
     />
     <span
-      class="ant-picker-suffix"
+      class="sue-picker-suffix"
     >
       <span
         aria-hidden="true"
         aria-label="calendar"
-        class="anticon anticon-calendar"
+        class="sue-icon sue-icon-calendar"
         role="img"
       >
         <svg

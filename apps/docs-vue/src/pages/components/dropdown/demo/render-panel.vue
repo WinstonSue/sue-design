@@ -14,7 +14,7 @@ const menu = [
       {
         target: '_blank',
         rel: 'noopener noreferrer',
-        href: 'https://www.antgroup.com',
+        href: '#',
       },
       '1st menu item',
     ),
@@ -26,7 +26,7 @@ const menu = [
       {
         target: '_blank',
         rel: 'noopener noreferrer',
-        href: 'https://www.aliyun.com',
+        href: '#',
       },
       '2nd menu item (disabled)',
     ),
@@ -40,7 +40,7 @@ const menu = [
       {
         target: '_blank',
         rel: 'noopener noreferrer',
-        href: 'https://www.luohanacademy.com',
+        href: '#',
       },
       '3rd menu item (disabled)',
     ),

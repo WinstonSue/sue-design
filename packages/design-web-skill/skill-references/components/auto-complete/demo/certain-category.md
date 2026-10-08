@@ -2,7 +2,7 @@
 
 ## Description (en-US)
 
-Demonstration of [Lookup Patterns: Certain Category](https://ant.design/docs/spec/reaction#lookup-patterns). Basic Usage, set options of autocomplete with `options` property.
+Demonstration of [Lookup Patterns: Certain Category](https://design.exampledocs/spec/reaction#lookup-patterns). Basic Usage, set options of autocomplete with `options` property.
 
 ## Source
 
@@ -26,7 +26,7 @@ function renderTitle(title: string) {
       h(
         'a',
         {
-          href: 'https://www.google.com/search?q=antd',
+          href: '#',
           target: '_blank',
           rel: 'noopener noreferrer',
         },

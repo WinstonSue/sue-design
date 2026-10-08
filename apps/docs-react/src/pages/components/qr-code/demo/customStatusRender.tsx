@@ -4,7 +4,7 @@ import React from 'react';
 import type { QRCodeProps } from '@sue/design-web-react';
 import { Button, Flex, QRCode, Space, Spin } from '@sue/design-web-react';
 
-const value = 'https://ant.design';
+const value = 'https://design.example';
 
 const customStatusRender: QRCodeProps['statusRender'] = (info) => {
   switch (info.status) {

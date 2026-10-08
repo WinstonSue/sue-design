@@ -110,7 +110,7 @@ const App: React.FC = () => {
           </Table.Summary.Row>
         </Table.Summary>
       )}
-      // antd site header height
+      // Sue Design site header height
       sticky={{ offsetHeader: 64 }}
     />
   );

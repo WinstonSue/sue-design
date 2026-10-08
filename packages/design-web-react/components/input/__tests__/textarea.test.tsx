@@ -188,7 +188,7 @@ describe('TextArea', () => {
       const { container } = render(<TextArea maxLength={5} showCount value="12345" />);
       expect(container.querySelector('textarea')?.value).toBe('12345');
       expect(
-        container.querySelector('.ant-input-textarea-show-count')?.getAttribute('data-count'),
+        container.querySelector('.sue-input-textarea-show-count')?.getAttribute('data-count'),
       ).toBe('5 / 5');
     });
 
@@ -196,7 +196,7 @@ describe('TextArea', () => {
       const { container } = render(<TextArea maxLength={5} showCount value="12345678" />);
       expect(container.querySelector('textarea')?.value).toBe('12345678');
       expect(
-        container.querySelector('.ant-input-textarea-show-count')?.getAttribute('data-count'),
+        container.querySelector('.sue-input-textarea-show-count')?.getAttribute('data-count'),
       ).toBe('8 / 5');
     });
 
@@ -210,8 +210,8 @@ describe('TextArea', () => {
       expect(container.querySelector('span')).toHaveStyle({ textAlign: 'center' });
 
       // Inner
-      expect(container.querySelector('.ant-input')).not.toHaveClass('bamboo');
-      expect(container.querySelector('.ant-input')).not.toHaveStyle({ textAlign: 'center' });
+      expect(container.querySelector('.sue-input')).not.toHaveClass('bamboo');
+      expect(container.querySelector('.sue-input')).not.toHaveStyle({ textAlign: 'center' });
     });
 
     it('count formatter', () => {
@@ -226,14 +226,14 @@ describe('TextArea', () => {
       );
       expect(container.querySelector('textarea')?.value).toBe('12345');
       expect(
-        container.querySelector('.ant-input-textarea-show-count')?.getAttribute('data-count'),
+        container.querySelector('.sue-input-textarea-show-count')?.getAttribute('data-count'),
       ).toBe('12345, 5, 5');
     });
   });
 
   it('should support size', async () => {
     const { asFragment, container } = render(<TextArea size="large" />);
-    expect(container.querySelector('textarea')).toHaveClass('ant-input-lg');
+    expect(container.querySelector('textarea')).toHaveClass('sue-input-lg');
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
@@ -282,9 +282,9 @@ describe('TextArea', () => {
       />,
     );
 
-    const wrapper = container.querySelector('.ant-input-textarea-affix-wrapper');
+    const wrapper = container.querySelector('.sue-input-textarea-affix-wrapper');
     const textarea = container.querySelector('textarea');
-    const count = container.querySelector('.ant-input-data-count');
+    const count = container.querySelector('.sue-input-data-count');
 
     expect(wrapper).toHaveClass('dynamic-root');
     expect(textarea).toHaveClass('enabled-item');
@@ -319,10 +319,10 @@ describe('TextArea allowClear', () => {
     const { container, rerender } = render(
       <TextArea allowClear={{ clearIcon: 'clear', disabled: true }} defaultValue="111" />,
     );
-    expect(container.querySelector('.ant-input-clear-icon-hidden')).toBeTruthy();
+    expect(container.querySelector('.sue-input-clear-icon-hidden')).toBeTruthy();
 
     rerender(<TextArea allowClear={{ clearIcon: 'clear', disabled: false }} defaultValue="111" />);
-    expect(container.querySelector('.ant-input-clear-icon-hidden')).toBeFalsy();
+    expect(container.querySelector('.sue-input-clear-icon-hidden')).toBeFalsy();
   });
 
   it('should change type when click', () => {
@@ -330,7 +330,7 @@ describe('TextArea allowClear', () => {
     fireEvent.change(container.querySelector('textarea')!, { target: { value: '111' } });
     expect(container.querySelector('textarea')?.value).toBe('111');
     expect(asFragment().firstChild).toMatchSnapshot();
-    fireEvent.click(container.querySelector('.ant-input-clear-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-clear-icon')!);
     expect(asFragment().firstChild).toMatchSnapshot();
     expect(container.querySelector('textarea')?.value).toBe('');
   });
@@ -343,7 +343,7 @@ describe('TextArea allowClear', () => {
     );
     wrappers.forEach(({ asFragment, container }) => {
       expect(container.querySelector('textarea')?.value).toBe('');
-      expect(container.querySelector('.ant-input-clear-icon-hidden')).toBeTruthy();
+      expect(container.querySelector('.sue-input-clear-icon-hidden')).toBeTruthy();
       expect(asFragment().firstChild).toMatchSnapshot();
     });
   });
@@ -359,7 +359,7 @@ describe('TextArea allowClear', () => {
     );
     wrappers.forEach(({ asFragment, container }) => {
       expect(container.querySelector('textarea')?.value).toBe('');
-      expect(container.querySelector('.ant-input-clear-icon-hidden')).toBeTruthy();
+      expect(container.querySelector('.sue-input-clear-icon-hidden')).toBeTruthy();
       expect(asFragment().firstChild).toMatchSnapshot();
     });
   });
@@ -372,7 +372,7 @@ describe('TextArea allowClear', () => {
       argumentEventObjectValue = e.target.value;
     };
     const { container } = render(<TextArea allowClear defaultValue="111" onChange={onChange} />);
-    fireEvent.click(container.querySelector('.ant-input-clear-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-clear-icon')!);
     expect(argumentEventObjectType).toBe('click');
     expect(argumentEventObjectValue).toBe('');
     expect(container.querySelector('textarea')?.value).toBe('');
@@ -386,7 +386,7 @@ describe('TextArea allowClear', () => {
       argumentEventObjectValue = e.target.value;
     };
     const { container } = render(<TextArea allowClear value="111" onChange={onChange} />);
-    fireEvent.click(container.querySelector('.ant-input-clear-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-clear-icon')!);
     expect(argumentEventObjectType).toBe('click');
     expect(argumentEventObjectValue).toBe('');
     expect(container.querySelector('textarea')?.value).toBe('111');
@@ -396,14 +396,14 @@ describe('TextArea allowClear', () => {
     const { container, unmount } = render(<TextArea allowClear defaultValue="111" />, {
       container: document.body,
     });
-    fireEvent.click(container.querySelector('.ant-input-clear-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-clear-icon')!);
     expect(document.activeElement).toBe(container.querySelector('textarea'));
     unmount();
   });
 
   it('should not support allowClear when it is disabled', () => {
     const { container } = render(<TextArea allowClear defaultValue="111" disabled />);
-    expect(container.querySelector('.ant-input-clear-icon-hidden')).toBeTruthy();
+    expect(container.querySelector('.sue-input-clear-icon-hidden')).toBeTruthy();
   });
 
   it('not block input when `value` is undefined', () => {
@@ -417,7 +417,6 @@ describe('TextArea allowClear', () => {
     expect(container.querySelector('input')?.value).toBe('Light');
   });
 
-  // https://github.com/ant-design/ant-design/issues/26308
   it('should display defaultValue when value is undefined', () => {
     const { container } = render(<Input.TextArea defaultValue="Light" value={undefined} />);
     expect(container.querySelector('textarea')?.value).toBe('Light');
@@ -445,11 +444,10 @@ describe('TextArea allowClear', () => {
     isNativeElement();
 
     // Reset
-    fireEvent.click(container.querySelector('.ant-input-clear-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-clear-icon')!);
     isNativeElement();
   });
 
-  // https://github.com/ant-design/ant-design/issues/31927
   it('should correctly when useState', () => {
     const App: React.FC = () => {
       const [query, setQuery] = useState('');
@@ -469,13 +467,12 @@ describe('TextArea allowClear', () => {
     fireEvent.change(container.querySelector('textarea')!, { target: { value: '111' } });
     expect(container.querySelector('textarea')?.value).toBe('111');
 
-    fireEvent.click(container.querySelector('.ant-input-clear-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-clear-icon')!);
     expect(container.querySelector('textarea')?.value).toBe('');
 
     unmount();
   });
 
-  // https://github.com/ant-design/ant-design/issues/31200
   it('should not lost focus when clear input', () => {
     const onBlur = jest.fn();
     const { container, unmount } = render(
@@ -485,11 +482,11 @@ describe('TextArea allowClear', () => {
       },
     );
     container.querySelector('textarea')?.focus();
-    fireEvent.mouseDown(container.querySelector('.ant-input-clear-icon')!);
-    fireEvent.click(container.querySelector('.ant-input-clear-icon')!);
-    fireEvent.mouseUp(container.querySelector('.ant-input-clear-icon')!);
-    fireEvent.focus(container.querySelector('.ant-input-clear-icon')!);
-    fireEvent.click(container.querySelector('.ant-input-clear-icon')!);
+    fireEvent.mouseDown(container.querySelector('.sue-input-clear-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-clear-icon')!);
+    fireEvent.mouseUp(container.querySelector('.sue-input-clear-icon')!);
+    fireEvent.focus(container.querySelector('.sue-input-clear-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-clear-icon')!);
     expect(onBlur).not.toHaveBeenCalled();
     unmount();
   });
@@ -498,7 +495,7 @@ describe('TextArea allowClear', () => {
     const { container, unmount } = render(<TextArea allowClear defaultValue="111" />, {
       container: document.body,
     });
-    fireEvent.click(container.querySelector('.ant-input-clear-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-clear-icon')!);
     expect(document.activeElement).toBe(container.querySelector('textarea'));
     unmount();
   });
@@ -528,10 +525,10 @@ describe('TextArea allowClear', () => {
 
     const { container } = render(<Demo />);
     fireEvent.change(container.querySelector('textarea')!, { target: { value: 'test' } });
-    expect(container.querySelector('.ant-input-clear-icon')).not.toHaveClass(
-      'ant-input-clear-icon-hidden',
+    expect(container.querySelector('.sue-input-clear-icon')).not.toHaveClass(
+      'sue-input-clear-icon-hidden',
     );
-    fireEvent.click(container.querySelector('.ant-input-clear-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-clear-icon')!);
     expect(handleFocus).toHaveBeenCalledTimes(1);
 
     textareaSpy.mockRestore();
@@ -539,7 +536,7 @@ describe('TextArea allowClear', () => {
 
   it('should support custom clearIcon', () => {
     const { container } = render(<TextArea allowClear={{ clearIcon: 'clear' }} />);
-    expect(container.querySelector('.ant-input-clear-icon')?.textContent).toBe('clear');
+    expect(container.querySelector('.sue-input-clear-icon')?.textContent).toBe('clear');
   });
 
   it('classNames and styles should work', () => {
@@ -593,7 +590,7 @@ describe('TextArea allowClear', () => {
 
   it('variant borderless should work', () => {
     const { container } = render(<TextArea variant="borderless" />);
-    expect(container.querySelector('textarea')).toHaveClass('ant-input-borderless');
+    expect(container.querySelector('textarea')).toHaveClass('sue-input-borderless');
   });
 
   it('resize: both', async () => {
@@ -604,13 +601,13 @@ describe('TextArea allowClear', () => {
     triggerResize(container.querySelector('textarea')!);
     await waitFakeTimer();
 
-    expect(container.querySelector('.ant-input-textarea-affix-wrapper')).toHaveClass(
-      'ant-input-textarea-affix-wrapper-resize-dirty',
+    expect(container.querySelector('.sue-input-textarea-affix-wrapper')).toHaveClass(
+      'sue-input-textarea-affix-wrapper-resize-dirty',
     );
-    expect(container.querySelector('.ant-input-mouse-active')).toBeTruthy();
+    expect(container.querySelector('.sue-input-mouse-active')).toBeTruthy();
 
     fireEvent.mouseUp(container.querySelector('textarea')!);
-    expect(container.querySelector('.ant-input-mouse-active')).toBeFalsy();
+    expect(container.querySelector('.sue-input-mouse-active')).toBeFalsy();
   });
 
   describe('ref.nativeElement should be the root div', () => {

@@ -5,39 +5,39 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
   class="acss-1ucck97"
 >
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
   >
     <div
-      class="ant-col ant-col-16 acss-my3sst css-var-test-id"
+      class="sue-col sue-col-16 acss-my3sst css-var-test-id"
     >
       <div
         aria-label="segmented control"
         aria-orientation="horizontal"
-        class="ant-segmented semantic-mark-root css-var-test-id"
+        class="sue-segmented semantic-mark-root css-var-test-id"
         role="radiogroup"
         tabindex="0"
       >
         <div
-          class="ant-segmented-group"
+          class="sue-segmented-group"
         >
           <label
-            class="ant-segmented-item semantic-mark-item ant-segmented-item-selected"
+            class="sue-segmented-item semantic-mark-item sue-segmented-item-selected"
           >
             <input
               checked=""
-              class="ant-segmented-item-input"
+              class="sue-segmented-item-input"
               name="test-id"
               type="radio"
             />
             <div
-              class="ant-segmented-item-label semantic-mark-label"
+              class="sue-segmented-item-label semantic-mark-label"
             >
               <span
-                class="ant-segmented-item-icon semantic-mark-icon"
+                class="sue-segmented-item-icon semantic-mark-icon"
               >
                 <span
                   aria-label="bars"
-                  class="anticon anticon-bars"
+                  class="sue-icon sue-icon-bars"
                   role="img"
                 >
                   <svg
@@ -61,22 +61,22 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
             </div>
           </label>
           <label
-            class="ant-segmented-item semantic-mark-item"
+            class="sue-segmented-item semantic-mark-item"
           >
             <input
-              class="ant-segmented-item-input"
+              class="sue-segmented-item-input"
               name="test-id"
               type="radio"
             />
             <div
-              class="ant-segmented-item-label semantic-mark-label"
+              class="sue-segmented-item-label semantic-mark-label"
             >
               <span
-                class="ant-segmented-item-icon semantic-mark-icon"
+                class="sue-segmented-item-icon semantic-mark-icon"
               >
                 <span
                   aria-label="appstore"
-                  class="anticon anticon-appstore"
+                  class="sue-icon sue-icon-appstore"
                   role="img"
                 >
                   <svg
@@ -103,7 +103,7 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-col ant-col-8 css-var-test-id"
+      class="sue-col sue-col-8 css-var-test-id"
     >
       <ul
         class="acss-11b5qta"
@@ -112,40 +112,40 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
           class="acss-1ehfz5v"
         >
           <div
-            class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
           >
             <div
-              class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between ant-flex-gap-small"
+              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
             >
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <h5
-                  class="ant-typography css-var-test-id"
+                  class="sue-typography css-var-test-id"
                   style="margin: 0px;"
                 >
                   root
                 </h5>
                 <span
-                  class="ant-tag ant-tag-filled ant-tag-blue css-var-test-id"
+                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
                 >
                   6.0.0
                 </span>
               </div>
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="pushpin"
-                      class="anticon anticon-pushpin"
+                      class="sue-icon sue-icon-pushpin"
                       role="img"
                     >
                       <svg
@@ -166,15 +166,15 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
                 </button>
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="info-circle"
-                      class="anticon anticon-info-circle"
+                      class="sue-icon sue-icon-info-circle"
                       role="img"
                     >
                       <svg
@@ -199,7 +199,7 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
               </div>
             </div>
             <div
-              class="ant-typography css-var-test-id"
+              class="sue-typography css-var-test-id"
               style="margin: 0px; font-size: 12px;"
             >
               根元素，设置行内块布局、内边距、背景色、圆角、过渡动画和容器样式
@@ -210,40 +210,40 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
           class="acss-1ehfz5v"
         >
           <div
-            class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
           >
             <div
-              class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between ant-flex-gap-small"
+              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
             >
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <h5
-                  class="ant-typography css-var-test-id"
+                  class="sue-typography css-var-test-id"
                   style="margin: 0px;"
                 >
                   item
                 </h5>
                 <span
-                  class="ant-tag ant-tag-filled ant-tag-blue css-var-test-id"
+                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
                 >
                   6.0.0
                 </span>
               </div>
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="pushpin"
-                      class="anticon anticon-pushpin"
+                      class="sue-icon sue-icon-pushpin"
                       role="img"
                     >
                       <svg
@@ -264,15 +264,15 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
                 </button>
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="info-circle"
-                      class="anticon anticon-info-circle"
+                      class="sue-icon sue-icon-info-circle"
                       role="img"
                     >
                       <svg
@@ -297,7 +297,7 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
               </div>
             </div>
             <div
-              class="ant-typography css-var-test-id"
+              class="sue-typography css-var-test-id"
               style="margin: 0px; font-size: 12px;"
             >
               选项元素，设置相对定位、文本对齐、光标样式、过渡动画、选中态背景色和悬停态样式
@@ -308,40 +308,40 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
           class="acss-1ehfz5v"
         >
           <div
-            class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
           >
             <div
-              class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between ant-flex-gap-small"
+              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
             >
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <h5
-                  class="ant-typography css-var-test-id"
+                  class="sue-typography css-var-test-id"
                   style="margin: 0px;"
                 >
                   label
                 </h5>
                 <span
-                  class="ant-tag ant-tag-filled ant-tag-blue css-var-test-id"
+                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
                 >
                   6.0.0
                 </span>
               </div>
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="pushpin"
-                      class="anticon anticon-pushpin"
+                      class="sue-icon sue-icon-pushpin"
                       role="img"
                     >
                       <svg
@@ -362,15 +362,15 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
                 </button>
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="info-circle"
-                      class="anticon anticon-info-circle"
+                      class="sue-icon sue-icon-info-circle"
                       role="img"
                     >
                       <svg
@@ -395,7 +395,7 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
               </div>
             </div>
             <div
-              class="ant-typography css-var-test-id"
+              class="sue-typography css-var-test-id"
               style="margin: 0px; font-size: 12px;"
             >
               标签内容元素，设置最小高度、行高、内边距、文本省略和内容布局样式
@@ -406,40 +406,40 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
           class="acss-1ehfz5v"
         >
           <div
-            class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
           >
             <div
-              class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between ant-flex-gap-small"
+              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
             >
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <h5
-                  class="ant-typography css-var-test-id"
+                  class="sue-typography css-var-test-id"
                   style="margin: 0px;"
                 >
                   icon
                 </h5>
                 <span
-                  class="ant-tag ant-tag-filled ant-tag-blue css-var-test-id"
+                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
                 >
                   6.0.0
                 </span>
               </div>
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="pushpin"
-                      class="anticon anticon-pushpin"
+                      class="sue-icon sue-icon-pushpin"
                       role="img"
                     >
                       <svg
@@ -460,15 +460,15 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
                 </button>
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="info-circle"
-                      class="anticon anticon-info-circle"
+                      class="sue-icon sue-icon-info-circle"
                       role="img"
                     >
                       <svg
@@ -493,7 +493,7 @@ exports[`renders components/segmented/demo/_semantic.tsx correctly 1`] = `
               </div>
             </div>
             <div
-              class="ant-typography css-var-test-id"
+              class="sue-typography css-var-test-id"
               style="margin: 0px; font-size: 12px;"
             >
               图标元素，设置图标的尺寸、颜色和与文本的间距样式

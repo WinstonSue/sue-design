@@ -12,7 +12,7 @@ Before anything else, wrap the `App.vue` entry with `sue-app` so the runtime has
 </template>
 ```
 
-If you want to use atomic utility classes in an `@sue/design-web-vue` project and have those classes map directly to Ant Design CSS variables, use `@@sue/design-web-vue/unocss`.
+If you want to use atomic utility classes in an `@sue/design-web-vue` project and have those classes map directly to Sue Design CSS variables, use `@@sue/design-web-vue/unocss`.
 
 ## Version Compatibility
 
@@ -20,7 +20,7 @@ If you want to use atomic utility classes in an `@sue/design-web-vue` project an
 
 | `@sue/design-web-vue` | `@@sue/design-web-vue/unocss` | Notes |
 | --- | --- | --- |
-| `>=1.3.0` | `^1.1.0` | **Current recommended.** Spacing tokens are aligned with antdv 1.3.0 (`p-xxl`, `p-xxxl`, `m-xxxl` are removed) and many new semantic tokens are added (`primary-text`, `success-bg-hover`, `text-placeholder`, `bg-solid`, …). Also introduces the namespace-safe mode (`bg-sue-primary`). |
+| `>=1.3.0` | `^1.1.0` | **Current recommended.** Spacing tokens are aligned with Sue Design 1.3.0 (`p-xxl`, `p-xxxl`, `m-xxxl` are removed) and many new semantic tokens are added (`primary-text`, `success-bg-hover`, `text-placeholder`, `bg-solid`, …). Also introduces the namespace-safe mode (`bg-sue-primary`). |
 | `<1.3.0` | `<1.1.0` | antdv before 1.3.0 still exposes the old spacing tokens. Pinning `@@sue/design-web-vue/unocss@<1.1.0` avoids generating utilities that point at variables which no longer exist. |
 
 > When you bump `@sue/design-web-vue` to 1.3.0, bump `@@sue/design-web-vue/unocss` to `>=1.1.0` together. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@@sue/design-web-vue/unocss` to the 1.0.x line.
@@ -185,12 +185,12 @@ export default defineConfig({
 
 > `allowUnprefixed: false` only disables legacy bare classes — it **does not** rewrite theme keys. `sue-bg-primary` and `bg-sue-primary` continue to work.
 
-## Spacing Tokens (aligned with antdv 1.3.0)
+## Spacing Tokens (aligned with Sue Design 1.3.0)
 
 - Padding: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`
 - Margin: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`, `xxl`
 
-> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because antdv 1.3.0 removed the underlying CSS variables. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@@sue/design-web-vue/unocss` to the 1.0.x line.
+> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because Sue Design 1.3.0 removed the underlying CSS variables. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@@sue/design-web-vue/unocss` to the 1.0.x line.
 
 ## Utility Examples
 
@@ -258,7 +258,7 @@ Common utility groups (each has `sue-*`, `*-sue-*`, and bare forms):
 
 ## New Tokens Added in 1.3.0 (available since 1.1.0)
 
-The semantic token set is now fully aligned with antdv 1.3.0:
+The semantic token set is now fully aligned with Sue Design 1.3.0:
 
 - Primary / Success / Warning / Error / Info each provide ten steps: `*-bg`, `*-bg-hover`, `*-border`, `*-border-hover`, `*-hover`, `*`, `*-active`, `*-text`, `*-text-hover`, `*-text-active`
 - Error extras: `error-bg-filled-hover`, `error-bg-active`, `error-affix`
@@ -272,7 +272,7 @@ The semantic token set is now fully aligned with antdv 1.3.0:
 
 ## Theme and Variables
 
-These presets map utilities to Ant Design CSS variables, so colors, radius, shadows, and typography follow the active theme automatically.
+These presets map utilities to Sue Design CSS variables, so colors, radius, shadows, and typography follow the active theme automatically.
 
 ## Notes
 

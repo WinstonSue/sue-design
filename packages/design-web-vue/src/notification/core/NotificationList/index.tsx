@@ -12,7 +12,7 @@ import { computed, defineComponent, ref, shallowRef, toRef, TransitionGroup, wat
 
 /**
  * Map Vue's TransitionGroup enter/leave class hooks onto the rc-motion
- * style class names that antdv-next 6.4.0 notification styles target
+ * style class names that Sue Design notification styles target
  * (-enter-start / -enter-active / -leave-start / -leave-active).
  *
  * The shared util getTransitionGroupProps puts -leave-active in the

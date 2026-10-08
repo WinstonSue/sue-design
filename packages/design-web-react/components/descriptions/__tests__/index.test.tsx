@@ -34,7 +34,7 @@ describe('Descriptions', () => {
       </Descriptions>,
     );
     expect(wrapper.container.querySelectorAll('tr')).toHaveLength(5);
-    expect(wrapper.container.querySelectorAll('.ant-descriptions-item-label')).toHaveLength(4);
+    expect(wrapper.container.querySelectorAll('.sue-descriptions-item-label')).toHaveLength(4);
     wrapper.unmount();
   });
 
@@ -75,9 +75,9 @@ describe('Descriptions', () => {
       />,
     );
 
-    expect(container.querySelectorAll('.ant-descriptions-item')[0]).toHaveAttribute('colSpan', '2');
-    expect(container.querySelectorAll('.ant-descriptions-item')[1]).toHaveAttribute('colSpan', '1');
-    expect(container.querySelectorAll('.ant-descriptions-item')[2]).toHaveAttribute('colSpan', '1');
+    expect(container.querySelectorAll('.sue-descriptions-item')[0]).toHaveAttribute('colSpan', '2');
+    expect(container.querySelectorAll('.sue-descriptions-item')[1]).toHaveAttribute('colSpan', '1');
+    expect(container.querySelectorAll('.sue-descriptions-item')[2]).toHaveAttribute('colSpan', '1');
   });
 
   it('span = filled', () => {
@@ -95,13 +95,13 @@ describe('Descriptions', () => {
         ]}
       />,
     );
-    expect(container.querySelectorAll('.ant-descriptions-item')[0]).toHaveAttribute('colSpan', '2');
-    expect(container.querySelectorAll('.ant-descriptions-item')[1]).toHaveAttribute('colSpan', '1');
-    expect(container.querySelectorAll('.ant-descriptions-item')[2]).toHaveAttribute('colSpan', '1');
-    expect(container.querySelectorAll('.ant-descriptions-item')[3]).toHaveAttribute('colSpan', '2');
-    expect(container.querySelectorAll('.ant-descriptions-item')[4]).toHaveAttribute('colSpan', '3');
-    expect(container.querySelectorAll('.ant-descriptions-item')[5]).toHaveAttribute('colSpan', '1');
-    expect(container.querySelectorAll('.ant-descriptions-item')[6]).toHaveAttribute('colSpan', '2');
+    expect(container.querySelectorAll('.sue-descriptions-item')[0]).toHaveAttribute('colSpan', '2');
+    expect(container.querySelectorAll('.sue-descriptions-item')[1]).toHaveAttribute('colSpan', '1');
+    expect(container.querySelectorAll('.sue-descriptions-item')[2]).toHaveAttribute('colSpan', '1');
+    expect(container.querySelectorAll('.sue-descriptions-item')[3]).toHaveAttribute('colSpan', '2');
+    expect(container.querySelectorAll('.sue-descriptions-item')[4]).toHaveAttribute('colSpan', '3');
+    expect(container.querySelectorAll('.sue-descriptions-item')[5]).toHaveAttribute('colSpan', '1');
+    expect(container.querySelectorAll('.sue-descriptions-item')[6]).toHaveAttribute('colSpan', '2');
   });
 
   it('when column=6, last item span should be 5', () => {
@@ -114,8 +114,8 @@ describe('Descriptions', () => {
         ]}
       />,
     );
-    expect(container.querySelectorAll('.ant-descriptions-item')[0]).toHaveAttribute('colSpan', '1');
-    expect(container.querySelectorAll('.ant-descriptions-item')[1]).toHaveAttribute('colSpan', '5');
+    expect(container.querySelectorAll('.sue-descriptions-item')[0]).toHaveAttribute('colSpan', '1');
+    expect(container.querySelectorAll('.sue-descriptions-item')[1]).toHaveAttribute('colSpan', '5');
   });
 
   it('column is number', () => {
@@ -195,7 +195,7 @@ describe('Descriptions', () => {
       </Descriptions>,
     );
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Descriptions] Sum of column `span` in a line not match `column` of Descriptions.',
+      'Warning: [sue: Descriptions] Sum of column `span` in a line not match `column` of Descriptions.',
     );
   });
 
@@ -275,7 +275,6 @@ describe('Descriptions', () => {
     expect(jest.spyOn(document, 'createElement')).not.toHaveBeenCalled();
   });
 
-  // https://github.com/ant-design/ant-design/issues/19887
   it('should work with React Fragment', () => {
     if (!React.Fragment) {
       return;
@@ -293,7 +292,6 @@ describe('Descriptions', () => {
     expect(wrapper.container.firstChild).toMatchSnapshot();
   });
 
-  // https://github.com/ant-design/ant-design/issues/20255
   it('columns 5 with customize', () => {
     const wrapper = render(
       <Descriptions layout="vertical" column={4}>
@@ -337,8 +335,8 @@ describe('Descriptions', () => {
         <Descriptions.Item label={0}>0</Descriptions.Item>
       </Descriptions>,
     );
-    expect(wrapper.container.querySelector('th')).toHaveClass('ant-descriptions-item-label');
-    expect(wrapper.container.querySelector('td')).toHaveClass('ant-descriptions-item-content');
+    expect(wrapper.container.querySelector('th')).toHaveClass('sue-descriptions-item-label');
+    expect(wrapper.container.querySelector('td')).toHaveClass('sue-descriptions-item-content');
   });
 
   it('Descriptions support extra', () => {
@@ -352,8 +350,8 @@ describe('Descriptions', () => {
         <Descriptions.Item label="UserName">Zhou Maomao</Descriptions.Item>
       </Descriptions>,
     );
-    expect(wrapper1.container.querySelector('.ant-descriptions-extra')).toBeTruthy();
-    expect(wrapper2.container.querySelector('.ant-descriptions-extra')).toBeFalsy();
+    expect(wrapper1.container.querySelector('.sue-descriptions-extra')).toBeTruthy();
+    expect(wrapper2.container.querySelector('.sue-descriptions-extra')).toBeFalsy();
   });
 
   it('number 0 should render correct', () => {
@@ -389,7 +387,7 @@ describe('Descriptions', () => {
         </Descriptions>
       </ConfigProvider>,
     );
-    expect(container.querySelectorAll('.ant-descriptions-small')).toHaveLength(1);
+    expect(container.querySelectorAll('.sue-descriptions-small')).toHaveLength(1);
   });
 
   it('should items work', () => {
@@ -414,8 +412,8 @@ describe('Descriptions', () => {
         ]}
       />,
     );
-    expect(container.querySelector('.ant-descriptions-item')).toBeTruthy();
-    expect(container.querySelectorAll('.ant-descriptions-item')).toHaveLength(3);
+    expect(container.querySelector('.sue-descriptions-item')).toBeTruthy();
+    expect(container.querySelectorAll('.sue-descriptions-item')).toHaveLength(3);
     expect(container).toMatchSnapshot();
   });
 
@@ -427,8 +425,8 @@ describe('Descriptions', () => {
         </Descriptions.Item>
       </Descriptions>,
     );
-    const nestDesc = container.querySelectorAll('.ant-descriptions')[1];
-    const view = nestDesc.querySelector('.ant-descriptions-view');
+    const nestDesc = container.querySelectorAll('.sue-descriptions')[1];
+    const view = nestDesc.querySelector('.sue-descriptions-view');
     expect(view).toHaveStyle({ border: '' });
   });
 
@@ -448,8 +446,7 @@ describe('Descriptions', () => {
     );
   });
 
-  // https://github.com/ant-design/ant-design/issues/47151
-  it('should has .ant-descriptions-item-content className when children is falsy', () => {
+  it('should has .sue-descriptions-item-content className when children is falsy', () => {
     const wrapper = render(
       <Descriptions
         bordered
@@ -462,11 +459,10 @@ describe('Descriptions', () => {
         ]}
       />,
     );
-    expect(wrapper.container.querySelectorAll('.ant-descriptions-item-label')).toHaveLength(1);
-    expect(wrapper.container.querySelectorAll('.ant-descriptions-item-content')).toHaveLength(1);
+    expect(wrapper.container.querySelectorAll('.sue-descriptions-item-label')).toHaveLength(1);
+    expect(wrapper.container.querySelectorAll('.sue-descriptions-item-content')).toHaveLength(1);
   });
 
-  // https://github.com/ant-design/ant-design/issues/50364
   describe('bordered: styles.label / styles.content land on the cell with the matching class', () => {
     it('horizontal bordered: applies styles to <th>/<td>, not the inner <span>', () => {
       const { container } = render(
@@ -486,8 +482,8 @@ describe('Descriptions', () => {
         />,
       );
 
-      const labelCell = container.querySelector<HTMLElement>('.ant-descriptions-item-label')!;
-      const contentCell = container.querySelector<HTMLElement>('.ant-descriptions-item-content')!;
+      const labelCell = container.querySelector<HTMLElement>('.sue-descriptions-item-label')!;
+      const contentCell = container.querySelector<HTMLElement>('.sue-descriptions-item-content')!;
       expect(labelCell.tagName).toBe('TH');
       expect(contentCell.tagName).toBe('TD');
       expect(labelCell.style.background).toBe('red');
@@ -519,8 +515,8 @@ describe('Descriptions', () => {
         />,
       );
 
-      const labelCell = container.querySelector<HTMLElement>('.ant-descriptions-item-label')!;
-      const contentCell = container.querySelector<HTMLElement>('.ant-descriptions-item-content')!;
+      const labelCell = container.querySelector<HTMLElement>('.sue-descriptions-item-label')!;
+      const contentCell = container.querySelector<HTMLElement>('.sue-descriptions-item-content')!;
       expect(labelCell.tagName).toBe('TH');
       expect(contentCell.tagName).toBe('TD');
       expect(labelCell.style.background).toBe('red');
@@ -550,8 +546,8 @@ describe('Descriptions', () => {
         />,
       );
 
-      const labelCell = container.querySelector<HTMLElement>('.ant-descriptions-item-label')!;
-      const contentCell = container.querySelector<HTMLElement>('.ant-descriptions-item-content')!;
+      const labelCell = container.querySelector<HTMLElement>('.sue-descriptions-item-label')!;
+      const contentCell = container.querySelector<HTMLElement>('.sue-descriptions-item-content')!;
       expect(labelCell.style.background).toBe('red');
       expect(contentCell.style.background).toBe('green');
     });
@@ -587,8 +583,8 @@ describe('Descriptions', () => {
         </ConfigProvider>,
       );
 
-      const labelCell = container.querySelector<HTMLElement>('.ant-descriptions-item-label')!;
-      const contentCell = container.querySelector<HTMLElement>('.ant-descriptions-item-content')!;
+      const labelCell = container.querySelector<HTMLElement>('.sue-descriptions-item-label')!;
+      const contentCell = container.querySelector<HTMLElement>('.sue-descriptions-item-content')!;
       expect(labelCell.style.color).toBe('blue');
       expect(contentCell.style.color).toBe('blue');
     });
@@ -613,8 +609,8 @@ describe('Descriptions', () => {
         />,
       );
 
-      const labelCell = container.querySelector<HTMLElement>('.ant-descriptions-item-label')!;
-      const contentCell = container.querySelector<HTMLElement>('.ant-descriptions-item-content')!;
+      const labelCell = container.querySelector<HTMLElement>('.sue-descriptions-item-label')!;
+      const contentCell = container.querySelector<HTMLElement>('.sue-descriptions-item-content')!;
       expect(labelCell.style.background).toBe('yellow');
       expect(contentCell.style.background).toBe('yellow');
       expect(labelCell.style.color).toBe('blue');

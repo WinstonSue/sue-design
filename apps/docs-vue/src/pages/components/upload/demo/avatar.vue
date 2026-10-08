@@ -1,13 +1,13 @@
 <docs lang="zh-CN">
 点击上传用户头像，并使用 `beforeUpload` 限制用户上传的图片格式和大小。
 
-> `beforeUpload` 的返回值可以是一个 Promise 以支持异步处理，如服务端校验等：[示例](https://upload-react-component.vercel.app/demo/before-upload#beforeupload)。
+> `beforeUpload` 的返回值可以是一个 Promise 以支持异步处理，如服务端校验等：[示例](#)。
 </docs>
 
 <docs lang="en-US">
 Click to upload user's avatar, and validate size and format of picture with `beforeUpload`.
 
-> The return value of function `beforeUpload` can be a Promise to check asynchronously. [demo](https://upload-react-component.vercel.app/demo/before-upload#beforeupload)
+> The return value of function `beforeUpload` can be a Promise to check asynchronously. [demo](#)
 </docs>
 
 <script setup lang="ts">
@@ -71,7 +71,7 @@ const handleChange: UploadEmits['change'] = async (info) => {
       list-type="picture-card"
       class="avatar-uploader"
       :show-upload-list="false"
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :before-upload="beforeUpload"
       @change="handleChange"
     >
@@ -96,7 +96,7 @@ const handleChange: UploadEmits['change'] = async (info) => {
       list-type="picture-circle"
       class="avatar-uploader"
       :show-upload-list="false"
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :before-upload="beforeUpload"
       @change="handleChange"
     >

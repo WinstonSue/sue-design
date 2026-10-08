@@ -4,7 +4,7 @@ title: CSS Compatible
 
 ## Default Style Compatibility
 
-Antdv Next supports the [last 2 versions of modern browsers](https://browsersl.ist/#q=defaults). By default, we use some modern CSS features to improve style maintainability and extensibility. These features may not be supported in older browsers, but we can solve this through some compatibility solutions.
+Sue Design supports the [last 2 versions of modern browsers](https://browsersl.ist/#q=defaults). By default, we use some modern CSS features to improve style maintainability and extensibility. These features may not be supported in older browsers, but we can solve this through some compatibility solutions.
 
 | Feature | @sue/design-web-vue version | Compatibility | Minimum Chrome Version | Compatibility workaround |
 | --- |-------------------| --- | --- | --- |
@@ -21,7 +21,7 @@ If you need to support older browsers, please use `@sue/cssinjs` [StyleProvider]
 - Minimum Chrome Version Supported: 88
 - Default Enabled: Yes
 
-The CSS-in-JS feature of Antdv Next uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@sue/cssinjs` to disable the default lowering of specificity (please ensure version consistency with antd).
+The CSS-in-JS feature of Sue Design uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@sue/cssinjs` to disable the default lowering of specificity (please ensure version consistency with Sue Design).
 
 ```vue
 <template>
@@ -65,7 +65,7 @@ Raise priority through plugin:
 - Minimum Chrome Version Supported: 89
 - Default Enabled: Yes
 
-To unify LTR and RTL styles, Antdv Next uses CSS logical properties. For example, the original `margin-left` is replaced by `margin-inline-start`, so that it is the starting position spacing under both LTR and RTL. If you need to be compatible with older browsers (such as 360 Browser, QQ Browser, etc.), you can configure `transformers` through the `StyleProvider` of `@sue/cssinjs`:
+To unify LTR and RTL styles, Sue Design uses CSS logical properties. For example, the original `margin-left` is replaced by `margin-inline-start`, so that it is the starting position spacing under both LTR and RTL. If you need to be compatible with older browsers (such as 360 Browser, QQ Browser, etc.), you can configure `transformers` through the `StyleProvider` of `@sue/cssinjs`:
 
 ```vue
 <script lang="ts" setup>
@@ -100,7 +100,7 @@ When toggled, styles will downgrade CSS logical properties:
 - Minimum Chrome Version Supported: 99
 - Default Enabled: No
 
-Antdv Next supports configuring `@layer` for unified specificity lowering since `1.0.0`. After the downgrade, the style of antd will always be lower than the default CSS selector priority, so that users can override the style (please be sure to check the browser compatibility of `@layer`). When enable `layer`, the child element **must** wrap ConfigProvider to update the icon-related styles:
+Sue Design supports configuring `@layer` for unified specificity lowering since `1.0.0`. After the downgrade, the style of Sue Design will always be lower than the default CSS selector priority, so that users can override the style (please be sure to check the browser compatibility of `@layer`). When enable `layer`, the child element **must** wrap ConfigProvider to update the icon-related styles:
 
 ```vue
 <template>
@@ -112,35 +112,21 @@ Antdv Next supports configuring `@layer` for unified specificity lowering since 
 </template>
 ```
 
-antd styles will be encapsulated in `@layer` to lower the priority:
+Sue Design styles will be encapsulated in `@layer` to lower the priority:
 
 ```diff
-++  @layer antd {
+++  @layer sue {
       :where(.css-bAMboO).sue-btn {
         color: #fff;
       }
 ++  }
 ```
 
-⚠️ zeroRuntime Scenario Notes
+⚠️ `sue.css` and runtime styles
 
-When `zeroRuntime` is enabled, Antdv Next’s styles are precompiled into a standalone `sue.css` file. If you also enable the `@layer` specificity–lowering mechanism, you must ensure that `sue.css` is placed inside the same layer (e.g., `layer(sue)`). Otherwise, its specificity will be higher than the styles injected by StyleProvider, causing the lowering mechanism to fail or resulting in unexpected override behavior.
+Published `dist/sue.css` is already wrapped in `@layer sue` and includes every component style (`hashed: false`). Runtime styles join `@layer sue` only when StyleProvider `layer` is on. With `zeroRuntime: true`, import this file and runtime injection stops.
 
-```css
-/* global.css / app.css */
-@layer theme, base, antd, components, utilities;
-
-/* The precompiled sue.css output by zeroRuntime must explicitly specify a layer */
-@import url(sue.css) layer(sue);
-```
-
-If you cannot use the `@import ... layer` syntax, you may wrap the content during your build process instead:
-
-```css
-@layer antd {
-  /* contents of sue.css */
-}
-```
+Do not write `@import ".../sue.css" layer(sue)`. That nests a `sue.sue` layer. Declare layer order before any `@layer sue` rule, including styles injected during SSR. The Tailwind setup is below.
 
 ## autoPrefixer
 
@@ -248,9 +234,9 @@ render(
 
 ## Compatible with Third-party Style Libraries
 
-In some cases, you may need antd to coexist with other style libraries, such as `Tailwind CSS`, `Emotion`, `styled-components`, etc. Unlike traditional CSS solutions, these third-party libraries are often not easy to override antd styles by increasing CSS selector priority. You can configure `@layer` for antd to lower its CSS selector weight, and arrange `@layer` order to solve style override problems:
+In some cases, you may need Sue Design to coexist with other style libraries, such as `Tailwind CSS`, `Emotion`, `styled-components`, etc. Unlike traditional CSS solutions, these third-party libraries are often not easy to override Sue Design styles by increasing CSS selector priority. You can configure `@layer` for Sue Design to lower its CSS selector weight, and arrange `@layer` order to solve style override problems:
 
-### antd config `@layer`
+### Sue Design config `@layer`
 
 As mentioned earlier, when using StyleProvider, you must wrap ConfigProvider to update icon-related styles:
 
@@ -270,10 +256,10 @@ Before starting the following configuration, you need to enable [`@layer`](#laye
 
 #### TailwindCSS v3
 
-In global.css, adjust `@layer` to control the order of style override. Place `tailwind-base` before `antd`:
+In global.css, adjust `@layer` to control the order of style override. Place `tailwind-base` before `sue`:
 
 ```less
-@layer tailwind-base, antd;
+@layer tailwind-base, sue;
 
 @layer tailwind-base {
   @tailwind base;
@@ -284,38 +270,31 @@ In global.css, adjust `@layer` to control the order of style override. Place `ta
 
 #### TailwindCSS v4
 
-In global.css, adjust `@layer` to control the order of style override. Place `antd` in the right position:
+Declare layer order before importing Tailwind. `sue` sits after `base` and before `utilities`, so utilities can override components. This order must appear before any `@layer sue` rule, including runtime styles injected during SSR.
 
-```less
-@layer theme, base, antd, components, utilities;
+```css
+@layer theme, base, reset, sue, components, utilities;
 
-@import 'tailwindcss';
+@import "tailwindcss";
+@import "@sue/design-spec/reset.css" layer(reset);
+@import "@sue/design-web-vue/dist/sue.css";
 ```
+
+Put `reset.css` in `layer(reset)`. Unlayered reset would beat `@layer sue`. `sue.css` is already inside `@layer sue`; do not add `layer(sue)`. Omit the last import when you are not using the static file.
 
 ### reset.css and sue.css
 
-If you are using Antdv Next’s `reset.css`, you need to assign it to a specific `@layer` to prevent it from overriding the lowered-specificity antd styles. Similarly, in the `zeroRuntime` scenario, if you import `sue.css` separately, you must also place it inside `layer(sue)` to keep the layer hierarchy consistent:
-
-```css
-/* Both reset.css and sue.css must specify a layer */
-@layer reset, antd;
-
-/* reset styles */
-@import url(@sue/design-spec/reset.css) layer(reset);
-
-/* antd styles */
-@import url(sue.css) layer(sue);
-```
+Assign `reset.css` with `layer(reset)`. Do not import `sue.css` with `layer(sue)`.
 
 This ensures that:
 
-- reset.css will not override Antdv Next styles that have been lowered via @layer
-- sue.css (in zeroRuntime mode) stays aligned with the layer injected by StyleProvider
-- Layer order still works correctly with third-party styling systems such as Tailwind, Emotion, or other CSS-in-JS libraries
+- reset.css will not override Sue Design styles that have been lowered via @layer
+- `sue.css` and the StyleProvider layer are both `sue`
+- Tailwind `utilities` stay after `sue`
 
 ### With other CSS-in-JS libraries
 
-After configuring `@layer` for antd, you don't need to do any additional configuration for other CSS-in-JS libraries. Your CSS-in-JS can completely override antd styles.
+After configuring `@layer` for Sue Design, you don't need to do any additional configuration for other CSS-in-JS libraries. Your CSS-in-JS can completely override Sue Design styles.
 
 ### SSR Scene
 
@@ -327,16 +306,16 @@ When using SSR, styles are often rendered inline in HTML through `<style />`. At
 <head>
   <!-- SSR Injection style -->
   <style>
-    @layer antd {
+    @layer sue {
       /** ... */
     }
   </style>
 
-  <!-- css file contains @layer xxx, antd; -->
+  <!-- css file contains @layer xxx, sue; -->
   <link rel="stylesheet" href="/b9a0m0b9o0o3.css" />
-  <!-- or write @layer xxx, antd; in html directly -->
+  <!-- or write @layer xxx, sue; in html directly -->
   <style>
-    @layer xxx, antd;
+    @layer xxx, sue;
   </style>
 </head>
 ```
@@ -345,16 +324,16 @@ When using SSR, styles are often rendered inline in HTML through `<style />`. At
 
 ```html
 <head>
-  <!-- css file contains @layer xxx, antd; -->
+  <!-- css file contains @layer xxx, sue; -->
   <link rel="stylesheet" href="/b9a0m0b9o0o3.css" />
-  <!-- or write @layer xxx, antd; in html directly -->
+  <!-- or write @layer xxx, sue; in html directly -->
   <style>
-    @layer xxx, antd;
+    @layer xxx, sue;
   </style>
 
   <!-- SSR Injection style -->
   <style>
-    @layer antd {
+    @layer sue {
       /** ... */
     }
   </style>

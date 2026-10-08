@@ -3,6 +3,7 @@ import type { FloatButtonToken } from '.'
 
 import type { GenerateStyle } from '../../theme/interface'
 import { unit } from '@sue/cssinjs'
+import { resetLucideSvg } from '../../style'
 import { genCssVar } from '../../theme/util/genStyleUtils'
 
 const genFloatButtonStyle: GenerateStyle<FloatButtonToken, CSSObject> = (token) => {
@@ -70,11 +71,12 @@ const genFloatButtonStyle: GenerateStyle<FloatButtonToken, CSSObject> = (token) 
         // =========================== Icon ===========================
         [`${componentCls}-icon`]: {
           lineHeight: 1,
+          svg: resetLucideSvg(),
         },
 
         // Icon Only will has large icon Size
         [`&${componentCls}-icon-only`]: {
-          [iconCls]: {
+          [`${iconCls}, ${componentCls}-icon`]: {
             fontSize: floatButtonIconSize,
           },
         },

@@ -19,37 +19,37 @@ const { commercialSponsors: enterpriseSponsors, refreshCommercialSponsors } = us
 const teamMembers = [
   {
     name: 'aibayanyu20',
-    avatar: 'https://avatars.githubusercontent.com/u/45655660?v=4',
+    avatar: '/demo/avatar.svg',
     wxCode: 'wxp://f2f0CAPw6HcV3Vm85wFYpEJZHONHoQklOWd6vXe4Z0udKvA',
     alipayCode: 'https://qr.alipay.com/2m614380prbpz28lwb4t863',
   },
   {
     name: 'selicens',
-    avatar: 'https://avatars.githubusercontent.com/u/69418751?v=4',
+    avatar: '/demo/avatar.svg',
     wxCode: '',
     alipayCode: '',
   },
   {
     name: 'cc-hearts',
-    avatar: 'https://avatars.githubusercontent.com/u/71313168?v=4',
+    avatar: '/demo/avatar.svg',
     wxCode: '',
     alipayCode: '',
   },
   {
     name: 'ffgenius',
-    avatar: 'https://avatars.githubusercontent.com/u/106022674?v=4',
+    avatar: '/demo/avatar.svg',
     wxCode: 'wxp://f2f0WLYuzNeJ37fJ8ggT1-a3KwOGGIm4kM3mQ7Ti6dhEvuw',
     alipayCode: 'https://qr.alipay.com/fkx16048xvbk55pvxz8ev6b',
   },
   {
     name: 'darkingtail',
-    avatar: 'https://avatars.githubusercontent.com/u/51188676?v=4',
+    avatar: '/demo/avatar.svg',
     wxCode: 'wxp://f2f0x9VQ7XaFm__iV8Vu9Apg1KCD6f6DY9UWCacpoCaTKYYa1absGX_lf933xeCmhd-c',
     alipayCode: 'https://qr.alipay.com/fkx11381rbbef2e82zl106a',
   },
   {
     name: 'shiqkuangsan',
-    avatar: 'https://avatars.githubusercontent.com/u/18481623?v=4',
+    avatar: '/demo/avatar.svg',
     wxCode: 'wxp://f2f0D7y2n_8NxFIDidgAElzg901GrmtaCaGPELRzYx_EkA8',
     alipayCode: 'https://qr.alipay.com/fkx16811xjmckbz86jyoa62',
   },
@@ -76,7 +76,7 @@ interface EnterpriseSponsorForm extends SponsorForm {
 
 const orgSponsorForm = reactive<SponsorForm>({
   amount: 20,
-  subject: 'Antdv Next 项目赞助',
+  subject: 'Sue Design 项目赞助',
   payType: 'alipay',
   sponsorName: '',
   sponsorEmail: '',
@@ -89,7 +89,7 @@ const orgSponsorForm = reactive<SponsorForm>({
 
 const enterpriseSponsorForm = reactive<EnterpriseSponsorForm>({
   amount: 500,
-  subject: 'Antdv Next 企业赞助',
+  subject: 'Sue Design 企业赞助',
   payType: 'alipay',
   sponsorName: '',
   sponsorEmail: '',
@@ -602,7 +602,7 @@ watch(scanPayVisible, (visible) => {
           支持我们的创作与发展
         </h1>
         <p class="hero-desc">
-          您的每一份支持，都是 Antdv Next 持续输出高质量内容的动力
+          您的每一份支持，都是 Sue Design 持续输出高质量内容的动力
         </p>
       </div>
     </section>
@@ -1049,7 +1049,7 @@ watch(scanPayVisible, (visible) => {
 
       <!-- Footer -->
       <div class="text-center mt-16 text-xs" style="color: var(--sue-color-text-quaternary)">
-        <p>Antdv Next · 全面保障支付安全及财务合规性</p>
+        <p>Sue Design · 全面保障支付安全及财务合规性</p>
       </div>
     </main>
 

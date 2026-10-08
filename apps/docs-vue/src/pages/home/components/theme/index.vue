@@ -2,7 +2,7 @@
 
 import { Check, Copy as CopyIcon } from '@lucide/vue'
 import { message, theme } from '@sue/design-web-vue'
-import { createStyles } from 'antdv-style'
+import { createStyles } from '@sue/design-web-style'
 import { storeToRefs } from 'pinia'
 import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { useMobile } from '@/composables/mobile'

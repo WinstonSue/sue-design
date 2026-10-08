@@ -3,20 +3,20 @@
 exports[`renders components/menu/demo/collapsed-icon-debug.tsx correctly 1`] = `
 Array [
   <style>
-        .menu-collapsed-icon-debug .ant-menu-item,
-        .menu-collapsed-icon-debug .ant-menu-submenu-title {
+        .menu-collapsed-icon-debug .sue-menu-item,
+        .menu-collapsed-icon-debug .sue-menu-submenu-title {
           background: rgba(22, 119, 255, 0.06);
         }
-        .menu-collapsed-icon-debug .ant-menu-item-icon {
+        .menu-collapsed-icon-debug .sue-menu-item-icon {
           outline: 1px solid #ff4d4f;
           background: rgba(255, 77, 79, 0.12);
         }
-        .menu-collapsed-icon-debug .ant-menu-item-icon svg,
-        .menu-collapsed-icon-debug .ant-menu-submenu-title .anticon svg {
+        .menu-collapsed-icon-debug .sue-menu-item-icon svg,
+        .menu-collapsed-icon-debug .sue-menu-submenu-title .sue-icon svg {
           outline: 1px solid #1677ff;
           background: rgba(22, 119, 255, 0.16);
         }
-        .menu-collapsed-icon-debug .ant-menu-title-content {
+        .menu-collapsed-icon-debug .sue-menu-title-content {
           outline: 1px dashed #52c41a;
           background: rgba(82, 196, 26, 0.12);
         }
@@ -25,27 +25,27 @@ Array [
     class="menu-collapsed-icon-debug"
   >
     <ul
-      class="ant-menu ant-menu-root ant-menu-vertical ant-menu-light ant-menu-inline-collapsed css-var-test-id ant-menu-css-var"
+      class="sue-menu sue-menu-root sue-menu-vertical sue-menu-light sue-menu-inline-collapsed css-var-test-id sue-menu-css-var"
       data-menu-list="true"
       role="menu"
       tabindex="0"
     >
       <li
-        class="ant-menu-submenu ant-menu-submenu-vertical"
+        class="sue-menu-submenu sue-menu-submenu-vertical"
         role="none"
       >
         <div
           aria-controls="rc-menu-uuid-sub1-popup"
           aria-expanded="false"
           aria-haspopup="true"
-          class="ant-menu-submenu-title"
+          class="sue-menu-submenu-title"
           data-menu-id="rc-menu-uuid-sub1"
           role="menuitem"
           tabindex="-1"
         >
           <span
             aria-label="mail"
-            class="anticon anticon-mail ant-menu-item-icon"
+            class="sue-icon sue-icon-mail sue-menu-item-icon"
             role="img"
           >
             <svg
@@ -63,31 +63,31 @@ Array [
             </svg>
           </span>
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Navigation One
           </span>
           <i
-            class="ant-menu-submenu-arrow"
+            class="sue-menu-submenu-arrow"
           />
         </div>
       </li>
       <li
-        class="ant-menu-submenu ant-menu-submenu-vertical"
+        class="sue-menu-submenu sue-menu-submenu-vertical"
         role="none"
       >
         <div
           aria-controls="rc-menu-uuid-sub2-popup"
           aria-expanded="false"
           aria-haspopup="true"
-          class="ant-menu-submenu-title"
+          class="sue-menu-submenu-title"
           data-menu-id="rc-menu-uuid-sub2"
           role="menuitem"
           tabindex="-1"
         >
           <span
             aria-label="appstore"
-            class="anticon anticon-appstore ant-menu-item-icon"
+            class="sue-icon sue-icon-appstore sue-menu-item-icon"
             role="img"
           >
             <svg
@@ -105,35 +105,35 @@ Array [
             </svg>
           </span>
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Navigation Two
           </span>
           <i
-            class="ant-menu-submenu-arrow"
+            class="sue-menu-submenu-arrow"
           />
         </div>
       </li>
       <li
-        class="ant-menu-item-divider"
+        class="sue-menu-item-divider"
         role="separator"
       />
       <li
-        class="ant-menu-submenu ant-menu-submenu-vertical"
+        class="sue-menu-submenu sue-menu-submenu-vertical"
         role="none"
       >
         <div
           aria-controls="rc-menu-uuid-sub4-popup"
           aria-expanded="false"
           aria-haspopup="true"
-          class="ant-menu-submenu-title"
+          class="sue-menu-submenu-title"
           data-menu-id="rc-menu-uuid-sub4"
           role="menuitem"
           tabindex="-1"
         >
           <span
             aria-label="setting"
-            class="anticon anticon-setting ant-menu-item-icon"
+            class="sue-icon sue-icon-setting sue-menu-item-icon"
             role="img"
           >
             <svg
@@ -151,50 +151,50 @@ Array [
             </svg>
           </span>
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Navigation Three
           </span>
           <i
-            class="ant-menu-submenu-arrow"
+            class="sue-menu-submenu-arrow"
           />
         </div>
       </li>
       <li
-        class="ant-menu-item-group"
+        class="sue-menu-item-group"
         role="presentation"
       >
         <div
-          class="ant-menu-item-group-title"
+          class="sue-menu-item-group-title"
           role="presentation"
           title="Group"
         >
           Group
         </div>
         <ul
-          class="ant-menu-item-group-list"
+          class="sue-menu-item-group-list"
           role="group"
         >
           <li
-            class="ant-menu-item ant-menu-item-only-child"
+            class="sue-menu-item sue-menu-item-only-child"
             data-menu-id="rc-menu-uuid-13"
             role="menuitem"
             tabindex="-1"
           >
             <div
-              class="ant-menu-inline-collapsed-noicon"
+              class="sue-menu-inline-collapsed-noicon"
             >
               O
             </div>
           </li>
           <li
-            class="ant-menu-item ant-menu-item-only-child"
+            class="sue-menu-item sue-menu-item-only-child"
             data-menu-id="rc-menu-uuid-14"
             role="menuitem"
             tabindex="-1"
           >
             <div
-              class="ant-menu-inline-collapsed-noicon"
+              class="sue-menu-inline-collapsed-noicon"
             >
               O
             </div>
@@ -212,19 +212,19 @@ Array [
 
 exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <ul
-      class="ant-menu-overflow ant-menu ant-menu-root ant-menu-horizontal ant-menu-light css-var-test-id ant-menu-css-var"
+      class="sue-menu-overflow sue-menu sue-menu-root sue-menu-horizontal sue-menu-light css-var-test-id sue-menu-css-var"
       data-menu-list="true"
       role="menu"
       tabindex="0"
     >
       <li
-        class="ant-menu-overflow-item ant-menu-item ant-menu-item-selected"
+        class="sue-menu-overflow-item sue-menu-item sue-menu-item-selected"
         data-menu-id="rc-menu-uuid-mail"
         role="menuitem"
         style="opacity:1;order:0"
@@ -232,7 +232,7 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
       >
         <span
           aria-label="mail"
-          class="anticon anticon-mail ant-menu-item-icon"
+          class="sue-icon sue-icon-mail sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -250,20 +250,20 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation One
         </span>
       </li>
       <li
         aria-disabled="true"
-        class="ant-menu-overflow-item ant-menu-item ant-menu-item-disabled"
+        class="sue-menu-overflow-item sue-menu-item sue-menu-item-disabled"
         role="menuitem"
         style="opacity:1;order:1"
       >
         <span
           aria-label="appstore"
-          class="anticon anticon-appstore ant-menu-item-icon"
+          class="sue-icon sue-icon-appstore sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -281,13 +281,13 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Two
         </span>
       </li>
       <li
-        class="ant-menu-overflow-item ant-menu-submenu ant-menu-submenu-horizontal"
+        class="sue-menu-overflow-item sue-menu-submenu sue-menu-submenu-horizontal"
         role="none"
         style="opacity:1;order:2"
       >
@@ -295,13 +295,13 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           aria-controls="rc-menu-uuid-SubMenu-popup"
           aria-expanded="false"
           aria-haspopup="true"
-          class="ant-menu-submenu-title"
+          class="sue-menu-submenu-title"
           role="menuitem"
           tabindex="-1"
         >
           <span
             aria-label="setting"
-            class="anticon anticon-setting ant-menu-item-icon"
+            class="sue-icon sue-icon-setting sue-menu-item-icon"
             role="img"
           >
             <svg
@@ -319,23 +319,23 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
             </svg>
           </span>
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Navigation Three - Submenu
           </span>
           <i
-            class="ant-menu-submenu-arrow"
+            class="sue-menu-submenu-arrow"
           />
         </div>
       </li>
       <li
-        class="ant-menu-overflow-item ant-menu-item ant-menu-item-only-child"
+        class="sue-menu-overflow-item sue-menu-item sue-menu-item-only-child"
         role="menuitem"
         style="opacity:1;order:3"
         tabindex="-1"
       >
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           <a
             href="https://ant.design"
@@ -348,7 +348,7 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
       </li>
       <li
         aria-hidden="true"
-        class="ant-menu-overflow-item ant-menu-overflow-item-rest ant-menu-submenu ant-menu-submenu-horizontal"
+        class="sue-menu-overflow-item sue-menu-overflow-item-rest sue-menu-submenu sue-menu-submenu-horizontal"
         role="none"
         style="opacity:0;height:0;overflow-y:hidden;order:9007199254740991;pointer-events:none;position:absolute"
       >
@@ -356,14 +356,14 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           aria-controls="rc-menu-uuid-rc-menu-more-popup"
           aria-expanded="false"
           aria-haspopup="true"
-          class="ant-menu-submenu-title"
+          class="sue-menu-submenu-title"
           data-menu-id="rc-menu-uuid-rc-menu-more"
           role="menuitem"
           tabindex="-1"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -381,7 +381,7 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
             </svg>
           </span>
           <i
-            class="ant-menu-submenu-arrow"
+            class="sue-menu-submenu-arrow"
           />
         </div>
       </li>
@@ -391,21 +391,21 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
       style="display:none"
     />
     <ul
-      class="ant-menu ant-menu-root ant-menu-vertical ant-menu-dark ant-menu-inline-collapsed css-var-test-id ant-menu-css-var"
+      class="sue-menu sue-menu-root sue-menu-vertical sue-menu-dark sue-menu-inline-collapsed css-var-test-id sue-menu-css-var"
       data-menu-list="true"
       role="menu"
       style="width:56px"
       tabindex="0"
     >
       <li
-        class="ant-menu-item ant-menu-item-selected"
+        class="sue-menu-item sue-menu-item-selected"
         data-menu-id="rc-menu-uuid-1"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="pie-chart"
-          class="anticon anticon-pie-chart ant-menu-item-icon"
+          class="sue-icon sue-icon-pie-chart sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -423,20 +423,20 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Option 1
         </span>
       </li>
       <li
-        class="ant-menu-item"
+        class="sue-menu-item"
         data-menu-id="rc-menu-uuid-2"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="desktop"
-          class="anticon anticon-desktop ant-menu-item-icon"
+          class="sue-icon sue-icon-desktop sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -454,20 +454,20 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Option 2
         </span>
       </li>
       <li
-        class="ant-menu-item"
+        class="sue-menu-item"
         data-menu-id="rc-menu-uuid-3"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="container"
-          class="anticon anticon-container ant-menu-item-icon"
+          class="sue-icon sue-icon-container sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -485,27 +485,27 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Option 3
         </span>
       </li>
       <li
-        class="ant-menu-submenu ant-menu-submenu-vertical ant-menu-submenu-open"
+        class="sue-menu-submenu sue-menu-submenu-vertical sue-menu-submenu-open"
         role="none"
       >
         <div
           aria-controls="rc-menu-uuid-sub1-popup"
           aria-expanded="true"
           aria-haspopup="true"
-          class="ant-menu-submenu-title"
+          class="sue-menu-submenu-title"
           data-menu-id="rc-menu-uuid-sub1"
           role="menuitem"
           tabindex="-1"
         >
           <span
             aria-label="mail"
-            class="anticon anticon-mail ant-menu-item-icon"
+            class="sue-icon sue-icon-mail sue-menu-item-icon"
             role="img"
           >
             <svg
@@ -523,31 +523,31 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
             </svg>
           </span>
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Navigation One
           </span>
           <i
-            class="ant-menu-submenu-arrow"
+            class="sue-menu-submenu-arrow"
           />
         </div>
       </li>
       <li
-        class="ant-menu-submenu ant-menu-submenu-vertical"
+        class="sue-menu-submenu sue-menu-submenu-vertical"
         role="none"
       >
         <div
           aria-controls="rc-menu-uuid-sub2-popup"
           aria-expanded="false"
           aria-haspopup="true"
-          class="ant-menu-submenu-title"
+          class="sue-menu-submenu-title"
           data-menu-id="rc-menu-uuid-sub2"
           role="menuitem"
           tabindex="-1"
         >
           <span
             aria-label="appstore"
-            class="anticon anticon-appstore ant-menu-item-icon"
+            class="sue-icon sue-icon-appstore sue-menu-item-icon"
             role="img"
           >
             <svg
@@ -565,12 +565,12 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
             </svg>
           </span>
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Navigation Two
           </span>
           <i
-            class="ant-menu-submenu-arrow"
+            class="sue-menu-submenu-arrow"
           />
         </div>
       </li>
@@ -581,16 +581,16 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <ul
-      class="ant-menu-overflow ant-menu ant-menu-root ant-menu-horizontal ant-menu-light css-var-test-id ant-menu-css-var"
+      class="sue-menu-overflow sue-menu sue-menu-root sue-menu-horizontal sue-menu-light css-var-test-id sue-menu-css-var"
       data-menu-list="true"
       role="menu"
       tabindex="0"
     >
       <li
-        class="ant-menu-overflow-item ant-menu-item ant-menu-item-selected"
+        class="sue-menu-overflow-item sue-menu-item sue-menu-item-selected"
         data-menu-id="rc-menu-uuid-mail"
         role="menuitem"
         style="opacity:1;order:0"
@@ -598,7 +598,7 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
       >
         <span
           aria-label="mail"
-          class="anticon anticon-mail ant-menu-item-icon"
+          class="sue-icon sue-icon-mail sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -616,20 +616,20 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation One
         </span>
       </li>
       <li
         aria-disabled="true"
-        class="ant-menu-overflow-item ant-menu-item ant-menu-item-disabled"
+        class="sue-menu-overflow-item sue-menu-item sue-menu-item-disabled"
         role="menuitem"
         style="opacity:1;order:1"
       >
         <span
           aria-label="appstore"
-          class="anticon anticon-appstore ant-menu-item-icon"
+          class="sue-icon sue-icon-appstore sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -647,13 +647,13 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Two
         </span>
       </li>
       <li
-        class="ant-menu-overflow-item ant-menu-submenu ant-menu-submenu-horizontal"
+        class="sue-menu-overflow-item sue-menu-submenu sue-menu-submenu-horizontal"
         role="none"
         style="opacity:1;order:2"
       >
@@ -661,13 +661,13 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           aria-controls="rc-menu-uuid-SubMenu-popup"
           aria-expanded="false"
           aria-haspopup="true"
-          class="ant-menu-submenu-title"
+          class="sue-menu-submenu-title"
           role="menuitem"
           tabindex="-1"
         >
           <span
             aria-label="setting"
-            class="anticon anticon-setting ant-menu-item-icon"
+            class="sue-icon sue-icon-setting sue-menu-item-icon"
             role="img"
           >
             <svg
@@ -685,23 +685,23 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
             </svg>
           </span>
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Navigation Three - Submenu
           </span>
           <i
-            class="ant-menu-submenu-arrow"
+            class="sue-menu-submenu-arrow"
           />
         </div>
       </li>
       <li
-        class="ant-menu-overflow-item ant-menu-item ant-menu-item-only-child"
+        class="sue-menu-overflow-item sue-menu-item sue-menu-item-only-child"
         role="menuitem"
         style="opacity:1;order:3"
         tabindex="-1"
       >
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           <a
             href="https://ant.design"
@@ -714,7 +714,7 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
       </li>
       <li
         aria-hidden="true"
-        class="ant-menu-overflow-item ant-menu-overflow-item-rest ant-menu-submenu ant-menu-submenu-horizontal"
+        class="sue-menu-overflow-item sue-menu-overflow-item-rest sue-menu-submenu sue-menu-submenu-horizontal"
         role="none"
         style="opacity:0;height:0;overflow-y:hidden;order:9007199254740991;pointer-events:none;position:absolute"
       >
@@ -722,14 +722,14 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           aria-controls="rc-menu-uuid-rc-menu-more-popup"
           aria-expanded="false"
           aria-haspopup="true"
-          class="ant-menu-submenu-title"
+          class="sue-menu-submenu-title"
           data-menu-id="rc-menu-uuid-rc-menu-more"
           role="menuitem"
           tabindex="-1"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -747,7 +747,7 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
             </svg>
           </span>
           <i
-            class="ant-menu-submenu-arrow"
+            class="sue-menu-submenu-arrow"
           />
         </div>
       </li>
@@ -758,17 +758,17 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <ul
-      class="ant-menu ant-menu-root ant-menu-inline ant-menu-dark css-var-test-id ant-menu-css-var"
+      class="sue-menu sue-menu-root sue-menu-inline sue-menu-dark css-var-test-id sue-menu-css-var"
       data-menu-list="true"
       role="menu"
       style="width:256px"
       tabindex="0"
     >
       <li
-        class="ant-menu-item ant-menu-item-selected"
+        class="sue-menu-item sue-menu-item-selected"
         data-menu-id="rc-menu-uuid-1"
         role="menuitem"
         style="padding-left:24px"
@@ -776,7 +776,7 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
       >
         <span
           aria-label="pie-chart"
-          class="anticon anticon-pie-chart ant-menu-item-icon"
+          class="sue-icon sue-icon-pie-chart sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -794,13 +794,13 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Option 1
         </span>
       </li>
       <li
-        class="ant-menu-item"
+        class="sue-menu-item"
         data-menu-id="rc-menu-uuid-2"
         role="menuitem"
         style="padding-left:24px"
@@ -808,7 +808,7 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
       >
         <span
           aria-label="desktop"
-          class="anticon anticon-desktop ant-menu-item-icon"
+          class="sue-icon sue-icon-desktop sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -826,13 +826,13 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Option 2
         </span>
       </li>
       <li
-        class="ant-menu-item"
+        class="sue-menu-item"
         data-menu-id="rc-menu-uuid-3"
         role="menuitem"
         style="padding-left:24px"
@@ -840,7 +840,7 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
       >
         <span
           aria-label="container"
-          class="anticon anticon-container ant-menu-item-icon"
+          class="sue-icon sue-icon-container sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -858,20 +858,20 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Option 3
         </span>
       </li>
       <li
-        class="ant-menu-submenu ant-menu-submenu-inline ant-menu-submenu-open"
+        class="sue-menu-submenu sue-menu-submenu-inline sue-menu-submenu-open"
         role="none"
       >
         <div
           aria-controls="rc-menu-uuid-sub1-popup"
           aria-expanded="true"
           aria-haspopup="true"
-          class="ant-menu-submenu-title"
+          class="sue-menu-submenu-title"
           data-menu-id="rc-menu-uuid-sub1"
           role="menuitem"
           style="padding-left:24px"
@@ -879,7 +879,7 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
         >
           <span
             aria-label="mail"
-            class="anticon anticon-mail ant-menu-item-icon"
+            class="sue-icon sue-icon-mail sue-menu-item-icon"
             role="img"
           >
             <svg
@@ -897,68 +897,68 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
             </svg>
           </span>
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Navigation One
           </span>
           <i
-            class="ant-menu-submenu-arrow"
+            class="sue-menu-submenu-arrow"
           />
         </div>
         <ul
-          class="ant-menu ant-menu-sub ant-menu-inline"
+          class="sue-menu sue-menu-sub sue-menu-inline"
           data-menu-list="true"
           id="rc-menu-uuid-sub1-popup"
           role="menu"
         >
           <li
-            class="ant-menu-item ant-menu-item-only-child"
+            class="sue-menu-item sue-menu-item-only-child"
             data-menu-id="rc-menu-uuid-5"
             role="menuitem"
             style="padding-left:48px"
             tabindex="-1"
           >
             <span
-              class="ant-menu-title-content"
+              class="sue-menu-title-content"
             >
               Option 5
             </span>
           </li>
           <li
-            class="ant-menu-item ant-menu-item-only-child"
+            class="sue-menu-item sue-menu-item-only-child"
             data-menu-id="rc-menu-uuid-6"
             role="menuitem"
             style="padding-left:48px"
             tabindex="-1"
           >
             <span
-              class="ant-menu-title-content"
+              class="sue-menu-title-content"
             >
               Option 6
             </span>
           </li>
           <li
-            class="ant-menu-item ant-menu-item-only-child"
+            class="sue-menu-item sue-menu-item-only-child"
             data-menu-id="rc-menu-uuid-7"
             role="menuitem"
             style="padding-left:48px"
             tabindex="-1"
           >
             <span
-              class="ant-menu-title-content"
+              class="sue-menu-title-content"
             >
               Option 7
             </span>
           </li>
           <li
-            class="ant-menu-item ant-menu-item-only-child"
+            class="sue-menu-item sue-menu-item-only-child"
             data-menu-id="rc-menu-uuid-8"
             role="menuitem"
             style="padding-left:48px"
             tabindex="-1"
           >
             <span
-              class="ant-menu-title-content"
+              class="sue-menu-title-content"
             >
               Option 8
             </span>
@@ -966,14 +966,14 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
         </ul>
       </li>
       <li
-        class="ant-menu-submenu ant-menu-submenu-inline"
+        class="sue-menu-submenu sue-menu-submenu-inline"
         role="none"
       >
         <div
           aria-controls="rc-menu-uuid-sub2-popup"
           aria-expanded="false"
           aria-haspopup="true"
-          class="ant-menu-submenu-title"
+          class="sue-menu-submenu-title"
           data-menu-id="rc-menu-uuid-sub2"
           role="menuitem"
           style="padding-left:24px"
@@ -981,7 +981,7 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
         >
           <span
             aria-label="appstore"
-            class="anticon anticon-appstore ant-menu-item-icon"
+            class="sue-icon sue-icon-appstore sue-menu-item-icon"
             role="img"
           >
             <svg
@@ -999,12 +999,12 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
             </svg>
           </span>
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Navigation Two
           </span>
           <i
-            class="ant-menu-submenu-arrow"
+            class="sue-menu-submenu-arrow"
           />
         </div>
       </li>
@@ -1020,26 +1020,26 @@ exports[`renders components/menu/demo/component-token.tsx correctly 1`] = `
 exports[`renders components/menu/demo/custom-popup-render.tsx correctly 1`] = `
 Array [
   <ul
-    class="ant-menu-overflow ant-menu ant-menu-root ant-menu-horizontal ant-menu-light css-var-test-id ant-menu-css-var"
+    class="sue-menu-overflow sue-menu sue-menu-root sue-menu-horizontal sue-menu-light css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     tabindex="0"
   >
     <li
-      class="ant-menu-overflow-item ant-menu-item ant-menu-item-only-child"
+      class="sue-menu-overflow-item sue-menu-item sue-menu-item-only-child"
       data-menu-id="rc-menu-uuid-home"
       role="menuitem"
       style="opacity:1;order:0"
       tabindex="-1"
     >
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Home
       </span>
     </li>
     <li
-      class="ant-menu-overflow-item ant-menu-submenu ant-menu-submenu-horizontal"
+      class="sue-menu-overflow-item sue-menu-submenu sue-menu-submenu-horizontal"
       role="none"
       style="opacity:1;order:1"
     >
@@ -1047,22 +1047,22 @@ Array [
         aria-controls="rc-menu-uuid-features-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         role="menuitem"
         tabindex="-1"
       >
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Features
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-overflow-item ant-menu-submenu ant-menu-submenu-horizontal"
+      class="sue-menu-overflow-item sue-menu-submenu sue-menu-submenu-horizontal"
       role="none"
       style="opacity:1;order:2"
     >
@@ -1070,23 +1070,23 @@ Array [
         aria-controls="rc-menu-uuid-resources-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         role="menuitem"
         tabindex="-1"
       >
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Resources
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
       aria-hidden="true"
-      class="ant-menu-overflow-item ant-menu-overflow-item-rest ant-menu-submenu ant-menu-submenu-horizontal"
+      class="sue-menu-overflow-item sue-menu-overflow-item-rest sue-menu-submenu sue-menu-submenu-horizontal"
       role="none"
       style="opacity:0;height:0;overflow-y:hidden;order:9007199254740991;pointer-events:none;position:absolute"
     >
@@ -1094,14 +1094,14 @@ Array [
         aria-controls="rc-menu-uuid-rc-menu-more-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-rc-menu-more"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="ellipsis"
-          class="anticon anticon-ellipsis"
+          class="sue-icon sue-icon-ellipsis"
           role="img"
         >
           <svg
@@ -1119,7 +1119,7 @@ Array [
           </svg>
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
@@ -1136,22 +1136,22 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
   style="width:256px"
 >
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="margin-bottom:16px"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="menu-fold"
-            class="anticon anticon-menu-fold"
+            class="sue-icon sue-icon-menu-fold"
             role="img"
           >
             <svg
@@ -1172,27 +1172,27 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-checked="true"
-        class="ant-switch css-var-test-id ant-switch-checked"
+        class="sue-switch css-var-test-id sue-switch-checked"
         role="switch"
         type="button"
       >
         <div
-          class="ant-switch-handle"
+          class="sue-switch-handle"
         />
         <span
-          class="ant-switch-inner"
+          class="sue-switch-inner"
         >
           <span
-            class="ant-switch-inner-checked"
+            class="sue-switch-inner-checked"
           >
             Tooltip On
           </span>
           <span
-            class="ant-switch-inner-unchecked"
+            class="sue-switch-inner-unchecked"
           >
             Tooltip Off
           </span>
@@ -1201,13 +1201,13 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
     </div>
   </div>
   <ul
-    class="ant-menu ant-menu-root ant-menu-inline ant-menu-dark css-var-test-id ant-menu-css-var"
+    class="sue-menu sue-menu-root sue-menu-inline sue-menu-dark css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     tabindex="0"
   >
     <li
-      class="ant-menu-item ant-menu-item-selected"
+      class="sue-menu-item sue-menu-item-selected"
       data-menu-id="rc-menu-uuid-1"
       role="menuitem"
       style="padding-left:24px"
@@ -1215,7 +1215,7 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
     >
       <span
         aria-label="pie-chart"
-        class="anticon anticon-pie-chart ant-menu-item-icon"
+        class="sue-icon sue-icon-pie-chart sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -1233,21 +1233,21 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
         </svg>
       </span>
       <span
-        class="ant-menu-title-content ant-menu-title-content-with-extra"
+        class="sue-menu-title-content sue-menu-title-content-with-extra"
       >
         <span
-          class="ant-menu-item-label"
+          class="sue-menu-item-label"
         >
           Option 1Option 1Option 1Option 1Option 1Option 1Option 1
         </span>
         <span
-          class="ant-menu-item-extra"
+          class="sue-menu-item-extra"
         >
           <span
-            class="ant-badge ant-badge-not-a-wrapper css-var-test-id"
+            class="sue-badge sue-badge-not-a-wrapper css-var-test-id"
           >
             <sup
-              class="ant-scroll-number ant-badge-count ant-badge-multiple-words"
+              class="sue-scroll-number sue-badge-count sue-badge-multiple-words"
               data-show="true"
               title="123"
             >
@@ -1258,7 +1258,7 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
       </span>
     </li>
     <li
-      class="ant-menu-item"
+      class="sue-menu-item"
       data-menu-id="rc-menu-uuid-2"
       role="menuitem"
       style="padding-left:24px"
@@ -1266,7 +1266,7 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
     >
       <span
         aria-label="desktop"
-        class="anticon anticon-desktop ant-menu-item-icon"
+        class="sue-icon sue-icon-desktop sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -1284,13 +1284,13 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Option 2
       </span>
     </li>
     <li
-      class="ant-menu-item"
+      class="sue-menu-item"
       data-menu-id="rc-menu-uuid-3"
       role="menuitem"
       style="padding-left:24px"
@@ -1298,7 +1298,7 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
     >
       <span
         aria-label="container"
-        class="anticon anticon-container ant-menu-item-icon"
+        class="sue-icon sue-icon-container sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -1316,20 +1316,20 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Option 3
       </span>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline ant-menu-submenu-open"
+      class="sue-menu-submenu sue-menu-submenu-inline sue-menu-submenu-open"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub1-popup"
         aria-expanded="true"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub1"
         role="menuitem"
         style="padding-left:24px"
@@ -1337,7 +1337,7 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
       >
         <span
           aria-label="mail"
-          class="anticon anticon-mail ant-menu-item-icon"
+          class="sue-icon sue-icon-mail sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -1355,22 +1355,22 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation One
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
       <ul
-        class="ant-menu ant-menu-sub ant-menu-inline"
+        class="sue-menu sue-menu-sub sue-menu-inline"
         data-menu-list="true"
         id="rc-menu-uuid-sub1-popup"
         role="menu"
       >
         <li
-          class="ant-menu-item"
+          class="sue-menu-item"
           data-menu-id="rc-menu-uuid-5"
           role="menuitem"
           style="padding-left:48px"
@@ -1378,7 +1378,7 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
         >
           <span
             aria-label="mail"
-            class="anticon anticon-mail ant-menu-item-icon"
+            class="sue-icon sue-icon-mail sue-menu-item-icon"
             role="img"
           >
             <svg
@@ -1396,24 +1396,24 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
             </svg>
           </span>
           <span
-            class="ant-menu-title-content ant-menu-title-content-with-extra"
+            class="sue-menu-title-content sue-menu-title-content-with-extra"
           >
             <span
-              class="ant-menu-item-label"
+              class="sue-menu-item-label"
             >
               Option 5Option 5Option 5Option 5Option 5Option 5
             </span>
             <span
-              class="ant-menu-item-extra"
+              class="sue-menu-item-extra"
             >
               <span
-                class="ant-badge ant-badge-not-a-wrapper css-var-test-id"
+                class="sue-badge sue-badge-not-a-wrapper css-var-test-id"
               />
             </span>
           </span>
         </li>
         <li
-          class="ant-menu-item"
+          class="sue-menu-item"
           data-menu-id="rc-menu-uuid-6"
           role="menuitem"
           style="padding-left:48px"
@@ -1421,7 +1421,7 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
         >
           <span
             aria-label="mail"
-            class="anticon anticon-mail ant-menu-item-icon"
+            class="sue-icon sue-icon-mail sue-menu-item-icon"
             role="img"
           >
             <svg
@@ -1439,44 +1439,44 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
             </svg>
           </span>
           <span
-            class="ant-menu-title-content ant-menu-title-content-with-extra"
+            class="sue-menu-title-content sue-menu-title-content-with-extra"
           >
             <span
-              class="ant-menu-item-label"
+              class="sue-menu-item-label"
             >
               Option 6
             </span>
             <span
-              class="ant-menu-item-extra"
+              class="sue-menu-item-extra"
             >
               <span
-                class="ant-badge ant-badge-not-a-wrapper css-var-test-id"
+                class="sue-badge sue-badge-not-a-wrapper css-var-test-id"
               />
             </span>
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-7"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 7
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-8"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 8
           </span>
@@ -1484,14 +1484,14 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
       </ul>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline"
+      class="sue-menu-submenu sue-menu-submenu-inline"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub2-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub2"
         role="menuitem"
         style="padding-left:24px"
@@ -1499,7 +1499,7 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
       >
         <span
           aria-label="appstore"
-          class="anticon anticon-appstore ant-menu-item-icon"
+          class="sue-icon sue-icon-appstore sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -1517,12 +1517,12 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Two
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
@@ -1536,27 +1536,27 @@ exports[`renders components/menu/demo/extra-collapsed-debug.tsx correctly 1`] = 
 
 exports[`renders components/menu/demo/extra-style.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <ul
-      class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-test-id ant-menu-css-var"
+      class="sue-menu sue-menu-root sue-menu-inline sue-menu-light css-var-test-id sue-menu-css-var"
       data-menu-list="true"
       role="menu"
       style="width:256px"
       tabindex="0"
     >
       <li
-        class="ant-menu-submenu ant-menu-submenu-inline ant-menu-submenu-open"
+        class="sue-menu-submenu sue-menu-submenu-inline sue-menu-submenu-open"
         role="none"
       >
         <div
           aria-controls="rc-menu-uuid-sub1-popup"
           aria-expanded="true"
           aria-haspopup="true"
-          class="ant-menu-submenu-title"
+          class="sue-menu-submenu-title"
           data-menu-id="rc-menu-uuid-sub1"
           role="menuitem"
           style="padding-left:24px"
@@ -1564,7 +1564,7 @@ exports[`renders components/menu/demo/extra-style.tsx correctly 1`] = `
         >
           <span
             aria-label="mail"
-            class="anticon anticon-mail ant-menu-item-icon"
+            class="sue-icon sue-icon-mail sue-menu-item-icon"
             role="img"
           >
             <svg
@@ -1582,39 +1582,39 @@ exports[`renders components/menu/demo/extra-style.tsx correctly 1`] = `
             </svg>
           </span>
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Navigation One
           </span>
           <i
-            class="ant-menu-submenu-arrow"
+            class="sue-menu-submenu-arrow"
           />
         </div>
         <ul
-          class="ant-menu ant-menu-sub ant-menu-inline"
+          class="sue-menu sue-menu-sub sue-menu-inline"
           data-menu-list="true"
           id="rc-menu-uuid-sub1-popup"
           role="menu"
         >
           <li
-            class="ant-menu-item ant-menu-item-selected ant-menu-item-only-child"
+            class="sue-menu-item sue-menu-item-selected sue-menu-item-only-child"
             data-menu-id="rc-menu-uuid-1"
             role="menuitem"
             style="padding-left:48px"
             tabindex="-1"
           >
             <span
-              class="ant-menu-title-content"
+              class="sue-menu-title-content"
             >
               <div
-                class="ant-flex css-var-test-id ant-flex-justify-space-between"
+                class="sue-flex css-var-test-id sue-flex-justify-space-between"
               >
                 <span>
                   Option 1
                 </span>
                 <span
                   aria-label="down"
-                  class="anticon anticon-down"
+                  class="sue-icon sue-icon-down"
                   role="img"
                 >
                   <svg
@@ -1635,22 +1635,22 @@ exports[`renders components/menu/demo/extra-style.tsx correctly 1`] = `
             </span>
           </li>
           <li
-            class="ant-menu-item"
+            class="sue-menu-item"
             data-menu-id="rc-menu-uuid-2"
             role="menuitem"
             style="padding-left:48px"
             tabindex="-1"
           >
             <span
-              class="ant-menu-title-content ant-menu-title-content-with-extra"
+              class="sue-menu-title-content sue-menu-title-content-with-extra"
             >
               <span
-                class="ant-menu-item-label"
+                class="sue-menu-item-label"
               >
                 Option 2
               </span>
               <span
-                class="ant-menu-item-extra"
+                class="sue-menu-item-extra"
               >
                 ⌘P
               </span>
@@ -1658,13 +1658,13 @@ exports[`renders components/menu/demo/extra-style.tsx correctly 1`] = `
           </li>
           <li
             aria-disabled="true"
-            class="ant-menu-item ant-menu-item-disabled ant-menu-item-only-child"
+            class="sue-menu-item sue-menu-item-disabled sue-menu-item-only-child"
             data-menu-id="rc-menu-uuid-3"
             role="menuitem"
             style="padding-left:48px"
           >
             <span
-              class="ant-menu-title-content"
+              class="sue-menu-title-content"
             >
               <a
                 href="https://www.baidu.com"
@@ -1682,52 +1682,52 @@ exports[`renders components/menu/demo/extra-style.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <ul
-      class="ant-menu ant-menu-root ant-menu-vertical ant-menu-dark css-var-test-id ant-menu-css-var"
+      class="sue-menu sue-menu-root sue-menu-vertical sue-menu-dark css-var-test-id sue-menu-css-var"
       data-menu-list="true"
       role="menu"
       style="width:256px"
       tabindex="0"
     >
       <li
-        class="ant-menu-item"
+        class="sue-menu-item"
         data-menu-id="rc-menu-uuid-1"
         role="menuitem"
         tabindex="-1"
       >
         <span
-          class="ant-menu-title-content ant-menu-title-content-with-extra"
+          class="sue-menu-title-content sue-menu-title-content-with-extra"
         >
           <span
-            class="ant-menu-item-label"
+            class="sue-menu-item-label"
           >
             Users
           </span>
           <span
-            class="ant-menu-item-extra"
+            class="sue-menu-item-extra"
           >
             ⌘U
           </span>
         </span>
       </li>
       <li
-        class="ant-menu-item"
+        class="sue-menu-item"
         data-menu-id="rc-menu-uuid-2"
         role="menuitem"
         tabindex="-1"
       >
         <span
-          class="ant-menu-title-content ant-menu-title-content-with-extra"
+          class="sue-menu-title-content sue-menu-title-content-with-extra"
         >
           <span
-            class="ant-menu-item-label"
+            class="sue-menu-item-label"
           >
             Profile
           </span>
           <span
-            class="ant-menu-item-extra"
+            class="sue-menu-item-extra"
           >
             ⌘P
           </span>
@@ -1745,13 +1745,13 @@ exports[`renders components/menu/demo/extra-style.tsx correctly 1`] = `
 exports[`renders components/menu/demo/horizontal.tsx correctly 1`] = `
 Array [
   <ul
-    class="ant-menu-overflow ant-menu ant-menu-root ant-menu-horizontal ant-menu-light css-var-test-id ant-menu-css-var"
+    class="sue-menu-overflow sue-menu sue-menu-root sue-menu-horizontal sue-menu-light css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     tabindex="0"
   >
     <li
-      class="ant-menu-overflow-item ant-menu-item ant-menu-item-selected"
+      class="sue-menu-overflow-item sue-menu-item sue-menu-item-selected"
       data-menu-id="rc-menu-uuid-mail"
       role="menuitem"
       style="opacity:1;order:0"
@@ -1759,7 +1759,7 @@ Array [
     >
       <span
         aria-label="mail"
-        class="anticon anticon-mail ant-menu-item-icon"
+        class="sue-icon sue-icon-mail sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -1777,20 +1777,20 @@ Array [
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Navigation One
       </span>
     </li>
     <li
       aria-disabled="true"
-      class="ant-menu-overflow-item ant-menu-item ant-menu-item-disabled"
+      class="sue-menu-overflow-item sue-menu-item sue-menu-item-disabled"
       role="menuitem"
       style="opacity:1;order:1"
     >
       <span
         aria-label="appstore"
-        class="anticon anticon-appstore ant-menu-item-icon"
+        class="sue-icon sue-icon-appstore sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -1808,13 +1808,13 @@ Array [
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Navigation Two
       </span>
     </li>
     <li
-      class="ant-menu-overflow-item ant-menu-submenu ant-menu-submenu-horizontal"
+      class="sue-menu-overflow-item sue-menu-submenu sue-menu-submenu-horizontal"
       role="none"
       style="opacity:1;order:2"
     >
@@ -1822,13 +1822,13 @@ Array [
         aria-controls="rc-menu-uuid-SubMenu-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="setting"
-          class="anticon anticon-setting ant-menu-item-icon"
+          class="sue-icon sue-icon-setting sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -1846,23 +1846,23 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Three - Submenu
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-overflow-item ant-menu-item ant-menu-item-only-child"
+      class="sue-menu-overflow-item sue-menu-item sue-menu-item-only-child"
       role="menuitem"
       style="opacity:1;order:3"
       tabindex="-1"
     >
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         <a
           href="https://ant.design"
@@ -1875,7 +1875,7 @@ Array [
     </li>
     <li
       aria-hidden="true"
-      class="ant-menu-overflow-item ant-menu-overflow-item-rest ant-menu-submenu ant-menu-submenu-horizontal"
+      class="sue-menu-overflow-item sue-menu-overflow-item-rest sue-menu-submenu sue-menu-submenu-horizontal"
       role="none"
       style="opacity:0;height:0;overflow-y:hidden;order:9007199254740991;pointer-events:none;position:absolute"
     >
@@ -1883,14 +1883,14 @@ Array [
         aria-controls="rc-menu-uuid-rc-menu-more-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-rc-menu-more"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="ellipsis"
-          class="anticon anticon-ellipsis"
+          class="sue-icon sue-icon-ellipsis"
           role="img"
         >
           <svg
@@ -1908,7 +1908,7 @@ Array [
           </svg>
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
@@ -1923,13 +1923,13 @@ Array [
 exports[`renders components/menu/demo/horizontal-dark.tsx correctly 1`] = `
 Array [
   <ul
-    class="ant-menu-overflow ant-menu ant-menu-root ant-menu-horizontal ant-menu-dark css-var-test-id ant-menu-css-var"
+    class="sue-menu-overflow sue-menu sue-menu-root sue-menu-horizontal sue-menu-dark css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     tabindex="0"
   >
     <li
-      class="ant-menu-overflow-item ant-menu-item ant-menu-item-selected"
+      class="sue-menu-overflow-item sue-menu-item sue-menu-item-selected"
       data-menu-id="rc-menu-uuid-mail"
       role="menuitem"
       style="opacity:1;order:0"
@@ -1937,7 +1937,7 @@ Array [
     >
       <span
         aria-label="mail"
-        class="anticon anticon-mail ant-menu-item-icon"
+        class="sue-icon sue-icon-mail sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -1955,20 +1955,20 @@ Array [
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Navigation One
       </span>
     </li>
     <li
       aria-disabled="true"
-      class="ant-menu-overflow-item ant-menu-item ant-menu-item-disabled"
+      class="sue-menu-overflow-item sue-menu-item sue-menu-item-disabled"
       role="menuitem"
       style="opacity:1;order:1"
     >
       <span
         aria-label="appstore"
-        class="anticon anticon-appstore ant-menu-item-icon"
+        class="sue-icon sue-icon-appstore sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -1986,13 +1986,13 @@ Array [
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Navigation Two
       </span>
     </li>
     <li
-      class="ant-menu-overflow-item ant-menu-submenu ant-menu-submenu-horizontal"
+      class="sue-menu-overflow-item sue-menu-submenu sue-menu-submenu-horizontal"
       role="none"
       style="opacity:1;order:2"
     >
@@ -2000,13 +2000,13 @@ Array [
         aria-controls="rc-menu-uuid-SubMenu-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="setting"
-          class="anticon anticon-setting ant-menu-item-icon"
+          class="sue-icon sue-icon-setting sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -2024,23 +2024,23 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Three - Submenu
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-overflow-item ant-menu-item ant-menu-item-only-child"
+      class="sue-menu-overflow-item sue-menu-item sue-menu-item-only-child"
       role="menuitem"
       style="opacity:1;order:3"
       tabindex="-1"
     >
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         <a
           href="https://ant.design"
@@ -2053,7 +2053,7 @@ Array [
     </li>
     <li
       aria-hidden="true"
-      class="ant-menu-overflow-item ant-menu-overflow-item-rest ant-menu-submenu ant-menu-submenu-horizontal"
+      class="sue-menu-overflow-item sue-menu-overflow-item-rest sue-menu-submenu sue-menu-submenu-horizontal"
       role="none"
       style="opacity:0;height:0;overflow-y:hidden;order:9007199254740991;pointer-events:none;position:absolute"
     >
@@ -2061,14 +2061,14 @@ Array [
         aria-controls="rc-menu-uuid-rc-menu-more-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-rc-menu-more"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="ellipsis"
-          class="anticon anticon-ellipsis"
+          class="sue-icon sue-icon-ellipsis"
           role="img"
         >
           <svg
@@ -2086,7 +2086,7 @@ Array [
           </svg>
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
@@ -2101,21 +2101,21 @@ Array [
 exports[`renders components/menu/demo/inline.tsx correctly 1`] = `
 Array [
   <ul
-    class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-test-id ant-menu-css-var"
+    class="sue-menu sue-menu-root sue-menu-inline sue-menu-light css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     style="width:256px"
     tabindex="0"
   >
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline ant-menu-submenu-open"
+      class="sue-menu-submenu sue-menu-submenu-inline sue-menu-submenu-open"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub1-popup"
         aria-expanded="true"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub1"
         role="menuitem"
         style="padding-left:24px"
@@ -2123,7 +2123,7 @@ Array [
       >
         <span
           aria-label="mail"
-          class="anticon anticon-mail ant-menu-item-icon"
+          class="sue-icon sue-icon-mail sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -2141,57 +2141,57 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation One
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
       <ul
-        class="ant-menu ant-menu-sub ant-menu-inline"
+        class="sue-menu sue-menu-sub sue-menu-inline"
         data-menu-list="true"
         id="rc-menu-uuid-sub1-popup"
         role="menu"
       >
         <li
-          class="ant-menu-item-group"
+          class="sue-menu-item-group"
           role="presentation"
         >
           <div
-            class="ant-menu-item-group-title"
+            class="sue-menu-item-group-title"
             role="presentation"
             title="Item 1"
           >
             Item 1
           </div>
           <ul
-            class="ant-menu-item-group-list"
+            class="sue-menu-item-group-list"
             role="group"
           >
             <li
-              class="ant-menu-item ant-menu-item-selected ant-menu-item-only-child"
+              class="sue-menu-item sue-menu-item-selected sue-menu-item-only-child"
               data-menu-id="rc-menu-uuid-1"
               role="menuitem"
               style="padding-left:48px"
               tabindex="-1"
             >
               <span
-                class="ant-menu-title-content"
+                class="sue-menu-title-content"
               >
                 Option 1
               </span>
             </li>
             <li
-              class="ant-menu-item ant-menu-item-only-child"
+              class="sue-menu-item sue-menu-item-only-child"
               data-menu-id="rc-menu-uuid-2"
               role="menuitem"
               style="padding-left:48px"
               tabindex="-1"
             >
               <span
-                class="ant-menu-title-content"
+                class="sue-menu-title-content"
               >
                 Option 2
               </span>
@@ -2199,42 +2199,42 @@ Array [
           </ul>
         </li>
         <li
-          class="ant-menu-item-group"
+          class="sue-menu-item-group"
           role="presentation"
         >
           <div
-            class="ant-menu-item-group-title"
+            class="sue-menu-item-group-title"
             role="presentation"
             title="Item 2"
           >
             Item 2
           </div>
           <ul
-            class="ant-menu-item-group-list"
+            class="sue-menu-item-group-list"
             role="group"
           >
             <li
-              class="ant-menu-item ant-menu-item-only-child"
+              class="sue-menu-item sue-menu-item-only-child"
               data-menu-id="rc-menu-uuid-3"
               role="menuitem"
               style="padding-left:48px"
               tabindex="-1"
             >
               <span
-                class="ant-menu-title-content"
+                class="sue-menu-title-content"
               >
                 Option 3
               </span>
             </li>
             <li
-              class="ant-menu-item ant-menu-item-only-child"
+              class="sue-menu-item sue-menu-item-only-child"
               data-menu-id="rc-menu-uuid-4"
               role="menuitem"
               style="padding-left:48px"
               tabindex="-1"
             >
               <span
-                class="ant-menu-title-content"
+                class="sue-menu-title-content"
               >
                 Option 4
               </span>
@@ -2244,14 +2244,14 @@ Array [
       </ul>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline"
+      class="sue-menu-submenu sue-menu-submenu-inline"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub2-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub2"
         role="menuitem"
         style="padding-left:24px"
@@ -2259,7 +2259,7 @@ Array [
       >
         <span
           aria-label="appstore"
-          class="anticon anticon-appstore ant-menu-item-icon"
+          class="sue-icon sue-icon-appstore sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -2277,28 +2277,28 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Two
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-item-divider"
+      class="sue-menu-item-divider"
       role="separator"
     />
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline"
+      class="sue-menu-submenu sue-menu-submenu-inline"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub4-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub4"
         role="menuitem"
         style="padding-left:24px"
@@ -2306,7 +2306,7 @@ Array [
       >
         <span
           aria-label="setting"
-          class="anticon anticon-setting ant-menu-item-icon"
+          class="sue-icon sue-icon-setting sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -2324,52 +2324,52 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Three
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-item-group"
+      class="sue-menu-item-group"
       role="presentation"
     >
       <div
-        class="ant-menu-item-group-title"
+        class="sue-menu-item-group-title"
         role="presentation"
         title="Group"
       >
         Group
       </div>
       <ul
-        class="ant-menu-item-group-list"
+        class="sue-menu-item-group-list"
         role="group"
       >
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-13"
           role="menuitem"
           style="padding-left:24px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 13
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-14"
           role="menuitem"
           style="padding-left:24px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 14
           </span>
@@ -2389,13 +2389,13 @@ exports[`renders components/menu/demo/inline-collapsed.tsx correctly 1`] = `
   style="width:256px"
 >
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     style="margin-bottom:16px"
     type="button"
   >
     <span
       aria-label="menu-fold"
-      class="anticon anticon-menu-fold"
+      class="sue-icon sue-icon-menu-fold"
       role="img"
     >
       <svg
@@ -2414,13 +2414,13 @@ exports[`renders components/menu/demo/inline-collapsed.tsx correctly 1`] = `
     </span>
   </button>
   <ul
-    class="ant-menu ant-menu-root ant-menu-inline ant-menu-dark css-var-test-id ant-menu-css-var"
+    class="sue-menu sue-menu-root sue-menu-inline sue-menu-dark css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     tabindex="0"
   >
     <li
-      class="ant-menu-item ant-menu-item-selected"
+      class="sue-menu-item sue-menu-item-selected"
       data-menu-id="rc-menu-uuid-1"
       role="menuitem"
       style="padding-left:24px"
@@ -2428,7 +2428,7 @@ exports[`renders components/menu/demo/inline-collapsed.tsx correctly 1`] = `
     >
       <span
         aria-label="pie-chart"
-        class="anticon anticon-pie-chart ant-menu-item-icon"
+        class="sue-icon sue-icon-pie-chart sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -2446,13 +2446,13 @@ exports[`renders components/menu/demo/inline-collapsed.tsx correctly 1`] = `
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Option 1
       </span>
     </li>
     <li
-      class="ant-menu-item"
+      class="sue-menu-item"
       data-menu-id="rc-menu-uuid-2"
       role="menuitem"
       style="padding-left:24px"
@@ -2460,7 +2460,7 @@ exports[`renders components/menu/demo/inline-collapsed.tsx correctly 1`] = `
     >
       <span
         aria-label="desktop"
-        class="anticon anticon-desktop ant-menu-item-icon"
+        class="sue-icon sue-icon-desktop sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -2478,13 +2478,13 @@ exports[`renders components/menu/demo/inline-collapsed.tsx correctly 1`] = `
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Option 2
       </span>
     </li>
     <li
-      class="ant-menu-item"
+      class="sue-menu-item"
       data-menu-id="rc-menu-uuid-3"
       role="menuitem"
       style="padding-left:24px"
@@ -2492,7 +2492,7 @@ exports[`renders components/menu/demo/inline-collapsed.tsx correctly 1`] = `
     >
       <span
         aria-label="container"
-        class="anticon anticon-container ant-menu-item-icon"
+        class="sue-icon sue-icon-container sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -2510,20 +2510,20 @@ exports[`renders components/menu/demo/inline-collapsed.tsx correctly 1`] = `
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Option 3
       </span>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline ant-menu-submenu-open"
+      class="sue-menu-submenu sue-menu-submenu-inline sue-menu-submenu-open"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub1-popup"
         aria-expanded="true"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub1"
         role="menuitem"
         style="padding-left:24px"
@@ -2531,7 +2531,7 @@ exports[`renders components/menu/demo/inline-collapsed.tsx correctly 1`] = `
       >
         <span
           aria-label="mail"
-          class="anticon anticon-mail ant-menu-item-icon"
+          class="sue-icon sue-icon-mail sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -2549,68 +2549,68 @@ exports[`renders components/menu/demo/inline-collapsed.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation One
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
       <ul
-        class="ant-menu ant-menu-sub ant-menu-inline"
+        class="sue-menu sue-menu-sub sue-menu-inline"
         data-menu-list="true"
         id="rc-menu-uuid-sub1-popup"
         role="menu"
       >
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-5"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 5
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-6"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 6
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-7"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 7
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-8"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 8
           </span>
@@ -2618,14 +2618,14 @@ exports[`renders components/menu/demo/inline-collapsed.tsx correctly 1`] = `
       </ul>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline"
+      class="sue-menu-submenu sue-menu-submenu-inline"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub2-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub2"
         role="menuitem"
         style="padding-left:24px"
@@ -2633,7 +2633,7 @@ exports[`renders components/menu/demo/inline-collapsed.tsx correctly 1`] = `
       >
         <span
           aria-label="appstore"
-          class="anticon anticon-appstore ant-menu-item-icon"
+          class="sue-icon sue-icon-appstore sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -2651,12 +2651,12 @@ exports[`renders components/menu/demo/inline-collapsed.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Two
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
@@ -2672,21 +2672,21 @@ exports[`renders components/menu/demo/menu-v4.tsx correctly 1`] = `
 Array [
   <button
     aria-checked="false"
-    class="ant-switch css-var-test-id"
+    class="sue-switch css-var-test-id"
     role="switch"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       />
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       />
     </span>
   </button>,
@@ -2694,14 +2694,14 @@ Array [
   <br />,
   <br />,
   <ul
-    class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-test-id ant-menu-css-var"
+    class="sue-menu sue-menu-root sue-menu-inline sue-menu-light css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     style="width:256px"
     tabindex="0"
   >
     <li
-      class="ant-menu-item ant-menu-item-selected"
+      class="sue-menu-item sue-menu-item-selected"
       data-menu-id="rc-menu-uuid-1"
       role="menuitem"
       style="padding-left:24px"
@@ -2709,7 +2709,7 @@ Array [
     >
       <span
         aria-label="mail"
-        class="anticon anticon-mail ant-menu-item-icon"
+        class="sue-icon sue-icon-mail sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -2727,13 +2727,13 @@ Array [
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Navigation One
       </span>
     </li>
     <li
-      class="ant-menu-item"
+      class="sue-menu-item"
       data-menu-id="rc-menu-uuid-2"
       role="menuitem"
       style="padding-left:24px"
@@ -2741,7 +2741,7 @@ Array [
     >
       <span
         aria-label="calendar"
-        class="anticon anticon-calendar ant-menu-item-icon"
+        class="sue-icon sue-icon-calendar sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -2759,20 +2759,20 @@ Array [
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Navigation Two
       </span>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline ant-menu-submenu-open"
+      class="sue-menu-submenu sue-menu-submenu-inline sue-menu-submenu-open"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub1-popup"
         aria-expanded="true"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub1"
         role="menuitem"
         style="padding-left:24px"
@@ -2780,7 +2780,7 @@ Array [
       >
         <span
           aria-label="appstore"
-          class="anticon anticon-appstore ant-menu-item-icon"
+          class="sue-icon sue-icon-appstore sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -2798,85 +2798,85 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Two
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
       <ul
-        class="ant-menu ant-menu-sub ant-menu-inline"
+        class="sue-menu sue-menu-sub sue-menu-inline"
         data-menu-list="true"
         id="rc-menu-uuid-sub1-popup"
         role="menu"
       >
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-3"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             <span
-              class="ant-typography ant-typography-ellipsis ant-typography-ellipsis-single-line css-var-test-id"
+              class="sue-typography sue-typography-ellipsis sue-typography-ellipsis-single-line css-var-test-id"
             >
               Ant Design, a design language for background applications, is refined by Ant UED Team
             </span>
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-4"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 4
           </span>
         </li>
         <li
-          class="ant-menu-submenu ant-menu-submenu-inline"
+          class="sue-menu-submenu sue-menu-submenu-inline"
           role="none"
         >
           <div
             aria-controls="rc-menu-uuid-sub1-2-popup"
             aria-expanded="false"
             aria-haspopup="true"
-            class="ant-menu-submenu-title"
+            class="sue-menu-submenu-title"
             data-menu-id="rc-menu-uuid-sub1-2"
             role="menuitem"
             style="padding-left:48px"
             tabindex="-1"
           >
             <span
-              class="ant-menu-title-content"
+              class="sue-menu-title-content"
             >
               Submenu
             </span>
             <i
-              class="ant-menu-submenu-arrow"
+              class="sue-menu-submenu-arrow"
             />
           </div>
         </li>
       </ul>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline"
+      class="sue-menu-submenu sue-menu-submenu-inline"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub2-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub2"
         role="menuitem"
         style="padding-left:24px"
@@ -2884,7 +2884,7 @@ Array [
       >
         <span
           aria-label="setting"
-          class="anticon anticon-setting ant-menu-item-icon"
+          class="sue-icon sue-icon-setting sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -2902,17 +2902,17 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Three
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-item"
+      class="sue-menu-item"
       data-menu-id="rc-menu-uuid-link"
       role="menuitem"
       style="padding-left:24px"
@@ -2920,7 +2920,7 @@ Array [
     >
       <span
         aria-label="link"
-        class="anticon anticon-link ant-menu-item-icon"
+        class="sue-icon sue-icon-link sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -2938,7 +2938,7 @@ Array [
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         <a
           href="https://ant.design"
@@ -2960,21 +2960,21 @@ Array [
 exports[`renders components/menu/demo/sider-current.tsx correctly 1`] = `
 Array [
   <ul
-    class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-test-id ant-menu-css-var"
+    class="sue-menu sue-menu-root sue-menu-inline sue-menu-light css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     style="width:256px"
     tabindex="0"
   >
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline"
+      class="sue-menu-submenu sue-menu-submenu-inline"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-1-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-1"
         role="menuitem"
         style="padding-left:24px"
@@ -2982,7 +2982,7 @@ Array [
       >
         <span
           aria-label="mail"
-          class="anticon anticon-mail ant-menu-item-icon"
+          class="sue-icon sue-icon-mail sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -3000,24 +3000,24 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation One
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline ant-menu-submenu-open"
+      class="sue-menu-submenu sue-menu-submenu-inline sue-menu-submenu-open"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-2-popup"
         aria-expanded="true"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-2"
         role="menuitem"
         style="padding-left:24px"
@@ -3025,7 +3025,7 @@ Array [
       >
         <span
           aria-label="appstore"
-          class="anticon anticon-appstore ant-menu-item-icon"
+          class="sue-icon sue-icon-appstore sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -3043,110 +3043,110 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Two
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
       <ul
-        class="ant-menu ant-menu-sub ant-menu-inline"
+        class="sue-menu sue-menu-sub sue-menu-inline"
         data-menu-list="true"
         id="rc-menu-uuid-2-popup"
         role="menu"
       >
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-21"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 1
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-22"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 2
           </span>
         </li>
         <li
-          class="ant-menu-submenu ant-menu-submenu-inline ant-menu-submenu-open"
+          class="sue-menu-submenu sue-menu-submenu-inline sue-menu-submenu-open"
           role="none"
         >
           <div
             aria-controls="rc-menu-uuid-23-popup"
             aria-expanded="true"
             aria-haspopup="true"
-            class="ant-menu-submenu-title"
+            class="sue-menu-submenu-title"
             data-menu-id="rc-menu-uuid-23"
             role="menuitem"
             style="padding-left:48px"
             tabindex="-1"
           >
             <span
-              class="ant-menu-title-content"
+              class="sue-menu-title-content"
             >
               Submenu
             </span>
             <i
-              class="ant-menu-submenu-arrow"
+              class="sue-menu-submenu-arrow"
             />
           </div>
           <ul
-            class="ant-menu ant-menu-sub ant-menu-inline"
+            class="sue-menu sue-menu-sub sue-menu-inline"
             data-menu-list="true"
             id="rc-menu-uuid-23-popup"
             role="menu"
           >
             <li
-              class="ant-menu-item ant-menu-item-selected ant-menu-item-only-child"
+              class="sue-menu-item sue-menu-item-selected sue-menu-item-only-child"
               data-menu-id="rc-menu-uuid-231"
               role="menuitem"
               style="padding-left:72px"
               tabindex="-1"
             >
               <span
-                class="ant-menu-title-content"
+                class="sue-menu-title-content"
               >
                 Option 1
               </span>
             </li>
             <li
-              class="ant-menu-item ant-menu-item-only-child"
+              class="sue-menu-item sue-menu-item-only-child"
               data-menu-id="rc-menu-uuid-232"
               role="menuitem"
               style="padding-left:72px"
               tabindex="-1"
             >
               <span
-                class="ant-menu-title-content"
+                class="sue-menu-title-content"
               >
                 Option 2
               </span>
             </li>
             <li
-              class="ant-menu-item ant-menu-item-only-child"
+              class="sue-menu-item sue-menu-item-only-child"
               data-menu-id="rc-menu-uuid-233"
               role="menuitem"
               style="padding-left:72px"
               tabindex="-1"
             >
               <span
-                class="ant-menu-title-content"
+                class="sue-menu-title-content"
               >
                 Option 3
               </span>
@@ -3154,40 +3154,40 @@ Array [
           </ul>
         </li>
         <li
-          class="ant-menu-submenu ant-menu-submenu-inline"
+          class="sue-menu-submenu sue-menu-submenu-inline"
           role="none"
         >
           <div
             aria-controls="rc-menu-uuid-24-popup"
             aria-expanded="false"
             aria-haspopup="true"
-            class="ant-menu-submenu-title"
+            class="sue-menu-submenu-title"
             data-menu-id="rc-menu-uuid-24"
             role="menuitem"
             style="padding-left:48px"
             tabindex="-1"
           >
             <span
-              class="ant-menu-title-content"
+              class="sue-menu-title-content"
             >
               Submenu 2
             </span>
             <i
-              class="ant-menu-submenu-arrow"
+              class="sue-menu-submenu-arrow"
             />
           </div>
         </li>
       </ul>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline"
+      class="sue-menu-submenu sue-menu-submenu-inline"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-3-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-3"
         role="menuitem"
         style="padding-left:24px"
@@ -3195,7 +3195,7 @@ Array [
       >
         <span
           aria-label="setting"
-          class="anticon anticon-setting ant-menu-item-icon"
+          class="sue-icon sue-icon-setting sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -3213,12 +3213,12 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Three
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
@@ -3232,47 +3232,47 @@ Array [
 
 exports[`renders components/menu/demo/style-class.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <ul
-    class="ant-menu ant-menu-root ant-menu-vertical ant-menu-light css-var-test-id ant-menu-css-var acss-1upo6w8"
+    class="sue-menu sue-menu-root sue-menu-vertical sue-menu-light css-var-test-id sue-menu-css-var acss-1upo6w8"
     data-menu-list="true"
     role="menu"
     style="border:1px solid #f0f0f0;padding:8px;border-radius:4px"
     tabindex="0"
   >
     <li
-      class="ant-menu-submenu ant-menu-submenu-vertical"
+      class="sue-menu-submenu sue-menu-submenu-vertical"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-SubMenu-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-SubMenu"
         role="menuitem"
         tabindex="-1"
       >
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation One
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-item acss-w0donz ant-menu-item-only-child"
+      class="sue-menu-item acss-w0donz sue-menu-item-only-child"
       data-menu-id="rc-menu-uuid-mail"
       role="menuitem"
       style="color:#1677ff"
       tabindex="-1"
     >
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Navigation Two
       </span>
@@ -3283,45 +3283,45 @@ exports[`renders components/menu/demo/style-class.tsx correctly 1`] = `
     style="display:none"
   />
   <ul
-    class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-test-id ant-menu-css-var acss-1upo6w8"
+    class="sue-menu sue-menu-root sue-menu-inline sue-menu-light css-var-test-id sue-menu-css-var acss-1upo6w8"
     data-menu-list="true"
     role="menu"
     style="background-color:rgba(240,249,255, 0.6)"
     tabindex="0"
   >
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline"
+      class="sue-menu-submenu sue-menu-submenu-inline"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-SubMenu-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-SubMenu"
         role="menuitem"
         style="padding-left:24px"
         tabindex="-1"
       >
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation One
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-item acss-w0donz ant-menu-item-only-child"
+      class="sue-menu-item acss-w0donz sue-menu-item-only-child"
       data-menu-id="rc-menu-uuid-mail"
       role="menuitem"
       style="padding-left:24px"
       tabindex="-1"
     >
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Navigation Two
       </span>
@@ -3338,23 +3338,23 @@ exports[`renders components/menu/demo/style-debug.tsx correctly 1`] = `
 Array [
   <button
     aria-checked="true"
-    class="ant-switch css-var-test-id ant-switch-checked"
+    class="sue-switch css-var-test-id sue-switch-checked"
     role="switch"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       >
         Dark
       </span>
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       >
         Light
       </span>
@@ -3363,13 +3363,13 @@ Array [
   <br />,
   <br />,
   <ul
-    class="ant-menu ant-menu-root ant-menu-vertical ant-menu-dark ant-menu-inline-collapsed css-var-test-id ant-menu-css-var"
+    class="sue-menu sue-menu-root sue-menu-vertical sue-menu-dark sue-menu-inline-collapsed css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     tabindex="0"
   >
     <li
-      class="ant-menu-submenu ant-menu-submenu-vertical"
+      class="sue-menu-submenu sue-menu-submenu-vertical"
       role="none"
       style="background:rgba(255, 255, 255, 0.3)"
     >
@@ -3377,14 +3377,14 @@ Array [
         aria-controls="rc-menu-uuid-sub1-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub1"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="mail"
-          class="anticon anticon-mail ant-menu-item-icon"
+          class="sue-icon sue-icon-mail sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -3402,17 +3402,17 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation One Long Long Long Long
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-vertical"
+      class="sue-menu-submenu sue-menu-submenu-vertical"
       role="none"
       style="background:rgba(255, 255, 255, 0.3)"
     >
@@ -3420,14 +3420,14 @@ Array [
         aria-controls="rc-menu-uuid-sub2-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub2"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="appstore"
-          class="anticon anticon-appstore ant-menu-item-icon"
+          class="sue-icon sue-icon-appstore sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -3445,37 +3445,37 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Two
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-item ant-menu-item-only-child"
+      class="sue-menu-item sue-menu-item-only-child"
       data-menu-id="rc-menu-uuid-11"
       role="menuitem"
       style="text-decoration:underline"
       tabindex="-1"
     >
       <div
-        class="ant-menu-inline-collapsed-noicon"
+        class="sue-menu-inline-collapsed-noicon"
       >
         O
       </div>
     </li>
     <li
-      class="ant-menu-item ant-menu-item-only-child"
+      class="sue-menu-item sue-menu-item-only-child"
       data-menu-id="rc-menu-uuid-12"
       role="menuitem"
       style="text-decoration:underline"
       tabindex="-1"
     >
       <div
-        class="ant-menu-inline-collapsed-noicon"
+        class="sue-menu-inline-collapsed-noicon"
       >
         O
       </div>
@@ -3492,23 +3492,23 @@ exports[`renders components/menu/demo/submenu-theme.tsx correctly 1`] = `
 Array [
   <button
     aria-checked="false"
-    class="ant-switch css-var-test-id"
+    class="sue-switch css-var-test-id"
     role="switch"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       >
         Dark
       </span>
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       >
         Light
       </span>
@@ -3517,14 +3517,14 @@ Array [
   <br />,
   <br />,
   <ul
-    class="ant-menu ant-menu-root ant-menu-vertical ant-menu-dark css-var-test-id ant-menu-css-var"
+    class="sue-menu sue-menu-root sue-menu-vertical sue-menu-dark css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     style="width:256px"
     tabindex="0"
   >
     <li
-      class="ant-menu-submenu ant-menu-submenu-vertical ant-menu-submenu-open"
+      class="sue-menu-submenu sue-menu-submenu-vertical sue-menu-submenu-open"
       role="none"
       theme="light"
     >
@@ -3532,14 +3532,14 @@ Array [
         aria-controls="rc-menu-uuid-sub1-popup"
         aria-expanded="true"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub1"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="mail"
-          class="anticon anticon-mail ant-menu-item-icon"
+          class="sue-icon sue-icon-mail sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -3557,35 +3557,35 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation One
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-item ant-menu-item-only-child"
+      class="sue-menu-item sue-menu-item-only-child"
       data-menu-id="rc-menu-uuid-5"
       role="menuitem"
       tabindex="-1"
     >
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Option 5
       </span>
     </li>
     <li
-      class="ant-menu-item ant-menu-item-only-child"
+      class="sue-menu-item sue-menu-item-only-child"
       data-menu-id="rc-menu-uuid-6"
       role="menuitem"
       tabindex="-1"
     >
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Option 6
       </span>
@@ -3602,46 +3602,46 @@ exports[`renders components/menu/demo/switch-mode.tsx correctly 1`] = `
 Array [
   <button
     aria-checked="false"
-    class="ant-switch css-var-test-id"
+    class="sue-switch css-var-test-id"
     role="switch"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       />
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       />
     </span>
   </button>,
    Change Mode,
   <div
-    class="ant-divider css-var-test-id ant-divider-vertical ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-vertical sue-divider-rail"
     role="separator"
   />,
   <button
     aria-checked="false"
-    class="ant-switch css-var-test-id"
+    class="sue-switch css-var-test-id"
     role="switch"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       />
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       />
     </span>
   </button>,
@@ -3649,14 +3649,14 @@ Array [
   <br />,
   <br />,
   <ul
-    class="ant-menu ant-menu-root ant-menu-inline ant-menu-light css-var-test-id ant-menu-css-var"
+    class="sue-menu sue-menu-root sue-menu-inline sue-menu-light css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     style="width:256px"
     tabindex="0"
   >
     <li
-      class="ant-menu-item ant-menu-item-selected"
+      class="sue-menu-item sue-menu-item-selected"
       data-menu-id="rc-menu-uuid-1"
       role="menuitem"
       style="padding-left:24px"
@@ -3664,7 +3664,7 @@ Array [
     >
       <span
         aria-label="mail"
-        class="anticon anticon-mail ant-menu-item-icon"
+        class="sue-icon sue-icon-mail sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -3682,13 +3682,13 @@ Array [
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Navigation One
       </span>
     </li>
     <li
-      class="ant-menu-item"
+      class="sue-menu-item"
       data-menu-id="rc-menu-uuid-2"
       role="menuitem"
       style="padding-left:24px"
@@ -3696,7 +3696,7 @@ Array [
     >
       <span
         aria-label="calendar"
-        class="anticon anticon-calendar ant-menu-item-icon"
+        class="sue-icon sue-icon-calendar sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -3714,20 +3714,20 @@ Array [
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Navigation Two
       </span>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline ant-menu-submenu-open"
+      class="sue-menu-submenu sue-menu-submenu-inline sue-menu-submenu-open"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub1-popup"
         aria-expanded="true"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub1"
         role="menuitem"
         style="padding-left:24px"
@@ -3735,7 +3735,7 @@ Array [
       >
         <span
           aria-label="appstore"
-          class="anticon anticon-appstore ant-menu-item-icon"
+          class="sue-icon sue-icon-appstore sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -3753,81 +3753,81 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Two
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
       <ul
-        class="ant-menu ant-menu-sub ant-menu-inline"
+        class="sue-menu sue-menu-sub sue-menu-inline"
         data-menu-list="true"
         id="rc-menu-uuid-sub1-popup"
         role="menu"
       >
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-3"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 3
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-4"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 4
           </span>
         </li>
         <li
-          class="ant-menu-submenu ant-menu-submenu-inline"
+          class="sue-menu-submenu sue-menu-submenu-inline"
           role="none"
         >
           <div
             aria-controls="rc-menu-uuid-sub1-2-popup"
             aria-expanded="false"
             aria-haspopup="true"
-            class="ant-menu-submenu-title"
+            class="sue-menu-submenu-title"
             data-menu-id="rc-menu-uuid-sub1-2"
             role="menuitem"
             style="padding-left:48px"
             tabindex="-1"
           >
             <span
-              class="ant-menu-title-content"
+              class="sue-menu-title-content"
             >
               Submenu
             </span>
             <i
-              class="ant-menu-submenu-arrow"
+              class="sue-menu-submenu-arrow"
             />
           </div>
         </li>
       </ul>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline"
+      class="sue-menu-submenu sue-menu-submenu-inline"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub2-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub2"
         role="menuitem"
         style="padding-left:24px"
@@ -3835,7 +3835,7 @@ Array [
       >
         <span
           aria-label="setting"
-          class="anticon anticon-setting ant-menu-item-icon"
+          class="sue-icon sue-icon-setting sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -3853,17 +3853,17 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Three
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-item"
+      class="sue-menu-item"
       data-menu-id="rc-menu-uuid-link"
       role="menuitem"
       style="padding-left:24px"
@@ -3871,7 +3871,7 @@ Array [
     >
       <span
         aria-label="link"
-        class="anticon anticon-link ant-menu-item-icon"
+        class="sue-icon sue-icon-link sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -3889,7 +3889,7 @@ Array [
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         <a
           href="https://ant.design"
@@ -3912,23 +3912,23 @@ exports[`renders components/menu/demo/theme.tsx correctly 1`] = `
 Array [
   <button
     aria-checked="true"
-    class="ant-switch css-var-test-id ant-switch-checked"
+    class="sue-switch css-var-test-id sue-switch-checked"
     role="switch"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       >
         Dark
       </span>
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       >
         Light
       </span>
@@ -3937,21 +3937,21 @@ Array [
   <br />,
   <br />,
   <ul
-    class="ant-menu ant-menu-root ant-menu-inline ant-menu-dark css-var-test-id ant-menu-css-var"
+    class="sue-menu sue-menu-root sue-menu-inline sue-menu-dark css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     style="width:256px"
     tabindex="0"
   >
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline ant-menu-submenu-open"
+      class="sue-menu-submenu sue-menu-submenu-inline sue-menu-submenu-open"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub1-popup"
         aria-expanded="true"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub1"
         role="menuitem"
         style="padding-left:24px"
@@ -3959,7 +3959,7 @@ Array [
       >
         <span
           aria-label="mail"
-          class="anticon anticon-mail ant-menu-item-icon"
+          class="sue-icon sue-icon-mail sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -3977,68 +3977,68 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation One
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
       <ul
-        class="ant-menu ant-menu-sub ant-menu-inline"
+        class="sue-menu sue-menu-sub sue-menu-inline"
         data-menu-list="true"
         id="rc-menu-uuid-sub1-popup"
         role="menu"
       >
         <li
-          class="ant-menu-item ant-menu-item-selected ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-selected sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-1"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 1
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-2"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 2
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-3"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 3
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-4"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 4
           </span>
@@ -4046,14 +4046,14 @@ Array [
       </ul>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline"
+      class="sue-menu-submenu sue-menu-submenu-inline"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub2-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub2"
         role="menuitem"
         style="padding-left:24px"
@@ -4061,7 +4061,7 @@ Array [
       >
         <span
           aria-label="appstore"
-          class="anticon anticon-appstore ant-menu-item-icon"
+          class="sue-icon sue-icon-appstore sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -4079,24 +4079,24 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Two
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline"
+      class="sue-menu-submenu sue-menu-submenu-inline"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub4-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub4"
         role="menuitem"
         style="padding-left:24px"
@@ -4104,7 +4104,7 @@ Array [
       >
         <span
           aria-label="setting"
-          class="anticon anticon-setting ant-menu-item-icon"
+          class="sue-icon sue-icon-setting sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -4122,12 +4122,12 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Three
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
@@ -4144,22 +4144,22 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
   style="width:256px"
 >
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="margin-bottom:16px"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="menu-fold"
-            class="anticon anticon-menu-fold"
+            class="sue-icon sue-icon-menu-fold"
             role="img"
           >
             <svg
@@ -4180,27 +4180,27 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-checked="true"
-        class="ant-switch css-var-test-id ant-switch-checked"
+        class="sue-switch css-var-test-id sue-switch-checked"
         role="switch"
         type="button"
       >
         <div
-          class="ant-switch-handle"
+          class="sue-switch-handle"
         />
         <span
-          class="ant-switch-inner"
+          class="sue-switch-inner"
         >
           <span
-            class="ant-switch-inner-checked"
+            class="sue-switch-inner-checked"
           >
             Tooltip On
           </span>
           <span
-            class="ant-switch-inner-unchecked"
+            class="sue-switch-inner-unchecked"
           >
             Tooltip Off
           </span>
@@ -4209,13 +4209,13 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
     </div>
   </div>
   <ul
-    class="ant-menu ant-menu-root ant-menu-inline ant-menu-dark css-var-test-id ant-menu-css-var"
+    class="sue-menu sue-menu-root sue-menu-inline sue-menu-dark css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     tabindex="0"
   >
     <li
-      class="ant-menu-item ant-menu-item-selected"
+      class="sue-menu-item sue-menu-item-selected"
       data-menu-id="rc-menu-uuid-1"
       role="menuitem"
       style="padding-left:24px"
@@ -4223,7 +4223,7 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
     >
       <span
         aria-label="pie-chart"
-        class="anticon anticon-pie-chart ant-menu-item-icon"
+        class="sue-icon sue-icon-pie-chart sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -4241,13 +4241,13 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Option 1
       </span>
     </li>
     <li
-      class="ant-menu-item"
+      class="sue-menu-item"
       data-menu-id="rc-menu-uuid-2"
       role="menuitem"
       style="padding-left:24px"
@@ -4255,7 +4255,7 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
     >
       <span
         aria-label="desktop"
-        class="anticon anticon-desktop ant-menu-item-icon"
+        class="sue-icon sue-icon-desktop sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -4273,13 +4273,13 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Option 2
       </span>
     </li>
     <li
-      class="ant-menu-item"
+      class="sue-menu-item"
       data-menu-id="rc-menu-uuid-3"
       role="menuitem"
       style="padding-left:24px"
@@ -4287,7 +4287,7 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
     >
       <span
         aria-label="container"
-        class="anticon anticon-container ant-menu-item-icon"
+        class="sue-icon sue-icon-container sue-menu-item-icon"
         role="img"
       >
         <svg
@@ -4305,20 +4305,20 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
         </svg>
       </span>
       <span
-        class="ant-menu-title-content"
+        class="sue-menu-title-content"
       >
         Option 3
       </span>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline ant-menu-submenu-open"
+      class="sue-menu-submenu sue-menu-submenu-inline sue-menu-submenu-open"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub1-popup"
         aria-expanded="true"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub1"
         role="menuitem"
         style="padding-left:24px"
@@ -4326,7 +4326,7 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
       >
         <span
           aria-label="mail"
-          class="anticon anticon-mail ant-menu-item-icon"
+          class="sue-icon sue-icon-mail sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -4344,68 +4344,68 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation One
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
       <ul
-        class="ant-menu ant-menu-sub ant-menu-inline"
+        class="sue-menu sue-menu-sub sue-menu-inline"
         data-menu-list="true"
         id="rc-menu-uuid-sub1-popup"
         role="menu"
       >
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-5"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 5
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-6"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 6
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-7"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 7
           </span>
         </li>
         <li
-          class="ant-menu-item ant-menu-item-only-child"
+          class="sue-menu-item sue-menu-item-only-child"
           data-menu-id="rc-menu-uuid-8"
           role="menuitem"
           style="padding-left:48px"
           tabindex="-1"
         >
           <span
-            class="ant-menu-title-content"
+            class="sue-menu-title-content"
           >
             Option 8
           </span>
@@ -4413,14 +4413,14 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
       </ul>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-inline"
+      class="sue-menu-submenu sue-menu-submenu-inline"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub2-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub2"
         role="menuitem"
         style="padding-left:24px"
@@ -4428,7 +4428,7 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
       >
         <span
           aria-label="appstore"
-          class="anticon anticon-appstore ant-menu-item-icon"
+          class="sue-icon sue-icon-appstore sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -4446,12 +4446,12 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Two
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
@@ -4466,28 +4466,28 @@ exports[`renders components/menu/demo/tooltip.tsx correctly 1`] = `
 exports[`renders components/menu/demo/vertical.tsx correctly 1`] = `
 Array [
   <ul
-    class="ant-menu ant-menu-root ant-menu-vertical ant-menu-light css-var-test-id ant-menu-css-var"
+    class="sue-menu sue-menu-root sue-menu-vertical sue-menu-light css-var-test-id sue-menu-css-var"
     data-menu-list="true"
     role="menu"
     style="width:256px"
     tabindex="0"
   >
     <li
-      class="ant-menu-submenu ant-menu-submenu-vertical"
+      class="sue-menu-submenu sue-menu-submenu-vertical"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub1-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub1"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="mail"
-          class="anticon anticon-mail ant-menu-item-icon"
+          class="sue-icon sue-icon-mail sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -4505,31 +4505,31 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation One
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-vertical"
+      class="sue-menu-submenu sue-menu-submenu-vertical"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub2-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub2"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="appstore"
-          class="anticon anticon-appstore ant-menu-item-icon"
+          class="sue-icon sue-icon-appstore sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -4547,31 +4547,31 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Two
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>
     <li
-      class="ant-menu-submenu ant-menu-submenu-vertical"
+      class="sue-menu-submenu sue-menu-submenu-vertical"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-sub4-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-menu-submenu-title"
+        class="sue-menu-submenu-title"
         data-menu-id="rc-menu-uuid-sub4"
         role="menuitem"
         tabindex="-1"
       >
         <span
           aria-label="setting"
-          class="anticon anticon-setting ant-menu-item-icon"
+          class="sue-icon sue-icon-setting sue-menu-item-icon"
           role="img"
         >
           <svg
@@ -4589,12 +4589,12 @@ Array [
           </svg>
         </span>
         <span
-          class="ant-menu-title-content"
+          class="sue-menu-title-content"
         >
           Navigation Three
         </span>
         <i
-          class="ant-menu-submenu-arrow"
+          class="sue-menu-submenu-arrow"
         />
       </div>
     </li>

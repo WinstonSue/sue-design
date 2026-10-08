@@ -33,19 +33,19 @@ const spring = ref('spring')
     <template #labelRender="{ value }">
       <template v-if="value === 'user1'">
         <div style="padding: 4px">
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+          <sue-avatar src="/demo/avatar.svg" />
           <div>User 1</div>
         </div>
       </template>
       <template v-else-if="value === 'user2'">
         <div style="padding: 4px">
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+          <sue-avatar src="/demo/avatar.svg" />
           <div>User 2</div>
         </div>
       </template>
       <template v-else-if="value === 'user3'">
         <div style="padding: 4px">
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+          <sue-avatar src="/demo/avatar.svg" />
           <div>User 3</div>
         </div>
       </template>

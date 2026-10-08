@@ -2,7 +2,7 @@
 
 ## Description (en-US)
 
-Demonstration of [Lookup Patterns: Uncertain Category](https://ant.design/docs/spec/reaction#lookup-patterns).
+Demonstration of [Lookup Patterns: Uncertain Category](https://design.exampledocs/spec/reaction#lookup-patterns).
 
 ## Source
 
@@ -31,7 +31,7 @@ function searchResult(query: string) {
             h(
               'a',
               {
-                href: `https://s.taobao.com/search?q=${query}`,
+                href: `#`,
                 target: '_blank',
                 rel: 'noopener noreferrer',
               },

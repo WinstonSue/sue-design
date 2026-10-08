@@ -43,7 +43,7 @@ function downloadSvgQRCode() {
   <sue-space vertical>
     <sue-segmented v-model:value="renderType" :options="['canvas', 'svg']" />
     <div>
-      <sue-qrcode ref="qrcode" :type="renderType" value="https://ant.design" bg-color="rgba(255,255,255,0.5)" style="margin-bottom: 16px;" icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg" />
+      <sue-qrcode ref="qrcode" :type="renderType" value="https://design.example" bg-color="rgba(255,255,255,0.5)" style="margin-bottom: 16px;" icon="/demo/logo.svg" />
       <sue-button type="primary" @click="renderType === 'canvas' ? downloadCanvasQRCode() : downloadSvgQRCode()">
         download
       </sue-button>

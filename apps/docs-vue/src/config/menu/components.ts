@@ -1,4 +1,4 @@
-import type { AntdvMenuItem } from './interface'
+import type { DocsMenuItem } from './interface'
 import type { InnerLocale } from '@/utils/locale'
 import { version } from '@sue/design-web-vue'
 import locales from '@/locales'
@@ -54,7 +54,7 @@ export const componentLocales: Record<string, Record<InnerLocale, string>> = (()
   return result
 })()
 
-export const components: AntdvMenuItem[] = [
+export const components: DocsMenuItem[] = [
   { key: '/components/overview', label: '/components/overview' },
   { key: '/components/changelog', label: '/components/changelog', tag: `v${version}` },
   {

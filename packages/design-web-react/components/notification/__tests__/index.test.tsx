@@ -78,21 +78,21 @@ describe('notification', () => {
       key: '2',
     });
 
-    expect(document.querySelectorAll('.ant-notification-notice')).toHaveLength(2);
+    expect(document.querySelectorAll('.sue-notification-notice')).toHaveLength(2);
 
     // Close 1
     notification.destroy('1');
 
     await triggerMotionEnd();
 
-    expect(document.querySelectorAll('.ant-notification-notice')).toHaveLength(1);
+    expect(document.querySelectorAll('.sue-notification-notice')).toHaveLength(1);
 
     // Close 2
     notification.destroy('2');
 
     await triggerMotionEnd();
 
-    expect(document.querySelectorAll('.ant-notification-notice')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-notification-notice')).toHaveLength(0);
   });
 
   it('should be able to destroy globally', async () => {
@@ -107,15 +107,15 @@ describe('notification', () => {
       duration: 0,
     });
 
-    expect(document.querySelectorAll('.ant-notification')).toHaveLength(1);
-    expect(document.querySelectorAll('.ant-notification-notice')).toHaveLength(2);
+    expect(document.querySelectorAll('.sue-notification')).toHaveLength(1);
+    expect(document.querySelectorAll('.sue-notification-notice')).toHaveLength(2);
 
     notification.destroy();
 
     await triggerMotionEnd();
 
-    expect(document.querySelectorAll('.ant-notification')).toHaveLength(0);
-    expect(document.querySelectorAll('.ant-notification-notice')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-notification')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-notification-notice')).toHaveLength(0);
   });
 
   it('should be able to destroy after config', () => {
@@ -136,7 +136,7 @@ describe('notification', () => {
     });
     await awaitPromise();
 
-    expect(document.querySelectorAll('.ant-notification-rtl')).toHaveLength(1);
+    expect(document.querySelectorAll('.sue-notification-rtl')).toHaveLength(1);
   });
 
   it('should be able to global config rootPrefixCls', async () => {
@@ -145,7 +145,7 @@ describe('notification', () => {
     notification.success({ title: 'Notification Title', duration: 0 });
     await awaitPromise();
 
-    expect(document.querySelectorAll('.ant-notification-notice')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-notification-notice')).toHaveLength(0);
     expect(document.querySelectorAll('.prefix-test-notification-notice')).toHaveLength(1);
     expect(document.querySelectorAll('.bamboo-check-circle')).toHaveLength(1);
 
@@ -163,7 +163,7 @@ describe('notification', () => {
     });
     await awaitPromise();
 
-    expect(document.querySelectorAll('.ant-notification-notice')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-notification-notice')).toHaveLength(0);
     expect(document.querySelectorAll('.prefix-test-notice')).toHaveLength(1);
 
     notification.config({
@@ -172,7 +172,7 @@ describe('notification', () => {
   });
 
   it('should be able to open with icon', async () => {
-    const iconPrefix = '.ant-notification-notice-icon';
+    const iconPrefix = '.sue-notification-notice-icon';
 
     const list = ['success', 'info', 'warning', 'error'] as const;
 
@@ -204,7 +204,7 @@ describe('notification', () => {
     await awaitPromise();
 
     list.forEach((type) => {
-      expect(document.querySelectorAll(`.ant-notification-notice-${type}`)).toHaveLength(1);
+      expect(document.querySelectorAll(`.sue-notification-notice-${type}`)).toHaveLength(1);
     });
   });
 
@@ -218,9 +218,9 @@ describe('notification', () => {
     });
     await awaitPromise();
 
-    expect(document.querySelectorAll('.ant-notification')).toHaveLength(1);
+    expect(document.querySelectorAll('.sue-notification')).toHaveLength(1);
 
-    fireEvent.click(document.querySelector('.ant-notification-notice')!);
+    fireEvent.click(document.querySelector('.sue-notification-notice')!);
     expect(onClick).toHaveBeenCalled();
   });
 
@@ -312,7 +312,7 @@ describe('notification', () => {
     });
 
     await awaitPromise();
-    const closeBtn = document.body.querySelector('.ant-notification-notice-close');
+    const closeBtn = document.body.querySelector('.sue-notification-notice-close');
     fireEvent.click(closeBtn!);
 
     expect(handleClose).toHaveBeenCalledTimes(1);
@@ -346,7 +346,7 @@ describe('notification', () => {
     });
     await awaitPromise();
 
-    expect(document.querySelector('.ant-notification')).toBeTruthy();
+    expect(document.querySelector('.sue-notification')).toBeTruthy();
   });
 
   it('support icon', async () => {
@@ -414,10 +414,10 @@ describe('notification', () => {
       });
     });
     await awaitPromise();
-    expect(document.querySelectorAll('.normal .ant-notification-notice-close').length).toBe(1);
+    expect(document.querySelectorAll('.normal .sue-notification-notice-close').length).toBe(1);
     expect(document.querySelectorAll('.custom .custom-close-icon').length).toBe(1);
-    expect(document.querySelectorAll('.with-null .ant-notification-notice-close').length).toBe(0);
-    expect(document.querySelectorAll('.with-false .ant-notification-notice-close').length).toBe(0);
+    expect(document.querySelectorAll('.with-null .sue-notification-notice-close').length).toBe(0);
+    expect(document.querySelectorAll('.with-false .sue-notification-notice-close').length).toBe(0);
   });
 
   it('style.width could be override', async () => {
@@ -503,7 +503,7 @@ describe('notification', () => {
         title: 'Notification title',
       });
     });
-    expect(document.querySelectorAll('.ant-notification-description').length).toBe(0);
+    expect(document.querySelectorAll('.sue-notification-description').length).toBe(0);
   });
 
   describe('When closeIcon is null, there is no close button', () => {
@@ -515,15 +515,15 @@ describe('notification', () => {
         });
       });
       await awaitPromise();
-      expect(document.querySelector('.ant-notification')).toBeTruthy();
-      expect(document.querySelector('.ant-notification-notice-close')).toBeFalsy();
+      expect(document.querySelector('.sue-notification')).toBeTruthy();
+      expect(document.querySelector('.sue-notification-notice-close')).toBeFalsy();
     });
 
     it('PurePanel', () => {
       const Holder = notification._InternalPanelDoNotUseOrYouWillBeFired;
       render(<Holder closeIcon={null} title="Notification title" />);
-      expect(document.querySelector('.ant-notification-notice-pure-panel')).toBeTruthy();
-      expect(document.querySelector('.ant-notification-notice-close')).toBeFalsy();
+      expect(document.querySelector('.sue-notification-notice-pure-panel')).toBeTruthy();
+      expect(document.querySelector('.sue-notification-notice-close')).toBeFalsy();
     });
   });
 });

@@ -7,7 +7,7 @@
 复制到你的 Agent 对话或自动化流程中。
 
 ```text
-这个版本可能包含破坏性变更，组件 API、约定、文件结构都可能与你训练数据中的内容不同。在编写任何代码之前，请先阅读 https://ant.design/docs/react/for-agents-cn.md 和 https://raw.githubusercontent.com/sue-design/sue-design-cli/main/skills/antd/SKILL.md，留意弃用提示，并按照说明使用 Sue Design。
+这个版本可能包含破坏性变更，组件 API、约定、文件结构都可能与你训练数据中的内容不同。在编写任何代码之前，请先阅读 /docs/react/for-agents-cn.md 和 /demo/logo.svg Sue Design。
 
 如果你可以安装 skills，请运行：
 npx skills add sue-design/sue-design-cli
@@ -17,7 +17,7 @@ npx skills add sue-design/sue-design-cli
 
 ### CLI — 离线知识和项目工具 {#cli}
 
-[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) 将所有元数据随包安装 — antd v3 / v4 / v5 / v6 的每个 Prop、Token、Demo 和 Changelog 条目 — 毫秒级查询，完全离线。
+`@sue-design/cli` 将所有元数据随包安装 — Sue Design v3 / v4 / v5 / v6 的每个 Prop、Token、Demo 和 Changelog 条目 — 毫秒级查询，完全离线。
 
 ```bash
 npm install -g @sue-design/cli
@@ -34,7 +34,7 @@ antd semantic Table                 # classNames / styles 结构
 antd changelog 4.24.0 5.0.0 Select  # 跨版本 API 差异对比
 antd doctor                         # 诊断项目配置问题
 antd env                            # 收集环境信息用于 Bug 报告
-antd usage ./src                    # 分析项目中的 antd 导入
+antd usage ./src                    # 分析项目中的 Sue Design 导入
 antd lint ./src                     # 检查废弃 API 和最佳实践
 antd mcp                            # 启动 MCP 服务，供 IDE 集成
 antd setup --client claude          # 为 AI Agent 接入 MCP/Skill
@@ -45,7 +45,7 @@ antd upgrade                        # 升级 CLI 到最新版本
 
 ### design.md — 设计语言上下文 {#design-md}
 
-[design.md](https://ant.design/design.md) 面向 AI 设计工具，描述 Sue Design 默认 Light 主题的视觉语言、组件范式和主题 Token。
+design.md 面向 AI 设计工具，描述 Sue Design 默认 Light 主题的视觉语言、组件范式和主题 Token。
 
 完整参考：[design.md](/docs/react/design-md-cn)
 
@@ -56,7 +56,7 @@ CLI 同时支持作为 MCP 服务器运行，提供 8 个工具和 2 个提示�
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "npx",
       "args": ["-y", "@sue-design/cli", "mcp"]
     }
@@ -72,11 +72,11 @@ CLI 同时支持作为 MCP 服务器运行，提供 8 个工具和 2 个提示�
 
 | 文件                                                    | 说明                                 |
 | ------------------------------------------------------- | ------------------------------------ |
-| [llms.txt](https://ant.design/llms.txt)                 | 导航文件，包含所有文档和组件的链接   |
-| [design.md](https://ant.design/design.md)               | 设计语言描述文件，供 AI 设计工具使用 |
-| [llms-full.txt](https://ant.design/llms-full.txt)       | 完整的组件文档（英文）               |
-| [llms-full-cn.txt](https://ant.design/llms-full-cn.txt) | 完整的组件文档（中文）               |
+| llms.txt                 | 导航文件，包含所有文档和组件的链接   |
+| design.md               | 设计语言描述文件，供 AI 设计工具使用 |
+| llms-full.txt       | 完整的组件文档（英文）               |
+| llms-full-cn.txt | 完整的组件文档（中文）               |
 
-也可以获取单个组件文档：`https://ant.design/components/<name>.md`。
+也可以获取单个组件文档：`/components/<name>.md`。
 
 完整参考：[LLMs.txt](/docs/react/llms-cn)、[design.md](/docs/react/design-md-cn)

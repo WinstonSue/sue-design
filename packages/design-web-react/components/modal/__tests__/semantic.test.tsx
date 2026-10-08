@@ -42,14 +42,14 @@ describe('Modal.Semantic', () => {
 
     render(<Modal classNames={customClassNames} styles={customStyles} open title="title" />);
 
-    const rootElement = document.querySelector<HTMLElement>('.ant-modal-root');
-    const maskElement = document.querySelector<HTMLElement>('.ant-modal-mask');
-    const wrapperElement = document.querySelector<HTMLElement>('.ant-modal-wrap');
-    const headerElement = document.querySelector<HTMLElement>('.ant-modal-header');
-    const titleElement = document.querySelector<HTMLElement>('.ant-modal-title');
-    const bodyElement = document.querySelector<HTMLElement>('.ant-modal-body');
-    const footerElement = document.querySelector<HTMLElement>('.ant-modal-footer');
-    const closeElement = document.querySelector<HTMLElement>('.ant-modal-close');
+    const rootElement = document.querySelector<HTMLElement>('.sue-modal-root');
+    const maskElement = document.querySelector<HTMLElement>('.sue-modal-mask');
+    const wrapperElement = document.querySelector<HTMLElement>('.sue-modal-wrap');
+    const headerElement = document.querySelector<HTMLElement>('.sue-modal-header');
+    const titleElement = document.querySelector<HTMLElement>('.sue-modal-title');
+    const bodyElement = document.querySelector<HTMLElement>('.sue-modal-body');
+    const footerElement = document.querySelector<HTMLElement>('.sue-modal-footer');
+    const closeElement = document.querySelector<HTMLElement>('.sue-modal-close');
 
     // check classNames
     expect(rootElement).toHaveClass('custom-root');
@@ -78,7 +78,7 @@ describe('Modal.Semantic', () => {
         test
       </Modal>,
     );
-    const root = document.querySelector<HTMLDivElement>('.ant-modal-root');
+    const root = document.querySelector<HTMLDivElement>('.sue-modal-root');
     expect(root).toHaveClass('modal-props-width-default');
     expect(root).toHaveStyle({ backgroundColor: '#fff' });
     rerender(

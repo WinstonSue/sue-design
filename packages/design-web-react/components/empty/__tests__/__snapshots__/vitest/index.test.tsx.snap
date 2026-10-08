@@ -2,10 +2,10 @@
 
 exports[`Empty > dark mode compatible 1`] = `
 <div
-  class="css-var-test-id ant-empty"
+  class="css-var-test-id sue-empty"
 >
   <div
-    class="ant-empty-image"
+    class="sue-empty-image"
   >
     <svg
       height="152"
@@ -65,7 +65,7 @@ exports[`Empty > dark mode compatible 1`] = `
     </svg>
   </div>
   <div
-    class="ant-empty-description"
+    class="sue-empty-description"
   >
     No data
   </div>
@@ -74,10 +74,10 @@ exports[`Empty > dark mode compatible 1`] = `
 
 exports[`Empty > rtl render > component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="css-var-root ant-empty ant-empty-rtl"
+  class="css-var-root sue-empty sue-empty-rtl"
 >
   <div
-    class="ant-empty-image"
+    class="sue-empty-image"
   >
     <svg
       height="152"
@@ -137,7 +137,7 @@ exports[`Empty > rtl render > component should be rendered correctly in RTL dire
     </svg>
   </div>
   <div
-    class="ant-empty-description"
+    class="sue-empty-description"
   >
     No data
   </div>
@@ -146,10 +146,10 @@ exports[`Empty > rtl render > component should be rendered correctly in RTL dire
 
 exports[`Empty > should render in RTL direction 1`] = `
 <div
-  class="css-var-root ant-empty ant-empty-rtl"
+  class="css-var-root sue-empty sue-empty-rtl"
 >
   <div
-    class="ant-empty-image"
+    class="sue-empty-image"
   >
     <svg
       height="152"
@@ -209,7 +209,7 @@ exports[`Empty > should render in RTL direction 1`] = `
     </svg>
   </div>
   <div
-    class="ant-empty-description"
+    class="sue-empty-description"
   >
     No data
   </div>

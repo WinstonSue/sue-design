@@ -38,7 +38,6 @@ describe('ConfigProvider.Locale', () => {
     );
   });
 
-  // https://github.com/ant-design/ant-design/issues/18731
   it('should not reset locale for Modal', () => {
     const App: React.FC = () => {
       const [showButton, setShowButton] = useState<boolean>(false);
@@ -67,10 +66,9 @@ describe('ConfigProvider.Locale', () => {
     };
     const wrapper = render(<App />);
     fireEvent.click(wrapper.container.querySelector('button')!);
-    expect($$('.ant-btn-primary')[0].textContent).toBe('OK');
+    expect($$('.sue-btn-primary')[0].textContent).toBe('OK');
   });
 
-  // https://github.com/ant-design/ant-design/issues/31592
   it('should not reset the component state when switching locale', () => {
     const wrapper = render(
       <ConfigProvider locale={zhCN}>
@@ -79,12 +77,12 @@ describe('ConfigProvider.Locale', () => {
       </ConfigProvider>,
     );
 
-    const datepicke = wrapper.container.querySelector<HTMLInputElement>('.ant-picker-input input');
+    const datepicke = wrapper.container.querySelector<HTMLInputElement>('.sue-picker-input input');
     expect(datepicke?.value).toBe('');
     expect(datepicke?.placeholder).toBe('请选择日期');
 
-    expect(wrapper.container.querySelector<HTMLElement>('.ant-pagination-item-1')).toHaveClass(
-      'ant-pagination-item-active',
+    expect(wrapper.container.querySelector<HTMLElement>('.sue-pagination-item-1')).toHaveClass(
+      'sue-pagination-item-active',
     );
 
     openPicker(wrapper);
@@ -92,7 +90,7 @@ describe('ConfigProvider.Locale', () => {
     closePicker(wrapper);
 
     expect(
-      wrapper.container.querySelector<HTMLInputElement>('.ant-picker-input input')?.value,
+      wrapper.container.querySelector<HTMLInputElement>('.sue-picker-input input')?.value,
     ).not.toBe('');
 
     wrapper.rerender(
@@ -102,16 +100,16 @@ describe('ConfigProvider.Locale', () => {
       </ConfigProvider>,
     );
 
-    fireEvent.click(wrapper.container.querySelector('.ant-pagination-item-3')!);
+    fireEvent.click(wrapper.container.querySelector('.sue-pagination-item-3')!);
 
-    const datepicker = wrapper.container.querySelector<HTMLInputElement>('.ant-picker-input input');
+    const datepicker = wrapper.container.querySelector<HTMLInputElement>('.sue-picker-input input');
 
     expect(datepicker?.placeholder).not.toBe('请选择日期');
     expect(datepicker?.value).not.toBe('');
     expect(datepicker?.value).toContain('-10');
 
-    expect(wrapper.container.querySelector('.ant-pagination-item-3')).toHaveClass(
-      'ant-pagination-item-active',
+    expect(wrapper.container.querySelector('.sue-pagination-item-3')).toHaveClass(
+      'sue-pagination-item-active',
     );
   });
 

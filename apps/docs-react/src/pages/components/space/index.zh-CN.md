@@ -12,7 +12,7 @@ description: 设置组件之间的间距。
 
 - 适合行内元素的水平间距。
 - 可以设置各种水平对齐方式。
-- 需要表单组件之间紧凑连接且合并边框时，使用 Space.Compact（自 `antd@4.24.0` 版本开始提供该组件）。
+- 需要表单组件之间紧凑连接且合并边框时，使用 Space.Compact（自 `Sue Design@4.24.0` 版本开始提供该组件）。
 
 ### 与 Flex 组件的区别 {#difference-with-flex-component}
 
@@ -75,7 +75,7 @@ description: 设置组件之间的间距。
 
 ### Space.Addon
 
-> 自 antd@5.29.0 版本开始提供该组件。
+> 自 Sue Design@5.29.0 版本开始提供该组件。
 
 用于在紧凑布局中创建自定义单元格。
 

@@ -203,7 +203,7 @@ onMounted(() => {
 
 <template>
   <div class="h-300vh w-300vw flex items-center justify-center">
-    <sue-tooltip title="Thanks for using antd. Have a nice day !" :open="open">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !" :open="open">
       <sue-button type="primary">
         Scroll The Window
       </sue-button>
@@ -288,21 +288,21 @@ const selectOptions = [
 
 <template>
   <sue-space>
-    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !">
       <sue-button disabled>
         Disabled
       </sue-button>
     </sue-tooltip>
-    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !">
       <sue-input disabled placeholder="disabled" />
     </sue-tooltip>
-    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !">
       <sue-input-number disabled :value="1" />
     </sue-tooltip>
-    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !">
       <sue-checkbox disabled />
     </sue-tooltip>
-    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !">
       <sue-select disabled :options="selectOptions" :value="selectOptions[0].value" />
     </sue-tooltip>
   </sue-space>

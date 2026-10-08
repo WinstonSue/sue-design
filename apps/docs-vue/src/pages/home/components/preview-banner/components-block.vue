@@ -42,7 +42,7 @@ const checkboxOptions = computed(() => [
 
 <template>
   <Tilt :options="{ max: 4, glare: false, scale: 0.98 }" class="holder">
-    <ModalPanel title="Antdv Next" width="100%">
+    <ModalPanel title="Sue Design" width="100%">
       {{ t('homePage.componentsBlock.text') }}
     </ModalPanel>
     <sue-alert :title="t('homePage.componentsBlock.infoText')" type="info" />
@@ -137,7 +137,7 @@ const checkboxOptions = computed(() => [
       <InternalMessage :content="t('homePage.componentsBlock.release')" type="success" />
     </div>
     <InternalTooltip :title="t('homePage.componentsBlock.hello')" placement="topLeft" class="noMargin" />
-    <sue-alert title="Antdv Next love you!" type="success" />
+    <sue-alert title="Sue Design love you!" type="success" />
   </Tilt>
 </template>
 

@@ -30,7 +30,7 @@ const asyncCopyConfig = {
   <sue-editable-paragraph copyable>
     This is a copyable text.
   </sue-editable-paragraph>
-  <sue-editable-paragraph :copyable="{ text: 'Hello, Antdv Next!' }">
+  <sue-editable-paragraph :copyable="{ text: 'Hello, Sue Design!' }">
     Replace copy text.
   </sue-editable-paragraph>
   <sue-editable-paragraph :copyable="customCopyConfig">

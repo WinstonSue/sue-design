@@ -4,7 +4,7 @@ The use of design patterns in enterprise-level businesses can significantly incr
 
 Design patterns adhere to Sue Design design values and provide a general solution to recurring design issues in enterprise products. The designer can directly use the design pattern to complete the interface design, or the design pattern can be used as a starting point to derive a more business-specific solution to meet the individual design needs.
 
-At the same time, this is a dynamically updated design document, and your reading and feedback is the driving force behind our progress, [GitHub Feedback Address](https://github.com/sue-design/sue-design/issues).
+At the same time, this is a dynamically updated design document, and your reading and feedback is the driving force behind our progress, GitHub Feedback Address.
 
 ## Framework Information
 
@@ -23,6 +23,6 @@ The complete design pattern will include examples of templates, components (ETC)
 
 We work with engineers to transform design patterns into reusable code that maximizes your productivity and communication efficiency.
 
-- [Sue Design Pro](https://pro.ant.design): Out-of-the-box solution with 20+ templates and 10+ business components.
+- Sue Design Pro: Out-of-the-box solution with 20+ templates and 10+ business components.
 - [Official UI](/components/overview): Sue Design's React UI library is a global component library with 60+ base components.
-- [Axure Library](http://library.ant.design/): Axure resource packs are included with the code to make your prototype look like a visual draft, including templates, components, and more.
+- Axure Library: Axure resource packs are included with the code to make your prototype look like a visual draft, including templates, components, and more.

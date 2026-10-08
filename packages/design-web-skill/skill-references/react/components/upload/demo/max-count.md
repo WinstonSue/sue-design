@@ -11,14 +11,14 @@ import { Button, Space, Upload } from '@sue/design-web-react';
 const App: React.FC = () => (
   <Space vertical style={{ width: '100%' }} size="large">
     <Upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       listType="picture"
       maxCount={1}
     >
       <Button icon={<UploadIcon  />}>Upload (Max: 1)</Button>
     </Upload>
     <Upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       listType="picture"
       maxCount={3}
       multiple

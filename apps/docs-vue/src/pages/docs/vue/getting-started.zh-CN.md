@@ -2,7 +2,7 @@
 title: 快速上手
 ---
 
-Antdv Next 致力于提供给程序员**愉悦**的开发体验。
+Sue Design 致力于提供给程序员**愉悦**的开发体验。
 
 > 在开始之前，推荐先学习 [Vue](https://vuejs.dev)，并正确安装和配置了 [Node.js](https://nodejs.org/) v20 或以上。官方指南假设你已了解关于 HTML、CSS 和 JavaScript 的中级知识，并且已经完全掌握了 Vue 全家桶的正确开发方式。如果你刚开始学习前端或者 Vue，将 UI 框架作为你的第一步可能不是最好的主意。
 
@@ -10,13 +10,13 @@ Antdv Next 致力于提供给程序员**愉悦**的开发体验。
 
 ## 第一个例子
 
-这是一个最简单的 Antdv Next 组件的在线 stackblitz 演示。
+这是一个最简单的 Sue Design 组件的在线 stackblitz 演示。
 
 <iframe src="https://stackblitz.com/edit/vitejs-vite-stk21cho?embed=1&file=src%2FApp.vue&hideExplorer=1&hideNavigation=1" width="100%" height="500px" frameborder="0"></iframe>
 
 ### 1. 创建一个 stackblitz
 
-访问 [Antdv Next Start Template](https://stackblitz.com/edit/vitejs-vite-stk21cho?file=src%2FApp.vue) 创建一个 stackblitz 的在线示例，别忘了保存以创建一个新的实例。
+访问 [Sue Design Start Template](https://stackblitz.com/edit/vitejs-vite-stk21cho?file=src%2FApp.vue) 创建一个 stackblitz 的在线示例，别忘了保存以创建一个新的实例。
 
 ### 2. 使用组件
 
@@ -66,14 +66,14 @@ const value = ref
 > 这里只介绍vite的使用方式，具体的请参考[@sue/design-web-vue/auto-import-resolver](https://www.npmjs.com/package/@sue/design-web-vue/auto-import-resolver)
 
 ```ts
-import { AntdvNextResolver } from '@sue/design-web-vue/auto-import-resolver'
+import { SueDesignResolver } from '@sue/design-web-vue/auto-import-resolver'
 // vite.config.ts
 import Components from 'unplugin-vue-components/vite'
 
 export default defineConfig({
   plugins: [
     Components({
-      resolvers: [AntdvNextResolver],
+      resolvers: [SueDesignResolver],
     }),
   ],
 })

@@ -9,22 +9,22 @@ Display title in different levels.
 <template>
   <div>
     <sue-editable-text :level="1">
-      h1. Antdv Next
+      h1. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="2">
-      h2. Antdv Next
+      h2. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="3">
-      h3. Antdv Next
+      h3. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="4">
-      h4. Antdv Next
+      h4. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="5">
-      h5. Antdv Next
+      h5. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="6">
-      h6. Antdv Next
+      h6. Sue Design
     </sue-editable-text>
   </div>
 </template>

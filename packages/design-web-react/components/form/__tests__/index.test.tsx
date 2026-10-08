@@ -113,12 +113,12 @@ describe('Form', () => {
       await changeValue(0, 'test');
       await changeValue(0, '');
       // should show error with correct message and show correct styles
-      expect(container.querySelector('.ant-form-item-explain')).not.toHaveAttribute('role');
-      expect(container.querySelector('.ant-form-item-explain-error')).toHaveTextContent(
+      expect(container.querySelector('.sue-form-item-explain')).not.toHaveAttribute('role');
+      expect(container.querySelector('.sue-form-item-explain-error')).toHaveTextContent(
         "'test' is required",
       );
-      expect(container.querySelector('.ant-input-status-error')).toBeTruthy();
-      expect(container.querySelector('.ant-form-item-has-error')).toBeTruthy();
+      expect(container.querySelector('.sue-input-status-error')).toBeTruthy();
+      expect(container.querySelector('.sue-form-item-has-error')).toBeTruthy();
 
       expect(onChange).toHaveBeenCalled();
     });
@@ -174,18 +174,17 @@ describe('Form', () => {
 
       await changeValue(0, '1');
       await waitFakeTimer(2000, 2000);
-      expect(container.querySelector('.ant-form-item-explain-error')).toHaveTextContent('aaa');
+      expect(container.querySelector('.sue-form-item-explain-error')).toHaveTextContent('aaa');
 
       await changeValue(0, '2');
       await waitFakeTimer(2000, 2000);
-      expect(container.querySelector('.ant-form-item-explain-error')).toHaveTextContent('ccc');
+      expect(container.querySelector('.sue-form-item-explain-error')).toHaveTextContent('ccc');
 
       await changeValue(0, '1');
       await waitFakeTimer(2000, 2000);
-      expect(container.querySelector('.ant-form-item-explain-error')).toHaveTextContent('aaa');
+      expect(container.querySelector('.sue-form-item-explain-error')).toHaveTextContent('aaa');
     });
 
-    // https://github.com/ant-design/ant-design/issues/41620
     it('should not throw error when `help=false` and `noStyle=true`', async () => {
       const App: React.FC<{ help?: React.ReactNode }> = (props) => {
         const { help = false } = props || {};
@@ -212,14 +211,14 @@ describe('Form', () => {
       fireEvent.click(getByRole('button'));
 
       await waitFakeTimer();
-      expect(container.querySelectorAll('.ant-form-item-explain-error')).toHaveLength(1);
+      expect(container.querySelectorAll('.sue-form-item-explain-error')).toHaveLength(1);
 
       // When noStyle=true but help is not false, help will be displayed
       rerender(<App help="help" />);
       await waitFakeTimer();
       fireEvent.click(getByRole('button'));
       await waitFakeTimer();
-      expect(container.querySelectorAll('.ant-form-item-explain-error')).toHaveLength(3);
+      expect(container.querySelectorAll('.sue-form-item-explain-error')).toHaveLength(3);
     });
   });
 
@@ -230,7 +229,7 @@ describe('Form', () => {
       </Form>,
     );
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Form.Item] A `Form.Item` with a render function must have either `shouldUpdate` or `dependencies`.',
+      'Warning: [sue: Form.Item] A `Form.Item` with a render function must have either `shouldUpdate` or `dependencies`.',
     );
   });
 
@@ -243,7 +242,7 @@ describe('Form', () => {
       </Form>,
     );
     expect(errorSpy).toHaveBeenCalledWith(
-      "Warning: [antd: Form.Item] `shouldUpdate` and `dependencies` shouldn't be used together. See https://u.ant.design/form-deps.",
+      "Warning: [sue: Form.Item] `shouldUpdate` and `dependencies` shouldn't be used together.",
     );
   });
 
@@ -256,7 +255,7 @@ describe('Form', () => {
       </Form>,
     );
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Form.Item] A `Form.Item` with a render function cannot be a field, and thus cannot have a `name` prop.',
+      'Warning: [sue: Form.Item] A `Form.Item` with a render function cannot be a field, and thus cannot have a `name` prop.',
     );
   });
 
@@ -270,7 +269,7 @@ describe('Form', () => {
       </Form>,
     );
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Form.Item] A `Form.Item` with a `name` prop must have a single child element. For information on how to render more complex form items, see https://u.ant.design/complex-form-item.',
+      'Warning: [sue: Form.Item] A `Form.Item` with a `name` prop must have a single child element. For information on how to render more complex form items.',
     );
   });
 
@@ -283,7 +282,7 @@ describe('Form', () => {
       </Form>,
     );
     expect(container.querySelector('input')?.getAttribute('aria-describedby')).toBe('test_help');
-    expect(container.querySelector('.ant-form-item-explain')?.id).toBe('test_help');
+    expect(container.querySelector('.sue-form-item-explain')?.id).toBe('test_help');
   });
 
   it('input element should not have the prop aria-describedby pointing to the help id when there is a help message and name is not defined', () => {
@@ -295,7 +294,7 @@ describe('Form', () => {
       </Form>,
     );
     expect(container.querySelector('input')?.getAttribute('aria-describedby')).toBeFalsy();
-    expect(container.querySelector('.ant-form-item-explain')?.id).toBeFalsy();
+    expect(container.querySelector('.sue-form-item-explain')?.id).toBeFalsy();
   });
 
   it('input element should have the prop aria-describedby concatenated with the form name pointing to the help id when there is a help message', () => {
@@ -309,7 +308,7 @@ describe('Form', () => {
     expect(container.querySelector('input')?.getAttribute('aria-describedby')).toBe(
       'form_test_help',
     );
-    expect(container.querySelector('.ant-form-item-explain')?.id).toBe('form_test_help');
+    expect(container.querySelector('.sue-form-item-explain')?.id).toBe('form_test_help');
   });
 
   it('input element should have the prop aria-describedby pointing to the help id when there are errors', async () => {
@@ -324,7 +323,7 @@ describe('Form', () => {
     await changeValue(0, 'Invalid number');
 
     expect(container.querySelector('input')?.getAttribute('aria-describedby')).toBe('test_help');
-    expect(container.querySelector('.ant-form-item-explain')?.id).toBe('test_help');
+    expect(container.querySelector('.sue-form-item-explain')?.id).toBe('test_help');
   });
 
   it('input element should have the prop aria-invalid when there are errors', async () => {
@@ -371,7 +370,7 @@ describe('Form', () => {
       </Form>,
     );
     expect(container.querySelector('input')?.getAttribute('aria-describedby')).toBe('test_extra');
-    expect(container.querySelector('.ant-form-item-extra')?.id).toBe('test_extra');
+    expect(container.querySelector('.sue-form-item-extra')?.id).toBe('test_extra');
   });
 
   it('input element should not have the prop aria-describedby pointing to the extra id when there is a extra message and name is not defined', () => {
@@ -383,7 +382,7 @@ describe('Form', () => {
       </Form>,
     );
     expect(container.querySelector('input')?.getAttribute('aria-describedby')).toBeFalsy();
-    expect(container.querySelector('.ant-form-item-extra')?.id).toBeFalsy();
+    expect(container.querySelector('.sue-form-item-extra')?.id).toBeFalsy();
   });
 
   it('input element should have the prop aria-describedby pointing to the help and extra id when there is a help and extra message', () => {
@@ -502,7 +501,6 @@ describe('Form', () => {
       expect(input).toHaveFocus();
     });
 
-    // https://github.com/ant-design/ant-design/pull/52712#issuecomment-2646831569
     it('focusField should work with Select', () => {
       let formInstance: any;
 
@@ -647,7 +645,6 @@ describe('Form', () => {
       expect(inputNode).toHaveFocus();
     });
 
-    // https://github.com/ant-design/ant-design/issues/28869
     it('should work with Upload', async () => {
       const uploadRef = React.createRef<any>();
 
@@ -673,7 +670,6 @@ describe('Form', () => {
       expect((scrollIntoView as any).mock.calls[0][0]).toBe(uploadRef.current.nativeElement);
     });
 
-    // https://github.com/ant-design/ant-design/issues/48981
     it('should not throw error when use InputNumber', async () => {
       const inputNumberRef = React.createRef<any>();
 
@@ -713,7 +709,7 @@ describe('Form', () => {
       </Form>,
     );
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Form.Item] `name` is only used for validate React element. If you are using Form.Item as layout display, please remove `name` instead.',
+      'Warning: [sue: Form.Item] `name` is only used for validate React element. If you are using Form.Item as layout display, please remove `name` instead.',
     );
   });
 
@@ -744,7 +740,7 @@ describe('Form', () => {
     );
 
     // should not show alert by default
-    expect(container.querySelector('.ant-form-item-explain')).toBeFalsy();
+    expect(container.querySelector('.sue-form-item-explain')).toBeFalsy();
 
     // click to change the light field value to true
     fireEvent.click(container.querySelector('input')!);
@@ -755,7 +751,7 @@ describe('Form', () => {
     await changeValue(1, '');
 
     // should show alert says that the field is required
-    expect(container.querySelector('.ant-form-item-explain-error')).toHaveTextContent(
+    expect(container.querySelector('.sue-form-item-explain-error')).toHaveTextContent(
       "'bamboo' is required",
     );
   });
@@ -772,8 +768,8 @@ describe('Form', () => {
 
       await waitFakeTimer();
 
-      expect(container.querySelector('.ant-form-item-explain')).toHaveTextContent('good');
-      expect(container.querySelector('.ant-form-item-with-help')).toBeTruthy();
+      expect(container.querySelector('.sue-form-item-explain')).toHaveTextContent('good');
+      expect(container.querySelector('.sue-form-item-with-help')).toBeTruthy();
     });
 
     it('empty string', async () => {
@@ -787,11 +783,10 @@ describe('Form', () => {
 
       await waitFakeTimer();
 
-      expect(container.querySelector('.ant-form-item-explain')).toHaveTextContent('');
-      expect(container.querySelector('.ant-form-item-with-help')).toBeTruthy();
+      expect(container.querySelector('.sue-form-item-explain')).toHaveTextContent('');
+      expect(container.querySelector('.sue-form-item-with-help')).toBeTruthy();
     });
 
-    // https://github.com/ant-design/ant-design/issues/58557
     it('false', async () => {
       const { container } = render(
         <Form>
@@ -804,13 +799,12 @@ describe('Form', () => {
       fireEvent.submit(container.querySelector('form')!);
       await waitFakeTimer();
 
-      expect(container.querySelector('.ant-form-item')).toHaveClass('ant-form-item-has-error');
-      expect(container.querySelector('.ant-form-item-with-help')).toBeTruthy();
-      expect(container.querySelector('.ant-form-item-explain')?.textContent).toBe('');
+      expect(container.querySelector('.sue-form-item')).toHaveClass('sue-form-item-has-error');
+      expect(container.querySelector('.sue-form-item-with-help')).toBeTruthy();
+      expect(container.querySelector('.sue-form-item-explain')?.textContent).toBe('');
     });
   });
 
-  // https://github.com/ant-design/ant-design/issues/20706
   it('Error change should work', async () => {
     const { container } = render(
       <Form>
@@ -837,16 +831,15 @@ describe('Form', () => {
     for (let i = 0; i < 3; i += 1) {
       await changeValue(0, 'bamboo');
       await changeValue(0, '');
-      expect(container.querySelector('.ant-form-item-explain')?.textContent).toBe(
+      expect(container.querySelector('.sue-form-item-explain')?.textContent).toBe(
         "'name' is required",
       );
 
       await changeValue(0, 'p');
-      expect(container.querySelector('.ant-form-item-explain')?.textContent).toBe('not a p');
+      expect(container.querySelector('.sue-form-item-explain')?.textContent).toBe('not a p');
     }
   });
 
-  // https://github.com/ant-design/ant-design/issues/20813
   it('should update help directly when provided', async () => {
     const App: React.FC = () => {
       const [message, setMessage] = React.useState('');
@@ -864,13 +857,13 @@ describe('Form', () => {
 
     // should show initial text
     await waitFakeTimer();
-    expect(container.querySelector('.ant-form-item-explain')).toHaveTextContent('');
+    expect(container.querySelector('.sue-form-item-explain')).toHaveTextContent('');
 
     fireEvent.click(container.querySelector('button')!);
 
     // should show bamboo alert without opacity and hide first alert with opacity: 0
     await waitFakeTimer();
-    expect(container.querySelector('.ant-form-item-explain')).toHaveTextContent('bamboo');
+    expect(container.querySelector('.sue-form-item-explain')).toHaveTextContent('bamboo');
   });
 
   it('warning when use `dependencies` but `name` is empty & children is not a render props', () => {
@@ -880,11 +873,10 @@ describe('Form', () => {
       </Form>,
     );
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Form.Item] Must set `name` or use a render function when `dependencies` is set.',
+      'Warning: [sue: Form.Item] Must set `name` or use a render function when `dependencies` is set.',
     );
   });
 
-  // https://github.com/ant-design/ant-design/issues/20948
   it('not repeat render when Form.Item is not a real Field', async () => {
     const shouldNotRender = jest.fn();
     const StaticInput: React.FC<React.InputHTMLAttributes<HTMLInputElement>> = ({
@@ -944,7 +936,7 @@ describe('Form', () => {
         <input />
       </Form.Item>,
     );
-    expect(container.querySelectorAll('.ant-form-item-explain').length).toBeTruthy();
+    expect(container.querySelectorAll('.sue-form-item-explain').length).toBeTruthy();
   });
 
   it('Form.Item with `help` should display error style when validate failed', async () => {
@@ -963,8 +955,8 @@ describe('Form', () => {
     );
 
     await changeValue(0, '');
-    expect(container.querySelector('.ant-form-item')).toHaveClass('ant-form-item-has-error');
-    expect(container.querySelector('.ant-form-item-explain')!.textContent).toBe('help');
+    expect(container.querySelector('.sue-form-item')).toHaveClass('sue-form-item-has-error');
+    expect(container.querySelector('.sue-form-item-explain')!.textContent).toBe('help');
   });
 
   it('clear validation message when', async () => {
@@ -977,16 +969,15 @@ describe('Form', () => {
     );
 
     await changeValue(0, '1');
-    expect(container.querySelectorAll('.ant-form-item-explain').length).toBeFalsy();
+    expect(container.querySelectorAll('.sue-form-item-explain').length).toBeFalsy();
 
     await changeValue(0, '');
-    expect(container.querySelectorAll('.ant-form-item-explain').length).toBeTruthy();
+    expect(container.querySelectorAll('.sue-form-item-explain').length).toBeTruthy();
 
     await changeValue(0, '123');
-    expect(container.querySelectorAll('.ant-form-item-explain').length).toBeFalsy();
+    expect(container.querySelectorAll('.sue-form-item-explain').length).toBeFalsy();
   });
 
-  // https://github.com/ant-design/ant-design/issues/21167
   it('`require` without `name`', () => {
     const { container } = render(
       <Form.Item label="test" name="test" required>
@@ -994,8 +985,8 @@ describe('Form', () => {
       </Form.Item>,
     );
 
-    // expect(screen.getByTitle('test')).toHaveClass('ant-form-item-required');
-    expect(container.querySelector('.ant-form-item-required')).toBeTruthy();
+    // expect(screen.getByTitle('test')).toHaveClass('sue-form-item-required');
+    expect(container.querySelector('.sue-form-item-required')).toBeTruthy();
   });
 
   it('0 is a validate Field', () => {
@@ -1019,11 +1010,10 @@ describe('Form', () => {
     // if getByLabelText can get element, then it is a validate field with form control and label
     expect(screen.queryByLabelText('test')).not.toBeInTheDocument();
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Form.Item] `null` is passed as `name` property',
+      'Warning: [sue: Form.Item] `null` is passed as `name` property',
     );
   });
 
-  // https://github.com/ant-design/ant-design/issues/21415
   it('should not throw error when Component.props.onChange is null', async () => {
     const CustomComponent: React.FC = () => (
       <input onChange={null as unknown as ChangeEventHandler<HTMLInputElement>} />
@@ -1081,12 +1071,11 @@ describe('Form', () => {
     fireEvent.submit(container.querySelector('form')!);
     await waitFakeTimer();
 
-    expect(container.querySelector('.ant-form-item-explain-error')).toHaveTextContent(
+    expect(container.querySelector('.sue-form-item-explain-error')).toHaveTextContent(
       'Bamboo is good!',
     );
   });
 
-  // https://github.com/ant-design/ant-design/issues/33691
   it('should keep upper locale in nested ConfigProvider', async () => {
     const { container } = render(
       <ConfigProvider locale={zhCN}>
@@ -1103,7 +1092,7 @@ describe('Form', () => {
     fireEvent.submit(container.querySelector('form')!);
     await waitFakeTimer();
 
-    expect(container.querySelector('.ant-form-item-explain-error')).toHaveTextContent(
+    expect(container.querySelector('.sue-form-item-explain-error')).toHaveTextContent(
       '请输入Bamboo',
     );
   });
@@ -1121,7 +1110,7 @@ describe('Form', () => {
     fireEvent.submit(container.querySelector('form')!);
     await waitFakeTimer();
 
-    expect(container.querySelector('.ant-form-item-explain-error')).toHaveTextContent(
+    expect(container.querySelector('.sue-form-item-explain-error')).toHaveTextContent(
       'Bamboo is good!',
     );
   });
@@ -1139,13 +1128,12 @@ describe('Form', () => {
     fireEvent.submit(container.querySelector('form')!);
     await waitFakeTimer();
 
-    expect(container.querySelector('.ant-form-item-explain-error')).toHaveTextContent(
+    expect(container.querySelector('.sue-form-item-explain-error')).toHaveTextContent(
       'Bamboo is good!',
     );
   });
 
   it('validation message should have correct error', async () => {
-    // https://github.com/ant-design/ant-design/issues/25711
     const { container } = render(
       <Form validateMessages={{ required: 'name is good!' }}>
         <Form.Item name="test" rules={[{ required: true }]}>
@@ -1160,8 +1148,8 @@ describe('Form', () => {
     fireEvent.submit(container.querySelector('form')!);
     await waitFakeTimer();
 
-    expect(container.querySelector('.ant-form-item-explain')).not.toHaveAttribute('role');
-    expect(container.querySelector('.ant-form-item-explain-error')).toHaveTextContent(
+    expect(container.querySelector('.sue-form-item-explain')).not.toHaveAttribute('role');
+    expect(container.querySelector('.sue-form-item-explain-error')).toHaveTextContent(
       'name is good!',
     );
   });
@@ -1230,7 +1218,7 @@ describe('Form', () => {
     );
 
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Form.Item] `defaultValue` will not work on controlled Field. You should use `initialValues` of Form instead.',
+      'Warning: [sue: Form.Item] `defaultValue` will not work on controlled Field. You should use `initialValues` of Form instead.',
     );
   });
 
@@ -1252,12 +1240,12 @@ describe('Form', () => {
     const { container, rerender } = render(<Demo showA />);
 
     await waitFakeTimer();
-    expect(container.querySelector('.ant-form-item-explain')).toBeTruthy();
+    expect(container.querySelector('.sue-form-item-explain')).toBeTruthy();
 
     rerender(<Demo showA={false} />);
 
     await waitFakeTimer();
-    expect(container.querySelector('.ant-form-item-explain')).toBeFalsy();
+    expect(container.querySelector('.sue-form-item-explain')).toBeFalsy();
   });
 
   it('no warning of initialValue & getValueProps & preserve', () => {
@@ -1294,13 +1282,13 @@ describe('Form', () => {
 
     // type a invalidate value, not trigger validation
     await changeValue(0, '7777');
-    expect(container.querySelector('.ant-form-item-explain')).toBeFalsy();
+    expect(container.querySelector('.sue-form-item-explain')).toBeFalsy();
 
     // tab(onBlur) the input field, trigger and see the alert
     fireEvent.blur(container.querySelector('input')!);
     await waitFakeTimer();
 
-    expect(container.querySelector('.ant-form-item-explain')).toBeTruthy();
+    expect(container.querySelector('.sue-form-item-explain')).toBeTruthy();
   });
 
   describe('Form item hidden', () => {
@@ -1400,7 +1388,6 @@ describe('Form', () => {
     expect(container.firstChild).toMatchSnapshot();
   });
 
-  // https://github.com/ant-design/ant-design/pull/54749#issuecomment-3797737096
   it('Segmented should not be disabled even Form is disabled', () => {
     const { container } = render(
       <Form disabled>
@@ -1409,7 +1396,7 @@ describe('Form', () => {
         </Form.Item>
       </Form>,
     );
-    expect(container.querySelector('.ant-segmented')).not.toHaveClass('ant-segmented-disabled');
+    expect(container.querySelector('.sue-segmented')).not.toHaveClass('sue-segmented-disabled');
   });
 
   it('form.item should support layout', () => {
@@ -1472,10 +1459,10 @@ describe('Form', () => {
 
     const styleText = extractStyle(cache, { plain: true });
 
-    expect(styleText).toContain('--ant-form-vertical-label-height:auto;');
-    expect(styleText).toContain('--ant-form-vertical-label-height:100px;');
+    expect(styleText).toContain('--sue-form-vertical-label-height:auto;');
+    expect(styleText).toContain('--sue-form-vertical-label-height:100px;');
     expect(styleText).toContain(
-      '.ant-form-item-vertical .ant-form-item-label>label{height:var(--ant-form-vertical-label-height);}',
+      '.sue-form-item-vertical .sue-form-item-label>label{height:var(--sue-form-vertical-label-height);}',
     );
   });
 
@@ -1493,14 +1480,14 @@ describe('Form', () => {
     );
     const { container } = render(<App />);
 
-    const items = container.querySelectorAll('.ant-form-item');
-    const oneItems = items[0].querySelector('.ant-row')?.querySelectorAll('.ant-col');
-    expect(oneItems?.[0]).toHaveClass('ant-col-4');
+    const items = container.querySelectorAll('.sue-form-item');
+    const oneItems = items[0].querySelector('.sue-row')?.querySelectorAll('.sue-col');
+    expect(oneItems?.[0]).toHaveClass('sue-col-4');
     expect(oneItems?.[0].className.includes('offset')).toBeFalsy();
-    expect(oneItems?.[1]).toHaveClass('ant-col-14');
+    expect(oneItems?.[1]).toHaveClass('sue-col-14');
     expect(oneItems?.[1].className.includes('offset')).toBeFalsy();
-    const twoItem = items[1].querySelector('.ant-row')?.querySelector('.ant-col');
-    expect(twoItem).toHaveClass('ant-col-14 ant-col-offset-4');
+    const twoItem = items[1].querySelector('.sue-row')?.querySelector('.sue-col');
+    expect(twoItem).toHaveClass('sue-col-14 sue-col-offset-4');
 
     // more size
     const list = responsiveArrayReversed;
@@ -1516,14 +1503,14 @@ describe('Form', () => {
         </Form>,
       );
 
-      const items = container.querySelectorAll('.ant-form-item');
-      const oneItems = items[0].querySelector('.ant-row')?.querySelectorAll('.ant-col');
-      expect(oneItems?.[0]).toHaveClass(`ant-col-${size}-4`);
+      const items = container.querySelectorAll('.sue-form-item');
+      const oneItems = items[0].querySelector('.sue-row')?.querySelectorAll('.sue-col');
+      expect(oneItems?.[0]).toHaveClass(`sue-col-${size}-4`);
       expect(oneItems?.[0].className.includes('offset')).toBeFalsy();
-      expect(oneItems?.[1]).toHaveClass('ant-col-14');
+      expect(oneItems?.[1]).toHaveClass('sue-col-14');
       expect(oneItems?.[1].className.includes('offset')).toBeFalsy();
-      const twoItem = items[1].querySelector('.ant-row')?.querySelector('.ant-col');
-      expect(twoItem).toHaveClass(`ant-col-14 ant-col-${size}-offset-4`);
+      const twoItem = items[1].querySelector('.sue-row')?.querySelector('.sue-col');
+      expect(twoItem).toHaveClass(`sue-col-14 sue-col-${size}-offset-4`);
     });
   });
 
@@ -1541,14 +1528,14 @@ describe('Form', () => {
     );
     const { container } = render(<App />);
 
-    const items = container.querySelectorAll('.ant-form-item');
-    const oneItems = items[0].querySelector('.ant-row')?.querySelectorAll('.ant-col');
-    expect(oneItems?.[0]).toHaveClass('ant-col-24');
+    const items = container.querySelectorAll('.sue-form-item');
+    const oneItems = items[0].querySelector('.sue-row')?.querySelectorAll('.sue-col');
+    expect(oneItems?.[0]).toHaveClass('sue-col-24');
     expect(oneItems?.[0].className.includes('offset')).toBeFalsy();
-    expect(oneItems?.[1]).toHaveClass('ant-col-24');
+    expect(oneItems?.[1]).toHaveClass('sue-col-24');
     expect(oneItems?.[1].className.includes('offset')).toBeFalsy();
-    const twoItem = items[1].querySelector('.ant-row')?.querySelector('.ant-col');
-    expect(twoItem).toHaveClass('ant-col-24');
+    const twoItem = items[1].querySelector('.sue-row')?.querySelector('.sue-col');
+    expect(twoItem).toHaveClass('sue-col-24');
     expect(twoItem?.className.includes('offset')).toBeFalsy();
 
     // more size
@@ -1565,14 +1552,14 @@ describe('Form', () => {
         </Form>,
       );
 
-      const items = container.querySelectorAll('.ant-form-item');
-      const oneItems = items[0].querySelector('.ant-row')?.querySelectorAll('.ant-col');
-      expect(oneItems?.[0]).toHaveClass(`ant-col-${size}-24`);
+      const items = container.querySelectorAll('.sue-form-item');
+      const oneItems = items[0].querySelector('.sue-row')?.querySelectorAll('.sue-col');
+      expect(oneItems?.[0]).toHaveClass(`sue-col-${size}-24`);
       expect(oneItems?.[0].className.includes('offset')).toBeFalsy();
-      expect(oneItems?.[1]).toHaveClass('ant-col-24');
+      expect(oneItems?.[1]).toHaveClass('sue-col-24');
       expect(oneItems?.[1].className.includes('offset')).toBeFalsy();
-      const twoItem = items[1].querySelector('.ant-row')?.querySelector('.ant-col');
-      expect(twoItem).toHaveClass(`ant-col-24`);
+      const twoItem = items[1].querySelector('.sue-row')?.querySelector('.sue-col');
+      expect(twoItem).toHaveClass(`sue-col-24`);
       expect(twoItem?.className.includes('offset')).toBeFalsy();
     });
   });
@@ -1673,7 +1660,7 @@ describe('Form', () => {
       fireEvent.mouseEnter(container.querySelector('.lucide-circle-help')!);
       await waitFakeTimer();
 
-      expect(container.querySelector('.ant-tooltip-container')).toHaveTextContent('Bamboo');
+      expect(container.querySelector('.sue-tooltip-container')).toHaveTextContent('Bamboo');
     });
 
     it('TooltipProps', async () => {
@@ -1689,7 +1676,7 @@ describe('Form', () => {
       fireEvent.click(container.querySelector('.lucide-circle-help')!);
       await waitFakeTimer();
 
-      expect(container.querySelector('.ant-tooltip-container')).toHaveTextContent('Bamboo');
+      expect(container.querySelector('.sue-tooltip-container')).toHaveTextContent('Bamboo');
     });
 
     it('ConfigProvider', async () => {
@@ -1707,7 +1694,7 @@ describe('Form', () => {
       fireEvent.click(container.querySelector('.foobar')!);
       await waitFakeTimer();
 
-      expect(container.querySelector('.ant-tooltip-container')).toHaveTextContent('Bamboo');
+      expect(container.querySelector('.sue-tooltip-container')).toHaveTextContent('Bamboo');
     });
   });
 
@@ -1730,8 +1717,8 @@ describe('Form', () => {
     await changeValue(0, 'test');
     await changeValue(0, '');
 
-    expect(container.querySelector('.ant-form-item-with-help')).toBeTruthy();
-    expect(container.querySelector('.ant-form-item-has-warning')).toBeTruthy();
+    expect(container.querySelector('.sue-form-item-with-help')).toBeTruthy();
+    expect(container.querySelector('.sue-form-item-has-warning')).toBeTruthy();
   });
 
   it('not warning when remove on validate', async () => {
@@ -1779,7 +1766,7 @@ describe('Form', () => {
         </Form>,
       );
 
-      expect(screen.getByText('姓名')).not.toHaveClass('ant-form-item-no-colon');
+      expect(screen.getByText('姓名')).not.toHaveClass('sue-form-item-no-colon');
     });
 
     it('set Form.Item colon false', () => {
@@ -1791,7 +1778,7 @@ describe('Form', () => {
         </Form>,
       );
 
-      expect(screen.getByText('姓名')).toHaveClass('ant-form-item-no-colon');
+      expect(screen.getByText('姓名')).toHaveClass('sue-form-item-no-colon');
     });
 
     it('set Form colon false', () => {
@@ -1803,7 +1790,7 @@ describe('Form', () => {
         </Form>,
       );
 
-      expect(screen.getByText('姓名')).toHaveClass('ant-form-item-no-colon');
+      expect(screen.getByText('姓名')).toHaveClass('sue-form-item-no-colon');
     });
   });
 
@@ -1875,32 +1862,32 @@ describe('Form', () => {
 
       await waitFakeTimer();
 
-      expect(container.querySelector('.custom-select')).toHaveClass('ant-select-status-error');
-      expect(container.querySelector('.custom-select')).not.toHaveClass('ant-select-in-form-item');
+      expect(container.querySelector('.custom-select')).toHaveClass('sue-select-status-error');
+      expect(container.querySelector('.custom-select')).not.toHaveClass('sue-select-in-form-item');
 
-      expect(container.querySelector('.custom-select-b')).toHaveClass('ant-select-status-error');
-      expect(container.querySelector('.custom-select-b')).toHaveClass('ant-select-in-form-item');
+      expect(container.querySelector('.custom-select-b')).toHaveClass('sue-select-status-error');
+      expect(container.querySelector('.custom-select-b')).toHaveClass('sue-select-in-form-item');
       expect(
         container
           .querySelector('.custom-select-b')
-          ?.querySelector('.ant-form-item-feedback-icon-error'),
+          ?.querySelector('.sue-form-item-feedback-icon-error'),
       ).toBeTruthy();
 
-      expect(container.querySelector('.custom-select-c')).toHaveClass('ant-select-status-warning');
-      expect(container.querySelector('.custom-select-c')).toHaveClass('ant-select-in-form-item');
+      expect(container.querySelector('.custom-select-c')).toHaveClass('sue-select-status-warning');
+      expect(container.querySelector('.custom-select-c')).toHaveClass('sue-select-in-form-item');
       expect(
         container
           .querySelector('.custom-select-c')
-          ?.querySelector('.ant-form-item-feedback-icon-warning'),
+          ?.querySelector('.sue-form-item-feedback-icon-warning'),
       ).toBeFalsy();
 
-      expect(container.querySelector('.custom-select-d')).toHaveClass('ant-select-status-warning');
-      expect(container.querySelector('.custom-select-d')).toHaveClass('ant-select-in-form-item');
+      expect(container.querySelector('.custom-select-d')).toHaveClass('sue-select-status-warning');
+      expect(container.querySelector('.custom-select-d')).toHaveClass('sue-select-in-form-item');
 
       expect(container.querySelector('.custom-select-e')).not.toHaveClass(
-        'ant-select-status-error',
+        'sue-select-status-error',
       );
-      expect(container.querySelector('.custom-select-e')).toHaveClass('ant-select-in-form-item');
+      expect(container.querySelector('.custom-select-e')).toHaveClass('sue-select-in-form-item');
     });
 
     it('parent pass status', async () => {
@@ -1921,12 +1908,12 @@ describe('Form', () => {
       await changeValue(0, 'Once');
       await changeValue(0, '');
 
-      expect(container.querySelector('.ant-form-item-explain-error')?.textContent).toBe(
+      expect(container.querySelector('.sue-form-item-explain-error')?.textContent).toBe(
         "'first' is required",
       );
 
-      expect(container.querySelectorAll('input')[0]).toHaveClass('ant-input-status-error');
-      expect(container.querySelectorAll('input')[1]).not.toHaveClass('ant-input-status-error');
+      expect(container.querySelectorAll('input')[0]).toHaveClass('sue-input-status-error');
+      expect(container.querySelectorAll('input')[1]).not.toHaveClass('sue-input-status-error');
     });
   });
 
@@ -1956,9 +1943,8 @@ describe('Form', () => {
     expect(container.querySelector('.drawer-select')).not.toHaveClass('in-form-item');
     expect(container.querySelector('.drawer-select')).not.toHaveClass('status-error');
 
-    // https://github.com/ant-design/ant-design/issues/56615
     expect(container.querySelector('.custom-popup-input')).not.toHaveClass(
-      'ant-input-status-error',
+      'sue-input-status-error',
     );
   });
 
@@ -1974,7 +1960,7 @@ describe('Form', () => {
       </Modal>,
     );
 
-    expect(document.querySelector('.ant-form-item-margin-offset')).toBeTruthy();
+    expect(document.querySelector('.sue-form-item-margin-offset')).toBeTruthy();
   });
 
   it('Form.Item.useStatus should work', async () => {
@@ -2098,7 +2084,7 @@ describe('Form', () => {
 
     computeSpy.mockRestore();
 
-    expect(container.querySelector('.ant-form-item-margin-offset')).toHaveStyle({
+    expect(container.querySelector('.sue-form-item-margin-offset')).toHaveStyle({
       marginBottom: -24,
     });
   });
@@ -2226,14 +2212,14 @@ describe('Form', () => {
     };
     const { container, rerender } = render(<App />);
 
-    expect(container.querySelectorAll('.ant-form-item-has-feedback').length).toBe(0);
-    expect(container.querySelectorAll('.ant-form-item-has-success').length).toBe(0);
+    expect(container.querySelectorAll('.sue-form-item-has-feedback').length).toBe(0);
+    expect(container.querySelectorAll('.sue-form-item-has-success').length).toBe(0);
 
     rerender(<App trigger />);
     await waitFakeTimer();
 
-    expect(container.querySelectorAll('.ant-form-item-has-feedback').length).toBe(1);
-    expect(container.querySelectorAll('.ant-form-item-has-success').length).toBe(1);
+    expect(container.querySelectorAll('.sue-form-item-has-feedback').length).toBe(1);
+    expect(container.querySelectorAll('.sue-form-item-has-success').length).toBe(1);
   });
 
   it('feedback should automatically derive the correct state', async () => {
@@ -2277,10 +2263,10 @@ describe('Form', () => {
 
     await waitFakeTimer(50);
 
-    expect(container.querySelector('.ant-form-item-has-success')).toBeTruthy();
-    expect(container.querySelector('.ant-form-item-is-validating')).toBeTruthy();
-    expect(container.querySelector('.ant-form-item-has-warning')).toBeTruthy();
-    expect(container.querySelector('.ant-form-item-has-error')).toBeTruthy();
+    expect(container.querySelector('.sue-form-item-has-success')).toBeTruthy();
+    expect(container.querySelector('.sue-form-item-is-validating')).toBeTruthy();
+    expect(container.querySelector('.sue-form-item-has-warning')).toBeTruthy();
+    expect(container.querySelector('.sue-form-item-has-error')).toBeTruthy();
   });
 
   it('custom feedback icons should display when pass hasFeedback prop', async () => {
@@ -2336,16 +2322,15 @@ describe('Form', () => {
     };
     const { container, rerender } = render(<App />);
 
-    expect(container.querySelectorAll('.ant-form-item-has-feedback').length).toBe(0);
+    expect(container.querySelectorAll('.sue-form-item-has-feedback').length).toBe(0);
 
     rerender(<App trigger />);
     await waitFakeTimer();
 
-    expect(container.querySelectorAll('.ant-form-item-has-feedback').length).toBe(2);
+    expect(container.querySelectorAll('.sue-form-item-has-feedback').length).toBe(2);
     expect(container.querySelectorAll('#custom-error-icon, #custom-error-icon2').length).toBe(2);
   });
 
-  // https://github.com/ant-design/ant-design/issues/41621
   it('should not override value when pass `undefined` to require', async () => {
     // When require is `undefined`, the `isRequire` calculation logic should be preserved
     const { container } = render(
@@ -2356,7 +2341,7 @@ describe('Form', () => {
       </Form>,
     );
 
-    expect(container.querySelector('.ant-form-item-required')).toBeTruthy();
+    expect(container.querySelector('.sue-form-item-required')).toBeTruthy();
   });
 
   it('validate status should be change in order', async () => {
@@ -2434,8 +2419,8 @@ describe('Form', () => {
         </Form>,
       );
 
-      expect(container.querySelectorAll('.ant-form-item-required')).toHaveLength(2);
-      expect(container.querySelectorAll('.ant-form-item-required-mark-optional')).toHaveLength(2);
+      expect(container.querySelectorAll('.sue-form-item-required')).toHaveLength(2);
+      expect(container.querySelectorAll('.sue-form-item-required-mark-optional')).toHaveLength(2);
     });
 
     it('customize logic', () => {
@@ -2450,10 +2435,10 @@ describe('Form', () => {
         </Form>,
       );
 
-      expect(container.querySelectorAll('.ant-form-item-label')[0].textContent).toBe(
+      expect(container.querySelectorAll('.sue-form-item-label')[0].textContent).toBe(
         'Required: true',
       );
-      expect(container.querySelectorAll('.ant-form-item-label')[1].textContent).toBe(
+      expect(container.querySelectorAll('.sue-form-item-label')[1].textContent).toBe(
         'Optional: false',
       );
     });
@@ -2488,11 +2473,10 @@ describe('Form', () => {
     );
 
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Form] There exist multiple Form with same `name`.',
+      'Warning: [sue: Form] There exist multiple Form with same `name`.',
     );
   });
 
-  // https://github.com/ant-design/ant-design/issues/43044
   it('should not pass disabled to modal footer button', () => {
     render(
       // <FormDemo formProps={{ disabled: true }} modalProps={{ open: true }} />,
@@ -2503,7 +2487,7 @@ describe('Form', () => {
       </Form>,
     );
 
-    const footerBts = document.querySelectorAll('.ant-modal-footer > button');
+    const footerBts = document.querySelectorAll('.sue-modal-footer > button');
     expect(footerBts).toBeTruthy();
 
     footerBts.forEach((bt) => {
@@ -2527,21 +2511,20 @@ describe('Form', () => {
 
     const input = container.querySelector('input')!;
 
-    expect(container.querySelector('.ant-input-number-suffix')).toBeTruthy();
+    expect(container.querySelector('.sue-input-number-suffix')).toBeTruthy();
 
     fireEvent.focus(input);
 
-    expect(container.querySelector('.ant-input-number-focused')).toBeTruthy();
+    expect(container.querySelector('.sue-input-number-focused')).toBeTruthy();
 
     fireEvent.change(input, {
       target: { value: '1' },
     });
 
-    expect(container.querySelector('.ant-input-number-suffix')).toBeTruthy();
-    expect(container.querySelector('.ant-input-number-focused')).toBeTruthy();
+    expect(container.querySelector('.sue-input-number-suffix')).toBeTruthy();
+    expect(container.querySelector('.sue-input-number-focused')).toBeTruthy();
   });
 
-  // https://github.com/ant-design/ant-design/issues/20803#issuecomment-601626759
   it('without explicitly passing `valuePropName`', async () => {
     const submit = jest.fn();
     const Demo = () => (
@@ -2632,11 +2615,11 @@ describe('Form', () => {
     );
 
     function expectErrors(errors: string[]) {
-      expect(container.querySelectorAll('.ant-form-item-explain-error')).toHaveLength(
+      expect(container.querySelectorAll('.sue-form-item-explain-error')).toHaveLength(
         errors.length,
       );
       errors.forEach((error, index) => {
-        expect(container.querySelectorAll('.ant-form-item-explain-error')[index]).toHaveTextContent(
+        expect(container.querySelectorAll('.sue-form-item-explain-error')[index]).toHaveTextContent(
           error,
         );
       });
@@ -2679,7 +2662,7 @@ describe('Form', () => {
 
     await waitFakeTimer();
 
-    expect(container.querySelector('.ant-input.ant-input-status-error')).toBeFalsy();
+    expect(container.querySelector('.sue-input.sue-input-status-error')).toBeFalsy();
 
     // Child validation
     await subFormRef.current?.validateFields().catch(() => {
@@ -2688,6 +2671,6 @@ describe('Form', () => {
 
     await waitFakeTimer();
 
-    expect(container.querySelector('.ant-input.ant-input-status-error')).toBeTruthy();
+    expect(container.querySelector('.sue-input.sue-input-status-error')).toBeTruthy();
   });
 });

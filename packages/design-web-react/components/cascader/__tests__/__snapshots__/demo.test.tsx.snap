@@ -2,13 +2,13 @@
 
 exports[`renders components/cascader/demo/basic.tsx correctly 1`] = `
 <div
-  class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+  class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     >
       Please select
@@ -18,7 +18,7 @@ exports[`renders components/cascader/demo/basic.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -27,11 +27,11 @@ exports[`renders components/cascader/demo/basic.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -54,13 +54,13 @@ exports[`renders components/cascader/demo/basic.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/change-on-select.tsx correctly 1`] = `
 <div
-  class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+  class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     />
     <input
@@ -68,7 +68,7 @@ exports[`renders components/cascader/demo/change-on-select.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -77,11 +77,11 @@ exports[`renders components/cascader/demo/change-on-select.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -104,13 +104,13 @@ exports[`renders components/cascader/demo/change-on-select.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/component-token.tsx correctly 1`] = `
 <div
-  class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+  class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     >
       Please select
@@ -120,7 +120,7 @@ exports[`renders components/cascader/demo/component-token.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -129,11 +129,11 @@ exports[`renders components/cascader/demo/component-token.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -156,13 +156,13 @@ exports[`renders components/cascader/demo/component-token.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/custom-dropdown.tsx correctly 1`] = `
 <div
-  class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+  class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     >
       Please select
@@ -172,7 +172,7 @@ exports[`renders components/cascader/demo/custom-dropdown.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -181,11 +181,11 @@ exports[`renders components/cascader/demo/custom-dropdown.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -208,11 +208,11 @@ exports[`renders components/cascader/demo/custom-dropdown.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/custom-render.tsx correctly 1`] = `
 <div
-  class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-allow-clear ant-select-show-arrow"
+  class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-allow-clear sue-select-show-arrow"
   style="width:100%"
 >
   <div
-    class="ant-select-content ant-select-content-has-value"
+    class="sue-select-content sue-select-content-has-value"
   >
     <span>
       Zhejiang
@@ -238,7 +238,7 @@ exports[`renders components/cascader/demo/custom-render.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -247,11 +247,11 @@ exports[`renders components/cascader/demo/custom-render.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -270,11 +270,11 @@ exports[`renders components/cascader/demo/custom-render.tsx correctly 1`] = `
     </span>
   </div>
   <div
-    class="ant-select-clear"
+    class="sue-select-clear"
   >
     <span
       aria-label="close-circle"
-      class="anticon anticon-close-circle"
+      class="sue-icon sue-icon-close-circle"
       role="img"
     >
       <svg
@@ -308,10 +308,10 @@ exports[`renders components/cascader/demo/custom-trigger.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/default-value.tsx correctly 1`] = `
 <div
-  class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-allow-clear ant-select-show-arrow"
+  class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-allow-clear sue-select-show-arrow"
 >
   <div
-    class="ant-select-content ant-select-content-has-value"
+    class="sue-select-content sue-select-content-has-value"
     title="Zhejiang / Hangzhou / West Lake"
   >
     Zhejiang / Hangzhou / West Lake
@@ -320,7 +320,7 @@ exports[`renders components/cascader/demo/default-value.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -329,11 +329,11 @@ exports[`renders components/cascader/demo/default-value.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -352,11 +352,11 @@ exports[`renders components/cascader/demo/default-value.tsx correctly 1`] = `
     </span>
   </div>
   <div
-    class="ant-select-clear"
+    class="sue-select-clear"
   >
     <span
       aria-label="close-circle"
-      class="anticon anticon-close-circle"
+      class="sue-icon sue-icon-close-circle"
       role="img"
     >
       <svg
@@ -380,13 +380,13 @@ exports[`renders components/cascader/demo/default-value.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/disabled-option.tsx correctly 1`] = `
 <div
-  class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+  class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     />
     <input
@@ -394,7 +394,7 @@ exports[`renders components/cascader/demo/disabled-option.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -403,11 +403,11 @@ exports[`renders components/cascader/demo/disabled-option.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -430,35 +430,35 @@ exports[`renders components/cascader/demo/disabled-option.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/ellipsis-debug.tsx correctly 1`] = `
 <div
-  class="ant-cascader-panel css-var-test-id ant-cascader-css-var"
+  class="sue-cascader-panel css-var-test-id sue-cascader-css-var"
 >
   <div
-    class="ant-cascader-menus"
+    class="sue-cascader-menus"
   >
     <ul
-      class="ant-cascader-menu"
+      class="sue-cascader-menu"
       role="menu"
     >
       <li
         aria-checked="false"
         aria-label="Zhejiang"
-        class="ant-cascader-menu-item ant-cascader-menu-item-expand"
+        class="sue-cascader-menu-item sue-cascader-menu-item-expand"
         data-path-key="zhejiang"
         data-title="Zhejiang"
         role="menuitemcheckbox"
         title="ZhejiangZhejiangZhejiangZhejiangZhejiangZhejiangZhejiangZhejiangZhejiang"
       >
         <div
-          class="ant-cascader-menu-item-content"
+          class="sue-cascader-menu-item-content"
         >
           ZhejiangZhejiangZhejiangZhejiangZhejiangZhejiangZhejiangZhejiangZhejiang
         </div>
         <div
-          class="ant-cascader-menu-item-expand-icon"
+          class="sue-cascader-menu-item-expand-icon"
         >
           <span
             aria-label="right"
-            class="anticon anticon-right"
+            class="sue-icon sue-icon-right"
             role="img"
           >
             <svg
@@ -480,23 +480,23 @@ exports[`renders components/cascader/demo/ellipsis-debug.tsx correctly 1`] = `
       <li
         aria-checked="false"
         aria-label="Jiangsu"
-        class="ant-cascader-menu-item ant-cascader-menu-item-expand"
+        class="sue-cascader-menu-item sue-cascader-menu-item-expand"
         data-path-key="jiangsu"
         data-title="Jiangsu"
         role="menuitemcheckbox"
         title="JiangsuJiangsuJiangsuJiangsuJiangsuJiangsuJiangsu"
       >
         <div
-          class="ant-cascader-menu-item-content"
+          class="sue-cascader-menu-item-content"
         >
           JiangsuJiangsuJiangsuJiangsuJiangsuJiangsuJiangsu
         </div>
         <div
-          class="ant-cascader-menu-item-expand-icon"
+          class="sue-cascader-menu-item-expand-icon"
         >
           <span
             aria-label="right"
-            class="anticon anticon-right"
+            class="sue-icon sue-icon-right"
             role="img"
           >
             <svg
@@ -522,13 +522,13 @@ exports[`renders components/cascader/demo/ellipsis-debug.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/fields-name.tsx correctly 1`] = `
 <div
-  class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+  class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     >
       Please select
@@ -538,7 +538,7 @@ exports[`renders components/cascader/demo/fields-name.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -547,11 +547,11 @@ exports[`renders components/cascader/demo/fields-name.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -574,13 +574,13 @@ exports[`renders components/cascader/demo/fields-name.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/hover.tsx correctly 1`] = `
 <div
-  class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+  class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     />
     <input
@@ -588,7 +588,7 @@ exports[`renders components/cascader/demo/hover.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -597,11 +597,11 @@ exports[`renders components/cascader/demo/hover.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -624,13 +624,13 @@ exports[`renders components/cascader/demo/hover.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/lazy.tsx correctly 1`] = `
 <div
-  class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+  class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     />
     <input
@@ -638,7 +638,7 @@ exports[`renders components/cascader/demo/lazy.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -647,11 +647,11 @@ exports[`renders components/cascader/demo/lazy.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -674,23 +674,23 @@ exports[`renders components/cascader/demo/lazy.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/multiple.tsx correctly 1`] = `
 <div
-  class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-multiple ant-select-show-arrow"
+  class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-multiple sue-select-show-arrow"
   style="width:100%"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-content-item ant-select-content-item-prefix"
+      class="sue-select-content-item sue-select-content-item-prefix"
       style="opacity:1;order:-1"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       />
     </div>
     <div
-      class="ant-select-content-item ant-select-content-item-suffix"
+      class="sue-select-content-item sue-select-content-item-suffix"
       style="opacity:1;order:0"
     >
       <input
@@ -698,7 +698,7 @@ exports[`renders components/cascader/demo/multiple.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -708,11 +708,11 @@ exports[`renders components/cascader/demo/multiple.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -735,61 +735,61 @@ exports[`renders components/cascader/demo/multiple.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/panel.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-flex-start ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-flex-start sue-flex-gap-small sue-flex-vertical"
 >
   <button
     aria-checked="false"
     aria-label="disabled switch"
-    class="ant-switch css-var-test-id"
+    class="sue-switch css-var-test-id"
     role="switch"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       >
         Enabled
       </span>
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       >
         Disabled
       </span>
     </span>
   </button>
   <div
-    class="ant-cascader-panel css-var-test-id ant-cascader-css-var"
+    class="sue-cascader-panel css-var-test-id sue-cascader-css-var"
   >
     <div
-      class="ant-cascader-menus"
+      class="sue-cascader-menus"
     >
       <ul
-        class="ant-cascader-menu"
+        class="sue-cascader-menu"
         role="menu"
       >
         <li
           aria-checked="false"
-          class="ant-cascader-menu-item ant-cascader-menu-item-expand"
+          class="sue-cascader-menu-item sue-cascader-menu-item-expand"
           data-path-key="zhejiang"
           role="menuitemcheckbox"
           title="Zhejiang"
         >
           <div
-            class="ant-cascader-menu-item-content"
+            class="sue-cascader-menu-item-content"
           >
             Zhejiang
           </div>
           <div
-            class="ant-cascader-menu-item-expand-icon"
+            class="sue-cascader-menu-item-expand-icon"
           >
             <span
               aria-label="right"
-              class="anticon anticon-right"
+              class="sue-icon sue-icon-right"
               role="img"
             >
               <svg
@@ -810,22 +810,22 @@ exports[`renders components/cascader/demo/panel.tsx correctly 1`] = `
         </li>
         <li
           aria-checked="false"
-          class="ant-cascader-menu-item ant-cascader-menu-item-expand"
+          class="sue-cascader-menu-item sue-cascader-menu-item-expand"
           data-path-key="jiangsu"
           role="menuitemcheckbox"
           title="Jiangsu"
         >
           <div
-            class="ant-cascader-menu-item-content"
+            class="sue-cascader-menu-item-content"
           >
             Jiangsu
           </div>
           <div
-            class="ant-cascader-menu-item-expand-icon"
+            class="sue-cascader-menu-item-expand-icon"
           >
             <span
               aria-label="right"
-              class="anticon anticon-right"
+              class="sue-icon sue-icon-right"
               role="img"
             >
               <svg
@@ -848,40 +848,40 @@ exports[`renders components/cascader/demo/panel.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-cascader-panel css-var-test-id ant-cascader-css-var"
+    class="sue-cascader-panel css-var-test-id sue-cascader-css-var"
   >
     <div
-      class="ant-cascader-menus"
+      class="sue-cascader-menus"
     >
       <ul
-        class="ant-cascader-menu"
+        class="sue-cascader-menu"
         role="menu"
       >
         <li
           aria-checked="false"
-          class="ant-cascader-menu-item ant-cascader-menu-item-expand"
+          class="sue-cascader-menu-item sue-cascader-menu-item-expand"
           data-path-key="zhejiang"
           role="menuitemcheckbox"
           title="Zhejiang"
         >
           <span
-            class="ant-cascader-checkbox"
+            class="sue-cascader-checkbox"
           >
             <span
-              class="ant-cascader-checkbox-inner"
+              class="sue-cascader-checkbox-inner"
             />
           </span>
           <div
-            class="ant-cascader-menu-item-content"
+            class="sue-cascader-menu-item-content"
           >
             Zhejiang
           </div>
           <div
-            class="ant-cascader-menu-item-expand-icon"
+            class="sue-cascader-menu-item-expand-icon"
           >
             <span
               aria-label="right"
-              class="anticon anticon-right"
+              class="sue-icon sue-icon-right"
               role="img"
             >
               <svg
@@ -902,29 +902,29 @@ exports[`renders components/cascader/demo/panel.tsx correctly 1`] = `
         </li>
         <li
           aria-checked="false"
-          class="ant-cascader-menu-item ant-cascader-menu-item-expand"
+          class="sue-cascader-menu-item sue-cascader-menu-item-expand"
           data-path-key="jiangsu"
           role="menuitemcheckbox"
           title="Jiangsu"
         >
           <span
-            class="ant-cascader-checkbox"
+            class="sue-cascader-checkbox"
           >
             <span
-              class="ant-cascader-checkbox-inner"
+              class="sue-cascader-checkbox-inner"
             />
           </span>
           <div
-            class="ant-cascader-menu-item-content"
+            class="sue-cascader-menu-item-content"
           >
             Jiangsu
           </div>
           <div
-            class="ant-cascader-menu-item-expand-icon"
+            class="sue-cascader-menu-item-expand-icon"
           >
             <span
               aria-label="right"
-              class="anticon anticon-right"
+              class="sue-icon sue-icon-right"
               role="img"
             >
               <svg
@@ -947,13 +947,13 @@ exports[`renders components/cascader/demo/panel.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-cascader-panel ant-cascader-panel-empty css-var-test-id ant-cascader-css-var"
+    class="sue-cascader-panel sue-cascader-panel-empty css-var-test-id sue-cascader-css-var"
   >
     <div
-      class="css-var-test-id ant-empty ant-empty-normal ant-empty-small"
+      class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
     >
       <div
-        class="ant-empty-image"
+        class="sue-empty-image"
       >
         <svg
           height="41"
@@ -992,7 +992,7 @@ exports[`renders components/cascader/demo/panel.tsx correctly 1`] = `
         </svg>
       </div>
       <div
-        class="ant-empty-description"
+        class="sue-empty-description"
       >
         No data
       </div>
@@ -1004,82 +1004,82 @@ exports[`renders components/cascader/demo/panel.tsx correctly 1`] = `
 exports[`renders components/cascader/demo/placement.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-radio-group ant-radio-group-outline css-var-test-id ant-radio-css-var"
+    class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
     role="radiogroup"
   >
     <label
-      class="ant-radio-button-wrapper ant-radio-button-wrapper-checked css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper sue-radio-button-wrapper-checked css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button ant-radio-button-checked"
+        class="sue-radio-button sue-radio-button-checked"
       >
         <input
           checked=""
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="topLeft"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         topLeft
       </span>
     </label>
     <label
-      class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button"
+        class="sue-radio-button"
       >
         <input
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="topRight"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         topRight
       </span>
     </label>
     <label
-      class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button"
+        class="sue-radio-button"
       >
         <input
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="bottomLeft"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         bottomLeft
       </span>
     </label>
     <label
-      class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button"
+        class="sue-radio-button"
       >
         <input
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="bottomRight"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         bottomRight
       </span>
@@ -1088,13 +1088,13 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Please select
@@ -1104,7 +1104,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -1113,11 +1113,11 @@ Array [
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1144,14 +1144,14 @@ exports[`renders components/cascader/demo/render-panel.tsx correctly 1`] = `
   style="padding-bottom:0;position:relative;min-width:0"
 >
   <div
-    class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
     style="margin:0"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Please select
@@ -1161,7 +1161,7 @@ exports[`renders components/cascader/demo/render-panel.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -1170,11 +1170,11 @@ exports[`renders components/cascader/demo/render-panel.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1198,13 +1198,13 @@ exports[`renders components/cascader/demo/render-panel.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/search.tsx correctly 1`] = `
 <div
-  class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow sue-select-show-search"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     >
       Please select
@@ -1214,7 +1214,7 @@ exports[`renders components/cascader/demo/search.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       role="combobox"
       type="text"
@@ -1222,11 +1222,11 @@ exports[`renders components/cascader/demo/search.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -1250,30 +1250,30 @@ exports[`renders components/cascader/demo/search.tsx correctly 1`] = `
 exports[`renders components/cascader/demo/showCheckedStrategy.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-multiple ant-select-allow-clear ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-multiple sue-select-allow-clear sue-select-show-arrow"
     style="width:100%"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
         aria-hidden="true"
-        class="ant-select-content-item ant-select-content-item-rest"
+        class="sue-select-content-item sue-select-content-item-rest"
         style="opacity:0;height:0;overflow-y:hidden;order:9007199254740991;pointer-events:none;position:absolute"
       >
         <span
-          class="ant-select-selection-item"
+          class="sue-select-selection-item"
           title="+ 2 ..."
         >
           <span
-            class="ant-select-selection-item-content"
+            class="sue-select-selection-item-content"
           >
             + 2 ...
           </span>
         </span>
       </div>
       <div
-        class="ant-select-content-item ant-select-content-item-suffix"
+        class="sue-select-content-item sue-select-content-item-suffix"
         style="opacity:1;order:0"
       >
         <input
@@ -1281,7 +1281,7 @@ Array [
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -1291,11 +1291,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1314,11 +1314,11 @@ Array [
       </span>
     </div>
     <div
-      class="ant-select-clear"
+      class="sue-select-clear"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -1341,30 +1341,30 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-multiple ant-select-allow-clear ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-multiple sue-select-allow-clear sue-select-show-arrow"
     style="width:100%"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
         aria-hidden="true"
-        class="ant-select-content-item ant-select-content-item-rest"
+        class="sue-select-content-item sue-select-content-item-rest"
         style="opacity:0;height:0;overflow-y:hidden;order:9007199254740991;pointer-events:none;position:absolute"
       >
         <span
-          class="ant-select-selection-item"
+          class="sue-select-selection-item"
           title="+ 0 ..."
         >
           <span
-            class="ant-select-selection-item-content"
+            class="sue-select-selection-item-content"
           >
             + 0 ...
           </span>
         </span>
       </div>
       <div
-        class="ant-select-content-item ant-select-content-item-suffix"
+        class="sue-select-content-item sue-select-content-item-suffix"
         style="opacity:1;order:0"
       >
         <input
@@ -1372,7 +1372,7 @@ Array [
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -1382,11 +1382,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1405,11 +1405,11 @@ Array [
       </span>
     </div>
     <div
-      class="ant-select-clear"
+      class="sue-select-clear"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -1435,13 +1435,13 @@ Array [
 exports[`renders components/cascader/demo/size.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-select ant-cascader ant-select-lg ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-lg sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       />
       <input
@@ -1449,7 +1449,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -1458,11 +1458,11 @@ Array [
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1484,13 +1484,13 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       />
       <input
@@ -1498,7 +1498,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -1507,11 +1507,11 @@ Array [
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1533,13 +1533,13 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-select ant-cascader ant-select-sm ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-sm sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       />
       <input
@@ -1547,7 +1547,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -1556,11 +1556,11 @@ Array [
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1586,19 +1586,19 @@ Array [
 
 exports[`renders components/cascader/demo/status.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-cascader ant-select-outlined ant-select-status-error ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+      class="sue-select sue-cascader sue-select-outlined sue-select-status-error sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility:visible"
         >
           Error
@@ -1608,7 +1608,7 @@ exports[`renders components/cascader/demo/status.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -1617,11 +1617,11 @@ exports[`renders components/cascader/demo/status.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -1642,27 +1642,27 @@ exports[`renders components/cascader/demo/status.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-cascader ant-select-outlined ant-select-status-warning ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-multiple ant-select-show-arrow"
+      class="sue-select sue-cascader sue-select-outlined sue-select-status-warning sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-multiple sue-select-show-arrow"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item ant-select-content-item-prefix"
+          class="sue-select-content-item sue-select-content-item-prefix"
           style="opacity:1"
         >
           <div
-            class="ant-select-placeholder"
+            class="sue-select-placeholder"
             style="visibility:visible"
           >
             Warning multiple
           </div>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -1670,7 +1670,7 @@ exports[`renders components/cascader/demo/status.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             readonly=""
             role="combobox"
@@ -1680,11 +1680,11 @@ exports[`renders components/cascader/demo/status.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -1709,22 +1709,22 @@ exports[`renders components/cascader/demo/status.tsx correctly 1`] = `
 
 exports[`renders components/cascader/demo/style-class.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-select ant-cascader ant-select-outlined acss-rl6otz ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-outlined acss-rl6otz sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-prefix"
+      class="sue-select-prefix"
       style="color:#ccc"
     >
       🏠
     </div>
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Object styles
@@ -1734,7 +1734,7 @@ exports[`renders components/cascader/demo/style-class.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -1743,12 +1743,12 @@ exports[`renders components/cascader/demo/style-class.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
       style="color:#ccc"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1768,19 +1768,19 @@ exports[`renders components/cascader/demo/style-class.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select ant-cascader ant-select-filled acss-rl6otz ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-filled acss-rl6otz sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-prefix"
+      class="sue-select-prefix"
       style="color:#1890ff"
     >
       ✅
     </div>
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Function  styles
@@ -1790,7 +1790,7 @@ exports[`renders components/cascader/demo/style-class.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -1799,12 +1799,12 @@ exports[`renders components/cascader/demo/style-class.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
       style="color:#1890ff"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1829,13 +1829,13 @@ exports[`renders components/cascader/demo/style-class.tsx correctly 1`] = `
 exports[`renders components/cascader/demo/suffix.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Please select
@@ -1845,7 +1845,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -1854,11 +1854,11 @@ Array [
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="smile"
-        class="anticon anticon-smile"
+        class="sue-icon sue-icon-smile"
         role="img"
       >
         <svg
@@ -1880,13 +1880,13 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Please select
@@ -1896,7 +1896,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -1905,7 +1905,7 @@ Array [
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       ab
     </div>
@@ -1913,13 +1913,13 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Please select
@@ -1929,7 +1929,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -1938,11 +1938,11 @@ Array [
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1964,13 +1964,13 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Please select
@@ -1980,7 +1980,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -1989,11 +1989,11 @@ Array [
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -2015,14 +2015,14 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-prefix"
+      class="sue-select-prefix"
     >
       <span
         aria-label="smile"
-        class="anticon anticon-smile"
+        class="sue-icon sue-icon-smile"
         role="img"
       >
         <svg
@@ -2041,10 +2041,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Please select
@@ -2054,7 +2054,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -2063,11 +2063,11 @@ Array [
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -2091,16 +2091,16 @@ Array [
 
 exports[`renders components/cascader/demo/variant.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-select ant-cascader ant-select-borderless ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-borderless sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Please select
@@ -2110,7 +2110,7 @@ exports[`renders components/cascader/demo/variant.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -2119,11 +2119,11 @@ exports[`renders components/cascader/demo/variant.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -2143,13 +2143,13 @@ exports[`renders components/cascader/demo/variant.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select ant-cascader ant-select-filled ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-filled sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Please select
@@ -2159,7 +2159,7 @@ exports[`renders components/cascader/demo/variant.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -2168,11 +2168,11 @@ exports[`renders components/cascader/demo/variant.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -2192,13 +2192,13 @@ exports[`renders components/cascader/demo/variant.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Please select
@@ -2208,7 +2208,7 @@ exports[`renders components/cascader/demo/variant.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -2217,11 +2217,11 @@ exports[`renders components/cascader/demo/variant.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -2241,13 +2241,13 @@ exports[`renders components/cascader/demo/variant.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select ant-cascader ant-select-underlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+    class="sue-select sue-cascader sue-select-underlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Please select
@@ -2257,7 +2257,7 @@ exports[`renders components/cascader/demo/variant.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -2266,11 +2266,11 @@ exports[`renders components/cascader/demo/variant.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg

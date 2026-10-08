@@ -184,7 +184,7 @@ const gapDegree = ref<number>(50)
 </template>
 ```
 ### 边缘形状
-通过设定 `strokeLinecap="butt"` 可以将进度条边缘的形状从闭合的圆形的圆弧调整为断口，详见 [stroke-linecap](https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-linecap)。
+通过设定 `strokeLinecap="butt"` 可以将进度条边缘的形状从闭合的圆形的圆弧调整为断口，详见 `stroke-linecap`。
 ```vue
 <template>
   <sue-flex vertical gap="small">

@@ -122,7 +122,6 @@ const genExpandStyle: GenerateStyle<TableToken, CSSObject> = (token) => {
           },
         },
 
-        // https://github.com/ant-design/ant-design/issues/25573
         [`${antCls}-descriptions-view`]: {
           display: 'flex',
 

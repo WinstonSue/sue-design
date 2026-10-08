@@ -445,7 +445,7 @@ const Page: React.FC<{ placement: Placement }> = (props) => {
                     <strong>* Note:</strong> Half star not implemented in RTL direction, it will be
                     supported after{' '}
                     <a
-                      href="https://github.com/react-component/rate"
+                      href="#"
                       target="_blank"
                       rel="noopener noreferrer"
                     >

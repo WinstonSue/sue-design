@@ -153,7 +153,7 @@ describe('notification.hooks', () => {
 
       expect(document.querySelector('.bamboo')).toBeFalsy();
       expect(errorSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Notification] You are calling notice in render which will break in React 18 concurrent mode. Please trigger in effect instead.',
+        'Warning: [sue: Notification] You are calling notice in render which will break in React 18 concurrent mode. Please trigger in effect instead.',
       );
 
       errorSpy.mockRestore();
@@ -172,7 +172,7 @@ describe('notification.hooks', () => {
     render(<Demo />);
 
     const styleText = extractStyle(cache, true);
-    expect(styleText).not.toContain('.ant-notification');
+    expect(styleText).not.toContain('.sue-notification');
   });
 
   it('disable stack', () => {
@@ -191,7 +191,7 @@ describe('notification.hooks', () => {
 
     render(<Demo />);
 
-    expect(document.querySelector('.ant-notification-stack')).toBeFalsy();
+    expect(document.querySelector('.sue-notification-stack')).toBeFalsy();
   });
 
   it('support duration', () => {
@@ -219,8 +219,8 @@ describe('notification.hooks', () => {
     fireEvent.click(container.querySelector('a')!);
 
     function getNoticeCount() {
-      return Array.from(document.querySelectorAll('.ant-notification-notice')).filter(
-        (node) => !node.classList.contains('ant-notification-fade-leave'),
+      return Array.from(document.querySelectorAll('.sue-notification-notice')).filter(
+        (node) => !node.classList.contains('sue-notification-fade-leave'),
       ).length;
     }
 
@@ -266,9 +266,9 @@ describe('notification.hooks', () => {
     // We use origin testing lib here since StrictMode will render multiple times
     testLibRender(<Demo />);
 
-    expect(document.querySelectorAll('.normal .ant-notification-notice-close').length).toBe(1);
+    expect(document.querySelectorAll('.normal .sue-notification-notice-close').length).toBe(1);
     expect(document.querySelectorAll('.custom .custom-close-icon').length).toBe(1);
-    expect(document.querySelectorAll('.with-null .ant-notification-notice-close').length).toBe(0);
-    expect(document.querySelectorAll('.with-false .ant-notification-notice-close').length).toBe(0);
+    expect(document.querySelectorAll('.with-null .sue-notification-notice-close').length).toBe(0);
+    expect(document.querySelectorAll('.with-false .sue-notification-notice-close').length).toBe(0);
   });
 });

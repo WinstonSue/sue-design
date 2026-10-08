@@ -21,7 +21,7 @@ function getIcon(source: string) {
 </script>
 
 <template>
-  <sue-carousel v-if="isMobile" class="antdv-home-recommends-carousel">
+  <sue-carousel v-if="isMobile" class="sue-home-recommends-carousel">
     <div
       v-for="(item, index) in recommends"
       :key="`mobile-${item.href}`"
@@ -30,12 +30,12 @@ function getIcon(source: string) {
         :item="item"
         :index="index"
         :icon="getIcon(item.source)"
-        card-class="antdv-home-recommends-slider-item"
+        card-class="sue-home-recommends-slider-item"
       />
     </div>
   </sue-carousel>
 
-  <div v-else class="antdv-home-recommends-container">
+  <div v-else class="sue-home-recommends-container">
     <RecommendCard
       v-for="(item, index) in recommends"
       :key="`desktop-${item.href}`"
@@ -47,7 +47,7 @@ function getIcon(source: string) {
 </template>
 
 <style scoped>
-.antdv-home-recommends-container {
+.sue-home-recommends-container {
   display: flex;
   width: 100%;
   max-width: 100%;
@@ -59,45 +59,45 @@ function getIcon(source: string) {
   text-align: start;
 }
 
-.antdv-home-recommends-container > :deep(*) {
+.sue-home-recommends-container > :deep(*) {
   width: calc((100% - calc(var(--sue-margin-xxl) * 2)) / 3);
 }
 
-.antdv-home-recommends-slider-item {
+.sue-home-recommends-slider-item {
   margin: 0 var(--sue-margin);
 }
 
-.antdv-home-recommends-carousel {
+.sue-home-recommends-carousel {
   width: 100%;
 }
 
-.antdv-home-recommends-carousel :deep(.slick-dots.slick-dots-bottom) {
+.sue-home-recommends-carousel :deep(.slick-dots.slick-dots-bottom) {
   bottom: -22px;
 }
 
-.antdv-home-recommends-carousel :deep(.slick-dots.slick-dots-bottom li) {
+.sue-home-recommends-carousel :deep(.slick-dots.slick-dots-bottom li) {
   width: 6px;
   height: 6px;
   background: #e1eeff;
   border-radius: 50%;
 }
 
-.antdv-home-recommends-carousel :deep(.slick-dots.slick-dots-bottom li button) {
+.sue-home-recommends-carousel :deep(.slick-dots.slick-dots-bottom li button) {
   height: 6px;
   background: #e1eeff;
   border-radius: 50%;
 }
 
-.antdv-home-recommends-carousel :deep(.slick-dots.slick-dots-bottom li.slick-active),
-.antdv-home-recommends-carousel :deep(.slick-dots.slick-dots-bottom li.slick-active button) {
+.sue-home-recommends-carousel :deep(.slick-dots.slick-dots-bottom li.slick-active),
+.sue-home-recommends-carousel :deep(.slick-dots.slick-dots-bottom li.slick-active button) {
   background: #4b9cff;
 }
 
-:deep(.antdv-home-recommend-ribbon) {
+:deep(.sue-home-recommend-ribbon) {
   height: 100%;
 }
 
-:deep(.antdv-home-recommend-ribbon > .antdv-home-recommend-card) {
+:deep(.sue-home-recommend-ribbon > .sue-home-recommend-card) {
   height: 100%;
 }
 </style>

@@ -28,8 +28,8 @@ const { token } = theme.useToken()
 const holderRef = ref<HTMLDivElement | null>(null)
 
 const previewItems = [
-  'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg',
-  'https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg',
+  '/demo/logo.svg',
+  '/demo/logo-alt.svg',
 ]
 </script>
 
@@ -44,7 +44,7 @@ const previewItems = [
         <sue-flex :style="{ padding: `${token.padding}px`, flex: 'none' }" justify="center">
           <sue-image
             :width="200"
-            src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+            src="/demo/placeholder.svg"
             :classes="classes"
             :preview="{ getContainer: () => holderRef! }"
           />

@@ -3,6 +3,7 @@ import { unit } from '@ant-design/cssinjs';
 
 import type { UploadToken } from '.';
 import type { GenerateStyle } from '../../theme/internal';
+import { resetLucideSvg } from '../../style';
 
 const genDraggerStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {
   const { componentCls, iconCls } = token;
@@ -51,10 +52,12 @@ const genDraggerStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {
         [`p${componentCls}-drag-icon`]: {
           marginBottom: token.margin,
 
-          [iconCls]: {
+          [`${iconCls}, svg`]: {
             color: token.colorPrimary,
             fontSize: token.uploadThumbnailSize,
           },
+
+          svg: resetLucideSvg(),
         },
 
         [`p${componentCls}-text`]: {
@@ -71,6 +74,7 @@ const genDraggerStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {
         // ===================== Disabled =====================
         [`&${componentCls}-disabled`]: {
           [`p${componentCls}-drag-icon ${iconCls},
+            p${componentCls}-drag-icon svg,
             p${componentCls}-text,
             p${componentCls}-hint
           `]: {

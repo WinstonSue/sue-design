@@ -3,67 +3,67 @@
 exports[`renders components/grid/demo/basic.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
   >
     <div
-      class="ant-col ant-col-24 css-var-test-id"
+      class="sue-col sue-col-24 css-var-test-id"
     >
       col
     </div>
   </div>,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
   >
     <div
-      class="ant-col ant-col-12 css-var-test-id"
+      class="sue-col sue-col-12 css-var-test-id"
     >
       col-12
     </div>
     <div
-      class="ant-col ant-col-12 css-var-test-id"
+      class="sue-col sue-col-12 css-var-test-id"
     >
       col-12
     </div>
   </div>,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
   >
     <div
-      class="ant-col ant-col-8 css-var-test-id"
+      class="sue-col sue-col-8 css-var-test-id"
     >
       col-8
     </div>
     <div
-      class="ant-col ant-col-8 css-var-test-id"
+      class="sue-col sue-col-8 css-var-test-id"
     >
       col-8
     </div>
     <div
-      class="ant-col ant-col-8 css-var-test-id"
+      class="sue-col sue-col-8 css-var-test-id"
     >
       col-8
     </div>
   </div>,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
   >
     <div
-      class="ant-col ant-col-6 css-var-test-id"
+      class="sue-col sue-col-6 css-var-test-id"
     >
       col-6
     </div>
     <div
-      class="ant-col ant-col-6 css-var-test-id"
+      class="sue-col sue-col-6 css-var-test-id"
     >
       col-6
     </div>
     <div
-      class="ant-col ant-col-6 css-var-test-id"
+      class="sue-col sue-col-6 css-var-test-id"
     >
       col-6
     </div>
     <div
-      class="ant-col ant-col-6 css-var-test-id"
+      class="sue-col sue-col-6 css-var-test-id"
     >
       col-6
     </div>
@@ -74,241 +74,241 @@ Array [
 exports[`renders components/grid/demo/flex.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       sub-element align left
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row ant-row-start acss-1obg1u7 css-var-test-id"
+    class="sue-row sue-row-start acss-1obg1u7 css-var-test-id"
   >
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       sub-element align center
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row ant-row-center acss-1obg1u7 css-var-test-id"
+    class="sue-row sue-row-center acss-1obg1u7 css-var-test-id"
   >
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       sub-element align right
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row ant-row-end acss-1obg1u7 css-var-test-id"
+    class="sue-row sue-row-end acss-1obg1u7 css-var-test-id"
   >
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       sub-element monospaced arrangement
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row ant-row-space-between acss-1obg1u7 css-var-test-id"
+    class="sue-row sue-row-space-between acss-1obg1u7 css-var-test-id"
   >
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       sub-element align full
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row ant-row-space-around acss-1obg1u7 css-var-test-id"
+    class="sue-row sue-row-space-around acss-1obg1u7 css-var-test-id"
   >
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       sub-element align evenly
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row ant-row-space-evenly acss-1obg1u7 css-var-test-id"
+    class="sue-row sue-row-space-evenly acss-1obg1u7 css-var-test-id"
   >
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       col-4
     </div>
@@ -319,26 +319,26 @@ Array [
 exports[`renders components/grid/demo/flex-align.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Align Top
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row ant-row-center ant-row-top acss-1obg1u7 css-var-test-id"
+    class="sue-row sue-row-center sue-row-top acss-1obg1u7 css-var-test-id"
   >
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       <p
         class="height-100"
@@ -347,7 +347,7 @@ Array [
       </p>
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       <p
         class="height-50"
@@ -356,7 +356,7 @@ Array [
       </p>
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       <p
         class="height-120"
@@ -365,7 +365,7 @@ Array [
       </p>
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       <p
         class="height-80"
@@ -375,26 +375,26 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Align Middle
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row ant-row-space-around ant-row-middle acss-1obg1u7 css-var-test-id"
+    class="sue-row sue-row-space-around sue-row-middle acss-1obg1u7 css-var-test-id"
   >
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       <p
         class="height-100"
@@ -403,7 +403,7 @@ Array [
       </p>
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       <p
         class="height-50"
@@ -412,7 +412,7 @@ Array [
       </p>
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       <p
         class="height-120"
@@ -421,7 +421,7 @@ Array [
       </p>
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       <p
         class="height-80"
@@ -431,26 +431,26 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Align Bottom
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row ant-row-space-between ant-row-bottom acss-1obg1u7 css-var-test-id"
+    class="sue-row sue-row-space-between sue-row-bottom acss-1obg1u7 css-var-test-id"
   >
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       <p
         class="height-100"
@@ -459,7 +459,7 @@ Array [
       </p>
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       <p
         class="height-50"
@@ -468,7 +468,7 @@ Array [
       </p>
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       <p
         class="height-120"
@@ -477,7 +477,7 @@ Array [
       </p>
     </div>
     <div
-      class="ant-col ant-col-4 css-var-test-id"
+      class="sue-col sue-col-4 css-var-test-id"
     >
       <p
         class="height-80"
@@ -492,81 +492,81 @@ Array [
 exports[`renders components/grid/demo/flex-order.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Normal
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row acss-1obg1u7 css-var-test-id"
+    class="sue-row acss-1obg1u7 css-var-test-id"
   >
     <div
-      class="ant-col ant-col-6 ant-col-order-4 css-var-test-id"
+      class="sue-col sue-col-6 sue-col-order-4 css-var-test-id"
     >
       1 col-order-4
     </div>
     <div
-      class="ant-col ant-col-6 ant-col-order-3 css-var-test-id"
+      class="sue-col sue-col-6 sue-col-order-3 css-var-test-id"
     >
       2 col-order-3
     </div>
     <div
-      class="ant-col ant-col-6 ant-col-order-2 css-var-test-id"
+      class="sue-col sue-col-6 sue-col-order-2 css-var-test-id"
     >
       3 col-order-2
     </div>
     <div
-      class="ant-col ant-col-6 ant-col-order-1 css-var-test-id"
+      class="sue-col sue-col-6 sue-col-order-1 css-var-test-id"
     >
       4 col-order-1
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Responsive
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row acss-1obg1u7 css-var-test-id"
+    class="sue-row acss-1obg1u7 css-var-test-id"
   >
     <div
-      class="ant-col ant-col-6 ant-col-xs-order-1 ant-col-sm-order-2 ant-col-md-order-3 ant-col-lg-order-4 css-var-test-id"
+      class="sue-col sue-col-6 sue-col-xs-order-1 sue-col-sm-order-2 sue-col-md-order-3 sue-col-lg-order-4 css-var-test-id"
     >
       1 col-order-responsive
     </div>
     <div
-      class="ant-col ant-col-6 ant-col-xs-order-2 ant-col-sm-order-1 ant-col-md-order-4 ant-col-lg-order-3 css-var-test-id"
+      class="sue-col sue-col-6 sue-col-xs-order-2 sue-col-sm-order-1 sue-col-md-order-4 sue-col-lg-order-3 css-var-test-id"
     >
       2 col-order-responsive
     </div>
     <div
-      class="ant-col ant-col-6 ant-col-xs-order-3 ant-col-sm-order-4 ant-col-md-order-2 ant-col-lg-order-1 css-var-test-id"
+      class="sue-col sue-col-6 sue-col-xs-order-3 sue-col-sm-order-4 sue-col-md-order-2 sue-col-lg-order-1 css-var-test-id"
     >
       3 col-order-responsive
     </div>
     <div
-      class="ant-col ant-col-6 ant-col-xs-order-4 ant-col-sm-order-3 ant-col-md-order-1 ant-col-lg-order-2 css-var-test-id"
+      class="sue-col sue-col-6 sue-col-xs-order-4 sue-col-sm-order-3 sue-col-md-order-1 sue-col-lg-order-2 css-var-test-id"
     >
       4 col-order-responsive
     </div>
@@ -577,106 +577,106 @@ Array [
 exports[`renders components/grid/demo/flex-stretch.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Percentage columns
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
   >
     <div
-      class="ant-col css-var-test-id"
+      class="sue-col css-var-test-id"
       style="flex:2 2 auto"
     >
       2 / 5
     </div>
     <div
-      class="ant-col css-var-test-id"
+      class="sue-col css-var-test-id"
       style="flex:3 3 auto"
     >
       3 / 5
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Fill rest
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
   >
     <div
-      class="ant-col css-var-test-id"
+      class="sue-col css-var-test-id"
       style="flex:0 0 100px"
     >
       100px
     </div>
     <div
-      class="ant-col css-var-test-id"
+      class="sue-col css-var-test-id"
       style="flex:1 1 auto"
     >
       Fill Rest
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Raw flex style
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
   >
     <div
-      class="ant-col css-var-test-id"
+      class="sue-col css-var-test-id"
       style="flex:1 1 200px"
     >
       1 1 200px
     </div>
     <div
-      class="ant-col css-var-test-id"
+      class="sue-col css-var-test-id"
       style="flex:0 1 300px"
     >
       0 1 300px
     </div>
   </div>,
   <div
-    class="ant-row ant-row-no-wrap css-var-test-id"
+    class="sue-row sue-row-no-wrap css-var-test-id"
   >
     <div
-      class="ant-col css-var-test-id"
+      class="sue-col css-var-test-id"
       style="flex:none;min-width:0"
     >
       <div
@@ -686,7 +686,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col css-var-test-id"
+      class="sue-col css-var-test-id"
       style="flex:1 1 auto;min-width:0"
     >
       auto with no-wrap
@@ -698,27 +698,27 @@ Array [
 exports[`renders components/grid/demo/gutter.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Horizontal
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
     style="margin-inline:-8px"
   >
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -728,7 +728,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -738,7 +738,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -748,7 +748,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -759,27 +759,27 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Responsive
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
     style="margin-inline:-16px"
   >
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:16px"
     >
       <div
@@ -789,7 +789,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:16px"
     >
       <div
@@ -799,7 +799,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:16px"
     >
       <div
@@ -809,7 +809,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:16px"
     >
       <div
@@ -820,27 +820,27 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Vertical
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
     style="margin-inline:-8px;row-gap:24px"
   >
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -850,7 +850,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -860,7 +860,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -870,7 +870,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -880,7 +880,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -890,7 +890,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -900,7 +900,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -910,7 +910,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -921,27 +921,27 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Gutter(string)
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
     style="margin-inline:calc(2rem / -2)"
   >
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:calc(2rem / 2)"
     >
       <div
@@ -951,7 +951,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:calc(2rem / 2)"
     >
       <div
@@ -961,7 +961,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:calc(2rem / 2)"
     >
       <div
@@ -971,7 +971,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 gutter-row css-var-test-id"
+      class="sue-col sue-col-6 gutter-row css-var-test-id"
       style="padding-inline:calc(2rem / 2)"
     >
       <div
@@ -987,38 +987,38 @@ Array [
 exports[`renders components/grid/demo/offset.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
   >
     <div
-      class="ant-col ant-col-8 css-var-test-id"
+      class="sue-col sue-col-8 css-var-test-id"
     >
       col-8
     </div>
     <div
-      class="ant-col ant-col-8 ant-col-offset-8 css-var-test-id"
+      class="sue-col sue-col-8 sue-col-offset-8 css-var-test-id"
     >
       col-8
     </div>
   </div>,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
   >
     <div
-      class="ant-col ant-col-6 ant-col-offset-6 css-var-test-id"
+      class="sue-col sue-col-6 sue-col-offset-6 css-var-test-id"
     >
       col-6 col-offset-6
     </div>
     <div
-      class="ant-col ant-col-6 ant-col-offset-6 css-var-test-id"
+      class="sue-col sue-col-6 sue-col-offset-6 css-var-test-id"
     >
       col-6 col-offset-6
     </div>
   </div>,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
   >
     <div
-      class="ant-col ant-col-12 ant-col-offset-6 css-var-test-id"
+      class="sue-col sue-col-12 sue-col-offset-6 css-var-test-id"
     >
       col-12 col-offset-6
     </div>
@@ -1035,40 +1035,40 @@ Array [
     style="width:50%"
   >
     <div
-      class="ant-slider css-var-test-id ant-slider-horizontal ant-slider-with-marks"
+      class="sue-slider css-var-test-id sue-slider-horizontal sue-slider-with-marks"
     >
       <div
-        class="ant-slider-rail"
+        class="sue-slider-rail"
       />
       <div
-        class="ant-slider-track"
+        class="sue-slider-track"
         style="left:0%;width:20%"
       />
       <div
-        class="ant-slider-step"
+        class="sue-slider-step"
       >
         <span
-          class="ant-slider-dot ant-slider-dot-active"
+          class="sue-slider-dot sue-slider-dot-active"
           style="left:0%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot ant-slider-dot-active"
+          class="sue-slider-dot sue-slider-dot-active"
           style="left:20%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="left:40%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="left:60%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="left:80%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="left:100%;transform:translateX(-50%)"
         />
       </div>
@@ -1078,46 +1078,46 @@ Array [
         aria-valuemax="5"
         aria-valuemin="0"
         aria-valuenow="1"
-        class="ant-slider-handle"
+        class="sue-slider-handle"
         role="slider"
         style="left:20%;transform:translateX(-50%)"
         tabindex="0"
       />
       <div
-        class="ant-slider-mark"
+        class="sue-slider-mark"
       >
         <span
-          class="ant-slider-mark-text ant-slider-mark-text-active"
+          class="sue-slider-mark-text sue-slider-mark-text-active"
           style="left:0%;transform:translateX(-50%)"
         >
           8
         </span>
         <span
-          class="ant-slider-mark-text ant-slider-mark-text-active"
+          class="sue-slider-mark-text sue-slider-mark-text-active"
           style="left:20%;transform:translateX(-50%)"
         >
           16
         </span>
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="left:40%;transform:translateX(-50%)"
         >
           24
         </span>
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="left:60%;transform:translateX(-50%)"
         >
           32
         </span>
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="left:80%;transform:translateX(-50%)"
         >
           40
         </span>
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="left:100%;transform:translateX(-50%)"
         >
           48
@@ -1132,40 +1132,40 @@ Array [
     style="width:50%"
   >
     <div
-      class="ant-slider css-var-test-id ant-slider-horizontal ant-slider-with-marks"
+      class="sue-slider css-var-test-id sue-slider-horizontal sue-slider-with-marks"
     >
       <div
-        class="ant-slider-rail"
+        class="sue-slider-rail"
       />
       <div
-        class="ant-slider-track"
+        class="sue-slider-track"
         style="left:0%;width:20%"
       />
       <div
-        class="ant-slider-step"
+        class="sue-slider-step"
       >
         <span
-          class="ant-slider-dot ant-slider-dot-active"
+          class="sue-slider-dot sue-slider-dot-active"
           style="left:0%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot ant-slider-dot-active"
+          class="sue-slider-dot sue-slider-dot-active"
           style="left:20%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="left:40%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="left:60%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="left:80%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="left:100%;transform:translateX(-50%)"
         />
       </div>
@@ -1175,46 +1175,46 @@ Array [
         aria-valuemax="5"
         aria-valuemin="0"
         aria-valuenow="1"
-        class="ant-slider-handle"
+        class="sue-slider-handle"
         role="slider"
         style="left:20%;transform:translateX(-50%)"
         tabindex="0"
       />
       <div
-        class="ant-slider-mark"
+        class="sue-slider-mark"
       >
         <span
-          class="ant-slider-mark-text ant-slider-mark-text-active"
+          class="sue-slider-mark-text sue-slider-mark-text-active"
           style="left:0%;transform:translateX(-50%)"
         >
           8
         </span>
         <span
-          class="ant-slider-mark-text ant-slider-mark-text-active"
+          class="sue-slider-mark-text sue-slider-mark-text-active"
           style="left:20%;transform:translateX(-50%)"
         >
           16
         </span>
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="left:40%;transform:translateX(-50%)"
         >
           24
         </span>
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="left:60%;transform:translateX(-50%)"
         >
           32
         </span>
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="left:80%;transform:translateX(-50%)"
         >
           40
         </span>
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="left:100%;transform:translateX(-50%)"
         >
           48
@@ -1229,40 +1229,40 @@ Array [
     style="width:50%;margin-bottom:48px"
   >
     <div
-      class="ant-slider css-var-test-id ant-slider-horizontal ant-slider-with-marks"
+      class="sue-slider css-var-test-id sue-slider-horizontal sue-slider-with-marks"
     >
       <div
-        class="ant-slider-rail"
+        class="sue-slider-rail"
       />
       <div
-        class="ant-slider-track"
+        class="sue-slider-track"
         style="left:0%;width:40%"
       />
       <div
-        class="ant-slider-step"
+        class="sue-slider-step"
       >
         <span
-          class="ant-slider-dot ant-slider-dot-active"
+          class="sue-slider-dot sue-slider-dot-active"
           style="left:0%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot ant-slider-dot-active"
+          class="sue-slider-dot sue-slider-dot-active"
           style="left:20%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot ant-slider-dot-active"
+          class="sue-slider-dot sue-slider-dot-active"
           style="left:40%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="left:60%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="left:80%;transform:translateX(-50%)"
         />
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="left:100%;transform:translateX(-50%)"
         />
       </div>
@@ -1272,46 +1272,46 @@ Array [
         aria-valuemax="5"
         aria-valuemin="0"
         aria-valuenow="2"
-        class="ant-slider-handle"
+        class="sue-slider-handle"
         role="slider"
         style="left:40%;transform:translateX(-50%)"
         tabindex="0"
       />
       <div
-        class="ant-slider-mark"
+        class="sue-slider-mark"
       >
         <span
-          class="ant-slider-mark-text ant-slider-mark-text-active"
+          class="sue-slider-mark-text sue-slider-mark-text-active"
           style="left:0%;transform:translateX(-50%)"
         >
           2
         </span>
         <span
-          class="ant-slider-mark-text ant-slider-mark-text-active"
+          class="sue-slider-mark-text sue-slider-mark-text-active"
           style="left:20%;transform:translateX(-50%)"
         >
           3
         </span>
         <span
-          class="ant-slider-mark-text ant-slider-mark-text-active"
+          class="sue-slider-mark-text sue-slider-mark-text-active"
           style="left:40%;transform:translateX(-50%)"
         >
           4
         </span>
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="left:60%;transform:translateX(-50%)"
         >
           6
         </span>
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="left:80%;transform:translateX(-50%)"
         >
           8
         </span>
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="left:100%;transform:translateX(-50%)"
         >
           12
@@ -1320,11 +1320,11 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
     style="margin-inline:-8px;row-gap:16px"
   >
     <div
-      class="ant-col ant-col-6 acss-4kxmit css-var-test-id"
+      class="sue-col sue-col-6 acss-4kxmit css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -1334,7 +1334,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 acss-4kxmit css-var-test-id"
+      class="sue-col sue-col-6 acss-4kxmit css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -1344,7 +1344,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 acss-4kxmit css-var-test-id"
+      class="sue-col sue-col-6 acss-4kxmit css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -1354,7 +1354,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 acss-4kxmit css-var-test-id"
+      class="sue-col sue-col-6 acss-4kxmit css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -1364,7 +1364,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 acss-4kxmit css-var-test-id"
+      class="sue-col sue-col-6 acss-4kxmit css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -1374,7 +1374,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 acss-4kxmit css-var-test-id"
+      class="sue-col sue-col-6 acss-4kxmit css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -1384,7 +1384,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 acss-4kxmit css-var-test-id"
+      class="sue-col sue-col-6 acss-4kxmit css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -1394,7 +1394,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 acss-4kxmit css-var-test-id"
+      class="sue-col sue-col-6 acss-4kxmit css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -1406,11 +1406,11 @@ Array [
   </div>,
   Another Row:,
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
     style="margin-inline:-8px;row-gap:16px"
   >
     <div
-      class="ant-col ant-col-6 acss-4kxmit css-var-test-id"
+      class="sue-col sue-col-6 acss-4kxmit css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -1420,7 +1420,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 acss-4kxmit css-var-test-id"
+      class="sue-col sue-col-6 acss-4kxmit css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -1430,7 +1430,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 acss-4kxmit css-var-test-id"
+      class="sue-col sue-col-6 acss-4kxmit css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -1440,7 +1440,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-col ant-col-6 acss-4kxmit css-var-test-id"
+      class="sue-col sue-col-6 acss-4kxmit css-var-test-id"
       style="padding-inline:8px"
     >
       <div
@@ -1479,20 +1479,20 @@ Array [
 
 exports[`renders components/grid/demo/responsive.tsx correctly 1`] = `
 <div
-  class="ant-row css-var-test-id"
+  class="sue-row css-var-test-id"
 >
   <div
-    class="ant-col ant-col-xs-2 ant-col-sm-4 ant-col-md-6 ant-col-lg-8 ant-col-xl-10 css-var-test-id"
+    class="sue-col sue-col-xs-2 sue-col-sm-4 sue-col-md-6 sue-col-lg-8 sue-col-xl-10 css-var-test-id"
   >
     Col
   </div>
   <div
-    class="ant-col ant-col-xs-20 ant-col-sm-16 ant-col-md-12 ant-col-lg-8 ant-col-xl-4 css-var-test-id"
+    class="sue-col sue-col-xs-20 sue-col-sm-16 sue-col-md-12 sue-col-lg-8 sue-col-xl-4 css-var-test-id"
   >
     Col
   </div>
   <div
-    class="ant-col ant-col-xs-2 ant-col-sm-4 ant-col-md-6 ant-col-lg-8 ant-col-xl-10 css-var-test-id"
+    class="sue-col sue-col-xs-2 sue-col-sm-4 sue-col-md-6 sue-col-lg-8 sue-col-xl-10 css-var-test-id"
   >
     Col
   </div>
@@ -1501,65 +1501,65 @@ exports[`renders components/grid/demo/responsive.tsx correctly 1`] = `
 
 exports[`renders components/grid/demo/responsive-flex.tsx correctly 1`] = `
 <div
-  class="ant-row css-var-test-id"
+  class="sue-row css-var-test-id"
 >
   <div
-    class="ant-col ant-col-xs-flex ant-col-sm-flex ant-col-md-flex ant-col-lg-flex ant-col-xl-flex css-var-test-id"
-    style="--ant-col-xs-flex:0 0 100%;--ant-col-sm-flex:0 0 50%;--ant-col-md-flex:0 0 40%;--ant-col-lg-flex:0 0 20%;--ant-col-xl-flex:0 0 10%"
+    class="sue-col sue-col-xs-flex sue-col-sm-flex sue-col-md-flex sue-col-lg-flex sue-col-xl-flex css-var-test-id"
+    style="--sue-col-xs-flex:0 0 100%;--sue-col-sm-flex:0 0 50%;--sue-col-md-flex:0 0 40%;--sue-col-lg-flex:0 0 20%;--sue-col-xl-flex:0 0 10%"
   >
     Col
   </div>
   <div
-    class="ant-col ant-col-xs-flex ant-col-sm-flex ant-col-md-flex ant-col-lg-flex ant-col-xl-flex css-var-test-id"
-    style="--ant-col-xs-flex:0 0 100%;--ant-col-sm-flex:0 0 50%;--ant-col-md-flex:0 0 40%;--ant-col-lg-flex:0 0 20%;--ant-col-xl-flex:0 0 10%"
+    class="sue-col sue-col-xs-flex sue-col-sm-flex sue-col-md-flex sue-col-lg-flex sue-col-xl-flex css-var-test-id"
+    style="--sue-col-xs-flex:0 0 100%;--sue-col-sm-flex:0 0 50%;--sue-col-md-flex:0 0 40%;--sue-col-lg-flex:0 0 20%;--sue-col-xl-flex:0 0 10%"
   >
     Col
   </div>
   <div
-    class="ant-col ant-col-xs-flex ant-col-sm-flex ant-col-md-flex ant-col-lg-flex ant-col-xl-flex css-var-test-id"
-    style="--ant-col-xs-flex:0 0 100%;--ant-col-sm-flex:0 0 50%;--ant-col-md-flex:0 0 40%;--ant-col-lg-flex:0 0 20%;--ant-col-xl-flex:0 0 10%"
+    class="sue-col sue-col-xs-flex sue-col-sm-flex sue-col-md-flex sue-col-lg-flex sue-col-xl-flex css-var-test-id"
+    style="--sue-col-xs-flex:0 0 100%;--sue-col-sm-flex:0 0 50%;--sue-col-md-flex:0 0 40%;--sue-col-lg-flex:0 0 20%;--sue-col-xl-flex:0 0 10%"
   >
     Col
   </div>
   <div
-    class="ant-col ant-col-xs-flex ant-col-sm-flex ant-col-md-flex ant-col-lg-flex ant-col-xl-flex css-var-test-id"
-    style="--ant-col-xs-flex:0 0 100%;--ant-col-sm-flex:0 0 50%;--ant-col-md-flex:0 0 40%;--ant-col-lg-flex:0 0 20%;--ant-col-xl-flex:0 0 10%"
+    class="sue-col sue-col-xs-flex sue-col-sm-flex sue-col-md-flex sue-col-lg-flex sue-col-xl-flex css-var-test-id"
+    style="--sue-col-xs-flex:0 0 100%;--sue-col-sm-flex:0 0 50%;--sue-col-md-flex:0 0 40%;--sue-col-lg-flex:0 0 20%;--sue-col-xl-flex:0 0 10%"
   >
     Col
   </div>
   <div
-    class="ant-col ant-col-xs-flex ant-col-sm-flex ant-col-md-flex ant-col-lg-flex ant-col-xl-flex css-var-test-id"
-    style="--ant-col-xs-flex:0 0 100%;--ant-col-sm-flex:0 0 50%;--ant-col-md-flex:0 0 40%;--ant-col-lg-flex:0 0 20%;--ant-col-xl-flex:0 0 10%"
+    class="sue-col sue-col-xs-flex sue-col-sm-flex sue-col-md-flex sue-col-lg-flex sue-col-xl-flex css-var-test-id"
+    style="--sue-col-xs-flex:0 0 100%;--sue-col-sm-flex:0 0 50%;--sue-col-md-flex:0 0 40%;--sue-col-lg-flex:0 0 20%;--sue-col-xl-flex:0 0 10%"
   >
     Col
   </div>
   <div
-    class="ant-col ant-col-xs-flex ant-col-sm-flex ant-col-md-flex ant-col-lg-flex ant-col-xl-flex css-var-test-id"
-    style="--ant-col-xs-flex:0 0 100%;--ant-col-sm-flex:0 0 50%;--ant-col-md-flex:0 0 40%;--ant-col-lg-flex:0 0 20%;--ant-col-xl-flex:0 0 10%"
+    class="sue-col sue-col-xs-flex sue-col-sm-flex sue-col-md-flex sue-col-lg-flex sue-col-xl-flex css-var-test-id"
+    style="--sue-col-xs-flex:0 0 100%;--sue-col-sm-flex:0 0 50%;--sue-col-md-flex:0 0 40%;--sue-col-lg-flex:0 0 20%;--sue-col-xl-flex:0 0 10%"
   >
     Col
   </div>
   <div
-    class="ant-col ant-col-xs-flex ant-col-sm-flex ant-col-md-flex ant-col-lg-flex ant-col-xl-flex css-var-test-id"
-    style="--ant-col-xs-flex:0 0 100%;--ant-col-sm-flex:0 0 50%;--ant-col-md-flex:0 0 40%;--ant-col-lg-flex:0 0 20%;--ant-col-xl-flex:0 0 10%"
+    class="sue-col sue-col-xs-flex sue-col-sm-flex sue-col-md-flex sue-col-lg-flex sue-col-xl-flex css-var-test-id"
+    style="--sue-col-xs-flex:0 0 100%;--sue-col-sm-flex:0 0 50%;--sue-col-md-flex:0 0 40%;--sue-col-lg-flex:0 0 20%;--sue-col-xl-flex:0 0 10%"
   >
     Col
   </div>
   <div
-    class="ant-col ant-col-xs-flex ant-col-sm-flex ant-col-md-flex ant-col-lg-flex ant-col-xl-flex css-var-test-id"
-    style="--ant-col-xs-flex:0 0 100%;--ant-col-sm-flex:0 0 50%;--ant-col-md-flex:0 0 40%;--ant-col-lg-flex:0 0 20%;--ant-col-xl-flex:0 0 10%"
+    class="sue-col sue-col-xs-flex sue-col-sm-flex sue-col-md-flex sue-col-lg-flex sue-col-xl-flex css-var-test-id"
+    style="--sue-col-xs-flex:0 0 100%;--sue-col-sm-flex:0 0 50%;--sue-col-md-flex:0 0 40%;--sue-col-lg-flex:0 0 20%;--sue-col-xl-flex:0 0 10%"
   >
     Col
   </div>
   <div
-    class="ant-col ant-col-xs-flex ant-col-sm-flex ant-col-md-flex ant-col-lg-flex ant-col-xl-flex css-var-test-id"
-    style="--ant-col-xs-flex:0 0 100%;--ant-col-sm-flex:0 0 50%;--ant-col-md-flex:0 0 40%;--ant-col-lg-flex:0 0 20%;--ant-col-xl-flex:0 0 10%"
+    class="sue-col sue-col-xs-flex sue-col-sm-flex sue-col-md-flex sue-col-lg-flex sue-col-xl-flex css-var-test-id"
+    style="--sue-col-xs-flex:0 0 100%;--sue-col-sm-flex:0 0 50%;--sue-col-md-flex:0 0 40%;--sue-col-lg-flex:0 0 20%;--sue-col-xl-flex:0 0 10%"
   >
     Col
   </div>
   <div
-    class="ant-col ant-col-xs-flex ant-col-sm-flex ant-col-md-flex ant-col-lg-flex ant-col-xl-flex css-var-test-id"
-    style="--ant-col-xs-flex:0 0 100%;--ant-col-sm-flex:0 0 50%;--ant-col-md-flex:0 0 40%;--ant-col-lg-flex:0 0 20%;--ant-col-xl-flex:0 0 10%"
+    class="sue-col sue-col-xs-flex sue-col-sm-flex sue-col-md-flex sue-col-lg-flex sue-col-xl-flex css-var-test-id"
+    style="--sue-col-xs-flex:0 0 100%;--sue-col-sm-flex:0 0 50%;--sue-col-md-flex:0 0 40%;--sue-col-lg-flex:0 0 20%;--sue-col-xl-flex:0 0 10%"
   >
     Col
   </div>
@@ -1568,20 +1568,20 @@ exports[`renders components/grid/demo/responsive-flex.tsx correctly 1`] = `
 
 exports[`renders components/grid/demo/responsive-more.tsx correctly 1`] = `
 <div
-  class="ant-row css-var-test-id"
+  class="sue-row css-var-test-id"
 >
   <div
-    class="ant-col ant-col-xs-5 ant-col-xs-offset-1 ant-col-lg-6 ant-col-lg-offset-2 css-var-test-id"
+    class="sue-col sue-col-xs-5 sue-col-xs-offset-1 sue-col-lg-6 sue-col-lg-offset-2 css-var-test-id"
   >
     Col
   </div>
   <div
-    class="ant-col ant-col-xs-11 ant-col-xs-offset-1 ant-col-lg-6 ant-col-lg-offset-2 css-var-test-id"
+    class="sue-col sue-col-xs-11 sue-col-xs-offset-1 sue-col-lg-6 sue-col-lg-offset-2 css-var-test-id"
   >
     Col
   </div>
   <div
-    class="ant-col ant-col-xs-5 ant-col-xs-offset-1 ant-col-lg-6 ant-col-lg-offset-2 css-var-test-id"
+    class="sue-col sue-col-xs-5 sue-col-xs-offset-1 sue-col-lg-6 sue-col-lg-offset-2 css-var-test-id"
   >
     Col
   </div>
@@ -1590,15 +1590,15 @@ exports[`renders components/grid/demo/responsive-more.tsx correctly 1`] = `
 
 exports[`renders components/grid/demo/sort.tsx correctly 1`] = `
 <div
-  class="ant-row css-var-test-id"
+  class="sue-row css-var-test-id"
 >
   <div
-    class="ant-col ant-col-18 ant-col-push-6 css-var-test-id"
+    class="sue-col sue-col-18 sue-col-push-6 css-var-test-id"
   >
     col-18 col-push-6
   </div>
   <div
-    class="ant-col ant-col-6 ant-col-pull-18 css-var-test-id"
+    class="sue-col sue-col-6 sue-col-pull-18 css-var-test-id"
   >
     col-6 col-pull-18
   </div>

@@ -158,7 +158,7 @@ const showSearch = {
 </template>
 ```
 ### 查询模式 - 确定类目
-[查询模式: 确定类目](https://ant.design/docs/spec/reaction#lookup-patterns) 示例。
+查询模式：确定类目示例。
 ```vue
 <script setup lang="ts">
 
@@ -180,7 +180,7 @@ function renderTitle(title: string) {
       h(
         'a',
         {
-          href: 'https://www.google.com/search?q=antd',
+          href: '#',
           target: '_blank',
           rel: 'noopener noreferrer',
         },
@@ -273,7 +273,7 @@ const options = [
 </style>
 ```
 ### 查询模式 - 不确定类目
-[查询模式: 不确定类目](https://ant.design/docs/spec/reaction#lookup-patterns) 示例。
+查询模式：不确定类目示例。
 ```vue
 <script setup lang="ts">
 import { h, ref } from 'vue'
@@ -299,7 +299,7 @@ function searchResult(query: string) {
             h(
               'a',
               {
-                href: `https://s.taobao.com/search?q=${query}`,
+                href: `#`,
                 target: '_blank',
                 rel: 'noopener noreferrer',
               },

@@ -30,17 +30,17 @@ const App: React.FC = () => (
       <Input style={{ width: '30%' }} defaultValue="26888888" />
     </Space.Compact>
     <Space.Compact block size="small">
-      <Input style={{ width: 'calc(100% - 200px)' }} defaultValue="https://ant.design" />
+      <Input style={{ width: 'calc(100% - 200px)' }} defaultValue="https://design.example" />
       <Button type="primary">Submit</Button>
     </Space.Compact>
     <Space.Compact block>
-      <Input style={{ width: 'calc(100% - 200px)' }} defaultValue="https://ant.design" />
+      <Input style={{ width: 'calc(100% - 200px)' }} defaultValue="https://design.example" />
       <Button type="primary">Submit</Button>
     </Space.Compact>
     <Space.Compact block>
       <Input
         style={{ width: 'calc(100% - 200px)' }}
-        defaultValue="git@github.com:ant-design/ant-design.git"
+        defaultValue="git@git.internal.example:design-web.git"
       />
       <Tooltip title="copy git url">
         <Button icon={<CopyIcon  />} />

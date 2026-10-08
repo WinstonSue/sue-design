@@ -69,7 +69,7 @@ function handleCollapse(collapsed: boolean, type: string) {
         </div>
       </sue-layout-content>
       <sue-layout-footer class="responsive-footer">
-        Antdv Next ©{{ year }} Created by Ant UED
+        Sue Design ©{{ year }} Created by Sue Design
       </sue-layout-footer>
     </sue-layout>
   </sue-layout>

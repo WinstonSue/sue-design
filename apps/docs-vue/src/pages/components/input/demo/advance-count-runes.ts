@@ -82,16 +82,14 @@ function nextUnits(i: number, string: string): number {
 
   // Country flags are comprised of two regional indicator symbols,
   // each represented by a surrogate pair.
-  // See http://emojipedia.org/flags/
-  // If both pairs are regional indicator symbols, take 4
+    // If both pairs are regional indicator symbols, take 4
   if (current && isRegionalIndicator(current) && isRegionalIndicator(nextPair)) {
     return 4
   }
 
   // If the next pair make a Fitzpatrick skin tone
   // modifier, take 4
-  // See http://emojipedia.org/modifiers/
-  // Technically, only some code points are meant to be
+    // Technically, only some code points are meant to be
   // combined with the skin tone modifiers. This function
   // does not check the current pair to see if it is
   // one of them.

@@ -14,7 +14,7 @@ type Warning = (valid: boolean, component: string, message?: string) => void
 let _warning: Warning = noop
 if (isDev) {
   _warning = (valid, component, message) => {
-    rcWarning(valid, `[antd: ${component}] ${message}`)
+    rcWarning(valid, `[sue: ${component}] ${message}`)
 
     // StrictMode will inject console which will not throw warning in React 17.
     if (isDev) {

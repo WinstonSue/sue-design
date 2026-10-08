@@ -1,4 +1,4 @@
-import type { AntdvMenuItem } from './interface'
+import type { DocsMenuItem } from './interface'
 import type { Menu } from '@/locales/zh-CN/menu'
 import type { InnerLocale } from '@/utils/locale'
 import locales from '@/locales'
@@ -45,7 +45,7 @@ export const docsMenuLocales: Record<string, Record<InnerLocale, string>> = (() 
   return result
 })()
 
-export const docsMenus: Record<string, AntdvMenuItem[]> = {
+export const docsMenus: Record<string, DocsMenuItem[]> = {
   '/docs/vue': [
     {
       key: '/docs/vue/introduce',

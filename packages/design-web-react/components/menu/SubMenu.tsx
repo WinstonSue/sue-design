@@ -32,7 +32,6 @@ const SubMenu: React.FC<SubMenuProps> = (props) => {
       );
   } else {
     // inline-collapsed.md demo 依赖 span 来隐藏文字,有 icon 属性，则内部包裹一个 span
-    // ref: https://github.com/ant-design/ant-design/pull/23456
     const titleIsSpan = React.isValidElement(title) && title.type === 'span';
     titleNode = (
       <>
@@ -68,7 +67,6 @@ const SubMenu: React.FC<SubMenuProps> = (props) => {
         )}
         popupStyle={{
           zIndex,
-          // fix: https://github.com/ant-design/ant-design/issues/47826#issuecomment-2360737237
           ...props.popupStyle,
           ...styles?.popup?.root,
         }}

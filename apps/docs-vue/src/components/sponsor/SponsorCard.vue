@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { Heart } from '@lucide/vue'
 import type { Sponsor, SponsorLocale } from '@/config/sponsors'
-import { Heart } from '@sue/design-web-vue'
 import { computed } from 'vue'
 import { useRouter } from 'vue-router'
 import { getSponsorDescription, getSponsorUrl } from '@/config/sponsors'
@@ -50,7 +49,7 @@ function goBecomeSponsor() {
     </div>
     <div class="sue-doc-sponsor-card-footer">
       <span class="sue-doc-sponsor-card-label">
-        <Heart class="sue-doc-sponsor-card-heart" />
+        <Heart class="sue-doc-sponsor-card-heart" size="1em" />
         {{ isZh ? '赞助商' : 'Sponsor' }}
       </span>
       <div class="sue-doc-sponsor-card-actions">
@@ -146,6 +145,8 @@ function goBecomeSponsor() {
 .sue-doc-sponsor-card-heart {
   color: #ff4d4f;
   font-size: 12px;
+  width: 1em;
+  height: 1em;
 }
 
 .sue-doc-sponsor-card-actions {

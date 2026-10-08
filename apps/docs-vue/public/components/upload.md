@@ -38,7 +38,7 @@ const onChange: UploadEmits['change'] = (info) => {
   <sue-upload
     v-model:file-list="fileList"
     name="file"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :headers="{
       authorization: 'authorization-text',
     }"
@@ -56,7 +56,7 @@ const onChange: UploadEmits['change'] = (info) => {
 ### Avatar
 Click to upload user's avatar, and validate size and format of picture with `beforeUpload`.
 
-> The return value of function `beforeUpload` can be a Promise to check asynchronously. [demo](https://upload-react-component.vercel.app/demo/before-upload#beforeupload)
+> The return value of function `beforeUpload` can be a Promise to check asynchronously. [demo](#)
 ```vue
 <script setup lang="ts">
 import { Loader2, Plus } from '@lucide/vue'
@@ -119,7 +119,7 @@ const handleChange: UploadEmits['change'] = async (info) => {
       list-type="picture-card"
       class="avatar-uploader"
       :show-upload-list="false"
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :before-upload="beforeUpload"
       @change="handleChange"
     >
@@ -144,7 +144,7 @@ const handleChange: UploadEmits['change'] = async (info) => {
       list-type="picture-circle"
       class="avatar-uploader"
       :show-upload-list="false"
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :before-upload="beforeUpload"
       @change="handleChange"
     >
@@ -178,21 +178,21 @@ const defaultFileList: UploadFile[] = [
     uid: '1',
     name: 'xxx.png',
     status: 'uploading',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
     percent: 33,
   },
   {
     uid: '2',
     name: 'yyy.png',
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
     name: 'zzz.png',
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -205,7 +205,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :default-file-list="defaultFileList"
     @change="handleChange"
   >
@@ -236,32 +236,32 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-3',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-4',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-xxx',
     percent: 50,
     name: 'image.png',
     status: 'uploading',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-5',
@@ -305,7 +305,7 @@ function handleAfterOpenChange(visible: boolean) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-card"
     @preview="handlePreview"
     @change="handleChange"
@@ -349,14 +349,14 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-xxx',
     percent: 50,
     name: 'image.png',
     status: 'uploading',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-5',
@@ -401,7 +401,7 @@ function handleAfterOpenChange(visible: boolean) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-circle"
     @preview="handlePreview"
     @change="handleChange"
@@ -445,7 +445,7 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'xxx.png',
     status: 'done',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
   },
 ])
 
@@ -467,7 +467,7 @@ const handleChange: UploadEmits['change'] = (info) => {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     multiple
     :file-list="fileList"
     @change="handleChange"
@@ -514,7 +514,7 @@ const handleDrop: UploadEmits['drop'] = (event) => {
   <sue-upload-dragger
     name="file"
     multiple
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     @change="handleChange"
     @drop="handleDrop"
   >
@@ -557,7 +557,7 @@ const handleChange: UploadEmits['change'] = (info) => {
   <sue-upload
     name="file"
     pastable
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :headers="{
       authorization: 'authorization-text',
     }"
@@ -581,7 +581,7 @@ import { Upload as UploadIcon } from '@lucide/vue'
 </script>
 
 <template>
-  <sue-upload action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload" directory>
+  <sue-upload action="/upload" directory>
     <sue-button>
       <template #icon>
         <UploadIcon  />
@@ -605,16 +605,10 @@ const fileList = ref<UploadFile[]>([])
 const uploading = ref(false)
 
 function handleUpload() {
-  const formData = new FormData()
-  fileList.value.forEach((file) => {
-    formData.append('files[]', file as File)
-  })
   uploading.value = true
-  fetch('https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload', {
-    method: 'POST',
-    body: formData,
+  new Promise((resolve) => {
+    window.setTimeout(resolve, 240)
   })
-    .then(res => res.json())
     .then(() => {
       fileList.value = []
       message.success('upload successfully.')
@@ -712,8 +706,8 @@ const defaultFileList: UploadFile[] = [
     uid: '-1',
     name: 'yyy.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
-    thumbUrl: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
+    thumbUrl: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
@@ -725,7 +719,7 @@ const defaultFileList: UploadFile[] = [
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture"
     :default-file-list="defaultFileList"
   >
@@ -747,18 +741,13 @@ import type { UploadProps } from '@sue/design-web-vue'
 
 const previewFile: UploadProps['previewFile'] = (file) => {
   console.log('Your upload file:', file)
-  return fetch('https://next.json-generator.com/api/json/get/4ytyBoLK8', {
-    method: 'POST',
-    body: file as BodyInit,
-  })
-    .then(res => res.json())
-    .then(({ thumbnail }) => thumbnail)
+  return Promise.resolve('/demo/placeholder.svg')
 }
 </script>
 
 <template>
   <sue-upload
-    action="//jsonplaceholder.typicode.com/posts/"
+    action="/upload"
     list-type="picture"
     :preview-file="previewFile"
   >
@@ -782,7 +771,7 @@ import { Upload as UploadIcon } from '@lucide/vue'
 <template>
   <sue-space direction="vertical" style="width: 100%" size="large">
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       list-type="picture"
       :max-count="1"
     >
@@ -794,7 +783,7 @@ import { Upload as UploadIcon } from '@lucide/vue'
       </sue-button>
     </sue-upload>
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       list-type="picture"
       :max-count="3"
       multiple
@@ -836,7 +825,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
         ctx.fillStyle = 'red'
         ctx.textBaseline = 'middle'
         ctx.font = '33px Arial'
-        ctx.fillText('Antdv Next', 20, 20)
+        ctx.fillText('Sue Design', 20, 20)
         canvas.toBlob((result) => {
           if (result) {
             resolve(result)
@@ -853,7 +842,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture"
     :before-upload="beforeUpload"
   >
@@ -892,7 +881,7 @@ function mockOSSData() {
   return Promise.resolve({
     dir: 'user-dir/',
     expire: '1577811661',
-    host: 'https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload',
+    host: '/upload',
     accessId: 'c2hhb2RhaG9uZw==',
     policy: 'eGl4aWhhaGFrdWt1ZGFkYQ==',
     signature: 'ZGFob25nc2hhbw==',
@@ -989,13 +978,13 @@ const fileList = ref<UploadFile[]>([
     uid: '-2',
     name: 'pdf.pdf',
     status: 'done',
-    url: 'http://cdn07.foxitsoftware.cn/pub/foxit/cpdf/FoxitCompanyProfile.pdf',
+    url: '/demo/sample.pdf',
   },
   {
     uid: '-3',
     name: 'doc.doc',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.doc',
+    url: '/demo/sample.doc',
   },
   {
     uid: '-4',
@@ -1077,7 +1066,7 @@ const iconRender: UploadProps['iconRender'] = (file, listType) => {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-card"
     :on-preview="handlePreview"
     :icon-render="iconRender"
@@ -1120,14 +1109,14 @@ const defaultFileList: UploadFile[] = [
     size: 1234567,
     status: 'done',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '2',
     name: 'yyy.png',
     size: 1234567,
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
@@ -1135,7 +1124,7 @@ const defaultFileList: UploadFile[] = [
     size: 1234567,
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -1160,7 +1149,7 @@ const showUploadList: UploadProps['showUploadList'] = {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :default-file-list="defaultFileList"
     :show-upload-list="showUploadList"
     @change="handleChange"
@@ -1194,25 +1183,25 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image1.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
     name: 'image2.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-3',
     name: 'image3.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-4',
     name: 'image4.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-5',
@@ -1256,7 +1245,7 @@ function handleDrop(overUid: string, event: DragEvent) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     @change="handleChange"
   >
     <template #itemRender="{ originNode, file }">
@@ -1305,7 +1294,7 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
 ])
 
@@ -1378,7 +1367,7 @@ async function handlePreview(file: UploadFile) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-card"
     :before-upload="beforeUpload"
     :on-preview="handlePreview"
@@ -1419,7 +1408,7 @@ function formatPercent(percent?: number) {
 <template>
   <sue-upload
     name="file"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :headers="{
       authorization: 'authorization-text',
     }"
@@ -1480,21 +1469,21 @@ const defaultFileList: UploadFile[] = [
     uid: '1',
     name: 'xxx.png',
     status: 'uploading',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
     percent: 33,
   },
   {
     uid: '2',
     name: 'yyy.png',
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
     name: 'zzz.png',
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -1508,7 +1497,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 <template>
   <sue-flex gap="large" vertical>
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :classes="classes"
       :default-file-list="defaultFileList"
       :styles="stylesObject"
@@ -1522,7 +1511,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
       </sue-button>
     </sue-upload>
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :classes="classes"
       :default-file-list="defaultFileList"
       :styles="stylesFn"
@@ -1558,21 +1547,21 @@ const defaultFileList: UploadFile[] = [
     uid: '1',
     name: 'xxx.png',
     status: 'uploading',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
     percent: 33,
   },
   {
     uid: '2',
     name: 'yyy.png',
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
     name: 'zzz.png',
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -1594,7 +1583,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
     }"
   >
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :default-file-list="defaultFileList"
       @change="handleChange"
     >

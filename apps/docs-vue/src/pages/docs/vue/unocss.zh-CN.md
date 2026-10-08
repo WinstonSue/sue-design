@@ -12,9 +12,9 @@ title: UnoCSS
 </template>
 ```
 
-如果你希望在 `@sue/design-web-vue` 项目里使用原子化工具类，并且让这些工具类直接映射到 Ant Design 的 CSS 变量体系，可以使用 `@sue/design-web-vue/unocss`。
+如果你希望在 `@sue/design-web-vue` 项目里使用原子化工具类，并且让这些工具类直接映射到 Sue Design 的 CSS 变量体系，可以使用 `@sue/design-web-vue/unocss`。
 
-这个包提供了面向 Ant Design 设计 Token 的 UnoCSS 预设，适合希望继续使用 UnoCSS / Wind 风格语法，同时保持运行时主题切换能力的项目。
+这个包提供了面向 Sue Design 设计 Token 的 UnoCSS 预设，适合希望继续使用 UnoCSS / Wind 风格语法，同时保持运行时主题切换能力的项目。
 
 ## 版本兼容
 
@@ -187,12 +187,12 @@ export default defineConfig({
 
 > `allowUnprefixed: false` 只关闭旧裸写法，**不会改变** `theme.colors.primary` 等键的命名。`sue-bg-primary` 与 `bg-ant-primary` 仍然可用。
 
-## 间距 token（与 antdv 1.3.0 对齐）
+## 间距 token（与 Sue Design 1.3.0 对齐）
 
 - Padding：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`
 - Margin：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`、`xxl`
 
-> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 antdv 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @sue/design-web-vue，请固定 `@sue/design-web-vue/unocss` 在 1.0.x。
+> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 Sue Design 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @sue/design-web-vue，请固定 `@sue/design-web-vue/unocss` 在 1.0.x。
 
 ## 工具类示例
 
@@ -260,7 +260,7 @@ export default defineConfig({
 
 ## 1.3.0 新增的 token（1.1.0 起可用）
 
-完整的语义 token 都已对齐 antdv 1.3.0：
+完整的语义 token 都已对齐 Sue Design 1.3.0：
 
 - Primary / Success / Warning / Error / Info 每个语义色都提供 `*-bg`、`*-bg-hover`、`*-border`、`*-border-hover`、`*-hover`、`*`、`*-active`、`*-text`、`*-text-hover`、`*-text-active` 十档
 - Error 独有：`error-bg-filled-hover`、`error-bg-active`、`error-affix`
@@ -274,7 +274,7 @@ export default defineConfig({
 
 ## 主题与变量说明
 
-这个预设本质上是把工具类映射到 Ant Design 的 CSS 变量，例如颜色、圆角、阴影和字号都会跟随当前主题变量变化。
+这个预设本质上是把工具类映射到 Sue Design 的 CSS 变量，例如颜色、圆角、阴影和字号都会跟随当前主题变量变化。
 
 因此在使用时，建议确保应用已经正确接入 `ConfigProvider`，并按需结合 [定制主题](/docs/vue/customize-theme) 调整设计 Token。
 
@@ -285,4 +285,4 @@ export default defineConfig({
 - `allowUnprefixed` 默认是 `true`，但在下一个 major 中会改为 `false`，推荐尽早迁移到 `a-*` 或 `*-ant-*` 写法。
 - `allowUnprefixed: false` 仅关闭裸写法，**不会改变** theme key 结构（`colors.primary` 始终是 `colors.primary`）。
 - `antPrefix` 默认是 `ant`，如果你自定义了 `prefixCls` 或 CSS 变量前缀，需要同步调整这里的配置。
-- `tokenPrefix` 默认是 `ant`，可改为其他值（如 `antd`）来定制 namespace；置空字符串则关闭 namespace 安全模式。
+- `tokenPrefix` 默认是 `ant`，可改为其他值（如 `Sue Design`）来定制 namespace；置空字符串则关闭 namespace 安全模式。

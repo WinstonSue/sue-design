@@ -17,7 +17,6 @@ describe('DatePicker.typescript', () => {
     expect(datePicker).toBeTruthy();
   });
 
-  // https://github.com/ant-design/ant-design/issues/33417
   it('DatePicker ref methods with forwardRef', () => {
     const datePicker = (
       <DatePicker
@@ -78,7 +77,6 @@ describe('DatePicker.typescript', () => {
     expect(datePicker).toBeTruthy();
   });
 
-  // https://github.com/ant-design/ant-design/issues/49198
   it('DatePicker should accept only single value if multiple is explicitly false', () => {
     const mockSingleValue = dayjs();
     const mockOnChange = jest.fn<void, [Dayjs | null, string | null]>();

@@ -2,54 +2,54 @@
 
 exports[`Directory Tree DirectoryTree should expend all when use treeData and defaultExpandAll is true 1`] = `
 <div
-  class="ant-tree ant-tree-block-node ant-tree-directory css-var-root"
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -68,15 +68,15 @@ exports[`Directory Tree DirectoryTree should expend all when use treeData and de
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="Folder"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -95,7 +95,7 @@ exports[`Directory Tree DirectoryTree should expend all when use treeData and de
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 Folder
               </span>
@@ -105,25 +105,25 @@ exports[`Directory Tree DirectoryTree should expend all when use treeData and de
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -142,15 +142,15 @@ exports[`Directory Tree DirectoryTree should expend all when use treeData and de
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="Folder2"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -169,7 +169,7 @@ exports[`Directory Tree DirectoryTree should expend all when use treeData and de
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 Folder2
               </span>
@@ -178,35 +178,35 @@ exports[`Directory Tree DirectoryTree should expend all when use treeData and de
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-2"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="File"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="file"
-                  class="anticon anticon-file"
+                  class="sue-icon sue-icon-file"
                   role="img"
                 >
                   <svg
@@ -225,7 +225,7 @@ exports[`Directory Tree DirectoryTree should expend all when use treeData and de
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 File
               </span>
@@ -240,54 +240,54 @@ exports[`Directory Tree DirectoryTree should expend all when use treeData and de
 
 exports[`Directory Tree defaultExpandAll 1`] = `
 <div
-  class="ant-tree ant-tree-block-node ant-tree-directory css-var-root"
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -306,15 +306,15 @@ exports[`Directory Tree defaultExpandAll 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -333,7 +333,7 @@ exports[`Directory Tree defaultExpandAll 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -342,32 +342,32 @@ exports[`Directory Tree defaultExpandAll 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -386,7 +386,7 @@ exports[`Directory Tree defaultExpandAll 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -395,32 +395,32 @@ exports[`Directory Tree defaultExpandAll 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -439,7 +439,7 @@ exports[`Directory Tree defaultExpandAll 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -449,21 +449,21 @@ exports[`Directory Tree defaultExpandAll 1`] = `
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -482,15 +482,15 @@ exports[`Directory Tree defaultExpandAll 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -509,7 +509,7 @@ exports[`Directory Tree defaultExpandAll 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -518,32 +518,32 @@ exports[`Directory Tree defaultExpandAll 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-1-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -562,7 +562,7 @@ exports[`Directory Tree defaultExpandAll 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -571,32 +571,32 @@ exports[`Directory Tree defaultExpandAll 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-1-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -615,7 +615,7 @@ exports[`Directory Tree defaultExpandAll 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -630,54 +630,54 @@ exports[`Directory Tree defaultExpandAll 1`] = `
 
 exports[`Directory Tree defaultExpandParent 1`] = `
 <div
-  class="ant-tree ant-tree-block-node ant-tree-directory css-var-root"
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_close"
+              class="sue-tree-switcher sue-tree-switcher_close"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -696,15 +696,15 @@ exports[`Directory Tree defaultExpandParent 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-close"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder"
-                  class="anticon anticon-folder"
+                  class="sue-icon sue-icon-folder"
                   role="img"
                 >
                   <svg
@@ -723,7 +723,7 @@ exports[`Directory Tree defaultExpandParent 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -733,21 +733,21 @@ exports[`Directory Tree defaultExpandParent 1`] = `
             aria-disabled="false"
             aria-expanded="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_close"
+              class="sue-tree-switcher sue-tree-switcher_close"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -766,15 +766,15 @@ exports[`Directory Tree defaultExpandParent 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-close"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder"
-                  class="anticon anticon-folder"
+                  class="sue-icon sue-icon-folder"
                   role="img"
                 >
                   <svg
@@ -793,7 +793,7 @@ exports[`Directory Tree defaultExpandParent 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -808,54 +808,54 @@ exports[`Directory Tree defaultExpandParent 1`] = `
 
 exports[`Directory Tree defaultExpandParent with false 1`] = `
 <div
-  class="ant-tree ant-tree-block-node ant-tree-directory css-var-root"
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_close"
+              class="sue-tree-switcher sue-tree-switcher_close"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -874,15 +874,15 @@ exports[`Directory Tree defaultExpandParent with false 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-close"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder"
-                  class="anticon anticon-folder"
+                  class="sue-icon sue-icon-folder"
                   role="img"
                 >
                   <svg
@@ -901,7 +901,7 @@ exports[`Directory Tree defaultExpandParent with false 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -911,21 +911,21 @@ exports[`Directory Tree defaultExpandParent with false 1`] = `
             aria-disabled="false"
             aria-expanded="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_close"
+              class="sue-tree-switcher sue-tree-switcher_close"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -944,15 +944,15 @@ exports[`Directory Tree defaultExpandParent with false 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-close"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder"
-                  class="anticon anticon-folder"
+                  class="sue-icon sue-icon-folder"
                   role="img"
                 >
                   <svg
@@ -971,7 +971,7 @@ exports[`Directory Tree defaultExpandParent with false 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -986,54 +986,54 @@ exports[`Directory Tree defaultExpandParent with false 1`] = `
 
 exports[`Directory Tree expand with state control click 1`] = `
 <div
-  class="ant-tree ant-tree-block-node ant-tree-directory css-var-root"
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="true"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-selected ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -1052,15 +1052,15 @@ exports[`Directory Tree expand with state control click 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open ant-tree-node-selected"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open sue-tree-node-selected"
               title="parent"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -1079,7 +1079,7 @@ exports[`Directory Tree expand with state control click 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 parent
               </span>
@@ -1088,32 +1088,32 @@ exports[`Directory Tree expand with state control click 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="children"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder"
-                  class="anticon anticon-folder"
+                  class="sue-icon sue-icon-folder"
                   role="img"
                 >
                   <svg
@@ -1132,7 +1132,7 @@ exports[`Directory Tree expand with state control click 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 children
               </span>
@@ -1147,54 +1147,54 @@ exports[`Directory Tree expand with state control click 1`] = `
 
 exports[`Directory Tree expand with state control doubleClick 1`] = `
 <div
-  class="ant-tree ant-tree-block-node ant-tree-directory css-var-root"
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -1213,15 +1213,15 @@ exports[`Directory Tree expand with state control doubleClick 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="parent"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -1240,7 +1240,7 @@ exports[`Directory Tree expand with state control doubleClick 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 parent
               </span>
@@ -1249,32 +1249,32 @@ exports[`Directory Tree expand with state control doubleClick 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="children"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder"
-                  class="anticon anticon-folder"
+                  class="sue-icon sue-icon-folder"
                   role="img"
                 >
                   <svg
@@ -1293,7 +1293,7 @@ exports[`Directory Tree expand with state control doubleClick 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 children
               </span>
@@ -1308,54 +1308,54 @@ exports[`Directory Tree expand with state control doubleClick 1`] = `
 
 exports[`Directory Tree expandedKeys update 1`] = `
 <div
-  class="ant-tree ant-tree-block-node ant-tree-directory css-var-root"
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_close"
+              class="sue-tree-switcher sue-tree-switcher_close"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -1374,15 +1374,15 @@ exports[`Directory Tree expandedKeys update 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-close"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder"
-                  class="anticon anticon-folder"
+                  class="sue-icon sue-icon-folder"
                   role="img"
                 >
                   <svg
@@ -1401,7 +1401,7 @@ exports[`Directory Tree expandedKeys update 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -1411,21 +1411,21 @@ exports[`Directory Tree expandedKeys update 1`] = `
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -1444,15 +1444,15 @@ exports[`Directory Tree expandedKeys update 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -1471,7 +1471,7 @@ exports[`Directory Tree expandedKeys update 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -1480,32 +1480,32 @@ exports[`Directory Tree expandedKeys update 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-1-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder"
-                  class="anticon anticon-folder"
+                  class="sue-icon sue-icon-folder"
                   role="img"
                 >
                   <svg
@@ -1524,7 +1524,7 @@ exports[`Directory Tree expandedKeys update 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -1533,32 +1533,32 @@ exports[`Directory Tree expandedKeys update 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-1-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder"
-                  class="anticon anticon-folder"
+                  class="sue-icon sue-icon-folder"
                   role="img"
                 >
                   <svg
@@ -1577,7 +1577,7 @@ exports[`Directory Tree expandedKeys update 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -1592,54 +1592,54 @@ exports[`Directory Tree expandedKeys update 1`] = `
 
 exports[`Directory Tree group select 1`] = `
 <div
-  class="ant-tree ant-tree-block-node ant-tree-directory css-var-root"
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="true"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-selected"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -1658,15 +1658,15 @@ exports[`Directory Tree group select 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open ant-tree-node-selected"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open sue-tree-node-selected"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -1685,7 +1685,7 @@ exports[`Directory Tree group select 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -1694,32 +1694,32 @@ exports[`Directory Tree group select 1`] = `
           <div
             aria-disabled="false"
             aria-selected="true"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-selected ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal ant-tree-node-selected"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal sue-tree-node-selected"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -1738,7 +1738,7 @@ exports[`Directory Tree group select 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -1747,32 +1747,32 @@ exports[`Directory Tree group select 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -1791,7 +1791,7 @@ exports[`Directory Tree group select 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -1801,21 +1801,21 @@ exports[`Directory Tree group select 1`] = `
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -1834,15 +1834,15 @@ exports[`Directory Tree group select 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -1861,7 +1861,7 @@ exports[`Directory Tree group select 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -1870,32 +1870,32 @@ exports[`Directory Tree group select 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-1-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -1914,7 +1914,7 @@ exports[`Directory Tree group select 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -1923,32 +1923,32 @@ exports[`Directory Tree group select 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-1-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -1967,7 +1967,7 @@ exports[`Directory Tree group select 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -1982,54 +1982,54 @@ exports[`Directory Tree group select 1`] = `
 
 exports[`Directory Tree group select 2`] = `
 <div
-  class="ant-tree ant-tree-block-node ant-tree-directory css-var-root"
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="true"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-selected"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -2048,15 +2048,15 @@ exports[`Directory Tree group select 2`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open ant-tree-node-selected"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open sue-tree-node-selected"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -2075,7 +2075,7 @@ exports[`Directory Tree group select 2`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -2084,32 +2084,32 @@ exports[`Directory Tree group select 2`] = `
           <div
             aria-disabled="false"
             aria-selected="true"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-selected ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal ant-tree-node-selected"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal sue-tree-node-selected"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -2128,7 +2128,7 @@ exports[`Directory Tree group select 2`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -2137,32 +2137,32 @@ exports[`Directory Tree group select 2`] = `
           <div
             aria-disabled="false"
             aria-selected="true"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-selected ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal ant-tree-node-selected"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal sue-tree-node-selected"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -2181,7 +2181,7 @@ exports[`Directory Tree group select 2`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -2191,21 +2191,21 @@ exports[`Directory Tree group select 2`] = `
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="true"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-selected ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -2224,15 +2224,15 @@ exports[`Directory Tree group select 2`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open ant-tree-node-selected"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open sue-tree-node-selected"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -2251,7 +2251,7 @@ exports[`Directory Tree group select 2`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -2260,32 +2260,32 @@ exports[`Directory Tree group select 2`] = `
           <div
             aria-disabled="false"
             aria-selected="true"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-selected ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-1-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal ant-tree-node-selected"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal sue-tree-node-selected"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -2304,7 +2304,7 @@ exports[`Directory Tree group select 2`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -2313,32 +2313,32 @@ exports[`Directory Tree group select 2`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-1-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -2357,7 +2357,7 @@ exports[`Directory Tree group select 2`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -2372,33 +2372,33 @@ exports[`Directory Tree group select 2`] = `
 
 exports[`Directory Tree rtl render component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-tree ant-tree-icon-hide ant-tree-rtl css-var-root"
+  class="sue-tree sue-tree-icon-hide sue-tree-rtl css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         />
       </div>
@@ -2409,33 +2409,33 @@ exports[`Directory Tree rtl render component should be rendered correctly in RTL
 
 exports[`Directory Tree rtl render component should be rendered correctly in RTL direction 2`] = `
 <div
-  class="ant-tree ant-tree-block-node ant-tree-rtl ant-tree-directory ant-tree-directory-rtl css-var-root"
+  class="sue-tree sue-tree-block-node sue-tree-rtl sue-tree-directory sue-tree-directory-rtl css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         />
       </div>
@@ -2446,54 +2446,54 @@ exports[`Directory Tree rtl render component should be rendered correctly in RTL
 
 exports[`Directory Tree selectedKeys update 1`] = `
 <div
-  class="ant-tree ant-tree-block-node ant-tree-directory css-var-root"
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -2512,15 +2512,15 @@ exports[`Directory Tree selectedKeys update 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -2539,7 +2539,7 @@ exports[`Directory Tree selectedKeys update 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -2548,32 +2548,32 @@ exports[`Directory Tree selectedKeys update 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -2592,7 +2592,7 @@ exports[`Directory Tree selectedKeys update 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -2601,32 +2601,32 @@ exports[`Directory Tree selectedKeys update 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -2645,7 +2645,7 @@ exports[`Directory Tree selectedKeys update 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -2655,21 +2655,21 @@ exports[`Directory Tree selectedKeys update 1`] = `
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="caret-down"
-                class="anticon anticon-caret-down ant-tree-switcher-icon"
+                class="sue-icon sue-icon-caret-down sue-tree-switcher-icon"
                 role="img"
               >
                 <svg
@@ -2688,15 +2688,15 @@ exports[`Directory Tree selectedKeys update 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -2715,7 +2715,7 @@ exports[`Directory Tree selectedKeys update 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -2724,32 +2724,32 @@ exports[`Directory Tree selectedKeys update 1`] = `
           <div
             aria-disabled="false"
             aria-selected="true"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-selected ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-1-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal ant-tree-node-selected"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal sue-tree-node-selected"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -2768,7 +2768,7 @@ exports[`Directory Tree selectedKeys update 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -2777,32 +2777,32 @@ exports[`Directory Tree selectedKeys update 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-1-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 <span
                   aria-label="folder-open"
-                  class="anticon anticon-folder-open"
+                  class="sue-icon sue-icon-folder-open"
                   role="img"
                 >
                   <svg
@@ -2821,7 +2821,7 @@ exports[`Directory Tree selectedKeys update 1`] = `
                 </span>
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>

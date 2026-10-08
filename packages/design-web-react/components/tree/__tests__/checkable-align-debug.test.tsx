@@ -7,25 +7,25 @@ import type { DataNode } from '../index';
 
 /** Relevant css vars on the tree root (when using component token overrides they should differ). */
 function snapshotTreeCssVars(container: HTMLElement) {
-  const root = container.querySelector<HTMLElement>('.ant-tree');
+  const root = container.querySelector<HTMLElement>('.sue-tree');
   if (!root) {
-    return { error: 'missing .ant-tree' };
+    return { error: 'missing .sue-tree' };
   }
   const cs = getComputedStyle(root);
   return {
-    titleHeight: cs.getPropertyValue('--ant-tree-title-height').trim(),
-    controlInteractiveSize: cs.getPropertyValue('--ant-control-interactive-size').trim(),
+    titleHeight: cs.getPropertyValue('--sue-tree-title-height').trim(),
+    controlInteractiveSize: cs.getPropertyValue('--sue-control-interactive-size').trim(),
   };
 }
 
 /** Snapshot flex alignment helpers for every treenode that renders a checkbox. */
 function snapshotCheckboxLayout(container: HTMLElement) {
-  const rows = [...container.querySelectorAll('.ant-tree-treenode')].filter((el) =>
-    el.querySelector('.ant-tree-checkbox'),
+  const rows = [...container.querySelectorAll('.sue-tree-treenode')].filter((el) =>
+    el.querySelector('.sue-tree-checkbox'),
   );
 
   return rows.map((row, index) => {
-    const checkbox = row.querySelector<HTMLElement>('.ant-tree-checkbox');
+    const checkbox = row.querySelector<HTMLElement>('.sue-tree-checkbox');
     if (!checkbox) {
       return { index, error: 'missing checkbox' };
     }

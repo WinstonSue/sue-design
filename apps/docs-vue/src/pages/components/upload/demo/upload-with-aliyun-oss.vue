@@ -29,7 +29,7 @@ function mockOSSData() {
   return Promise.resolve({
     dir: 'user-dir/',
     expire: '1577811661',
-    host: 'https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload',
+    host: '/upload',
     accessId: 'c2hhb2RhaG9uZw==',
     policy: 'eGl4aWhhaGFrdWt1ZGFkYQ==',
     signature: 'ZGFob25nc2hhbw==',

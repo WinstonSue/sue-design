@@ -1,5 +1,5 @@
 import type { ThemeConfig } from '@sue/design-web-vue'
-import { theme as antdvTheme } from '@sue/design-web-vue'
+import { theme as sueTheme } from '@sue/design-web-vue'
 
 const MINIMAL_THEME_IMPORTS = `import { ConfigProvider, theme } from '@sue/design-web-vue'`
 
@@ -115,11 +115,11 @@ function getAlgorithmStr(algorithm: ThemeConfig['algorithm']): string | null {
     return `[${algoStrs.join(', ')}]`
   }
 
-  if (algorithm === antdvTheme.defaultAlgorithm)
+  if (algorithm === sueTheme.defaultAlgorithm)
     return 'theme.defaultAlgorithm'
-  if (algorithm === antdvTheme.darkAlgorithm)
+  if (algorithm === sueTheme.darkAlgorithm)
     return 'theme.darkAlgorithm'
-  if (algorithm === antdvTheme.compactAlgorithm)
+  if (algorithm === sueTheme.compactAlgorithm)
     return 'theme.compactAlgorithm'
 
   return null

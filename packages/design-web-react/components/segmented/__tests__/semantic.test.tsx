@@ -55,9 +55,9 @@ describe('Segmented.Semantic', () => {
       <Segmented options={options} value="growth" classNames={fnClassNames} styles={fnStyles} />,
     );
 
-    const root = container.querySelector('.ant-segmented');
-    let items = Array.from(container.querySelectorAll('.ant-segmented-item'));
-    let labels = Array.from(container.querySelectorAll('.ant-segmented-item-label'));
+    const root = container.querySelector('.sue-segmented');
+    let items = Array.from(container.querySelectorAll('.sue-segmented-item'));
+    let labels = Array.from(container.querySelectorAll('.sue-segmented-item-label'));
 
     expect(root).toHaveClass('test-segmented-root-first');
     items.forEach((item) => {
@@ -69,7 +69,7 @@ describe('Segmented.Semantic', () => {
       expect(label).toHaveStyle('font-weight: 600');
     });
     expect(root).toHaveStyle('background-color: rgb(246, 255, 237)');
-    let icon = container.querySelector('.ant-segmented-item-icon');
+    let icon = container.querySelector('.sue-segmented-item-icon');
     expect(icon).toHaveClass('test-segmented-icon');
     expect(icon).toHaveStyle('color: rgb(82, 196, 26)');
 
@@ -97,9 +97,9 @@ describe('Segmented.Semantic', () => {
     );
 
     expect(root).toHaveClass('test-segmented-root-object');
-    items = Array.from(container.querySelectorAll('.ant-segmented-item'));
-    labels = Array.from(container.querySelectorAll('.ant-segmented-item-label'));
-    icon = container.querySelector('.ant-segmented-item-icon');
+    items = Array.from(container.querySelectorAll('.sue-segmented-item'));
+    labels = Array.from(container.querySelectorAll('.sue-segmented-item-label'));
+    icon = container.querySelector('.sue-segmented-item-icon');
 
     items.forEach((item) => {
       expect(item).toHaveClass('test-segmented-item-object');
@@ -137,10 +137,10 @@ describe('Segmented.Semantic', () => {
       />,
     );
 
-    const rootElement = container.querySelector<HTMLElement>('.ant-segmented');
-    const iconElement = container.querySelector<HTMLElement>('.ant-segmented-item-icon');
-    const itemElement = container.querySelector<HTMLElement>('.ant-segmented-item');
-    const labelElement = container.querySelector<HTMLElement>('.ant-segmented-item-label');
+    const rootElement = container.querySelector<HTMLElement>('.sue-segmented');
+    const iconElement = container.querySelector<HTMLElement>('.sue-segmented-item-icon');
+    const itemElement = container.querySelector<HTMLElement>('.sue-segmented-item');
+    const labelElement = container.querySelector<HTMLElement>('.sue-segmented-item-label');
 
     // check classNames
     expect(rootElement).toHaveClass('custom-root');
@@ -170,6 +170,6 @@ describe('Segmented.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-segmented'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-segmented'));
   });
 });

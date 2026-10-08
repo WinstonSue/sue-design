@@ -1,9 +1,9 @@
 <docs lang="zh-CN">
-[查询模式: 不确定类目](https://ant.design/docs/spec/reaction#lookup-patterns) 示例。
+查询模式：不确定类目示例。
 </docs>
 
 <docs lang="en-US">
-Demonstration of [Lookup Patterns: Uncertain Category](https://ant.design/docs/spec/reaction#lookup-patterns).
+Demonstration of Lookup Patterns: Uncertain Category.
 </docs>
 
 <script setup lang="ts">
@@ -30,7 +30,7 @@ function searchResult(query: string) {
             h(
               'a',
               {
-                href: `https://s.taobao.com/search?q=${query}`,
+                href: `#`,
                 target: '_blank',
                 rel: 'noopener noreferrer',
               },

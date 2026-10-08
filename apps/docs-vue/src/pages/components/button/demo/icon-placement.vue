@@ -88,7 +88,7 @@ const position = ref<'start' | 'end'>('end')
         Search
       </sue-button>
       <sue-button
-        href="https://www.google.com"
+        href="#"
         target="_blank"
         :icon-placement="position"
       >

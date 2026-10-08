@@ -1,7 +1,7 @@
 import type { ButtonProps, ConfigProviderProps } from '@sue/design-web-vue'
-import { clsx } from 'antdv-next/_util/core'
+import { clsx } from '@sue/design-web-vue/_util/core'
 import { theme } from '@sue/design-web-vue'
-import { createStyles } from 'antdv-style'
+import { createStyles } from '@sue/design-web-style'
 import { computed } from 'vue'
 
 const useStyles = createStyles(({ css, cssVar }) => {

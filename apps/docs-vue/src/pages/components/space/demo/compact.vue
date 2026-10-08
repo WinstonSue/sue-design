@@ -112,13 +112,13 @@ const value = ref('leaf1')
       <sue-input style="width: 30%" default-value="26888888" />
     </sue-space-compact>
     <sue-space-compact block size="small">
-      <sue-input style="width: calc(100% - 200px)" default-value="https://ant.design" />
+      <sue-input style="width: calc(100% - 200px)" default-value="https://design.example" />
       <sue-button type="primary">
         Submit
       </sue-button>
     </sue-space-compact>
     <sue-space-compact block>
-      <sue-input style="width: calc(100% - 200px)" default-value="https://ant.design" />
+      <sue-input style="width: calc(100% - 200px)" default-value="https://design.example" />
       <sue-button type="primary">
         Submit
       </sue-button>

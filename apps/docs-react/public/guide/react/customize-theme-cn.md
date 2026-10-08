@@ -15,7 +15,7 @@ Sue Design 设计规范和技术上支持灵活的样式定制，以满足业务
 
 
 :::warning
-`ConfigProvider` 对 `message.xxx`、`Modal.xxx`、`notification.xxx` 等静态方法不会生效，原因是在这些方法中，antd 会通过 `ReactDOM.render` 动态创建新的 React 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
+`ConfigProvider` 对 `message.xxx`、`Modal.xxx`、`notification.xxx` 等静态方法不会生效，原因是在这些方法中，Sue Design 会通过 `ReactDOM.render` 动态创建新的 React 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
 
 
 当你需要 context 信息（例如 ConfigProvider 配置的内容）时，可以通过 `Modal.useModal` 方法返回 modal 实体以及 contextHolder 节点，将其插入到你需要获取 context 位置即可。也可通过 [App 包裹组件](/components/app-cn) 简化 useModal 等方法需要手动植入 contextHolder 的问题。
@@ -58,7 +58,7 @@ Sue Design 设计规范和技术上支持灵活的样式定制，以满足业务
 
 ### 禁用动画
 
-antd 默认内置了一些组件交互动效让企业级页面更加富有细节，在一些极端场景可能会影响页面交互性能，如需关闭动画可以 `token` 中的 `motion` 修改为 `false`：
+Sue Design 默认内置了一些组件交互动效让企业级页面更加富有细节，在一些极端场景可能会影响页面交互性能，如需关闭动画可以 `token` 中的 `motion` 修改为 `false`：
 
 
 <demo src="./demo/disable-motion.tsx">禁用动画</demo>
@@ -79,7 +79,13 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` 包含了所有 antd 组件的样式，但是不会包含 hashed className。如果你希望引入更少的样式，或者因为修改了 `prefix` 等配置无法使用默认的样式，推荐使用 [@sue-design/static-style-extract](https://github.com/sue-design/static-style-extract) 来生成静态样式。
+`@sue/design-web-react/dist/sue.css` 发布时已经包在 `@layer sue` 里，不含 hashed className，也不含 DatePicker、TimePicker、Calendar。运行时 CSS-in-JS 才覆盖全部组件。
+
+- 只跑运行时：不要引入 `sue.css`。
+- `zeroRuntime: true` 再引入 `sue.css`：上面三个组件没有样式。
+- 两份一起加载（True North 当前如此）：不是 zeroRuntime。日期、时间、日历只靠运行时，其余组件各有一份。没开 `StyleProvider layer` 时，未分层的运行时样式权重大于 `@layer sue`。开了之后两边都在 `sue` 里，非日期组件仍然是重复 CSS。
+
+不要把 `sue.css` 再放进 `layer(sue)`。与 Tailwind v4 的层顺序见[样式兼容](/guide/react/compatible-style-cn)。如果你希望引入更少的样式，或者因为修改了 `prefix` 等配置无法使用默认的样式，推荐使用 @sue-design/static-style-extract 来生成静态样式。
 
 ```tsx
 import fs from 'fs';
@@ -178,7 +184,7 @@ createRoot(document.getElementById('#app')).render(
 
 ## 基本概念
 
-在 Design Token 中我们提供了一套更加贴合设计的三层结构，将 Design Token 拆解为 Seed Token、Map Token 和 Alias Token 三部分。这三组 Token 并不是简单的分组，而是一个三层的派生关系，由 Seed Token 派生 Map Token，再由 Map Token 派生 Alias Token。在大部分情况下，使用 Seed Token 就可以满足定制主题的需要。但如果您需要更高程度的主题定制，您需要了解 antd 中 Design Token 的生命周期。
+在 Design Token 中我们提供了一套更加贴合设计的三层结构，将 Design Token 拆解为 Seed Token、Map Token 和 Alias Token 三部分。这三组 Token 并不是简单的分组，而是一个三层的派生关系，由 Seed Token 派生 Map Token，再由 Map Token 派生 Alias Token。在大部分情况下，使用 Seed Token 就可以满足定制主题的需要。但如果您需要更高程度的主题定制，您需要了解 Sue Design 中 Design Token 的生命周期。
 
 ### 演变过程
 
@@ -186,7 +192,7 @@ createRoot(document.getElementById('#app')).render(
 
 ### 基础变量（Seed Token）
 
-Seed Token 意味着所有设计意图的起源。比如我们可以通过改变 `colorPrimary` 来改变主题色，antd 内部的算法会自动的根据 Seed Token 计算出对应的一系列颜色并应用：
+Seed Token 意味着所有设计意图的起源。比如我们可以通过改变 `colorPrimary` 来改变主题色，Sue Design 内部的算法会自动的根据 Seed Token 计算出对应的一系列颜色并应用：
 
 ```tsx
 const theme = {
@@ -252,7 +258,7 @@ const theme = {
 
 | 属性 | 说明 | 类型 | 默认值 |
 | --- | --- | --- | --- |
-| `Component` (可以是任意 antd 组件名，如 `Button`) | 用于修改 Component Token 以及覆盖该组件消费的 Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
+| `Component` (可以是任意 Sue Design 组件名，如 `Button`) | 用于修改 Component Token 以及覆盖该组件消费的 Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
 
 > 组件级别的 `algorithm` 默认为 `false`，此时组件 Token 仅仅会覆盖该组件使用的 token，不会进行派生计算。设置为 `true` 时会继承当前全局算法；也可以和全局的 `algorithm` 一样传入一个或多个算法，这将会针对该组件覆盖全局的算法。
 

@@ -11,7 +11,7 @@ const items: MenuProps['items'] = [
   {
     key: '1',
     label: (
-      <a target="_blank" rel="noopener noreferrer" href="https://www.antgroup.com">
+      <a target="_blank" rel="noopener noreferrer" href="#">
         1st menu item
       </a>
     ),
@@ -19,7 +19,7 @@ const items: MenuProps['items'] = [
   {
     key: '2',
     label: (
-      <a target="_blank" rel="noopener noreferrer" href="https://www.aliyun.com">
+      <a target="_blank" rel="noopener noreferrer" href="#">
         2nd menu item
       </a>
     ),
@@ -27,7 +27,7 @@ const items: MenuProps['items'] = [
   {
     key: '3',
     label: (
-      <a target="_blank" rel="noopener noreferrer" href="https://www.luohanacademy.com">
+      <a target="_blank" rel="noopener noreferrer" href="#">
         3rd menu item
       </a>
     ),

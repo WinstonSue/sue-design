@@ -106,7 +106,7 @@ describe('qrcode test', () => {
       },
     })
     expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: QRCode] ErrorLevel `L` is not recommended to be used with `icon`, for scanning result would be affected by low level.',
+      'Warning: [sue: QRCode] ErrorLevel `L` is not recommended to be used with `icon`, for scanning result would be affected by low level.',
     )
     errSpy.mockRestore()
   })

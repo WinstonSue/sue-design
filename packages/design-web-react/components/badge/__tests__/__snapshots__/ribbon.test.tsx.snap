@@ -2,16 +2,16 @@
 
 exports[`Ribbon rtl render component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-ribbon-wrapper css-var-root"
+  class="sue-ribbon-wrapper css-var-root"
 >
   <div
-    class="ant-ribbon ant-ribbon-placement-end ant-ribbon-rtl"
+    class="sue-ribbon sue-ribbon-placement-end sue-ribbon-rtl"
   >
     <span
-      class="ant-ribbon-content"
+      class="sue-ribbon-content"
     />
     <div
-      class="ant-ribbon-corner"
+      class="sue-ribbon-corner"
     />
   </div>
 </div>

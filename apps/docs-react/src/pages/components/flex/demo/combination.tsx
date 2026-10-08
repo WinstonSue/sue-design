@@ -17,14 +17,14 @@ const App: React.FC = () => (
       <img
         draggable={false}
         alt="avatar"
-        src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+        src="/demo/placeholder.svg"
         style={imgStyle}
       />
       <Flex vertical align="flex-end" justify="space-between" style={{ padding: 32 }}>
         <Typography.Title level={3}>
-          “antd is an enterprise-class UI design language and React UI library.”
+          “Sue Design is an enterprise-class UI design language and React UI library.”
         </Typography.Title>
-        <Button type="primary" href="https://ant.design" target="_blank">
+        <Button type="primary" href="#" target="_blank">
           Get Started
         </Button>
       </Flex>

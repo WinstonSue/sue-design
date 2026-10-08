@@ -8,7 +8,7 @@
 
 ## 官方 MCP Server {#official-mcp-server}
 
-从 [`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) v6.3.5 起，你可以通过 `antd mcp` 命令启动官方 MCP 服务器，提供 8 个工具和 2 个提示词，支持 IDE 集成。
+从 `@sue-design/cli` v6.3.5 起，你可以通过 `antd mcp` 命令启动官方 MCP 服务器，提供 8 个工具和 2 个提示词，支持 IDE 集成。
 
 ### 工具 {#tools}
 
@@ -37,7 +37,7 @@
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "npx",
       "args": ["-y", "@sue-design/cli", "mcp"]
     }
@@ -50,7 +50,7 @@
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "antd",
       "args": ["mcp"]
     }
@@ -58,12 +58,12 @@
 }
 ```
 
-你可以通过额外参数指定 antd 版本：
+你可以通过额外参数指定 Sue Design 版本：
 
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "npx",
       "args": ["-y", "@sue-design/cli", "mcp", "--version", "5.20.0"]
     }
@@ -88,15 +88,15 @@ antd setup --client claude --check
 
 | 工具 | 说明 | 配置 |
 | --- | --- | --- |
-| **Cursor** | 添加到 `.cursor/mcp.json` 或设置 → 功能 → MCP。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Windsurf** | 添加到 `~/.codeium/windsurf/mcp_config.json`。[文档](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Claude Code** | 添加到 Claude 设置的 `mcpServers`。[文档](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **VS Code** | 添加到 `.vscode/mcp.json` 或设置 → MCP。[文档](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Codex** | 添加到 `.codex/mcp.json`。[文档](https://github.com/openai/codex) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Gemini CLI** | 添加到 MCP 配置。[文档](https://ai.google.dev/gemini-api/docs?hl=zh-cn) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Trae** | 添加到 MCP 设置。[文档](https://www.trae.ai/docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Qoder** | 添加到 MCP 配置。[文档](https://docs.qoder.com/) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Neovate Code** | 在设置中配置 MCP 或使用提示词描述任务。[文档](https://github.com/neovateai/neovate-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Cursor** | 添加到 `.cursor/mcp.json` 或设置 → 功能 → MCP。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Windsurf** | 添加到 `~/.codeium/windsurf/mcp_config.json`。[文档](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Claude Code** | 添加到 Claude 设置的 `mcpServers`。[文档](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **VS Code** | 添加到 `.vscode/mcp.json` 或设置 → MCP。[文档](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Codex** | 添加到 `.codex/mcp.json`。文档 | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Gemini CLI** | 添加到 MCP 配置。[文档](https://ai.google.dev/gemini-api/docs?hl=zh-cn) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Trae** | 添加到 MCP 设置。[文档](https://www.trae.ai/docs) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Qoder** | 添加到 MCP 配置。[文档](https://docs.qoder.com/) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Neovate Code** | 在设置中配置 MCP 或使用提示词描述任务。文档 | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
 
 ## 社区 MCP Server {#community-mcp-server}
 
@@ -126,13 +126,13 @@ antd setup --client claude --check
 
 如果您的 AI 工具不支持 MCP，可以使用我们的 [LLMs.txt](/docs/react/llms-cn) 支持。我们提供：
 
-- [llms.txt](https://ant.design/llms.txt) - 所有组件的结构化概览
-- [llms-full.txt](https://ant.design/llms-full.txt) - 包含示例的完整文档
+- llms.txt - 所有组件的结构化概览
+- llms-full.txt - 包含示例的完整文档
 
 ## 了解更多 {#learn-more}
 
 - [Model Context Protocol 文档](https://modelcontextprotocol.io/)
 - [Sue Design CLI](/docs/react/cli-cn)
-- [@sue-design/cli GitHub 仓库](https://github.com/sue-design/sue-design-cli)
+- @sue-design/cli GitHub 仓库
 - [Sue Design LLMs.txt 指南](/docs/react/llms-cn)
 - [@jzone-mcp/antd-components-mcp npm 地址](https://www.npmjs.com/package/@jzone-mcp/antd-components-mcp)

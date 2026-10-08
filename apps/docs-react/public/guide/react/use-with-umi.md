@@ -4,7 +4,7 @@ In real project development, besides UI libraries like Sue Design, you may also 
 
 Umi is a scalable enterprise front-end application framework and the underlying front-end framework of Ant Group, which has served 10,000+ applications directly or indirectly.
 
-This article will guide you through creating a simple application from scratch using Umi, Sue Design and [Sue Design Pro](https://pro.ant.design/).
+This article will guide you through creating a simple application from scratch using Umi, Sue Design and Sue Design Pro.
 
 ## Initialization Project
 
@@ -51,10 +51,10 @@ Before starting the project, let's install some more dependencies that will be u
 
 ```bash
 $ pnpm i @umijs/plugins -D
-$ pnpm i antd axios @sue-design/pro-components -S
+$ pnpm i @sue/design-web-react axios @sue-design/pro-components -S
 ```
 
-`@umijs/plugins` is the official plugin set of Umi, containing a large number of plugins such as valtio, react-query, styled-components, locale, access, qiankun, etc. `antd` needs no introduction. `axios` is the request library; `@sue-design/pro-components` is the component used to generate the layouts.
+`@umijs/plugins` is the official plugin set of Umi, containing a large number of plugins such as valtio, react-query, styled-components, locale, access, qiankun, etc. `Sue Design` needs no introduction. `axios` is the request library; `@sue-design/pro-components` is the component used to generate the layouts.
 
 When finished, execute the following command to start the project.
 
@@ -269,7 +269,7 @@ After saving, you should see the following screen.
 
 ## ProLayout
 
-A standard backend project generally need a layout, this layout is very often highly similar, [ProLayout](https://procomponents.ant.design/components/layout/) encapsulates the common menu, breadcrumbs, page headers and other functions, provides a non-dependent framework and an out-of-the-box advanced layout component. And support `side`, `mix`, `top` three modes, but also built-in menu selection, menu generation breadcrumbs, automatically set the logic of the page title.
+A standard backend project generally need a layout, this layout is very often highly similar, ProLayout encapsulates the common menu, breadcrumbs, page headers and other functions, provides a non-dependent framework and an out-of-the-box advanced layout component. And support `side`, `mix`, `top` three modes, but also built-in menu selection, menu generation breadcrumbs, automatically set the logic of the page title.
 
 Modify the configuration for each route to add a name field for ProLayout to do menu rendering use.
 
@@ -369,6 +369,6 @@ You can.
 - Visit [Umi official website](https://umijs.org/)
 - Learn about [Umi's Routing](https://umijs.org/docs/guides/routes)
 - Learn about [Umi Max](https://umijs.org/docs/max/introduce), which is more integrated than Umi
-- Learn about the out-of-the-box middle and backend scaffolding [Sue Design Pro](https://pro.ant.design/)
-- Learn about advanced layouts [ProLayout](https://procomponents.ant.design/components/layout)
-- Learn about advanced tables [ProTable](https://procomponents.ant.design/components/table)
+- Learn about the out-of-the-box middle and backend scaffolding Sue Design Pro
+- Learn about advanced layouts ProLayout
+- Learn about advanced tables ProTable

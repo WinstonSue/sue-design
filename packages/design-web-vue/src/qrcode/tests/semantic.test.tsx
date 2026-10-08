@@ -19,7 +19,7 @@ describe('qrcode.Semantic', () => {
       props: {
         classes: customClassNames,
         styles: customStyles,
-        value: 'antd',
+        value: 'Sue Design',
         status: 'loading',
       },
     })

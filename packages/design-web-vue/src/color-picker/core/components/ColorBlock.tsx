@@ -6,9 +6,9 @@ import { defineComponent } from 'vue'
 export interface ColorBlockProps {
   color: string
   prefixCls?: string
-  /** Internal usage. Only used in antd ColorPicker semantic structure only */
+  /** Internal usage. Only used in Sue Design ColorPicker semantic structure only */
   innerClassName?: string
-  /** Internal usage. Only used in antd ColorPicker semantic structure only */
+  /** Internal usage. Only used in Sue Design ColorPicker semantic structure only */
   innerStyle?: CSSProperties
 }
 

@@ -11,7 +11,7 @@ This guide explains how to use Sue Design's `design.md` to help AI design tools 
 
 ## What is design.md?
 
-[`design.md`](https://ant.design/design.md) is a design-language description file for AI design tools, conformant with the [google-labs-code/design.md](https://github.com/google-labs-code/design.md) format.
+`design.md` is a design-language description file for AI design tools, conformant with the google-labs-code/design.md format.
 
 It describes the visual language, component archetypes, and theme tokens of Sue Design's default light theme, helping AI design tools such as Figma Make and Stitch generate interfaces that better match the Sue Design system.
 
@@ -20,13 +20,13 @@ It describes the visual language, component archetypes, and theme tokens of Sue 
 AI tools can read it directly:
 
 ```text
-https://ant.design/design.md
+/design.md
 ```
 
 You can use this prompt in AI design tools:
 
 ```text
-Read https://ant.design/design.md and generate UI following Sue Design's visual language.
+Read /design.md and generate UI following Sue Design's visual language.
 ```
 
 ## Use the CLI

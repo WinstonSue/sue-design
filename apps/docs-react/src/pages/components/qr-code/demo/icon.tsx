@@ -4,8 +4,8 @@ import { QRCode } from '@sue/design-web-react';
 const App: React.FC = () => (
   <QRCode
     errorLevel="H"
-    value="https://ant.design/"
-    icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+    value="https://design.example"
+    icon="/demo/logo.svg"
   />
 );
 

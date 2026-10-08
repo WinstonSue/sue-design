@@ -80,24 +80,23 @@ describe('Button', () => {
         <Text>按钮</Text>
       </Button>,
     );
-    expect(container.querySelector('.ant-btn')).toHaveClass('ant-btn-two-chinese-chars');
+    expect(container.querySelector('.sue-btn')).toHaveClass('sue-btn-two-chinese-chars');
 
     rerender(
       <Button>
         <Text>大按钮</Text>
       </Button>,
     );
-    expect(container.querySelector('.ant-btn')).not.toHaveClass('ant-btn-two-chinese-chars');
+    expect(container.querySelector('.sue-btn')).not.toHaveClass('sue-btn-two-chinese-chars');
 
     rerender(
       <Button>
         <Text>按钮</Text>
       </Button>,
     );
-    expect(container.querySelector('.ant-btn')).toHaveClass('ant-btn-two-chinese-chars');
+    expect(container.querySelector('.sue-btn')).toHaveClass('sue-btn-two-chinese-chars');
   });
 
-  // https://github.com/ant-design/ant-design/issues/56591
   it('should preserve className when rendering two Chinese characters in child element', () => {
     const { container } = render(
       <Button>
@@ -114,7 +113,6 @@ describe('Button', () => {
     expect(span).toHaveTextContent('按 钮');
   });
 
-  // https://github.com/ant-design/ant-design/issues/18118
   it('should not insert space to link or text button', () => {
     const wrapper1 = render(<Button type="link">按钮</Button>);
     expect(wrapper1.getByRole('button')).toHaveTextContent('按钮');
@@ -148,7 +146,7 @@ describe('Button', () => {
     };
     const wrapper = render(<DefaultButton />);
     fireEvent.click(wrapper.container.firstChild!);
-    expect(wrapper.container.querySelectorAll('.ant-btn-loading').length).toBe(1);
+    expect(wrapper.container.querySelectorAll('.sue-btn-loading').length).toBe(1);
   });
 
   it('should change loading state with delay', () => {
@@ -162,7 +160,7 @@ describe('Button', () => {
     };
     const wrapper = render(<DefaultButton />);
     fireEvent.click(wrapper.container.firstChild!);
-    expect(wrapper.container.firstChild).not.toHaveClass('ant-btn-loading');
+    expect(wrapper.container.firstChild).not.toHaveClass('sue-btn-loading');
   });
 
   it('should support custom icon className', () => {
@@ -194,7 +192,7 @@ describe('Button', () => {
       jest.runAllTimers();
     });
 
-    expect(container.querySelectorAll('.ant-btn-loading')).toHaveLength(0);
+    expect(container.querySelectorAll('.sue-btn-loading')).toHaveLength(0);
 
     jest.useRealTimers();
   });
@@ -212,7 +210,7 @@ describe('Button', () => {
 
   it('should support link button', () => {
     const wrapper = render(
-      <Button target="_blank" href="https://ant.design">
+      <Button target="_blank" href="">
         link button
       </Button>,
     );
@@ -234,7 +232,7 @@ describe('Button', () => {
     expect(wrapper.container.firstChild).toMatchSnapshot();
   });
 
-  // // https://github.com/ant-design/ant-design/issues/15342
+ // //
   it('should merge text if children using variable', () => {
     const wrapper = render(
       <Button>
@@ -248,16 +246,16 @@ describe('Button', () => {
     jest.useFakeTimers();
     const { container, rerender, unmount } = render(<Button>Button</Button>);
     rerender(<Button loading />);
-    expect(container.querySelectorAll('.ant-btn-loading').length).toBe(1);
+    expect(container.querySelectorAll('.sue-btn-loading').length).toBe(1);
     rerender(<Button loading={false} />);
-    expect(container.querySelectorAll('.ant-btn-loading').length).toBe(0);
+    expect(container.querySelectorAll('.sue-btn-loading').length).toBe(0);
     rerender(<Button loading={{ delay: 50 }} />);
-    expect(container.querySelectorAll('.ant-btn-loading').length).toBe(0);
+    expect(container.querySelectorAll('.sue-btn-loading').length).toBe(0);
     await waitFakeTimer();
-    expect(container.querySelectorAll('.ant-btn-loading').length).toBe(1);
+    expect(container.querySelectorAll('.sue-btn-loading').length).toBe(1);
     rerender(<Button loading={false} />);
     await waitFakeTimer();
-    expect(container.querySelectorAll('.ant-btn-loading').length).toBe(0);
+    expect(container.querySelectorAll('.sue-btn-loading').length).toBe(0);
     expect(unmount).not.toThrow();
     jest.useRealTimers();
   });
@@ -271,7 +269,7 @@ describe('Button', () => {
 
     render(<Button type="primary" icon="search" />);
     expect(warnSpy).toHaveBeenCalledWith(
-      `Warning: [antd: Button] \`icon\` is using ReactNode instead of string naming. Pass a Lucide or custom icon node instead of \`search\`.`,
+      `Warning: [sue: Button] \`icon\` is using ReactNode instead of string naming. Pass a Lucide or custom icon node instead of \`search\`.`,
     );
 
     warnSpy.mockRestore();
@@ -282,7 +280,7 @@ describe('Button', () => {
     const warnSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
     render(<Button type="link" ghost />);
     expect(warnSpy).toHaveBeenCalledWith(
-      "Warning: [antd: Button] `link` or `text` button can't be a `ghost` button.",
+      "Warning: [sue: Button] `link` or `text` button can't be a `ghost` button.",
     );
     warnSpy.mockRestore();
   });
@@ -292,7 +290,7 @@ describe('Button', () => {
     const warnSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
     render(<Button type="text" ghost />);
     expect(warnSpy).toHaveBeenCalledWith(
-      "Warning: [antd: Button] `link` or `text` button can't be a `ghost` button.",
+      "Warning: [sue: Button] `link` or `text` button can't be a `ghost` button.",
     );
     warnSpy.mockRestore();
   });
@@ -314,7 +312,7 @@ describe('Button', () => {
   it('should not redirect when button is disabled', () => {
     const onClick = jest.fn();
     const { container } = render(
-      <Button href="https://ant.design" onClick={onClick} disabled>
+      <Button href="" onClick={onClick} disabled>
         click me
       </Button>,
     );
@@ -322,16 +320,15 @@ describe('Button', () => {
     expect(onClick).not.toHaveBeenCalled();
   });
 
-  it('should match class .ant-btn-disabled when button is disabled and href is not undefined', () => {
+  it('should match class .sue-btn-disabled when button is disabled and href is not undefined', () => {
     const wrapper = render(
-      <Button href="https://ant.design" disabled>
+      <Button href="" disabled>
         click me
       </Button>,
     );
-    expect(wrapper.container.querySelector('.ant-btn')).toHaveClass('ant-btn-disabled');
+    expect(wrapper.container.querySelector('.sue-btn')).toHaveClass('sue-btn-disabled');
   });
 
-  // https://github.com/ant-design/ant-design/issues/30953
   it('should handle fragment as children', () => {
     const wrapper = render(
       <Button>
@@ -355,7 +352,7 @@ describe('Button', () => {
     const onAnchorClick: React.MouseEventHandler<HTMLAnchorElement> = () => {};
 
     const button = <Button onClick={onBtnClick} />;
-    const anchor = <Button href="https://ant.design" onClick={onAnchorClick} />;
+    const anchor = <Button href="" onClick={onAnchorClick} />;
 
     const defaultBtn = (
       <Button
@@ -367,7 +364,7 @@ describe('Button', () => {
 
     const defaultABtn = (
       <Button
-        href="https://ant.design"
+        href=""
         onClick={(e) => {
           expect(e).toBeTruthy();
         }}
@@ -434,19 +431,17 @@ describe('Button', () => {
     fireEvent.click(container.querySelector('.change-btn')!);
     expect(container.querySelector('.foo')).toHaveTextContent('frozen');
     fireEvent.click(container.querySelector('.change-btn')!);
-    expect(container.querySelectorAll('.ant-btn-loading-icon').length).toBe(0);
+    expect(container.querySelectorAll('.sue-btn-loading-icon').length).toBe(0);
   });
 
-  // https://github.com/ant-design/ant-design/issues/45273
   it('should display loading when delay is zero', () => {
     const { container } = render(<Button loading={{ delay: 0 }}>Button</Button>);
-    expect(container.querySelectorAll('.ant-btn-loading').length).toBe(1);
+    expect(container.querySelectorAll('.sue-btn-loading').length).toBe(1);
   });
 
-  // https://github.com/ant-design/ant-design/issues/47605
   it('Compatible with original `type` behavior', async () => {
     const { container } = render(<Button type={'' as any} />);
-    expect(container.querySelector('.ant-btn-default')).toBeTruthy();
+    expect(container.querySelector('.sue-btn-default')).toBeTruthy();
   });
 
   it('should support autoInsertSpace', () => {
@@ -465,7 +460,7 @@ describe('Button', () => {
     );
 
     expect(defaultContainer.firstChild).toHaveStyle({
-      '--ant-button-solid-text-color': '#fff',
+      '--sue-button-solid-text-color': '#fff',
     });
 
     const { container: darkContainer } = render(
@@ -477,7 +472,7 @@ describe('Button', () => {
     );
 
     expect(darkContainer.firstChild).toHaveStyle({
-      '--ant-button-solid-text-color': '#000',
+      '--sue-button-solid-text-color': '#000',
     });
   });
 
@@ -489,8 +484,8 @@ describe('Button', () => {
             {color}
           </Button>,
         );
-        expect(container.firstChild).toHaveClass(`ant-btn-color-${color}`);
-        expect(container.firstChild).toHaveClass(`ant-btn-variant-${variant}`);
+        expect(container.firstChild).toHaveClass(`sue-btn-color-${color}`);
+        expect(container.firstChild).toHaveClass(`sue-btn-variant-${variant}`);
       });
     });
   });
@@ -535,8 +530,8 @@ describe('Button', () => {
         antd
       </Button>,
     );
-    const root = container.querySelector('.ant-btn');
-    const icon = container.querySelector('.ant-btn-icon');
+    const root = container.querySelector('.sue-btn');
+    const icon = container.querySelector('.sue-btn-icon');
     const content = getByText('antd');
     expect(root).toHaveClass(customClassNames.root);
     expect(icon).toHaveClass(customClassNames.icon);
@@ -548,7 +543,7 @@ describe('Button', () => {
         antd
       </Button>,
     );
-    const loadingIcon = container.querySelector('.ant-btn-icon');
+    const loadingIcon = container.querySelector('.sue-btn-icon');
     expect(loadingIcon).toHaveClass(customClassNames.icon);
     expect(loadingIcon).toHaveStyle(customStyles.icon);
   });
@@ -568,10 +563,10 @@ describe('Button', () => {
       </ConfigProvider>,
     );
 
-    const button = container.querySelector('.ant-btn-default')!;
+    const button = container.querySelector('.sue-btn-default')!;
     expect(button).toBeDisabled();
     expect(button).toHaveStyle({
-      '--ant-button-default-bg-disabled': 'rgba(0, 0, 0, 0.1)',
+      '--sue-button-default-bg-disabled': 'rgba(0, 0, 0, 0.1)',
     });
   });
 
@@ -592,10 +587,10 @@ describe('Button', () => {
       </ConfigProvider>,
     );
 
-    const button = container.querySelector('.ant-btn-dashed')!;
+    const button = container.querySelector('.sue-btn-dashed')!;
     expect(button).toBeDisabled();
     expect(button).toHaveStyle({
-      '--ant-button-dashed-bg-disabled': 'rgba(0, 0, 0, 0.2)',
+      '--sue-button-dashed-bg-disabled': 'rgba(0, 0, 0, 0.2)',
     });
   });
 
@@ -606,15 +601,15 @@ describe('Button', () => {
       </ConfigProvider>,
     );
 
-    expect(container.firstChild).toHaveClass('ant-btn-variant-dashed');
-    expect(container.firstChild).toHaveClass('ant-btn-color-blue');
+    expect(container.firstChild).toHaveClass('sue-btn-variant-dashed');
+    expect(container.firstChild).toHaveClass('sue-btn-color-blue');
   });
 
   it('button variant should provide default color', () => {
     const { container } = render(<Button variant="solid">Button</Button>);
 
-    expect(container.firstChild).toHaveClass('ant-btn-variant-solid');
-    expect(container.firstChild).toHaveClass('ant-btn-color-primary');
+    expect(container.firstChild).toHaveClass('sue-btn-variant-solid');
+    expect(container.firstChild).toHaveClass('sue-btn-color-primary');
   });
 
   it('ConfigProvider button variant should provide default color', () => {
@@ -624,8 +619,8 @@ describe('Button', () => {
       </ConfigProvider>,
     );
 
-    expect(container.firstChild).toHaveClass('ant-btn-variant-solid');
-    expect(container.firstChild).toHaveClass('ant-btn-color-primary');
+    expect(container.firstChild).toHaveClass('sue-btn-variant-solid');
+    expect(container.firstChild).toHaveClass('sue-btn-color-primary');
   });
 
   it('ConfigProvider support button shape', () => {
@@ -634,7 +629,7 @@ describe('Button', () => {
         <Button>Button</Button>
       </ConfigProvider>,
     );
-    expect(container.firstChild).toHaveClass('ant-btn-round');
+    expect(container.firstChild).toHaveClass('sue-btn-round');
   });
 
   it('should show the component internal properties', () => {
@@ -646,8 +641,8 @@ describe('Button', () => {
       </ConfigProvider>,
     );
 
-    expect(container.firstChild).toHaveClass('ant-btn-variant-filled');
-    expect(container.firstChild).toHaveClass('ant-btn-color-green');
+    expect(container.firstChild).toHaveClass('sue-btn-variant-filled');
+    expect(container.firstChild).toHaveClass('sue-btn-color-green');
   });
 
   it('button type win the context', () => {
@@ -659,8 +654,8 @@ describe('Button', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-btn-variant-solid')).toBeTruthy();
-    expect(container.querySelector('.ant-btn-color-dangerous')).toBeTruthy();
+    expect(container.querySelector('.sue-btn-variant-solid')).toBeTruthy();
+    expect(container.querySelector('.sue-btn-color-dangerous')).toBeTruthy();
   });
 
   it('support ConfigProvider loadingIcon', () => {
@@ -670,7 +665,7 @@ describe('Button', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-btn-icon')).toHaveTextContent('foobar');
+    expect(container.querySelector('.sue-btn-icon')).toHaveTextContent('foobar');
   });
 
   it('prefer loading.icon prop over ConfigProvider loadingIcon', () => {
@@ -680,19 +675,19 @@ describe('Button', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-btn-icon')).toHaveTextContent('bamboo');
+    expect(container.querySelector('.sue-btn-icon')).toHaveTextContent('bamboo');
   });
 
   describe('Button icon placement', () => {
     it('should use iconPlacement when provided', () => {
       const { container } = render(<Button iconPlacement="end">Test</Button>);
-      expect(container.querySelector('.ant-btn-icon-end')).toBeTruthy();
+      expect(container.querySelector('.sue-btn-icon-end')).toBeTruthy();
     });
 
     it('should use default "start" when iconPlacement is not provided', () => {
       const { container } = render(<Button>Test</Button>);
-      expect(container.querySelector('.ant-btn-icon-start')).toBeNull();
-      expect(container.querySelector('.ant-btn-icon-end')).toBeNull();
+      expect(container.querySelector('.sue-btn-icon-start')).toBeNull();
+      expect(container.querySelector('.sue-btn-icon-end')).toBeNull();
     });
   });
 });

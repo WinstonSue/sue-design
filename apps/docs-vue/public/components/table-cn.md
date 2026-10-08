@@ -2969,7 +2969,7 @@ const rowSelection = computed<TableProps['rowSelection']>(() => ({
 ### 行选择
 第一列是联动的选择框。可以通过 `rowSelection.type` 属性指定选择类型，默认为 `checkbox`。
 
-> 默认点击 checkbox 触发选择行为，需要点击行触发可以参考例子：<https://codesandbox.io/s/000vqw38rl>
+> 默认点击 checkbox 触发选择行为。
 ```vue
 <script setup lang="ts">
 import type { TableProps } from '@sue/design-web-vue'

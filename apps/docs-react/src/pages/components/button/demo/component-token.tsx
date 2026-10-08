@@ -142,10 +142,10 @@ const App: React.FC = () => (
       }}
     >
       <Flex gap="small" align="center">
-        <Button type="link" href="https://ant.design">
+        <Button type="link" href="#">
           Link
         </Button>
-        <Button disabled type="link" href="https://ant.design">
+        <Button disabled type="link" href="#">
           Link(disabled)
         </Button>
       </Flex>

@@ -28,7 +28,7 @@ export {
   MenuItem,
   MenuItemGroup,
   SubMenu,
-  /** @private Only used for antd internal. Do not use in your production. */
+  /** @private Only used for Sue Design internal. Do not use in your production. */
   useFullPath,
 }
 

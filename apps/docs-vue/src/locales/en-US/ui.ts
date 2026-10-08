@@ -8,7 +8,7 @@ export default {
     themeEditor: 'Theme Editor',
     aiThemeModal: {
       title: 'AI Theme Editor',
-      content: '@sue/design-web-vue shares the same theme token system with Ant Design, allowing you to use Ant Design\'s AI Theme Editor to customize themes for your @sue/design-web-vue projects',
+      content: '@sue/design-web-vue shares the same theme token system with Sue Design, allowing you to use Sue Design\'s AI Theme Editor to customize themes for your @sue/design-web-vue projects',
       okText: 'Go',
       cancelText: 'Cancel',
     },

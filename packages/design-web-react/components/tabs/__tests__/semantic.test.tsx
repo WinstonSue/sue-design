@@ -46,13 +46,13 @@ describe('Tabs.Semantic', () => {
         })}
       />,
     );
-    const root = container.querySelector('.ant-tabs');
-    const item = container.querySelector('.ant-tabs-tab');
-    const remove = container.querySelector('.ant-tabs-tab-remove');
-    const indicator = container.querySelector('.ant-tabs-ink-bar');
-    const header = container.querySelector('.ant-tabs-nav');
-    const body = container.querySelector('.ant-tabs-body');
-    const content = container.querySelector('.ant-tabs-content');
+    const root = container.querySelector('.sue-tabs');
+    const item = container.querySelector('.sue-tabs-tab');
+    const remove = container.querySelector('.sue-tabs-tab-remove');
+    const indicator = container.querySelector('.sue-tabs-ink-bar');
+    const header = container.querySelector('.sue-tabs-nav');
+    const body = container.querySelector('.sue-tabs-body');
+    const content = container.querySelector('.sue-tabs-content');
     expect(root).toHaveClass(customClassnames.root);
     expect(item).toHaveClass(customClassnames.item);
     expect(remove).toHaveClass(customClassnames.remove);
@@ -98,7 +98,7 @@ describe('Tabs.Semantic', () => {
       />,
     );
 
-    const root = container.querySelector('.ant-tabs');
+    const root = container.querySelector('.sue-tabs');
     expect(root).toHaveClass('custom-card-root');
     expect(root).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
   });
@@ -119,6 +119,6 @@ describe('Tabs.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-tabs'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-tabs'));
   });
 });

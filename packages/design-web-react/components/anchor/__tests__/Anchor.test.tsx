@@ -94,21 +94,21 @@ describe('Anchor Render', () => {
         ]}
       />,
     );
-    expect(container.querySelectorAll<HTMLElement>('.ant-anchor .ant-anchor-link').length).toBe(5);
-    const linkTitles = Array.from(container.querySelector('.ant-anchor')?.childNodes ?? []).map(
-      (n) => (n as HTMLElement).querySelector<HTMLAnchorElement>('.ant-anchor-link-title'),
+    expect(container.querySelectorAll<HTMLElement>('.sue-anchor .sue-anchor-link').length).toBe(5);
+    const linkTitles = Array.from(container.querySelector('.sue-anchor')?.childNodes ?? []).map(
+      (n) => (n as HTMLElement).querySelector<HTMLAnchorElement>('.sue-anchor-link-title'),
     );
     expect(linkTitles[1]?.href).toContain('#anchor-demo-basic');
     expect(linkTitles[2]?.href).toContain('#anchor-demo-static');
     expect(linkTitles[3]?.href).toContain('#api');
     expect(
       container.querySelector<HTMLAnchorElement>(
-        '.ant-anchor .ant-anchor-link .ant-anchor-link .ant-anchor-link-title',
+        '.sue-anchor .sue-anchor-link .sue-anchor-link .sue-anchor-link-title',
       )?.href,
     ).toContain('#anchor-props');
     expect(
       container.querySelector<HTMLAnchorElement>(
-        '.ant-anchor .ant-anchor-link .ant-anchor-link .ant-anchor-link .ant-anchor-link-title',
+        '.sue-anchor .sue-anchor-link .sue-anchor-link .sue-anchor-link .sue-anchor-link-title',
       )?.href,
     ).toContain('#link-props');
     expect(asFragment().firstChild).toMatchSnapshot();
@@ -124,9 +124,9 @@ describe('Anchor Render', () => {
         ]}
       />,
     );
-    expect(container.querySelectorAll<HTMLElement>('.ant-anchor .ant-anchor-link').length).toBe(3);
-    const linkTitles = Array.from(container.querySelector('.ant-anchor')?.childNodes ?? []).map(
-      (n) => (n as HTMLElement).querySelector<HTMLAnchorElement>('.ant-anchor-link-title'),
+    expect(container.querySelectorAll<HTMLElement>('.sue-anchor .sue-anchor-link').length).toBe(3);
+    const linkTitles = Array.from(container.querySelector('.sue-anchor')?.childNodes ?? []).map(
+      (n) => (n as HTMLElement).querySelector<HTMLAnchorElement>('.sue-anchor-link-title'),
     );
     expect(linkTitles[1]?.href).toContain('#anchor-demo-basic');
     expect(linkTitles[2]?.href).toContain('#anchor-demo-static');
@@ -146,9 +146,9 @@ describe('Anchor Render', () => {
         ]}
       />,
     );
-    expect(container.querySelectorAll('.ant-anchor .ant-anchor-link').length).toBe(1);
+    expect(container.querySelectorAll('.sue-anchor .sue-anchor-link').length).toBe(1);
     expect(
-      (container.querySelector('.ant-anchor .ant-anchor-link-title') as HTMLAnchorElement).href,
+      (container.querySelector('.sue-anchor .sue-anchor-link-title') as HTMLAnchorElement).href,
     ).toContain('#anchor-demo-basic');
     expect(asFragment().firstChild).toMatchSnapshot();
   });
@@ -157,7 +157,7 @@ describe('Anchor Render', () => {
     const hash = getHashUrl();
     const { container } = render(
       <Anchor
-        prefixCls="ant-anchor"
+        prefixCls="sue-anchor"
         direction="horizontal"
         items={[
           {
@@ -171,7 +171,7 @@ describe('Anchor Render', () => {
     const link = container.querySelector(`a[href="http://www.example.com/#${hash}"]`)!;
     fireEvent.click(link);
     await waitFakeTimer();
-    expect(link).toHaveClass('ant-anchor-link-title-active');
+    expect(link).toHaveClass('sue-anchor-link-title-active');
   });
 
   it('scrolls the page when clicking a link', async () => {
@@ -228,11 +228,11 @@ describe('Anchor Render', () => {
       <Anchor items={[{ key: hash, href: `#${hash}`, title: hash }]} />,
     );
 
-    expect(container.querySelectorAll('.ant-anchor-link-title')).toHaveLength(1);
-    expect(container.querySelector('.ant-anchor-link-title')).toHaveAttribute('href', `#${hash}`);
+    expect(container.querySelectorAll('.sue-anchor-link-title')).toHaveLength(1);
+    expect(container.querySelector('.sue-anchor-link-title')).toHaveAttribute('href', `#${hash}`);
 
     rerender(<Anchor />);
-    expect(container.querySelector('.ant-anchor-link-title')).toBeFalsy();
+    expect(container.querySelector('.sue-anchor-link-title')).toBeFalsy();
   });
 
   it('should update DOM when link href is changed', async () => {
@@ -301,7 +301,6 @@ describe('Anchor Render', () => {
     expect(scrollToSpy).toHaveBeenLastCalledWith(0, 800);
   });
 
-  // https://github.com/ant-design/ant-design/issues/31941
   it('targetOffset prop when contain spaces', async () => {
     const hash = `${getHashUrl()} s p a c e s`;
 
@@ -330,7 +329,6 @@ describe('Anchor Render', () => {
     expect(scrollToSpy).toHaveBeenLastCalledWith(0, 800);
   });
 
-  // https://github.com/ant-design/ant-design/issues/45634
   it('targetOffset can be set per Anchor.Link and fallback to global', async () => {
     const hash = getHashUrl();
 
@@ -545,7 +543,7 @@ describe('Anchor Render', () => {
 
     const link = container.querySelector(`a[href="nonexistent"]`)!;
     fireEvent.click(link);
-    expect(container.querySelector(`.ant-anchor-link-title-active`)?.textContent).toBe('title');
+    expect(container.querySelector(`.sue-anchor-link-title-active`)?.textContent).toBe('title');
   });
 
   it('test edge case when getBoundingClientRect return zero size', async () => {
@@ -633,10 +631,9 @@ describe('Anchor Render', () => {
         />,
       );
 
-      expect(container.querySelector(`.ant-anchor-link-title-active`)?.textContent).toBe(hash2);
+      expect(container.querySelector(`.sue-anchor-link-title-active`)?.textContent).toBe(hash2);
     });
 
-    // https://github.com/ant-design/ant-design/issues/30584
     it('should trigger onChange when have getCurrentAnchor', () => {
       const hash1 = getHashUrl();
       const hash2 = getHashUrl();
@@ -661,7 +658,6 @@ describe('Anchor Render', () => {
       expect(onChange).toHaveBeenLastCalledWith(`#${hash2}`);
     });
 
-    // https://github.com/ant-design/ant-design/issues/34784
     it('getCurrentAnchor have default link as argument', () => {
       const hash1 = getHashUrl();
       const hash2 = getHashUrl();
@@ -682,7 +678,6 @@ describe('Anchor Render', () => {
       expect(getCurrentAnchor).toHaveBeenCalledWith(`#${hash2}`);
     });
 
-    // https://github.com/ant-design/ant-design/issues/37627
     it('should update active link when getCurrentAnchor changes', async () => {
       const hash1 = getHashUrl();
       const hash2 = getHashUrl();
@@ -696,9 +691,9 @@ describe('Anchor Render', () => {
         />
       );
       const { container, rerender } = render(<Demo current={hash1} />);
-      expect(container.querySelector(`.ant-anchor-link-title-active`)?.textContent).toBe(hash1);
+      expect(container.querySelector(`.sue-anchor-link-title-active`)?.textContent).toBe(hash1);
       rerender(<Demo current={hash2} />);
-      expect(container.querySelector(`.ant-anchor-link-title-active`)?.textContent).toBe(hash2);
+      expect(container.querySelector(`.sue-anchor-link-title-active`)?.textContent).toBe(hash2);
     });
 
     it('should render correctly when href is null', () => {
@@ -802,9 +797,9 @@ describe('Anchor Render', () => {
           ]}
         />,
       );
-      expect(container.querySelectorAll('.ant-anchor-ink').length).toBe(1);
-      expect(container.querySelector('.ant-anchor-wrapper')).toHaveClass(
-        'ant-anchor-wrapper-horizontal',
+      expect(container.querySelectorAll('.sue-anchor-ink').length).toBe(1);
+      expect(container.querySelector('.sue-anchor-wrapper')).toHaveClass(
+        'sue-anchor-wrapper-horizontal',
       );
     });
 
@@ -843,7 +838,7 @@ describe('Anchor Render', () => {
           ]}
         />,
       );
-      expect(container.querySelectorAll('.ant-anchor-link').length).toBe(3);
+      expect(container.querySelectorAll('.sue-anchor-link').length).toBe(3);
     });
 
     it('nested children via jsx should be filtered out when direction is horizontal', () => {
@@ -865,7 +860,7 @@ describe('Anchor Render', () => {
           ]}
         />,
       );
-      expect(container.querySelectorAll('.ant-anchor-link').length).toBe(3);
+      expect(container.querySelectorAll('.sue-anchor-link').length).toBe(3);
     });
   });
 
@@ -882,14 +877,14 @@ describe('Anchor Render', () => {
       const hash = getHashUrl();
       const { container } = render(
         <Anchor
-          prefixCls="ant-anchor"
+          prefixCls="sue-anchor"
           items={[{ key: hash, href: `http://www.example.com/#${hash}`, title: hash }]}
         />,
       );
       const link = container.querySelector(`a[href="http://www.example.com/#${hash}"]`)!;
       fireEvent.click(link);
       await waitFakeTimer();
-      expect(link).toHaveClass('ant-anchor-link-title-active');
+      expect(link).toHaveClass('sue-anchor-link-title-active');
     });
 
     it('scrolls the page when clicking a link', async () => {
@@ -946,11 +941,11 @@ describe('Anchor Render', () => {
         <Anchor items={[{ key: hash, href: `#${hash}`, title: hash }]} />,
       );
 
-      expect(container.querySelectorAll('.ant-anchor-link-title')).toHaveLength(1);
-      expect(container.querySelector('.ant-anchor-link-title')).toHaveAttribute('href', `#${hash}`);
+      expect(container.querySelectorAll('.sue-anchor-link-title')).toHaveLength(1);
+      expect(container.querySelector('.sue-anchor-link-title')).toHaveAttribute('href', `#${hash}`);
 
       rerender(<Anchor items={[]} />);
-      expect(container.querySelector('.ant-anchor-link-title')).toBeFalsy();
+      expect(container.querySelector('.sue-anchor-link-title')).toBeFalsy();
     });
 
     it('should update DOM when link href is changed', async () => {
@@ -972,7 +967,7 @@ describe('Anchor Render', () => {
 
       const link = container.querySelector(`a[href="nonexistent"]`)!;
       fireEvent.click(link);
-      expect(container.querySelector(`.ant-anchor-link-title-active`)?.textContent).toBe('title');
+      expect(container.querySelector(`.sue-anchor-link-title-active`)?.textContent).toBe('title');
     });
   });
 
@@ -1084,7 +1079,7 @@ describe('Anchor Render', () => {
         />,
       );
       expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Anchor] `Anchor items#children` is not supported when `Anchor` direction is horizontal.',
+        'Warning: [sue: Anchor] `Anchor items#children` is not supported when `Anchor` direction is horizontal.',
       );
     });
 
@@ -1112,7 +1107,7 @@ describe('Anchor Render', () => {
       const { container, findByText } = await render(<Foo />);
       (await findByText('part-1')).click();
       await waitFakeTimer();
-      const inkElement = container.querySelector<HTMLSpanElement>('.ant-anchor-ink');
+      const inkElement = container.querySelector<HTMLSpanElement>('.sue-anchor-ink');
       const toggleButton = container.querySelector<HTMLElement>('button');
 
       expect(toggleButton).toBeInTheDocument();

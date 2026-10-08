@@ -37,7 +37,7 @@ const stylesFn: ImageProps['styles'] = (info): GetProp<ImageProps, 'styles', 'Re
 
 const App: React.FC = () => {
   const sharedProps: ImageProps = {
-    src: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    src: '/demo/placeholder.svg',
     width: 160,
     alt: 'Example image',
     classNames,

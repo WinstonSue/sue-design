@@ -9,7 +9,7 @@ Customize description and extra content.
 <template>
   <sue-empty
     :styles="{ image: { height: '60px' } }"
-    image="https://gw.alipayobjects.com/zos/antfincdn/ZHrcdLPrvN/empty.svg"
+    image="/demo/empty.svg"
   >
     <template #description>
       Customize <a href="#API">Description</a>

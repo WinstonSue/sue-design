@@ -764,7 +764,7 @@ const sharedProps = computed<ModalProps>(() => ({
       :styles="styles"
     >
       <div :style="lineStyle">
-        Following the Ant Design specification, we developed a React UI library antd that contains a
+        Following the Sue Design specification, we developed a React UI library Sue Design that contains a
         set of high quality components and demos for building rich, interactive user interfaces.
       </div>
       <div :style="lineStyle">
@@ -795,7 +795,7 @@ const sharedProps = computed<ModalProps>(() => ({
       :mask="{ enabled: true, blur: true }"
     >
       <div :style="lineStyle">
-        Following the Ant Design specification, we developed a React UI library antd that contains a
+        Following the Sue Design specification, we developed a React UI library Sue Design that contains a
         set of high quality components and demos for building rich, interactive user interfaces.
       </div>
       <div :style="lineStyle">

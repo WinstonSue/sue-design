@@ -23,7 +23,7 @@ rootPropsTest(
     expectCount: 3,
     findRootElements: () =>
       Array.from(
-        document.body.querySelectorAll('.ant-tour, .ant-tour-target-placeholder, .ant-tour-mask'),
+        document.body.querySelectorAll('.sue-tour, .sue-tour-target-placeholder, .sue-tour-mask'),
       ),
   },
 );

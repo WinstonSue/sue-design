@@ -2,7 +2,7 @@
 
 exports[`Input > rtl render > component should be rendered correctly in RTL direction 1`] = `
 <input
-  class="ant-input ant-input-rtl ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input sue-input-rtl sue-input-outlined css-var-root sue-input-css-var"
   type="text"
   value=""
 />
@@ -12,7 +12,7 @@ exports[`Input > rtl render > component should be rendered correctly in RTL dire
 
 exports[`Input > should support maxLength 1`] = `
 <input
-  class="ant-input ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input sue-input-outlined css-var-root sue-input-css-var"
   maxlength="3"
   type="text"
   value=""
@@ -21,7 +21,7 @@ exports[`Input > should support maxLength 1`] = `
 
 exports[`Input > should support size 1`] = `
 <input
-  class="ant-input ant-input-lg ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input sue-input-lg sue-input-outlined css-var-root sue-input-css-var"
   type="text"
   value=""
 />
@@ -29,25 +29,25 @@ exports[`Input > should support size 1`] = `
 
 exports[`Input > should support size in form 1`] = `
 <form
-  class="ant-form ant-form-horizontal ant-form-large css-var-root ant-form-css-var"
+  class="sue-form sue-form-horizontal sue-form-large css-var-root sue-form-css-var"
 >
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-form-item-control css-var-root"
+        class="sue-col sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <input
-              class="ant-input ant-input-lg ant-input-outlined css-var-root ant-input-css-var"
+              class="sue-input sue-input-lg sue-input-outlined css-var-root sue-input-css-var"
               type="text"
               value=""
             />
@@ -62,27 +62,27 @@ exports[`Input > should support size in form 1`] = `
 exports[`Input allowClear > semantic dom snapshot 1`] = `
 <div>
   <span
-    class="ant-input-affix-wrapper ant-input-outlined custom-class css-var-root ant-input-css-var"
+    class="sue-input-affix-wrapper sue-input-outlined custom-class css-var-root sue-input-css-var"
     style="background-color: red;"
   >
     <span
-      class="ant-input-prefix custom-prefix"
+      class="sue-input-prefix custom-prefix"
       style="color: blue;"
     >
       prefix
     </span>
     <input
-      class="ant-input custom-input"
+      class="sue-input custom-input"
       style="color: red;"
       type="text"
       value="123"
     />
     <span
-      class="ant-input-suffix custom-suffix"
+      class="sue-input-suffix custom-suffix"
       style="color: yellow;"
     >
       <span
-        class="ant-input-show-count-suffix ant-input-show-count-has-suffix custom-count"
+        class="sue-input-show-count-suffix sue-input-show-count-has-suffix custom-count"
         style="color: green;"
       >
         3
@@ -91,33 +91,33 @@ exports[`Input allowClear > semantic dom snapshot 1`] = `
     </span>
   </span>
   <span
-    class="ant-input-group-wrapper ant-input-group-wrapper-outlined custom-class css-var-root ant-input-css-var"
+    class="sue-input-group-wrapper sue-input-group-wrapper-outlined custom-class css-var-root sue-input-css-var"
     style="background-color: red;"
   >
     <span
-      class="ant-input-wrapper ant-input-group"
+      class="sue-input-wrapper sue-input-group"
     >
       <span
-        class="ant-input-affix-wrapper ant-input-outlined"
+        class="sue-input-affix-wrapper sue-input-outlined"
       >
         <span
-          class="ant-input-prefix custom-prefix"
+          class="sue-input-prefix custom-prefix"
           style="color: blue;"
         >
           prefix
         </span>
         <input
-          class="ant-input custom-input"
+          class="sue-input custom-input"
           style="color: red;"
           type="text"
           value="123"
         />
         <span
-          class="ant-input-suffix custom-suffix"
+          class="sue-input-suffix custom-suffix"
           style="color: yellow;"
         >
           <span
-            class="ant-input-show-count-suffix ant-input-show-count-has-suffix custom-count"
+            class="sue-input-show-count-suffix sue-input-show-count-has-suffix custom-count"
             style="color: green;"
           >
             3
@@ -126,33 +126,33 @@ exports[`Input allowClear > semantic dom snapshot 1`] = `
         </span>
       </span>
       <span
-        class="ant-input-group-addon"
+        class="sue-input-group-addon"
       >
         addon
       </span>
     </span>
   </span>
   <input
-    class="ant-input custom-input ant-input-outlined custom-class css-var-root ant-input-css-var"
+    class="sue-input custom-input sue-input-outlined custom-class css-var-root sue-input-css-var"
     style="color: red; background-color: red;"
     type="text"
     value="123"
   />
   <span
-    class="ant-input-group-wrapper ant-input-group-wrapper-outlined custom-class css-var-root ant-input-css-var"
+    class="sue-input-group-wrapper sue-input-group-wrapper-outlined custom-class css-var-root sue-input-css-var"
     style="background-color: red;"
   >
     <span
-      class="ant-input-wrapper ant-input-group"
+      class="sue-input-wrapper sue-input-group"
     >
       <input
-        class="ant-input custom-input ant-input-outlined"
+        class="sue-input custom-input sue-input-outlined"
         style="color: red;"
         type="text"
         value="123"
       />
       <span
-        class="ant-input-group-addon"
+        class="sue-input-group-addon"
       >
         addon
       </span>
@@ -163,23 +163,23 @@ exports[`Input allowClear > semantic dom snapshot 1`] = `
 
 exports[`Input allowClear > should change type when click 1`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
 >
   <input
-    class="ant-input"
+    class="sue-input"
     type="text"
     value="111"
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon"
+      class="sue-input-clear-icon"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -204,23 +204,23 @@ exports[`Input allowClear > should change type when click 1`] = `
 
 exports[`Input allowClear > should change type when click 2`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-affix-wrapper-focused ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-affix-wrapper-focused sue-input-outlined css-var-root sue-input-css-var"
 >
   <input
-    class="ant-input"
+    class="sue-input"
     type="text"
     value=""
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -245,23 +245,23 @@ exports[`Input allowClear > should change type when click 2`] = `
 
 exports[`Input allowClear > should not show icon if defaultValue is undefined, null or empty string 1`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
 >
   <input
-    class="ant-input"
+    class="sue-input"
     type="text"
     value=""
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -286,23 +286,23 @@ exports[`Input allowClear > should not show icon if defaultValue is undefined, n
 
 exports[`Input allowClear > should not show icon if defaultValue is undefined, null or empty string 2`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
 >
   <input
-    class="ant-input"
+    class="sue-input"
     type="text"
     value=""
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -327,23 +327,23 @@ exports[`Input allowClear > should not show icon if defaultValue is undefined, n
 
 exports[`Input allowClear > should not show icon if defaultValue is undefined, null or empty string 3`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
 >
   <input
-    class="ant-input"
+    class="sue-input"
     type="text"
     value=""
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -368,23 +368,23 @@ exports[`Input allowClear > should not show icon if defaultValue is undefined, n
 
 exports[`Input allowClear > should not show icon if value is undefined, null or empty string 1`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
 >
   <input
-    class="ant-input"
+    class="sue-input"
     type="text"
     value=""
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -409,23 +409,23 @@ exports[`Input allowClear > should not show icon if value is undefined, null or 
 
 exports[`Input allowClear > should not show icon if value is undefined, null or empty string 2`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
 >
   <input
-    class="ant-input"
+    class="sue-input"
     type="text"
     value=""
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -450,23 +450,23 @@ exports[`Input allowClear > should not show icon if value is undefined, null or 
 
 exports[`Input allowClear > should not show icon if value is undefined, null or empty string 3`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
 >
   <input
-    class="ant-input"
+    class="sue-input"
     type="text"
     value=""
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg

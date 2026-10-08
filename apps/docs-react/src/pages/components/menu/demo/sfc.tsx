@@ -72,8 +72,8 @@ const App: React.FC = () => {
           <Menu.Item key="10">Option 10</Menu.Item>
         </Menu.SubMenu>
         <Menu.Item key="link" icon={<LinkIcon  />}>
-          <a href="https://antdv-next.com" target="_blank" rel="noopener noreferrer">
-            Antdv Next
+          <a href="#" target="_blank" rel="noopener noreferrer">
+            Sue Design
           </a>
         </Menu.Item>
       </Menu>

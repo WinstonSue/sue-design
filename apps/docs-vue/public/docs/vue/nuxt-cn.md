@@ -32,7 +32,7 @@ export default defineNuxtConfig({
 })
 ```
 
-模块的配置键是 `antd`。
+模块的配置键是 `Sue Design`。
 
 ## 使用
 
@@ -98,7 +98,7 @@ export default defineNuxtConfig({
 export default defineNuxtConfig({
   modules: ['@sue/design-web-vue/nuxt'],
   css: ['~/assets/entry.css'],
-  antd: {
+  Sue Design: {
     prefix: 'A',
     include: ['Button', 'Table', 'QRCode'],
   },

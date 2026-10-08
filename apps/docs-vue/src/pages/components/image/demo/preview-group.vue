@@ -11,12 +11,12 @@ Click the left and right switch buttons to preview multiple images.
     <sue-image
       alt="svg image"
       :width="200"
-      src="https://www.@sue/design-web-vue.com/antdv-next.svg"
+      src="/demo/logo.svg"
     />
     <sue-image
       :width="200"
       alt="svg image"
-      src="https://cn.vuejs.org/logo.svg"
+      src="/demo/logo-alt.svg"
     />
   </sue-image-preview-group>
 </template>

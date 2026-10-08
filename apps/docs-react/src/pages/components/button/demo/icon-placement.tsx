@@ -50,7 +50,7 @@ const App: React.FC = () => {
           </Button>
           <Button
             icon={<SearchIcon  />}
-            href="https://www.google.com"
+            href="#"
             target="_blank"
             iconPlacement={position}
           />

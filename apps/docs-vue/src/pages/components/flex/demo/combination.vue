@@ -23,16 +23,16 @@ const imgStyle: CSSProperties = {
     <sue-flex justify="space-between">
       <img
         alt="avatar"
-        src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+        src="/demo/placeholder.svg"
         :style="imgStyle"
       >
       <sue-flex vertical align="flex-end" justify="space-between" :style="{ padding: '32px' }">
         <div>
           <sue-editable-text :level="3">
-            “antd is an enterprise-class UI design language and Vue UI library.”
+            “Sue Design is an enterprise-class UI design language and Vue UI library.”
           </sue-editable-text>
         </div>
-        <sue-button type="primary" href="https://antdv.com" target="_blank">
+        <sue-button type="primary" href="#" target="_blank">
           Get Start
         </sue-button>
       </sue-flex>

@@ -2,13 +2,13 @@
 
 exports[`Select Deprecated should ignore mode="combobox" 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
+  class="sue-select sue-select-outlined css-var-root sue-select-css-var sue-select-single sue-select-show-arrow"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility: visible;"
     />
     <input
@@ -16,7 +16,7 @@ exports[`Select Deprecated should ignore mode="combobox" 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -25,11 +25,11 @@ exports[`Select Deprecated should ignore mode="combobox" 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -52,13 +52,13 @@ exports[`Select Deprecated should ignore mode="combobox" 1`] = `
 
 exports[`Select Select Custom Icons should support customized icons 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
+  class="sue-select sue-select-outlined css-var-root sue-select-css-var sue-select-single sue-select-show-arrow"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility: visible;"
     />
     <input
@@ -66,7 +66,7 @@ exports[`Select Select Custom Icons should support customized icons 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -75,11 +75,11 @@ exports[`Select Select Custom Icons should support customized icons 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -102,13 +102,13 @@ exports[`Select Select Custom Icons should support customized icons 1`] = `
 
 exports[`Select rtl render component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-select ant-select-rtl ant-select-outlined css-var-root ant-select-css-var ant-select-single ant-select-show-arrow"
+  class="sue-select sue-select-rtl sue-select-outlined css-var-root sue-select-css-var sue-select-single sue-select-show-arrow"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility: visible;"
     />
     <input
@@ -116,7 +116,7 @@ exports[`Select rtl render component should be rendered correctly in RTL directi
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -125,11 +125,11 @@ exports[`Select rtl render component should be rendered correctly in RTL directi
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg

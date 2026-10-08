@@ -77,7 +77,7 @@ describe('Wave component', () => {
 
   function getWaveStyle() {
     const styleObj: Record<string, string> = {};
-    const { style } = document.querySelector<HTMLElement>('.ant-wave')!;
+    const { style } = document.querySelector<HTMLElement>('.sue-wave')!;
     style.cssText.split(';').forEach((kv) => {
       if (kv.trim()) {
         const cells = kv.split(':');
@@ -107,12 +107,12 @@ describe('Wave component', () => {
 
     fireEvent.click(container.querySelector('button')!);
     waitRaf();
-    expect(document.querySelector('.ant-wave')).toBeTruthy();
+    expect(document.querySelector('.sue-wave')).toBeTruthy();
 
     // Match deadline
     await waitFakeTimer();
 
-    expect(document.querySelector('.ant-wave')).toBeFalsy();
+    expect(document.querySelector('.sue-wave')).toBeFalsy();
 
     expect(errorSpy).not.toHaveBeenCalled();
     errorSpy.mockRestore();
@@ -130,7 +130,7 @@ describe('Wave component', () => {
 
     fireEvent.click(container.querySelector('button')!);
     waitRaf();
-    expect(document.querySelector('.ant-wave')).toBeFalsy();
+    expect(document.querySelector('.sue-wave')).toBeFalsy();
 
     unmount();
   });
@@ -229,7 +229,7 @@ describe('Wave component', () => {
 
     fireEvent.click(container.querySelector('button')!);
     waitRaf();
-    expect(document.querySelector('.ant-wave')).toBeFalsy();
+    expect(document.querySelector('.sue-wave')).toBeFalsy();
 
     unmount();
   });
@@ -244,7 +244,7 @@ describe('Wave component', () => {
     );
 
     fireEvent.click(container.querySelector('button')!);
-    expect(document.querySelector('.ant-wave')).toBeFalsy();
+    expect(document.querySelector('.sue-wave')).toBeFalsy();
   });
 
   it('not show when hidden', () => {
@@ -260,7 +260,7 @@ describe('Wave component', () => {
 
     fireEvent.click(container.querySelector('button')!);
     waitRaf();
-    expect(document.querySelector('.ant-wave')).toBeFalsy();
+    expect(document.querySelector('.sue-wave')).toBeFalsy();
   });
 
   it('should not throw when click it', () => {
@@ -337,7 +337,7 @@ describe('Wave component', () => {
     fireEvent.click(elem);
     waitRaf();
 
-    expect(container.querySelector('.ant-wave')).toBeTruthy();
+    expect(container.querySelector('.sue-wave')).toBeTruthy();
   });
 
   it('Wave can match target', () => {
@@ -353,7 +353,7 @@ describe('Wave component', () => {
     fireEvent.click(container.querySelector('.bamboo')!);
     waitRaf();
 
-    expect(container.querySelector('.ant-wave')).toBeTruthy();
+    expect(container.querySelector('.sue-wave')).toBeTruthy();
   });
 
   it('Checkbox with uncheck should not trigger wave', () => {
@@ -365,7 +365,7 @@ describe('Wave component', () => {
     waitRaf();
 
     expect(onChange).toHaveBeenCalled();
-    expect(container.querySelector('.ant-wave')).toBeFalsy();
+    expect(container.querySelector('.sue-wave')).toBeFalsy();
   });
 
   it('support colorSource', async () => {
@@ -377,7 +377,7 @@ describe('Wave component', () => {
 
     fireEvent.click(container.querySelector('.bamboo')!);
     waitRaf();
-    expect(document.querySelector('.ant-wave')).toBeTruthy();
+    expect(document.querySelector('.sue-wave')).toBeTruthy();
 
     const style = getWaveStyle();
     expect(style[varName('color')]).toBe('rgb(255, 0, 0)');
@@ -395,7 +395,7 @@ describe('Wave component', () => {
 
       fireEvent.click(container.querySelector('button')!);
       waitRaf();
-      expect(document.querySelector('.ant-wave')).toBeTruthy();
+      expect(document.querySelector('.sue-wave')).toBeTruthy();
     });
 
     it('should trigger on mousedown when configured', () => {
@@ -411,12 +411,12 @@ describe('Wave component', () => {
 
       fireEvent.click(button);
       waitRaf();
-      expect(document.querySelector('.ant-wave')).toBeFalsy();
+      expect(document.querySelector('.sue-wave')).toBeFalsy();
 
       // Should trigger on mousedown
       fireEvent.mouseDown(button);
       waitRaf();
-      expect(document.querySelector('.ant-wave')).toBeTruthy();
+      expect(document.querySelector('.sue-wave')).toBeTruthy();
     });
 
     it('should trigger on pointerdown when configured', () => {
@@ -433,13 +433,13 @@ describe('Wave component', () => {
 
       waitRaf();
 
-      expect(document.querySelector('.ant-wave')).toBeFalsy();
+      expect(document.querySelector('.sue-wave')).toBeFalsy();
 
       fireEvent.pointerDown(button);
 
       waitRaf();
 
-      expect(document.querySelector('.ant-wave')).toBeTruthy();
+      expect(document.querySelector('.sue-wave')).toBeTruthy();
     });
   });
 });

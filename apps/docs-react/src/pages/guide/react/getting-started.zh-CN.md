@@ -21,16 +21,16 @@ Sue Design React 致力于提供给程序员**愉悦**的开发体验。
 
 ### 1. 创建一个 codesandbox
 
-访问 https://u.ant.design/reproduce 创建一个 codesandbox 的在线示例，别忘了保存以创建一个新的实例。
+访问  创建一个 codesandbox 的在线示例，别忘了保存以创建一个新的实例。
 
 ### 2. 使用组件
 
-直接用下面的代码替换 `index.js` 的内容，用 React 的方式直接使用 antd 组件。
+直接用下面的代码替换 `index.js` 的内容，用 React 的方式直接使用 Sue Design 组件。
 
 ```jsx
 import React, { useState } from 'react';
 import { ConfigProvider, DatePicker, message } from '@sue/design-web-react';
-// 由于 antd 组件的默认文案是英文，所以需要修改为中文
+// 由于 Sue Design 组件的默认文案是英文，所以需要修改为中文
 import dayjs from 'dayjs';
 import { createRoot } from 'react-dom/client';
 
@@ -90,22 +90,22 @@ createRoot(document.getElementById('root')).render(<App />);
 
 <img width="420" src="https://gw.alipayobjects.com/zos/antfincdn/ZosQjL9pqe/e6179c89-21a9-44c9-aea4-3cc04af7ef25.png" alt="codesandbox screenshot" />
 
-好的，现在你已经会使用基本的 antd 组件了，你可以在这个例子中继续探索其他组件的用法。如果你遇到组件的 bug，也推荐建一个可重现的 codesandbox 来报告 bug。
+好的，现在你已经会使用基本的 Sue Design 组件了，你可以在这个例子中继续探索其他组件的用法。如果你遇到组件的 bug，也推荐建一个可重现的 codesandbox 来报告 bug。
 
 ### 4. 下一步
 
 在实际项目开发中，你会遇到构建、调试、代理、打包部署等一系列工程化的需求。你可以阅读后面的文档或者使用以下脚手架和范例：
 
-- [Sue Design Pro](https://pro.ant.design/)
-- [create-next-app](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)
-- 更多脚手架可以查看 [脚手架市场](https://scaffold.ant.design/)
+- Sue Design Pro
+- create-next-app
+- 更多脚手架可以查看 脚手架市场
 
 ## 按需加载
 
-`antd` 默认支持基于 ES modules 的 tree shaking，直接引入 `import { Button } from '@sue/design-web-react';` 就会有按需加载的效果。
+`Sue Design` 默认支持基于 ES modules 的 tree shaking，直接引入 `import { Button } from '@sue/design-web-react';` 就会有按需加载的效果。
 
 ## 自行构建
 
-如果想自己维护工作流，我们推荐使用 [webpack](https://webpack.js.org) 或者 [vite](https://cn.vitejs.dev/) 进行构建和调试，可以使用 React 生态圈中的 [各种脚手架](https://github.com/enaqx/awesome-react#react-tools) 进行开发。
+如果想自己维护工作流，我们推荐使用 [webpack](https://webpack.js.org) 或者 [vite](https://cn.vitejs.dev/) 进行构建和调试，可以使用 React 生态圈中的 各种脚手架 进行开发。
 
-目前社区也有很多基于 antd 定制的 [React 脚手架](https://scaffold.ant.design/)，欢迎进行试用和贡献。
+目前社区也有很多基于 Sue Design 定制的 React 脚手架，欢迎进行试用和贡献。

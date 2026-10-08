@@ -13,7 +13,7 @@ async function main() {
     docsDirs: ['components', 'docs'],
     frameworkTitle: 'Sue Design - Vue 3 UI library',
     frameworkDescription:
-      'Sue Design provides Vue 3 components aligned with Ant Design, focusing on API parity and consistent visual semantics.',
+      'Sue Design provides Vue 3 components aligned with Sue Design, focusing on API parity and consistent visual semantics.',
     defaultDemoExt: 'vue',
   })
 }

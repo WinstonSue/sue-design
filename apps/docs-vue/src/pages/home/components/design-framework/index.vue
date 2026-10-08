@@ -19,22 +19,21 @@ const mainlyList = computed(() => [
     key: 'values',
     title: t('homePage.designFramework.values'),
     desc: t('homePage.designFramework.valuesDesc'),
-    // 跳转到 Ant Design 的设计价值观页面
+    // 跳转到 Sue Design 的设计价值观页面
     path: locale.value === 'zh-CN'
-      ? 'https://ant-design.antgroup.com/docs/spec/values-cn'
-      : 'https://ant-design.antgroup.com/docs/spec/values',
-    external: true,
+      ? '/docs/vue/introduce-cn'
+      : '/docs/vue/introduce',
+    external: false,
   },
   {
     img: 'https://gw.alipayobjects.com/zos/bmw-prod/8379430b-e328-428e-8a67-666d1dd47f7d.svg',
     key: 'guide',
     title: t('homePage.designFramework.guide'),
     desc: t('homePage.designFramework.guideDesc'),
-    // 跳转到 Ant Design 的设计指引页面
     path: locale.value === 'zh-CN'
-      ? 'https://ant-design.antgroup.com/docs/spec/colors-cn'
-      : 'https://ant-design.antgroup.com/docs/spec/colors',
-    external: true,
+      ? '/docs/vue/customize-theme-cn'
+      : '/docs/vue/customize-theme',
+    external: false,
   },
   {
     img: 'https://gw.alipayobjects.com/zos/bmw-prod/1c363c0b-17c6-4b00-881a-bc774df1ebeb.svg',
@@ -62,8 +61,8 @@ const gutter = computed(() => token.value?.marginXL || 24)
         :href="item.path"
         target="_blank"
         rel="noopener noreferrer"
-        class="antdv-design-framework-card"
-        :class="{ 'antdv-design-framework-card-dark': darkMode }"
+        class="sue-design-framework-card"
+        :class="{ 'sue-design-framework-card-dark': darkMode }"
       >
         <img draggable="false" :alt="item.title" :src="item.img">
         <sue-editable-text
@@ -79,8 +78,8 @@ const gutter = computed(() => token.value?.marginXL || 24)
       <router-link
         v-else
         :to="item.path"
-        class="antdv-design-framework-card"
-        :class="{ 'antdv-design-framework-card-dark': darkMode }"
+        class="sue-design-framework-card"
+        :class="{ 'sue-design-framework-card-dark': darkMode }"
       >
         <img draggable="false" :alt="item.title" :src="item.img">
         <sue-editable-text
@@ -98,7 +97,7 @@ const gutter = computed(() => token.value?.marginXL || 24)
 </template>
 
 <style>
-.antdv-design-framework-card {
+.sue-design-framework-card {
   display: block;
   padding: var(--sue-padding-sm);
   border-radius: calc(var(--sue-border-radius) * 2);
@@ -112,7 +111,7 @@ const gutter = computed(() => token.value?.marginXL || 24)
   transition: all var(--sue-motion-duration-mid);
 }
 
-.antdv-design-framework-card:hover {
+.sue-design-framework-card:hover {
   box-shadow:
     0 3px 6px rgba(0, 0, 0, 0.08),
     0 3px 12px -2px rgba(0, 0, 0, 0.05),
@@ -120,11 +119,11 @@ const gutter = computed(() => token.value?.marginXL || 24)
   transform: translateY(-2px);
 }
 
-.antdv-design-framework-card-dark {
+.sue-design-framework-card-dark {
   background: rgba(0, 0, 0, 0.45);
 }
 
-.antdv-design-framework-card img {
+.sue-design-framework-card img {
   width: 100%;
   vertical-align: top;
   border-radius: var(--sue-border-radius);

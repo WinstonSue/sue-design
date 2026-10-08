@@ -16,20 +16,20 @@ const { token } = theme.useToken()
 
 <template>
   <div
-    class="antdv-home-group-container"
+    class="sue-home-group-container"
     :style="props.background?.startsWith('https')
       ? { backgroundImage: `url(${props.background})` }
       : { backgroundColor: props.background }"
   >
-    <div class="antdv-home-group-decoration-container">
+    <div class="sue-home-group-decoration-container">
       <slot name="decoration" />
     </div>
 
     <div
-      class="antdv-home-group-mask-layer"
+      class="sue-home-group-mask-layer"
       :style="{ paddingBlock: `${token?.marginFarSM ?? 80}px` }"
     >
-      <div class="antdv-home-group-typography-wrapper text-center">
+      <div class="sue-home-group-typography-wrapper text-center">
         <sue-editable-text
           :id="id"
           :level="1"
@@ -52,18 +52,18 @@ const { token } = theme.useToken()
         </sue-editable-paragraph>
       </div>
 
-      <div :class="{ 'antdv-home-group-margin-style': !collapse }">
+      <div :class="{ 'sue-home-group-margin-style': !collapse }">
         <div v-if="$slots.default">
           <slot />
         </div>
-        <div v-else class="antdv-home-group-without-children" />
+        <div v-else class="sue-home-group-without-children" />
       </div>
     </div>
   </div>
 </template>
 
 <style>
-.antdv-home-group-container {
+.sue-home-group-container {
   position: relative;
   transition: all var(--sue-motion-duration-slow);
   background-size: cover;
@@ -71,29 +71,29 @@ const { token } = theme.useToken()
   background-repeat: no-repeat;
 }
 
-.antdv-home-group-decoration-container {
+.sue-home-group-decoration-container {
   position: absolute;
   inset: 0;
   overflow: hidden;
 }
 
-.antdv-home-group-mask-layer {
+.sue-home-group-mask-layer {
   z-index: 1;
   position: relative;
 }
 
-.antdv-home-group-typography-wrapper {
+.sue-home-group-typography-wrapper {
   text-align: center;
 }
 
-.antdv-home-group-margin-style {
+.sue-home-group-margin-style {
   max-width: 1208px;
   margin-inline: auto;
   box-sizing: border-box;
   padding-inline: var(--sue-margin-xxl);
 }
 
-.antdv-home-group-without-children {
+.sue-home-group-without-children {
   min-height: 300px;
   border-radius: var(--sue-border-radius-lg);
   background-color: #e9e9e9;

@@ -240,7 +240,7 @@ describe('tooltip', () => {
     expect(wrapper.find('.sue-tooltip-open').exists()).toBe(false)
   })
 
-  describe('should hide when mouse leave antd disabled component', () => {
+  describe('should hide when mouse leave Sue Design disabled component', () => {
     function testComponent(name: string, Component: any) {
       it(name, async () => {
         const onOpenChange = vi.fn()

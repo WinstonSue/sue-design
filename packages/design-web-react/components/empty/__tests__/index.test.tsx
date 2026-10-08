@@ -13,14 +13,14 @@ describe('Empty', () => {
 
   it('image size should change', () => {
     const { container } = render(<Empty styles={{ image: { height: 20 } }} />);
-    expect(container.querySelector<HTMLDivElement>('.ant-empty-image')).toHaveStyle({
+    expect(container.querySelector<HTMLDivElement>('.sue-empty-image')).toHaveStyle({
       height: '20px',
     });
   });
 
   it('description can be false', () => {
     const { container } = render(<Empty description={false} />);
-    expect(container.querySelector('.ant-empty-description')).toBeFalsy();
+    expect(container.querySelector('.sue-empty-description')).toBeFalsy();
   });
 
   it('should render in RTL direction', () => {
@@ -162,10 +162,10 @@ describe('Empty', () => {
       </Empty>,
     );
 
-    const emptyElement = container.querySelector<HTMLElement>('.ant-empty');
-    const emptyFooterElement = container.querySelector<HTMLElement>('.ant-empty-footer');
-    const emptyDescriptionElement = container.querySelector<HTMLElement>('.ant-empty-description');
-    const emptyImageElement = container.querySelector<HTMLElement>('.ant-empty-image');
+    const emptyElement = container.querySelector<HTMLElement>('.sue-empty');
+    const emptyFooterElement = container.querySelector<HTMLElement>('.sue-empty-footer');
+    const emptyDescriptionElement = container.querySelector<HTMLElement>('.sue-empty-description');
+    const emptyImageElement = container.querySelector<HTMLElement>('.sue-empty-image');
 
     // check classNames
     expect(emptyElement).toHaveClass('custom-root');

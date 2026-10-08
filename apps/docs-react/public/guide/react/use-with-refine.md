@@ -1,6 +1,6 @@
 # Basic Usage
 
-[Refine](https://github.com/refinedev/refine) is a React meta-framework designed for CRUD-heavy web applications. Its core hooks and components streamline development by offering solutions for authentication, access control, routing, networking, state management, and i18n.
+Refine is a React meta-framework designed for CRUD-heavy web applications. Its core hooks and components streamline development by offering solutions for authentication, access control, routing, networking, state management, and i18n.
 
 It supports Sue Design with an integration package that includes ready-to-use components and hooks to connect Refine to Sue Design.
 
@@ -21,7 +21,7 @@ Using the `refine-antd` preset eliminates the need for extra dependencies and ad
 After the initialization is complete, we enter the project and start.
 
 ```bash
-$ cd antd-demo
+$ cd sue-design-demo
 $ npm run dev
 ```
 

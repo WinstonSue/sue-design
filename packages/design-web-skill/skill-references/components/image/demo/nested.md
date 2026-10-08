@@ -47,7 +47,7 @@ function handlePreviewGroupChange(current: number, prev: number) {
         <sue-image
           :width="200"
           alt="svg image"
-          src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+          src="/demo/logo.svg"
         />
         <sue-divider />
         <sue-image-preview-group
@@ -58,11 +58,11 @@ function handlePreviewGroupChange(current: number, prev: number) {
           <sue-image
             :width="200"
             alt="svg image"
-            src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+            src="/demo/logo.svg"
           />
           <sue-image
             :width="200"
-            src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
+            src="/demo/logo-alt.svg"
           />
         </sue-image-preview-group>
       </sue-modal>

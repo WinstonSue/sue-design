@@ -145,11 +145,11 @@ const selectedKeys = shallowRef(['1'])
           <LinkIcon  />
         </template>
         <a
-          href="https://antdv-next.com"
+          href="#"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Antdv Next
+          Sue Design
         </a>
       </sue-menu-item>
     </sue-menu>

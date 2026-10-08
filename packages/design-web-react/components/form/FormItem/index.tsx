@@ -50,7 +50,6 @@ interface MemoInputProps {
   childProps: any[];
 }
 
-// https://github.com/ant-design/ant-design/issues/46417
 // `getValueProps` may modify the value props name,
 // we should check if the control is similar.
 function isSimilarControl(a: object, b: object) {
@@ -330,13 +329,13 @@ function InternalFormItem<Values = any>(props: FormItemProps<Values>): React.Rea
         warning(
           !(shouldUpdate && dependencies),
           'usage',
-          "`shouldUpdate` and `dependencies` shouldn't be used together. See https://u.ant.design/form-deps.",
+          "`shouldUpdate` and `dependencies` shouldn't be used together.",
         );
         if (Array.isArray(mergedChildren) && hasName) {
           warning(
             false,
             'usage',
-            'A `Form.Item` with a `name` prop must have a single child element. For information on how to render more complex form items, see https://u.ant.design/complex-form-item.',
+            'A `Form.Item` with a `name` prop must have a single child element. For information on how to render more complex form items.',
           );
           childNode = mergedChildren;
         } else if (isRenderProps && (!(shouldUpdate || dependencies) || hasName)) {

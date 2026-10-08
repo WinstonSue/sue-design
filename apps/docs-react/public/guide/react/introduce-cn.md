@@ -1,16 +1,6 @@
 # Sue Design of React
 
-<audio id="antd-audio">
-  <source src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ" type="audio/mpeg">
-</audio>
-
-`antd`（<Audio id="antd-audio">如何发音？</Audio>）是基于 Sue Design 设计体系的 React UI 组件库，适合企业级中后台产品与前台桌面网站。
-
-<div class="pic-plus">
-  <img width="150" draggable="false" src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"/>
-  <span>+</span>
-  <img width="160" draggable="false" src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"/>
-</div>
+`@sue/design-web-react` 是基于 Sue Design 设计体系的 React UI 组件库，适合企业级中后台产品与前台桌面网站。
 
 ---
 
@@ -29,17 +19,13 @@
 - 支持服务端渲染。
 - [Electron](https://www.electronjs.org/)
 
-| [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/edge/edge_48x48.png" alt="Edge" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Edge | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" alt="Firefox" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Firefox | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" alt="Chrome" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Chrome | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/safari/safari_48x48.png" alt="Safari" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Safari | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/opera/opera_48x48.png" alt="Opera" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Opera | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/electron/electron_48x48.png" alt="Electron" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Electron |
+| Edge | Firefox | Chrome | Safari | Opera | Electron |
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
-> `antd 2.0` 之后不再支持 IE8。 `antd 4.0` 之后不再支持 React 15 和 IE9/10。 `antd 5.0` 之后不再支持 IE。`antd 6.0` 之后不再支持 React 16/17。
+> `@sue/design-web-react` 面向现代浏览器，不再支持 Internet Explorer。
 
 ## 版本
-
-- 稳定版：[![npm package](https://img.shields.io/npm/v/antd.svg?style=flat-square)](https://www.npmjs.org/package/antd)
-
-你可以订阅：https://github.com/sue-design/sue-design/releases.atom 来获得版本发布的通知。
 
 ## 安装
 
@@ -47,7 +33,7 @@
 
 **我们推荐使用 [npm](https://www.npmjs.com/) 或 [yarn](https://github.com/yarnpkg/yarn/) 或 [pnpm](https://pnpm.io/zh/) 或 [bun](https://bun.sh/) 的方式进行开发**，不仅可在开发环境轻松调试，也可放心地在生产环境打包部署使用，享受整个生态圈和工具链带来的诸多好处。
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react @sue/design-spec --save' yarn='$ yarn add @sue/design-web-react @sue/design-spec' pnpm='$ pnpm install @sue/design-web-react @sue/design-spec --save' bun='$ bun add @sue/design-web-react @sue/design-spec'></InstallDependencies>
 
 如果你的网络环境不佳，推荐使用 [cnpm](https://github.com/cnpm/cnpm)。
 
@@ -86,30 +72,30 @@ export default App;
 
 - [首页](/index-cn)
 - [所有组件](/components/overview-cn)
-- [国内镜像](https://github.com/sue-design/sue-design/issues/25661)
+- 国内镜像
 - [更新日志](/changelog)
 - [React 底层基础组件](https://react-component.github.io/)
-- [Sue Design Icons](https://github.com/sue-design/sue-design-icons)
-- [Sue Design Colors](https://github.com/sue-design/sue-design-colors)
-- [🆕 Sue Design X](https://x.ant.design/index-cn)
-- [Sue Design Pro](https://pro.ant.design/)
-- [Pro Components](https://procomponents.ant.design)
-- [Sue Design Mobile](https://mobile.ant.design)
-- [Sue Design Mini](https://mini.ant.design)
-- [Sue Design Charts](https://charts.ant.design)
-- [Sue Design Web3](https://web3.ant.design)
-- [🤖 Sue Design CLI](https://github.com/sue-design/sue-design-cli)
-- [动效](https://motion.ant.design)
-- [首页模板集](https://landing.ant.design)
-- [脚手架市场](https://scaffold.ant.design)
-- [设计规范速查手册](https://github.com/sue-design/sue-design/wiki/Ant-Design-%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80%E7%AE%80%E7%89%88)
-- [开发者说明](https://github.com/sue-design/sue-design/wiki/Development)
-- [版本发布规则](https://github.com/sue-design/sue-design/wiki/%E8%BD%AE%E5%80%BC%E8%A7%84%E5%88%99%E5%92%8C%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B)
+- Sue Design Icons
+- Sue Design Colors
+- 🆕 Sue Design X
+- Sue Design Pro
+- Pro Components
+- Sue Design Mobile
+- Sue Design Mini
+- Sue Design Charts
+- Sue Design Web3
+- 🤖 Sue Design CLI
+- 动效
+- 首页模板集
+- 脚手架市场
+- 设计规范速查手册
+- 开发者说明
+- 版本发布规则
 - [常见问题](/docs/react/faq)
-- [CodeSandbox 模板](https://u.ant.design/reproduce) for bug reports
-- [Awesome Sue Design](https://github.com/websemantics/awesome-sue-design)
+- CodeSandbox 模板 for bug reports
+- Awesome Sue Design
 - [定制主题](/docs/react/customize-theme)
-- [成为社区协作成员](https://github.com/sue-design/sue-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator)
+- 成为社区协作成员
 
 ## 非 React 的实现
 
@@ -117,22 +103,16 @@ export default App;
 
 ## 谁在使用
 
-Sue Design 广泛用于国内外的企业级网站搭建，可以查看 [wappalyzer](https://www.wappalyzer.com/technologies/ui-frameworks/sue-design) 作为参考数据。如果你的公司和产品使用了 Sue Design，欢迎到 [这里](https://github.com/sue-design/sue-design/issues/477) 留言。
+Sue Design 广泛用于国内外的企业级网站搭建，可以查看 [wappalyzer](https://www.wappalyzer.com/technologies/ui-frameworks/sue-design) 作为参考数据。如果你的公司和产品使用了 Sue Design，欢迎到 这里 留言。
 
 ## 如何贡献
 
-在任何形式的参与前，请先阅读 [贡献者文档](https://github.com/sue-design/sue-design/blob/master/.github/CONTRIBUTING.md)。如果你希望参与贡献，欢迎提交 [Pull Request](https://github.com/sue-design/sue-design/pulls)，或给我们 [报告 Bug](https://new-issue.ant.design/)。
+在任何形式的参与前，请先阅读 贡献者文档。如果你希望参与贡献，欢迎提交 Pull Request，或给我们 报告 Bug。
 
-> 强烈推荐阅读 [《提问的智慧》](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way)、[《如何向开源社区提问题》](https://github.com/seajs/seajs/issues/545) 和 [《如何有效地报告 Bug》](https://www.chiark.greenend.org.uk/%7Esgtatham/bugs-cn.html)、[《如何向开源项目提交无法解答的问题》](https://zhuanlan.zhihu.com/p/25795393)，更好的问题更容易获得帮助。
+> 强烈推荐阅读 《提问的智慧》、《如何向开源社区提问题》 和 [《如何有效地报告 Bug》](https://www.chiark.greenend.org.uk/%7Esgtatham/bugs-cn.html)、[《如何向开源项目提交无法解答的问题》](https://zhuanlan.zhihu.com/p/25795393)，更好的问题更容易获得帮助。
 
 ## 社区互助
 
 如果您在使用的过程中碰到问题，可以通过下面几个途径寻求帮助，同时我们也鼓励资深用户通过下面的途径给新人提供帮助。
 
 通过 GitHub Discussions 提问时，建议使用 `Q&A` 标签。
-
-通过 Stack Overflow 或者 Segment Fault 提问时，建议加上 `antd` 标签。
-
-1. [GitHub Discussions](https://github.com/sue-design/sue-design/discussions)
-2. [<img alt="Stack Overflow" src="https://cdn.sstatic.net/Sites/stackoverflow/company/img/logos/so/so-logo.svg?v=2bb144720a66" width="140" />](https://stackoverflow.com/questions/tagged/antd) (English)
-3. [<img alt="Segment Fault" src="https://gw.alipayobjects.com/zos/rmsportal/hfYFfCvHTQTUKntlJbMF.svg" width="100" />](https://segmentfault.com/t/antd)（中文）

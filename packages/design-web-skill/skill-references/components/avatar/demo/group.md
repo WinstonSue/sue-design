@@ -14,8 +14,8 @@ import { Hexagon, User } from '@lucide/vue'
 <template>
   <div>
     <sue-avatar-group>
-      <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
-      <a href="https://ant.design">
+      <sue-avatar src="/demo/avatar.svg" />
+      <a href="#">
         <sue-avatar style="background-color: #f56a00;">
           K
         </sue-avatar>
@@ -40,7 +40,7 @@ import { Hexagon, User } from '@lucide/vue'
         style: { color: '#f56a00', backgroundColor: '#fde3cf' },
       }"
     >
-      <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=2" />
+      <sue-avatar src="/demo/avatar-2.svg" />
       <sue-avatar style="background-color: #f56a00;">
         K
       </sue-avatar>
@@ -65,7 +65,7 @@ import { Hexagon, User } from '@lucide/vue'
         style: { color: '#f56a00', backgroundColor: '#fde3cf' },
       }"
     >
-      <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=3" />
+      <sue-avatar src="/demo/avatar-3.svg" />
       <sue-avatar style="background-color: #f56a00;">
         K
       </sue-avatar>
@@ -91,7 +91,7 @@ import { Hexagon, User } from '@lucide/vue'
         popover: { trigger: 'click' },
       }"
     >
-      <sue-avatar src="https://zos.alipayobjects.com/rmsportal/ODTLcjxAfvqbxHnVXCYX.png" />
+      <sue-avatar src="/demo/avatar.svg" />
       <sue-avatar style="background-color: #f56a00;">
         K
       </sue-avatar>

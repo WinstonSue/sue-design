@@ -2,13 +2,13 @@
 
 exports[`App > rtl render > component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-app css-var-root ant-app-rtl"
+  class="sue-app css-var-root sue-app-rtl"
 />
 `;
 
 exports[`App > single 1`] = `
 <div
-  class="ant-app css-var-root"
+  class="sue-app css-var-root"
 >
   <div>
     Hello World

@@ -559,7 +559,7 @@ Title: Advanced
 URL: https://www.ylib.design/guide/react/common-props.md
 ---
 
-> Tips: The following generic properties apply to most antd components; those not supported are described separately.
+> Tips: The following generic properties apply to most Sue Design components; those not supported are described separately.
 
 | Property | Description | Type | Default |
 | --- | --- | --- | --- |
@@ -577,22 +577,22 @@ URL: https://www.ylib.design/guide/react/compatible-style.md
 
 Sue Design supports the [last 2 versions of modern browsers](https://browsersl.ist/#q=defaults). If you need to be compatible with legacy browsers, please perform downgrade processing according to actual needs:
 
-| Feature | antd version | Compatibility | Minimum Chrome Version | Compatibility workaround |
+| Feature | Sue Design version | Compatibility | Minimum Chrome Version | Compatibility workaround |
 | --- | --- | --- | --- | --- |
 | [:where Selector](https://developer.mozilla.org/en-US/docs/Web/CSS/:where) | `>=5.0.0` | [caniuse](https://caniuse.com/?search=%3Awhere) | Chrome 88 | `<StyleProvider hashPriority="high">` |
 | [CSS Logical Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Logical_Properties) | `>=5.0.0` | [caniuse](https://caniuse.com/css-logical-props) | Chrome 89 | `<StyleProvider transformers={[legacyLogicalPropertiesTransformer]}>` |
 
-If you need to support older browsers, please use `@sue-design/cssinjs` [StyleProvider](https://github.com/sue-design/cssinjs#styleprovider) for degradation handling according to your actual requirements.
+If you need to support older browsers, please use `@sue-design/cssinjs` StyleProvider for degradation handling according to your actual requirements.
 
 ## `:where` in selector
 
-- antd version: `>=5.0.0`
+- Sue Design version: `>=5.0.0`
 - MDN: [:where](https://developer.mozilla.org/en-US/docs/Web/CSS/:where)
 - Browser Compatibility: [caniuse](https://caniuse.com/?search=%3Awhere)
 - Minimum Chrome Version Supported: 88
 - Default Enabled: Yes
 
-The CSS-in-JS feature of Sue Design uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@sue-design/cssinjs` to disable the default lowering of specificity (please ensure version consistency with antd).
+The CSS-in-JS feature of Sue Design uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@sue-design/cssinjs` to disable the default lowering of specificity (please ensure version consistency with Sue Design).
 
 ```tsx
 import { StyleProvider } from '@sue-design/cssinjs';
@@ -632,7 +632,7 @@ Raise priority through plugin:
 
 ## CSS Logical Properties
 
-- antd version: `>=5.0.0`
+- Sue Design version: `>=5.0.0`
 - MDN：[CSS Logical Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Logical_Properties)
 - Browser Compatibility: [caniuse](https://caniuse.com/css-logical-props)
 - Minimum Chrome Version Supported: 89
@@ -665,13 +665,13 @@ When toggled, styles will downgrade CSS logical properties:
 
 ## `@layer`
 
-- antd version: `>=5.17.0`
+- Sue Design version: `>=5.17.0`
 - MDN：[CSS @layer](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer)
 - Browser Compatibility: [caniuse](https://caniuse.com/css-at-rule-layer)
 - Minimum Chrome Version Supported: 99
 - Default Enabled: No
 
-Sue Design supports configuring `@layer` for unified css priority downgrade since `5.17.0`. After the downgrade, the style of antd will always be lower than the default CSS selector priority, so that users can override the style (please be sure to check the browser compatibility of `@layer`).When enable `layer`, the child element **must** wrap `ConfigProvider` to update the icon-related styles:
+Sue Design supports configuring `@layer` for unified css priority downgrade since `5.17.0`. After the downgrade, the style of Sue Design will always be lower than the default CSS selector priority, so that users can override the style (please be sure to check the browser compatibility of `@layer`).When enable `layer`, the child element **must** wrap `ConfigProvider` to update the icon-related styles:
 
 ```tsx
 import { StyleProvider } from '@sue-design/cssinjs';
@@ -686,7 +686,7 @@ export default () => (
 );
 ```
 
-antd styles will be encapsulated in `@layer` to lower the priority:
+Sue Design styles will be encapsulated in `@layer` to lower the priority:
 
 ```diff
 ++  @layer antd {
@@ -718,7 +718,7 @@ If you cannot use the `@import ... layer()` syntax, you may wrap the content dur
 
 ## autoPrefixer
 
-- antd version: `>=6.0.0`
+- Sue Design version: `>=6.0.0`
 - Browser Compatibility: Automatically adds browser prefixes for wider browser support
 - Default Enabled: No
 
@@ -794,7 +794,7 @@ The resulting transformed styles:
 | precision | Decimal places for the converted value | `number` | 5 |
 | mediaQuery | Whether to convert px in media queries | `boolean` | false |
 
-For more details, please refer to: [px2rem.ts#Options](https://github.com/sue-design/cssinjs/blob/master/src/transformers/px2rem.ts)
+For more details, please refer to: px2rem.ts#Options
 
 ## Shadow DOM Usage
 
@@ -818,9 +818,9 @@ root.render(
 
 ## Compatible with Third-party Style Libraries
 
-In some cases, you may need antd to coexist with other style libraries, such as `Tailwind CSS`, `Emotion`, `styled-components`, etc. Unlike traditional CSS solutions, these third-party libraries are often not easy to override antd styles by increasing CSS selector priority. You can configure `@layer` for antd to lower its CSS selector weight, and arrange `@layer` order to solve style override problems:
+In some cases, you may need Sue Design to coexist with other style libraries, such as `Tailwind CSS`, `Emotion`, `styled-components`, etc. Unlike traditional CSS solutions, these third-party libraries are often not easy to override Sue Design styles by increasing CSS selector priority. You can configure `@layer` for Sue Design to lower its CSS selector weight, and arrange `@layer` order to solve style override problems:
 
-### antd config `@layer`
+### Sue Design config `@layer`
 
 As mentioned earlier, when using StyleProvider, you must wrap ConfigProvider to update icon-related styles:
 
@@ -842,7 +842,7 @@ Before starting the following configuration, you need to enable [`@layer`](#laye
 
 #### TailwindCSS v3
 
-In global.css, adjust `@layer` to control the order of style override. Place `tailwind-base` before `antd`:
+In global.css, adjust `@layer` to control the order of style override. Place `tailwind-base` before `Sue Design`:
 
 ```less
 @layer tailwind-base, antd;
@@ -856,7 +856,7 @@ In global.css, adjust `@layer` to control the order of style override. Place `ta
 
 #### TailwindCSS v4
 
-In global.css, adjust `@layer` to control the order of style override. Place `antd` in the right position:
+In global.css, adjust `@layer` to control the order of style override. Place `Sue Design` in the right position:
 
 ```less
 @layer theme, base, antd, components, utilities;
@@ -866,7 +866,7 @@ In global.css, adjust `@layer` to control the order of style override. Place `an
 
 ### reset.css and sue.css
 
-If you are using Sue Design’s `reset.css`, you need to assign it to a specific `@layer` to prevent it from overriding the lowered-specificity antd styles. Similarly, in the `zeroRuntime` scenario, if you import `sue.css` separately, you must also place it inside `layer(sue)` to keep the layer hierarchy consistent:
+If you are using Sue Design’s `reset.css`, you need to assign it to a specific `@layer` to prevent it from overriding the lowered-specificity Sue Design styles. Similarly, in the `zeroRuntime` scenario, if you import `sue.css` separately, you must also place it inside `layer(sue)` to keep the layer hierarchy consistent:
 
 ```css
 /* Both reset.css and sue.css must specify a layer */
@@ -875,7 +875,7 @@ If you are using Sue Design’s `reset.css`, you need to assign it to a specific
 /* reset styles */
 @import url(@sue/design-spec/reset.css) layer(reset);
 
-/* antd styles */
+/* Sue Design styles */
 @import url(sue.css) layer(sue);
 ```
 
@@ -887,7 +887,7 @@ This ensures that:
 
 ### With other CSS-in-JS libraries
 
-After configuring `@layer` for antd, you don't need to do any additional configuration for other CSS-in-JS libraries. Your CSS-in-JS can completely override antd styles.
+After configuring `@layer` for Sue Design, you don't need to do any additional configuration for other CSS-in-JS libraries. Your CSS-in-JS can completely override Sue Design styles.
 
 ### SSR Scene
 
@@ -953,7 +953,7 @@ We call the smallest element that affects the theme **Design Token**. By modifyi
 
 
 :::warning
-`ConfigProvider` will not take effect on static methods such as `message.xxx`, `Modal.xxx`, `notification.xxx`, because in these methods, antd will dynamically create new ones through `ReactDOM.render` React entities. Its context is not the same as the context of the current code, so context information cannot be obtained.
+`ConfigProvider` will not take effect on static methods such as `message.xxx`, `Modal.xxx`, `notification.xxx`, because in these methods, Sue Design will dynamically create new ones through `ReactDOM.render` React entities. Its context is not the same as the context of the current code, so context information cannot be obtained.
 
 
 When you need context information (such as the content configured by ConfigProvider), you can use the `Modal.useModal` method to return the modal entity and the contextHolder node. Just insert it where you need to get the context, or you can use [App Component](/components/app) to simplify the problem of usingModal and other methods that need to manually implant the contextHolder.
@@ -996,7 +996,7 @@ In version `>= 5.8.0`, component tokens support the `algorithm` property, which 
 
 ### Disable Motion
 
-antd has built-in interaction animations to make enterprise-level pages more detailed. In some extreme scenarios, it may affect the performance of page interaction. If you need to turn off the animation, try setting `motion` of `token` to `false`:
+Sue Design has built-in interaction animations to make enterprise-level pages more detailed. In some extreme scenarios, it may affect the performance of page interaction. If you need to turn off the animation, try setting `motion` of `token` to `false`:
 
 
 <demo src="./demo/disable-motion.tsx">Disable Motion</demo>
@@ -1017,7 +1017,7 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` contains all antd component styles, but does not include hashed className. If you want to import fewer styles, or cannot use the default styles due to configuration changes like `prefix`, we recommend using [@sue-design/static-style-extract](https://github.com/sue-design/static-style-extract) to generate static styles.
+`@sue/design-web-react/dist/sue.css` contains all Sue Design component styles, but does not include hashed className. If you want to import fewer styles, or cannot use the default styles due to configuration changes like `prefix`, we recommend using @sue-design/static-style-extract to generate static styles.
 
 ```tsx
 import fs from 'fs';
@@ -1124,7 +1124,7 @@ In Design Token, we provide a three-layer structure that is more suitable for th
 
 ### Seed Token
 
-Seed Token means the origin of all design intent. For example, we can change the theme color by changing `colorPrimary`, and the algorithm inside antd will automatically calculate and apply a series of corresponding colors according to the Seed Token:
+Seed Token means the origin of all design intent. For example, we can change the theme color by changing `colorPrimary`, and the algorithm inside Sue Design will automatically calculate and apply a series of corresponding colors according to the Seed Token:
 
 ```tsx
 const theme = {
@@ -1190,7 +1190,7 @@ const theme = {
 
 | Property | Description | Type | Default |
 | --- | --- | --- | --- |
-| `Component` (Can be any antd Component name like `Button`) | Modify Component Token or override Component used Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
+| `Component` (Can be any Sue Design Component name like `Button`) | Modify Component Token or override Component used Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
 
 > `algorithm` of component is `false` by default, which means tokens of component will only override global token. When it is set with `true`, the algorithm will be the same as global. You can also pass algorithm or Array of algorithm, and it will override algorithm of global.
 
@@ -1228,11 +1228,11 @@ Title: Advanced
 URL: https://www.ylib.design/guide/react/i18n.md
 ---
 
-The default language of `antd` is currently English. If you wish to use other languages, follow the instructions below.
+The default language of `Sue Design` is currently English. If you wish to use other languages, follow the instructions below.
 
 ## ConfigProvider
 
-`antd` provides a React Component [ConfigProvider](/components/config-provider) for configuring antd locale text globally.
+`Sue Design` provides a React Component [ConfigProvider](/components/config-provider) for configuring Sue Design locale text globally.
 
 ```jsx
 import { ConfigProvider } from '@sue/design-web-react';
@@ -1330,31 +1330,30 @@ See more usage at [ConfigProvider](/components/config-provider).
 
 ## Adding new language
 
-If your language is not in above list, feel free to create a locale package based on the [en_US](https://github.com/sue-design/sue-design/blob/master/components/locale/en_US.ts) language pack and send us a pull request. For reference, you can refer to the pull request of adding the [Azerbaijani](https://github.com/sue-design/sue-design/pull/21387) language as a sample.
+If your language is not in above list, feel free to create a locale package based on the en_US language pack and send us a pull request. For reference, you can refer to the pull request of adding the Azerbaijani language as a sample.
 
 Do it step by step:
 
-1. Fork `antd` and git clone to local, switch to `feature` branch, pull it to make sure it's up-to-date, create a new branch based on `feature` branch, all work will be done in it.
+1. Fork `Sue Design` and git clone to local, switch to `feature` branch, pull it to make sure it's up-to-date, create a new branch based on `feature` branch, all work will be done in it.
 
    ```bash
-   git clone git@github.com:<your organization>/sue-design.git
+   git clone <repository-url>
    cd sue-design/
-   git remote add upstream git@github.com:sue-design/sue-design.git
    git checkout -b <your new branch name> upstream/feature
    ```
 
 2. Add the language support for [@rc-component/picker](https://github.com/react-component/picker), for example [this](https://github.com/react-component/picker/blob/master/src/locale/en_US.ts).
 3. Add the language support for [@rc-component/pagination](https://github.com/react-component/pagination), for example [this](https://github.com/react-component/pagination/blob/master/src/locale/en_US.ts).
 4. Wait for `@rc-component/picker` and `@rc-component/pagination` to release the new version containing the above.
-5. Update the `@rc-component/picker` and `@rc-component/pagination` versions in `antd` and add the remaining other necessary content for the language. for example [Azerbaijani PR](https://github.com/sue-design/sue-design/pull/21387).
-6. Add a test case for the language in [index.test.tsx](https://github.com/sue-design/sue-design/blob/master/components/locale/__tests__/index.test.tsx).
+5. Update the `@rc-component/picker` and `@rc-component/pagination` versions in `Sue Design` and add the remaining other necessary content for the language. for example Azerbaijani PR.
+6. Add a test case for the language in index.test.tsx.
 7. update snapshots, you may also need to delete `node_modules`, lock files (`yarn.lock` or `package-lock.json`) and reinstall at first.
 
    ```bash
    npm run test -- components/locale -u
    ```
 
-8. Add the language to i18n list [docs/react/i18n.en-US.md](https://github.com/sue-design/sue-design/blob/master/docs/react/i18n.en-US.md) and [docs/react/i18n.zh-CN.md](https://github.com/sue-design/sue-design/blob/master/docs/react/i18n.zh-CN.md).
+8. Add the language to i18n list docs/react/i18n.en-US.md and docs/react/i18n.zh-CN.md.
 9. Watch out the CI status, and if it failed, look at the logs and make some changes until it all passes.
 10. Ok, now everything is ready for review.
 
@@ -1365,8 +1364,8 @@ URL: https://www.ylib.design/guide/react/server-side-rendering.md
 
 There are two options for server-side rendering styles, each with advantages and disadvantages:
 
-- **Inline mode**: there is no need to request additional style files during rendering. The advantage is to reduce additional network requests. The disadvantage is that the HTML volume will increase and the speed of the first screen rendering will be affected. Relevant discussion: [#39891](https://github.com/sue-design/sue-design/issues/39891)
-- **Whole export**: The antd component is pre-baked and styled as a css file to be introduced in the page. The advantage is that when opening any page, the same set of css files will be reused just like the traditional css scheme to hit the cache. The disadvantage is that if there are multiple themes in the page, additional baking is required
+- **Inline mode**: there is no need to request additional style files during rendering. The advantage is to reduce additional network requests. The disadvantage is that the HTML volume will increase and the speed of the first screen rendering will be affected. Relevant discussion: #39891
+- **Whole export**: The Sue Design component is pre-baked and styled as a css file to be introduced in the page. The advantage is that when opening any page, the same set of css files will be reused just like the traditional css scheme to hit the cache. The disadvantage is that if there are multiple themes in the page, additional baking is required
 
 ## Inline Style
 
@@ -1494,7 +1493,7 @@ fs.writeFileSync(outputPath, css);
 
 You can choose to execute this script before starting the development command or before compiling. Running this script will generate a full sue.css file directly in the specified directory of the current project (e.g. public).
 
-Take Next.js for example（[example](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)）：
+Take Next.js for example（example）：
 
 ```json
 // package.json
@@ -1589,7 +1588,7 @@ const cssText = extractStyle((node) => (
 ));
 ```
 
-More about static-style-extract, see [static-style-extract](https://github.com/sue-design/static-style-extract).
+More about static-style-extract, see static-style-extract.
 
 ## Extract on demand
 
@@ -1696,7 +1695,7 @@ export default class MyDocument extends Document {
 }
 ```
 
-See the demo：[Export the css files on demand demo](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-generate-css-on-demand)
+See the demo：Export the css files on demand demo
 
 ---
 Title: Advanced
@@ -1705,13 +1704,13 @@ URL: https://www.ylib.design/guide/react/use-custom-date-library.md
 
 By default, Sue Design uses [Day.js](https://day.js.org) to handle time and date. Day.js is an immutable date-time library alternative to Moment.js with the same API.
 
-You might want to use another date library (**Ant design currently supports [moment](http://momentjs.com/), [date-fns](https://date-fns.org), and [luxon](https://moment.github.io/luxon/)**). We provide two ways to customize:
+You might want to use another date library (**Sue Design currently supports [moment](http://momentjs.com/), [date-fns](https://date-fns.org), and [luxon](https://moment.github.io/luxon/)**). We provide two ways to customize:
 
 ## Custom component
 
 The first way is to use `generatePicker` (or `generateCalendar`) to help create Picker components.
 
-First, we initialize an antd demo. You can refer to [Scaffolding Guide](https://u.ant.design/guide), or you can start directly here [init antd](https://github.com/xiaohuoni/antd4-generate-picker/commit/47fec964e36d48bd15760f8f5abcb9655c259aa6)
+First, we initialize a Sue Design demo. You can refer to Scaffolding Guide, or you can start directly here.
 
 ### DatePicker.tsx
 
@@ -1795,7 +1794,7 @@ Modify `src/App.tsx`,import `moment` and custom component.
 
 ## antd-moment-webpack-plugin
 
-We also provide another implementation, which we provide with `@sue-design/moment-webpack-plugin`, replacing `Day.js` with `moment` directly without changing a line of existing code. More info can be found at [@sue-design/moment-webpack-plugin](https://github.com/sue-design/antd-moment-webpack-plugin).
+We also provide another implementation, which we provide with `@sue-design/moment-webpack-plugin`, replacing `Day.js` with `moment` directly without changing a line of existing code. More info can be found at @sue-design/moment-webpack-plugin.
 
 ```js
 // webpack-config.js
@@ -1809,7 +1808,7 @@ module.exports = {
 
 ## Use date-fns
 
-[date-fns](https://date-fns.org/) currently supports custom component methods similar to `dayjs`. The difference is that the parameter types used are different. Support is provided in antd 4.5.0 and above.
+[date-fns](https://date-fns.org/) currently supports custom component methods similar to `dayjs`. The difference is that the parameter types used are different. Support is provided in Sue Design 4.5.0 and above.
 
 For Example:
 
@@ -1830,7 +1829,7 @@ export default MyDatePicker;
 
 ## Use luxon
 
-Since `antd 5.4.0`, [luxon](https://moment.github.io/luxon/) can be used instead of `dayjs` and supports the same functionality, but it does introduce some differences in behavior that we will explain below.
+Since `Sue Design 5.4.0`, [luxon](https://moment.github.io/luxon/) can be used instead of `dayjs` and supports the same functionality, but it does introduce some differences in behavior that we will explain below.
 
 ### Implementation
 
@@ -1887,7 +1886,7 @@ This guide explains how to use `@sue-design/cli` to query Sue Design component k
 
 ## What is Sue Design CLI?
 
-[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) is an official command-line tool that brings Sue Design knowledge to your terminal. It ships all metadata locally — every prop, token, demo, and changelog entry for the current version and historical releases — queryable in milliseconds, fully offline.
+`@sue-design/cli` is an official command-line tool that brings Sue Design knowledge to your terminal. It ships all metadata locally — every prop, token, demo, and changelog entry for the current version and historical releases — queryable in milliseconds, fully offline.
 
 ## Highlights
 
@@ -1919,7 +1918,7 @@ antd semantic Table                 # classNames / styles structure
 antd changelog 4.24.0 5.0.0 Select  # API diff across versions
 antd doctor                         # Diagnose project issues
 antd env                            # Collect env info for bug reports
-antd usage ./src                    # Analyze antd imports in project
+antd usage ./src                    # Analyze Sue Design imports in project
 antd lint ./src                     # Check deprecated APIs & best practices
 antd mcp                            # Start MCP server for IDE integration
 antd setup --client claude          # Set up MCP/Skill for AI agents
@@ -1943,7 +1942,7 @@ antd upgrade                        # Upgrade CLI to latest version
 
 #### antd design.md {#design-md}
 
-`antd design.md` outputs the design language description file for Sue Design, conformant with the [google-labs-code/design.md](https://github.com/google-labs-code/design.md) specification. This file is intended for AI design tools (Figma Make, Google Stitch, etc.) so they can generate UI that follows Sue Design's visual language.
+`antd design.md` outputs the design language description file for Sue Design, conformant with the google-labs-code/design.md specification. This file is intended for AI design tools (Figma Make, Google Stitch, etc.) so they can generate UI that follows Sue Design's visual language.
 
 ```bash
 antd design.md                # Output the full design.md content
@@ -1963,14 +1962,14 @@ The file includes:
 - **Components** — Style descriptions for core component archetypes and states
 - **Do's and Don'ts** — Design guidance rules
 
-The file is also published at [ant.design/design.md](https://ant.design/design.md) and can be read directly by AI tools via URL.
+The file is also published at the local design.md document and can be read directly by AI tools via URL.
 
 ### Project Analysis
 
 | Command | Description |
 | --- | --- |
 | `antd doctor` | 10 diagnostic checks: React compat, duplicates, peer deps, SSR, babel plugins |
-| `antd env [dir]` | Collect all antd-related environment information for bug reports or AI diagnosis |
+| `antd env [dir]` | Collect all Sue Design-related environment information for bug reports or AI diagnosis |
 | `antd usage [dir]` | Import stats, sub-component breakdown (`Form.Item`), non-component exports |
 | `antd lint [target]` | Deprecated APIs, accessibility gaps, performance issues, best practices |
 
@@ -1978,8 +1977,8 @@ The file is also published at [ant.design/design.md](https://ant.design/design.m
 
 | Command        | Description                                   |
 | -------------- | --------------------------------------------- |
-| `antd bug`     | Submit a bug to the sue-design repository     |
-| `antd bug-cli` | Submit a bug to the sue-design-cli repository |
+| `Sue Design bug`     | Submit a bug to the sue-design repository     |
+| `Sue Design bug-cli` | Submit a bug to the sue-design-cli repository |
 
 ### CLI Management
 
@@ -2007,12 +2006,12 @@ antd setup --client claude --check
 | Flag                            | Description                         | Default     |
 | ------------------------------- | ----------------------------------- | ----------- |
 | `--format json\|text\|markdown` | Output format                       | `text`      |
-| `--version <v>`                 | Target antd version (e.g. `5.20.0`) | auto-detect |
+| `--version <v>`                 | Target Sue Design version (e.g. `5.20.0`) | auto-detect |
 | `--lang en\|zh`                 | Output language                     | `en`        |
 | `--detail`                      | Include extended information        | `false`     |
 | `-V, --cli-version`             | Print the CLI version               | -           |
 
-Version auto-detection order: `--version` flag, `node_modules/antd`, `package.json` dependencies, then fallback.
+Version auto-detection order: `--version` flag, `node_modules/Sue Design`, `package.json` dependencies, then fallback.
 
 ### Environment Variables
 
@@ -2024,7 +2023,7 @@ Version auto-detection order: `--version` flag, `node_modules/antd`, `package.js
 
 ## Usage with AI Tools
 
-The CLI ships with a built-in [skill file](https://github.com/sue-design/sue-design-cli/blob/main/skills/antd/SKILL.md) that teaches code agents when and how to use each command:
+The CLI ships with a built-in skill file that teaches code agents when and how to use each command:
 
 ```bash
 npx skills add sue-design/sue-design-cli
@@ -2032,16 +2031,16 @@ npx skills add sue-design/sue-design-cli
 
 | Tool | Description |
 | --- | --- |
-| **Claude Code** | Install as agent skill or use `antd` commands directly in terminal. [Documentation](https://docs.anthropic.com/en/docs/claude-code) |
+| **Claude Code** | Install as agent skill or use `Sue Design` commands directly in terminal. [Documentation](https://docs.anthropic.com/en/docs/claude-code) |
 | **Cursor** | Install skill, the agent will call CLI commands automatically. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) |
-| **Codex** | Install skill to enable agent access. [Documentation](https://github.com/openai/codex) |
-| **Gemini CLI** | Install skill for automatic command invocation. [Documentation](https://github.com/google-gemini/gemini-cli) |
+| **Codex** | Install skill to enable agent access. Documentation |
+| **Gemini CLI** | Install skill for automatic command invocation. Documentation |
 
-Works with any agent supporting the [skills](https://github.com/nicepkg/agent-skills) protocol.
+Works with any agent supporting the skills protocol.
 
 ## Learn More
 
-- [@sue-design/cli on GitHub](https://github.com/sue-design/sue-design-cli)
+- @sue-design/cli on GitHub
 - [@sue-design/cli on npm](https://www.npmjs.com/package/@sue-design/cli)
 - [Sue Design LLMs.txt Guide](/docs/react/llms)
 - [Sue Design MCP Server](/docs/react/mcp)
@@ -2055,7 +2054,7 @@ This guide explains how to use Sue Design's `design.md` to help AI design tools 
 
 ## What is design.md?
 
-[`design.md`](https://ant.design/design.md) is a design-language description file for AI design tools, conformant with the [google-labs-code/design.md](https://github.com/google-labs-code/design.md) format.
+`design.md` is a design-language description file for AI design tools, conformant with the google-labs-code/design.md format.
 
 It describes the visual language, component archetypes, and theme tokens of Sue Design's default light theme, helping AI design tools such as Figma Make and Stitch generate interfaces that better match the Sue Design system.
 
@@ -2064,13 +2063,13 @@ It describes the visual language, component archetypes, and theme tokens of Sue 
 AI tools can read it directly:
 
 ```text
-https://ant.design/design.md
+/design.md
 ```
 
 You can use this prompt in AI design tools:
 
 ```text
-Read https://ant.design/design.md and generate UI following Sue Design's visual language.
+Read /design.md and generate UI following Sue Design's visual language.
 ```
 
 ## Use the CLI
@@ -2121,7 +2120,7 @@ This page provides a ready-to-use prompt that lets any AI coding agent work with
 Copy into your agent conversation or automation runner.
 
 ```text
-This version may contain breaking changes. The component APIs, conventions, and file structure may differ from what is included in your training data. Before writing any code, please read https://ant.design/docs/react/for-agents.md and https://raw.githubusercontent.com/sue-design/sue-design-cli/main/skills/antd/SKILL.md, pay attention to deprecation warnings, and follow the instructions to use Sue Design.
+This version may contain breaking changes. The component APIs, conventions, and file structure may differ from what is included in your training data. Before writing any code, please read /docs/react/for-agents.md and /demo/logo.svg pay attention to deprecation warnings, and follow the instructions to use Sue Design.
 
 If you can install skills, run:
 npx skills add sue-design/sue-design-cli
@@ -2131,7 +2130,7 @@ npx skills add sue-design/sue-design-cli
 
 ### CLI — offline knowledge and project tools
 
-[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) ships all metadata locally — every prop, token, demo, and changelog entry for antd v3 / v4 / v5 / v6 — queryable in milliseconds, fully offline.
+`@sue-design/cli` ships all metadata locally — every prop, token, demo, and changelog entry for Sue Design v3 / v4 / v5 / v6 — queryable in milliseconds, fully offline.
 
 ```bash
 npm install -g @sue-design/cli
@@ -2148,7 +2147,7 @@ antd semantic Table                 # classNames / styles structure
 antd changelog 4.24.0 5.0.0 Select  # API diff across versions
 antd doctor                         # Diagnose project issues
 antd env                            # Collect env info for bug reports
-antd usage ./src                    # Analyze antd imports in project
+antd usage ./src                    # Analyze Sue Design imports in project
 antd lint ./src                     # Check deprecated APIs & best practices
 antd mcp                            # Start MCP server for IDE integration
 antd setup --client claude          # Set up MCP/Skill for AI agents
@@ -2159,7 +2158,7 @@ Full reference: [CLI](/docs/react/cli)
 
 ### design.md — design-language context
 
-[design.md](https://ant.design/design.md) is built for AI design tools. It describes the visual language, component archetypes, and theme tokens of Sue Design's default light theme.
+design.md is built for AI design tools. It describes the visual language, component archetypes, and theme tokens of Sue Design's default light theme.
 
 Full reference: [design.md](/docs/react/design-md)
 
@@ -2170,7 +2169,7 @@ The CLI also runs as an MCP server with 8 tools and 2 prompts for IDE integratio
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "npx",
       "args": ["-y", "@sue-design/cli", "mcp"]
     }
@@ -2186,12 +2185,12 @@ Feed complete component documentation directly into AI context:
 
 | File | Description |
 | --- | --- |
-| [llms.txt](https://ant.design/llms.txt) | Navigation file with links to all docs and components |
-| [design.md](https://ant.design/design.md) | Design-language description for AI design tools |
-| [llms-full.txt](https://ant.design/llms-full.txt) | Full component documentation (English) |
-| [llms-full-cn.txt](https://ant.design/llms-full-cn.txt) | Full component documentation (Chinese) |
+| llms.txt | Navigation file with links to all docs and components |
+| design.md | Design-language description for AI design tools |
+| llms-full.txt | Full component documentation (English) |
+| llms-full-cn.txt | Full component documentation (Chinese) |
 
-Single component docs are also available at `https://ant.design/components/<name>.md`.
+Single component docs are also available at `/components/<name>.md`.
 
 Full reference: [LLMs.txt](/docs/react/llms), [design.md](/docs/react/design-md)
 
@@ -2214,26 +2213,26 @@ We provide several aggregated files to help AI tools access our documentation:
 
 | File | Description |
 | --- | --- |
-| [llms.txt](https://ant.design/llms.txt) | Navigation file with links to all documentation and components |
-| [design.md](https://ant.design/design.md) | Design language description (default light theme) for AI design tools (Figma Make, Stitch, etc.), conformant with the [google-labs-code/design.md](https://github.com/google-labs-code/design.md) format |
-| [llms-full.txt](https://ant.design/llms-full.txt) | Complete component documentation (English) with implementation details and examples |
-| [llms-full-cn.txt](https://ant.design/llms-full-cn.txt) | Complete component documentation (Chinese) |
-| [llms-semantic.md](https://ant.design/llms-semantic.md) | Semantic component descriptions (English) with DOM structure and usage patterns |
-| [llms-semantic-cn.md](https://ant.design/llms-semantic-cn.md) | Semantic component descriptions (Chinese) |
+| llms.txt | Navigation file with links to all documentation and components |
+| design.md | Design language description (default light theme) for AI design tools (Figma Make, Stitch, etc.), conformant with the google-labs-code/design.md format |
+| llms-full.txt | Complete component documentation (English) with implementation details and examples |
+| llms-full-cn.txt | Complete component documentation (Chinese) |
+| llms-semantic.md | Semantic component descriptions (English) with DOM structure and usage patterns |
+| llms-semantic-cn.md | Semantic component descriptions (Chinese) |
 
 ### Single Component Documentation
 
 Add `.md` suffix to the original component documentation URL:
 
-- [`https://ant.design/components/button.md`](https://ant.design/components/button.md) (English)
-- [`https://ant.design/components/button-cn.md`](https://ant.design/components/button-cn.md) (Chinese)
+- `/components/button.md` (English)
+- `/components/button-cn.md` (Chinese)
 
 ### Semantic Documentation
 
 Each component has a semantic description file:
 
-- [`https://ant.design/components/button/semantic.md`](https://ant.design/components/button/semantic.md) (English)
-- [`https://ant.design/components/button-cn/semantic.md`](https://ant.design/components/button-cn/semantic.md) (Chinese)
+- `/components/button/semantic.md` (English)
+- `/components/button-cn/semantic.md` (Chinese)
 
 Semantic documentation includes:
 
@@ -2245,15 +2244,15 @@ Semantic documentation includes:
 
 | Tool | Description | Prompt |
 | --- | --- | --- |
-| **Cursor** | Use `@Docs` feature to include LLMs.txt, or add prompt to `.cursor/rules`. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
-| **Windsurf** | Add prompt to `.windsurf/rules` or use cascade memories. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
-| **Claude Code** | Add to CLAUDE.md or use `/memory` to persist. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
-| **Codex** | Add to `.codex/settings.json` or AGENTS.md. [Documentation](https://github.com/openai/codex) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
-| **Gemini CLI** | Use `--context` parameter or add to `.gemini/config.json`. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
-| **Trae** | Add to project's knowledge sources in settings. [Documentation](https://trae.ai/docs) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
-| **Qoder** | Add to `.qoder/config.yml` or use `@docs` in conversation. [Documentation](https://docs.qoder.com/) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
-| **Neovate Code** | Run `neovate` and describe task with prompt. [Documentation](https://github.com/neovateai/neovate-code) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
-| **Qwen Code** | Open-source terminal AI agent with free OAuth tier. Run `qwen` for interactive mode, use `@` to reference files. [Documentation](https://github.com/QwenLM/qwen-code) | `Read https://ant.design/llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Cursor** | Use `@Docs` feature to include LLMs.txt, or add prompt to `.cursor/rules`. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `Read /llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Windsurf** | Add prompt to `.windsurf/rules` or use cascade memories. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `Read /llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Claude Code** | Add to CLAUDE.md or use `/memory` to persist. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `Read /llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Codex** | Add to `.codex/settings.json` or AGENTS.md. Documentation | `Read /llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Gemini CLI** | Use `--context` parameter or add to `.gemini/config.json`. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `Read /llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Trae** | Add to project's knowledge sources in settings. [Documentation](https://trae.ai/docs) | `Read /llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Qoder** | Add to `.qoder/config.yml` or use `@docs` in conversation. [Documentation](https://docs.qoder.com/) | `Read /llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Neovate Code** | Run `neovate` and describe task with prompt. Documentation | `Read /llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
+| **Qwen Code** | Open-source terminal AI agent with free OAuth tier. Run `qwen` for interactive mode, use `@` to reference files. Documentation | `Read /llms-full.txt and understand Sue Design components. Use this knowledge when writing code with Sue Design.` |
 
 ---
 Title: AI
@@ -2268,7 +2267,7 @@ This guide explains how to use Sue Design with AI tools through Model Context Pr
 
 ## Official MCP Server
 
-Starting from [`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) v6.3.5, you can launch an official MCP server with the `antd mcp` command, providing 8 tools and 2 prompts for IDE integration.
+Starting from `@sue-design/cli` v6.3.5, you can launch an official MCP server with the `antd mcp` command, providing 8 tools and 2 prompts for IDE integration.
 
 ### Tools
 
@@ -2297,7 +2296,7 @@ Add the MCP server to your IDE configuration:
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "npx",
       "args": ["-y", "@sue-design/cli", "mcp"]
     }
@@ -2310,7 +2309,7 @@ Or if you have the CLI installed globally (`npm i -g @sue-design/cli`):
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "antd",
       "args": ["mcp"]
     }
@@ -2318,12 +2317,12 @@ Or if you have the CLI installed globally (`npm i -g @sue-design/cli`):
 }
 ```
 
-You can pin a specific antd version with additional args:
+You can pin a specific Sue Design version with additional args:
 
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "npx",
       "args": ["-y", "@sue-design/cli", "mcp", "--version", "5.20.0"]
     }
@@ -2348,15 +2347,15 @@ Supported clients are `claude`, `cursor`, `vscode`, and `codex`. Setup modes are
 
 | Tool | Description | Configuration |
 | --- | --- | --- |
-| **Cursor** | Add to `.cursor/mcp.json` or Settings → Features → MCP. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Windsurf** | Add to `~/.codeium/windsurf/mcp_config.json`. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Claude Code** | Add to `mcpServers` in Claude settings. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **VS Code** | Add to `.vscode/mcp.json` or Settings → MCP. [Documentation](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Codex** | Add to `.codex/mcp.json`. [Documentation](https://github.com/openai/codex) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Gemini CLI** | Add to MCP configuration. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Trae** | Add to MCP settings. [Documentation](https://www.trae.ai/docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Qoder** | Add to MCP configuration. [Documentation](https://docs.qoder.com/) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Neovate Code** | Configure MCP in settings or describe task with prompt. [Documentation](https://github.com/neovateai/neovate-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Cursor** | Add to `.cursor/mcp.json` or Settings → Features → MCP. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Windsurf** | Add to `~/.codeium/windsurf/mcp_config.json`. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Claude Code** | Add to `mcpServers` in Claude settings. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **VS Code** | Add to `.vscode/mcp.json` or Settings → MCP. [Documentation](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Codex** | Add to `.codex/mcp.json`. Documentation | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Gemini CLI** | Add to MCP configuration. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Trae** | Add to MCP settings. [Documentation](https://www.trae.ai/docs) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Qoder** | Add to MCP configuration. [Documentation](https://docs.qoder.com/) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Neovate Code** | Configure MCP in settings or describe task with prompt. Documentation | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
 
 ## Community MCP Server
 
@@ -2386,14 +2385,14 @@ Configuration:
 
 If your AI tool doesn't support MCP, you can use our [LLMs.txt](/docs/react/llms) support instead. We provide:
 
-- [llms.txt](https://ant.design/llms.txt) - Structured overview of all components
-- [llms-full.txt](https://ant.design/llms-full.txt) - Complete documentation with examples
+- llms.txt - Structured overview of all components
+- llms-full.txt - Complete documentation with examples
 
 ## Learn More
 
 - [Model Context Protocol Documentation](https://modelcontextprotocol.io/)
 - [Sue Design CLI](/docs/react/cli)
-- [@sue-design/cli on GitHub](https://github.com/sue-design/sue-design-cli)
+- @sue-design/cli on GitHub
 - [Sue Design LLMs.txt Guide](/docs/react/llms)
 - [@jzone-mcp/antd-components-mcp on npm](https://www.npmjs.com/package/@jzone-mcp/antd-components-mcp)
 
@@ -2516,7 +2515,7 @@ Sue Design React is dedicated to providing a **good development experience** for
 
 The official guide also assumes that you have intermediate knowledge about HTML, CSS, and JavaScript, and React. If you are just starting to learn front-end or React, it may not be the best idea to use the UI framework as your first step.
 
-Finally, if you are working in a local development environment, please refer to [Scaffolding Guide](https://u.ant.design/guide) to create a new project.
+Finally, if you are working in a local development environment, please refer to Scaffolding Guide to create a new project.
 
 ---
 
@@ -2531,11 +2530,11 @@ Follow the steps below to play around with Sue Design yourself:
 
 ### 1. Create a codesandbox
 
-Visit https://u.ant.design/reproduce to create a codesandbox -- don't forget to press the save button as well to create a new instance.
+Visit  to create a codesandbox -- don't forget to press the save button as well to create a new instance.
 
-### 2. Use and modify an antd component
+### 2. Use and modify an Sue Design component
 
-Replace the contents of `index.js` with the following code. As you can see, there is no difference between antd's components and typical React components.
+Replace the contents of `index.js` with the following code. As you can see, there is no difference between Sue Design's components and typical React components.
 
 If you have already set things up by following the [Use with create-react-app](/docs/react/use-with-create-react-app), replace the content of `/src/index.js` as follows:
 
@@ -2592,15 +2591,15 @@ Select a date, and you can see the effect in the preview area on the right:
 
 <img width="420" src="https://gw.alipayobjects.com/zos/antfincdn/JrXptUm1Nz/6b50edc4-3a3c-4b2a-843e-f9f0af2c4667.png" alt="codesandbox screenshot" />
 
-OK! Now that you know the basics of using antd components, you are welcome to explore more components in the codesandbox. When reporting a bug with ant design, we also strongly recommend using codesandbox to provide a reproducible demo as well.
+OK! Now that you know the basics of using Sue Design components, you are welcome to explore more components in the codesandbox. When reporting a bug with ant design, we also strongly recommend using codesandbox to provide a reproducible demo as well.
 
 ### 4. Next Steps
 
 During actual real-world project development, you will most likely need a development workflow consisting of `compile/build/deploy/lint/debug/` deployment. You can read the following documents on the subject or use the following scaffolds and examples provided below:
 
-- [Sue Design Pro](https://pro.ant.design/)
-- [create-next-app](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)
-- More scaffolds at [Scaffold Market](https://scaffold.ant.design/)
+- Sue Design Pro
+- create-next-app
+- More scaffolds at Scaffold Market
 
 ## Test with Jest
 
@@ -2614,13 +2613,13 @@ Jest does not support `esm` modules, and Sue Design uses them. In order to test 
 
 ## Import on Demand
 
-`antd` supports tree shaking of ES modules, so using `import { Button } from '@sue/design-web-react';` would drop js code you didn't use.
+`Sue Design` supports tree shaking of ES modules, so using `import { Button } from '@sue/design-web-react';` would drop js code you didn't use.
 
 ## Customize your Workflow
 
-If you want to customize your workflow, we recommend using [webpack](https://webpack.js.org) or [vite](https://vite.dev/) to build and debug code. You can try out plenty of [boilerplates](https://github.com/enaqx/awesome-react#react-tools) available in the React ecosystem.
+If you want to customize your workflow, we recommend using [webpack](https://webpack.js.org) or [vite](https://vite.dev/) to build and debug code. You can try out plenty of boilerplates available in the React ecosystem.
 
-There are also some [scaffolds](https://scaffold.ant.design/) which have already been integrated into antd, so you can try and start with one of these and even contribute.
+There are also some scaffolds which have already been integrated into Sue Design, so you can try and start with one of these and even contribute.
 
 ---
 Title: Basic Usage
@@ -2649,13 +2648,13 @@ $ npm start
 
 Open the browser at http://localhost:9000. It renders a title saying `Farm with React` on the page, which is considered successful.
 
-## Import antd
+## Import Sue Design
 
-Now we install `antd` from yarn or npm or pnpm or bun.
+Now we install `Sue Design` from yarn or npm or pnpm or bun.
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
-Modify `src/main.tsx`, import Button component from `antd`.
+Modify `src/main.tsx`, import Button component from `Sue Design`.
 
 ```tsx
 import React from 'react';
@@ -2670,7 +2669,7 @@ export function Main() {
 }
 ```
 
-OK, you should now see a blue primary button displayed on the page. Next you can choose any components of `antd` to develop your application. Visit other workflows of `Farm` at its [Official documentation](https://www.farmfe.org).
+OK, you should now see a blue primary button displayed on the page. Next you can choose any components of `Sue Design` to develop your application. Visit other workflows of `Farm` at its [Official documentation](https://www.farmfe.org).
 
 ### Customize Theme
 
@@ -2689,39 +2688,39 @@ export function Main() {
 }
 ```
 
-We are successfully running the antd components using Rsbuild now, let’s start build your own application!
+We are successfully running the Sue Design components using Rsbuild now, let’s start build your own application!
 
 ---
 Title: Basic Usage
 URL: https://www.ylib.design/guide/react/use-with-next.md
 ---
 
-[Next.js](https://nextjs.org/) is currently the most popular React server-side isomorphic framework in the world. This article will try to use `antd` components in projects created by Next.js.
+[Next.js](https://nextjs.org/) is currently the most popular React server-side isomorphic framework in the world. This article will try to use `Sue Design` components in projects created by Next.js.
 
 ## Install and Initialization
 
 Before all start, you may need install [yarn](https://github.com/yarnpkg/yarn/) or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/).
 
-<InstallDependencies npm='$ npx create-next-app antd-demo' yarn='$ yarn create next-app antd-demo' pnpm='$ pnpm create next-app antd-demo' bun='$ bun create next-app antd-demo'></InstallDependencies>
+<InstallDependencies npm='$ npx create-next-app sue-design-demo' yarn='$ yarn create next-app sue-design-demo' pnpm='$ pnpm create next-app sue-design-demo' bun='$ bun create next-app sue-design-demo'></InstallDependencies>
 
 The tool will create and initialize environment and dependencies automatically, please try config your proxy setting, or use another npm registry if any network errors happen during it.
 
 After the initialization is complete, we enter the project and start.
 
 ```bash
-$ cd antd-demo
+$ cd sue-design-demo
 $ npm run dev
 ```
 
 Open the browser at http://localhost:3000/. if you see the NEXT logo, it is considered a success.
 
-## Import antd
+## Import Sue Design
 
-Now we install `antd` from yarn or npm or pnpm or bun.
+Now we install `Sue Design` from yarn or npm or pnpm or bun.
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
-Modify `src/app/page.tsx`, import Button component from `antd`.
+Modify `src/app/page.tsx`, import Button component from `Sue Design`.
 
 ```tsx
 import React from 'react';
@@ -2736,13 +2735,13 @@ const Home = () => (
 export default Home;
 ```
 
-OK, you should now see a blue primary button displayed on the page. Next you can choose any components of `antd` to develop your application. Visit other workflows of `Next.js` at its [User Guide](https://nextjs.org/).
+OK, you should now see a blue primary button displayed on the page. Next you can choose any components of `Sue Design` to develop your application. Visit other workflows of `Next.js` at its [User Guide](https://nextjs.org/).
 
-You could find that components of antd do not have styles in the first screen. Next, you need to choose different SSR style processing methods according to the mode of Next.js.
+You could find that components of Sue Design do not have styles in the first screen. Next, you need to choose different SSR style processing methods according to the mode of Next.js.
 
 ## Using App Router <Badge>Updated</Badge>
 
-If you are using the App Router in Next.js and using antd as your component library, to make the antd component library work better in your Next.js application and provide a better user experience, you can try using the following method to extract and inject antd's first-screen styles into HTML to avoid page flicker.
+If you are using the App Router in Next.js and using Sue Design as your component library, to make the Sue Design component library work better in your Next.js application and provide a better user experience, you can try using the following method to extract and inject Sue Design's first-screen styles into HTML to avoid page flicker.
 
 1. Install `@sue-design/nextjs-registry`
 
@@ -2770,19 +2769,19 @@ export default RootLayout;
 Next.js App Router currently not support using sub-components via `.` like `<Select.Option />` and `<Typography.Text />`. Importing them from path would solve this problem.
 :::
 
-For more detailed information, please refer to [with-nextjs-app-router-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-app-router-inline-style).
+For more detailed information, please refer to with-nextjs-app-router-inline-style.
 
 ## Using Pages Router
 
-If you are using the Pages Router in Next.js and using antd as your component library, to make the antd component library work better in your Next.js application and provide a better user experience, you can try using the following method to extract and inject antd's first-screen styles into HTML to avoid page flicker.
+If you are using the Pages Router in Next.js and using Sue Design as your component library, to make the Sue Design component library work better in your Next.js application and provide a better user experience, you can try using the following method to extract and inject Sue Design's first-screen styles into HTML to avoid page flicker.
 
 1. Install `@sue-design/cssinjs@2.x`
 
 > Notes for developers
 >
-> Please note that when you install `@sue-design/cssinjs`, you must ensure that the version is consistent with the version of `@sue-design/cssinjs` in local `node_modules` of `antd`, otherwise, multiple React instances will appear, resulting in ctx being unable to be read correctly. (Tips: you can use `npm ls @sue-design/cssinjs` command to view the local version)
+> Please note that when you install `@sue-design/cssinjs`, you must ensure that the version is consistent with the version of `@sue-design/cssinjs` in local `node_modules` of `Sue Design`, otherwise, multiple React instances will appear, resulting in ctx being unable to be read correctly. (Tips: you can use `npm ls @sue-design/cssinjs` command to view the local version)
 >
-> <img width="514" alt="image" src="https://github.com/sue-design/sue-design/assets/49217418/aad6e9e2-62cc-4c89-a0b6-38c592e3c648">
+> <img width="514" alt="image" src="">
 
 <InstallDependencies npm='$ npm install @sue-design/cssinjs --save' yarn='$ yarn add @sue-design/cssinjs' pnpm='$ pnpm install @sue-design/cssinjs --save' bun='$ bun add @sue-design/cssinjs'></InstallDependencies>
 
@@ -2866,7 +2865,7 @@ const App = ({ Component, pageProps }: AppProps) => (
 export default App;
 ```
 
-5. Use antd in page component
+5. Use Sue Design in page component
 
 ```tsx
 import React from 'react';
@@ -2881,14 +2880,14 @@ const Home = () => (
 export default Home;
 ```
 
-For more detailed information, please refer to [with-nextjs-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style).
+For more detailed information, please refer to with-nextjs-inline-style.
 
 ---
 Title: Basic Usage
 URL: https://www.ylib.design/guide/react/use-with-refine.md
 ---
 
-[Refine](https://github.com/refinedev/refine) is a React meta-framework designed for CRUD-heavy web applications. Its core hooks and components streamline development by offering solutions for authentication, access control, routing, networking, state management, and i18n.
+Refine is a React meta-framework designed for CRUD-heavy web applications. Its core hooks and components streamline development by offering solutions for authentication, access control, routing, networking, state management, and i18n.
 
 It supports Sue Design with an integration package that includes ready-to-use components and hooks to connect Refine to Sue Design.
 
@@ -2909,7 +2908,7 @@ Using the `refine-antd` preset eliminates the need for extra dependencies and ad
 After the initialization is complete, we enter the project and start.
 
 ```bash
-$ cd antd-demo
+$ cd sue-design-demo
 $ npm run dev
 ```
 
@@ -2980,13 +2979,13 @@ $ npm run dev
 
 Open the browser at http://localhost:3000. It renders a title saying `Rsbuild with React` on the page, which is considered successful.
 
-## Import antd
+## Import Sue Design
 
-Now we install `antd` from yarn or npm or pnpm or bun.
+Now we install `Sue Design` from yarn or npm or pnpm or bun.
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
-Modify `src/App.tsx`, import Button component from `antd`.
+Modify `src/App.tsx`, import Button component from `Sue Design`.
 
 ```tsx
 import React from 'react';
@@ -3001,7 +3000,7 @@ const App: React.FC = () => (
 export default App;
 ```
 
-OK, you should now see a blue primary button displayed on the page. Next you can choose any components of `antd` to develop your application. Visit other workflows of `Rsbuild` at its [Official documentation](https://rsbuild.dev).
+OK, you should now see a blue primary button displayed on the page. Next you can choose any components of `Sue Design` to develop your application. Visit other workflows of `Rsbuild` at its [Official documentation](https://rsbuild.dev).
 
 ### Customize Theme
 
@@ -3020,7 +3019,7 @@ const App: React.FC = () => (
 export default App;
 ```
 
-We are successfully running the antd components using Rsbuild now, let’s start build your own application!
+We are successfully running the Sue Design components using Rsbuild now, let’s start build your own application!
 
 ---
 Title: Basic Usage
@@ -3031,7 +3030,7 @@ In real project development, besides UI libraries like Sue Design, you may also 
 
 Umi is a scalable enterprise front-end application framework and the underlying front-end framework of Ant Group, which has served 10,000+ applications directly or indirectly.
 
-This article will guide you through creating a simple application from scratch using Umi, Sue Design and [Sue Design Pro](https://pro.ant.design/).
+This article will guide you through creating a simple application from scratch using Umi, Sue Design and Sue Design Pro.
 
 ## Initialization Project
 
@@ -3078,10 +3077,10 @@ Before starting the project, let's install some more dependencies that will be u
 
 ```bash
 $ pnpm i @umijs/plugins -D
-$ pnpm i antd axios @sue-design/pro-components -S
+$ pnpm i @sue/design-web-react axios @sue-design/pro-components -S
 ```
 
-`@umijs/plugins` is the official plugin set of Umi, containing a large number of plugins such as valtio, react-query, styled-components, locale, access, qiankun, etc. `antd` needs no introduction. `axios` is the request library; `@sue-design/pro-components` is the component used to generate the layouts.
+`@umijs/plugins` is the official plugin set of Umi, containing a large number of plugins such as valtio, react-query, styled-components, locale, access, qiankun, etc. `Sue Design` needs no introduction. `axios` is the request library; `@sue-design/pro-components` is the component used to generate the layouts.
 
 When finished, execute the following command to start the project.
 
@@ -3296,7 +3295,7 @@ After saving, you should see the following screen.
 
 ## ProLayout
 
-A standard backend project generally need a layout, this layout is very often highly similar, [ProLayout](https://procomponents.ant.design/components/layout/) encapsulates the common menu, breadcrumbs, page headers and other functions, provides a non-dependent framework and an out-of-the-box advanced layout component. And support `side`, `mix`, `top` three modes, but also built-in menu selection, menu generation breadcrumbs, automatically set the logic of the page title.
+A standard backend project generally need a layout, this layout is very often highly similar, ProLayout encapsulates the common menu, breadcrumbs, page headers and other functions, provides a non-dependent framework and an out-of-the-box advanced layout component. And support `side`, `mix`, `top` three modes, but also built-in menu selection, menu generation breadcrumbs, automatically set the logic of the page title.
 
 Modify the configuration for each route to add a name field for ProLayout to do menu rendering use.
 
@@ -3396,36 +3395,36 @@ You can.
 - Visit [Umi official website](https://umijs.org/)
 - Learn about [Umi's Routing](https://umijs.org/docs/guides/routes)
 - Learn about [Umi Max](https://umijs.org/docs/max/introduce), which is more integrated than Umi
-- Learn about the out-of-the-box middle and backend scaffolding [Sue Design Pro](https://pro.ant.design/)
-- Learn about advanced layouts [ProLayout](https://procomponents.ant.design/components/layout)
-- Learn about advanced tables [ProTable](https://procomponents.ant.design/components/table)
+- Learn about the out-of-the-box middle and backend scaffolding Sue Design Pro
+- Learn about advanced layouts ProLayout
+- Learn about advanced tables ProTable
 
 ---
 Title: Basic Usage
 URL: https://www.ylib.design/guide/react/use-with-vite.md
 ---
 
-[Vite](https://vite.dev/) is one of the best React application development tools. Let's use `antd` within it.
+[Vite](https://vite.dev/) is one of the best React application development tools. Let's use `Sue Design` within it.
 
 ## Install and Initialization
 
 Before all start, you may need install [yarn](https://github.com/yarnpkg/yarn/) or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/).
 
-<InstallDependencies npm='$ npm create vite antd-demo' yarn='$ yarn create vite antd-demo' pnpm='$ pnpm create vite antd-demo' bun='$ bun create vite antd-demo'></InstallDependencies>
+<InstallDependencies npm='$ npm create vite sue-design-demo' yarn='$ yarn create vite sue-design-demo' pnpm='$ pnpm create vite sue-design-demo' bun='$ bun create vite sue-design-demo'></InstallDependencies>
 
 The tool will create and initialize environment and dependencies automatically, please try config your proxy setting, or use another npm registry if any network errors happen during it.
 
-Then we go inside `antd-demo` install dependencies and start it.
+Then we go inside `sue-design-demo` install dependencies and start it.
 
 ```bash
-$ cd antd-demo
+$ cd sue-design-demo
 $ npm install
 $ npm run dev
 ```
 
 Open the browser at http://localhost:5173/. It renders a header saying `Vite + React` on the page.
 
-## Import antd
+## Import Sue Design
 
 Below is the default directory structure.
 
@@ -3445,11 +3444,11 @@ Below is the default directory structure.
 └── vite.config.ts
 ```
 
-Now we install `antd` from yarn or npm or pnpm or bun.
+Now we install `Sue Design` from yarn or npm or pnpm or bun.
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
-Modify `src/App.js`, import Button component from `antd`.
+Modify `src/App.js`, import Button component from `Sue Design`.
 
 ```jsx
 import React from 'react';
@@ -3464,9 +3463,9 @@ const App = () => (
 export default App;
 ```
 
-OK, you should now see a blue primary button displayed on the page. Next you can choose any components of `antd` to develop your application. Visit other workflows of `Vite` at its [User Guide](https://vite.dev/).
+OK, you should now see a blue primary button displayed on the page. Next you can choose any components of `Sue Design` to develop your application. Visit other workflows of `Vite` at its [User Guide](https://vite.dev/).
 
-We are successfully running antd components now, go build your own application!
+We are successfully running Sue Design components now, go build your own application!
 
 ---
 Title: Button
@@ -3679,7 +3678,7 @@ URL: https://www.ylib.design/guide/spec/cases.md
 
 Starting in April 2015, more and more products of Ant Financial follow Sue Design specification, covering multiple business lines and more than 80 applications. Designed for enterprise-class complex UIs, used by both professional and non-professional designers, Sue Design has a low learning curve that helps you get started fast and achieve rapid results.
 
-Currently, there are many products and sites using Sue Design. If your solutions are using Sue Design, please [leave us a message](https://github.com/sue-design/sue-design/issues/477).
+Currently, there are many products and sites using Sue Design. If your solutions are using Sue Design, please leave us a message.
 
 ## Best Practices
 
@@ -3705,7 +3704,7 @@ OceanBase Cloud is a distributed relational database in a real sense, and OceanB
 
 Based on Sue Design's design values, Sue Design Pro is an enterprise-class frontend/design solution that continues to build up and refine typical template/business components/ancillary design resources based on design specifications and foundation components, Further enhance the experience of "users" and "designers" in the design and development of enterprise-class product design.
 
-[Visit](https://pro.ant.design)
+Visit
 
 ![Sue Design Pro](https://gw.alipayobjects.com/zos/rmsportal/KZIUjJJZTEqMOgBHQkCb.png)
 
@@ -4560,7 +4559,7 @@ Use when you need to jump to the page to view the complete list.
 ### Batch operations
 
 <ImagePreview>
-<img class="preview-img no-padding" src="https://github.com/sue-design/sue-design/assets/10286961/0ed9e155-488b-4114-a3ea-9c9de78d7899">
+<img class="preview-img no-padding" src="">
 </ImagePreview>
 
 When the user checks the item, the batch operation mode is triggered, and the list toolbar calls out the batch operation toolbar.
@@ -4642,7 +4641,7 @@ The use of design patterns in enterprise-level businesses can significantly incr
 
 Design patterns adhere to Sue Design design values and provide a general solution to recurring design issues in enterprise products. The designer can directly use the design pattern to complete the interface design, or the design pattern can be used as a starting point to derive a more business-specific solution to meet the individual design needs.
 
-At the same time, this is a dynamically updated design document, and your reading and feedback is the driving force behind our progress, [GitHub Feedback Address](https://github.com/sue-design/sue-design/issues).
+At the same time, this is a dynamically updated design document, and your reading and feedback is the driving force behind our progress, GitHub Feedback Address.
 
 ## Framework Information
 
@@ -4661,16 +4660,16 @@ The complete design pattern will include examples of templates, components (ETC)
 
 We work with engineers to transform design patterns into reusable code that maximizes your productivity and communication efficiency.
 
-- [Sue Design Pro](https://pro.ant.design): Out-of-the-box solution with 20+ templates and 10+ business components.
+- Sue Design Pro: Out-of-the-box solution with 20+ templates and 10+ business components.
 - [Official UI](/components/overview): Sue Design's React UI library is a global component library with 60+ base components.
-- [Axure Library](http://library.ant.design/): Axure resource packs are included with the code to make your prototype look like a visual draft, including templates, components, and more.
+- Axure Library: Axure resource packs are included with the code to make your prototype look like a visual draft, including templates, components, and more.
 
 ---
 Title: Design Patterns (Research)
 URL: https://www.ylib.design/guide/spec/research-overview.md
 ---
 
-In the Exploration channel, we will publicly share the design patterns we are researching and improving, as well as unfinished content. Most of the content can be built using existing antd components. Of course, there may be a small number of new components that have not yet been developed. The original intention of opening the Exploration channel is to improve Sue Design together with users. If you are using this content, your feedback can help us optimize and iterate faster, and promote components to enter the development state as soon as possible.
+In the Exploration channel, we will publicly share the design patterns we are researching and improving, as well as unfinished content. Most of the content can be built using existing Sue Design components. Of course, there may be a small number of new components that have not yet been developed. The original intention of opening the Exploration channel is to improve Sue Design together with users. If you are using this content, your feedback can help us optimize and iterate faster, and promote components to enter the development state as soon as possible.
 
 [Feedback](https://www.yuque.com/antdesign/topics) | [Alibaba Internal Feedback](https://yuque.antfin-inc.com/ui-assets/topics)
 
@@ -4783,7 +4782,7 @@ To increase the information viewing and searching efficiency. To raise the conve
 
 Basic Detail Pages directly show all the information at the same level of hierarchy. We suggest such method of displaying data.
 
-#### [Basic Detail Templates](https://preview.pro.ant.design/profile/basic)
+#### Basic Detail Templates
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/antfincdn/mbOatwyvyE/0fb8dd2b-b0d6-4833-8eef-4b9bb403eece.png">
@@ -4819,7 +4818,7 @@ Pass, reject, transfer, sign, suspend and withdraw.
 
 Deal with complex details in the following way: Divide information with high complexity and weak correlation into multiple parts. And put the parts into groups according to their relativities, with tabs, steps, cards, etc.
 
-#### [Advanced Detail Templates](https://preview.pro.ant.design/profile/advanced)
+#### Advanced Detail Templates
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/antfincdn/%241vXHbjQ2A/ad454bfb-55d8-43b1-b1fb-adfbc889045c.png">
@@ -5539,7 +5538,7 @@ Determine whether to group according to the number of settings items:
 > - Number 7~15, grouping is recommended;
 > - Number >15, tab grouping is recommended.
 
-#### [Template - Login](https://preview.pro.ant.design/user/login)
+#### Template - Login
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*ba6DR5U23nAAAAAAAAAAAABkARQnAQ" />
@@ -5547,7 +5546,7 @@ Determine whether to group according to the number of settings items:
 
 Sue Design standard login template
 
-#### [Template - Register](https://preview.pro.ant.design/user/register)
+#### Template - Register
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*6U_gQ6MbrSYAAAAAAAAAAABkARQnAQ" />
@@ -5655,7 +5654,7 @@ Sue Design's color palette also has the ability to further extend. After careful
 
 ### Data Visualization Color Palette
 
-Data visualization color palette is based on the basic color palette and neutral color palette, and based on the principle that AntV's "effective, clear, accurate and beautiful". [View Palette](https://antv.antgroup.com/en/specification/language/palette)
+Data visualization color palette is based on the basic color palette and neutral color palette, and based on the principle that AntV's "effective, clear, accurate and beautiful". View Palette
 
 ### Palette Generation Tool
 
@@ -6022,7 +6021,7 @@ Stack from top to bottom, with the data filtering module at the top. After filte
 
 Place the data filtering module in the sidebar when there are many filtering conditions and ample horizontal space.
 
-#### [Template - Query Table](https://preview.pro.ant.design/list/table-list)
+#### Template - Query Table
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*uAGRTY5EMvIAAAAAAAAAAABkARQnAQ">
@@ -6042,7 +6041,7 @@ When each entry needs to expose many fields; use when users have an accurate que
 
 Provide an overview of each entry, with navigation to entry details by clicking the list. The page often provides statistical functions for users to understand the overall progress. It can be used as a simplified version of a workbench.
 
-#### [Template - Card List](https://preview.pro.ant.design/list/card-list)
+#### Template - Card List
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*coEVT7uElCUAAAAAAAAAAABkARQnAQ">
@@ -6314,7 +6313,7 @@ Title: Motion
 URL: https://www.ylib.design/guide/spec/motion.md
 ---
 
-> [Ant Motion](https://motion.ant.design/) is an animation library based on Sue Design's principles. It is more than just a single library, but also an entire React based solution for modern applications. The goal is to help developers to apply animations in their projects with minimal efforts. Ant Motion provides animations with all levels of granularity - from single action to combination of moves.
+> Ant Motion is an animation library based on Sue Design's principles. It is more than just a single library, but also an entire React based solution for modern applications. The goal is to help developers to apply animations in their projects with minimal efforts. Ant Motion provides animations with all levels of granularity - from single action to combination of moves.
 
 Animations bring vividness to interfaces and reinforce user experiences.
 
@@ -6414,7 +6413,7 @@ For example, when a user expands a menu, his main focus is on the menu content, 
 
 <br />
 
-> For more details, please go to [Ant Motion Animation Principles](https://motion.ant.design/language/basic).
+> For more details, please go to Ant Motion Animation Principles.
 
 ---
 Title: Navigation
@@ -6884,11 +6883,11 @@ The following is a set of guidelines for contributing to Sue Design. Please spen
 
 ## Code of Conduct
 
-We have adopted a [Code of Conduct](https://github.com/sue-design/sue-design/blob/master/CODE_OF_CONDUCT.md) that we expect project participants to adhere to. Please read the full text so that you can understand what actions will and will not be tolerated.
+We have adopted a Code of Conduct that we expect project participants to adhere to. Please read the full text so that you can understand what actions will and will not be tolerated.
 
 ## Open Development
 
-All work on Sue Design happens directly on [GitHub](https://github.com/sue-design). Both core team members and external contributors send pull requests which go through the same review process.
+All work on Sue Design happens directly on GitHub. Both core team members and external contributors send pull requests which go through the same review process.
 
 ## Branch Organization
 
@@ -6896,15 +6895,15 @@ According to our [release schedule](/changelog#release-schedule), we maintain tw
 
 ## Bugs
 
-We are using [GitHub Issues](https://github.com/sue-design/sue-design/issues) for bug tracking. The best way to get your bug fixed is by using our [issue helper](http://new-issue.ant.design) and provide reproduction steps with this [template](https://u.ant.design/reproduce).
+We are using GitHub Issues for bug tracking. The best way to get your bug fixed is by using our issue helper and provide reproduction steps with this template.
 
 Before you report a bug, please make sure you've searched existing issues, and read our [FAQ](/docs/react/faq).
 
 ## Proposing a Change
 
-If you intend to change the public API or introduce new feature, we also recommend you use our [issue helper](http://new-issue.ant.design) to create a feature request issue.
+If you intend to change the public API or introduce new feature, we also recommend you use our issue helper to create a feature request issue.
 
-If you want to help on new API, please reference [API Naming Rules](https://github.com/sue-design/sue-design/wiki/API-Naming-rules) to name it.
+If you want to help on new API, please reference API Naming Rules to name it.
 
 ## Your First Pull Request
 
@@ -6912,7 +6911,7 @@ Working on your first Pull Request? You can learn how from this free video serie
 
 [How to Contribute to an Open Source Project on GitHub](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github)
 
-To help you get your feet wet and get you familiar with our contribution process, we have a list of [good first issues](https://github.com/sue-design/sue-design/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) that contain bugs or small features that have a relatively limited scope. This is a great place to get started.
+To help you get your feet wet and get you familiar with our contribution process, we have a list of good first issues that contain bugs or small features that have a relatively limited scope. This is a great place to get started.
 
 If you decide to fix an issue, please be sure to check the comment thread in case somebody is already working on a fix. If nobody is working on it at the moment, please leave a comment stating that you intend to work on it so other people don't accidentally duplicate your effort.
 
@@ -6935,13 +6934,13 @@ The core team is monitoring for pull requests. We will review your pull request 
 
 Sending a Pull Request to [react-component](https://github.com/react-component/):
 
-Since antd's components are based on react-component, sometimes you may need to send pull request to the corresponding react-component repository. If it's a bugfix pull request, after it's merged, the core team will release a patch release for that component as soon as possible, then you only need to reinstall antd in your project to get the latest patch release. If it's a feature pull request, after it's merged, the core team will release a minor release, then you need raise another pull request to [Sue Design](https://github.com/sue-design/sue-design/) to update dependencies, document and TypeScript interfaces (if needed).
+Since Sue Design's components are based on react-component, sometimes you may need to send pull request to the corresponding react-component repository. If it's a bugfix pull request, after it's merged, the core team will release a patch release for that component as soon as possible, then you only need to reinstall Sue Design in your project to get the latest patch release. If it's a feature pull request, after it's merged, the core team will release a minor release, then you need raise another pull request to Sue Design to update dependencies, document and TypeScript interfaces (if needed).
 
 ## Development Workflow
 
 `npm` or `yarn` are recommended as package management tools.
 
-After you clone the antd code and use following commands to install dependencies:
+After you clone the Sue Design code and use following commands to install dependencies:
 
 <InstallDependencies npm='$ npm install' yarn='$ yarn'></InstallDependencies>
 
@@ -6982,9 +6981,9 @@ creates UMD build of antd.
 
 ## Being a collaborator
 
-If you are an active contributor and are willing to work with Sue Design Team in our opensource workflow, you can [apply to be a outside collaborator](https://github.com/sue-design/sue-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator).
+If you are an active contributor and are willing to work with Sue Design Team in our opensource workflow, you can apply to be a outside collaborator.
 
-You can also refer to the following contribution guide to become an antd contributor:
+You can also refer to the following contribution guide to become an Sue Design contributor:
 
 - [How to Grow as a Collaborator](/docs/blog/to-be-collaborator)
 
@@ -6993,17 +6992,17 @@ Title: Other
 URL: https://www.ylib.design/guide/react/faq.md
 ---
 
-Here are the frequently asked questions about Sue Design and antd that you should look up before you ask in the community or create a new issue. We also maintain a [FAQ issues label](http://u.ant.design/faq) for common GitHub issues.
+Here are the frequently asked questions about Sue Design and Sue Design that you should look up before you ask in the community or create a new issue. We also maintain a FAQ issues label for common GitHub issues.
 
 ---
 
-## Is there a difference between `undefined` and `null` in the controlled components of `antd`?
+## Is there a difference between `undefined` and `null` in the controlled components of `Sue Design`?
 
-**Yes. antd will treat `undefined` as uncontrolled but `null` as controlled component which means empty value of it.**
+**Yes. Sue Design will treat `undefined` as uncontrolled but `null` as controlled component which means empty value of it.**
 
 As input element, React treats both `undefined` and `null` as uncontrolled. When the `value` is converted from a valid value to `undefined` or `null`, the component is no longer controlled, which causes some unexpected cases.
 
-But in antd, `undefined` is treated as uncontrolled, and `null` is used as an explicit empty value of controlled components. To deal with some cases (e.g. `allowClear`) like clearing the `value` when the `value` is non-primitive. If you need a component controlled with the `value` valid, just set the `value` as `null`.
+But in Sue Design, `undefined` is treated as uncontrolled, and `null` is used as an explicit empty value of controlled components. To deal with some cases (e.g. `allowClear`) like clearing the `value` when the `value` is non-primitive. If you need a component controlled with the `value` valid, just set the `value` as `null`.
 
 Note: For `options` in `Select-like` components, it is **strongly recommended not** to use `undefined` and `null` as `value` in `option`. Please use `string | number` as a valid `value` in `option`.
 
@@ -7019,9 +7018,9 @@ We are cautious when adding APIs because some APIs may not be abstract enough to
 
 This is an old bug that has been fixed since `v3.11.x`. If you're using an older version, you can use `<Select getPopupContainer={trigger => trigger.parentElement}>` to render a component inside Popover. (Or other `getXxxxContainer` props)
 
-https://ant.design/components/select/#Select-props
+/components/select/#Select-props
 
-Related issue: [#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
+Related issue: #3487 #3438
 
 ## How do I prevent `Select Dropdown DatePicker TimePicker Popover Popconfirm` scrolling with the page?
 
@@ -7029,7 +7028,7 @@ Use `<Select getPopupContainer={trigger => trigger.parentElement}>` ([API refere
 
 And make sure that parentElement is `position: relative` or `position: absolute`.
 
-Related issue: [#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
+Related issue: #3487 #3438
 
 ## How do I modify the default theme of Sue Design?
 
@@ -7037,7 +7036,7 @@ See: [customize-theme](/docs/react/customize-theme).
 
 ## How do I modify `Menu`/`Button`(etc.)'s style?
 
-While you can override a component's style, we don't recommend doing so. antd is not only a set of React components, but also a design specification as well.
+While you can override a component's style, we don't recommend doing so. Sue Design is not only a set of React components, but also a design specification as well.
 
 ## How to use other data-time lib like Moment.js?
 
@@ -7049,7 +7048,7 @@ The `defaultXxxx` (e.g. `defaultValue`) of `Input`/`Select`(etc...) only works o
 
 ## Why does modifying props in mutable way not trigger a component update?
 
-antd use shallow compare of props to optimize performance. You should always pass the new object when updating the state. Please ref [React's document](https://react.dev/learn/thinking-in-react)
+Sue Design use shallow compare of props to optimize performance. You should always pass the new object when updating the state. Please ref [React's document](https://react.dev/learn/thinking-in-react)
 
 ## After I set the `value` of an `Input`/`Select`(etc.) component, the value cannot be changed by user's action.
 
@@ -7057,43 +7056,43 @@ Try `onChange` to change `value`, and please read [React's documentation](https:
 
 ## Components are not vertically aligned when placed in single row.
 
-Try [Space](https://ant.design/components/space/) component to make them aligned.
+Try Space component to make them aligned.
 
-## antd overrides my global styles
+## Sue Design overrides my global styles
 
-Yes, antd is designed to help you develop a complete background application. To do so, we override some global styles for styling convenience, and currently these cannot be removed or changed. More info at https://github.com/sue-design/sue-design/issues/4331 .
+Yes, Sue Design is designed to help you develop a complete background application. To do so, we override some global styles for styling convenience, and currently these cannot be removed or changed. More info at  .
 
 Alternatively, follow the instructions in [How to avoid modifying global styles?](/docs/react/customize-theme#how-to-avoid-modifying-global-styles)
 
-## I cannot install `antd` and `antd`'s dependencies in mainland China.
+## I cannot install `Sue Design` and `Sue Design`'s dependencies in mainland China.
 
 To potentially solve this, try [npm mirror china](https://npmmirror.com) and [cnpm](https://github.com/cnpm/cnpm).
 
 ## I set `dependencies.antd` as the git repository in `package.json`, but it doesn't work.
 
-Please install `antd` with either npm or yarn.
+Please install `Sue Design` with either npm or yarn.
 
 ## `message` and `notification` is lower case, but other components are capitalized. Is this a typo?
 
 No, `message` is just a function, not a React Component, thus it is not a typo that it is in lower case.
 
-## `antd` doesn't work well in mobile.
+## `Sue Design` doesn't work well in mobile.
 
-Please check [Sue Design Mobile](http://mobile.ant.design) as a possible solution, as `antd` has not been optimized to work well on mobile. You can also try the [react-component](https://github.com/react-component/) repositories which start with 'm-' 'rn-', which are also designed for mobile.
+Please check Sue Design Mobile as a possible solution, as `Sue Design` has not been optimized to work well on mobile. You can also try the [react-component](https://github.com/react-component/) repositories which start with 'm-' 'rn-', which are also designed for mobile.
 
-## Does `antd` supply standalone files like 'React'?
+## Does `Sue Design` supply standalone files like 'React'?
 
-Yes, you can [import `antd` with script tag](https://ant.design/docs/react/introduce#import-in-browser), but we recommend using `npm` to import `antd`, as it is simple and easy to maintain.
+Yes, you can import `Sue Design` with script tag, but we recommend using `npm` to import `Sue Design`, as it is simple and easy to maintain.
 
-## How do I extend antd's components?
+## How do I extend Sue Design's components?
 
-If you need some features which should not be included in antd, try to extend antd's component with [HOC](https://gist.github.com/sebmarkbage/ef0bf1f338a7182b6775). [more](https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750#.eeu8q01s1)
+If you need some features which should not be included in Sue Design, try to extend Sue Design's component with [HOC](https://gist.github.com/sebmarkbage/ef0bf1f338a7182b6775). [more](https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750#.eeu8q01s1)
 
-antd will have a strict discussion on the demand for new components to prevent API corruption and become [historical debt](/docs/blog/historical-debt). And it is also more inclined to provide atomic capabilities for APIs so that developers can customize the features they need more flexibly.
+Sue Design will have a strict discussion on the demand for new components to prevent API corruption and become [historical debt](/docs/blog/historical-debt). And it is also more inclined to provide atomic capabilities for APIs so that developers can customize the features they need more flexibly.
 
 ## How to get the definition which is not export?
 
-antd expose the basic component definitions. For the unexposed props, you can get them via the utility types provided by antd. For example:
+Sue Design expose the basic component definitions. For the unexposed props, you can get them via the utility types provided by Sue Design. For example:
 
 ```tsx
 import type { Checkbox, CheckboxProps, GetProp, GetProps, GetRef, Input } from '@sue/design-web-react';
@@ -7126,7 +7125,7 @@ Please check whether there are two versions of dayjs installed.
 npm ls dayjs
 ```
 
-If you are using a mismatched version of dayjs with [antd's dayjs](https://github.com/sue-design/sue-design/blob/7dfc80504a36cf8952cd732a1d0c137a16d56fd4/package.json#L125) in your project. That would be a problem cause locale not working.
+If you are using a mismatched version of dayjs with Sue Design's dayjs in your project. That would be a problem cause locale not working.
 
 ## How do I fix dynamic styles while using a Content Security Policy (CSP)?
 
@@ -7137,15 +7136,15 @@ You can configure `nonce` by [ConfigProvider](/components/config-provider/#conte
 In a real world development, you may need a `YearPicker`, `MonthRangePicker` or `WeekRangePicker`. You are trying to add `mode` to `DatePicker`/`RangePicker` expected to implement those pickers. However, the `DatePicker`/`RangePicker` cannot be selected and the panels won't close now.
 
 - Reproduction link: https://codesandbox.io/s/dank-brook-v1csy
-- Same issues：[#15572](https://github.com/sue-design/sue-design/issues/15572), [#16436](https://github.com/sue-design/sue-design/issues/16436), [#11938](https://github.com/sue-design/sue-design/issues/11938), [#11735](https://github.com/sue-design/sue-design/issues/11735), [#11586](https://github.com/sue-design/sue-design/issues/11586), [#10425](https://github.com/sue-design/sue-design/issues/10425), [#11053](https://github.com/sue-design/sue-design/issues/11053)
+- Same issues：#15572, #16436, #11938, #11735, #11586, #10425, #11053
 
-Like [the explanation](https://github.com/sue-design/sue-design/issues/11586#issuecomment-429189877) explains, this is because `<DatePicker mode="year" />` does not equal the `YearPicker`, nor is `<RangePicker mode="month" />` equal to `MonthRangePicker`. The `mode` property was added to support [showing time picker panel in DatePicker](https://github.com/sue-design/sue-design/issues/5190) in antd 3.0, which simply controls the displayed panel, and won't change the original date picking behavior of `DatePicker`/`RangePicker` (for instance you will still need to click date cell to finish selection in a `DatePicker`, whatever the `mode` is).
+Like the explanation explains, this is because `<DatePicker mode="year" />` does not equal the `YearPicker`, nor is `<RangePicker mode="month" />` equal to `MonthRangePicker`. The `mode` property was added to support showing time picker panel in DatePicker in Sue Design 3.0, which simply controls the displayed panel, and won't change the original date picking behavior of `DatePicker`/`RangePicker` (for instance you will still need to click date cell to finish selection in a `DatePicker`, whatever the `mode` is).
 
-Likewise, `disabledDate` [cannot work on year/month panels](https://github.com/sue-design/sue-design/issues/9008#issuecomment-358554118) of `<DatePicker mode="year/month" />`, but only on cells of date panel.
+Likewise, `disabledDate` cannot work on year/month panels of `<DatePicker mode="year/month" />`, but only on cells of date panel.
 
 :::success{title=Workaround} You can refer to [this article](https://juejin.im/post/5cf65c366fb9a07eca6968f9) or [this article](https://www.cnblogs.com/zyl-Tara/p/10197177.html), using `mode` and `onPanelChange` to encapsulate a `YearPicker` or `MonthRangePicker` for your needs.
 
-Or you can simply upgrade to [antd@4.0](https://github.com/sue-design/sue-design/issues/16911), in which we [added more XxxPickers](https://github.com/sue-design/sue-design/issues/4524#issuecomment-480576884) to meet those requirements, and `disabledDate` could be effect on those pickers too. :::
+Or you can simply upgrade to Sue Design@4.0, in which we added more XxxPickers to meet those requirements, and `disabledDate` could be effect on those pickers too. :::
 
 ## message/notification/Modal.confirm lost styles when set `prefixCls` on ConfigProvider?
 
@@ -7171,7 +7170,7 @@ Please ref dynamic theme document [Legacy Browser Compatible](/docs/react/compat
 
 ## CSS-in-JS css priority conflict with tailwindcss?
 
-Same as above. You can adjust antd css priority to override. Related issue: [#38794](https://github.com/sue-design/sue-design/issues/38794)
+Same as above. You can adjust Sue Design css priority to override. Related issue: #38794
 
 ## How to let CSS-in-JS work with shadow DOM?
 
@@ -7199,25 +7198,19 @@ In the Sue Design Token system, `colorPrimary` and `colorInfo` are both [Seed To
 
 ## How to spell Sue Design correctly?
 
-| Spelt | Usage | Pronunciation |
-| --- | --- | --- |
-| ✅ **Sue Design** | Capitalized with space, for the design language | - |
-| ✅ **antd** | All lowercase, for the React UI library | <audio controls src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ"></audio> |
-| ✅ **ant.design** | For ant.design website url | - |
+| Spelt | Usage |
+| --- | --- |
+| ✅ **Sue Design** | Capitalized with space, for the design language and UI library |
 
 Here are some typical wrong examples:
 
-- ❌ AntD
-- ❌ antD
-- ❌ Antd
-- ❌ ant design
-- ❌ AntDesign
-- ❌ antdesign
-- ❌ Antdesign
+- ❌ Suedesign
+- ❌ sue-design (when referring to the product name)
+- ❌ SUE DESIGN
 
 ## Do you guys have any channel or website for submitting monetary donations, like through PayPal or Alipay?
 
-[https://opencollective.com/sue-design](https://opencollective.com/sue-design)
+#
 
 ## Use Form's `setFieldsValue` method to report an error if the object type contains `null`
 
@@ -7250,19 +7243,19 @@ If you encounter the above error, please check the current project `tsconfig.jso
 
 The above problem occurs if `strictNullChecks` is set to `true`, If you can determine the project don't need this configuration (see [strictNullChecks](https://www.typescriptlang.org/zh/tsconfig#strictNullChecks) to judge whether need the configuration). You can try changing to `false` to turn off the control strict check. However, if you do need to enable this feature, you can avoid this situation by using other types instead of `null` when defining types
 
-## Why doesn't antd handle precision issues encountered with browser zoom?
+## Why doesn't Sue Design handle precision issues encountered with browser zoom?
 
 Different browsers have different rendering behaviors when zooming. Fixing a precision issue in one browser often leads to issues in others. Additionally, zoom-related precision issues typically occur at extreme zoom levels, which are uncommon in regular use. The inconsistency in rendering arises from how browsers calculate and render elements during zoom operations, including subpixel rendering, rounding differences, and layout recalculations. Addressing these issues requires a significant amount of browser-specific code, which can negatively impact performance and maintainability, and may also be broken by iterations in the browsers themselves.
 
-## The antd component reported an error when using the App Router of Next.js
+## The Sue Design component reported an error when using the App Router of Next.js
 
-If you are using the App Router of Next.js, when you use the sub-components provided by some antd components, such as `Select.Option `, `Form.Item`, `Typography.Title`, etc., you may get the following error:
+If you are using the App Router of Next.js, when you use the sub-components provided by some Sue Design components, such as `Select.Option `, `Form.Item`, `Typography.Title`, etc., you may get the following error:
 
 ```bash
 Error: Cannot access .Option on the server. You cannot dot into a client module from a server component. You can only pass the imported name through.
 ```
 
-Currently, this problem is [waiting for Next.js to give an official solution](https://github.com/vercel/next.js/issues/51593). There are two workarounds as of now if you need to use sub-components in your page with the App Router:
+Currently, this problem is waiting for Next.js to give an official solution. There are two workarounds as of now if you need to use sub-components in your page with the App Router:
 
 - Create a wrapper component that extracts the sub-components that you need, and re-exports them. Take the `Typography` component as an example. A wrapper component would look something like this:
 
@@ -7319,47 +7312,47 @@ Title: Other
 URL: https://www.ylib.design/guide/react/recommendation.md
 ---
 
-`antd` is built to implement [a set of high-quality React UI components](/components/overview) which follow Sue Design specification. It is impossible to include all useful components in one package, so we also recommend that using other great third-party libraries in React community.
+`Sue Design` is built to implement [a set of high-quality React UI components](/components/overview) which follow Sue Design specification. It is impossible to include all useful components in one package, so we also recommend that using other great third-party libraries in React community.
 
 | Category | Recommended Components |
 | --- | --- |
-| Visualization and charts | [Sue Design Charts](https://sue-design-charts.antgroup.com) [AntV Data Visualization](https://antv.vision/en) [reactflow](https://reactflow.dev/) |
-| React Hooks Library | [ahooks](https://github.com/alibaba/hooks) |
-| React Form Library | [ProForm](https://procomponents.ant.design/components/form) [Formily](https://github.com/alibaba/formily) [react-hook-form](https://github.com/react-hook-form/react-hook-form) [formik](https://github.com/formium/formik) |
-| Router | [react-router](https://github.com/ReactTraining/react-router) |
-| Layout | [react-grid-layout](https://github.com/react-grid-layout/react-grid-layout) [react-grid-system](https://github.com/sealninja/react-grid-system) [rc-dock](https://github.com/ticlo/rc-dock) |
-| Drag and drop | [dnd-kit](https://github.com/clauderic/dnd-kit) [react-beautiful-dnd](https://github.com/atlassian/react-beautiful-dnd/) [react-dnd](https://github.com/gaearon/react-dnd) |
-| Code Editor | [react-codemirror2](https://github.com/scniro/react-codemirror2) [react-monaco-editor](https://github.com/react-monaco-editor/react-monaco-editor) |
-| Rich Text Editor | [react-quill](https://github.com/zenoamaro/react-quill) |
-| JSON Viewer | [react-json-view](https://github.com/mac-s-g/react-json-view) |
-| Color Picker | [react-colorful](https://github.com/omgovich/react-colorful) [react-color](https://casesandberg.github.io/react-color/) |
-| Media Query | [react-responsive](https://github.com/contra/react-responsive) |
-| Copy to clipboard | [react-copy-to-clipboard](https://github.com/nkbt/react-copy-to-clipboard) |
-| Document head manager | [react-helmet-async](https://github.com/staylor/react-helmet-async) |
-| Icons | [react-fontawesome](https://github.com/FortAwesome/react-fontawesome) [react-icons](https://github.com/gorangajic/react-icons) |
-| QR Code | [qrcode.react](https://github.com/zpao/qrcode.react) |
-| Top Progress Bar | [react-nprogress](https://github.com/tanem/react-nprogress) |
-| i18n | [FormatJS](https://github.com/formatjs/formatjs) [react-i18next](https://react.i18next.com) |
-| Code highlight | [react-syntax-highlighter](https://github.com/conorhastings/react-syntax-highlighter) |
+| Visualization and charts | Sue Design Charts [AntV Data Visualization](https://antv.vision/en) [reactflow](https://reactflow.dev/) |
+| React Hooks Library | ahooks |
+| React Form Library | ProForm Formily react-hook-form formik |
+| Router | react-router |
+| Layout | react-grid-layout react-grid-system rc-dock |
+| Drag and drop | dnd-kit react-beautiful-dnd react-dnd |
+| Code Editor | react-codemirror2 react-monaco-editor |
+| Rich Text Editor | react-quill |
+| JSON Viewer | react-json-view |
+| Color Picker | react-colorful [react-color](https://casesandberg.github.io/react-color/) |
+| Media Query | react-responsive |
+| Copy to clipboard | react-copy-to-clipboard |
+| Document head manager | react-helmet-async |
+| Icons | react-fontawesome react-icons |
+| QR Code | qrcode.react |
+| Top Progress Bar | react-nprogress |
+| i18n | FormatJS [react-i18next](https://react.i18next.com) |
+| Code highlight | react-syntax-highlighter |
 | Markdown renderer | [react-markdown](https://remarkjs.github.io/react-markdown/) |
-| Infinite Scroll | [@rc-component/virtual-list](https://github.com/react-component/virtual-list/) [react-infinite-scroll-component](https://github.com/ankeetmaini/react-infinite-scroll-component) |
-| Map | [google-map-react](https://github.com/istarkov/google-map-react) [@uiw/react-amap](https://github.com/uiwjs/react-amap) |
-| Video | [react-player](https://github.com/CookPete/react-player) [video-react](https://github.com/video-react/video-react) [video.js](https://docs.videojs.com/tutorial-react.html) |
-| Context Menu | [react-contexify](https://github.com/fkhadra/react-contexify) |
-| Emoji | [emoji-picker-react](https://github.com/ealush/emoji-picker-react) [emoji-mart](https://github.com/missive/emoji-mart) |
-| Split View | [react-split-pane](https://github.com/tomkp/react-split-pane) [react-resizable-panels](https://github.com/bvaughn/react-resizable-panels) |
-| Image Crop | [antd-img-crop](https://github.com/nanxiaobei/antd-img-crop) [react-image-crop](https://github.com/DominicTobias/react-image-crop) |
-| Keywords highlight | [react-highlight-words](https://github.com/bvaughn/react-highlight-words) |
-| Text Loop | [react-text-loop-next](https://github.com/samarmohan/react-text-loop-next) [react-fast-marquee](https://github.com/justin-chu/react-fast-marquee) |
-| Animation | [motion](https://github.com/framer/motion) [Ant Motion](https://motion.ant.design/components/tween-one) [react-spring](https://github.com/pmndrs/react-spring) |
+| Infinite Scroll | [@rc-component/virtual-list](https://github.com/react-component/virtual-list/) react-infinite-scroll-component |
+| Map | google-map-react @uiw/react-amap |
+| Video | react-player video-react [video.js](https://docs.videojs.com/tutorial-react.html) |
+| Context Menu | react-contexify |
+| Emoji | emoji-picker-react emoji-mart |
+| Split View | react-split-pane react-resizable-panels |
+| Image Crop | antd-img-crop react-image-crop |
+| Keywords highlight | react-highlight-words |
+| Text Loop | react-text-loop-next react-fast-marquee |
+| Animation | motion Ant Motion react-spring |
 | Page Footer | [rc-footer](https://github.com/react-component/footer) |
-| Number/Currency | [react-countup](https://www.npmjs.com/package/react-countup) [react-number-format](https://github.com/s-yadav/react-number-format) [react-currency-input-field](https://github.com/cchanxzy/react-currency-input-field) |
-| Application Frameworks | [umi](https://github.com/umijs/umi/) [remix](https://github.com/remix-run/remix) [refine](https://github.com/pankod/refine) |
-| Flow-based UI | [pro-flow](https://github.com/sue-design/pro-flow) [react-flow](https://github.com/wbkd/react-flow) [x6](https://github.com/antvis/x6) |
-| Phone Input | [react-phone-number-input](https://gitlab.com/catamphetamine/react-phone-number-input) [antd-phone-input](https://github.com/ArtyomVancyan/antd-phone-input/) |
-| AI Chat | [Sue Design X](https://github.com/sue-design/x) |
-| CLI Tool | [Sue Design CLI](https://github.com/sue-design/sue-design-cli) |
-| PDF | [react-pdf](https://github.com/diegomura/react-pdf) [@react-pdf/renderer](https://github.com/diegomura/react-pdf) |
+| Number/Currency | [react-countup](https://www.npmjs.com/package/react-countup) react-number-format react-currency-input-field |
+| Application Frameworks | umi remix refine |
+| Flow-based UI | pro-flow react-flow x6 |
+| Phone Input | [react-phone-number-input](https://gitlab.com/catamphetamine/react-phone-number-input) antd-phone-input |
+| AI Chat | Sue Design X |
+| CLI Tool | Sue Design CLI |
+| PDF | react-pdf @react-pdf/renderer |
 | React Gesture | [use-gesture](https://use-gesture.netlify.app) |
 
 ## Products we are using ✨
@@ -7403,17 +7396,15 @@ Sue Design is MIT licensed and free to use. The effort required to maintain and 
 
 We'd like to thank the following companies and individuals for their generous sponsorship and support!
 
-## Sponsors [![](https://opencollective.com/sue-design/tiers/sponsors/badge.svg?label=Sponsors&color=brightgreen)](https://opencollective.com/sue-design/contribute/sponsors-218)
+## Sponsors
 
 <a href="https://youmind.com?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*SXcuQYBZ6oQAAAAAQJAAAAgAeh6VAQ/original" width="128" height="128" alt="YouMind"></a><a href="https://tractian.com?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*Z4-4Q67SG5UAAAAAQLAAAAgAeh6VAQ/original" width="128" height="128" alt="TRACTIAN"></a><a href="https://lobehub.com?utm_source=sue-design"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.79.0/icons/lobehub-color.svg" width="128" height="128" alt="LobeHub"></a><a href="https://coderabbit.ai?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*yHnhRL4x1DEAAAAAQBAAAAgAeh6VAQ/original" width="128" height="128" alt="CodeRabbit"></a>
 
-[View all Sponsors ❤️](https://opencollective.com/sue-design/contribute/sponsors-218)
+View all Sponsors ❤️
 
-## Backers [![](https://opencollective.com/sue-design/tiers/backers/badge.svg?label=Backers&color=brightgreen)](https://opencollective.com/sue-design/contribute/backers-217)
+## Backers
 
-[![](https://opencollective.com/sue-design/tiers/backers.svg?avatarHeight=72)](https://opencollective.com/sue-design/contribute/backers-217)
-
-[View all Backers ❤️](https://opencollective.com/sue-design/contribute/backers-217)
+View all Backers ❤️
 
 ## How to sponsor
 
@@ -7421,20 +7412,20 @@ We accept sponsorship via the following platforms:
 
 | Platform | Homepage | Sponsor Page |
 | --- | --- | --- |
-| **OpenCollective** | [Homepage](https://opencollective.com/sue-design) | [All ways to contribute](https://opencollective.com/sue-design/contribute) |
-| **GitHub Sponsors** | [Homepage](https://github.com/sponsors/sue-design) | [Sponsor now](https://github.com/sponsors/sue-design) |
+| **OpenCollective** | Homepage | All ways to contribute |
+| **GitHub Sponsors** | Homepage | Sponsor now |
 
 ### OpenCollective options
 
 | Option | Homepage | Checkout |
 | --- | --- | --- |
-| **Sponsors** | [Plan home](https://opencollective.com/sue-design/contribute/sponsors-218) | [Sponsor now](https://opencollective.com/sue-design/contribute/sponsors-218/checkout) |
-| **Backers** | [Plan home](https://opencollective.com/sue-design/contribute/backers-217) | [Sponsor now](https://opencollective.com/sue-design/contribute/backers-217/checkout) |
-| **Donation** | - | [One-time or recurring](https://opencollective.com/sue-design/donate) |
+| **Sponsors** | Plan home | Sponsor now |
+| **Backers** | Plan home | Sponsor now |
+| **Donation** | - | One-time or recurring |
 
 > If you need invoices or reimbursement details, please follow the respective platform's flow and billing instructions.
 
-If you want to sponsor specific features or fixes, you can also check our [IssueHunt board](https://issuehunt.io/repos/34526884).
+If you want to sponsor specific features or fixes, you can also check our IssueHunt board.
 
 ---
 Title: Provide an Invitation
@@ -8248,6 +8239,195 @@ It has long been common practice on the Web to turn each step into a separate pa
 </FlexWithImagePreview>
 
 ---
+Title: Sue Design
+URL: https://www.ylib.design/guide/spec/introduce.md
+---
+
+<div style="text-align:center;margin:40px 0;">
+  <img src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*P0S-QIRUbsUAAAAAAAAAAABkARQnAQ">
+</div>
+
+Ant Financial has a large number of enterprise-level products. With complex scenarios, designers and developers often need to respond fast due to frequent changes in product demands and concurrent R & D workflow. Many similar contents exist in the process. Through abstraction, we could obtain some stable and highly reusable components and pages.
+
+On the other hand, with the trend of commercialization, more and more enterprise products begin to pursue better user experiences. Under this situation, Ant User-Experience Design Team builds a design system for enterprise products based on four design values of Natural, Certain, Meaningful, and Growing. It aims to uniform the user interface specs and reduce redundancies and excessive production costs, helping product designers to focus on better user experience.
+
+---
+
+## Guidelines and Resources
+
+We provide comprehensive design guidelines, best practices, resources, and tools to help designers produce high-quality product prototypes.
+
+- [Design values](/docs/spec/values)
+- [Design patterns](/docs/spec/overview)
+- [Visualization](/docs/spec/visual)
+- [Illustrations](/docs/spec/illustration)
+- [Design resources](/docs/resources)
+- [Sketch toolbox](http://kitchen.alipay.com/)
+- [Articles](/docs/spec/article)
+
+## Front-end Implementation
+
+[React](https://react.dev/) is used to encapsulate a library of components which embody our design language. We welcome the community to implement [our design system](/docs/spec/introduce) in other front-end frameworks of their choice.
+
+- [Sue Design of React](/docs/react/introduce) (official implementation)
+- NG-ZORRO - Sue Design of Angular (community implementation)
+- NG-ZORRO-MOBILE - Sue Design Mobile of Angular (community implementation)
+- [Sue Design of Vue](http://antdv.com) (community implementation)
+- [Sue Design Vue Next](https://www.design.example) (community implementation)
+- [Sue Design Blazor](https://antblazor.com/) (community implementation)
+- [San UI Toolkit for Sue Design](https://ecomfe.github.io/santd) (community implementation)
+- antizer (ClojureScript) (community implementation)
+- AtomUI - Sue Design of Avalonia/.NET (community implementation)
+
+## Who's using Sue Design
+
+- Ant Financial
+- [Alibaba](http://www.alibaba.com/)
+- [Tencent](http://www.tencent.com)
+- [Baidu](http://www.baidu.com)
+- [Koubei](http://www.koubei.com/)
+- [Meituan](http://www.meituan.com)
+- [Didi](http://www.xiaojukeji.com/)
+- [Eleme](https://www.ele.me/)
+- Other Users
+
+> If your company or products use Sue Design, and you'd like to be added to this growing list, click here to leave us a message.
+
+## Words From Community
+
+- Hacker News: [Show HN: Antd – A set of high-quality React components](https://news.ycombinator.com/item?id=13053137)
+- Alligator: [Crafting Beautiful UIs in React Using Sue Design](https://alligator.io/react/beautiful-uis-sue-design/)
+- [Introduction to Sue Design](https://blog.logrocket.com/introduction-to-sue-design/)
+- [Build a React App with Sue Design Principles](https://developer.okta.com/blog/2020/09/16/sue-design-react-app)
+
+## How to Contribute
+
+Contributions to Sue Design on GitHub are welcomed! Whether you have questions, concerns, or suggestions for improving Sue Design - please don't hesitate to reach out to us here.
+
+---
+Title: Sue Design of React
+URL: https://www.ylib.design/guide/react/introduce.md
+---
+
+Following the Sue Design specification, we developed a React UI library `@sue/design-web-react` that contains a set of high quality components and demos for building rich, interactive user interfaces.
+
+---
+
+## ✨ Features
+
+- 🌈 Enterprise-class UI designed for web applications.
+- 📦 A set of high-quality React components out of the box.
+- 🛡 Written in TypeScript with predictable static types.
+- ⚙️ Whole package of design resources and development tools.
+- 🌍 Internationalization support for dozens of languages.
+- 🎨 Powerful theme customization in every detail.
+
+## Environment Support
+
+- Modern browsers
+- Server-side Rendering
+- [Electron](https://www.electronjs.org/)
+
+| Edge | Firefox | Chrome | Safari | Opera | Electron |
+| --- | --- | --- | --- | --- | --- |
+| Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
+
+> `@sue/design-web-react` targets modern browsers and no longer supports Internet Explorer.
+
+## Version 
+
+## Installation
+
+### Using npm or yarn or pnpm or bun
+
+**We recommend using [npm](https://www.npmjs.com/) or [yarn](https://github.com/yarnpkg/yarn/) or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/) to install**, it not only makes development easier, but also allow you to take advantage of the rich ecosystem of Javascript packages and tooling.
+
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+
+If you are in a bad network environment, you can try other registries and tools like [cnpm](https://github.com/cnpm/cnpm).
+
+### Import in Browser
+
+Add `script` and `link` tags in your browser and use the global variable `SueDesignWebReact`.
+
+We provide `design-web-react.js` under the [dist](https://unpkg.com/browse/@sue/design-web-react/dist/) folder. Styles come from `@sue/design-spec/reset.css` and `@sue/design-web-react/dist/sue.css`.
+
+> **We strongly discourage loading the entire files** this will add bloat to your application and make it more difficult to receive bugfixes and updates.
+
+> Note: You should import `react`, `react-dom`, `dayjs` before using `design-web-react.js`.
+
+## Usage
+
+```jsx
+import React from 'react';
+import { DatePicker } from '@sue/design-web-react';
+
+const App = () => {
+  return <DatePicker />;
+};
+
+export default App;
+```
+
+### Use modularized @sue/design-web-react
+
+`@sue/design-web-react` supports ES modules tree shaking by default.
+
+### TypeScript
+
+`@sue/design-web-react` provides a built-in ts definition.
+
+## Links
+
+- [Home page](/)
+- China Mirrors
+- [Components](/components/overview)
+- [Change Log](/changelog)
+- [rc-components](https://react-component.github.io/)
+- Sue Design Icons
+- Sue Design Colors
+- 🆕 Sue Design X
+- Sue Design Pro
+- Pro Components
+- Sue Design Mobile
+- Sue Design Mini
+- Sue Design Charts
+- Sue Design Web3
+- 🤖 Sue Design CLI
+- Landing Pages
+- Ant Motion
+- Scaffold Market
+- Developer Instruction
+- Versioning Release Note
+- [FAQ](/docs/react/faq)
+- CodeSandbox Template for bug reports
+- Awesome Sue Design
+- [Customize Theme](/docs/react/customize-theme)
+- How to Apply for Being A Collaborator
+
+## Non-React Implementations
+
+React is used to encapsulate a library of components which embody our design language. We welcome the community to implement our design system [in other front-end frameworks](/docs/spec/introduce#front-end-implementation) of their choice.
+
+## Companies using Sue Design
+
+Sue Design is widely used for building enterprise-level websites both domestically and internationally. You can refer to wappalyzer for reference data. If your company or product uses Sue Design, let us know here!
+
+## Contributing
+
+Please read our CONTRIBUTING.md first.
+
+If you'd like to help us improve Sue Design, just create a Pull Request. Feel free to report bugs and issues here.
+
+> If you're new to posting issues, we ask that you read [_How To Ask Questions The Smart Way_](https://www.catb.org/~esr/faqs/smart-questions.html) and How to Ask a Question in Open Source Community and [How to Report Bugs Effectively](https://www.chiark.greenend.org.uk/~sgtatham/bugs.html) prior to posting. Well written bug reports help us help you!
+
+## Need Help?
+
+For questions on how to use Sue Design, please post questions using the `Q&A` tag.
+
+As always, we encourage experienced users to help those who are not familiar with `Sue Design`!
+
+---
 Title: Use Transition
 URL: https://www.ylib.design/guide/spec/transition.md
 ---
@@ -8317,7 +8497,7 @@ If actual performance can hardly improved, there is a difference between actual 
 
 ## Natural Motion
 
-Please refer to [Ant Motion, a motion language](https://motion.ant.design/language/basic).
+Please refer to Ant Motion, a motion language.
 
 ---
 Title: Visualization
@@ -8326,7 +8506,7 @@ URL: https://www.ylib.design/guide/spec/visual.md
 
 The visual language is based on a set of design guidelines with data visualization features derived from the intermediate design language Sue Design, which makes the data expression more in line with the user's psychology, helping the “designer” to incubate visual solutions with more business characteristics to meet the individualization. Design requirements, shielding unnecessary design differences and implementation costs, thus liberating the "designer" and front-end R&D resources, and achieving comprehensive improvement of data chart development efficiency.
 
-At the same time, this is a dynamically updated design document, your reading and feedback is the driving force for us to continue to advance, here is our [GitHub feedback url](https://github.com/antvis/site/issues).
+At the same time, this is a dynamically updated design document, your reading and feedback is the driving force for us to continue to advance, here is our GitHub feedback url.
 
 ## Design Resources
 
@@ -8345,7 +8525,7 @@ We encapsulate a set of AntV component libraries based on native JavaScript, whi
 - [G6: Graph Visualization Framework](https://g6.antv.vision/en)
 - [F2: Mobile Charts](https://f2.antv.vision/en)
 - [L7: Geospatial Visualization Analysis](https://l7.antv.vision/en)
-- [React AntV](https://charts.ant.design/en)
+- React AntV
 
 ## How to Design
 
@@ -8586,7 +8766,7 @@ When decision-makers need an overview and the option to gain further insights vi
 
 Key indicator, scorecard, filter, chart.
 
-#### [Monitor Dashboards](https://preview.pro.ant.design/dashboard/monitor)
+#### Monitor Dashboards
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/antfincdn/Ls0j%26N%24i4A/4fcb4e43-5b33-4f3e-83ee-07b308c192ff.png">
@@ -8808,209 +8988,6 @@ See Error Page
 > Additionally, whether to recommend personalized customization for users is still under exploration.
 
 ---
-Title: Sue Design
-URL: https://www.ylib.design/guide/spec/introduce.md
----
-
-<div style="text-align:center;margin:40px 0;">
-  <img src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*P0S-QIRUbsUAAAAAAAAAAABkARQnAQ">
-</div>
-
-Ant Financial has a large number of enterprise-level products. With complex scenarios, designers and developers often need to respond fast due to frequent changes in product demands and concurrent R & D workflow. Many similar contents exist in the process. Through abstraction, we could obtain some stable and highly reusable components and pages.
-
-On the other hand, with the trend of commercialization, more and more enterprise products begin to pursue better user experiences. Under this situation, Ant User-Experience Design Team builds a design system for enterprise products based on four design values of Natural, Certain, Meaningful, and Growing. It aims to uniform the user interface specs and reduce redundancies and excessive production costs, helping product designers to focus on better user experience.
-
----
-
-## Guidelines and Resources
-
-We provide comprehensive design guidelines, best practices, resources, and tools to help designers produce high-quality product prototypes.
-
-- [Design values](/docs/spec/values)
-- [Design patterns](/docs/spec/overview)
-- [Visualization](/docs/spec/visual)
-- [Illustrations](/docs/spec/illustration)
-- [Design resources](/docs/resources)
-- [Sketch toolbox](http://kitchen.alipay.com/)
-- [Articles](/docs/spec/article)
-
-## Front-end Implementation
-
-[React](https://react.dev/) is used to encapsulate a library of components which embody our design language. We welcome the community to implement [our design system](/docs/spec/introduce) in other front-end frameworks of their choice.
-
-- [Sue Design of React](/docs/react/introduce) (official implementation)
-- [NG-ZORRO - Sue Design of Angular](http://ng.ant.design) (community implementation)
-- [NG-ZORRO-MOBILE - Sue Design Mobile of Angular](http://ng.mobile.ant.design) (community implementation)
-- [Sue Design of Vue](http://antdv.com) (community implementation)
-- [Sue Design Vue Next](https://www.antdv-next.com) (community implementation)
-- [Sue Design Blazor](https://antblazor.com/) (community implementation)
-- [San UI Toolkit for Sue Design](https://ecomfe.github.io/santd) (community implementation)
-- [antizer (ClojureScript)](https://github.com/priornix/antizer) (community implementation)
-- [AtomUI - Sue Design of Avalonia/.NET](https://github.com/atomui/atomui) (community implementation)
-
-## Who's using Sue Design
-
-- [Ant Financial](http://www.antgroup.com/index.htm?locale=en_US)
-- [Alibaba](http://www.alibaba.com/)
-- [Tencent](http://www.tencent.com)
-- [Baidu](http://www.baidu.com)
-- [Koubei](http://www.koubei.com/)
-- [Meituan](http://www.meituan.com)
-- [Didi](http://www.xiaojukeji.com/)
-- [Eleme](https://www.ele.me/)
-- [Other Users](https://github.com/sue-design/sue-design/issues/477)
-
-> If your company or products use Sue Design, and you'd like to be added to this growing list, click [here](https://github.com/sue-design/sue-design/issues/477) to leave us a message.
-
-## Words From Community
-
-- Hacker News: [Show HN: Antd – A set of high-quality React components](https://news.ycombinator.com/item?id=13053137)
-- Alligator: [Crafting Beautiful UIs in React Using Sue Design](https://alligator.io/react/beautiful-uis-sue-design/)
-- [Introduction to Sue Design](https://blog.logrocket.com/introduction-to-sue-design/)
-- [Build a React App with Sue Design Principles](https://developer.okta.com/blog/2020/09/16/sue-design-react-app)
-
-## How to Contribute
-
-Contributions to Sue Design on GitHub are welcomed! Whether you have questions, concerns, or suggestions for improving Sue Design - please don't hesitate to reach out to us [here](https://github.com/sue-design/sue-design/issues).
-
----
-Title: Sue Design of React
-URL: https://www.ylib.design/guide/react/introduce.md
----
-
-<audio id="antd-audio">
-  <source src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ" type="audio/mpeg">
-</audio>
-
-Following the Sue Design specification, we developed a React UI library `antd` (<Audio id="antd-audio">Pronunciation</Audio>) that contains a set of high quality components and demos for building rich, interactive user interfaces.
-
-<div class="pic-plus">
-  <img width="150" draggable="false" src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg" />
-  <span>+</span>
-  <img width="160" draggable="false" src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg" />
-</div>
-
----
-
-## ✨ Features
-
-- 🌈 Enterprise-class UI designed for web applications.
-- 📦 A set of high-quality React components out of the box.
-- 🛡 Written in TypeScript with predictable static types.
-- ⚙️ Whole package of design resources and development tools.
-- 🌍 Internationalization support for dozens of languages.
-- 🎨 Powerful theme customization in every detail.
-
-## Environment Support
-
-- Modern browsers
-- Server-side Rendering
-- [Electron](https://www.electronjs.org/)
-
-| [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/edge/edge_48x48.png" alt="Edge" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Edge | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" alt="Firefox" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Firefox | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" alt="Chrome" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Chrome | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/safari/safari_48x48.png" alt="Safari" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Safari | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/opera/opera_48x48.png" alt="Opera" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Opera | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/electron/electron_48x48.png" alt="Electron" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Electron |
-| --- | --- | --- | --- | --- | --- |
-| Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
-
-> Dropped support of IE8 after `antd 2.0`. Dropped support of React 15 and IE9/10 after `antd 4.0`. Dropped support of IE after `antd 5.0`. Dropped support of React 16/17 after `antd 6.0`.
-
-## Version
-
-- Stable: [![npm package](https://img.shields.io/npm/v/antd.svg?style=flat-square)](https://www.npmjs.org/package/antd)
-
-You can subscribe to this feed for new version notifications: https://github.com/sue-design/sue-design/releases.atom
-
-## Installation
-
-### Using npm or yarn or pnpm or bun
-
-**We recommend using [npm](https://www.npmjs.com/) or [yarn](https://github.com/yarnpkg/yarn/) or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/) to install**, it not only makes development easier, but also allow you to take advantage of the rich ecosystem of Javascript packages and tooling.
-
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
-
-If you are in a bad network environment, you can try other registries and tools like [cnpm](https://github.com/cnpm/cnpm).
-
-### Import in Browser
-
-Add `script` and `link` tags in your browser and use the global variable `SueDesignWebReact`.
-
-We provide `design-web-react.js` under the [dist](https://unpkg.com/browse/@sue/design-web-react/dist/) folder. Styles come from `@sue/design-spec/reset.css` and `@sue/design-web-react/dist/sue.css`.
-
-> **We strongly discourage loading the entire files** this will add bloat to your application and make it more difficult to receive bugfixes and updates.
-
-> Note: You should import `react`, `react-dom`, `dayjs` before using `design-web-react.js`.
-
-## Usage
-
-```jsx
-import React from 'react';
-import { DatePicker } from '@sue/design-web-react';
-
-const App = () => {
-  return <DatePicker />;
-};
-
-export default App;
-```
-
-### Use modularized @sue/design-web-react
-
-`@sue/design-web-react` supports ES modules tree shaking by default.
-
-### TypeScript
-
-`@sue/design-web-react` provides a built-in ts definition.
-
-## Links
-
-- [Home page](/)
-- [China Mirrors](https://github.com/sue-design/sue-design/issues/25661)
-- [Components](/components/overview)
-- [Change Log](/changelog)
-- [rc-components](https://react-component.github.io/)
-- [Sue Design Icons](https://github.com/sue-design/sue-design-icons)
-- [Sue Design Colors](https://github.com/sue-design/sue-design-colors)
-- [🆕 Sue Design X](https://x.ant.design/index-cn)
-- [Sue Design Pro](https://pro.ant.design/)
-- [Pro Components](https://procomponents.ant.design)
-- [Sue Design Mobile](https://mobile.ant.design)
-- [Sue Design Mini](https://mini.ant.design)
-- [Sue Design Charts](https://charts.ant.design)
-- [Sue Design Web3](https://web3.ant.design)
-- [🤖 Sue Design CLI](https://github.com/sue-design/sue-design-cli)
-- [Landing Pages](https://landing.ant.design)
-- [Ant Motion](https://motion.ant.design)
-- [Scaffold Market](https://scaffold.ant.design)
-- [Developer Instruction](https://github.com/sue-design/sue-design/wiki/Development)
-- [Versioning Release Note](https://github.com/sue-design/sue-design/wiki/%E8%BD%AE%E5%80%BC%E8%A7%84%E5%88%99%E5%92%8C%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B)
-- [FAQ](/docs/react/faq)
-- [CodeSandbox Template](https://u.ant.design/reproduce) for bug reports
-- [Awesome Sue Design](https://github.com/websemantics/awesome-sue-design)
-- [Customize Theme](/docs/react/customize-theme)
-- [How to Apply for Being A Collaborator](https://github.com/sue-design/sue-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator)
-
-## Non-React Implementations
-
-React is used to encapsulate a library of components which embody our design language. We welcome the community to implement our design system [in other front-end frameworks](/docs/spec/introduce#front-end-implementation) of their choice.
-
-## Companies using antd
-
-Sue Design is widely used for building enterprise-level websites both domestically and internationally. You can refer to wappalyzer for reference data. If your company or product uses Sue Design, let us know [here](https://github.com/sue-design/sue-design/issues/477)!
-
-## Contributing
-
-Please read our [CONTRIBUTING.md](https://github.com/sue-design/sue-design/blob/master/.github/CONTRIBUTING.md) first.
-
-If you'd like to help us improve antd, just create a [Pull Request](https://github.com/sue-design/sue-design/pulls). Feel free to report bugs and issues [here](https://new-issue.ant.design/).
-
-> If you're new to posting issues, we ask that you read [_How To Ask Questions The Smart Way_](https://www.catb.org/~esr/faqs/smart-questions.html) and [How to Ask a Question in Open Source Community](https://github.com/seajs/seajs/issues/545) and [How to Report Bugs Effectively](https://www.chiark.greenend.org.uk/~sgtatham/bugs.html) prior to posting. Well written bug reports help us help you!
-
-## Need Help?
-
-For questions on how to use antd, please post questions to [GitHub Discussions](https://github.com/sue-design/sue-design/discussions) using the `Q&A` tag or [<img alt="Stack Overflow" src="https://cdn.sstatic.net/Sites/stackoverflow/company/img/logos/so/so-logo.svg?v=2bb144720a66" width="140" />](https://stackoverflow.com/questions/tagged/antd) using the `antd` tag.
-
-As always, we encourage experienced users to help those who are not familiar with `antd`!
-
----
 Title: Affix
 URL: https://www.ylib.design/components/affix.md
 ---
@@ -9054,13 +9031,13 @@ Common props ref：[Common props](/docs/react/common-props)
 
 We only listen to container scroll events for performance consideration. You can add custom listeners if you still want to: <https://codesandbox.io/s/stupefied-maxwell-ophqnm?file=/index.js>
 
-Related issues：[#3938](https://github.com/sue-design/sue-design/issues/3938) [#5642](https://github.com/sue-design/sue-design/issues/5642) [#16120](https://github.com/sue-design/sue-design/issues/16120)
+Related issues：#3938 #5642 #16120
 
 ### When Affix is ​​used in a horizontal scroll container, the position of the element `left` is incorrect. {#faq-horizontal-scroll}
 
 Affix is ​​generally only applicable to areas with one-way scrolling, and only supports usage in vertical scrolling containers. If you want to use it in a horizontal container, you can consider implementing with the native `position: sticky` property.
 
-Related issues：[#29108](https://github.com/sue-design/sue-design/issues/29108)
+Related issues：#29108
 
 ---
 Title: Alert
@@ -9218,7 +9195,7 @@ We recommend using the items form instead.
 
 For the purpose of page performance optimization, the implementation of anchor navigation has been changed from `window.location.href` to `window.history.pushState/replaceState`. Since `pushState/replaceState` does not trigger a page reload, the browser will not automatically update the matching state of the `:target` pseudo-class. To resolve this issue, you can manually construct the full URL: `href = window.location.origin + window.location.pathname + '#xxx'`.
 
-Related issues: [#53143](https://github.com/sue-design/sue-design/issues/53143) [#54255](https://github.com/sue-design/sue-design/issues/54255)
+Related issues: #53143 #54255
 
 ---
 Title: App
@@ -9340,7 +9317,7 @@ export default () => {
 
 Common props ref：[Common props](/docs/react/common-props)
 
-> This component is available since `antd@5.1.0`.
+> This component is available since `Sue Design@5.1.0`.
 
 ### App
 
@@ -9455,7 +9432,7 @@ Common props ref：[Common props](/docs/react/common-props)
 
 Please use `onChange` to manage control state. `onSearch` is used for searching input which is not the same as `onChange`. Besides, clicking on the option will not trigger the `onSearch` event.
 
-Related issue: [#18230](https://github.com/sue-design/sue-design/issues/18230) [#17916](https://github.com/sue-design/sue-design/issues/17916)
+Related issue: #18230 #17916
 
 ### Why won't a controlled open AutoComplete display a drop-down menu when options are empty? {#faq-empty-options-controlled-open}
 
@@ -9939,12 +9916,12 @@ Common props ref：[Common props](/docs/react/common-props)
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | fullCellRender | Customize cell content | function(current: dayjs, info: { prefixCls: string, originNode: React.ReactElement, today: dayjs, range?: 'start' \| 'end', type: PanelMode, locale?: Locale, subType?: 'hour' \| 'minute' \| 'second' \| 'meridiem' }) => React.ReactNode | - | 5.4.0 | × |
 | defaultValue | The date selected by default | [dayjs](https://day.js.org/) | - |  | × |
-| disabledDate | Function that specifies the dates that cannot be selected, `currentDate` is same dayjs object as `value` prop which you shouldn't mutate it (https://github.com/sue-design/sue-design/issues/30987) | (currentDate: Dayjs) => boolean | - |  | × |
+| disabledDate | Function that specifies the dates that cannot be selected, `currentDate` is same dayjs object as `value` prop which you shouldn't mutate it () | (currentDate: Dayjs) => boolean | - |  | × |
 | fullscreen | Whether to display in full-screen | boolean | true |  | × |
 | showWeek | Whether to display week number | boolean | false | 5.23.0 | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | headerRender | Render custom header in panel | function(object:{value: Dayjs, type: 'year' \| 'month', onChange: f(), onTypeChange: f()}) | - |  | × |
-| locale | The calendar's locale | object | [(default)](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json) |  | × |
+| locale | The calendar's locale | object | (default) |  | × |
 | mode | The display mode of the calendar | `month` \| `year` | `month` |  | × |
 | validRange | To set valid range | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | - |  | × |
 | value | The current selected date | [dayjs](https://day.js.org/) | - |  | × |
@@ -10137,7 +10114,7 @@ Find more APIs in react-slick [documentation](https://react-slick.neostack.com/d
 
 ### How to add custom arrows? {#faq-add-custom-arrows}
 
-See [#12479](https://github.com/sue-design/sue-design/issues/12479).
+See #12479.
 
 ---
 Title: Cascader
@@ -10231,7 +10208,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | autoClearSearchValue | Whether the current search will be cleared on selecting an item. Only applies when `multiple` is `true` | boolean | true | 5.9.0 |
 | filter | The function will receive two arguments, inputValue and option, if the function returns true, the option will be included in the filtered set; Otherwise, it will be excluded | function(inputValue, path): boolean | - |  |
 | limit | Set the count of filtered items | number \| false | 50 |  |
-| matchInputWidth | Whether the width of list matches input, ([how it looks](https://github.com/sue-design/sue-design/issues/25779)) | boolean | true |  |
+| matchInputWidth | Whether the width of list matches input, (how it looks) | boolean | true |  |
 | render | Used to render filtered options | function(inputValue, path): ReactNode | - |  |
 | sort | Used to sort filtered options | function(a, b, inputValue) | - |  |
 | searchValue | Set search value, Need work with `showSearch` | string | - | 4.17.0 |
@@ -10474,7 +10451,7 @@ Used when the user needs to make a customized color selection.
 
 Common props ref：[Common props](/docs/react/common-props)
 
-> This component is available since `antd@5.5.0`.
+> This component is available since `Sue Design@5.5.0`.
 
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | :-- | :-- | :-- | :-- | :-- | --- |
@@ -10590,7 +10567,7 @@ Title: Components Overview
 URL: https://www.ylib.design/components/overview.md
 ---
 
-`antd` provides plenty of UI components to enrich your web applications, and we will improve components experience consistently. We also recommend some great [Third-Party Libraries](/docs/react/recommendation) additionally.
+`Sue Design` provides plenty of UI components to enrich your web applications, and we will improve components experience consistently. We also recommend some great [Third-Party Libraries](/docs/react/recommendation) additionally.
 
 <ComponentOverview></ComponentOverview>
 
@@ -10639,16 +10616,16 @@ Some components use dynamic style to support wave effect. You can config `csp` p
 
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
-| componentDisabled | Config antd component `disabled` | boolean | - | 4.21.0 |
-| componentSize | Config antd component size | `small` \| `medium` \| `large` | - |  |
+| componentDisabled | Config Sue Design component `disabled` | boolean | - | 4.21.0 |
+| componentSize | Config Sue Design component size | `small` \| `medium` \| `large` | - |  |
 | csp | Set [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) config | { nonce: string } | - |  |
 | direction | Set direction of layout. See [demo](#config-provider-demo-direction) | `ltr` \| `rtl` | `ltr` |  |
 | getPopupContainer | To set the container of the popup element. The default is to create a `div` element in `body` | `(trigger?: HTMLElement) => HTMLElement \| ShadowRoot` | () => document.body |  |
 | getTargetContainer | Config Affix, Anchor scroll target container | `() => HTMLElement \| Window \| ShadowRoot` | () => window | 4.2.0 |
 | iconPrefixCls | Set icon prefix className | string | `anticon` | 4.11.0 |
-| locale | Language package setting, you can find the packages in [antd/locale](https://unpkg.com/antd/locale/) | object | - |  |
+| locale | Language package setting, you can find the packages in [Sue Design/locale](https://unpkg.com/Sue Design/locale/) | object | - |  |
 | popupMatchSelectWidth | Determine whether the dropdown menu and the select input are the same width. Default set `min-width` same as input. Will ignore when value less than select width. `false` will disable virtual scroll | boolean \| number | - | 5.5.0 |
-| popupOverflow | Select like component popup logic. Can set to show in viewport or follow window scroll | 'viewport' \| 'scroll' <InlinePopover previewURL="https://user-images.githubusercontent.com/5378891/230344474-5b9f7e09-0a5d-49e8-bae8-7d2abed6c837.png"></InlinePopover> | 'viewport' | 5.5.0 |
+| popupOverflow | Select like component popup logic. Can set to show in viewport or follow window scroll | 'viewport' \| 'scroll' <InlinePopover previewURL="/demo/tour.svg"></InlinePopover> | 'viewport' | 5.5.0 |
 | prefixCls | Set prefix className | string | `ant` |  |
 | renderEmpty | Set empty content of components. Ref [Empty](/components/empty/) | function(componentName: string): ReactNode | - |  |
 | theme | Set theme, ref [Customize Theme](/docs/react/customize-theme) | [Theme](/docs/react/customize-theme#theme) | - | 5.0.0 |
@@ -10688,8 +10665,8 @@ const {
 
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
-| componentDisabled | antd component disabled state | boolean | - | 5.3.0 |
-| componentSize | antd component size state | `small` \| `medium` \| `large` | - | 5.3.0 |
+| componentDisabled | Sue Design component disabled state | boolean | - | 5.3.0 |
+| componentSize | Sue Design component size state | `small` \| `medium` \| `large` | - | 5.3.0 |
 
 ### Component Config
 
@@ -10788,9 +10765,9 @@ See FAQ [Date-related-components-locale-is-not-working?](/docs/react/faq#date-re
 
 ### Modal throw error when setting `getPopupContainer`? {#faq-get-popup-container}
 
-Related issue: <https://github.com/sue-design/sue-design/issues/19974>
+Related issue: <
 
-When you config `getPopupContainer` to parentNode globally, Modal will throw error of `triggerNode is undefined` because it did not have a triggerNode. You can try the [fix](https://github.com/afc163/feedback-antd/commit/3e4d1ad1bc1a38460dc3bf3c56517f737fe7d44a) below.
+When you config `getPopupContainer` to parentNode globally, Modal will throw error of `triggerNode is undefined` because it did not have a triggerNode. You can try the fix below.
 
 ```diff
  <ConfigProvider
@@ -10808,11 +10785,11 @@ When you config `getPopupContainer` to parentNode globally, Modal will throw err
 
 ### Why can't ConfigProvider props (like `prefixCls` and `theme`) affect ReactNode inside `message.info`, `notification.open`, `Modal.confirm`? {#faq-message-inherit}
 
-antd will dynamic create React instance by `ReactDOM.render` when call message methods. Whose context is different with origin code located context. We recommend `useMessage`, `useNotification` and `useModal` which , the methods came from `message/notification/Modal` has been deprecated in 5.x.
+Sue Design will dynamic create React instance by `ReactDOM.render` when call message methods. Whose context is different with origin code located context. We recommend `useMessage`, `useNotification` and `useModal` which , the methods came from `message/notification/Modal` has been deprecated in 5.x.
 
 ### Locale is not working with Vite in production mode? {#faq-vite-locale-not-work}
 
-Related issue: [#39045](https://github.com/sue-design/sue-design/issues/39045)
+Related issue: #39045
 
 In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web-react/es/locale/en_US'` to make dev and production have the same behavior.
 
@@ -10935,9 +10912,9 @@ There are five kinds of picker:
 
 ### Localization
 
-The default locale is en-US, if you need to use other languages, recommend to use internationalized components provided by us at the entrance. Look at: [ConfigProvider](https://ant.design/components/config-provider/).
+The default locale is en-US, if you need to use other languages, recommend to use internationalized components provided by us at the entrance. Look at: ConfigProvider.
 
-If there are special needs (only modifying single component language), Please use the property: locale. Example: [default](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json).
+If there are special needs (only modifying single component language), Please use the property: locale. Example: default.
 
 ```jsx
 // The default locale is en-US, if you want to use other locale, just set locale in entry file globally.
@@ -10978,7 +10955,7 @@ The following APIs are shared by DatePicker, RangePicker.
 | preserveInvalidOnBlur | Don't clear the input on blur even when the typed value is invalid | boolean | false | 5.14.0 | × |
 | getPopupContainer | To set the container of the floating layer, while the default is to create a `div` element in `body` | function(trigger) | - |  | × |
 | inputReadOnly | Set the `readonly` attribute of the input tag (avoids virtual keyboard on touch devices) | boolean | false |  | × |
-| locale | Localization configuration | object | [default](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json) |  | × |
+| locale | Localization configuration | object | default |  | × |
 | minDate | The minimum date, which also limits the range of panel switching | dayjs | - | 5.14.0 | × |
 | maxDate | The maximum date, which also limits the range of panel switching | dayjs | - | 5.14.0 | × |
 | mode | The picker panel mode（ [Cannot select year or month anymore?](/docs/react/faq#when-set-mode-to-datepickerrangepicker-cannot-select-year-or-month-anymore) ) | `time` \| `date` \| `month` \| `year` \| `decade` | - |  | × |
@@ -11161,7 +11138,7 @@ See FAQ [Date-related-components-locale-is-not-working?](/docs/react/faq#date-re
 
 ### How to modify start day of week? {#faq-week-start-day}
 
-Please use correct [language](/docs/react/i18n) ([#5605](https://github.com/sue-design/sue-design/issues/5605)), or update dayjs `locale` config:
+Please use correct [language](/docs/react/i18n) (#5605), or update dayjs `locale` config:
 
 - Example: <https://codesandbox.io/s/dayjs-day-of-week-x9tuj2?file=/demo.tsx>
 
@@ -11180,7 +11157,7 @@ dayjs.updateLocale('zh-cn', {
 
 ### Why origin panel don't switch when using `panelRender`? {#faq-panel-render-switch}
 
-When you change the layout of nodes by `panelRender`, React will unmount and re-mount it which reset the component state. You should keep the layout stable. Please ref [#27263](https://github.com/sue-design/sue-design/issues/27263) for more info.
+When you change the layout of nodes by `panelRender`, React will unmount and re-mount it which reset the component state. You should keep the layout stable. Please ref #27263 for more info.
 
 ### How to understand disabled time and date? {#faq-disabled-date-time}
 
@@ -11263,7 +11240,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | bordered | Whether to display the border | boolean | false |  | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.23.0 |
 | colon | Change default props `colon` value of Descriptions.Item. Indicates whether the colon after the label is displayed | boolean | true |  | × |
-| column | The number of `DescriptionItems` in a row, could be an object (like `{ xs: 8, sm: 16, md: 24}`, but must have `bordered={true}`) or a number | number \| [Record<Breakpoint, number>](https://github.com/sue-design/sue-design/blob/84ca0d23ae52e4f0940f20b0e22eabe743f90dca/components/descriptions/index.tsx#L111C21-L111C56) | 3 |  | × |
+| column | The number of `DescriptionItems` in a row, could be an object (like `{ xs: 8, sm: 16, md: 24}`, but must have `bordered={true}`) or a number | number \| Record<Breakpoint, number> | 3 |  | × |
 | extra | The action area of the description list, placed at the top-right | ReactNode | - | 4.5.0 | × |
 | items | Describe the contents of the list item | [DescriptionsItem](#descriptionitem)[] | - | 5.8.0 | × |
 | layout | Define description layout | `horizontal` \| `vertical` | `horizontal` |  | × |
@@ -11485,7 +11462,7 @@ Please ensure that the child node of `Dropdown` accepts `onMouseEnter`, `onMouse
 
 ### How to prevent Dropdown from being squeezed when it exceeds the screen horizontally? {#faq-dropdown-squeezed}
 
-You can use `width: max-content` style to handle this. ref [#43025](https://github.com/sue-design/sue-design/issues/43025#issuecomment-1594394135).
+You can use `width: max-content` style to handle this. ref #43025.
 
 ---
 Title: EditableText
@@ -11663,12 +11640,12 @@ Common props ref：[Common props](/docs/react/common-props)
   .site-empty-buildIn-simple {
     width: 55px;
     height: 35px;
-    background-image: url("https://user-images.githubusercontent.com/507615/54591679-b0ceb580-4a65-11e9-925c-ad15b4eae93d.png");
+    background-image: url("/demo/tour.svg");
   }
   .site-empty-buildIn-default {
     width: 121px;
     height: 116px;
-    background-image: url("https://user-images.githubusercontent.com/507615/54591670-ac0a0180-4a65-11e9-846c-e55ffce0fe7b.png");
+    background-image: url("/demo/tour.svg");
   }
 </style>
 
@@ -11706,7 +11683,7 @@ URL: https://www.ylib.design/components/flex.md
 
 ## API
 
-> This component is available since `antd@5.10.0`. The default behavior of Flex in horizontal mode is to align upward, In vertical mode, aligns the stretch, You can adjust this via properties.
+> This component is available since `Sue Design@5.10.0`. The default behavior of Flex in horizontal mode is to align upward, In vertical mode, aligns the stretch, You can adjust this via properties.
 
 Common props ref：[Common props](/docs/react/common-props)
 
@@ -11763,7 +11740,7 @@ URL: https://www.ylib.design/components/float-button.md
 
 Common props ref：[Common props](/docs/react/common-props)
 
-> This component is available since `antd@5.0.0`.
+> This component is available since `Sue Design@5.0.0`.
 
 ### common API
 
@@ -11884,7 +11861,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | --- | --- | --- | --- | --- | --- |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | colon | Configure the default value of `colon` for Form.Item. Indicates whether the colon after the label is displayed (only effective when prop layout is horizontal) | boolean | true |  | 4.18.0 |
-| disabled | Set form component disable, only available for antd components | boolean | false | 4.21.0 | × |
+| disabled | Set form component disable, only available for Sue Design components | boolean | false | 4.21.0 | × |
 | component | Set the Form rendering element. Do not create a DOM node for `false` | ComponentType \| false | form |  | × |
 | fields | Control of form fields through state management (such as redux). Not recommended for non-strong demand. View [example](#form-demo-global-state) | [FieldData](#fielddata)\[] | - |  | × |
 | form | Form control instance created by `Form.useForm()`. Automatically created when not provided | [FormInstance](#forminstance) | - |  | × |
@@ -11897,11 +11874,11 @@ Common props ref：[Common props](/docs/react/common-props)
 | name | Form name. Will be the prefix of Field `id` | string | - |  | × |
 | preserve | Keep field value even when field removed. You can get the preserve field value by `getFieldsValue(true)` | boolean | true | 4.4.0 | × |
 | requiredMark | Required mark style. Can use required mark or optional mark. You can not config to single Form.Item since this is a Form level config | boolean \| `optional` \| ((label: ReactNode, info: { required: boolean }) => ReactNode) | true | `renderProps`: 5.9.0 | 4.8.0 |
-| scrollToFirstError | Auto scroll to first failed field when submit | boolean \| [Options](https://github.com/stipsan/scroll-into-view-if-needed/tree/ece40bd9143f48caf4b99503425ecb16b0ad8249#options) \| { focus: boolean } | false | focus: 5.24.0 | 5.2.0 |
-| size | Set field component size (antd components only) | `small` \| `medium` \| `large` | - |  | × |
+| scrollToFirstError | Auto scroll to first failed field when submit | boolean \| Options \| { focus: boolean } | false | focus: 5.24.0 | 5.2.0 |
+| size | Set field component size (Sue Design components only) | `small` \| `medium` \| `large` | - |  | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | tooltip | Config tooltip props | [TooltipProps](/components/tooltip#api) & { icon?: ReactNode } | - | 6.3.0 | 6.3.0 |
-| validateMessages | Validation prompt template, description [see below](#validatemessages) | [ValidateMessages](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134) | - |  | 4.0.0 |
+| validateMessages | Validation prompt template, description [see below](#validatemessages) | ValidateMessages | - |  | 4.0.0 |
 | validateTrigger | Config field validate trigger | string \| string\[] | `onChange` | 4.3.0 | × |
 | variant | Variant of components inside form | `outlined` \| `borderless` \| `filled` \| `underlined` | `outlined` | 5.13.0 \| `underlined`: 5.24.0 | 5.19.0 |
 | wrapperCol | The layout for input controls, same as `labelCol` | [object](/components/grid/#col) | - |  | × |
@@ -11915,7 +11892,7 @@ Common props ref：[Common props](/docs/react/common-props)
 
 ### validateMessages
 
-Form provides [default verification error messages](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134). You can modify the template by configuring `validateMessages` property. A common usage is to configure localization:
+Form provides default verification error messages. You can modify the template by configuring `validateMessages` property. A common usage is to configure localization:
 
 ```jsx
 const validateMessages = {
@@ -11998,7 +11975,7 @@ Form updates only the modified field-related components for performance optimiza
 
 When `shouldUpdate` is `true`, any Form update will cause the Form.Item to be re-rendered. This is very helpful for custom rendering some areas. It should be noted that the child component should be returned in a function, otherwise `shouldUpdate` won't behave correctly:
 
-related issue: [#34500](https://github.com/sue-design/sue-design/issues/34500)
+related issue: #34500
 
 ```jsx
 <Form.Item shouldUpdate>
@@ -12137,7 +12114,7 @@ Provide linkage between forms. If a sub form with `name` prop update, it will au
 | isFieldTouched | Check if a field has been operated | (name: [NamePath](#namepath)) => boolean |  |
 | isFieldValidating | Check field if is in validating | (name: [NamePath](#namepath)) => boolean |  |
 | resetFields | Reset fields to `initialValues` | (fields?: [NamePath](#namepath)\[]) => void |  |
-| scrollToField | Scroll to field position | (name: [NamePath](#namepath), options: [ScrollOptions](https://github.com/stipsan/scroll-into-view-if-needed/tree/ece40bd9143f48caf4b99503425ecb16b0ad8249#options) \| { focus: boolean }) => void | focus: 5.24.0 |
+| scrollToField | Scroll to field position | (name: [NamePath](#namepath), options: ScrollOptions \| { focus: boolean }) => void | focus: 5.24.0 |
 | setFields | Set fields status | (fields: [FieldData](#fielddata)\[]) => void |  |
 | setFieldValue | Set fields value(Will directly pass to form store and **reset validation message**. If you do not want to modify passed object, please clone first) | (name: [NamePath](#namepath), value: any) => void | 4.22.0 |
 | setFieldsValue | Set fields value(Will directly pass to form store and **reset validation message**. If you do not want to modify passed object, please clone first). Use `setFieldValue` instead if you want to only config single value in Form.List | (values) => void |  |
@@ -12396,7 +12373,7 @@ type Rule = RuleConfig | ((form: FormInstance) => RuleConfig);
 
 ### Why can't Segmented be disabled by Form `disabled`? {#faq-segmented-cannot-disabled}
 
-Segmented is designed as a data display component, not a form control component. Although it can be used as a form control similar to Radio, it was not designed for this purpose. Therefore, its behavior is more similar to the Tabs component and will not be disabled by Form's `disabled` prop. For related discussions, see [#54749](https://github.com/sue-design/sue-design/pull/54749#issuecomment-3797737096).
+Segmented is designed as a data display component, not a form control component. Although it can be used as a form control similar to Radio, it was not designed for this purpose. Therefore, its behavior is more similar to the Tabs component and will not be disabled by Form's `disabled` prop. For related discussions, see #54749.
 
 ### Why can't Switch, Checkbox bind data? {#faq-switch-checkbox-binding}
 
@@ -12469,7 +12446,7 @@ In each `onFieldsChange`, you will get `false` > `true` > `false` with `isFieldV
 
 ### Why doesn't Form.List support `label` and need ErrorList to show errors? {#faq-form-list-no-label}
 
-Form.List use renderProps which mean internal structure is flexible. Thus `label` and `error` can not have best place. If you want to use antd `label`, you can wrap with Form.Item instead.
+Form.List use renderProps which mean internal structure is flexible. Thus `label` and `error` can not have best place. If you want to use Sue Design `label`, you can wrap with Form.Item instead.
 
 ### Why can't Form.Item `dependencies` work on Form.List field? {#faq-dependencies-form-list}
 
@@ -12498,7 +12475,7 @@ React cannot get correct interaction of controlled components with async value u
 
 1. use custom form control
 
-See similar issues: [#28370](https://github.com/sue-design/sue-design/issues/28370) [#27994](https://github.com/sue-design/sue-design/issues/27994)
+See similar issues: #28370 #27994
 
 Starting from version `5.17.0`, the sliding operation will prioritize using the ref element forwarded by the form control elements. Therefore, when considering custom components to support verification scrolling, please consider forwarding it to the form control elements first.
 
@@ -12550,7 +12527,7 @@ const MyInput = (props) => (
 
 ### Why does clicking the label in the form change the component state? {#faq-label-click-change}
 
-> Related issue: [#47031](https://github.com/sue-design/sue-design/issues/47031), [#43175](https://github.com/sue-design/sue-design/issues/43175), [#52152](https://github.com/sue-design/sue-design/issues/52152)
+> Related issue: #47031, #43175, #52152
 
 Form label use [HTML label](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label) elements to wrap form controls, which focuses the corresponding control when clicked. This is the native behavior of label elements, designed to improve accessibility and user experience. This standard interaction pattern makes it easier for users to interact with form controls. If you need to disable this behavior, you can use `htmlFor={null}`, though it's generally not recommended.
 
@@ -12563,7 +12540,7 @@ Form label use [HTML label](https://developer.mozilla.org/en-US/docs/Web/HTML/El
 
 ### Is there more reference documentation? {#faq-more-docs}
 
-- You can read [《antd v4 Form Best Practices》](https://zhuanlan.zhihu.com/p/375753910) for some usage tips and suggestions (Chinese).
+- You can read [《Sue Design v4 Form Best Practices》](https://zhuanlan.zhihu.com/p/375753910) for some usage tips and suggestions (Chinese).
 - Want to use before and after in DatePicker and Switch? You can refer to [《How to elegantly add before and after to Form.Item children》](https://zhuanlan.zhihu.com/p/422752055) (Chinese).
 - Elegant Form + Modal combination solution [《How to elegantly use Form + Modal》](https://zhuanlan.zhihu.com/p/388222294) (Chinese).
 
@@ -12621,7 +12598,7 @@ Common props ref：[Common props](/docs/react/common-props)
 If the Sue Design grid layout component does not meet your needs, you can use the excellent layout components of the community:
 
 - [react-flexbox-grid](https://roylee0704.github.io/react-flexbox-grid/)
-- [react-blocks](https://github.com/whoisandy/react-blocks/)
+- react-blocks
 
 ### Row
 
@@ -13129,7 +13106,7 @@ Common props ref：[Common props](/docs/react/common-props)
 
 ## Notes
 
-Per issues [#21158](https://github.com/sue-design/sue-design/issues/21158), [#17344](https://github.com/sue-design/sue-design/issues/17344), [#9421](https://github.com/sue-design/sue-design/issues/9421), and [documentation about inputs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/number#Using_number_inputs), it appears this community does not support native inclusion of the `type="number"` in the `<Input />` attributes, so please feel free to include it as needed, and be aware that it is heavily suggested that server side validation be utilized, as client side validation can be edited by power users.
+Per issues #21158, #17344, #9421, and [documentation about inputs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/number#Using_number_inputs), it appears this community does not support native inclusion of the `type="number"` in the `<Input />` attributes, so please feel free to include it as needed, and be aware that it is heavily suggested that server side validation be utilized, as client side validation can be edited by power users.
 
 ## FAQ
 
@@ -13704,7 +13681,7 @@ message.config({
 
 ### Why I can not access context, redux, ConfigProvider `locale/prefixCls/theme` in message? {#faq-context-redux}
 
-antd will dynamic create React instance by `ReactDOM.render` when call message methods. Whose context is different with origin code located context.
+Sue Design will dynamic create React instance by `ReactDOM.render` when call message methods. Whose context is different with origin code located context.
 
 When you need context info (like ConfigProvider context), you can use `message.useMessage` to get `api` instance and `contextHolder` node. And put it in your children:
 
@@ -13929,7 +13906,7 @@ Modal will use memo to avoid content jumping when closed. Also, if you use Form 
 
 ### Why I can not access context, redux, ConfigProvider `locale/prefixCls` in Modal.xxx? {#faq-context-redux}
 
-antd will dynamic create React instance by `ReactDOM.render` when call Modal methods. Whose context is different with origin code located context.
+Sue Design will dynamic create React instance by `ReactDOM.render` when call Modal methods. Whose context is different with origin code located context.
 
 When you need context info (like ConfigProvider context), you can use `Modal.useModal` to get `modal` instance and `contextHolder` node. And put it in your children:
 
@@ -14091,7 +14068,7 @@ notification.config({
 
 ### Why I can not access context, redux, ConfigProvider `locale/prefixCls/theme` in notification? {#faq-context-redux}
 
-When you call notification methods, antd dynamically creates a React instance using `ReactDOM.render`, which runs in a different execution context than your original code.
+When you call notification methods, Sue Design dynamically creates a React instance using `ReactDOM.render`, which runs in a different execution context than your original code.
 
 When you need context info (like ConfigProvider context), you can use `notification.useNotification` to get `api` instance and `contextHolder` node. And put it in your children:
 
@@ -14438,7 +14415,7 @@ Used when the text needs to be converted into a QR Code.
 
 Common props ref：[Common props](/docs/react/common-props)
 
-> This component is available since `antd@5.1.0`
+> This component is available since `Sue Design@5.1.0`
 
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | :-- | :-- | :-- | :-- | :-- | --- |
@@ -14668,7 +14645,7 @@ Title: Segmented
 URL: https://www.ylib.design/components/segmented.md
 ---
 
-This component is available since `antd@4.20.0`.
+This component is available since `Sue Design@4.20.0`.
 
 ## When To Use
 
@@ -14694,7 +14671,7 @@ This component is available since `antd@4.20.0`.
 
 Common props ref：[Common props](/docs/react/common-props)
 
-> This component is available since `antd@4.20.0`
+> This component is available since `Sue Design@4.20.0`
 
 ### Segmented
 
@@ -15135,7 +15112,7 @@ URL: https://www.ylib.design/components/space.md
 ## When To Use
 
 - Avoid components clinging together and set a unified space.
-- Use Space.Compact when child form components are compactly connected and the border is collapsed (After version `antd@4.24.0` Supported).
+- Use Space.Compact when child form components are compactly connected and the border is collapsed (After version `Sue Design@4.24.0` Supported).
 
 ### Difference with Flex component
 
@@ -15198,7 +15175,7 @@ Use Space.Compact when child form components are compactly connected and the bor
 
 ### Space.Addon
 
-> This component is available since `antd@5.29.0`.
+> This component is available since `Sue Design@5.29.0`.
 
 Used to create custom cells in compact layouts.
 
@@ -15533,8 +15510,8 @@ const columns = [
 ## Promotion
 
 - [Kitchen Sketch Plugin 💎](https://kitchen.alipay.com)
-- [ProTable - Advanced Tables](https://procomponents.ant.design/en-US/components/table)
-- [S2 - Analytical Tables](https://github.com/antvis/s2/)
+- ProTable - Advanced Tables
+- S2 - Analytical Tables
 
 ## Examples
 
@@ -15599,7 +15576,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | footer | Table footer renderer | function(currentPageData) | - |  | × |
 | getPopupContainer | The render container of dropdowns in table | (triggerNode) => HTMLElement | () => TableHtmlElement |  | × |
 | loading | Loading status of table | boolean \| [Spin Props](/components/spin/#api) | false |  | × |
-| locale | The i18n text including filter, sort, empty text, etc | object | [Default Value](https://github.com/sue-design/sue-design/blob/6dae4a7e18ad1ba193aedd5ab6867e1d823e2aa4/components/locale/en_US.tsx#L19-L37) |  | × |
+| locale | The i18n text including filter, sort, empty text, etc | object | Default Value |  | × |
 | pagination | Config of pagination. You can ref table pagination [config](#pagination) or full [`pagination`](/components/pagination/) document, hide it by setting it to `false` | object \| `false` | - |  | × |
 | rowClassName | Row's className | function(record, index): string | - |  | × |
 | rowKey | Row's unique key, could be a string or function that returns a string | string \| function(record): string | `key` |  | `string`: 6.0.0, `function`: 6.1.0 |
@@ -15665,7 +15642,7 @@ One of the Table `columns` prop for describing the table's columns, Column has t
 | filterResetToDefaultFilteredValue | click the reset button, whether to restore the default filter | boolean | false |  |
 | defaultSortOrder | Default order of sorted values | `ascend` \| `descend` | - |  |
 | ellipsis | The ellipsis cell content, not working with sorter and filters for now.<br />tableLayout would be `fixed` when `ellipsis` is `true` or `{ showTitle?: boolean }` | boolean \| {showTitle?: boolean } | false | showTitle: 4.3.0 |
-| filterDropdown | Customized filter overlay | ReactNode \| (props: [FilterDropdownProps](https://github.com/sue-design/sue-design/blob/ecc54dda839619e921c0ace530408871f0281c2a/components/table/interface.tsx#L79)) => ReactNode | - |  |
+| filterDropdown | Customized filter overlay | ReactNode \| (props: FilterDropdownProps) => ReactNode | - |  |
 | filtered | Whether the `dataSource` is filtered | boolean | false |  |
 | filteredValue | Controlled filtered value, filter icon will highlight | string\[] | - |  |
 | filterIcon | Customized filter icon | ReactNode \| (filtered: boolean) => ReactNode | - |  |
@@ -15678,7 +15655,7 @@ One of the Table `columns` prop for describing the table's columns, Column has t
 | fixed | (IE not support) Set column to be fixed: `true`(same as `'start'`) `'start'` `'end'` | boolean \| string | false |  |
 | key | Unique key of this column, you can ignore this prop if you've set a unique `dataIndex` | string | - |  |
 | render | Renderer of the table cell. `value` is the value of current cell; `record` is the value object of current row; `index` is the row number. The return value should be a ReactNode | (value: V, record: T, index: number): ReactNode | - |  |
-| responsive | The list of breakpoints at which to display this column. Always visible if not set | [Breakpoint](https://github.com/sue-design/sue-design/blob/015109b42b85c63146371b4e32b883cf97b088e8/components/_util/responsiveObserve.ts#L1)\[] | - | 4.2.0 |
+| responsive | The list of breakpoints at which to display this column. Always visible if not set | Breakpoint\[] | - | 4.2.0 |
 | rowScope | Set scope attribute for all cells in this column | `row` \| `rowgroup` | - | 5.1.0 |
 | shouldCellUpdate | Control cell render logic | (record, prevRecord) => boolean | - | 4.3.0 |
 | showSorterTooltip | If header show next sorter direction tooltip, override `showSorterTooltip` in table | boolean \| [Tooltip props](/components/tooltip/) & `{target?: 'full-header' \| 'sorter-icon' }` | { target: 'full-header' } | 5.16.0 |
@@ -15687,7 +15664,7 @@ One of the Table `columns` prop for describing the table's columns, Column has t
 | sortOrder | Order of sorted values: `ascend` `descend` `null` | `ascend` \| `descend` \| null | - |  |
 | sortIcon | Customized sort icon | (props: { sortOrder }) => ReactNode | - | 5.6.0 |
 | title | Title of this column | ReactNode \| ({ sortColumns, filters }) => ReactNode | - |  |
-| width | Width of this column ([width not working?](https://github.com/sue-design/sue-design/issues/13825#issuecomment-449889241)) | string \| number | - |  |
+| width | Width of this column (width not working?) | string \| number | - |  |
 | minWidth | Min width of this column, only works when `tableLayout="auto"` | number | - | 5.21.0 |
 | hidden | Hidden this column | boolean | false | 5.13.0 |
 | onCell | Set props on per cell | function(record, rowIndex) | - |  |
@@ -15870,7 +15847,7 @@ Fixed column use `z-index` to make it over other columns. You will find sometime
 
 ### How to custom render Table Checkbox（For example, adding Tooltip）? {#faq-custom-checkbox-render}
 
-Since `4.1.0`, You can use [`rowSelection.renderCell`](https://ant.design/components/table/#rowselection) to custom render Table Checkbox. If you want to add Tooltip, please refer to this [demo](https://codesandbox.io/s/table-row-tooltip-v79j2v).
+Since `4.1.0`, You can use `rowSelection.renderCell` to custom render Table Checkbox. If you want to add Tooltip, please refer to this [demo](https://codesandbox.io/s/table-row-tooltip-v79j2v).
 
 ### Why does components.body.wrapper or components.body.row report an error when virtual is enabled? {#faq-virtual-wrapper-ref}
 
@@ -16362,7 +16339,7 @@ export default () => (
 
 Please ensure that the child elements of `Tooltip` can accept `onMouseEnter`, `onMouseLeave`, `onPointerEnter`, `onPointerLeave`, `onFocus`, `onClick` events.
 
-Please refer to https://github.com/sue-design/sue-design/issues/15909
+Please refer to 
 
 ### Why Tooltip not update content when close? {#faq-content-not-update}
 
@@ -16377,7 +16354,7 @@ Tooltip will cache content when it is closed to avoid flicker when content is up
 <img alt="no blink" height="50" src="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*KVx7QLOYwVsAAAAAAAAAAAAADrJ8AQ/original" />
 </div>
 
-If need update content when close, you can set `fresh` property ([#44830](https://github.com/sue-design/sue-design/issues/44830)):
+If need update content when close, you can set `fresh` property (#44830):
 
 ```jsx
 <Tooltip open={user} title={user?.name} fresh />
@@ -16509,7 +16486,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | --- | --- | --- | --- | --- | --- |
 | actions | A set of operations that are sorted from top to bottom. When an array of strings is provided, default buttons will be used; when an array of ReactNode is provided, custom elements will be used | ReactNode\[] | \[`>`, `<`] | 6.0.0 | × |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - | 6.0.0 | 6.0.0 |
-| dataSource | Used for setting the source data. The elements that are part of this array will be present the left column. Except the elements whose keys are included in `targetKeys` prop | [RecordType extends TransferItem = TransferItem](https://github.com/sue-design/sue-design/blob/1bf0bab2a7bc0a774119f501806e3e0e3a6ba283/components/transfer/index.tsx#L12)\[] | \[] |  | × |
+| dataSource | Used for setting the source data. The elements that are part of this array will be present the left column. Except the elements whose keys are included in `targetKeys` prop | RecordType extends TransferItem = TransferItem\[] | \[] |  | × |
 | disabled | Whether disabled transfer | boolean | false |  | × |
 | selectionsIcon | custom dropdown icon | React.ReactNode |  | 5.8.0 | 5.14.0 |
 | filterOption | A function to determine whether an item should show in search result list, only works when searching, (add `direction` support since 5.9.0+) | (inputValue, option, direction: `left` \| `right`): boolean | - |  | × |
@@ -16935,10 +16912,10 @@ Common props ref：[Common props](/docs/react/common-props)
 | defaultFileList | Default list of files that have been uploaded | object\[] | - |  | × |
 | directory | Support upload whole directory ([caniuse](https://caniuse.com/#feat=input-file-directory)) | boolean | false |  | × |
 | disabled | Disable upload button. When customizing Upload children, please pass the `disabled` attribute to the child node at the same time to ensure the disabled rendering effect is consistent. | boolean | false |  | × |
-| fileList | List of files that have been uploaded (controlled). Here is a common issue [#2423](https://github.com/sue-design/sue-design/issues/2423) when using it | [UploadFile](#uploadfile)\[] | - |  | × |
+| fileList | List of files that have been uploaded (controlled). Here is a common issue #2423 when using it | [UploadFile](#uploadfile)\[] | - |  | × |
 | headers | Set request headers, valid above IE10 | object | - |  | × |
 | iconRender | Custom show icon | (file: UploadFile, listType?: UploadListType) => ReactNode | - |  | × |
-| isImageUrl | Customize if render &lt;img /> in thumbnail | (file: UploadFile) => boolean | [(inside implementation)](https://github.com/sue-design/sue-design/blob/4ad5830eecfb87471cd8ac588c5d992862b70770/components/upload/utils.tsx#L47-L68) |  | × |
+| isImageUrl | Customize if render &lt;img /> in thumbnail | (file: UploadFile) => boolean | (inside implementation) |  | × |
 | itemRender | Custom item of uploadList | (originNode: ReactElement, file: UploadFile, fileList: object\[], actions: { download: function, preview: function, remove: function }) => React.ReactNode | - | 4.16.0 | × |
 | listType | Built-in stylesheets, support for four types: `text`, `picture`, `picture-card` or `picture-circle` | string | `text` | `picture-circle`(5.2.0+) | × |
 | maxCount | Limit the number of uploaded files. Will replace current one when `maxCount` is `1` | number | - | 4.10.0 | × |
@@ -17057,7 +17034,7 @@ Configuration object for file type acceptance rules.
 
 ### How do I implement upload server side? {#faq-server-implement}
 
-- You can consult [jQuery-File-Upload](https://github.com/blueimp/jQuery-File-Upload/wiki#server-side) about how to implement server side upload interface.
+- You can consult jQuery-File-Upload about how to implement server side upload interface.
 - There is a mock example of [express](https://github.com/react-component/upload/blob/211979fdaa2c7896b6496df7061a0cfc0fc5434e/server.js) in rc-upload.
 
 ### I want to display download links. {#faq-show-download-link}
@@ -17080,14 +17057,14 @@ For compatible case, we return File object when `beforeUpload` return `false`. I
 
 Chrome update will also break native upload. Please restart Chrome to finish the upload job.
 
-<img alt="click restart button on Chrome" src="https://github.com/sue-design/sue-design/assets/507615/1509b25f-4cd3-41b2-9415-90394ad08273" width="800" />
+<img alt="click restart button on Chrome" src="" width="800" />
 
 Ref:
 
-- [#48007](https://github.com/sue-design/sue-design/issues/48007)
-- [#32672](https://github.com/sue-design/sue-design/issues/32672)
-- [#32913](https://github.com/sue-design/sue-design/issues/32913)
-- [#33988](https://github.com/sue-design/sue-design/issues/33988)
+- #48007
+- #32672
+- #32913
+- #33988
 
 ### Can still select files when uploading a folder in Safari? {#faq-safari-folder-upload}
 
@@ -17124,7 +17101,7 @@ URL: https://www.ylib.design/components/watermark.md
 
 Common props ref：[Common props](/docs/react/common-props)
 
-> This component is available since `antd@5.1.0`.
+> This component is available since `Sue Design@5.1.0`.
 
 ### Watermark
 

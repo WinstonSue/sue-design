@@ -130,7 +130,6 @@ const SelectInput = defineComponent<SelectInputProps>(
       // was open BEFORE this keydown. Otherwise the Enter key that opens the
       // dropdown would immediately be forwarded to OptionList and select the
       // active option, closing the dropdown again.
-      // see https://github.com/antdv-next/antdv-next/issues/594
       if ((event as any)._select_open_before === undefined) {
         (event as any)._select_open_before = triggerOpen.value
       }
@@ -181,7 +180,6 @@ const SelectInput = defineComponent<SelectInputProps>(
       if (!disabled.value) {
         const inputDOM = getDOM(inputRef.value?.input)
 
-        // https://github.com/ant-design/ant-design/issues/56002
         // Tell `useSelectTriggerControl` to ignore this event
         // When icon is dynamic render, the parentNode will miss
         // so we need to mark the event directly
@@ -288,7 +286,6 @@ const SelectInput = defineComponent<SelectInputProps>(
       // custom root component branch above. They MUST be excluded here since
       // Vue's `mergeProps` would merge a spread handler and an explicit one
       // into an array, invoking the same handler twice per event.
-      // see https://github.com/antdv-next/antdv-next/issues/594
       const divProps = omit(domProps as any, [
         'onFocus',
         'onBlur',

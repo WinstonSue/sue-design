@@ -22,9 +22,8 @@ const showBeian = computed(() => {
 })
 const details = {
   Resources: [
-    { name: 'Ant Design of React', url: 'https://ant.design/docs/react/introduce-cn' },
-    { name: 'Ant Design of Angular', url: 'https://ng.ant.design/docs/introduce/zh' },
-    { name: 'Antdv Next X', url: 'https://x.@sue/design-web-vue.com/' },
+    { name: 'Getting Started', url: '/docs/vue/getting-started' },
+    { name: 'Customize Theme', url: '/docs/vue/customize-theme' },
   ],
   Community: [
     { name: 'Change Log', url: '/components/changelog' },

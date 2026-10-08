@@ -146,8 +146,8 @@ export interface ThemeConfig {
    */
   inherit?: boolean
   /**
-   * @descCN 是否开启 `hashed` 属性。如果你的应用中只存在一个版本的 antd，你可以设置为 `false` 来进一步减小样式体积。
-   * @descEN Whether to enable the `hashed` attribute. If there is only one version of antd in your application, you can set `false` to reduce the bundle size.
+   * @descCN 是否开启 `hashed` 属性。如果你的应用中只存在一个版本的 Sue Design，你可以设置为 `false` 来进一步减小样式体积。
+   * @descEN Whether to enable the `hashed` attribute. If there is only one version of Sue Design in your application, you can set `false` to reduce the bundle size.
    * @default true
    * @since 5.0.0
    */
@@ -172,8 +172,8 @@ export interface ThemeConfig {
     key?: string
   }
   /**
-   * @descCN 开启零运行时模式，不会在运行时产生样式，需要手动引入 CSS 文件。
-   * @descEN Enable zero-runtime mode, which will not generate style at runtime, need to import additional CSS file.
+   * @descCN 开启零运行时模式，不会在运行时产生样式，需要手动引入 CSS 文件。`dist/sue.css` 已包在 `@layer sue` 中，引入时不要再加 `layer(sue)`。
+   * @descEN Enable zero-runtime mode, which will not generate style at runtime, need to import additional CSS file. `dist/sue.css` is already wrapped in `@layer sue`; do not add `layer(sue)` on import.
    * @default true
    * @since 6.0.0
    * @example

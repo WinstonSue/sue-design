@@ -27,18 +27,18 @@
 我们采用 [React](https://zh-hans.react.dev/) 封装了一套 Sue Design 的组件库，也欢迎社区其他框架的实现版本。
 
 - [Sue Design of React](/docs/react/introduce)（官方实现）
-- [NG-ZORRO - Sue Design of Angular](http://ng.ant.design)（社区实现）
-- [NG-ZORRO-MOBILE - Sue Design Mobile of Angular](http://ng.mobile.ant.design)（社区实现）
+- NG-ZORRO - Sue Design of Angular（社区实现）
+- NG-ZORRO-MOBILE - Sue Design Mobile of Angular（社区实现）
 - [Sue Design of Vue](http://antdv.com)（社区实现）
-- [Sue Design Vue Next](https://www.antdv-next.com)（社区实现）
+- [Sue Design Vue Next](https://www.design.example)（社区实现）
 - [Sue Design Blazor](https://antblazor.com/)（社区实现）
 - [San UI Toolkit for Sue Design](https://ecomfe.github.io/santd)（社区实现）
-- [antizer (ClojureScript)](https://github.com/priornix/antizer)（社区实现）
-- [AtomUI - Sue Design of Avalonia/.NET](https://github.com/atomui/atomui)（社区实现）
+- antizer (ClojureScript)（社区实现）
+- AtomUI - Sue Design of Avalonia/.NET（社区实现）
 
 ## 谁在使用
 
-- [蚂蚁集团](https://www.antgroup.com/)
+- 蚂蚁集团
 - [阿里巴巴](https://www.alibaba.com/)
 - [腾讯](https://www.tencent.com)
 - [百度](https://www.baidu.com)
@@ -46,9 +46,9 @@
 - [美团](https://www.meituan.com)
 - [滴滴](https://www.xiaojukeji.com/)
 - [饿了么](https://www.ele.me/)
-- [其他用户](https://github.com/sue-design/sue-design/issues/477)
+- 其他用户
 
-> 如果你的公司和产品使用了 Sue Design，欢迎到 [这里](https://github.com/sue-design/sue-design/issues/477) 留言。
+> 如果你的公司和产品使用了 Sue Design，欢迎到 这里 留言。
 
 ## 社区评价
 
@@ -61,4 +61,4 @@
 
 ## 如何贡献
 
-我们欢迎任何形式的贡献，有任何建议或意见，请给我们 [提问](https://github.com/sue-design/sue-design/discussions)。
+我们欢迎任何形式的贡献，有任何建议或意见，请给我们 提问。

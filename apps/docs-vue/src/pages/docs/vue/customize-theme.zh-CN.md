@@ -2,7 +2,7 @@
 title: 定制主题
 ---
 
-Antdv Next 设计规范和技术上支持灵活的样式定制，以满足业务和品牌上多样化的视觉需求，包括但不限于全局样式（主色、圆角、边框）和指定组件的视觉定制。
+Sue Design 设计规范和技术上支持灵活的样式定制，以满足业务和品牌上多样化的视觉需求，包括但不限于全局样式（主色、圆角、边框）和指定组件的视觉定制。
 
 我们提供了一套全新的定制主题方案。有了 CSS-in-JS 的加持后，动态主题的能力也得到了加强，包括但不限于：
 
@@ -191,7 +191,7 @@ onBeforeUnmount(() => {
 
 ### 零运行时 zeroRuntime {#zero-runtime}
 
-我们提供了 `zeroRuntime` 模式来进一步提升应用性能。开启后，Antdv Next 将不再在运行时生成组件样式，所以需要自行引入样式文件。
+我们提供了 `zeroRuntime` 模式来进一步提升应用性能。开启后，Sue Design 将不再在运行时生成组件样式，所以需要自行引入样式文件。
 
 :::warning 注意
 此配置为静态配置，无法通过 `ConfigProvider` 动态配置！
@@ -213,7 +213,7 @@ import '@sue/design-web-vue/dist/sue.css'
 </template>
 ```
 
-`@sue/design-spec/reset.css` 提供全局 reset；`@sue/design-web-vue/dist/sue.css` 包含所有组件样式，但不包含 hashed class。
+`@sue/design-spec/reset.css` 提供全局 reset；`@sue/design-web-vue/dist/sue.css` 包含所有组件样式，但不包含 hashed class。发布时 `sue.css` 已经包在 `@layer sue` 里，引入时不要再写 `layer(sue)`。
 
 ### 动态切换
 
@@ -298,7 +298,7 @@ const primary = ref('#1677ff')
 </template>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue' // 或 ant-design-vue
+import { theme } from '@sue/design-web-vue' // 或 @sue/design-web-vue
 
 const { useToken } = theme
 const { token } = useToken()
@@ -353,7 +353,7 @@ export default defineConfig({
 
 ## 基本概念
 
-在 Design Token 中我们提供了一套更加贴合设计的三层结构，将 Design Token 拆解为 Seed Token、Map Token 和 Alias Token 三部分。这三组 Token 并不是简单的分组，而是一个三层的派生关系，由 Seed Token 派生 Map Token，再由 Map Token 派生 Alias Token。在大部分情况下，使用 Seed Token 就可以满足定制主题的需要。但如果您需要更高程度的主题定制，您需要了解 antd 中 Design Token 的生命周期。
+在 Design Token 中我们提供了一套更加贴合设计的三层结构，将 Design Token 拆解为 Seed Token、Map Token 和 Alias Token 三部分。这三组 Token 并不是简单的分组，而是一个三层的派生关系，由 Seed Token 派生 Map Token，再由 Map Token 派生 Alias Token。在大部分情况下，使用 Seed Token 就可以满足定制主题的需要。但如果您需要更高程度的主题定制，您需要了解 Sue Design 中 Design Token 的生命周期。
 
 ### 演变过程
 
@@ -361,7 +361,7 @@ export default defineConfig({
 
 ### 基础变量（Seed Token）
 
-Seed Token 意味着所有设计意图的起源。比如我们可以通过改变 `colorPrimary` 来改变主题色，antd 内部的算法会自动的根据 Seed Token 计算出对应的一系列颜色并应用：
+Seed Token 意味着所有设计意图的起源。比如我们可以通过改变 `colorPrimary` 来改变主题色，Sue Design 内部的算法会自动的根据 Seed Token 计算出对应的一系列颜色并应用：
 
 ```tsx
 const theme = {
@@ -427,7 +427,7 @@ const theme = {
 
 | 属性 | 说明 | 类型 | 默认值 |
 | --- | --- | --- | --- |
-| `Component` (可以是任意 antd 组件名，如 `Button`) | 用于修改 Component Token 以及覆盖该组件消费的 Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
+| `Component` (可以是任意 Sue Design 组件名，如 `Button`) | 用于修改 Component Token 以及覆盖该组件消费的 Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
 
 > 组件级别的 `algorithm` 默认为 `false`，此时组件 Token 仅仅会覆盖该组件使用的 token，不会进行派生计算。设置为 `true` 时会继承当前全局算法；也可以和全局的 `algorithm` 一样传入一个或多个算法，这将会针对该组件覆盖全局的算法。
 

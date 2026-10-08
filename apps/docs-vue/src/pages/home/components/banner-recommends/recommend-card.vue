@@ -80,14 +80,14 @@ onBeforeUnmount(() => {
     v-if="isHot"
     text="HOT"
     color="red"
-    root-class="antdv-home-recommend-ribbon"
+    root-class="sue-home-recommend-ribbon"
   >
     <a
       ref="card"
       :href="isExternalLink ? item.href : undefined"
       :target="isExternalLink ? '_blank' : undefined"
       :rel="isExternalLink ? 'noopener noreferrer' : undefined"
-      class="antdv-home-recommend-card"
+      class="sue-home-recommend-card"
       :class="cardClass"
       :style="cardStyle"
       tabindex="0"
@@ -97,14 +97,14 @@ onBeforeUnmount(() => {
       @keydown.enter="handleCardKeydown"
       @keydown.space="handleCardKeydown"
     >
-      <sue-editable-text :level="5" class="antdv-home-recommend-title">
+      <sue-editable-text :level="5" class="sue-home-recommend-title">
         {{ item.title }}
       </sue-editable-text>
-      <sue-editable-paragraph type="secondary" class="antdv-home-recommend-description">
+      <sue-editable-paragraph type="secondary" class="sue-home-recommend-description">
         {{ item.description }}
       </sue-editable-paragraph>
-      <sue-flex justify="space-between" align="center" class="antdv-home-recommend-footer">
-        <sue-editable-text class="antdv-home-recommend-date">
+      <sue-flex justify="space-between" align="center" class="sue-home-recommend-footer">
+        <sue-editable-text class="sue-home-recommend-date">
           {{ item.date }}
         </sue-editable-text>
         <img
@@ -112,7 +112,7 @@ onBeforeUnmount(() => {
           :src="icon.href"
           :alt="item.source"
           draggable="false"
-          class="antdv-home-recommend-source"
+          class="sue-home-recommend-source"
         >
       </sue-flex>
     </a>
@@ -124,7 +124,7 @@ onBeforeUnmount(() => {
     :href="isExternalLink ? item.href : undefined"
     :target="isExternalLink ? '_blank' : undefined"
     :rel="isExternalLink ? 'noopener noreferrer' : undefined"
-    class="antdv-home-recommend-card"
+    class="sue-home-recommend-card"
     :class="cardClass"
     :style="cardStyle"
     tabindex="0"
@@ -134,14 +134,14 @@ onBeforeUnmount(() => {
     @keydown.enter="handleCardKeydown"
     @keydown.space="handleCardKeydown"
   >
-    <sue-editable-text :level="5" class="antdv-home-recommend-title">
+    <sue-editable-text :level="5" class="sue-home-recommend-title">
       {{ item.title }}
     </sue-editable-text>
-    <sue-editable-paragraph type="secondary" class="antdv-home-recommend-description">
+    <sue-editable-paragraph type="secondary" class="sue-home-recommend-description">
       {{ item.description }}
     </sue-editable-paragraph>
-    <sue-flex justify="space-between" align="center" class="antdv-home-recommend-footer">
-      <sue-editable-text class="antdv-home-recommend-date">
+    <sue-flex justify="space-between" align="center" class="sue-home-recommend-footer">
+      <sue-editable-text class="sue-home-recommend-date">
         {{ item.date }}
       </sue-editable-text>
       <img
@@ -149,14 +149,14 @@ onBeforeUnmount(() => {
         :src="icon.href"
         :alt="item.source"
         draggable="false"
-        class="antdv-home-recommend-source"
+        class="sue-home-recommend-source"
       >
     </sue-flex>
   </a>
 </template>
 
 <style scoped>
-.antdv-home-recommend-card {
+.sue-home-recommend-card {
   display: flex;
   flex: 1 1 0;
   flex-direction: column;
@@ -176,7 +176,7 @@ onBeforeUnmount(() => {
   transition: all var(--sue-motion-duration-slow);
 }
 
-.antdv-home-recommend-card::before {
+.sue-home-recommend-card::before {
   content: '';
   position: absolute;
   inset: calc(var(--sue-line-width) * -1);
@@ -203,34 +203,34 @@ onBeforeUnmount(() => {
   transition: opacity 0.3s ease;
 }
 
-.antdv-home-recommend-card:hover {
+.sue-home-recommend-card:hover {
   color: inherit;
   background: color-mix(in srgb, var(--sue-color-bg-container) 90%, transparent);
   backdrop-filter: blur(0);
 }
 
-.antdv-home-recommend-card:hover::before {
+.sue-home-recommend-card:hover::before {
   opacity: 1;
 }
 
-.antdv-home-recommend-title {
+.sue-home-recommend-title {
   margin-block: 0 var(--sue-margin-xs) !important;
 }
 
-.antdv-home-recommend-description {
+.sue-home-recommend-description {
   flex: auto;
   margin-bottom: var(--sue-margin-md) !important;
 }
 
-.antdv-home-recommend-footer {
+.sue-home-recommend-footer {
   margin-top: auto;
 }
 
-.antdv-home-recommend-date {
+.sue-home-recommend-date {
   color: var(--sue-color-text);
 }
 
-.antdv-home-recommend-source {
+.sue-home-recommend-source {
   height: var(--sue-font-size);
   max-width: 96px;
   object-fit: contain;

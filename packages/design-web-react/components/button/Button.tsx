@@ -148,7 +148,6 @@ const InternalCompoundedButton = React.forwardRef<
     ...rest
   } = props;
   const childNodes: React.ReactNode[] = toArray(children);
-  // https://github.com/ant-design/ant-design/issues/47605
   // Compatible with original `type` behavior
   const mergedType = type || 'default';
 
@@ -245,7 +244,6 @@ const InternalCompoundedButton = React.forwardRef<
 
   // ========================= Effect =========================
   // Loading. Should use `useLayoutEffect` to avoid low perf multiple click issue.
-  // https://github.com/ant-design/ant-design/issues/51325
   useLayoutEffect(() => {
     let delayTimer: ReturnType<typeof setTimeout> | null = null;
     if (loadingOrDelay.delay > 0) {
@@ -293,7 +291,7 @@ const InternalCompoundedButton = React.forwardRef<
   // ========================= Events =========================
   const handleClick = React.useCallback(
     (e: React.MouseEvent<HTMLButtonElement | HTMLAnchorElement, MouseEvent>) => {
-      // FIXME: https://github.com/ant-design/ant-design/issues/30207
+ // FIXME:
       if (innerLoading || mergedDisabled) {
         e.preventDefault();
         return;

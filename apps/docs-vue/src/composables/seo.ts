@@ -18,16 +18,16 @@ interface ApplyRouteSeoOptions {
 
 type LocaleCode = 'zh-CN' | 'en-US'
 
-const SITE_NAME = 'Antdv Next'
+const SITE_NAME = 'Sue Design'
 
 const DEFAULT_SEO: Record<LocaleCode, Required<SeoMeta>> = {
   'zh-CN': {
-    title: 'Antdv Next Vue 3 组件库',
-    description: 'Antdv Next 是基于 Vue 3、TypeScript 与 TSX 的企业级 UI 组件库，提供完整组件文档、示例与主题定制能力。',
+    title: 'Sue Design Vue 3 组件库',
+    description: 'Sue Design 是基于 Vue 3、TypeScript 与 TSX 的企业级 UI 组件库，提供完整组件文档、示例与主题定制能力。',
     keywords: [
-      'Antdv Next',
+      'Sue Design',
       'Vue 3 组件库',
-      'Ant Design Vue',
+      'Sue Design',
       'UI 组件',
       'TypeScript',
       'TSX',
@@ -35,12 +35,12 @@ const DEFAULT_SEO: Record<LocaleCode, Required<SeoMeta>> = {
     ],
   },
   'en-US': {
-    title: 'Antdv Next Vue 3 Component Library',
-    description: 'Antdv Next is an enterprise-class Vue 3 UI component library with TypeScript and TSX support, including comprehensive docs, demos, and theme customization.',
+    title: 'Sue Design Vue 3 Component Library',
+    description: 'Sue Design is an enterprise-class Vue 3 UI component library with TypeScript and TSX support, including comprehensive docs, demos, and theme customization.',
     keywords: [
-      'Antdv Next',
+      'Sue Design',
       'Vue 3 component library',
-      'Ant Design Vue',
+      'Sue Design',
       'UI components',
       'TypeScript',
       'TSX',
@@ -52,61 +52,61 @@ const DEFAULT_SEO: Record<LocaleCode, Required<SeoMeta>> = {
 const PATH_SEO: Record<string, Record<LocaleCode, SeoMeta>> = {
   '/': {
     'zh-CN': {
-      title: 'Antdv Next Vue 3 组件库',
-      description: 'Antdv Next 组件库主页，提供 Vue 3 组件、主题能力与开发资源。',
-      keywords: ['Antdv Next', 'Vue 3', '组件库', '设计系统'],
+      title: 'Sue Design Vue 3 组件库',
+      description: 'Sue Design 组件库主页，提供 Vue 3 组件、主题能力与开发资源。',
+      keywords: ['Sue Design', 'Vue 3', '组件库', '设计系统'],
     },
     'en-US': {
-      title: 'Antdv Next Vue 3 Component Library',
-      description: 'Antdv Next homepage for Vue 3 UI components, theme customization, and developer resources.',
-      keywords: ['Antdv Next', 'Vue 3', 'Component Library', 'Design System'],
+      title: 'Sue Design Vue 3 Component Library',
+      description: 'Sue Design homepage for Vue 3 UI components, theme customization, and developer resources.',
+      keywords: ['Sue Design', 'Vue 3', 'Component Library', 'Design System'],
     },
   },
   '/index-cn': {
     'zh-CN': {
-      title: 'Antdv Next Vue 3 组件库',
-      description: 'Antdv Next 组件库主页，提供 Vue 3 组件、主题能力与开发资源。',
-      keywords: ['Antdv Next', 'Vue 3', '组件库', '设计系统'],
+      title: 'Sue Design Vue 3 组件库',
+      description: 'Sue Design 组件库主页，提供 Vue 3 组件、主题能力与开发资源。',
+      keywords: ['Sue Design', 'Vue 3', '组件库', '设计系统'],
     },
     'en-US': {},
   },
   '/sponsor': {
     'zh-CN': {
-      title: '赞助 Antdv Next',
-      description: '支持 Antdv Next 社区持续建设，帮助我们完善 Vue 3 组件生态与文档体验。',
-      keywords: ['Antdv Next 赞助', '开源赞助', 'Vue 3 组件库'],
+      title: '赞助 Sue Design',
+      description: '支持 Sue Design 社区持续建设，帮助我们完善 Vue 3 组件生态与文档体验。',
+      keywords: ['Sue Design 赞助', '开源赞助', 'Vue 3 组件库'],
     },
     'en-US': {
-      title: 'Sponsor Antdv Next',
-      description: 'Support Antdv Next community growth and help improve the Vue 3 component ecosystem and documentation experience.',
-      keywords: ['Antdv Next sponsor', 'open source sponsorship', 'Vue 3 component library'],
+      title: 'Sponsor Sue Design',
+      description: 'Support Sue Design community growth and help improve the Vue 3 component ecosystem and documentation experience.',
+      keywords: ['Sue Design sponsor', 'open source sponsorship', 'Vue 3 component library'],
     },
   },
   '/sponsor-cn': {
     'zh-CN': {
-      title: '赞助 Antdv Next',
-      description: '支持 Antdv Next 社区持续建设，帮助我们完善 Vue 3 组件生态与文档体验。',
-      keywords: ['Antdv Next 赞助', '开源赞助', 'Vue 3 组件库'],
+      title: '赞助 Sue Design',
+      description: '支持 Sue Design 社区持续建设，帮助我们完善 Vue 3 组件生态与文档体验。',
+      keywords: ['Sue Design 赞助', '开源赞助', 'Vue 3 组件库'],
     },
     'en-US': {},
   },
   '/sponsor/success': {
     'zh-CN': {
       title: '赞助结果',
-      description: '查看 Antdv Next 赞助支付结果与订单状态。',
-      keywords: ['Antdv Next', '赞助结果', '支付状态'],
+      description: '查看 Sue Design 赞助支付结果与订单状态。',
+      keywords: ['Sue Design', '赞助结果', '支付状态'],
     },
     'en-US': {
       title: 'Sponsorship Result',
-      description: 'Check sponsorship payment results and order status for Antdv Next.',
-      keywords: ['Antdv Next', 'sponsorship result', 'payment status'],
+      description: 'Check sponsorship payment results and order status for Sue Design.',
+      keywords: ['Sue Design', 'sponsorship result', 'payment status'],
     },
   },
   '/sponsor/success-cn': {
     'zh-CN': {
       title: '赞助结果',
-      description: '查看 Antdv Next 赞助支付结果与订单状态。',
-      keywords: ['Antdv Next', '赞助结果', '支付状态'],
+      description: '查看 Sue Design 赞助支付结果与订单状态。',
+      keywords: ['Sue Design', '赞助结果', '支付状态'],
     },
     'en-US': {},
   },

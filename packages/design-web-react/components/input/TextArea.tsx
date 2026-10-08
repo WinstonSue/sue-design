@@ -150,7 +150,6 @@ const TextArea = forwardRef<TextAreaRef, TextAreaProps>((props, ref) => {
   });
 
   // ==================== Resize ====================
-  // https://github.com/ant-design/ant-design/issues/51594
   const [isMouseDown, setIsMouseDown] = React.useState(false);
 
   // When has wrapper, resize will make as dirty for `resize: both` style

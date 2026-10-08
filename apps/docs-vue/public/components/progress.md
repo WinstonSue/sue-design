@@ -184,7 +184,7 @@ Show several parts of progress with different status.
 </template>
 ```
 ### Stroke Linecap
-By setting `strokeLinecap="butt"`, you can change the linecaps from `round` to `butt`, see [stroke-linecap](https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-linecap) for more information.
+By setting `strokeLinecap="butt"`, you can change the linecaps from `round` to `butt`, see `stroke-linecap` for more information.
 ```vue
 <template>
   <sue-flex vertical gap="small">

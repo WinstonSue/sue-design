@@ -2,7 +2,7 @@
 
 ## When To Use {#when-to-use}
 
-Navigation is an important part of any website, as a good navigation setup allows users to move around the site quickly and efficiently. Antdv Next offers two navigation options: top and side. Top navigation provides all the categories and functions of the website. Side navigation provides the multi-level structure of the website.
+Navigation is an important part of any website, as a good navigation setup allows users to move around the site quickly and efficiently. Sue Design offers two navigation options: top and side. Top navigation provides all the categories and functions of the website. Side navigation provides the multi-level structure of the website.
 
 More layouts with navigation: [Layout](/components/layout).
 
@@ -69,7 +69,7 @@ const items: MenuItemType[] = [
     label: h(
       'a',
       {
-        href: 'https://ant.design',
+        href: '#',
         target: '_blank',
         rel: 'noopener noreferrer',
       },
@@ -647,11 +647,11 @@ const items: MenuItemType[] = [
     label: h(
       'a',
       {
-        href: 'https://ant.design',
+        href: '#',
         target: '_blank',
         rel: 'noopener noreferrer',
       },
-      'Antdv Next',
+      'Sue Design',
     ),
   },
 ]
@@ -825,11 +825,11 @@ const selectedKeys = shallowRef(['1'])
           <LinkIcon  />
         </template>
         <a
-          href="https://antdv-next.com"
+          href="#"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Antdv Next
+          Sue Design
         </a>
       </sue-menu-item>
     </sue-menu>

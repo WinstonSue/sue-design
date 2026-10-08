@@ -283,14 +283,14 @@ describe('editable-text.Ellipsis', () => {
   })
 
   it('string with parentheses', async () => {
-    const parenthesesStr = `Ant Design, a design language (for background applications, is refined by
-        Ant UED Team. Ant Design, a design language for background applications,
-        is refined by Ant UED Team. Ant Design, a design language for background
-        applications, is refined by Ant UED Team. Ant Design, a design language
-        for background applications, is refined by Ant UED Team. Ant Design, a
-        design language for background applications, is refined by Ant UED Team.
-        Ant Design, a design language for background applications, is refined by
-        Ant UED Team.`
+    const parenthesesStr = `Sue Design, a design language (for background applications, is refined by
+        Sue Design. Sue Design, a design language for background applications,
+        is refined by Sue Design. Sue Design, a design language for background
+        applications, is refined by Sue Design. Sue Design, a design language
+        for background applications, is refined by Sue Design. Sue Design, a
+        design language for background applications, is refined by Sue Design.
+        Sue Design, a design language for background applications, is refined by
+        Sue Design.`
     const onEllipsis = vi.fn()
     const wrapper = mount(Base, {
       attachTo: document.body,
@@ -659,7 +659,7 @@ describe('editable-text.Ellipsis', () => {
         component: undefined,
         ellipsis: { tooltip: 'This is tooltip', rows: 2 },
       },
-      slots: { default: () => 'Ant Design, a design language for background applications, is refined by Ant UED Team.' },
+      slots: { default: () => 'Sue Design, a design language for background applications, is refined by Sue Design.' },
     })
     await triggerEditableTextResize(wrapper.find('.sue-editable-text').element)
     await waitFakeTimer()
@@ -773,7 +773,7 @@ describe('editable-text.Ellipsis', () => {
                 expanded: false,
               }}
             >
-              {'Ant Design, a design language for background applications, is refined by Ant UED Team.'.repeat(20)}
+              {'Sue Design, a design language for background applications, is refined by Sue Design.'.repeat(20)}
             </Base>
           </div>
         </ConfigProvider>

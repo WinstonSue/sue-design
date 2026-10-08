@@ -5,7 +5,7 @@ import type { UploadProps } from '@sue/design-web-react';
 import { Button, Upload } from '@sue/design-web-react';
 
 const props: UploadProps = {
-  action: 'https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload',
+  action: '/upload',
   onChange({ file, fileList }) {
     if (file.status !== 'uploading') {
       console.log(file, fileList);
@@ -16,21 +16,21 @@ const props: UploadProps = {
       uid: '1',
       name: 'xxx.png',
       status: 'uploading',
-      url: 'http://www.baidu.com/xxx.png',
+      url: '/demo/placeholder.svg',
       percent: 33,
     },
     {
       uid: '2',
       name: 'yyy.png',
       status: 'done',
-      url: 'http://www.baidu.com/yyy.png',
+      url: '/demo/cover.svg',
     },
     {
       uid: '3',
       name: 'zzz.png',
       status: 'error',
       response: 'Server Error 500', // custom error message to show
-      url: 'http://www.baidu.com/zzz.png',
+      url: '/demo/logo.svg',
     },
   ],
 };

@@ -44,11 +44,11 @@ describe('Space.Compact', () => {
   it('block className', () => {
     const { container } = render(
       <Space.Compact block>
-        <Input defaultValue="https://ant.design" />
+        <Input defaultValue="" />
         <Button type="primary">Submit</Button>
       </Space.Compact>,
     );
-    expect(container.querySelector('.ant-space-compact')).toHaveClass('ant-space-compact-block');
+    expect(container.querySelector('.sue-space-compact')).toHaveClass('sue-space-compact-block');
   });
 
   it('compact-item className', () => {
@@ -59,62 +59,62 @@ describe('Space.Compact', () => {
         <Button className="test-button">Submit</Button>
       </Space.Compact>,
     );
-    expect(container.querySelector('.test-input')).toHaveClass('ant-input-compact-first-item');
-    expect(container.querySelector('.test-input-search')).toHaveClass('ant-space-compact');
+    expect(container.querySelector('.test-input')).toHaveClass('sue-input-compact-first-item');
+    expect(container.querySelector('.test-input-search')).toHaveClass('sue-space-compact');
     expect(container.querySelector('.test-input-search input')).toHaveClass(
-      'ant-input-compact-item',
+      'sue-input-compact-item',
     );
-    expect(container.querySelector('.test-button')).toHaveClass('ant-btn-compact-last-item');
+    expect(container.querySelector('.test-button')).toHaveClass('sue-btn-compact-last-item');
   });
 
   [
     {
       name: 'Button',
       component: Button,
-      targetCls: 'ant-btn',
-      expectClsPrefix: 'ant-btn',
+      targetCls: 'sue-btn',
+      expectClsPrefix: 'sue-btn',
     },
     {
       name: 'AutoComplete',
       component: AutoComplete,
-      targetCls: 'ant-select',
-      expectClsPrefix: 'ant-select',
+      targetCls: 'sue-select',
+      expectClsPrefix: 'sue-select',
     },
     {
       name: 'Cascader',
       component: Cascader,
-      targetCls: 'ant-cascader',
-      expectClsPrefix: 'ant-select',
+      targetCls: 'sue-cascader',
+      expectClsPrefix: 'sue-select',
     },
     {
       name: 'DatePicker',
       component: DatePicker,
-      targetCls: 'ant-picker',
-      expectClsPrefix: 'ant-picker',
+      targetCls: 'sue-picker',
+      expectClsPrefix: 'sue-picker',
     },
     {
       name: 'Input',
       component: Input,
-      targetCls: 'ant-input',
-      expectClsPrefix: 'ant-input',
+      targetCls: 'sue-input',
+      expectClsPrefix: 'sue-input',
     },
     {
       name: 'Select',
       component: Select,
-      targetCls: 'ant-select',
-      expectClsPrefix: 'ant-select',
+      targetCls: 'sue-select',
+      expectClsPrefix: 'sue-select',
     },
     {
       name: 'TimePicker',
       component: TimePicker,
-      targetCls: 'ant-picker',
-      expectClsPrefix: 'ant-picker',
+      targetCls: 'sue-picker',
+      expectClsPrefix: 'sue-picker',
     },
     {
       name: 'TreeSelect',
       component: TreeSelect,
-      targetCls: 'ant-select',
-      expectClsPrefix: 'ant-select',
+      targetCls: 'sue-select',
+      expectClsPrefix: 'sue-select',
     },
   ].forEach(({ component, name, targetCls, expectClsPrefix }) => {
     it(`compact-item for ${name}`, () => {
@@ -136,19 +136,19 @@ describe('Space.Compact', () => {
         <Input.Search />
       </Space.Compact>,
     );
-    expect(container.querySelector('.ant-input-search')).toBeTruthy();
-    expect(container.querySelector(`.ant-input-search`)).toHaveClass('ant-space-compact');
+    expect(container.querySelector('.sue-input-search')).toBeTruthy();
+    expect(container.querySelector(`.sue-input-search`)).toHaveClass('sue-space-compact');
   });
 
   it('size', () => {
     const { container } = render(
       <Space.Compact size="small">
-        <Input defaultValue="https://ant.design" />
+        <Input defaultValue="" />
         <Button type="primary">Submit</Button>
       </Space.Compact>,
     );
-    expect(container.querySelector('.ant-input')).toHaveClass('ant-input-sm');
-    expect(container.querySelector('.ant-btn')).toHaveClass('ant-btn-sm');
+    expect(container.querySelector('.sue-input')).toHaveClass('sue-input-sm');
+    expect(container.querySelector('.sue-btn')).toHaveClass('sue-btn-sm');
   });
 
   it('component size has a higher priority than Compact', () => {
@@ -165,15 +165,15 @@ describe('Space.Compact', () => {
         <Input.Search size="small" />
       </Space.Compact>,
     );
-    expect(container.querySelector('.ant-input')).toHaveClass('ant-input-sm');
-    expect(container.querySelector('.ant-select')).toHaveClass('ant-select-sm');
-    expect(container.querySelector('.ant-btn')).toHaveClass('ant-btn-sm');
-    expect(container.querySelector('.ant-input-number')).toHaveClass('ant-input-number-sm');
-    expect(container.querySelector('.ant-picker')).toHaveClass('ant-picker-small');
-    expect(container.querySelector('.ant-picker-range')).toHaveClass('ant-picker-small');
-    expect(container.querySelector('.ant-cascader')).toHaveClass('ant-select-sm');
-    expect(container.querySelector('.ant-tree-select')).toHaveClass('ant-select-sm');
-    expect(container.querySelector('.ant-input-search')).toHaveClass('ant-input-search-small');
+    expect(container.querySelector('.sue-input')).toHaveClass('sue-input-sm');
+    expect(container.querySelector('.sue-select')).toHaveClass('sue-select-sm');
+    expect(container.querySelector('.sue-btn')).toHaveClass('sue-btn-sm');
+    expect(container.querySelector('.sue-input-number')).toHaveClass('sue-input-number-sm');
+    expect(container.querySelector('.sue-picker')).toHaveClass('sue-picker-small');
+    expect(container.querySelector('.sue-picker-range')).toHaveClass('sue-picker-small');
+    expect(container.querySelector('.sue-cascader')).toHaveClass('sue-select-sm');
+    expect(container.querySelector('.sue-tree-select')).toHaveClass('sue-select-sm');
+    expect(container.querySelector('.sue-input-search')).toHaveClass('sue-input-search-small');
   });
 
   it('orientation=vertical', () => {
@@ -185,15 +185,15 @@ describe('Space.Compact', () => {
         <Button type="primary">Button 4</Button>
       </Space.Compact>,
     );
-    expect(container.querySelector('.ant-space-compact')).toHaveClass('ant-space-compact-vertical');
-    expect(container.querySelector('.ant-btn')).toHaveClass('ant-btn-compact-vertical-item');
+    expect(container.querySelector('.sue-space-compact')).toHaveClass('sue-space-compact-vertical');
+    expect(container.querySelector('.sue-btn')).toHaveClass('sue-btn-compact-vertical-item');
 
-    expect(container.querySelectorAll('.ant-btn')[0]).toHaveClass(
-      'ant-btn-compact-vertical-first-item',
+    expect(container.querySelectorAll('.sue-btn')[0]).toHaveClass(
+      'sue-btn-compact-vertical-first-item',
     );
 
-    expect(container.querySelectorAll('.ant-btn')[3]).toHaveClass(
-      'ant-btn-compact-vertical-last-item',
+    expect(container.querySelectorAll('.sue-btn')[3]).toHaveClass(
+      'sue-btn-compact-vertical-last-item',
     );
   });
 
@@ -208,14 +208,14 @@ describe('Space.Compact', () => {
     );
     expect(
       document.body
-        .querySelectorAll<HTMLElement>('.ant-modal')[0]
-        .querySelector<HTMLElement>('.ant-btn'),
-    ).not.toHaveClass('ant-btn-compact-item');
+        .querySelectorAll<HTMLElement>('.sue-modal')[0]
+        .querySelector<HTMLElement>('.sue-btn'),
+    ).not.toHaveClass('sue-btn-compact-item');
     expect(
       document.body
-        .querySelectorAll<HTMLElement>('.ant-modal')[0]
-        .querySelector<HTMLElement>('.ant-input'),
-    ).not.toHaveClass('ant-input-compact-item');
+        .querySelectorAll<HTMLElement>('.sue-modal')[0]
+        .querySelector<HTMLElement>('.sue-input'),
+    ).not.toHaveClass('sue-input-compact-item');
   });
 
   it('context for Dropdown', () => {
@@ -226,8 +226,8 @@ describe('Space.Compact', () => {
         </DropdownButton>
       </Space.Compact>,
     );
-    expect(document.body.querySelector('.ant-dropdown .ant-btn')).not.toHaveClass(
-      'ant-btn-compact-item',
+    expect(document.body.querySelector('.sue-dropdown .sue-btn')).not.toHaveClass(
+      'sue-btn-compact-item',
     );
   });
 
@@ -239,8 +239,8 @@ describe('Space.Compact', () => {
         </Drawer>
       </Space.Compact>,
     );
-    expect(document.body.querySelector('.ant-drawer .ant-btn')).not.toHaveClass(
-      'ant-btn-compact-item',
+    expect(document.body.querySelector('.sue-drawer .sue-btn')).not.toHaveClass(
+      'sue-btn-compact-item',
     );
   });
 
@@ -263,11 +263,11 @@ describe('Space.Compact', () => {
         </Tooltip>
       </Space.Compact>,
     );
-    expect(document.body.querySelector('.ant-tooltip .ant-input')).not.toHaveClass(
-      'ant-input-compact-item',
+    expect(document.body.querySelector('.sue-tooltip .sue-input')).not.toHaveClass(
+      'sue-input-compact-item',
     );
-    expect(document.body.querySelector('.ant-tooltip .ant-picker')).not.toHaveClass(
-      'ant-picker-compact-item',
+    expect(document.body.querySelector('.sue-tooltip .sue-picker')).not.toHaveClass(
+      'sue-picker-compact-item',
     );
   });
 
@@ -288,15 +288,14 @@ describe('Space.Compact', () => {
         </Tooltip>
       </Space.Compact>,
     );
-    expect(document.body.querySelector('.ant-tooltip .ant-input')).not.toHaveClass(
-      'ant-input-compact-item',
+    expect(document.body.querySelector('.sue-tooltip .sue-input')).not.toHaveClass(
+      'sue-input-compact-item',
     );
-    expect(document.body.querySelector('.ant-tooltip .ant-picker')).not.toHaveClass(
-      'ant-picker-compact-item',
+    expect(document.body.querySelector('.sue-tooltip .sue-picker')).not.toHaveClass(
+      'sue-picker-compact-item',
     );
   });
 
-  // https://github.com/ant-design/ant-design/issues/41876
   it('Space.Compact should inherit the size from ConfigProvider if the componentSize is set', () => {
     const { container } = render(
       <ConfigProvider componentSize="large">
@@ -306,7 +305,7 @@ describe('Space.Compact', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelectorAll('.ant-select-lg')).toHaveLength(1);
+    expect(container.querySelectorAll('.sue-select-lg')).toHaveLength(1);
   });
 
   it('The size property of Space.Compact should have an higher priority over the componentSize property of ConfigProvider', () => {
@@ -318,6 +317,6 @@ describe('Space.Compact', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelectorAll('.ant-select-sm')).toHaveLength(1);
+    expect(container.querySelectorAll('.sue-select-sm')).toHaveLength(1);
   });
 });

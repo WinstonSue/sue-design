@@ -83,7 +83,7 @@
 
 核心数据；指标卡模块；筛选器；图表区；
 
-#### [模板 - 监控](https://preview.pro.ant.design/dashboard/monitor)
+#### 模板 - 监控
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*gbuDRaK1whcAAAAAAAAAAABkARQnAQ">

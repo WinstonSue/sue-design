@@ -13,7 +13,7 @@ defineOptions({ name: 'Popover' })
 <template>
   <sue-popover>
     <template #content>
-      <sue-qrcode value="https://ant.design" :bordered="false" />
+      <sue-qrcode value="https://design.example" :bordered="false" />
     </template>
     <sue-button type="primary">
       Hover me

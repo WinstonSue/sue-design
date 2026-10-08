@@ -17,16 +17,10 @@ const fileList = ref<UploadFile[]>([])
 const uploading = ref(false)
 
 function handleUpload() {
-  const formData = new FormData()
-  fileList.value.forEach((file) => {
-    formData.append('files[]', file as File)
-  })
   uploading.value = true
-  fetch('https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload', {
-    method: 'POST',
-    body: formData,
+  new Promise((resolve) => {
+    window.setTimeout(resolve, 240)
   })
-    .then(res => res.json())
     .then(() => {
       fileList.value = []
       message.success('upload successfully.')

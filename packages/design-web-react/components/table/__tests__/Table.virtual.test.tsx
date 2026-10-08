@@ -17,14 +17,14 @@ describe('Table.Virtual', () => {
 
     expect(
       container.querySelectorAll(
-        '.ant-table-wrapper .ant-table-tbody-virtual .ant-table-row:not(tr)',
+        '.sue-table-wrapper .sue-table-tbody-virtual .sue-table-row:not(tr)',
       ),
     ).toHaveLength(1);
     expect(
-      container.querySelectorAll('.ant-table-tbody-virtual-holder .ant-table-cell'),
+      container.querySelectorAll('.sue-table-tbody-virtual-holder .sue-table-cell'),
     ).toHaveLength(1);
     expect(
-      container.querySelector('.ant-table-tbody-virtual-holder .ant-table-cell')?.textContent,
+      container.querySelector('.sue-table-tbody-virtual-holder .sue-table-cell')?.textContent,
     ).toBe('bamboo');
   });
 
@@ -62,17 +62,17 @@ describe('Table.Virtual', () => {
     );
 
     expect(
-      container.querySelectorAll('.ant-table-wrapper .ant-table-tbody-virtual .ant-table-row'),
+      container.querySelectorAll('.sue-table-wrapper .sue-table-tbody-virtual .sue-table-row'),
     ).toHaveLength(1);
     expect(
-      container.querySelectorAll('.ant-table-tbody-virtual-holder .ant-table-cell'),
+      container.querySelectorAll('.sue-table-tbody-virtual-holder .sue-table-cell'),
     ).toHaveLength(1);
     expect(
-      container.querySelector('.ant-table-tbody-virtual-holder .ant-table-cell')?.textContent,
+      container.querySelector('.sue-table-tbody-virtual-holder .sue-table-cell')?.textContent,
     ).toBe('bamboo');
     expect(
       container.querySelector<HTMLElement>(
-        '.ant-table-wrapper .ant-table-tbody-virtual .ant-table-row',
+        '.sue-table-wrapper .sue-table-tbody-virtual .sue-table-row',
       ),
     ).toHaveStyle({ display: 'flex' });
   });
@@ -107,22 +107,22 @@ describe('Table.Virtual', () => {
     );
 
     expect(
-      container.querySelectorAll('.ant-table-tbody-virtual-holder-inner > div > .ant-table-row'),
+      container.querySelectorAll('.sue-table-tbody-virtual-holder-inner > div > .sue-table-row'),
     ).toHaveLength(1);
 
     expect(
       container.querySelectorAll(
-        '.ant-table-tbody-virtual-holder-inner > div > .ant-table-row > .ant-table-cell',
+        '.sue-table-tbody-virtual-holder-inner > div > .sue-table-row > .sue-table-cell',
       )?.[1]?.textContent,
     ).toBe('0');
 
     expect(
-      container.querySelectorAll('.ant-table-tbody-virtual-holder .ant-table-expanded-row'),
+      container.querySelectorAll('.sue-table-tbody-virtual-holder .sue-table-expanded-row'),
     ).toHaveLength(1);
 
     expect(
       container.querySelector<HTMLElement>(
-        '.ant-table-tbody-virtual-holder .ant-table-expanded-row .ant-table-row',
+        '.sue-table-tbody-virtual-holder .sue-table-expanded-row .sue-table-row',
       ),
     ).toHaveStyle({ display: 'table-row' });
   });
@@ -147,7 +147,7 @@ describe('Table.Virtual', () => {
         />
       </ConfigProvider>,
     );
-    expect(container.querySelector('.ant-table-selection-col')).toHaveStyle({ width: '200px' });
+    expect(container.querySelector('.sue-table-selection-col')).toHaveStyle({ width: '200px' });
   });
 
   it('should support custom columnWidth priority over token', () => {
@@ -170,6 +170,6 @@ describe('Table.Virtual', () => {
         />
       </ConfigProvider>,
     );
-    expect(container.querySelector('.ant-table-selection-col')).toHaveStyle({ width: '50px' });
+    expect(container.querySelector('.sue-table-selection-col')).toHaveStyle({ width: '50px' });
   });
 });

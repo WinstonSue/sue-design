@@ -38,7 +38,6 @@ interface InternalModalProps extends ModalProps {
   _renderSemanticContent?: (semantic: ModalSemanticRenderInfo) => React.ReactNode;
 }
 
-// ref: https://github.com/ant-design/ant-design/issues/15795
 const getClickPosition = (e: MouseEvent) => {
   mousePosition = {
     x: e.pageX,

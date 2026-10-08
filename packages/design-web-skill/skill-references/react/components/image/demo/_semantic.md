@@ -29,7 +29,7 @@ const Block: React.FC<ImageProps> = (props) => {
     <Flex style={{ padding: token.padding }} justify="center">
       <Image
         width={200}
-        src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+        src="/demo/placeholder.svg"
         {...props}
       />
     </Flex>

@@ -290,7 +290,7 @@ onUnmounted(() => {
             </div>
 
             <div class="footer-text fade-in fade-in-d4">
-              <p>Antdv Next · 全面保障支付安全及财务合规性</p>
+              <p>Sue Design · 全面保障支付安全及财务合规性</p>
             </div>
           </div>
         </template>
@@ -389,7 +389,7 @@ onUnmounted(() => {
             </div>
 
             <div class="footer-text">
-              <p>Antdv Next · 全面保障支付安全及财务合规性</p>
+              <p>Sue Design · 全面保障支付安全及财务合规性</p>
             </div>
           </div>
         </template>

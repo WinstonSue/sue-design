@@ -394,7 +394,6 @@ export const genFilledGroupStyle: GenerateStyle<InputToken, CSSObject> = (token)
 });
 
 /* ============== Underlined ============== */
-// https://github.com/ant-design/ant-design/issues/51379
 export const genBaseUnderlinedStyle = (
   token: InputToken,
   options: {

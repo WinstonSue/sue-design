@@ -17,7 +17,7 @@ export default function useRegisterImage(canPreview: Ref<boolean>, data: Ref<Ima
   })
 
   // Keep order start
-  // Resolve https://github.com/ant-design/ant-design/issues/28881
+ // Resolve
   // Only need unRegister when component unMount
   let unRegister: VoidFunction | undefined
 

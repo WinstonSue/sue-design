@@ -44,7 +44,7 @@ describe('Tag.Semantic', () => {
       </Tag>,
     );
 
-    const tagElement = container.querySelector('.ant-tag');
+    const tagElement = container.querySelector('.sue-tag');
     const iconElement = container.querySelector('.custom-tag-icon');
     const contentElement = container.querySelector('.custom-tag-content');
     const closeElement = container.querySelector('.custom-tag-close');
@@ -105,7 +105,7 @@ describe('Tag.Semantic', () => {
       </Tag>,
     );
 
-    const tagElement = container.querySelector('.ant-tag');
+    const tagElement = container.querySelector('.sue-tag');
     const iconElement = container.querySelector('.icon-blue');
     const contentElement = container.querySelector('.content-enabled');
     const closeElement = container.querySelector('.close-filled');
@@ -145,13 +145,13 @@ describe('Tag.Semantic', () => {
       />,
     );
 
-    expect(container.querySelector('.ant-tag-checkable-group')).toHaveClass('customize-root');
-    expect(container.querySelector('.ant-tag-checkable-group')).toHaveStyle({
+    expect(container.querySelector('.sue-tag-checkable-group')).toHaveClass('customize-root');
+    expect(container.querySelector('.sue-tag-checkable-group')).toHaveStyle({
       backgroundColor: 'rgb(0, 255, 0)',
     });
 
-    expect(container.querySelector('.ant-tag-checkable')).toHaveClass('customize-item');
-    expect(container.querySelector('.ant-tag-checkable')).toHaveStyle({
+    expect(container.querySelector('.sue-tag-checkable')).toHaveClass('customize-item');
+    expect(container.querySelector('.sue-tag-checkable')).toHaveStyle({
       color: 'rgb(255, 0, 0)',
     });
   });
@@ -179,8 +179,8 @@ describe('Tag.Semantic', () => {
       />,
     );
 
-    const groupElement = container.querySelector('.ant-tag-checkable-group');
-    const itemElements = container.querySelectorAll('.ant-tag-checkable');
+    const groupElement = container.querySelector('.sue-tag-checkable-group');
+    const itemElements = container.querySelectorAll('.sue-tag-checkable');
 
     expect(groupElement).toHaveClass('multiple-group');
     expect(groupElement).toHaveAttribute('style');
@@ -212,6 +212,6 @@ describe('Tag.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-tag-checkable-group'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-tag-checkable-group'));
   });
 });

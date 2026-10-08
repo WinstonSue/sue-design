@@ -2,14 +2,14 @@
 
 exports[`Transfer.Search > should show cross icon when input value exists 1`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
 >
   <span
-    class="ant-input-prefix"
+    class="sue-input-prefix"
   >
     <span
       aria-label="search"
-      class="anticon anticon-search"
+      class="sue-icon sue-icon-search"
       role="img"
     >
       <svg
@@ -28,21 +28,21 @@ exports[`Transfer.Search > should show cross icon when input value exists 1`] = 
     </span>
   </span>
   <input
-    class="ant-input"
+    class="sue-input"
     placeholder=""
     type="text"
     value=""
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon ant-input-clear-icon-hidden"
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -67,14 +67,14 @@ exports[`Transfer.Search > should show cross icon when input value exists 1`] = 
 
 exports[`Transfer.Search > should show cross icon when input value exists 2`] = `
 <span
-  class="ant-input-affix-wrapper ant-input-outlined css-var-root ant-input-css-var"
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
 >
   <span
-    class="ant-input-prefix"
+    class="sue-input-prefix"
   >
     <span
       aria-label="search"
-      class="anticon anticon-search"
+      class="sue-icon sue-icon-search"
       role="img"
     >
       <svg
@@ -93,21 +93,21 @@ exports[`Transfer.Search > should show cross icon when input value exists 2`] = 
     </span>
   </span>
   <input
-    class="ant-input"
+    class="sue-input"
     placeholder=""
     type="text"
     value="a"
   />
   <span
-    class="ant-input-suffix"
+    class="sue-input-suffix"
   >
     <button
-      class="ant-input-clear-icon"
+      class="sue-input-clear-icon"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg

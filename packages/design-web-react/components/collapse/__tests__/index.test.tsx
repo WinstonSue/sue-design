@@ -51,8 +51,8 @@ describe('Collapse', () => {
     const { container: small } = render(<Collapse size="small" />);
     const { container: large } = render(<Collapse size="large" />);
 
-    expect(small.querySelector('.ant-collapse')).toHaveClass('ant-collapse-small');
-    expect(large.querySelector('.ant-collapse')).toHaveClass('ant-collapse-large');
+    expect(small.querySelector('.sue-collapse')).toHaveClass('sue-collapse-small');
+    expect(large.querySelector('.sue-collapse')).toHaveClass('sue-collapse-large');
   });
 
   it('should keep the className of the expandIcon', () => {
@@ -90,12 +90,12 @@ describe('Collapse', () => {
         </Collapse.Panel>
       </Collapse>,
     );
-    expect(container.querySelector('.ant-collapse-item')).not.toHaveClass(
-      'ant-collapse-item-active',
+    expect(container.querySelector('.sue-collapse-item')).not.toHaveClass(
+      'sue-collapse-item-active',
     );
-    fireEvent.click(container.querySelector('.ant-collapse-header')!);
+    fireEvent.click(container.querySelector('.sue-collapse-header')!);
     await waitFakeTimer();
-    expect(container.querySelector('.ant-collapse-item')).toHaveClass('ant-collapse-item-active');
+    expect(container.querySelector('.sue-collapse-item')).toHaveClass('sue-collapse-item-active');
     jest.useRealTimers();
   });
 
@@ -107,7 +107,7 @@ describe('Collapse', () => {
         </Collapse.Panel>
       </Collapse>,
     );
-    fireEvent.click(container.querySelector('.ant-collapse-header')!);
+    fireEvent.click(container.querySelector('.sue-collapse-header')!);
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
@@ -169,7 +169,7 @@ describe('Collapse', () => {
 
     triggerAllTimer();
 
-    expect(container.querySelectorAll('.ant-motion-collapse').length).toBe(0);
+    expect(container.querySelectorAll('.sue-motion-collapse').length).toBe(0);
 
     spiedRAF.mockRestore();
     jest.useRealTimers();
@@ -195,8 +195,8 @@ describe('Collapse', () => {
     );
 
     expect(ref.current).toBe(container.firstChild);
-    expect(panelRef1.current).toBe(document.querySelectorAll('.ant-collapse-item')[0]);
-    expect(panelRef2.current).toBe(document.querySelectorAll('.ant-collapse-item')[1]);
+    expect(panelRef1.current).toBe(document.querySelectorAll('.sue-collapse-item')[0]);
+    expect(panelRef2.current).toBe(document.querySelectorAll('.sue-collapse-item')[1]);
   });
 
   it('Collapse.Panel usage', () => {
@@ -220,7 +220,7 @@ describe('Collapse', () => {
       </Collapse>,
     );
 
-    expect(container.querySelector('.ant-collapse-arrow')).toHaveAttribute(
+    expect(container.querySelector('.sue-collapse-arrow')).toHaveAttribute(
       'aria-label',
       'expanded',
     );
@@ -231,7 +231,7 @@ describe('Collapse', () => {
       </Collapse>,
     );
 
-    expect(container.querySelector('.ant-collapse-arrow')).toHaveAttribute(
+    expect(container.querySelector('.sue-collapse-arrow')).toHaveAttribute(
       'aria-label',
       'collapsed',
     );
@@ -259,8 +259,8 @@ describe('Collapse', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-collapse-panel')).toHaveStyle({
-      backgroundColor: 'var(--ant-collapse-borderless-content-bg)',
+    expect(container.querySelector('.sue-collapse-panel')).toHaveStyle({
+      backgroundColor: 'var(--sue-collapse-borderless-content-bg)',
     });
   });
 
@@ -285,8 +285,8 @@ describe('Collapse', () => {
         </Collapse>
       </ConfigProvider>,
     );
-    expect(container.querySelector('.ant-collapse-body')).toHaveStyle({
-      padding: 'var(--ant-collapse-borderless-content-padding)',
+    expect(container.querySelector('.sue-collapse-body')).toHaveStyle({
+      padding: 'var(--sue-collapse-borderless-content-padding)',
     });
   });
 
@@ -301,14 +301,14 @@ describe('Collapse', () => {
       consoleErrorSpy.mockRestore();
     });
     it.each([
-      { props: {}, expectedClass: 'ant-collapse-icon-placement-start' },
+      { props: {}, expectedClass: 'sue-collapse-icon-placement-start' },
       {
         props: { expandIconPlacement: 'start' },
-        expectedClass: 'ant-collapse-icon-placement-start',
+        expectedClass: 'sue-collapse-icon-placement-start',
       },
       {
         props: { expandIconPlacement: 'end' },
-        expectedClass: 'ant-collapse-icon-placement-end',
+        expectedClass: 'sue-collapse-icon-placement-end',
       },
     ])('should render with $expectedClass for %j', ({ props, expectedClass }) => {
       const { container } = render(
@@ -318,7 +318,7 @@ describe('Collapse', () => {
         />,
       );
 
-      expect(container.querySelector('.ant-collapse')).toHaveClass(expectedClass);
+      expect(container.querySelector('.sue-collapse')).toHaveClass(expectedClass);
       expect(consoleErrorSpy).not.toHaveBeenCalled();
     });
   });

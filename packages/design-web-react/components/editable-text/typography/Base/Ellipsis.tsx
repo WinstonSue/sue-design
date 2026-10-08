@@ -229,7 +229,6 @@ export default function EllipsisMeasure(props: EllipsisProps) {
     ) {
       const content = children(nodeList, false);
       // Limit the max line count to avoid scrollbar blink unless no need ellipsis
-      // https://github.com/ant-design/ant-design/issues/42958
       if ([STATUS_MEASURE_NO_NEED_ELLIPSIS, STATUS_MEASURE_NONE].includes(needEllipsis)) {
         return content;
       }

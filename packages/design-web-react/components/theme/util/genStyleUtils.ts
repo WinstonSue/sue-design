@@ -40,6 +40,7 @@ export const { genStyleHooks, genComponentStyleHook, genSubStyleComponent } = ge
   },
   getCommonStyle: genCommonStyle,
   getCompUnitless: (() => unitless) as GetCompUnitless<ComponentTokenMap, AliasToken>,
+  layer: { name: 'sue' },
 });
 
 type CssVarName = (name: string) => `--${string}`;

@@ -41,7 +41,7 @@ const data = [
 describe('Table.expand', () => {
   it('click to expand', () => {
     const { container, asFragment } = render(<Table columns={columns} dataSource={data} />);
-    fireEvent.click(container.querySelector('.ant-table-row-expand-icon')!);
+    fireEvent.click(container.querySelector('.sue-table-row-expand-icon')!);
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
@@ -56,11 +56,11 @@ describe('Table.expand', () => {
         }}
       />,
     );
-    fireEvent.click(container.querySelector('.ant-table-row-expand-icon')!);
-    expect(container.querySelector('.ant-table-row-expand-icon-expanded')).toBeTruthy();
+    fireEvent.click(container.querySelector('.sue-table-row-expand-icon')!);
+    expect(container.querySelector('.sue-table-row-expand-icon-expanded')).toBeTruthy();
 
-    fireEvent.click(container.querySelector('.ant-table-row-expand-icon')!);
-    expect(container.querySelector('.ant-table-row-expand-icon-collapsed')).toBeTruthy();
+    fireEvent.click(container.querySelector('.sue-table-row-expand-icon')!);
+    expect(container.querySelector('.sue-table-row-expand-icon-collapsed')).toBeTruthy();
   });
 
   it('show expandIcon', () => {
@@ -79,7 +79,7 @@ describe('Table.expand', () => {
   it('row indent padding should be 0px when indentSize defined as 0', () => {
     const { container } = render(<Table indentSize={0} columns={columns} dataSource={data} />);
 
-    fireEvent.click(container.querySelector('.ant-table-row-expand-icon')!);
+    fireEvent.click(container.querySelector('.sue-table-row-expand-icon')!);
 
     expect(container.querySelector<HTMLElement>('.indent-level-1')).toHaveStyle({
       paddingLeft: '0px',
@@ -89,7 +89,7 @@ describe('Table.expand', () => {
   it('has right aria-expanded state', () => {
     const { container } = render(<Table columns={columns} dataSource={data} />);
     expect(container.querySelector('[aria-expanded=false]')).toBeTruthy();
-    fireEvent.click(container.querySelector('.ant-table-row-expand-icon')!);
+    fireEvent.click(container.querySelector('.sue-table-row-expand-icon')!);
     expect(container.querySelector('[aria-expanded=true]')).toBeTruthy();
   });
 
@@ -110,7 +110,7 @@ describe('Table.expand', () => {
       const tdNodeList = container.querySelectorAll('tbody td');
 
       expect(tdNodeList[0].textContent).toBe('bamboo');
-      expect(tdNodeList[1].querySelector('.ant-table-row-expand-icon')).toBeTruthy();
+      expect(tdNodeList[1].querySelector('.sue-table-row-expand-icon')).toBeTruthy();
     });
 
     it('work with selection', () => {
@@ -126,9 +126,9 @@ describe('Table.expand', () => {
         />,
       );
       const tdNodeList = container.querySelectorAll('tbody td');
-      expect(tdNodeList[0].querySelector('.ant-checkbox-input')).toBeTruthy();
+      expect(tdNodeList[0].querySelector('.sue-checkbox-input')).toBeTruthy();
       expect(tdNodeList[1].textContent).toBe('bamboo');
-      expect(tdNodeList[2].querySelector('.ant-table-row-expand-icon')).toBeTruthy();
+      expect(tdNodeList[2].querySelector('.sue-table-row-expand-icon')).toBeTruthy();
     });
   });
 });

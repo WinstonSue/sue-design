@@ -243,6 +243,7 @@ const globalCode = computed(() => {
       <div class="cursor-pointer relative flex items-center justify-start leading-[40px] gap-2" @click="componentOpen = !componentOpen">
         <ChevronRight
           class="text-16px transition-all duration-300"
+          size="1em"
           :rotate="componentOpen ? 90 : 0" />
         <sue-flex class="text-16px font-bold" gap="small" justify="flex-start" align="center">
           {{ t('components.componentTokenTable.componentToken') }}
@@ -254,13 +255,13 @@ const globalCode = computed(() => {
               <div>
                 <pre dir="ltr" style="font-size: 12px;"><code dir="ltr">{{ componentCode }}</code></pre>
                 <a class="text-[#999]" :href="t('components.componentTokenTable.customizeTokenLink')" target="_blank" rel="noreferrer">
-                  <LinkIcon style="margin-inline-end: 4px;" />
+                  <LinkIcon size="1em" style="margin-inline-end: 4px;" />
                   {{ t('components.componentTokenTable.help') }}
                 </a>
               </div>
             </template>
             <span class="text-12px font-normal text-[#999]" @click.stop>
-              <CircleHelp style="margin-inline-end: 4px;" />
+              <CircleHelp size="1em" style="margin-inline-end: 4px;" />
               {{ t('components.componentTokenTable.help') }}
             </span>
           </sue-popover>
@@ -312,6 +313,7 @@ const globalCode = computed(() => {
       <div class="cursor-pointer relative flex items-center justify-start leading-[40px] gap-2" @click="globalOpen = !globalOpen">
         <ChevronRight
           class="text-16px transition-all duration-300"
+          size="1em"
           :rotate="globalOpen ? 90 : 0" />
         <sue-flex class="text-16px font-bold" gap="small" justify="flex-start" align="center">
           {{ t('components.componentTokenTable.globalToken') }}
@@ -323,13 +325,13 @@ const globalCode = computed(() => {
               <div>
                 <pre dir="ltr" style="font-size: 12px;"><code dir="ltr">{{ globalCode }}</code></pre>
                 <a class="text-[#999]" :href="t('components.componentTokenTable.customizeComponentTokenLink')" target="_blank" rel="noreferrer">
-                  <LinkIcon style="margin-inline-end: 4px;" />
+                  <LinkIcon size="1em" style="margin-inline-end: 4px;" />
                   {{ t('components.componentTokenTable.help') }}
                 </a>
               </div>
             </template>
             <span class="text-12px font-normal text-[#999]" @click.stop>
-              <CircleHelp style="margin-inline-end: 4px;" />
+              <CircleHelp size="1em" style="margin-inline-end: 4px;" />
               {{ t('components.componentTokenTable.help') }}
             </span>
           </sue-popover>

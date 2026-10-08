@@ -72,7 +72,6 @@ const App = React.forwardRef<HTMLElement, AppProps>((props, ref) => {
     [messageApi, notificationApi, ModalApi],
   );
 
-  // https://github.com/ant-design/ant-design/issues/48802#issuecomment-2097813526
   devUseWarning('App')(
     !(cssVarCls && component === false),
     'usage',

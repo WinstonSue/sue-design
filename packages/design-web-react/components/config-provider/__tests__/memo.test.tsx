@@ -8,7 +8,6 @@ interface Props {
   spy: () => void;
 }
 
-// https://github.com/ant-design/ant-design/issues/27617
 describe('ConfigProvider', () => {
   const Child: React.FC<Props> = ({ spy }) => {
     React.useEffect(() => spy());

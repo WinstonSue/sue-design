@@ -8,7 +8,7 @@ This guide explains how to use Sue Design with AI tools through Model Context Pr
 
 ## Official MCP Server
 
-Starting from [`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) v6.3.5, you can launch an official MCP server with the `antd mcp` command, providing 8 tools and 2 prompts for IDE integration.
+Starting from `@sue-design/cli` v6.3.5, you can launch an official MCP server with the `antd mcp` command, providing 8 tools and 2 prompts for IDE integration.
 
 ### Tools
 
@@ -37,7 +37,7 @@ Add the MCP server to your IDE configuration:
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "npx",
       "args": ["-y", "@sue-design/cli", "mcp"]
     }
@@ -50,7 +50,7 @@ Or if you have the CLI installed globally (`npm i -g @sue-design/cli`):
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "antd",
       "args": ["mcp"]
     }
@@ -58,12 +58,12 @@ Or if you have the CLI installed globally (`npm i -g @sue-design/cli`):
 }
 ```
 
-You can pin a specific antd version with additional args:
+You can pin a specific Sue Design version with additional args:
 
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "npx",
       "args": ["-y", "@sue-design/cli", "mcp", "--version", "5.20.0"]
     }
@@ -88,15 +88,15 @@ Supported clients are `claude`, `cursor`, `vscode`, and `codex`. Setup modes are
 
 | Tool | Description | Configuration |
 | --- | --- | --- |
-| **Cursor** | Add to `.cursor/mcp.json` or Settings → Features → MCP. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Windsurf** | Add to `~/.codeium/windsurf/mcp_config.json`. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Claude Code** | Add to `mcpServers` in Claude settings. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **VS Code** | Add to `.vscode/mcp.json` or Settings → MCP. [Documentation](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Codex** | Add to `.codex/mcp.json`. [Documentation](https://github.com/openai/codex) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Gemini CLI** | Add to MCP configuration. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Trae** | Add to MCP settings. [Documentation](https://www.trae.ai/docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Qoder** | Add to MCP configuration. [Documentation](https://docs.qoder.com/) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Neovate Code** | Configure MCP in settings or describe task with prompt. [Documentation](https://github.com/neovateai/neovate-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Cursor** | Add to `.cursor/mcp.json` or Settings → Features → MCP. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Windsurf** | Add to `~/.codeium/windsurf/mcp_config.json`. [Documentation](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Claude Code** | Add to `mcpServers` in Claude settings. [Documentation](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **VS Code** | Add to `.vscode/mcp.json` or Settings → MCP. [Documentation](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Codex** | Add to `.codex/mcp.json`. Documentation | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Gemini CLI** | Add to MCP configuration. [Documentation](https://ai.google.dev/gemini-api/docs?hl=en) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Trae** | Add to MCP settings. [Documentation](https://www.trae.ai/docs) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Qoder** | Add to MCP configuration. [Documentation](https://docs.qoder.com/) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Neovate Code** | Configure MCP in settings or describe task with prompt. Documentation | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
 
 ## Community MCP Server
 
@@ -126,13 +126,13 @@ Configuration:
 
 If your AI tool doesn't support MCP, you can use our [LLMs.txt](/docs/react/llms) support instead. We provide:
 
-- [llms.txt](https://ant.design/llms.txt) - Structured overview of all components
-- [llms-full.txt](https://ant.design/llms-full.txt) - Complete documentation with examples
+- llms.txt - Structured overview of all components
+- llms-full.txt - Complete documentation with examples
 
 ## Learn More
 
 - [Model Context Protocol Documentation](https://modelcontextprotocol.io/)
 - [Sue Design CLI](/docs/react/cli)
-- [@sue-design/cli on GitHub](https://github.com/sue-design/sue-design-cli)
+- @sue-design/cli on GitHub
 - [Sue Design LLMs.txt Guide](/docs/react/llms)
 - [@jzone-mcp/antd-components-mcp on npm](https://www.npmjs.com/package/@jzone-mcp/antd-components-mcp)

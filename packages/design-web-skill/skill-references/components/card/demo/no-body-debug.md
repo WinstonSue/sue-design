@@ -4,7 +4,7 @@
 
 ```vue
 <script setup lang="ts">
-const cover = 'https://api.dicebear.com/7.x/miniavs/svg?seed=8'
+const cover = '/demo/avatar.svg'
 </script>
 
 <template>

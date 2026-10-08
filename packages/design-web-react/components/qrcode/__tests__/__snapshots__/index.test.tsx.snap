@@ -3,11 +3,11 @@
 exports[`QRCode test custom status render 1`] = `
 <div>
   <div
-    class="ant-qrcode qrcode-expired css-var-root"
+    class="sue-qrcode qrcode-expired css-var-root"
     style="background-color: transparent; width: 160px; height: 160px;"
   >
     <div
-      class="ant-qrcode-cover"
+      class="sue-qrcode-cover"
     >
       <div
         class="custom-expired"
@@ -30,11 +30,11 @@ exports[`QRCode test custom status render 1`] = `
     />
   </div>
   <div
-    class="ant-qrcode qrcode-loading css-var-root"
+    class="sue-qrcode qrcode-loading css-var-root"
     style="background-color: transparent; width: 160px; height: 160px;"
   >
     <div
-      class="ant-qrcode-cover"
+      class="sue-qrcode-cover"
     >
       <div
         class="custom-loading"
@@ -49,11 +49,11 @@ exports[`QRCode test custom status render 1`] = `
     />
   </div>
   <div
-    class="ant-qrcode qrcode-scanned css-var-root"
+    class="sue-qrcode qrcode-scanned css-var-root"
     style="background-color: transparent; width: 160px; height: 160px;"
   >
     <div
-      class="ant-qrcode-cover"
+      class="sue-qrcode-cover"
     >
       <div
         class="custom-scanned"
@@ -75,7 +75,7 @@ exports[`QRCode test rtl render component should be rendered correctly in RTL di
 exports[`QRCode test should correct render 1`] = `
 <div>
   <div
-    class="ant-qrcode css-var-root"
+    class="sue-qrcode css-var-root"
     style="background-color: transparent; width: 160px; height: 160px;"
   >
     <canvas

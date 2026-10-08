@@ -71,7 +71,7 @@ const items: MenuItemType[] = [
         </div>
       </sue-layout-content>
       <sue-layout-footer class="fixed-footer">
-        Antdv Next ©{{ year }} Created by Ant UED
+        Sue Design ©{{ year }} Created by Sue Design
       </sue-layout-footer>
     </sue-layout>
   </sue-layout>

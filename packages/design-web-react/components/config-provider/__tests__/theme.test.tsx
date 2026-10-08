@@ -33,8 +33,8 @@ describe('ConfigProvider.Theme', () => {
 
     await waitFakeTimer();
 
-    expect(document.querySelector('.ant-modal-css-var')).toHaveStyle({
-      '--ant-color-primary': '#00b96b',
+    expect(document.querySelector('.sue-modal-css-var')).toHaveStyle({
+      '--sue-color-primary': '#00b96b',
     });
   });
 
@@ -110,7 +110,7 @@ describe('ConfigProvider.Theme', () => {
     ).map((item) => item?.innerHTML ?? '');
     expect(
       dynamicStyles.some(
-        (style) => style.includes('.ant-input-number') && style.includes('width:50.1234px'),
+        (style) => style.includes('.sue-input-number') && style.includes('width:50.1234px'),
       ),
     ).toBeTruthy();
   });
@@ -126,7 +126,7 @@ describe('ConfigProvider.Theme', () => {
 
     const addon = container.querySelector('.test-addon')!;
     expect(addon).toHaveStyle({
-      '--ant-color-text': '#0000FF',
+      '--sue-color-text': '#0000FF',
     });
   });
 
@@ -227,9 +227,9 @@ describe('ConfigProvider.Theme', () => {
 
       expect(button).toHaveClass('foo');
       expect(button).toHaveStyle({
-        '--ant-color-text': 'rgba(0,0,0,0.88)',
-        '--ant-btn-shadow': 'var(--ant-button-default-shadow)',
-        'border-radius': 'var(--ant-border-radius)',
+        '--sue-color-text': 'rgba(0,0,0,0.88)',
+        '--sue-btn-shadow': 'var(--sue-button-default-shadow)',
+        'border-radius': 'var(--sue-border-radius)',
       });
     });
 
@@ -250,15 +250,15 @@ describe('ConfigProvider.Theme', () => {
 
       expect(fooBtn).toHaveClass('foo');
       expect(fooBtn).toHaveStyle({
-        '--ant-color-text': 'rgba(0,0,0,0.88)',
-        '--ant-btn-shadow': 'var(--ant-button-default-shadow)',
-        'border-radius': 'var(--ant-border-radius)',
+        '--sue-color-text': 'rgba(0,0,0,0.88)',
+        '--sue-btn-shadow': 'var(--sue-button-default-shadow)',
+        'border-radius': 'var(--sue-border-radius)',
       });
 
       expect(barBtn).toHaveClass('bar');
       expect(barBtn).toHaveStyle({
         '--bar-color-text': 'rgba(0,0,0,0.88)',
-        '--ant-btn-shadow': 'var(--bar-button-default-shadow)',
+        '--sue-btn-shadow': 'var(--bar-button-default-shadow)',
         'border-radius': 'var(--bar-border-radius)',
       });
     });
@@ -351,10 +351,10 @@ describe('ConfigProvider.Theme', () => {
 
       const select = container.querySelector('.select-foo')!;
       expect(select).toHaveStyle({
-        '--ant-color-primary': '#1890ff',
-        '--ant-select-option-selected-color': '#000',
-        '--ant-select-option-selected-font-weight': '600',
-        '--ant-select-z-index-popup': '1050',
+        '--sue-color-primary': '#1890ff',
+        '--sue-select-option-selected-color': '#000',
+        '--sue-select-option-selected-font-weight': '600',
+        '--sue-select-z-index-popup': '1050',
       });
     });
   });

@@ -67,7 +67,7 @@ describe('ConfigProvider.Form', () => {
         jest.runAllTimers();
       });
 
-      expect(container.querySelector('.ant-form-item-explain')).toHaveTextContent('请输入姓名');
+      expect(container.querySelector('.sue-form-item-explain')).toHaveTextContent('请输入姓名');
     });
 
     it('set locale zhCN and set form validateMessages one item, other use default message', async () => {
@@ -90,7 +90,7 @@ describe('ConfigProvider.Form', () => {
         jest.runAllTimers();
       });
 
-      const explains = Array.from(container.querySelectorAll('.ant-form-item-explain'));
+      const explains = Array.from(container.querySelectorAll('.sue-form-item-explain'));
 
       expect(explains[0]).toHaveTextContent('必须');
       expect(explains[explains.length - 1]).toHaveTextContent('年龄必须等于17');
@@ -103,7 +103,7 @@ describe('ConfigProvider.Form', () => {
           max: '${label} 最大值为 ${max}',
           /**
            * Intentionally not filling `range` to test default message
-           * default: https://github.com/ant-design/ant-design/blob/12596a06f2ff88d8a27e72f6f9bac7c63a0b2ece/components/locale/en_US.ts#L123
+ * default:
            */
           // range:
         },
@@ -140,16 +140,15 @@ describe('ConfigProvider.Form', () => {
         jest.runAllTimers();
       });
 
-      expect(container.querySelectorAll('.ant-form-item-explain')).toHaveLength(2);
-      expect(container.querySelectorAll('.ant-form-item-explain')[0]).toHaveTextContent(
+      expect(container.querySelectorAll('.sue-form-item-explain')).toHaveLength(2);
+      expect(container.querySelectorAll('.sue-form-item-explain')[0]).toHaveTextContent(
         'rate 最大值为 5',
       );
-      expect(container.querySelectorAll('.ant-form-item-explain')[1]).toHaveTextContent(
+      expect(container.querySelectorAll('.sue-form-item-explain')[1]).toHaveTextContent(
         'age must be between 18-99',
       );
     });
 
-    // https://github.com/ant-design/ant-design/issues/43210
     it('should merge parent ConfigProvider validateMessages', async () => {
       const MyForm = () => (
         <Form>
@@ -180,7 +179,7 @@ describe('ConfigProvider.Form', () => {
 
       await waitFakeTimer();
 
-      expect(container.querySelectorAll('.ant-form-item-explain-error')).toHaveLength(3);
+      expect(container.querySelectorAll('.sue-form-item-explain-error')).toHaveLength(3);
       expect(getAllByText('Please enter Name')).toHaveLength(1);
       expect(getAllByText('Required')).toHaveLength(2);
     });
@@ -212,7 +211,7 @@ describe('ConfigProvider.Form', () => {
           </Form>
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-form-item-no-colon')).toBeTruthy();
+      expect(container.querySelector('.sue-form-item-no-colon')).toBeTruthy();
     });
 
     it('set colon default', () => {
@@ -225,7 +224,7 @@ describe('ConfigProvider.Form', () => {
           </Form>
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-form-item-no-colon')).toBeFalsy();
+      expect(container.querySelector('.sue-form-item-no-colon')).toBeFalsy();
     });
   });
 
@@ -240,7 +239,7 @@ describe('ConfigProvider.Form', () => {
           </Form>
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-form-item-label-left')).toBeTruthy();
+      expect(container.querySelector('.sue-form-item-label-left')).toBeTruthy();
     });
 
     it('form labelAlign should override ConfigProvider labelAlign', () => {
@@ -253,7 +252,7 @@ describe('ConfigProvider.Form', () => {
           </Form>
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-form-item-label-left')).toBeFalsy();
+      expect(container.querySelector('.sue-form-item-label-left')).toBeFalsy();
     });
   });
 
@@ -268,7 +267,7 @@ describe('ConfigProvider.Form', () => {
           </Form>
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-form-item-label-wrap')).toBeTruthy();
+      expect(container.querySelector('.sue-form-item-label-wrap')).toBeTruthy();
     });
 
     it('form labelWrap should override ConfigProvider labelWrap', () => {
@@ -281,7 +280,7 @@ describe('ConfigProvider.Form', () => {
           </Form>
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-form-item-label-wrap')).toBeFalsy();
+      expect(container.querySelector('.sue-form-item-label-wrap')).toBeFalsy();
     });
   });
 

@@ -31,7 +31,7 @@ const onChange: UploadEmits['change'] = (info) => {
   <sue-upload
     v-model:file-list="fileList"
     name="file"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :headers="{
       authorization: 'authorization-text',
     }"

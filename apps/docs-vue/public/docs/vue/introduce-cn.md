@@ -1,13 +1,11 @@
-# Ant Design of Vue
+# Sue Design
 
-`@sue/design-web-vue` 是基于 Ant Design 设计体系的 Vue 实现，提供了丰富的高质量 Vue 组件，帮助开发者快速构建现代化的 Web 应用。
+`@sue/design-web-vue` 是基于 Sue Design 设计体系的 Vue 实现，提供了丰富的高质量 Vue 组件，帮助开发者快速构建现代化的 Web 应用。
 
 <div class="pic-plus">
-  <img width="150" draggable="false" src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"/>
-  <span>+</span>
   <img width="150" draggable="false" src="../../../assets/vue.svg"/>
   <span>=</span>
-  <img width="190" draggable="false" src="../../../assets/antdv-next.svg"/>
+  <img width="190" draggable="false" src="../../../assets/sue-design.svg"/>
 </div>
 
 ---
@@ -17,7 +15,7 @@
 - 🌈 提炼自企业级中后台产品的交互语言和视觉风格。
 - 📦 开箱即用的高质量 Vue3 组件。
 - 🛡 使用 TypeScript 开发，提供完整的类型定义文件。
-- ⚙️ 共享<a href="https://ant.design/docs/resources-cn" target="_blank" rel="noopener noreferrer"> Ant Design of React </a>设计资源体系。
+- ⚙️ 与 Sue Design React 共享设计资源体系。
 - 🌍 数十个国际化语言支持。
 - 🎨 深入每个细节的主题定制能力。
 
@@ -27,7 +25,7 @@
 - 支持服务端渲染。
 - [Electron](https://www.electronjs.org/)
 
-| [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/edge/edge_48x48.png" alt="Edge" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Edge | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" alt="Firefox" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Firefox | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" alt="Chrome" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Chrome | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/safari/safari_48x48.png" alt="Safari" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Safari | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/opera/opera_48x48.png" alt="Opera" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Opera | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/electron/electron_48x48.png" alt="Electron" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Electron |
+| Edge | Firefox | Chrome | Safari | Opera | Electron |
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
@@ -35,15 +33,13 @@
 
 ## 版本
 
-- 稳定版：[![npm package](https://img.shields.io/npm/v/antdv-next.svg?style=flat-square)](https://www.npmjs.org/package/antdv-next)
-
 ## 安装
 
 ### 使用 npm 或 yarn 或 pnpm 或 bun 安装
 
 **我们推荐使用 [npm](https://www.npmjs.com/) 或 [yarn] 或 [pnpm](https://pnpm.io/zh/) 或 [bun](https://bun.sh/) 的方式进行开发**，不仅可在开发环境轻松调试，也可放心地在生产环境打包部署使用，享受整个生态圈和工具链带来的诸多好处。
 
-<InstallDependencies npm='$ npm install @sue/design-web-vue --save' yarn='$ yarn add @sue/design-web-vue' pnpm='$ pnpm install @sue/design-web-vue --save' bun='$ bun add @sue/design-web-vue'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-vue @sue/design-spec --save' yarn='$ yarn add @sue/design-web-vue @sue/design-spec' pnpm='$ pnpm install @sue/design-web-vue @sue/design-spec --save' bun='$ bun add @sue/design-web-vue @sue/design-spec'></InstallDependencies>
 
 如果你的网络环境不佳，推荐使用 [cnpm]。
 

@@ -30,11 +30,9 @@ describe('Pagination', () => {
 
   it('should automatically be small when size is not specified', async () => {
     const { container } = render(<Pagination responsive />);
-    expect(container.querySelector('ul')?.className.includes('ant-pagination-mini')).toBe(true);
+    expect(container.querySelector('ul')?.className.includes('sue-pagination-mini')).toBe(true);
   });
 
-  // https://github.com/ant-design/ant-design/issues/24913
-  // https://github.com/ant-design/ant-design/issues/24501
   it('should onChange called when pageSize change', () => {
     const onChange = jest.fn();
     const onShowSizeChange = jest.fn();
@@ -47,10 +45,10 @@ describe('Pagination', () => {
       />,
     );
 
-    fireEvent.mouseDown(container.querySelector('.ant-select')!);
+    fireEvent.mouseDown(container.querySelector('.sue-select')!);
 
-    expect(container.querySelectorAll('.ant-select-item-option').length).toBe(4);
-    fireEvent.click(container.querySelectorAll('.ant-select-item-option')[1]);
+    expect(container.querySelectorAll('.sue-select-item-option').length).toBe(4);
+    fireEvent.click(container.querySelectorAll('.sue-select-item-option')[1]);
     expect(onChange).toHaveBeenCalledWith(1, 20);
   });
 
@@ -69,7 +67,7 @@ describe('Pagination', () => {
     );
     expect(container.querySelectorAll('.custom-select').length).toBeTruthy();
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Pagination] `selectComponentClass` is not official api which will be removed.',
+      'Warning: [sue: Pagination] `selectComponentClass` is not official api which will be removed.',
     );
 
     errorSpy.mockRestore();
@@ -92,7 +90,7 @@ describe('Pagination', () => {
         </ConfigProvider>,
       );
       expect(asFragment().firstChild).toMatchSnapshot();
-      expect(container.querySelectorAll('.ant-select-lg').length).toBe(1);
+      expect(container.querySelectorAll('.sue-select-lg').length).toBe(1);
     });
 
     it('should follow ConfigProvider variant for quick jumper input', () => {
@@ -102,23 +100,23 @@ describe('Pagination', () => {
         </ConfigProvider>,
       );
 
-      expect(container.querySelector('.ant-pagination')).toHaveClass('ant-pagination-filled');
-      expect(container.querySelector('.ant-pagination-options-quick-jumper input')).toBeTruthy();
+      expect(container.querySelector('.sue-pagination')).toHaveClass('sue-pagination-filled');
+      expect(container.querySelector('.sue-pagination-options-quick-jumper input')).toBeTruthy();
     });
   });
 
   describe('should support align props', () => {
     it('should support align to start', () => {
       const { container } = render(<Pagination align="start" />);
-      expect(container.querySelector('.ant-pagination-start')).toBeTruthy();
+      expect(container.querySelector('.sue-pagination-start')).toBeTruthy();
     });
     it('should support align to center', () => {
       const { container } = render(<Pagination align="center" />);
-      expect(container.querySelector('.ant-pagination-center')).toBeTruthy();
+      expect(container.querySelector('.sue-pagination-center')).toBeTruthy();
     });
     it('should support align to end', () => {
       const { container } = render(<Pagination align="end" />);
-      expect(container.querySelector('.ant-pagination-end')).toBeTruthy();
+      expect(container.querySelector('.sue-pagination-end')).toBeTruthy();
     });
   });
 
@@ -134,6 +132,6 @@ describe('Pagination', () => {
     );
 
     // Expect `input` is `readonly`
-    expect(container.querySelector('.ant-select input')).toHaveAttribute('readonly');
+    expect(container.querySelector('.sue-select input')).toHaveAttribute('readonly');
   });
 });

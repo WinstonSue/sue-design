@@ -7,7 +7,7 @@ const App: React.FC = () => {
       <Image
         width={100}
         alt="blur preview"
-        src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+        src="/demo/placeholder.svg"
         preview={{
           mask: { blur: true },
           cover: (
@@ -20,7 +20,7 @@ const App: React.FC = () => {
       <Image
         alt="Dimmed mask preview"
         width={100}
-        src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+        src="/demo/logo.svg"
         preview={{
           cover: (
             <Space vertical align="center">
@@ -32,7 +32,7 @@ const App: React.FC = () => {
       <Image
         width={100}
         alt="No mask preview"
-        src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
+        src="/demo/logo-alt.svg"
         preview={{
           mask: false,
           cover: (

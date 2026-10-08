@@ -30,17 +30,17 @@ describe('Transfer.Semantic', () => {
     };
 
     const semanticsStructure: Record<string, [selector: string, count: number]> = {
-      root: ['.ant-transfer', 1],
-      section: ['.ant-transfer-section', 2],
-      header: ['.ant-transfer-list-header', 2],
-      title: ['.ant-transfer-list-title', 2],
-      body: ['.ant-transfer-list-body', 2],
-      list: ['.ant-transfer-list-content', 2],
-      item: ['.ant-transfer-list-item', mockData.length],
-      itemIcon: ['.ant-transfer-list-item-icon', mockData.length],
-      itemContent: ['.ant-transfer-list-item-content', mockData.length],
-      footer: ['.ant-transfer-list-footer', 2],
-      actions: ['.ant-transfer-action', 1],
+      root: ['.sue-transfer', 1],
+      section: ['.sue-transfer-section', 2],
+      header: ['.sue-transfer-list-header', 2],
+      title: ['.sue-transfer-list-title', 2],
+      body: ['.sue-transfer-list-body', 2],
+      list: ['.sue-transfer-list-content', 2],
+      item: ['.sue-transfer-list-item', mockData.length],
+      itemIcon: ['.sue-transfer-list-item-icon', mockData.length],
+      itemContent: ['.sue-transfer-list-item-content', mockData.length],
+      footer: ['.sue-transfer-list-footer', 2],
+      actions: ['.sue-transfer-action', 1],
     };
 
     const styles = {
@@ -186,6 +186,6 @@ describe('Transfer.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-transfer'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-transfer'));
   });
 });

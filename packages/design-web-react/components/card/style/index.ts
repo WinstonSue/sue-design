@@ -2,7 +2,7 @@ import { unit } from '@ant-design/cssinjs';
 import type { CSSProperties } from 'react';
 import type { CSSObject } from '@ant-design/cssinjs';
 
-import { clearFix, resetComponent, textEllipsis } from '../../style';
+import { clearFix, resetComponent, resetLucideSvg, textEllipsis } from '../../style';
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal';
 import { genStyleHooks, mergeToken } from '../../theme/internal';
 
@@ -247,6 +247,18 @@ const genCardActionsStyle: GenerateStyle<CardToken, CSSObject> = (token) => {
         [`> ${iconCls}`]: {
           fontSize: cardActionsIconSize,
           lineHeight: unit(token.calc(cardActionsIconSize).mul(token.lineHeight).equal()),
+        },
+
+        '> svg': {
+          ...resetLucideSvg(),
+          fontSize: cardActionsIconSize,
+          color: token.colorIcon,
+          cursor: 'pointer',
+          transition: `color ${token.motionDurationMid}`,
+
+          '&:hover': {
+            color: token.colorPrimary,
+          },
         },
       },
 

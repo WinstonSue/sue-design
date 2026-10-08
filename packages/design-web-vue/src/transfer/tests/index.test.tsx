@@ -494,7 +494,7 @@ describe('transfer', () => {
     expect(notFound).toHaveLength(2)
 
     expect(consoleErrorSpy).not.toHaveBeenCalledWith(
-      'Warning: [antd: Transfer] `notFoundContent` and `searchPlaceholder` will be removed, please use `locale` instead.',
+      'Warning: [sue: Transfer] `notFoundContent` and `searchPlaceholder` will be removed, please use `locale` instead.',
     )
 
     consoleErrorSpy.mockRestore()

@@ -31,7 +31,7 @@ const App: React.FC = () => (
       <Button type="dashed" icon={<SearchIcon  />}>
         Search
       </Button>
-      <Button icon={<SearchIcon  />} href="https://www.google.com" target="_blank" />
+      <Button icon={<SearchIcon  />} href="#" target="_blank" />
     </Flex>
   </Flex>
 );

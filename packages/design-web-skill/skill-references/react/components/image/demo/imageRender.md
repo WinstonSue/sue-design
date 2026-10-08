@@ -16,12 +16,12 @@ const App: React.FC = () => (
           muted
           width="100%"
           controls
-          src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*uYT7SZwhJnUAAAAAAAAAAAAADgCCAQ"
+          src="/demo/placeholder.svg"
         />
       ),
       actionsRender: () => null,
     }}
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
   />
 );
 

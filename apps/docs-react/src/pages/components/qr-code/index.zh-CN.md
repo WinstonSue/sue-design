@@ -30,7 +30,7 @@ group:
 
 通用属性参考：[通用属性](/docs/react/common-props)
 
-> 自 `antd@5.1.0` 版本开始提供该组件。
+> 自 `Sue Design@5.1.0` 版本开始提供该组件。
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | :-- | :-- | :-- | :-- | :-- | --- |

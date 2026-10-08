@@ -1,16 +1,16 @@
 # 其他
 
-以下整理了一些 Sue Design 社区常见的问题和官方答复，在提问之前建议找找有没有类似的问题。此外我们也维护了一个反馈较多 [FAQ issues 标签](http://u.ant.design/faq) 亦可参考。
+以下整理了一些 Sue Design 社区常见的问题和官方答复，在提问之前建议找找有没有类似的问题。此外我们也维护了一个反馈较多 FAQ issues 标签 亦可参考。
 
 ---
 
-## `undefined` 和 `null` 在 `antd` 的受控组件中有区别吗？
+## `undefined` 和 `null` 在 `Sue Design` 的受控组件中有区别吗？
 
-**有区别。antd 约定：`undefined` 是非受控的标志，`null` 作为显式的受控空值。**
+**有区别。Sue Design 约定：`undefined` 是非受控的标志，`null` 作为显式的受控空值。**
 
 在输入元素中，React 认为 `undefined` 和 `null` 都属于非受控的标志。当 `value` 由非空值转化为 `undefined` 或 `null` 时，组件不再受控，这通常是一些意外情况发生的原因。
 
-但在 antd 中，我们定义 `undefined` 为非受控的标志，而 `null` 则作为显式的受控空值。为的是处理 `value` 为复杂数据类型时的清空（如 `allowClear`）置 `value` 为空值等场景。如果需要让组件受控且希望将 `value` 置为空值，请将 `value` 设置为 `null`。
+但在 Sue Design 中，我们定义 `undefined` 为非受控的标志，而 `null` 则作为显式的受控空值。为的是处理 `value` 为复杂数据类型时的清空（如 `allowClear`）置 `value` 为空值等场景。如果需要让组件受控且希望将 `value` 置为空值，请将 `value` 设置为 `null`。
 
 注意：对于类 `Select` 组件的 `options`，我们**强烈不建议**使用 `undefined` 和 `null` 作为 `option` 中的 `value`，请使用 `string | number` 作为 `option` 的 `value`。
 
@@ -28,7 +28,7 @@
 
 可以参考 [Select 属性](/components/select-cn#select-props)
 
-相关 issue：[#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
+相关 issue：#3487 #3438
 
 ## `Select Dropdown DatePicker TimePicker Popover Popconfirm` 会跟随滚动条上下移动？
 
@@ -36,7 +36,7 @@
 
 并且保证 parentElement 是 `position: relative` 或 `position: absolute`。
 
-相关 issue：[#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
+相关 issue：#3487 #3438
 
 ## 如何修改 Sue Design 的默认主题？
 
@@ -44,7 +44,7 @@
 
 ## 如何修改 Sue Design 组件的默认样式？
 
-你可以覆盖它们的样式，但是我们不推荐这么做。antd 是一系列 React 组件，但同样是一套设计规范。
+你可以覆盖它们的样式，但是我们不推荐这么做。Sue Design 是一系列 React 组件，但同样是一套设计规范。
 
 ## 如何使用其他时间日期库如 Moment.js？
 
@@ -56,7 +56,7 @@
 
 ## 为什么修改组件传入的对象或数组属性组件不会更新？
 
-antd 内部会对 props 进行浅比较实现性能优化。当状态变更，你总是应该传递一个新的对象。具体请参考 [React 的文档](https://zh-hans.react.dev/learn/thinking-in-react)
+Sue Design 内部会对 props 进行浅比较实现性能优化。当状态变更，你总是应该传递一个新的对象。具体请参考 [React 的文档](https://zh-hans.react.dev/learn/thinking-in-react)
 
 ## 当我设置了 `Input`/`Select` 等的 `value` 时它就无法修改了。
 
@@ -66,56 +66,47 @@ antd 内部会对 props 进行浅比较实现性能优化。当状态变更，�
 
 尝试使用 [Space](/components/space-cn) 组件来使他们对齐。
 
-## antd 覆盖了我的全局样式！
+## Sue Design 覆盖了我的全局样式！
 
-是的，antd 在设计的时候就是用来开发一个完整的应用的，为了方便，我们覆盖了一些全局样式，现在还不能移除，想要了解更多请追踪 [这个 issue](https://github.com/sue-design/sue-design/issues/4331)，或者参考这个教程 [How to avoid modifying global styles?](/docs/react/customize-theme-cn#how-to-avoid-modifying-global-styles)
+是的，Sue Design 在设计的时候就是用来开发一个完整的应用的，为了方便，我们覆盖了一些全局样式，现在还不能移除，想要了解更多请追踪 这个 issue，或者参考这个教程 [How to avoid modifying global styles?](/docs/react/customize-theme-cn#how-to-avoid-modifying-global-styles)
 
-## 我没法安装 `antd` 和 `antd` 的依赖，顺便提一句，我在中国大陆。
+## 我没法安装 `Sue Design` 和 `Sue Design` 的依赖，顺便提一句，我在中国大陆。
 
 那啥，试试 [npmmirror 国内镜像](https://npmmirror.com) 和 [cnpm](https://github.com/cnpm/cnpm)。
 
 ## 我在 package.json 里将 `dependencies.antd` 添加到了 git repository 中，但是没有用。
 
-当然没用了，请使用 npm 安装 `antd`。
+当然没用了，请使用 npm 安装 `Sue Design`。
 
 ## `message` 和 `notification` 是小写的，但是其他的组件都是首字母大写的，这是手滑吗？
 
 不，因为 `message` 是一个函数，而不是一个 React 组件。
 
-## `antd` 在移动端体验不佳。
+## `Sue Design` 在移动端体验不佳。
 
-请浏览 [Sue Design Mobile](http://mobile.ant.design) 以了解详情，`antd` 并非针对移动端设计。你可以试试 [react-component](https://github.com/react-component/)，其中带有 'm-' 'rn-' 前缀的库是为移动端设计的。
+请浏览 Sue Design Mobile 以了解详情，`Sue Design` 并非针对移动端设计。你可以试试 [react-component](https://github.com/react-component/)，其中带有 'm-' 'rn-' 前缀的库是为移动端设计的。
 
-## `antd` 是否有国内镜像？
+## `Sue Design` 是否有国内镜像？
 
-有的，你可以访问 https://sue-design.antgroup.com/index-cn 。
+当前文档站即为官方站点，没有单独的国内镜像。
 
-| 产品/版本         | 地址                                      |
-| ----------------- | ----------------------------------------- |
-| Sue Design 5.x    | https://sue-design.antgroup.com           |
-| Sue Design 4.x    | https://4x-sue-design.antgroup.com        |
-| Sue Design Mobile | https://sue-design-mobile.antgroup.com/zh |
-| Sue Design Mini   | https://sue-design-mini.antgroup.com      |
-| Sue Design Charts | https://sue-design-charts.antgroup.com    |
-| AntV              | https://antv.antgroup.com                 |
+## `Sue Design` 可以像 `React` 那样使用单文件引入吗？
 
-## `antd` 可以像 `React` 那样使用单文件引入吗？
-
-可以，[你可以用 script 标签引入](https://ant.design/docs/react/introduce-cn#%E6%B5%8F%E8%A7%88%E5%99%A8%E5%BC%95%E5%85%A5)。但是我们推荐使用 `npm` 来引入 `antd`，这样维护起来更简单方便。
+可以，你可以用 script 标签引入。但是我们推荐使用 `npm` 来引入 `Sue Design`，这样维护起来更简单方便。
 
 ## 在我的网络环境下没法获取到 `icon` 文件。
 
 功能图标请直接从 `lucide-react` 按名称导入 SVG 组件，不再使用 iconfont，也不需要从组件库引入图标。
 
-## 如何拓展 antd 的组件？
+## 如何拓展 Sue Design 的组件？
 
-如果你需要一些 antd 没有包含的功能，你可以尝试通过 [HOC](https://gist.github.com/sebmarkbage/ef0bf1f338a7182b6775) 拓展 antd 的组件。 [更多](https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750#.eeu8q01s1)
+如果你需要一些 Sue Design 没有包含的功能，你可以尝试通过 [HOC](https://gist.github.com/sebmarkbage/ef0bf1f338a7182b6775) 拓展 Sue Design 的组件。 [更多](https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750#.eeu8q01s1)
 
-antd 对新增组件需求会进行严格的讨论，以防止 API 腐败而变为[历史债务](/docs/blog/historical-debt)。antd 侧对于 API 也更倾向于提供原子化的能力使开发者可以更灵活的定制自己所需要的功能。
+Sue Design 对新增组件需求会进行严格的讨论，以防止 API 腐败而变为[历史债务](/docs/blog/historical-debt)。Sue Design 侧对于 API 也更倾向于提供原子化的能力使开发者可以更灵活的定制自己所需要的功能。
 
 ## 如何获取未导出的属性定义？
 
-antd 会透出基本组件定义。对于未透出属性，你可以通过 antd 提供的工具类型来获取。例如：
+Sue Design 会透出基本组件定义。对于未透出属性，你可以通过 Sue Design 提供的工具类型来获取。例如：
 
 ```tsx
 import type { Checkbox, CheckboxProps, GetProp, GetProps, GetRef, Input } from '@sue/design-web-react';
@@ -134,7 +125,7 @@ type InputRef = GetRef<typeof Input>;
 
 请尝试使用 [ConfigProvider](/components/config-provider-cn#config-provider-demo-locale) 组件来包裹你的应用。
 
-如果日期组件的国际化仍未生效，请配置 `dayjs.locale('zh-cn')` 并**检查你本地的 `dayjs` 版本和 `antd` 依赖的 `dayjs` 版本是否一致**。
+如果日期组件的国际化仍未生效，请配置 `dayjs.locale('zh-cn')` 并**检查你本地的 `dayjs` 版本和 `Sue Design` 依赖的 `dayjs` 版本是否一致**。
 
 ## 为什么时间类组件的国际化 locale 设置不生效？
 
@@ -154,7 +145,7 @@ dayjs.locale('zh-cn');
 npm ls dayjs
 ```
 
-一般来说，如果项目中依赖的 dayjs 版本和 [antd 依赖的 dayjs 版本](https://github.com/sue-design/sue-design/blob/7dfc80504a36cf8952cd732a1d0c137a16d56fd4/package.json#L125) 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。
+一般来说，如果项目中依赖的 dayjs 版本和 Sue Design 依赖的 dayjs 版本 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。
 
 ## 开启了 Content Security Policy (CSP) 如何处理动态样式？
 
@@ -165,15 +156,15 @@ npm ls dayjs
 在业务开发中，你可能有年份选择，月份范围选择，周范围选择等需求，此时你给现有组件增加了 `mode` 属性，却发现无法进行点击选择行为，面板也不会关闭。如果给面板添加 `disabledDate` 也不会相应禁用对应的年/月/周。
 
 - 重现链接：https://codesandbox.io/s/dank-brook-v1csy
-- 相同 issue：[#15572](https://github.com/sue-design/sue-design/issues/15572)、[#16436](https://github.com/sue-design/sue-design/issues/16436)、[#11938](https://github.com/sue-design/sue-design/issues/11938)、[#11735](https://github.com/sue-design/sue-design/issues/11735)、[#11586](https://github.com/sue-design/sue-design/issues/11586)、[#10425](https://github.com/sue-design/sue-design/issues/10425)、[#11053](https://github.com/sue-design/sue-design/issues/11053)
+- 相同 issue：#15572、#16436、#11938、#11735、#11586、#10425、#11053
 
-就像 [这个回复](https://github.com/sue-design/sue-design/issues/15572#issuecomment-475476135) 里解释的一样，这是因为 `<DatePicker mode="year" />` 不等于 `YearPicker`，`<RangePicker mode="month" />` 不等于 `MonthRangePicker`。 `mode` 属性是在 antd 3.0 时，为了控制面板展现状态而添加的属性，以支持[展示时间面板](https://github.com/sue-design/sue-design/issues/5190)等需求而添加的。`mode` 只会简单的改变当前显示的面板，不会修改默认的交互行为（比如 DatePicker 依然是点击日才会完成选择并关闭面板）。
+就像 这个回复 里解释的一样，这是因为 `<DatePicker mode="year" />` 不等于 `YearPicker`，`<RangePicker mode="month" />` 不等于 `MonthRangePicker`。 `mode` 属性是在 Sue Design 3.0 时，为了控制面板展现状态而添加的属性，以支持展示时间面板等需求而添加的。`mode` 只会简单的改变当前显示的面板，不会修改默认的交互行为（比如 DatePicker 依然是点击日才会完成选择并关闭面板）。
 
-同样的，`disabledDate` 对于任何 `<DatePicker />` 也只会针对**日面板**生效，[并不会对 `<DatePicker mode="year/month" />` 上的年/月面板生效](https://github.com/sue-design/sue-design/issues/9008#issuecomment-358554118)。
+同样的，`disabledDate` 对于任何 `<DatePicker />` 也只会针对**日面板**生效，并不会对 `<DatePicker mode="year/month" />` 上的年/月面板生效。
 
 :::success{title=解决办法} 你可以参照 [这篇文章](https://juejin.im/post/5cf65c366fb9a07eca6968f9) 或者 [这篇文章](https://www.cnblogs.com/zyl-Tara/p/10197177.html) 里的做法，利用 `mode` 和 `onPanelChange` 等方法去封装一个 `YearPicker` 等组件。
 
-另外我们已经在 [antd@4.0](https://github.com/sue-design/sue-design/issues/16911) 中直接[添加了更多相关日期组件](https://github.com/sue-design/sue-design/issues/4524#issuecomment-480576884)来支持这些需求，现在不再需要使用 `mode="year|month"`，而是直接可以用 `YearPicker` `MonthPicker`，并且 `disabledDate` 也可以正确作用于这些 Picker。:::
+另外我们已经在 Sue Design@4.0 中直接添加了更多相关日期组件来支持这些需求，现在不再需要使用 `mode="year|month"`，而是直接可以用 `YearPicker` `MonthPicker`，并且 `disabledDate` 也可以正确作用于这些 Picker。:::
 
 ## ConfigProvider 设置 `prefixCls` 后，message/notification/Modal.confirm 生成的节点样式丢失了？
 
@@ -199,7 +190,7 @@ message/notification/Modal.confirm 等静态方法不同于 `<Button />` 的渲�
 
 ## CSS-in-JS 与 tailwindcss 优先级冲突？
 
-同上，你可以调整 antd 样式优先级以覆盖。相关 issue: [#38794](https://github.com/sue-design/sue-design/issues/38794)
+同上，你可以调整 Sue Design 样式优先级以覆盖。相关 issue: #38794
 
 ## CSS-in-JS 如何与 Shadow DOM 一同使用？
 
@@ -227,26 +218,19 @@ import { ConfigProvider } from '@sue/design-web-react';
 
 ## 如何正确的拼写 Sue Design？
 
-| 拼写 | 用法 | 发音 |
-| --- | --- | --- |
-| ✅ **Sue Design** | 用空格分隔的首字母大写单词，指代设计语言 | - |
-| ✅ **antd** | 全小写，指代 React UI 组件库 | <audio controls src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ"></audio> |
-| ✅ **ant.design** | 指 ant.design 网站 | - |
+| 拼写 | 用法 |
+| --- | --- |
+| ✅ **Sue Design** | 用空格分隔的首字母大写单词，指代设计语言与组件库 |
 
 下面是一些典型的错误例子：
 
-- ❌ AntD
-- ❌ Ant-D
-- ❌ antD
-- ❌ Antd
-- ❌ ant design
-- ❌ AntDesign
-- ❌ antdesign
-- ❌ Antdesign
+- ❌ Suedesign
+- ❌ sue-design（指代产品名时）
+- ❌ SUE DESIGN
 
 ## 你们有接受捐助的渠道吗，比如支付宝或者微信支付？
 
-[https://opencollective.com/sue-design](https://opencollective.com/sue-design)
+#
 
 ## 使用表单组件的 `setFieldsValue` 方法如果对象类型中含有 `null` 时 TS 类型报错
 
@@ -279,19 +263,19 @@ export default () => {
 
 如果 `strictNullChecks` 的值被设置为 `true` 就会出现上述问题，如果你确定项目中可以不需要这个检测配置（查看[strictNullChecks](https://www.typescriptlang.org/zh/tsconfig#strictNullChecks)判断是否需要该配置），可以尝试改为 `false` 关闭控制严格检查功能。但如果你确实需要开启这个功能，那么，你可以在设计类型时，使用其他类型替代 `null` 以避免出现这种情况。
 
-## 为什么 antd 不处理浏览器缩放遇到的精度问题？
+## 为什么 Sue Design 不处理浏览器缩放遇到的精度问题？
 
 不同浏览器对缩放的渲染行为不同，修复一个浏览器的精度问题往往会导致其他浏览器出现问题。此外，缩放相关的精度问题通常出现在极端缩放级别下，这在常规使用中并不常见。渲染不一致的问题源于浏览器在缩放操作期间计算和渲染元素的方式，包括亚像素渲染、舍入差异和布局重新计算。解决这些问题需要大量的浏览器特定代码，这会对性能和可维护性产生负面影响，并且这些代码也可能因浏览器版本更新而失效。
 
-## 使用 Next.js 的 App Router 时 antd 组件报错
+## 使用 Next.js 的 App Router 时 Sue Design 组件报错
 
-如果你在使用 Next.js 的 App Router，当你使用 antd 中某些组件提供的子组件，如：`Select.Option`、`Form.Item`、`Typography.Title` 等，可能会出现如下报错：
+如果你在使用 Next.js 的 App Router，当你使用 Sue Design 中某些组件提供的子组件，如：`Select.Option`、`Form.Item`、`Typography.Title` 等，可能会出现如下报错：
 
 ```bash
 Error: Cannot access .Option on the server. You cannot dot into a client module from a server component. You can only pass the imported name through.
 ```
 
-目前这个问题需要[等待 Next.js 官方给出解决方案](https://github.com/vercel/next.js/issues/51593)，在此之前，如果你需要在使用 App router 的页面中使用子组件，目前有两种变通方法：
+目前这个问题需要等待 Next.js 官方给出解决方案，在此之前，如果你需要在使用 App router 的页面中使用子组件，目前有两种变通方法：
 
 - 创建一个包裹组件，提取所需的子组件并重新导出。以 `Typography` 组件为例，代码大概像这样：
 

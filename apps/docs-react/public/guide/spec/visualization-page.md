@@ -83,7 +83,7 @@ When decision-makers need an overview and the option to gain further insights vi
 
 Key indicator, scorecard, filter, chart.
 
-#### [Monitor Dashboards](https://preview.pro.ant.design/dashboard/monitor)
+#### Monitor Dashboards
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/antfincdn/Ls0j%26N%24i4A/4fcb4e43-5b33-4f3e-83ee-07b308c192ff.png">

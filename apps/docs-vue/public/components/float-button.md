@@ -335,7 +335,7 @@ import { CircleHelp } from '@lucide/vue'
 <template>
   <sue-float-button shape="circle" style="inset-inline-end: calc(24px + 70px + 70px)" :badge="{ dot: true }" />
   <sue-float-button-group shape="circle" style="inset-inline-end: calc(24px + 70px)">
-    <sue-float-button href="https://antdv-next.com" :badge="{ count: 5, color: 'blue' }">
+    <sue-float-button href="#" :badge="{ count: 5, color: 'blue' }">
       <template #tooltip>
         <div>Custom badge color</div>
       </template>
@@ -395,7 +395,7 @@ const stylesFn: FloatButtonProps['styles'] = (info) => {
     <sue-float-button
       type="primary"
       :classes="classes"
-      href="https://ant.design/index-cn"
+      href="#"
       :styles="stylesFn"
     >
       <template #tooltip>

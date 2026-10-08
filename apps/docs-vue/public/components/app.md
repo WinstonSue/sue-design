@@ -63,7 +63,7 @@ import MyPage2 from './myPage2.vue'
   const showNotification = () => {
     notification.info({
       message: `Notification topLeft`,
-      description: 'Hello, Antdv Next!!',
+      description: 'Hello, Sue Design!!',
       placement: 'topLeft',
     });
   };
@@ -84,7 +84,7 @@ import MyPage2 from './myPage2.vue'
   const showNotification = () => {
     notification.info({
       title: 'Notification',
-      description: 'Hello, Antdv Next!!',
+      description: 'Hello, Sue Design!!',
     });
   };
 </script>

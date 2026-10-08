@@ -16,8 +16,8 @@ const { token } = useToken()
 
 <template>
   <sue-space>
-    <sue-qrcode value="https://www.@sue/design-web-vue.com" :color="token.colorSuccessText" />
-    <sue-qrcode value="https://www.@sue/design-web-vue.com" :color="token.colorInfoText" :bg-color="token.colorBgLayout" />
+    <sue-qrcode value="https://design.example" :color="token.colorSuccessText" />
+    <sue-qrcode value="https://design.example" :color="token.colorInfoText" :bg-color="token.colorBgLayout" />
   </sue-space>
 </template>
 ```

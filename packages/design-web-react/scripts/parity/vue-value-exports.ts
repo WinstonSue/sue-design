@@ -149,6 +149,7 @@ export const VUE_INDEX_VALUE_EXPORTS = [
   'theme',
   'version',
   'useBreakpoint',
+  'StyleProvider',
 ] as const
 
 /**

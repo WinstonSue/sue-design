@@ -30,9 +30,9 @@ describe('Checkbox.Semantic', () => {
       </Checkbox>,
     );
 
-    const rootElement = container.querySelector<HTMLElement>('.ant-checkbox-wrapper');
-    const iconElement = container.querySelector<HTMLElement>('.ant-checkbox');
-    const labelElement = container.querySelector<HTMLElement>('.ant-checkbox-label');
+    const rootElement = container.querySelector<HTMLElement>('.sue-checkbox-wrapper');
+    const iconElement = container.querySelector<HTMLElement>('.sue-checkbox');
+    const labelElement = container.querySelector<HTMLElement>('.sue-checkbox-label');
 
     expect(rootElement).toHaveClass(customClassNames.root);
     expect(iconElement).toHaveClass(customClassNames.icon);
@@ -72,9 +72,9 @@ describe('Checkbox.Semantic', () => {
       </Checkbox>,
     );
 
-    const rootElement = container.querySelector<HTMLElement>('.ant-checkbox-wrapper');
-    const iconElement = container.querySelector<HTMLElement>('.ant-checkbox');
-    const labelElement = container.querySelector<HTMLElement>('.ant-checkbox-label');
+    const rootElement = container.querySelector<HTMLElement>('.sue-checkbox-wrapper');
+    const iconElement = container.querySelector<HTMLElement>('.sue-checkbox');
+    const labelElement = container.querySelector<HTMLElement>('.sue-checkbox-label');
 
     expect(rootElement).toHaveClass('enabled-checkbox');
     expect(iconElement).toHaveClass('enabled-icon');
@@ -102,7 +102,7 @@ describe('Checkbox.Semantic', () => {
       </Checkbox>,
     );
 
-    const rootElement = container.querySelector<HTMLElement>('.ant-checkbox-wrapper');
+    const rootElement = container.querySelector<HTMLElement>('.sue-checkbox-wrapper');
     expect(rootElement).toHaveClass('checked-checkbox');
   });
   it('should follow root style priority', () => {
@@ -119,6 +119,6 @@ describe('Checkbox.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-checkbox-wrapper'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-checkbox-wrapper'));
   });
 });

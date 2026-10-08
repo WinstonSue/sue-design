@@ -29,7 +29,7 @@ const semantics = computed(() => [
     <template #default="{ classes }">
       <div style="width: 100%">
         <sue-input-password
-          default-value="Hello, Antdv-Next"
+          default-value="Hello, Sue Design"
           show-count
           :classes="classes"
         >

@@ -260,7 +260,7 @@ function showLoading() {
 </template>
 ```
 ### 额外操作
-在 Antdv Next 规范中，操作按钮建议放在抽屉的右上角，可以使用 `extra` 属性来实现。
+在 Sue Design 规范中，操作按钮建议放在抽屉的右上角，可以使用 `extra` 属性来实现。
 ```vue
 <script setup lang="ts">
 import type { DrawerProps } from '@sue/design-web-vue'
@@ -617,11 +617,11 @@ const DescriptionItem = defineComponent({
   <ul class="user-list">
     <li v-for="item in users" :key="item.id" class="user-list-item">
       <div class="user-meta">
-        <sue-avatar src="https://gw.alipayobjects.com/zos/rmsportal/BiazfanxmamNRoxxVxka.png" />
+        <sue-avatar src="/demo/avatar.svg" />
         <div>
-          <a href="https://ant.design/index-cn">
+          <a href="#">
             {{ item.name }}
-          </a>
+          </a> 
           <div class="user-desc">
             {{ item.description }}
           </div>
@@ -715,9 +715,9 @@ const DescriptionItem = defineComponent({
       </sue-col>
       <sue-col :span="12">
         <DescriptionItem title="Supervisor">
-          <a href="https://ant.design">
+          <a href="#">
             Lin
-          </a>
+          </a> 
         </DescriptionItem>
       </sue-col>
     </sue-row>

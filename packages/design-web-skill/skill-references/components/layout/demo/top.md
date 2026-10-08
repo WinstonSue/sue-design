@@ -55,7 +55,7 @@ const breadcrumbItems: BreadcrumbItemType[] = [
       </div>
     </sue-layout-content>
     <sue-layout-footer class="demo-footer">
-      Antdv Next ©{{ year }} Created by Ant UED
+      Sue Design ©{{ year }} Created by Sue Design
     </sue-layout-footer>
   </sue-layout>
 </template>

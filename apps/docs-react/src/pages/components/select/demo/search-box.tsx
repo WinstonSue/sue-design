@@ -16,20 +16,16 @@ function fetchData(val: string, callback: (data: OptionItem[]) => void) {
   }
   currentValue = val;
 
-  const params = new URLSearchParams({ code: 'utf-8', q: val });
-
   const fake = () => {
-    fetch(`https://suggest.taobao.com/sug?${params.toString()}`)
-      .then((response) => response.json())
-      .then(({ result }) => {
-        if (currentValue === val) {
-          const options = (result as string[][]).map((item) => ({
-            value: item[0],
-            label: item[0],
-          }));
-          callback(options);
-        }
-      });
+    if (currentValue !== val) {
+      return;
+    }
+    callback(
+      Array.from({ length: 5 }, (_, index) => {
+        const label = `${val} option ${index + 1}`;
+        return { value: label, label };
+      }),
+    );
   };
 
   if (val) {

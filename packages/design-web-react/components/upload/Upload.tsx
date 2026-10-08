@@ -394,9 +394,8 @@ const InternalUpload: React.ForwardRefRenderFunction<UploadRef, UploadProps> = (
   delete rcUploadProps.style;
 
   // Remove id to avoid open by label when trigger is hidden
-  // !children: https://github.com/ant-design/ant-design/issues/14298
-  // disabled: https://github.com/ant-design/ant-design/issues/16478
-  //           https://github.com/ant-design/ant-design/issues/24197
+ // !children:
+ // disabled:
   if (!children || mergedDisabled) {
     delete rcUploadProps.id;
   }

@@ -2,7 +2,7 @@
 
 exports[`Table.filter clearFilters should support params 1`] = `
 <div
-  class="ant-dropdown-custom-view"
+  class="sue-dropdown-custom-view"
   id="customFilter"
 >
   <button
@@ -58,7 +58,7 @@ exports[`Table.filter clearFilters should support params 1`] = `
 
 exports[`Table.filter override custom filter correctly 1`] = `
 <div
-  class="ant-dropdown-custom-view"
+  class="sue-dropdown-custom-view"
   id="customFilter"
 >
   <span
@@ -86,7 +86,7 @@ exports[`Table.filter override custom filter correctly 1`] = `
 
 exports[`Table.filter renders custom content correctly 1`] = `
 <div
-  class="ant-table-filter-dropdown"
+  class="sue-table-filter-dropdown"
   role="presentation"
 >
   <div
@@ -99,46 +99,46 @@ exports[`Table.filter renders custom content correctly 1`] = `
 
 exports[`Table.filter renders custom filter icon as ReactNode 1`] = `
 <div
-  class="css-var-root ant-table-css-var ant-table-wrapper"
+  class="css-var-root sue-table-css-var sue-table-wrapper"
 >
   <div
     aria-busy="false"
     aria-live="polite"
-    class="ant-spin css-var-root"
+    class="sue-spin css-var-root"
   >
     <div
-      class="ant-spin-container"
+      class="sue-spin-container"
     >
       <div
-        class="ant-table css-var-root ant-table-css-var"
+        class="sue-table css-var-root sue-table-css-var"
       >
         <div
-          class="ant-table-container"
+          class="sue-table-container"
         >
           <div
-            class="ant-table-content"
+            class="sue-table-content"
           >
             <table
               style="table-layout: auto;"
             >
               <thead
-                class="ant-table-thead"
+                class="sue-table-thead"
               >
                 <tr>
                   <th
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                     scope="col"
                   >
                     <div
-                      class="ant-table-filter-column"
+                      class="sue-table-filter-column"
                     >
                       <span
-                        class="ant-table-column-title"
+                        class="sue-table-column-title"
                       >
                         Name
                       </span>
                       <span
-                        class="ant-dropdown-trigger ant-table-filter-trigger"
+                        class="sue-dropdown-trigger sue-table-filter-trigger"
                         role="button"
                         tabindex="-1"
                       >
@@ -151,44 +151,44 @@ exports[`Table.filter renders custom filter icon as ReactNode 1`] = `
                 </tr>
               </thead>
               <tbody
-                class="ant-table-tbody"
+                class="sue-table-tbody"
               >
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="0"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Jack
                   </td>
                 </tr>
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="1"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Lucy
                   </td>
                 </tr>
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="2"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Tom
                   </td>
                 </tr>
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="3"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Jerry
                   </td>
@@ -205,46 +205,46 @@ exports[`Table.filter renders custom filter icon as ReactNode 1`] = `
 
 exports[`Table.filter renders custom filter icon as string correctly 1`] = `
 <div
-  class="css-var-root ant-table-css-var ant-table-wrapper"
+  class="css-var-root sue-table-css-var sue-table-wrapper"
 >
   <div
     aria-busy="false"
     aria-live="polite"
-    class="ant-spin css-var-root"
+    class="sue-spin css-var-root"
   >
     <div
-      class="ant-spin-container"
+      class="sue-spin-container"
     >
       <div
-        class="ant-table css-var-root ant-table-css-var"
+        class="sue-table css-var-root sue-table-css-var"
       >
         <div
-          class="ant-table-container"
+          class="sue-table-container"
         >
           <div
-            class="ant-table-content"
+            class="sue-table-content"
           >
             <table
               style="table-layout: auto;"
             >
               <thead
-                class="ant-table-thead"
+                class="sue-table-thead"
               >
                 <tr>
                   <th
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                     scope="col"
                   >
                     <div
-                      class="ant-table-filter-column"
+                      class="sue-table-filter-column"
                     >
                       <span
-                        class="ant-table-column-title"
+                        class="sue-table-column-title"
                       >
                         Name
                       </span>
                       <span
-                        class="ant-dropdown-trigger ant-table-filter-trigger"
+                        class="sue-dropdown-trigger sue-table-filter-trigger"
                         role="button"
                         tabindex="-1"
                       >
@@ -255,44 +255,44 @@ exports[`Table.filter renders custom filter icon as string correctly 1`] = `
                 </tr>
               </thead>
               <tbody
-                class="ant-table-tbody"
+                class="sue-table-tbody"
               >
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="0"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Jack
                   </td>
                 </tr>
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="1"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Lucy
                   </td>
                 </tr>
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="2"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Tom
                   </td>
                 </tr>
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="3"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Jerry
                   </td>
@@ -317,69 +317,69 @@ exports[`Table.filter renders custom filter icon correctly 1`] = `
 
 exports[`Table.filter renders custom filter icon with right Tooltip title 1`] = `
 <div
-  class="css-var-root ant-table-css-var ant-table-wrapper"
+  class="css-var-root sue-table-css-var sue-table-wrapper"
 >
   <div
     aria-busy="false"
     aria-live="polite"
-    class="ant-spin css-var-root"
+    class="sue-spin css-var-root"
   >
     <div
-      class="ant-spin-container"
+      class="sue-spin-container"
     >
       <div
-        class="ant-table css-var-root ant-table-css-var"
+        class="sue-table css-var-root sue-table-css-var"
       >
         <div
-          class="ant-table-container"
+          class="sue-table-container"
         >
           <div
-            class="ant-table-content"
+            class="sue-table-content"
           >
             <table
               style="table-layout: auto;"
             >
               <thead
-                class="ant-table-thead"
+                class="sue-table-thead"
               >
                 <tr>
                   <th
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                     scope="col"
                   >
                     <div
-                      class="ant-table-filter-column"
+                      class="sue-table-filter-column"
                     >
                       <span
-                        class="ant-table-column-title"
+                        class="sue-table-column-title"
                       >
                         Name
                       </span>
                       <span
-                        class="ant-dropdown-trigger ant-table-filter-trigger"
+                        class="sue-dropdown-trigger sue-table-filter-trigger"
                         role="button"
                         tabindex="-1"
                       >
                         <span
                           aria-describedby="test-id"
-                          class="ant-tooltip-open"
+                          class="sue-tooltip-open"
                         >
                           Tooltip
                         </span>
                         <div
-                          class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-root ant-tooltip-placement-top"
+                          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-root sue-tooltip-placement-top"
                           style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
                         >
                           <div
-                            class="ant-tooltip-arrow"
+                            class="sue-tooltip-arrow"
                             style="position: absolute; bottom: 0px; left: 0px;"
                           >
                             <span
-                              class="ant-tooltip-arrow-content"
+                              class="sue-tooltip-arrow-content"
                             />
                           </div>
                           <div
-                            class="ant-tooltip-container"
+                            class="sue-tooltip-container"
                             id="test-id"
                             role="tooltip"
                           >
@@ -392,44 +392,44 @@ exports[`Table.filter renders custom filter icon with right Tooltip title 1`] = 
                 </tr>
               </thead>
               <tbody
-                class="ant-table-tbody"
+                class="sue-table-tbody"
               >
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="0"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Jack
                   </td>
                 </tr>
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="1"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Lucy
                   </td>
                 </tr>
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="2"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Tom
                   </td>
                 </tr>
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="3"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Jerry
                   </td>
@@ -446,52 +446,52 @@ exports[`Table.filter renders custom filter icon with right Tooltip title 1`] = 
 
 exports[`Table.filter renders filter correctly 1`] = `
 <div
-  class="css-var-root ant-table-css-var ant-table-wrapper"
+  class="css-var-root sue-table-css-var sue-table-wrapper"
 >
   <div
     aria-busy="false"
     aria-live="polite"
-    class="ant-spin css-var-root"
+    class="sue-spin css-var-root"
   >
     <div
-      class="ant-spin-container"
+      class="sue-spin-container"
     >
       <div
-        class="ant-table css-var-root ant-table-css-var"
+        class="sue-table css-var-root sue-table-css-var"
       >
         <div
-          class="ant-table-container"
+          class="sue-table-container"
         >
           <div
-            class="ant-table-content"
+            class="sue-table-content"
           >
             <table
               style="table-layout: auto;"
             >
               <thead
-                class="ant-table-thead"
+                class="sue-table-thead"
               >
                 <tr>
                   <th
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                     scope="col"
                   >
                     <div
-                      class="ant-table-filter-column"
+                      class="sue-table-filter-column"
                     >
                       <span
-                        class="ant-table-column-title"
+                        class="sue-table-column-title"
                       >
                         Name
                       </span>
                       <span
-                        class="ant-dropdown-trigger ant-table-filter-trigger"
+                        class="sue-dropdown-trigger sue-table-filter-trigger"
                         role="button"
                         tabindex="-1"
                       >
                         <span
                           aria-label="filter"
-                          class="anticon anticon-filter"
+                          class="sue-icon sue-icon-filter"
                           role="img"
                         >
                           <svg
@@ -514,44 +514,44 @@ exports[`Table.filter renders filter correctly 1`] = `
                 </tr>
               </thead>
               <tbody
-                class="ant-table-tbody"
+                class="sue-table-tbody"
               >
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="0"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Jack
                   </td>
                 </tr>
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="1"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Lucy
                   </td>
                 </tr>
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="2"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Tom
                   </td>
                 </tr>
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="3"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Jerry
                   </td>
@@ -568,32 +568,32 @@ exports[`Table.filter renders filter correctly 1`] = `
 
 exports[`Table.filter renders menu correctly 1`] = `
 <div
-  class="ant-table-filter-dropdown"
+  class="sue-table-filter-dropdown"
   role="presentation"
 >
   <ul
-    class="ant-dropdown-menu ant-dropdown-menu-root ant-dropdown-menu-vertical ant-dropdown-menu-light css-var-root ant-dropdown-css-var css-var-root ant-dropdown-menu-css-var"
+    class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-root sue-dropdown-css-var css-var-root sue-dropdown-menu-css-var"
     data-menu-list="true"
     role="menu"
     tabindex="0"
   >
     <li
-      class="ant-dropdown-menu-item"
+      class="sue-dropdown-menu-item"
       data-menu-id="rc-menu-uuid-boy"
       role="menuitem"
       tabindex="-1"
     >
       <span
-        class="ant-dropdown-menu-title-content"
+        class="sue-dropdown-menu-title-content"
       >
         <label
-          class="ant-checkbox-wrapper css-var-root ant-checkbox-css-var"
+          class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
         >
           <span
-            class="ant-checkbox ant-wave-target"
+            class="sue-checkbox sue-wave-target"
           >
             <input
-              class="ant-checkbox-input"
+              class="sue-checkbox-input"
               type="checkbox"
             />
           </span>
@@ -604,22 +604,22 @@ exports[`Table.filter renders menu correctly 1`] = `
       </span>
     </li>
     <li
-      class="ant-dropdown-menu-item"
+      class="sue-dropdown-menu-item"
       data-menu-id="rc-menu-uuid-girl"
       role="menuitem"
       tabindex="-1"
     >
       <span
-        class="ant-dropdown-menu-title-content"
+        class="sue-dropdown-menu-title-content"
       >
         <label
-          class="ant-checkbox-wrapper css-var-root ant-checkbox-css-var"
+          class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
         >
           <span
-            class="ant-checkbox ant-wave-target"
+            class="sue-checkbox sue-wave-target"
           >
             <input
-              class="ant-checkbox-input"
+              class="sue-checkbox-input"
               type="checkbox"
             />
           </span>
@@ -630,29 +630,29 @@ exports[`Table.filter renders menu correctly 1`] = `
       </span>
     </li>
     <li
-      class="ant-dropdown-menu-submenu ant-dropdown-menu-submenu-vertical"
+      class="sue-dropdown-menu-submenu sue-dropdown-menu-submenu-vertical"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-title-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-dropdown-menu-submenu-title"
+        class="sue-dropdown-menu-submenu-title"
         data-menu-id="rc-menu-uuid-title"
         role="menuitem"
         tabindex="-1"
       >
         <span
-          class="ant-dropdown-menu-title-content"
+          class="sue-dropdown-menu-title-content"
         >
           Title
         </span>
         <span
-          class="ant-dropdown-menu-submenu-expand-icon ant-dropdown-menu-submenu-arrow"
+          class="sue-dropdown-menu-submenu-expand-icon sue-dropdown-menu-submenu-arrow"
         >
           <span
             aria-label="right"
-            class="anticon anticon-right ant-dropdown-menu-submenu-arrow-icon"
+            class="sue-icon sue-icon-right sue-dropdown-menu-submenu-arrow-icon"
             role="img"
           >
             <svg
@@ -678,10 +678,10 @@ exports[`Table.filter renders menu correctly 1`] = `
     style="display: none;"
   />
   <div
-    class="ant-table-filter-dropdown-btns"
+    class="sue-table-filter-dropdown-btns"
   >
     <button
-      class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm"
+      class="sue-btn css-var-root sue-btn-link sue-btn-color-link sue-btn-variant-link sue-btn-sm"
       disabled=""
       type="button"
     >
@@ -690,7 +690,7 @@ exports[`Table.filter renders menu correctly 1`] = `
       </span>
     </button>
     <button
-      class="ant-btn css-var-root ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm"
+      class="sue-btn css-var-root sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm"
       type="button"
     >
       <span>
@@ -703,32 +703,32 @@ exports[`Table.filter renders menu correctly 1`] = `
 
 exports[`Table.filter renders radio filter correctly 1`] = `
 <div
-  class="ant-table-filter-dropdown"
+  class="sue-table-filter-dropdown"
   role="presentation"
 >
   <ul
-    class="ant-dropdown-menu ant-dropdown-menu-root ant-dropdown-menu-vertical ant-dropdown-menu-light css-var-root ant-dropdown-css-var css-var-root ant-dropdown-menu-css-var"
+    class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-root sue-dropdown-css-var css-var-root sue-dropdown-menu-css-var"
     data-menu-list="true"
     role="menu"
     tabindex="0"
   >
     <li
-      class="ant-dropdown-menu-item"
+      class="sue-dropdown-menu-item"
       data-menu-id="rc-menu-uuid-boy"
       role="menuitem"
       tabindex="-1"
     >
       <span
-        class="ant-dropdown-menu-title-content"
+        class="sue-dropdown-menu-title-content"
       >
         <label
-          class="ant-radio-wrapper css-var-root ant-radio-css-var"
+          class="sue-radio-wrapper css-var-root sue-radio-css-var"
         >
           <span
-            class="ant-radio ant-wave-target"
+            class="sue-radio sue-wave-target"
           >
             <input
-              class="ant-radio-input"
+              class="sue-radio-input"
               type="radio"
             />
           </span>
@@ -739,22 +739,22 @@ exports[`Table.filter renders radio filter correctly 1`] = `
       </span>
     </li>
     <li
-      class="ant-dropdown-menu-item"
+      class="sue-dropdown-menu-item"
       data-menu-id="rc-menu-uuid-girl"
       role="menuitem"
       tabindex="-1"
     >
       <span
-        class="ant-dropdown-menu-title-content"
+        class="sue-dropdown-menu-title-content"
       >
         <label
-          class="ant-radio-wrapper css-var-root ant-radio-css-var"
+          class="sue-radio-wrapper css-var-root sue-radio-css-var"
         >
           <span
-            class="ant-radio ant-wave-target"
+            class="sue-radio sue-wave-target"
           >
             <input
-              class="ant-radio-input"
+              class="sue-radio-input"
               type="radio"
             />
           </span>
@@ -765,29 +765,29 @@ exports[`Table.filter renders radio filter correctly 1`] = `
       </span>
     </li>
     <li
-      class="ant-dropdown-menu-submenu ant-dropdown-menu-submenu-vertical"
+      class="sue-dropdown-menu-submenu sue-dropdown-menu-submenu-vertical"
       role="none"
     >
       <div
         aria-controls="rc-menu-uuid-title-popup"
         aria-expanded="false"
         aria-haspopup="true"
-        class="ant-dropdown-menu-submenu-title"
+        class="sue-dropdown-menu-submenu-title"
         data-menu-id="rc-menu-uuid-title"
         role="menuitem"
         tabindex="-1"
       >
         <span
-          class="ant-dropdown-menu-title-content"
+          class="sue-dropdown-menu-title-content"
         >
           Title
         </span>
         <span
-          class="ant-dropdown-menu-submenu-expand-icon ant-dropdown-menu-submenu-arrow"
+          class="sue-dropdown-menu-submenu-expand-icon sue-dropdown-menu-submenu-arrow"
         >
           <span
             aria-label="right"
-            class="anticon anticon-right ant-dropdown-menu-submenu-arrow-icon"
+            class="sue-icon sue-icon-right sue-dropdown-menu-submenu-arrow-icon"
             role="img"
           >
             <svg
@@ -813,10 +813,10 @@ exports[`Table.filter renders radio filter correctly 1`] = `
     style="display: none;"
   />
   <div
-    class="ant-table-filter-dropdown-btns"
+    class="sue-table-filter-dropdown-btns"
   >
     <button
-      class="ant-btn css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm"
+      class="sue-btn css-var-root sue-btn-link sue-btn-color-link sue-btn-variant-link sue-btn-sm"
       disabled=""
       type="button"
     >
@@ -825,7 +825,7 @@ exports[`Table.filter renders radio filter correctly 1`] = `
       </span>
     </button>
     <button
-      class="ant-btn css-var-root ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm"
+      class="sue-btn css-var-root sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm"
       type="button"
     >
       <span>

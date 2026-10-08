@@ -9,7 +9,7 @@ import React from 'react';
 import { Button, Upload } from '@sue/design-web-react';
 
 const App: React.FC = () => (
-  <Upload action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload" directory>
+  <Upload action="/upload" directory>
     <Button icon={<UploadIcon  />}>Upload Directory</Button>
   </Upload>
 );

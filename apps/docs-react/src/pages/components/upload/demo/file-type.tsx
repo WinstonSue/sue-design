@@ -22,13 +22,13 @@ const App: React.FC = () => {
       uid: '-2',
       name: 'pdf.pdf',
       status: 'done',
-      url: 'http://cdn07.foxitsoftware.cn/pub/foxit/cpdf/FoxitCompanyProfile.pdf',
+      url: '/demo/sample.pdf',
     },
     {
       uid: '-3',
       name: 'doc.doc',
       status: 'done',
-      url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.doc',
+      url: '/demo/sample.doc',
     },
     {
       uid: '-4',
@@ -95,7 +95,7 @@ const App: React.FC = () => {
   return (
     <>
       <Upload
-        action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+        action="/upload"
         listType="picture-card"
         fileList={fileList}
         onPreview={handlePreview}

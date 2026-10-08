@@ -250,7 +250,7 @@ describe('message.hooks', () => {
 
     expect(document.querySelector('.bamboo')).toBeFalsy();
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Message] You are calling notice in render which will break in React 18 concurrent mode. Please trigger in effect instead.',
+      'Warning: [sue: Message] You are calling notice in render which will break in React 18 concurrent mode. Please trigger in effect instead.',
     );
 
     errorSpy.mockRestore();
@@ -268,7 +268,7 @@ describe('message.hooks', () => {
     render(<Demo />);
 
     const styleText = extractStyle(cache, true);
-    expect(styleText).not.toContain('.ant-message');
+    expect(styleText).not.toContain('.sue-message');
   });
 
   it('component fontSize should work', () => {
@@ -291,11 +291,11 @@ describe('message.hooks', () => {
 
     render(<Demo />);
 
-    const msg = document.querySelector('.ant-message-css-var');
+    const msg = document.querySelector('.sue-message-css-var');
 
     expect(msg).toBeTruthy();
     expect(msg).toHaveStyle({
-      '--ant-font-size': '20px',
+      '--sue-font-size': '20px',
     });
   });
 
@@ -370,26 +370,26 @@ describe('message.hooks', () => {
     it('should pause the timer when pauseOnHover is true', async () => {
       render(<Demo pauseOnHover />);
       fireEvent.click(document.querySelector('button')!);
-      expect(document.querySelector('.ant-message-notice')).toBeInTheDocument();
-      fireEvent.mouseEnter(document.querySelector('.ant-message-notice-wrapper')!);
+      expect(document.querySelector('.sue-message-notice')).toBeInTheDocument();
+      fireEvent.mouseEnter(document.querySelector('.sue-message-notice-wrapper')!);
       await waitFakeTimer(16, 188);
-      expect(document.querySelector('.ant-message-notice')).toBeInTheDocument();
-      fireEvent.mouseLeave(document.querySelector('.ant-message-notice-wrapper')!);
+      expect(document.querySelector('.sue-message-notice')).toBeInTheDocument();
+      fireEvent.mouseLeave(document.querySelector('.sue-message-notice-wrapper')!);
       await waitFakeTimer(16, 187);
-      expect(document.querySelector('.ant-message-fade-leave')).toBeFalsy();
+      expect(document.querySelector('.sue-message-fade-leave')).toBeFalsy();
       await waitFakeTimer(16, 1);
-      expect(document.querySelector('.ant-message-fade-leave')).toBeTruthy();
+      expect(document.querySelector('.sue-message-fade-leave')).toBeTruthy();
     });
 
     it('should not pause the timer when pauseOnHover is false', async () => {
       render(<Demo pauseOnHover={false} />);
       fireEvent.click(document.querySelector('button')!);
-      expect(document.querySelector('.ant-message-notice')).toBeInTheDocument();
-      fireEvent.mouseEnter(document.querySelector('.ant-message-notice-wrapper')!);
+      expect(document.querySelector('.sue-message-notice')).toBeInTheDocument();
+      fireEvent.mouseEnter(document.querySelector('.sue-message-notice-wrapper')!);
       await waitFakeTimer(16, 187);
-      expect(document.querySelector('.ant-message-fade-leave')).toBeFalsy();
+      expect(document.querySelector('.sue-message-fade-leave')).toBeFalsy();
       await waitFakeTimer(16, 1);
-      expect(document.querySelector('.ant-message-fade-leave')).toBeTruthy();
+      expect(document.querySelector('.sue-message-fade-leave')).toBeTruthy();
     });
   });
 });

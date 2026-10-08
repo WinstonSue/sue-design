@@ -2,10 +2,10 @@
 
 exports[`mount rtl render component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-picker ant-picker-rtl ant-picker-outlined css-var-root ant-picker-css-var"
+  class="sue-picker sue-picker-rtl sue-picker-outlined css-var-root sue-picker-css-var"
 >
   <div
-    class="ant-picker-input"
+    class="sue-picker-input"
   >
     <input
       aria-invalid="false"
@@ -15,12 +15,12 @@ exports[`mount rtl render component should be rendered correctly in RTL directio
       value=""
     />
     <span
-      class="ant-picker-suffix"
+      class="sue-picker-suffix"
     >
       <span
         aria-hidden="true"
         aria-label="calendar"
-        class="anticon anticon-calendar"
+        class="sue-icon sue-icon-calendar"
         role="img"
       >
         <svg
@@ -44,10 +44,10 @@ exports[`mount rtl render component should be rendered correctly in RTL directio
 
 exports[`mount rtl render component should be rendered correctly in RTL direction 2`] = `
 <div
-  class="ant-picker ant-picker-rtl ant-picker-outlined css-var-root ant-picker-css-var"
+  class="sue-picker sue-picker-rtl sue-picker-outlined css-var-root sue-picker-css-var"
 >
   <div
-    class="ant-picker-input"
+    class="sue-picker-input"
   >
     <input
       aria-invalid="false"
@@ -57,12 +57,12 @@ exports[`mount rtl render component should be rendered correctly in RTL directio
       value=""
     />
     <span
-      class="ant-picker-suffix"
+      class="sue-picker-suffix"
     >
       <span
         aria-hidden="true"
         aria-label="calendar"
-        class="anticon anticon-calendar"
+        class="sue-icon sue-icon-calendar"
         role="img"
       >
         <svg
@@ -86,10 +86,10 @@ exports[`mount rtl render component should be rendered correctly in RTL directio
 
 exports[`mount rtl render component should be rendered correctly in RTL direction 3`] = `
 <div
-  class="ant-picker ant-picker-rtl ant-picker-outlined css-var-root ant-picker-css-var"
+  class="sue-picker sue-picker-rtl sue-picker-outlined css-var-root sue-picker-css-var"
 >
   <div
-    class="ant-picker-input"
+    class="sue-picker-input"
   >
     <input
       aria-invalid="false"
@@ -99,12 +99,12 @@ exports[`mount rtl render component should be rendered correctly in RTL directio
       value=""
     />
     <span
-      class="ant-picker-suffix"
+      class="sue-picker-suffix"
     >
       <span
         aria-hidden="true"
         aria-label="calendar"
-        class="anticon anticon-calendar"
+        class="sue-icon sue-icon-calendar"
         role="img"
       >
         <svg
@@ -128,10 +128,10 @@ exports[`mount rtl render component should be rendered correctly in RTL directio
 
 exports[`mount rtl render component should be rendered correctly in RTL direction 4`] = `
 <div
-  class="ant-picker ant-picker-range ant-picker-rtl ant-picker-outlined css-var-root ant-picker-css-var"
+  class="sue-picker sue-picker-range sue-picker-rtl sue-picker-outlined css-var-root sue-picker-css-var"
 >
   <div
-    class="ant-picker-input ant-picker-input-start"
+    class="sue-picker-input sue-picker-input-start"
   >
     <input
       aria-invalid="false"
@@ -143,15 +143,15 @@ exports[`mount rtl render component should be rendered correctly in RTL directio
     />
   </div>
   <div
-    class="ant-picker-range-separator"
+    class="sue-picker-range-separator"
   >
     <span
       aria-label="to"
-      class="ant-picker-separator"
+      class="sue-picker-separator"
     >
       <span
         aria-label="swap-right"
-        class="anticon anticon-swap-right"
+        class="sue-icon sue-icon-swap-right"
         role="img"
       >
         <svg
@@ -171,7 +171,7 @@ exports[`mount rtl render component should be rendered correctly in RTL directio
     </span>
   </div>
   <div
-    class="ant-picker-input ant-picker-input-end"
+    class="sue-picker-input sue-picker-input-end"
   >
     <input
       aria-invalid="false"
@@ -183,16 +183,16 @@ exports[`mount rtl render component should be rendered correctly in RTL directio
     />
   </div>
   <div
-    class="ant-picker-active-bar"
+    class="sue-picker-active-bar"
     style="position: absolute; width: 0px;"
   />
   <span
-    class="ant-picker-suffix"
+    class="sue-picker-suffix"
   >
     <span
       aria-hidden="true"
       aria-label="calendar"
-      class="anticon anticon-calendar"
+      class="sue-icon sue-icon-calendar"
       role="img"
     >
       <svg

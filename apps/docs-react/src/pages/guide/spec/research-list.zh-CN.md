@@ -52,7 +52,7 @@ title: 列表页
 
 将数据过滤模块放置在侧栏，当过滤条件过多，横向空间充裕时使用。
 
-#### [模板 - 查询表格](https://preview.pro.ant.design/list/table-list)
+#### 模板 - 查询表格
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*uAGRTY5EMvIAAAAAAAAAAABkARQnAQ">
@@ -72,7 +72,7 @@ title: 列表页
 
 提供每个条目的概览信息，点击列表可导航至条目详情。页面内常提供统计功能，供用户了解总体进展。可作为简易版的工作台使用。
 
-#### [模板 - 卡片列表](https://preview.pro.ant.design/list/card-list)
+#### 模板 - 卡片列表
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*coEVT7uElCUAAAAAAAAAAABkARQnAQ">

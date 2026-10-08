@@ -10,7 +10,7 @@ function showMessage() {
 function showNotification() {
   notification.info({
     title: 'Notification',
-    description: 'Hello, Antdv Next!!',
+    description: 'Hello, Sue Design!!',
   })
 }
 </script>

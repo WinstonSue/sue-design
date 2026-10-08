@@ -31,15 +31,15 @@ describe('Button.Semantic', () => {
       </Button>,
     );
 
-    expect(container.querySelector('.ant-btn')).toHaveClass('primary-default');
-    expect(container.querySelector('.ant-btn')).toHaveStyle({ background: 'red' });
+    expect(container.querySelector('.sue-btn')).toHaveClass('primary-default');
+    expect(container.querySelector('.sue-btn')).toHaveStyle({ background: 'red' });
     rerender(
       <Button classNames={classNames} styles={styles}>
         Dynamic
       </Button>,
     );
 
-    expect(container.querySelector('.ant-btn')).toHaveStyle({ background: 'blue' });
+    expect(container.querySelector('.sue-btn')).toHaveStyle({ background: 'blue' });
   });
   it('should follow root style priority', () => {
     const { container } = render(
@@ -55,6 +55,6 @@ describe('Button.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-btn'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-btn'));
   });
 });

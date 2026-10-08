@@ -33,7 +33,6 @@ describe('RangePicker', () => {
     resetMockDate();
   });
 
-  // issue: https://github.com/ant-design/ant-design/issues/5872
   it('should not throw error when value is reset to `[]`', () => {
     const birthday = dayjs('2000-01-01', 'YYYY-MM-DD');
     const wrapper1 = render(<RangePicker value={[birthday, birthday]} open />);
@@ -92,7 +91,6 @@ describe('RangePicker', () => {
     expect(start.isBefore(end, 'date')).toBeTruthy();
   });
 
-  // https://github.com/ant-design/ant-design/issues/13302
   describe('in "month" mode, when the left and right panels select the same month', () => {
     it('the cell status is correct', () => {
       let rangePickerValue: dayjs.Dayjs[] = [];
@@ -188,7 +186,7 @@ describe('RangePicker', () => {
     const { container } = render(
       <DatePicker.RangePicker styles={{ popup: { root: { backgroundColor: 'red' } } }} open />,
     );
-    expect(container.querySelector('.ant-picker-dropdown')).toHaveStyle(
+    expect(container.querySelector('.sue-picker-dropdown')).toHaveStyle(
       'background-color: rgb(255, 0, 0)',
     );
   });
@@ -236,7 +234,7 @@ describe('RangePicker', () => {
       />,
     );
 
-    expect(container.querySelector('.ant-picker-content thead')?.textContent).toBe(
+    expect(container.querySelector('.sue-picker-content thead')?.textContent).toBe(
       '一二三四五六日',
     );
 

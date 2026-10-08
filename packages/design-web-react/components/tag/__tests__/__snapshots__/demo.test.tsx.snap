@@ -6,13 +6,13 @@ Array [
     style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px"
   >
     <span
-      class="ant-tag ant-tag-filled css-var-test-id"
+      class="sue-tag sue-tag-filled css-var-test-id"
       style="display:inline-block;overflow:hidden;white-space:nowrap;opacity:1;transform:none"
     >
       Tag 1
       <span
         aria-label="Close"
-        class="anticon anticon-close ant-tag-close-icon"
+        class="sue-icon sue-icon-close sue-tag-close-icon"
         role="button"
         tabindex="0"
       >
@@ -33,13 +33,13 @@ Array [
       </span>
     </span>
     <span
-      class="ant-tag ant-tag-filled css-var-test-id"
+      class="sue-tag sue-tag-filled css-var-test-id"
       style="display:inline-block;overflow:hidden;white-space:nowrap;opacity:1;transform:none"
     >
       Tag 2
       <span
         aria-label="Close"
-        class="anticon anticon-close ant-tag-close-icon"
+        class="sue-icon sue-icon-close sue-tag-close-icon"
         role="button"
         tabindex="0"
       >
@@ -60,13 +60,13 @@ Array [
       </span>
     </span>
     <span
-      class="ant-tag ant-tag-filled css-var-test-id"
+      class="sue-tag sue-tag-filled css-var-test-id"
       style="display:inline-block;overflow:hidden;white-space:nowrap;opacity:1;transform:none"
     >
       Tag 3
       <span
         aria-label="Close"
-        class="anticon anticon-close ant-tag-close-icon"
+        class="sue-icon sue-icon-close sue-tag-close-icon"
         role="button"
         tabindex="0"
       >
@@ -88,12 +88,12 @@ Array [
     </span>
   </div>,
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
     style="background:#ffffff;border-style:dashed"
   >
     <span
       aria-label="plus"
-      class="anticon anticon-plus"
+      class="sue-icon sue-icon-plus"
       role="img"
     >
       <svg
@@ -120,15 +120,15 @@ Array [
 
 exports[`renders components/tag/demo/basic.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
 >
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
   >
     Tag 1
   </span>
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
   >
     <a
       aria-label="Ant Design issue"
@@ -140,12 +140,12 @@ exports[`renders components/tag/demo/basic.tsx correctly 1`] = `
     </a>
   </span>
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
   >
     Prevent Default
     <span
       aria-label="Close"
-      class="anticon anticon-close ant-tag-close-icon"
+      class="sue-icon sue-icon-close sue-tag-close-icon"
       role="button"
       tabindex="0"
     >
@@ -166,12 +166,12 @@ exports[`renders components/tag/demo/basic.tsx correctly 1`] = `
     </span>
   </span>
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
   >
     Tag 2
     <span
       aria-label="Close"
-      class="anticon anticon-close-circle ant-tag-close-icon"
+      class="sue-icon sue-icon-close-circle sue-tag-close-icon"
       role="button"
       tabindex="0"
     >
@@ -192,12 +192,12 @@ exports[`renders components/tag/demo/basic.tsx correctly 1`] = `
     </span>
   </span>
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
   >
     Tag 3
     <span
       aria-label="Close Button"
-      class="anticon anticon-delete ant-tag-close-icon"
+      class="sue-icon sue-icon-delete sue-tag-close-icon"
       role="button"
       tabindex="0"
     >
@@ -221,16 +221,16 @@ exports[`renders components/tag/demo/basic.tsx correctly 1`] = `
 
 exports[`renders components/tag/demo/checkable.tsx correctly 1`] = `
 <form
-  class="ant-form ant-form-horizontal css-var-test-id ant-form-css-var"
+  class="sue-form sue-form-horizontal css-var-test-id sue-form-css-var"
 >
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-col-6 ant-form-item-label css-var-test-id"
+        class="sue-col sue-col-6 sue-form-item-label css-var-test-id"
       >
         <label
           class=""
@@ -240,17 +240,17 @@ exports[`renders components/tag/demo/checkable.tsx correctly 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control css-var-test-id"
+        class="sue-col sue-form-item-control css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <span
               aria-checked="true"
-              class="ant-tag ant-tag-checkable ant-tag-checkable-checked css-var-test-id"
+              class="sue-tag sue-tag-checkable sue-tag-checkable-checked css-var-test-id"
               role="checkbox"
               tabindex="0"
             >
@@ -264,13 +264,13 @@ exports[`renders components/tag/demo/checkable.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-col-6 ant-form-item-label css-var-test-id"
+        class="sue-col sue-col-6 sue-form-item-label css-var-test-id"
       >
         <label
           class=""
@@ -280,20 +280,20 @@ exports[`renders components/tag/demo/checkable.tsx correctly 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control css-var-test-id"
+        class="sue-col sue-form-item-control css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-tag-checkable-group css-var-test-id"
+              class="sue-tag-checkable-group css-var-test-id"
             >
               <span
                 aria-checked="false"
-                class="ant-tag ant-tag-checkable ant-tag-checkable-group-item css-var-test-id"
+                class="sue-tag sue-tag-checkable sue-tag-checkable-group-item css-var-test-id"
                 role="checkbox"
                 tabindex="0"
               >
@@ -303,7 +303,7 @@ exports[`renders components/tag/demo/checkable.tsx correctly 1`] = `
               </span>
               <span
                 aria-checked="true"
-                class="ant-tag ant-tag-checkable ant-tag-checkable-checked ant-tag-checkable-group-item css-var-test-id"
+                class="sue-tag sue-tag-checkable sue-tag-checkable-checked sue-tag-checkable-group-item css-var-test-id"
                 role="checkbox"
                 tabindex="0"
               >
@@ -313,7 +313,7 @@ exports[`renders components/tag/demo/checkable.tsx correctly 1`] = `
               </span>
               <span
                 aria-checked="false"
-                class="ant-tag ant-tag-checkable ant-tag-checkable-group-item css-var-test-id"
+                class="sue-tag sue-tag-checkable sue-tag-checkable-group-item css-var-test-id"
                 role="checkbox"
                 tabindex="0"
               >
@@ -323,7 +323,7 @@ exports[`renders components/tag/demo/checkable.tsx correctly 1`] = `
               </span>
               <span
                 aria-checked="false"
-                class="ant-tag ant-tag-checkable ant-tag-checkable-group-item css-var-test-id"
+                class="sue-tag sue-tag-checkable sue-tag-checkable-group-item css-var-test-id"
                 role="checkbox"
                 tabindex="0"
               >
@@ -338,13 +338,13 @@ exports[`renders components/tag/demo/checkable.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-col-6 ant-form-item-label css-var-test-id"
+        class="sue-col sue-col-6 sue-form-item-label css-var-test-id"
       >
         <label
           class=""
@@ -354,20 +354,20 @@ exports[`renders components/tag/demo/checkable.tsx correctly 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control css-var-test-id"
+        class="sue-col sue-form-item-control css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-tag-checkable-group css-var-test-id"
+              class="sue-tag-checkable-group css-var-test-id"
             >
               <span
                 aria-checked="true"
-                class="ant-tag ant-tag-checkable ant-tag-checkable-checked ant-tag-checkable-group-item css-var-test-id"
+                class="sue-tag sue-tag-checkable sue-tag-checkable-checked sue-tag-checkable-group-item css-var-test-id"
                 role="checkbox"
                 tabindex="0"
               >
@@ -377,7 +377,7 @@ exports[`renders components/tag/demo/checkable.tsx correctly 1`] = `
               </span>
               <span
                 aria-checked="false"
-                class="ant-tag ant-tag-checkable ant-tag-checkable-group-item css-var-test-id"
+                class="sue-tag sue-tag-checkable sue-tag-checkable-group-item css-var-test-id"
                 role="checkbox"
                 tabindex="0"
               >
@@ -387,7 +387,7 @@ exports[`renders components/tag/demo/checkable.tsx correctly 1`] = `
               </span>
               <span
                 aria-checked="true"
-                class="ant-tag ant-tag-checkable ant-tag-checkable-checked ant-tag-checkable-group-item css-var-test-id"
+                class="sue-tag sue-tag-checkable sue-tag-checkable-checked sue-tag-checkable-group-item css-var-test-id"
                 role="checkbox"
                 tabindex="0"
               >
@@ -397,7 +397,7 @@ exports[`renders components/tag/demo/checkable.tsx correctly 1`] = `
               </span>
               <span
                 aria-checked="false"
-                class="ant-tag ant-tag-checkable ant-tag-checkable-group-item css-var-test-id"
+                class="sue-tag sue-tag-checkable sue-tag-checkable-group-item css-var-test-id"
                 role="checkbox"
                 tabindex="0"
               >
@@ -418,14 +418,14 @@ exports[`renders components/tag/demo/colorful.tsx correctly 1`] = `
 Array [
   <div>
     <div
-      class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+      class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
       role="separator"
     >
       <div
-        class="ant-divider-rail ant-divider-rail-start"
+        class="sue-divider-rail sue-divider-rail-start"
       />
       <span
-        class="ant-divider-inner-text"
+        class="sue-divider-inner-text"
       >
         Presets (
         <!-- -->
@@ -434,64 +434,64 @@ Array [
         )
       </span>
       <div
-        class="ant-divider-rail ant-divider-rail-end"
+        class="sue-divider-rail sue-divider-rail-end"
       />
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+      class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
     >
       <span
-        class="ant-tag ant-tag-filled ant-tag-magenta css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-magenta css-var-test-id"
       >
         magenta
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-red css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-red css-var-test-id"
       >
         red
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-volcano css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-volcano css-var-test-id"
       >
         volcano
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-orange css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-orange css-var-test-id"
       >
         orange
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-gold css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-gold css-var-test-id"
       >
         gold
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-lime css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-lime css-var-test-id"
       >
         lime
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-green css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-green css-var-test-id"
       >
         green
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-cyan css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-cyan css-var-test-id"
       >
         cyan
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-blue css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
       >
         blue
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-geekblue css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-geekblue css-var-test-id"
       >
         geekblue
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-purple css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-purple css-var-test-id"
       >
         purple
       </span>
@@ -499,14 +499,14 @@ Array [
   </div>,
   <div>
     <div
-      class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+      class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
       role="separator"
     >
       <div
-        class="ant-divider-rail ant-divider-rail-start"
+        class="sue-divider-rail sue-divider-rail-start"
       />
       <span
-        class="ant-divider-inner-text"
+        class="sue-divider-inner-text"
       >
         Presets (
         <!-- -->
@@ -515,64 +515,64 @@ Array [
         )
       </span>
       <div
-        class="ant-divider-rail ant-divider-rail-end"
+        class="sue-divider-rail sue-divider-rail-end"
       />
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+      class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
     >
       <span
-        class="ant-tag ant-tag-solid ant-tag-magenta css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-magenta css-var-test-id"
       >
         magenta
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-red css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-red css-var-test-id"
       >
         red
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-volcano css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-volcano css-var-test-id"
       >
         volcano
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-orange css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-orange css-var-test-id"
       >
         orange
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-gold css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-gold css-var-test-id"
       >
         gold
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-lime css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-lime css-var-test-id"
       >
         lime
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-green css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-green css-var-test-id"
       >
         green
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-cyan css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-cyan css-var-test-id"
       >
         cyan
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-blue css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-blue css-var-test-id"
       >
         blue
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-geekblue css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-geekblue css-var-test-id"
       >
         geekblue
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-purple css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-purple css-var-test-id"
       >
         purple
       </span>
@@ -580,14 +580,14 @@ Array [
   </div>,
   <div>
     <div
-      class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+      class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
       role="separator"
     >
       <div
-        class="ant-divider-rail ant-divider-rail-start"
+        class="sue-divider-rail sue-divider-rail-start"
       />
       <span
-        class="ant-divider-inner-text"
+        class="sue-divider-inner-text"
       >
         Presets (
         <!-- -->
@@ -596,64 +596,64 @@ Array [
         )
       </span>
       <div
-        class="ant-divider-rail ant-divider-rail-end"
+        class="sue-divider-rail sue-divider-rail-end"
       />
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+      class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
     >
       <span
-        class="ant-tag ant-tag-outlined ant-tag-magenta css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-magenta css-var-test-id"
       >
         magenta
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-red css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-red css-var-test-id"
       >
         red
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-volcano css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-volcano css-var-test-id"
       >
         volcano
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-orange css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-orange css-var-test-id"
       >
         orange
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-gold css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-gold css-var-test-id"
       >
         gold
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-lime css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-lime css-var-test-id"
       >
         lime
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-green css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-green css-var-test-id"
       >
         green
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-cyan css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-cyan css-var-test-id"
       >
         cyan
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-blue css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-blue css-var-test-id"
       >
         blue
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-geekblue css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-geekblue css-var-test-id"
       >
         geekblue
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-purple css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-purple css-var-test-id"
       >
         purple
       </span>
@@ -661,14 +661,14 @@ Array [
   </div>,
   <div>
     <div
-      class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+      class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
       role="separator"
     >
       <div
-        class="ant-divider-rail ant-divider-rail-start"
+        class="sue-divider-rail sue-divider-rail-start"
       />
       <span
-        class="ant-divider-inner-text"
+        class="sue-divider-inner-text"
       >
         Custom (
         <!-- -->
@@ -677,32 +677,32 @@ Array [
         )
       </span>
       <div
-        class="ant-divider-rail ant-divider-rail-end"
+        class="sue-divider-rail sue-divider-rail-end"
       />
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+      class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
     >
       <span
-        class="ant-tag ant-tag-filled css-var-test-id"
+        class="sue-tag sue-tag-filled css-var-test-id"
         style="background-color:#ffeee5;color:#f50"
       >
         #f50
       </span>
       <span
-        class="ant-tag ant-tag-filled css-var-test-id"
+        class="sue-tag sue-tag-filled css-var-test-id"
         style="background-color:#e7f6fe;color:#2db7f5"
       >
         #2db7f5
       </span>
       <span
-        class="ant-tag ant-tag-filled css-var-test-id"
+        class="sue-tag sue-tag-filled css-var-test-id"
         style="background-color:#f0f9ec;color:#87d068"
       >
         #87d068
       </span>
       <span
-        class="ant-tag ant-tag-filled css-var-test-id"
+        class="sue-tag sue-tag-filled css-var-test-id"
         style="background-color:#e7f4fd;color:#108ee9"
       >
         #108ee9
@@ -711,14 +711,14 @@ Array [
   </div>,
   <div>
     <div
-      class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+      class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
       role="separator"
     >
       <div
-        class="ant-divider-rail ant-divider-rail-start"
+        class="sue-divider-rail sue-divider-rail-start"
       />
       <span
-        class="ant-divider-inner-text"
+        class="sue-divider-inner-text"
       >
         Custom (
         <!-- -->
@@ -727,32 +727,32 @@ Array [
         )
       </span>
       <div
-        class="ant-divider-rail ant-divider-rail-end"
+        class="sue-divider-rail sue-divider-rail-end"
       />
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+      class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
     >
       <span
-        class="ant-tag ant-tag-solid css-var-test-id"
+        class="sue-tag sue-tag-solid css-var-test-id"
         style="background-color:#f50"
       >
         #f50
       </span>
       <span
-        class="ant-tag ant-tag-solid css-var-test-id"
+        class="sue-tag sue-tag-solid css-var-test-id"
         style="background-color:#2db7f5"
       >
         #2db7f5
       </span>
       <span
-        class="ant-tag ant-tag-solid css-var-test-id"
+        class="sue-tag sue-tag-solid css-var-test-id"
         style="background-color:#87d068"
       >
         #87d068
       </span>
       <span
-        class="ant-tag ant-tag-solid css-var-test-id"
+        class="sue-tag sue-tag-solid css-var-test-id"
         style="background-color:#108ee9"
       >
         #108ee9
@@ -761,14 +761,14 @@ Array [
   </div>,
   <div>
     <div
-      class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+      class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
       role="separator"
     >
       <div
-        class="ant-divider-rail ant-divider-rail-start"
+        class="sue-divider-rail sue-divider-rail-start"
       />
       <span
-        class="ant-divider-inner-text"
+        class="sue-divider-inner-text"
       >
         Custom (
         <!-- -->
@@ -777,32 +777,32 @@ Array [
         )
       </span>
       <div
-        class="ant-divider-rail ant-divider-rail-end"
+        class="sue-divider-rail sue-divider-rail-end"
       />
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+      class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
     >
       <span
-        class="ant-tag ant-tag-outlined css-var-test-id"
+        class="sue-tag sue-tag-outlined css-var-test-id"
         style="background-color:#ffeee5;color:#f50;border-color:#f50"
       >
         #f50
       </span>
       <span
-        class="ant-tag ant-tag-outlined css-var-test-id"
+        class="sue-tag sue-tag-outlined css-var-test-id"
         style="background-color:#e7f6fe;color:#2db7f5;border-color:#2db7f5"
       >
         #2db7f5
       </span>
       <span
-        class="ant-tag ant-tag-outlined css-var-test-id"
+        class="sue-tag sue-tag-outlined css-var-test-id"
         style="background-color:#f0f9ec;color:#87d068;border-color:#87d068"
       >
         #87d068
       </span>
       <span
-        class="ant-tag ant-tag-outlined css-var-test-id"
+        class="sue-tag sue-tag-outlined css-var-test-id"
         style="background-color:#e7f4fd;color:#108ee9;border-color:#108ee9"
       >
         #108ee9
@@ -814,10 +814,10 @@ Array [
 
 exports[`renders components/tag/demo/control.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
 >
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
     style="user-select:none"
   >
     <span>
@@ -825,7 +825,7 @@ exports[`renders components/tag/demo/control.tsx correctly 1`] = `
     </span>
   </span>
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
     style="user-select:none"
   >
     <span>
@@ -833,7 +833,7 @@ exports[`renders components/tag/demo/control.tsx correctly 1`] = `
     </span>
     <span
       aria-label="Close"
-      class="anticon anticon-close ant-tag-close-icon"
+      class="sue-icon sue-icon-close sue-tag-close-icon"
       role="button"
       tabindex="0"
     >
@@ -854,7 +854,7 @@ exports[`renders components/tag/demo/control.tsx correctly 1`] = `
     </span>
   </span>
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
     style="user-select:none"
   >
     <span>
@@ -862,7 +862,7 @@ exports[`renders components/tag/demo/control.tsx correctly 1`] = `
     </span>
     <span
       aria-label="Close"
-      class="anticon anticon-close ant-tag-close-icon"
+      class="sue-icon sue-icon-close sue-tag-close-icon"
       role="button"
       tabindex="0"
     >
@@ -883,12 +883,12 @@ exports[`renders components/tag/demo/control.tsx correctly 1`] = `
     </span>
   </span>
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
     style="height:22px;background:#ffffff;border-style:dashed"
   >
     <span
       aria-label="plus"
-      class="anticon anticon-plus"
+      class="sue-icon sue-icon-plus"
       role="img"
     >
       <svg
@@ -917,15 +917,15 @@ exports[`renders components/tag/demo/control.tsx correctly 1`] = `
 
 exports[`renders components/tag/demo/customize.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
 >
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
   >
     Tag1
     <span
       aria-label="Close"
-      class="ant-tag-close-icon"
+      class="sue-tag-close-icon"
       role="button"
       tabindex="0"
     >
@@ -933,12 +933,12 @@ exports[`renders components/tag/demo/customize.tsx correctly 1`] = `
     </span>
   </span>
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
   >
     Tag2
     <span
       aria-label="Close"
-      class="anticon anticon-close-circle ant-tag-close-icon"
+      class="sue-icon sue-icon-close-circle sue-tag-close-icon"
       role="button"
       tabindex="0"
     >
@@ -963,18 +963,18 @@ exports[`renders components/tag/demo/customize.tsx correctly 1`] = `
 
 exports[`renders components/tag/demo/disabled.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-small"
   >
     <span
-      class="ant-tag ant-tag-filled ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-disabled css-var-test-id"
     >
       Basic Tag
     </span>
     <span
-      class="ant-tag ant-tag-filled ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-disabled css-var-test-id"
     >
       <a
         href="https://ant.design"
@@ -984,16 +984,16 @@ exports[`renders components/tag/demo/disabled.tsx correctly 1`] = `
     </span>
     <a
       aria-disabled="true"
-      class="ant-tag ant-tag-filled ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-disabled css-var-test-id"
     >
       Href Tag
     </a>
     <span
-      class="ant-tag ant-tag-filled ant-tag-success ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-success sue-tag-disabled css-var-test-id"
     >
       <span
         aria-label="check-circle"
-        class="anticon anticon-check-circle"
+        class="sue-icon sue-icon-check-circle"
         role="img"
       >
         <svg
@@ -1019,41 +1019,41 @@ exports[`renders components/tag/demo/disabled.tsx correctly 1`] = `
     </span>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-small"
   >
     <span
-      class="ant-tag ant-tag-filled ant-tag-red ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-red sue-tag-disabled css-var-test-id"
     >
       Preset Color Red
     </span>
     <span
-      class="ant-tag ant-tag-filled ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-disabled css-var-test-id"
     >
       Custom Color #f50 Outlined
     </span>
     <span
-      class="ant-tag ant-tag-solid ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-solid sue-tag-disabled css-var-test-id"
     >
       Custom Color #f50 Filled
     </span>
     <span
-      class="ant-tag ant-tag-filled ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-disabled css-var-test-id"
     >
       Custom Color #f50 Borderless
     </span>
     <span
-      class="ant-tag ant-tag-filled ant-tag-success ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-success sue-tag-disabled css-var-test-id"
     >
       Preset Status Success
     </span>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-small"
   >
     <span
       aria-checked="true"
       aria-disabled="true"
-      class="ant-tag ant-tag-checkable ant-tag-checkable-checked ant-tag-checkable-disabled css-var-test-id"
+      class="sue-tag sue-tag-checkable sue-tag-checkable-checked sue-tag-checkable-disabled css-var-test-id"
       role="checkbox"
       tabindex="-1"
     >
@@ -1064,7 +1064,7 @@ exports[`renders components/tag/demo/disabled.tsx correctly 1`] = `
     <span
       aria-checked="false"
       aria-disabled="true"
-      class="ant-tag ant-tag-checkable ant-tag-checkable-disabled css-var-test-id"
+      class="sue-tag sue-tag-checkable sue-tag-checkable-disabled css-var-test-id"
       role="checkbox"
       tabindex="-1"
     >
@@ -1075,7 +1075,7 @@ exports[`renders components/tag/demo/disabled.tsx correctly 1`] = `
     <span
       aria-checked="false"
       aria-disabled="true"
-      class="ant-tag ant-tag-checkable ant-tag-checkable-disabled css-var-test-id"
+      class="sue-tag sue-tag-checkable sue-tag-checkable-disabled css-var-test-id"
       role="checkbox"
       tabindex="-1"
     >
@@ -1085,16 +1085,16 @@ exports[`renders components/tag/demo/disabled.tsx correctly 1`] = `
     </span>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-small"
   >
     <span
-      class="ant-tag ant-tag-filled ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-disabled css-var-test-id"
     >
       Closable Tag
       <span
         aria-disabled="true"
         aria-label="Close"
-        class="anticon anticon-close ant-tag-close-icon"
+        class="sue-icon sue-icon-close sue-tag-close-icon"
         role="button"
         tabindex="-1"
       >
@@ -1115,11 +1115,11 @@ exports[`renders components/tag/demo/disabled.tsx correctly 1`] = `
       </span>
     </span>
     <span
-      class="ant-tag ant-tag-filled ant-tag-success ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-success sue-tag-disabled css-var-test-id"
     >
       <span
         aria-label="check-circle"
-        class="anticon anticon-check-circle"
+        class="sue-icon sue-icon-check-circle"
         role="img"
       >
         <svg
@@ -1145,7 +1145,7 @@ exports[`renders components/tag/demo/disabled.tsx correctly 1`] = `
       <span
         aria-disabled="true"
         aria-label="Close"
-        class="anticon anticon-close ant-tag-close-icon"
+        class="sue-icon sue-icon-close sue-tag-close-icon"
         role="button"
         tabindex="-1"
       >
@@ -1166,13 +1166,13 @@ exports[`renders components/tag/demo/disabled.tsx correctly 1`] = `
       </span>
     </span>
     <span
-      class="ant-tag ant-tag-filled ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-disabled css-var-test-id"
     >
       Closable with Custom Icon
       <span
         aria-disabled="true"
         aria-label="Close"
-        class="anticon anticon-close-circle ant-tag-close-icon"
+        class="sue-icon sue-icon-close-circle sue-tag-close-icon"
         role="button"
         tabindex="-1"
       >
@@ -1194,19 +1194,19 @@ exports[`renders components/tag/demo/disabled.tsx correctly 1`] = `
     </span>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-small"
   >
     <span
-      class="ant-tag ant-tag-filled ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-disabled css-var-test-id"
     >
       Borderless Basic
     </span>
     <span
-      class="ant-tag ant-tag-filled ant-tag-success ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-success sue-tag-disabled css-var-test-id"
     >
       <span
         aria-label="check-circle"
-        class="anticon anticon-check-circle"
+        class="sue-icon sue-icon-check-circle"
         role="img"
       >
         <svg
@@ -1231,13 +1231,13 @@ exports[`renders components/tag/demo/disabled.tsx correctly 1`] = `
       </span>
     </span>
     <span
-      class="ant-tag ant-tag-filled ant-tag-disabled css-var-test-id"
+      class="sue-tag sue-tag-filled sue-tag-disabled css-var-test-id"
     >
       Borderless Closable
       <span
         aria-disabled="true"
         aria-label="Close"
-        class="anticon anticon-close ant-tag-close-icon"
+        class="sue-icon sue-icon-close sue-tag-close-icon"
         role="button"
         tabindex="-1"
       >
@@ -1263,22 +1263,22 @@ exports[`renders components/tag/demo/disabled.tsx correctly 1`] = `
 
 exports[`renders components/tag/demo/draggable.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
 >
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
     style="cursor:move;transition:unset"
   >
     Tag 1
   </span>
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
     style="cursor:move;transition:unset"
   >
     Tag 2
   </span>
   <span
-    class="ant-tag ant-tag-filled css-var-test-id"
+    class="sue-tag sue-tag-filled css-var-test-id"
     style="cursor:move;transition:unset"
   >
     Tag 3
@@ -1289,31 +1289,31 @@ exports[`renders components/tag/demo/draggable.tsx correctly 1`] = `
 exports[`renders components/tag/demo/icon.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Tag with icon
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
   >
     <span
-      class="ant-tag ant-tag-filled css-var-test-id"
+      class="sue-tag sue-tag-filled css-var-test-id"
       style="background-color:#e8f4fd;color:#55acee"
     >
       <span
         aria-label="twitter"
-        class="anticon anticon-twitter"
+        class="sue-icon sue-icon-twitter"
         role="img"
       >
         <svg
@@ -1335,12 +1335,12 @@ Array [
       </span>
     </span>
     <span
-      class="ant-tag ant-tag-filled css-var-test-id"
+      class="sue-tag sue-tag-filled css-var-test-id"
       style="background-color:#fce9e9;color:#cd201f"
     >
       <span
         aria-label="youtube"
-        class="anticon anticon-youtube"
+        class="sue-icon sue-icon-youtube"
         role="img"
       >
         <svg
@@ -1362,12 +1362,12 @@ Array [
       </span>
     </span>
     <span
-      class="ant-tag ant-tag-filled css-var-test-id"
+      class="sue-tag sue-tag-filled css-var-test-id"
       style="background-color:#edf0f8;color:#3b5999"
     >
       <span
         aria-label="facebook"
-        class="anticon anticon-facebook"
+        class="sue-icon sue-icon-facebook"
         role="img"
       >
         <svg
@@ -1389,12 +1389,12 @@ Array [
       </span>
     </span>
     <span
-      class="ant-tag ant-tag-filled css-var-test-id"
+      class="sue-tag sue-tag-filled css-var-test-id"
       style="background-color:#e8f4fd;color:#55acee"
     >
       <span
         aria-label="linkedin"
-        class="anticon anticon-linkedin"
+        class="sue-icon sue-icon-linkedin"
         role="img"
       >
         <svg
@@ -1417,33 +1417,33 @@ Array [
     </span>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       CheckableTag with icon
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
   >
     <span
       aria-checked="true"
-      class="ant-tag ant-tag-checkable ant-tag-checkable-checked css-var-test-id"
+      class="sue-tag sue-tag-checkable sue-tag-checkable-checked css-var-test-id"
       role="checkbox"
       tabindex="0"
     >
       <span
         aria-label="twitter"
-        class="anticon anticon-twitter"
+        class="sue-icon sue-icon-twitter"
         role="img"
       >
         <svg
@@ -1466,13 +1466,13 @@ Array [
     </span>
     <span
       aria-checked="false"
-      class="ant-tag ant-tag-checkable css-var-test-id"
+      class="sue-tag sue-tag-checkable css-var-test-id"
       role="checkbox"
       tabindex="0"
     >
       <span
         aria-label="youtube"
-        class="anticon anticon-youtube"
+        class="sue-icon sue-icon-youtube"
         role="img"
       >
         <svg
@@ -1495,13 +1495,13 @@ Array [
     </span>
     <span
       aria-checked="false"
-      class="ant-tag ant-tag-checkable css-var-test-id"
+      class="sue-tag sue-tag-checkable css-var-test-id"
       role="checkbox"
       tabindex="0"
     >
       <span
         aria-label="facebook"
-        class="anticon anticon-facebook"
+        class="sue-icon sue-icon-facebook"
         role="img"
       >
         <svg
@@ -1524,13 +1524,13 @@ Array [
     </span>
     <span
       aria-checked="false"
-      class="ant-tag ant-tag-checkable css-var-test-id"
+      class="sue-tag sue-tag-checkable css-var-test-id"
       role="checkbox"
       tabindex="0"
     >
       <span
         aria-label="linkedin"
-        class="anticon anticon-linkedin"
+        class="sue-icon sue-icon-linkedin"
         role="img"
       >
         <svg
@@ -1553,26 +1553,26 @@ Array [
     </span>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Tag with third-party icon
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
   >
     <span
-      class="ant-tag ant-tag-filled css-var-test-id"
+      class="sue-tag sue-tag-filled css-var-test-id"
       style="background-color:#ffeee5;color:#f50"
     >
       <svg
@@ -1591,7 +1591,7 @@ Array [
       </span>
     </span>
     <span
-      class="ant-tag ant-tag-filled css-var-test-id"
+      class="sue-tag sue-tag-filled css-var-test-id"
       style="background-color:#fde8f3;color:#eb2f96"
     >
       <svg
@@ -1610,7 +1610,7 @@ Array [
       </span>
     </span>
     <span
-      class="ant-tag ant-tag-filled css-var-test-id"
+      class="sue-tag sue-tag-filled css-var-test-id"
     >
       <svg
         aria-hidden="true"
@@ -1628,7 +1628,7 @@ Array [
       </span>
       <span
         aria-label="Close"
-        class="anticon anticon-close ant-tag-close-icon"
+        class="sue-icon sue-icon-close sue-tag-close-icon"
         role="button"
         tabindex="0"
       >
@@ -1656,14 +1656,14 @@ exports[`renders components/tag/demo/status.tsx correctly 1`] = `
 Array [
   <div>
     <div
-      class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+      class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
       role="separator"
     >
       <div
-        class="ant-divider-rail ant-divider-rail-start"
+        class="sue-divider-rail sue-divider-rail-start"
       />
       <span
-        class="ant-divider-inner-text"
+        class="sue-divider-inner-text"
       >
         Status (
         <!-- -->
@@ -1672,18 +1672,18 @@ Array [
         )
       </span>
       <div
-        class="ant-divider-rail ant-divider-rail-end"
+        class="sue-divider-rail sue-divider-rail-end"
       />
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+      class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
     >
       <span
-        class="ant-tag ant-tag-filled ant-tag-success css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-success css-var-test-id"
       >
         <span
           aria-label="check-circle"
-          class="anticon anticon-check-circle"
+          class="sue-icon sue-icon-check-circle"
           role="img"
         >
           <svg
@@ -1708,11 +1708,11 @@ Array [
         </span>
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-processing css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-processing css-var-test-id"
       >
         <span
           aria-label="sync"
-          class="anticon anticon-sync anticon-spin"
+          class="sue-icon sue-icon-sync sue-icon-spin"
           role="img"
         >
           <svg
@@ -1734,11 +1734,11 @@ Array [
         </span>
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-warning css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-warning css-var-test-id"
       >
         <span
           aria-label="exclamation-circle"
-          class="anticon anticon-exclamation-circle"
+          class="sue-icon sue-icon-exclamation-circle"
           role="img"
         >
           <svg
@@ -1763,11 +1763,11 @@ Array [
         </span>
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-error css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-error css-var-test-id"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -1790,11 +1790,11 @@ Array [
         </span>
       </span>
       <span
-        class="ant-tag ant-tag-filled ant-tag-default css-var-test-id"
+        class="sue-tag sue-tag-filled sue-tag-default css-var-test-id"
       >
         <span
           aria-label="clock-circle"
-          class="anticon anticon-clock-circle"
+          class="sue-icon sue-icon-clock-circle"
           role="img"
         >
           <svg
@@ -1822,14 +1822,14 @@ Array [
   </div>,
   <div>
     <div
-      class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+      class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
       role="separator"
     >
       <div
-        class="ant-divider-rail ant-divider-rail-start"
+        class="sue-divider-rail sue-divider-rail-start"
       />
       <span
-        class="ant-divider-inner-text"
+        class="sue-divider-inner-text"
       >
         Status (
         <!-- -->
@@ -1838,18 +1838,18 @@ Array [
         )
       </span>
       <div
-        class="ant-divider-rail ant-divider-rail-end"
+        class="sue-divider-rail sue-divider-rail-end"
       />
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+      class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
     >
       <span
-        class="ant-tag ant-tag-solid ant-tag-success css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-success css-var-test-id"
       >
         <span
           aria-label="check-circle"
-          class="anticon anticon-check-circle"
+          class="sue-icon sue-icon-check-circle"
           role="img"
         >
           <svg
@@ -1874,11 +1874,11 @@ Array [
         </span>
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-processing css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-processing css-var-test-id"
       >
         <span
           aria-label="sync"
-          class="anticon anticon-sync anticon-spin"
+          class="sue-icon sue-icon-sync sue-icon-spin"
           role="img"
         >
           <svg
@@ -1900,11 +1900,11 @@ Array [
         </span>
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-warning css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-warning css-var-test-id"
       >
         <span
           aria-label="exclamation-circle"
-          class="anticon anticon-exclamation-circle"
+          class="sue-icon sue-icon-exclamation-circle"
           role="img"
         >
           <svg
@@ -1929,11 +1929,11 @@ Array [
         </span>
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-error css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-error css-var-test-id"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -1956,11 +1956,11 @@ Array [
         </span>
       </span>
       <span
-        class="ant-tag ant-tag-solid ant-tag-default css-var-test-id"
+        class="sue-tag sue-tag-solid sue-tag-default css-var-test-id"
       >
         <span
           aria-label="clock-circle"
-          class="anticon anticon-clock-circle"
+          class="sue-icon sue-icon-clock-circle"
           role="img"
         >
           <svg
@@ -1988,14 +1988,14 @@ Array [
   </div>,
   <div>
     <div
-      class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+      class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
       role="separator"
     >
       <div
-        class="ant-divider-rail ant-divider-rail-start"
+        class="sue-divider-rail sue-divider-rail-start"
       />
       <span
-        class="ant-divider-inner-text"
+        class="sue-divider-inner-text"
       >
         Status (
         <!-- -->
@@ -2004,18 +2004,18 @@ Array [
         )
       </span>
       <div
-        class="ant-divider-rail ant-divider-rail-end"
+        class="sue-divider-rail sue-divider-rail-end"
       />
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center ant-flex-gap-small"
+      class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center sue-flex-gap-small"
     >
       <span
-        class="ant-tag ant-tag-outlined ant-tag-success css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-success css-var-test-id"
       >
         <span
           aria-label="check-circle"
-          class="anticon anticon-check-circle"
+          class="sue-icon sue-icon-check-circle"
           role="img"
         >
           <svg
@@ -2040,11 +2040,11 @@ Array [
         </span>
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-processing css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-processing css-var-test-id"
       >
         <span
           aria-label="sync"
-          class="anticon anticon-sync anticon-spin"
+          class="sue-icon sue-icon-sync sue-icon-spin"
           role="img"
         >
           <svg
@@ -2066,11 +2066,11 @@ Array [
         </span>
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-warning css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-warning css-var-test-id"
       >
         <span
           aria-label="exclamation-circle"
-          class="anticon anticon-exclamation-circle"
+          class="sue-icon sue-icon-exclamation-circle"
           role="img"
         >
           <svg
@@ -2095,11 +2095,11 @@ Array [
         </span>
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-error css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-error css-var-test-id"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -2122,11 +2122,11 @@ Array [
         </span>
       </span>
       <span
-        class="ant-tag ant-tag-outlined ant-tag-default css-var-test-id"
+        class="sue-tag sue-tag-outlined sue-tag-default css-var-test-id"
       >
         <span
           aria-label="clock-circle"
-          class="anticon anticon-clock-circle"
+          class="sue-icon sue-icon-clock-circle"
           role="img"
         >
           <svg
@@ -2157,21 +2157,21 @@ Array [
 
 exports[`renders components/tag/demo/style-class.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-large ant-space-gap-col-large css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-large sue-space-gap-col-large css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-flex css-var-test-id ant-flex-gap-medium"
+      class="sue-flex css-var-test-id sue-flex-gap-medium"
     >
       <span
-        class="ant-tag acss-1cdgefp ant-tag-filled css-var-test-id"
+        class="sue-tag acss-1cdgefp sue-tag-filled css-var-test-id"
         style="background-color:#e6f7ff"
       >
         <span
           aria-label="check-circle"
-          class="anticon anticon-check-circle"
+          class="sue-icon sue-icon-check-circle"
           role="img"
           style="color:#52c41a"
         >
@@ -2199,12 +2199,12 @@ exports[`renders components/tag/demo/style-class.tsx correctly 1`] = `
         </span>
       </span>
       <span
-        class="ant-tag acss-1cdgefp ant-tag-filled css-var-test-id"
+        class="sue-tag acss-1cdgefp sue-tag-filled css-var-test-id"
         style="background-color:#F5EFFF"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
           style="color:#8F87F1"
         >
@@ -2232,18 +2232,18 @@ exports[`renders components/tag/demo/style-class.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+      class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
     >
       <div
-        class="ant-tag-checkable-group css-var-test-id acss-1cdgefp"
+        class="sue-tag-checkable-group css-var-test-id acss-1cdgefp"
         style="gap:12px;padding:8px 12px;background-color:rgba(82, 196, 26, 0.08);border-radius:8px"
       >
         <span
           aria-checked="false"
-          class="ant-tag ant-tag-checkable ant-tag-checkable-group-item css-var-test-id"
+          class="sue-tag sue-tag-checkable sue-tag-checkable-group-item css-var-test-id"
           role="checkbox"
           style="background-color:rgba(82, 196, 26, 0.1);border-color:rgba(82, 196, 26, 0.3);color:#52c41a"
           tabindex="0"
@@ -2254,7 +2254,7 @@ exports[`renders components/tag/demo/style-class.tsx correctly 1`] = `
         </span>
         <span
           aria-checked="false"
-          class="ant-tag ant-tag-checkable ant-tag-checkable-group-item css-var-test-id"
+          class="sue-tag sue-tag-checkable sue-tag-checkable-group-item css-var-test-id"
           role="checkbox"
           style="background-color:rgba(82, 196, 26, 0.1);border-color:rgba(82, 196, 26, 0.3);color:#52c41a"
           tabindex="0"
@@ -2265,7 +2265,7 @@ exports[`renders components/tag/demo/style-class.tsx correctly 1`] = `
         </span>
         <span
           aria-checked="false"
-          class="ant-tag ant-tag-checkable ant-tag-checkable-group-item css-var-test-id"
+          class="sue-tag sue-tag-checkable sue-tag-checkable-group-item css-var-test-id"
           role="checkbox"
           style="background-color:rgba(82, 196, 26, 0.1);border-color:rgba(82, 196, 26, 0.3);color:#52c41a"
           tabindex="0"
@@ -2276,12 +2276,12 @@ exports[`renders components/tag/demo/style-class.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-tag-checkable-group css-var-test-id acss-1cdgefp"
+        class="sue-tag-checkable-group css-var-test-id acss-1cdgefp"
         style="gap:16px;padding:8px 12px;background-color:rgba(143, 135, 241, 0.08);border-radius:8px"
       >
         <span
           aria-checked="false"
-          class="ant-tag ant-tag-checkable ant-tag-checkable-group-item css-var-test-id"
+          class="sue-tag sue-tag-checkable sue-tag-checkable-group-item css-var-test-id"
           role="checkbox"
           style="background-color:rgba(143, 135, 241, 0.1);border-color:rgba(143, 135, 241, 0.3);color:#8F87F1;font-weight:500"
           tabindex="0"
@@ -2292,7 +2292,7 @@ exports[`renders components/tag/demo/style-class.tsx correctly 1`] = `
         </span>
         <span
           aria-checked="false"
-          class="ant-tag ant-tag-checkable ant-tag-checkable-group-item css-var-test-id"
+          class="sue-tag sue-tag-checkable sue-tag-checkable-group-item css-var-test-id"
           role="checkbox"
           style="background-color:rgba(143, 135, 241, 0.1);border-color:rgba(143, 135, 241, 0.3);color:#8F87F1;font-weight:500"
           tabindex="0"

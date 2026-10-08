@@ -11,7 +11,7 @@ const App: React.FC = () => {
       uid: '-1',
       name: 'image.png',
       status: 'done',
-      url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      url: '/demo/placeholder.svg',
     },
   ]);
 
@@ -37,7 +37,7 @@ const App: React.FC = () => {
   return (
     <ImgCrop rotationSlider>
       <Upload
-        action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+        action="/upload"
         listType="picture-card"
         fileList={fileList}
         onChange={onChange}

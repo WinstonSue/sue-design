@@ -3,7 +3,7 @@
 exports[`renders components/mentions/demo/allowClear.tsx extend context correctly 1`] = `
 Array [
   <span
-    class="ant-mentions-affix-wrapper ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var ant-mentions-has-suffix"
+    class="sue-mentions-affix-wrapper sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var sue-mentions-has-suffix"
   >
     <textarea
       class="rc-textarea"
@@ -12,15 +12,15 @@ Array [
       hello world
     </textarea>
     <span
-      class="ant-mentions-suffix"
+      class="sue-mentions-suffix"
     >
       <button
-        class="ant-mentions-clear-icon"
+        class="sue-mentions-clear-icon"
         type="button"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -44,7 +44,7 @@ Array [
   <br />,
   <br />,
   <span
-    class="ant-mentions-affix-wrapper ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var ant-mentions-has-suffix"
+    class="sue-mentions-affix-wrapper sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var sue-mentions-has-suffix"
   >
     <textarea
       class="rc-textarea"
@@ -53,15 +53,15 @@ Array [
       hello world
     </textarea>
     <span
-      class="ant-mentions-suffix"
+      class="sue-mentions-suffix"
     >
       <button
-        class="ant-mentions-clear-icon"
+        class="sue-mentions-clear-icon"
         type="button"
       >
         <span
           aria-label="close-square"
-          class="anticon anticon-close-square"
+          class="sue-icon sue-icon-close-square"
           role="img"
         >
           <svg
@@ -85,7 +85,7 @@ Array [
   <br />,
   <br />,
   <span
-    class="ant-mentions-affix-wrapper ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var ant-mentions-has-suffix"
+    class="sue-mentions-affix-wrapper sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var sue-mentions-has-suffix"
   >
     <textarea
       class="rc-textarea"
@@ -94,15 +94,15 @@ Array [
       hello world
     </textarea>
     <span
-      class="ant-mentions-suffix"
+      class="sue-mentions-suffix"
     >
       <button
-        class="ant-mentions-clear-icon"
+        class="sue-mentions-clear-icon"
         type="button"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -130,7 +130,7 @@ exports[`renders components/mentions/demo/allowClear.tsx extend context correctl
 
 exports[`renders components/mentions/demo/async.tsx extend context correctly 1`] = `
 <div
-  class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+  class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
   style="width: 100%;"
 >
   <textarea
@@ -144,7 +144,7 @@ exports[`renders components/mentions/demo/async.tsx extend context correctly 2`]
 
 exports[`renders components/mentions/demo/autoSize.tsx extend context correctly 1`] = `
 <div
-  class="ant-mentions ant-mentions-outlined"
+  class="sue-mentions sue-mentions-outlined"
   style="width: 100%;"
 >
   <textarea
@@ -163,11 +163,11 @@ exports[`renders components/mentions/demo/autoSize.tsx extend context correctly 
 
 exports[`renders components/mentions/demo/autosize-textarea-debug.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
   style="gap: 32px;"
 >
   <div
-    class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+    class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
   >
     <textarea
       class="rc-textarea"
@@ -176,7 +176,7 @@ exports[`renders components/mentions/demo/autosize-textarea-debug.tsx extend con
     />
   </div>
   <div
-    class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+    class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
     style="resize: none;"
   >
     <textarea
@@ -193,7 +193,7 @@ exports[`renders components/mentions/demo/autosize-textarea-debug.tsx extend con
 
 exports[`renders components/mentions/demo/basic.tsx extend context correctly 1`] = `
 <div
-  class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+  class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
   style="width: 100%;"
 >
   <textarea
@@ -212,7 +212,7 @@ exports[`renders components/mentions/demo/component-token.tsx extend context cor
   style="padding-bottom: 0px; position: relative; min-width: 0;"
 >
   <div
-    class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+    class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
     style="width: 100%; margin: 0px;"
   >
     <textarea
@@ -230,16 +230,16 @@ exports[`renders components/mentions/demo/component-token.tsx extend context cor
 
 exports[`renders components/mentions/demo/form.tsx extend context correctly 1`] = `
 <form
-  class="ant-form ant-form-horizontal css-var-test-id ant-form-css-var"
+  class="sue-form sue-form-horizontal css-var-test-id sue-form-css-var"
 >
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-col-6 ant-form-item-label css-var-test-id"
+        class="sue-col sue-col-6 sue-form-item-label css-var-test-id"
       >
         <label
           class=""
@@ -250,16 +250,16 @@ exports[`renders components/mentions/demo/form.tsx extend context correctly 1`] 
         </label>
       </div>
       <div
-        class="ant-col ant-col-16 ant-form-item-control css-var-test-id"
+        class="sue-col sue-col-16 sue-form-item-control css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+              class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
             >
               <textarea
                 class="rc-textarea"
@@ -273,16 +273,16 @@ exports[`renders components/mentions/demo/form.tsx extend context correctly 1`] 
     </div>
   </div>
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-col-6 ant-form-item-label css-var-test-id"
+        class="sue-col sue-col-6 sue-form-item-label css-var-test-id"
       >
         <label
-          class="ant-form-item-required"
+          class="sue-form-item-required"
           for="bio"
           title="Bio"
         >
@@ -290,16 +290,16 @@ exports[`renders components/mentions/demo/form.tsx extend context correctly 1`] 
         </label>
       </div>
       <div
-        class="ant-col ant-col-16 ant-form-item-control css-var-test-id"
+        class="sue-col sue-col-16 sue-form-item-control css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+              class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
             >
               <textarea
                 aria-required="true"
@@ -315,29 +315,29 @@ exports[`renders components/mentions/demo/form.tsx extend context correctly 1`] 
     </div>
   </div>
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-col-16 ant-col-offset-6 ant-form-item-control css-var-test-id"
+        class="sue-col sue-col-16 sue-col-offset-6 sue-form-item-control css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+              class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
               style="flex-wrap: wrap;"
             >
               <div
-                class="ant-space-item"
+                class="sue-space-item"
               >
                 <button
-                  class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+                  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
                   type="submit"
                 >
                   <span>
@@ -346,10 +346,10 @@ exports[`renders components/mentions/demo/form.tsx extend context correctly 1`] 
                 </button>
               </div>
               <div
-                class="ant-space-item"
+                class="sue-space-item"
               >
                 <button
-                  class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
                   type="button"
                 >
                   <span>
@@ -370,7 +370,7 @@ exports[`renders components/mentions/demo/form.tsx extend context correctly 2`] 
 
 exports[`renders components/mentions/demo/placement.tsx extend context correctly 1`] = `
 <div
-  class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+  class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
   style="width: 100%;"
 >
   <textarea
@@ -384,7 +384,7 @@ exports[`renders components/mentions/demo/placement.tsx extend context correctly
 
 exports[`renders components/mentions/demo/prefix.tsx extend context correctly 1`] = `
 <div
-  class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+  class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
   style="width: 100%;"
 >
   <textarea
@@ -403,7 +403,7 @@ Array [
     style="margin-bottom: 10px;"
   >
     <div
-      class="ant-mentions ant-mentions-disabled ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+      class="sue-mentions sue-mentions-disabled sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
       style="width: 100%;"
     >
       <textarea
@@ -415,7 +415,7 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+    class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
     style="width: 100%;"
   >
     <textarea
@@ -435,7 +435,7 @@ exports[`renders components/mentions/demo/render-panel.tsx extend context correc
   style="padding-bottom: 0px; position: relative; min-width: 0;"
 >
   <div
-    class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+    class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
     style="width: 100%; margin: 0px;"
   >
     <textarea
@@ -453,10 +453,10 @@ exports[`renders components/mentions/demo/render-panel.tsx extend context correc
 
 exports[`renders components/mentions/demo/size.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var ant-mentions-lg"
+    class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var sue-mentions-lg"
   >
     <textarea
       class="rc-textarea"
@@ -465,7 +465,7 @@ exports[`renders components/mentions/demo/size.tsx extend context correctly 1`] 
     />
   </div>
   <div
-    class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+    class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
   >
     <textarea
       class="rc-textarea"
@@ -474,7 +474,7 @@ exports[`renders components/mentions/demo/size.tsx extend context correctly 1`] 
     />
   </div>
   <div
-    class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var ant-mentions-sm"
+    class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var sue-mentions-sm"
   >
     <textarea
       class="rc-textarea"
@@ -489,13 +489,13 @@ exports[`renders components/mentions/demo/size.tsx extend context correctly 2`] 
 
 exports[`renders components/mentions/demo/status.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-mentions ant-mentions-outlined ant-mentions-status-error ant-mentions css-var-test-id ant-mentions-css-var"
+      class="sue-mentions sue-mentions-outlined sue-mentions-status-error sue-mentions css-var-test-id sue-mentions-css-var"
     >
       <textarea
         class="rc-textarea"
@@ -506,10 +506,10 @@ exports[`renders components/mentions/demo/status.tsx extend context correctly 1`
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-mentions ant-mentions-outlined ant-mentions-status-warning ant-mentions css-var-test-id ant-mentions-css-var"
+      class="sue-mentions sue-mentions-outlined sue-mentions-status-warning sue-mentions css-var-test-id sue-mentions-css-var"
     >
       <textarea
         class="rc-textarea"
@@ -526,10 +526,10 @@ exports[`renders components/mentions/demo/status.tsx extend context correctly 2`
 
 exports[`renders components/mentions/demo/style-class.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var acss-3jrxlv"
+    class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var acss-3jrxlv"
   >
     <textarea
       class="rc-textarea"
@@ -539,7 +539,7 @@ exports[`renders components/mentions/demo/style-class.tsx extend context correct
     />
   </div>
   <div
-    class="ant-mentions ant-mentions-filled ant-mentions css-var-test-id ant-mentions-css-var acss-3jrxlv"
+    class="sue-mentions sue-mentions-filled sue-mentions css-var-test-id sue-mentions-css-var acss-3jrxlv"
     style="border: 1px solid rgb(114, 46, 209);"
   >
     <textarea
@@ -555,11 +555,11 @@ exports[`renders components/mentions/demo/style-class.tsx extend context correct
 
 exports[`renders components/mentions/demo/variant.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
   style="gap: 12px;"
 >
   <div
-    class="ant-mentions ant-mentions-outlined ant-mentions css-var-test-id ant-mentions-css-var"
+    class="sue-mentions sue-mentions-outlined sue-mentions css-var-test-id sue-mentions-css-var"
   >
     <textarea
       class="rc-textarea"
@@ -568,7 +568,7 @@ exports[`renders components/mentions/demo/variant.tsx extend context correctly 1
     />
   </div>
   <div
-    class="ant-mentions ant-mentions-filled ant-mentions css-var-test-id ant-mentions-css-var"
+    class="sue-mentions sue-mentions-filled sue-mentions css-var-test-id sue-mentions-css-var"
   >
     <textarea
       class="rc-textarea"
@@ -577,7 +577,7 @@ exports[`renders components/mentions/demo/variant.tsx extend context correctly 1
     />
   </div>
   <div
-    class="ant-mentions ant-mentions-borderless ant-mentions css-var-test-id ant-mentions-css-var"
+    class="sue-mentions sue-mentions-borderless sue-mentions css-var-test-id sue-mentions-css-var"
   >
     <textarea
       class="rc-textarea"
@@ -586,7 +586,7 @@ exports[`renders components/mentions/demo/variant.tsx extend context correctly 1
     />
   </div>
   <div
-    class="ant-mentions ant-mentions-underlined ant-mentions css-var-test-id ant-mentions-css-var"
+    class="sue-mentions sue-mentions-underlined sue-mentions css-var-test-id sue-mentions-css-var"
   >
     <textarea
       class="rc-textarea"

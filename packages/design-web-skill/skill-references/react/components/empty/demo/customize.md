@@ -9,7 +9,7 @@ import Typography from '@/components/docs-typography';
 
 const App: React.FC = () => (
   <Empty
-    image="https://gw.alipayobjects.com/zos/antfincdn/ZHrcdLPrvN/empty.svg"
+    image="/demo/empty.svg"
     styles={{ image: { height: 60 } }}
     description={
       <Typography.Text>

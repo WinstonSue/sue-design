@@ -8,7 +8,7 @@ import Section from '../Section';
 const listCommonProps: TransferListProps<KeyWiseTransferItem> = {
   classNames: {},
   styles: {},
-  prefixCls: 'ant-transfer',
+  prefixCls: 'sue-transfer',
   dataSource: [
     { key: 'a', title: 'a' },
     { key: 'b', title: 'b' },
@@ -37,7 +37,7 @@ describe('Transfer.List', () => {
   it('should check top Checkbox while all available items are checked', () => {
     const { container } = render(<Section {...listCommonProps} checkedKeys={['a', 'b']} />);
     expect(
-      container.querySelector<HTMLInputElement>('.ant-transfer-list-header input[type="checkbox"]')
+      container.querySelector<HTMLInputElement>('.sue-transfer-list-header input[type="checkbox"]')
         ?.checked,
     ).toBeTruthy();
   });
@@ -50,21 +50,21 @@ describe('Transfer.List', () => {
 
   it('Checkbox should disabled when dataSource is empty', () => {
     const { container } = render(<Section {...emptyListProps} />);
-    expect(container.querySelector<HTMLLabelElement>('label.ant-checkbox-wrapper')).toHaveClass(
-      'ant-checkbox-wrapper-disabled',
+    expect(container.querySelector<HTMLLabelElement>('label.sue-checkbox-wrapper')).toHaveClass(
+      'sue-checkbox-wrapper-disabled',
     );
-    expect(container.querySelector<HTMLSpanElement>('span.ant-checkbox')).toHaveClass(
-      'ant-checkbox-disabled',
+    expect(container.querySelector<HTMLSpanElement>('span.sue-checkbox')).toHaveClass(
+      'sue-checkbox-disabled',
     );
   });
 
   it('Checkbox should not disabled when dataSource not is empty', () => {
     const { container } = render(<Section {...listCommonProps} />);
-    expect(container.querySelector<HTMLLabelElement>('label.ant-checkbox-wrapper')).not.toHaveClass(
-      'ant-checkbox-wrapper-disabled',
+    expect(container.querySelector<HTMLLabelElement>('label.sue-checkbox-wrapper')).not.toHaveClass(
+      'sue-checkbox-wrapper-disabled',
     );
-    expect(container.querySelector<HTMLSpanElement>('span.ant-checkbox')).not.toHaveClass(
-      'ant-checkbox-disabled',
+    expect(container.querySelector<HTMLSpanElement>('span.sue-checkbox')).not.toHaveClass(
+      'sue-checkbox-disabled',
     );
   });
 
@@ -77,11 +77,11 @@ describe('Transfer.List', () => {
       })),
     };
     const { container } = render(<Section {...allDisabledListProps} />);
-    expect(container.querySelector<HTMLLabelElement>('label.ant-checkbox-wrapper')).toHaveClass(
-      'ant-checkbox-wrapper-disabled',
+    expect(container.querySelector<HTMLLabelElement>('label.sue-checkbox-wrapper')).toHaveClass(
+      'sue-checkbox-wrapper-disabled',
     );
-    expect(container.querySelector<HTMLSpanElement>('span.ant-checkbox')).toHaveClass(
-      'ant-checkbox-disabled',
+    expect(container.querySelector<HTMLSpanElement>('span.sue-checkbox')).toHaveClass(
+      'sue-checkbox-disabled',
     );
   });
 
@@ -94,7 +94,7 @@ describe('Transfer.List', () => {
     );
     expect(
       container?.querySelector<HTMLSpanElement>(
-        '.ant-transfer-section .ant-transfer-list-header .test-dropdown-icon',
+        '.sue-transfer-section .sue-transfer-list-header .test-dropdown-icon',
       ),
     ).toBeTruthy();
   });
@@ -123,7 +123,7 @@ describe('Transfer.List', () => {
 
   it('should fallback to number key as text when render result is non-text', () => {
     const { container } = render(<Section {...listCommonProps} dataSource={[{ key: 100 }]} />);
-    const element = container.querySelector<HTMLElement>('.ant-transfer-list-content-item');
+    const element = container.querySelector<HTMLElement>('.sue-transfer-list-content-item');
     expect(element).toHaveAttribute('title', '100');
   });
 
@@ -140,11 +140,11 @@ describe('Transfer.List', () => {
       />,
     );
 
-    fireEvent.change(container.querySelector('.ant-transfer-list-search input')!, {
+    fireEvent.change(container.querySelector('.sue-transfer-list-search input')!, {
       target: { value: 'x' },
     });
 
     expect(handleFilter).toHaveBeenCalled();
-    expect(container.querySelector('.ant-transfer-list-body-not-found')).toBeTruthy();
+    expect(container.querySelector('.sue-transfer-list-body-not-found')).toBeTruthy();
   });
 });

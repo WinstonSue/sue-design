@@ -3,7 +3,7 @@ import React from 'react';
 ;
 import { Avatar, Space } from '@sue/design-web-react';
 
-const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg';
+const url = '/demo/logo.svg';
 
 const App: React.FC = () => (
   <Space size={16} wrap>

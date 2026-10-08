@@ -233,6 +233,6 @@ describe('Cascader.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-cascader'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-cascader'));
   });
 });

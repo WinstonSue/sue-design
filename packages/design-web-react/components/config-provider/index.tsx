@@ -194,8 +194,8 @@ export interface ConfigProviderProps {
   select?: SelectConfig;
   pagination?: PaginationConfig;
   /**
-   * @descCN 语言包配置，语言包可到 `antd/locale` 目录下寻找。
-   * @descEN Language package setting, you can find the packages in `antd/locale`.
+   * @descCN 语言包配置，语言包可到 `Sue Design/locale` 目录下寻找。
+   * @descEN Language package setting, you can find the packages in `Sue Design/locale`.
    */
   locale?: Locale;
   componentSize?: SizeType;
@@ -440,7 +440,6 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
     watermark,
   } = props;
 
-  // https://github.com/ant-design/ant-design/issues/57295
   const locale = React.useMemo(() => {
     if (
       isPlainObject(rawLocale) &&
@@ -580,7 +579,6 @@ const ProviderChildren: React.FC<ProviderChildrenProps> = (props) => {
     }
   });
 
-  // https://github.com/ant-design/ant-design/issues/27617
   const memoedConfig = useMemo(
     () => config,
     config,

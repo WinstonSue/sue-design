@@ -2,30 +2,30 @@
 
 exports[`renders components/timeline/demo/alternate.tsx extend context correctly 1`] = `
 <ol
-  class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id ant-timeline-layout-alternate css-var-test-id"
-  style="--ant-cmp-steps-items-offset: 0;"
+  class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id sue-timeline-layout-alternate css-var-test-id"
+  style="--sue-cmp-steps-items-offset: 0;"
 >
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Create a services site 2015-09-01
         </div>
@@ -33,26 +33,26 @@ exports[`renders components/timeline/demo/alternate.tsx extend context correctly
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-color-green ant-timeline-item-placement-end ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-color-green sue-timeline-item-placement-end sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Solve initial network problems 2015-09-01
         </div>
@@ -60,17 +60,17 @@ exports[`renders components/timeline/demo/alternate.tsx extend context correctly
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-custom ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-custom sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       >
         <span
           aria-label="clock-circle"
-          class="anticon anticon-clock-circle"
+          class="sue-icon sue-icon-clock-circle"
           role="img"
           style="font-size: 16px;"
         >
@@ -93,17 +93,17 @@ exports[`renders components/timeline/demo/alternate.tsx extend context correctly
         </span>
       </div>
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
         </div>
@@ -111,26 +111,26 @@ exports[`renders components/timeline/demo/alternate.tsx extend context correctly
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-color-red ant-timeline-item-placement-end ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-color-red sue-timeline-item-placement-end sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Network problems being solved 2015-09-01
         </div>
@@ -138,26 +138,26 @@ exports[`renders components/timeline/demo/alternate.tsx extend context correctly
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Create a services site 2015-09-01
         </div>
@@ -165,17 +165,17 @@ exports[`renders components/timeline/demo/alternate.tsx extend context correctly
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-custom ant-steps-item-active ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-custom sue-steps-item-active sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       >
         <span
           aria-label="clock-circle"
-          class="anticon anticon-clock-circle"
+          class="sue-icon sue-icon-clock-circle"
           role="img"
           style="font-size: 16px;"
         >
@@ -198,13 +198,13 @@ exports[`renders components/timeline/demo/alternate.tsx extend context correctly
         </span>
       </div>
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         />
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Technical testing 2015-09-01
         </div>
@@ -218,30 +218,30 @@ exports[`renders components/timeline/demo/alternate.tsx extend context correctly
 
 exports[`renders components/timeline/demo/basic.tsx extend context correctly 1`] = `
 <ol
-  class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id css-var-test-id"
-  style="--ant-cmp-steps-items-offset: 0;"
+  class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id css-var-test-id"
+  style="--sue-cmp-steps-items-offset: 0;"
 >
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Create a services site 2015-09-01
         </div>
@@ -249,26 +249,26 @@ exports[`renders components/timeline/demo/basic.tsx extend context correctly 1`]
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Solve initial network problems 2015-09-01
         </div>
@@ -276,26 +276,26 @@ exports[`renders components/timeline/demo/basic.tsx extend context correctly 1`]
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Technical testing 2015-09-01
         </div>
@@ -303,22 +303,22 @@ exports[`renders components/timeline/demo/basic.tsx extend context correctly 1`]
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         />
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Network problems being solved 2015-09-01
         </div>
@@ -332,30 +332,30 @@ exports[`renders components/timeline/demo/basic.tsx extend context correctly 2`]
 
 exports[`renders components/timeline/demo/component-token.tsx extend context correctly 1`] = `
 <ol
-  class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id css-var-test-id"
-  style="--ant-cmp-steps-items-offset: 0;"
+  class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id css-var-test-id"
+  style="--sue-cmp-steps-items-offset: 0;"
 >
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Create a services site 2015-09-01
         </div>
@@ -363,26 +363,26 @@ exports[`renders components/timeline/demo/component-token.tsx extend context cor
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Solve initial network problems 2015-09-01
         </div>
@@ -390,26 +390,26 @@ exports[`renders components/timeline/demo/component-token.tsx extend context cor
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Technical testing 2015-09-01
         </div>
@@ -417,22 +417,22 @@ exports[`renders components/timeline/demo/component-token.tsx extend context cor
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         />
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Network problems being solved 2015-09-01
         </div>
@@ -446,30 +446,30 @@ exports[`renders components/timeline/demo/component-token.tsx extend context cor
 
 exports[`renders components/timeline/demo/custom.tsx extend context correctly 1`] = `
 <ol
-  class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id css-var-test-id"
-  style="--ant-cmp-steps-items-offset: 0;"
+  class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id css-var-test-id"
+  style="--sue-cmp-steps-items-offset: 0;"
 >
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Create a services site 2015-09-01
         </div>
@@ -477,26 +477,26 @@ exports[`renders components/timeline/demo/custom.tsx extend context correctly 1`
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Solve initial network problems 2015-09-01
         </div>
@@ -504,17 +504,17 @@ exports[`renders components/timeline/demo/custom.tsx extend context correctly 1`
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-custom ant-steps-item-empty-header ant-timeline-item-color-red ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-custom sue-steps-item-empty-header sue-timeline-item-color-red sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       >
         <span
           aria-label="clock-circle"
-          class="anticon anticon-clock-circle"
+          class="sue-icon sue-icon-clock-circle"
           role="img"
           style="font-size: 20px; background: rgb(255, 255, 255);"
         >
@@ -537,17 +537,17 @@ exports[`renders components/timeline/demo/custom.tsx extend context correctly 1`
         </span>
       </div>
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Technical testing 2015-09-01
         </div>
@@ -555,22 +555,22 @@ exports[`renders components/timeline/demo/custom.tsx extend context correctly 1`
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         />
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Network problems being solved 2015-09-01
         </div>
@@ -584,30 +584,30 @@ exports[`renders components/timeline/demo/custom.tsx extend context correctly 2`
 
 exports[`renders components/timeline/demo/end.tsx extend context correctly 1`] = `
 <ol
-  class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id css-var-test-id"
-  style="--ant-cmp-steps-items-offset: 0;"
+  class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id css-var-test-id"
+  style="--sue-cmp-steps-items-offset: 0;"
 >
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Create a services site 2015-09-01
         </div>
@@ -615,26 +615,26 @@ exports[`renders components/timeline/demo/end.tsx extend context correctly 1`] =
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Solve initial network problems 2015-09-01
         </div>
@@ -642,17 +642,17 @@ exports[`renders components/timeline/demo/end.tsx extend context correctly 1`] =
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-custom ant-steps-item-empty-header ant-timeline-item-color-red ant-timeline-item-placement-end ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-custom sue-steps-item-empty-header sue-timeline-item-color-red sue-timeline-item-placement-end sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       >
         <span
           aria-label="clock-circle"
-          class="anticon anticon-clock-circle"
+          class="sue-icon sue-icon-clock-circle"
           role="img"
         >
           <svg
@@ -674,17 +674,17 @@ exports[`renders components/timeline/demo/end.tsx extend context correctly 1`] =
         </span>
       </div>
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Technical testing 2015-09-01
         </div>
@@ -692,22 +692,22 @@ exports[`renders components/timeline/demo/end.tsx extend context correctly 1`] =
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         />
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Network problems being solved 2015-09-01
         </div>
@@ -721,33 +721,33 @@ exports[`renders components/timeline/demo/end.tsx extend context correctly 2`] =
 
 exports[`renders components/timeline/demo/horizontal.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
 >
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id ant-timeline-horizontal css-var-test-id"
-    style="--ant-cmp-steps-items-offset: 0;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id sue-timeline-horizontal css-var-test-id"
+    style="--sue-cmp-steps-items-offset: 0;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Init
           </div>
@@ -755,26 +755,26 @@ exports[`renders components/timeline/demo/horizontal.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Start
           </div>
@@ -782,26 +782,26 @@ exports[`renders components/timeline/demo/horizontal.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Pending
           </div>
@@ -809,22 +809,22 @@ exports[`renders components/timeline/demo/horizontal.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           />
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Complete
           </div>
@@ -833,34 +833,34 @@ exports[`renders components/timeline/demo/horizontal.tsx extend context correctl
     </li>
   </ol>
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id ant-timeline-horizontal css-var-test-id"
-    style="--ant-cmp-steps-items-offset: 0;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id sue-timeline-horizontal css-var-test-id"
+    style="--sue-cmp-steps-items-offset: 0;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Init
           </div>
@@ -868,26 +868,26 @@ exports[`renders components/timeline/demo/horizontal.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Start
           </div>
@@ -895,26 +895,26 @@ exports[`renders components/timeline/demo/horizontal.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Pending
           </div>
@@ -922,22 +922,22 @@ exports[`renders components/timeline/demo/horizontal.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           />
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Complete
           </div>
@@ -946,34 +946,34 @@ exports[`renders components/timeline/demo/horizontal.tsx extend context correctl
     </li>
   </ol>
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id ant-timeline-horizontal ant-timeline-layout-alternate css-var-test-id"
-    style="--ant-cmp-steps-items-offset: 0;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id sue-timeline-horizontal sue-timeline-layout-alternate css-var-test-id"
+    style="--sue-cmp-steps-items-offset: 0;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Init
           </div>
@@ -981,26 +981,26 @@ exports[`renders components/timeline/demo/horizontal.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Start
           </div>
@@ -1008,26 +1008,26 @@ exports[`renders components/timeline/demo/horizontal.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Pending
           </div>
@@ -1035,22 +1035,22 @@ exports[`renders components/timeline/demo/horizontal.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           />
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Complete
           </div>
@@ -1065,39 +1065,39 @@ exports[`renders components/timeline/demo/horizontal.tsx extend context correctl
 
 exports[`renders components/timeline/demo/horizontal-debug.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
 >
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id ant-timeline-horizontal css-var-test-id"
-    style="--ant-cmp-steps-items-offset: 0;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id sue-timeline-horizontal css-var-test-id"
+    style="--sue-cmp-steps-items-offset: 0;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-start sue-timeline-item"
       style="box-shadow: 0 0 1px rgba(255,0,0,0.6);"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               Long Text Long Text Long Text Long Text Long Text 
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Long Text Long Text Long Text Long Text Long Text 
           </div>
@@ -1105,27 +1105,27 @@ exports[`renders components/timeline/demo/horizontal-debug.tsx extend context co
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
       style="box-shadow: 0 0 1px rgba(255,0,0,0.6);"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Long Text Long Text Long Text Long Text Long Text 
           </div>
@@ -1133,27 +1133,27 @@ exports[`renders components/timeline/demo/horizontal-debug.tsx extend context co
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
       style="box-shadow: 0 0 1px rgba(255,0,0,0.6);"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Long Text Long Text Long Text Long Text Long Text 
           </div>
@@ -1161,29 +1161,29 @@ exports[`renders components/timeline/demo/horizontal-debug.tsx extend context co
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-timeline-item-placement-start sue-timeline-item"
       style="box-shadow: 0 0 1px rgba(255,0,0,0.6);"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               Long Text Long Text Long Text Long Text Long Text 
             </div>
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Long Text Long Text Long Text Long Text Long Text 
           </div>
@@ -1192,40 +1192,40 @@ exports[`renders components/timeline/demo/horizontal-debug.tsx extend context co
     </li>
   </ol>
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id ant-timeline-horizontal css-var-test-id"
-    style="--ant-cmp-steps-items-offset: 0;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id sue-timeline-horizontal css-var-test-id"
+    style="--sue-cmp-steps-items-offset: 0;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-end sue-timeline-item"
       style="box-shadow: 0 0 1px rgba(255,0,0,0.6);"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               Long Text Long Text Long Text Long Text Long Text 
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Long Text Long Text Long Text Long Text Long Text 
           </div>
@@ -1233,27 +1233,27 @@ exports[`renders components/timeline/demo/horizontal-debug.tsx extend context co
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
       style="box-shadow: 0 0 1px rgba(255,0,0,0.6);"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Long Text Long Text Long Text Long Text Long Text 
           </div>
@@ -1261,27 +1261,27 @@ exports[`renders components/timeline/demo/horizontal-debug.tsx extend context co
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
       style="box-shadow: 0 0 1px rgba(255,0,0,0.6);"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Long Text Long Text Long Text Long Text Long Text 
           </div>
@@ -1289,29 +1289,29 @@ exports[`renders components/timeline/demo/horizontal-debug.tsx extend context co
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-timeline-item-placement-end sue-timeline-item"
       style="box-shadow: 0 0 1px rgba(255,0,0,0.6);"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               Long Text Long Text Long Text Long Text Long Text 
             </div>
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Long Text Long Text Long Text Long Text Long Text 
           </div>
@@ -1320,40 +1320,40 @@ exports[`renders components/timeline/demo/horizontal-debug.tsx extend context co
     </li>
   </ol>
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id ant-timeline-horizontal ant-timeline-layout-alternate css-var-test-id"
-    style="--ant-cmp-steps-items-offset: 0;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id sue-timeline-horizontal sue-timeline-layout-alternate css-var-test-id"
+    style="--sue-cmp-steps-items-offset: 0;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-start sue-timeline-item"
       style="box-shadow: 0 0 1px rgba(255,0,0,0.6);"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               Long Text Long Text Long Text Long Text Long Text 
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Long Text Long Text Long Text Long Text Long Text 
           </div>
@@ -1361,27 +1361,27 @@ exports[`renders components/timeline/demo/horizontal-debug.tsx extend context co
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
       style="box-shadow: 0 0 1px rgba(255,0,0,0.6);"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Long Text Long Text Long Text Long Text Long Text 
           </div>
@@ -1389,27 +1389,27 @@ exports[`renders components/timeline/demo/horizontal-debug.tsx extend context co
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
       style="box-shadow: 0 0 1px rgba(255,0,0,0.6);"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Long Text Long Text Long Text Long Text Long Text 
           </div>
@@ -1417,29 +1417,29 @@ exports[`renders components/timeline/demo/horizontal-debug.tsx extend context co
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-timeline-item-placement-end sue-timeline-item"
       style="box-shadow: 0 0 1px rgba(255,0,0,0.6);"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               Long Text Long Text Long Text Long Text Long Text 
             </div>
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Long Text Long Text Long Text Long Text Long Text 
           </div>
@@ -1454,33 +1454,33 @@ exports[`renders components/timeline/demo/horizontal-debug.tsx extend context co
 
 exports[`renders components/timeline/demo/pending.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-flex-start ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-flex-start sue-flex-gap-medium sue-flex-vertical"
 >
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id css-var-test-id"
-    style="--ant-cmp-steps-items-offset: 0;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id css-var-test-id"
+    style="--sue-cmp-steps-items-offset: 0;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Create a services site 2015-09-01
           </div>
@@ -1488,26 +1488,26 @@ exports[`renders components/timeline/demo/pending.tsx extend context correctly 1
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Solve initial network problems 2015-09-01
           </div>
@@ -1515,26 +1515,26 @@ exports[`renders components/timeline/demo/pending.tsx extend context correctly 1
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-process ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-process sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Technical testing 2015-09-01
           </div>
@@ -1542,17 +1542,17 @@ exports[`renders components/timeline/demo/pending.tsx extend context correctly 1
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-process ant-steps-item-custom ant-steps-item-active ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-process sue-steps-item-custom sue-steps-item-active sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         >
           <span
             aria-label="loading"
-            class="anticon anticon-loading anticon-spin"
+            class="sue-icon sue-icon-loading sue-icon-spin"
             role="img"
           >
             <svg
@@ -1571,13 +1571,13 @@ exports[`renders components/timeline/demo/pending.tsx extend context correctly 1
           </span>
         </div>
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           />
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Recording...
           </div>
@@ -1586,7 +1586,7 @@ exports[`renders components/timeline/demo/pending.tsx extend context correctly 1
     </li>
   </ol>
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -1600,33 +1600,33 @@ exports[`renders components/timeline/demo/pending.tsx extend context correctly 2
 
 exports[`renders components/timeline/demo/pending-legacy.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-flex-start ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-flex-start sue-flex-gap-medium sue-flex-vertical"
 >
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id css-var-test-id"
-    style="--ant-cmp-steps-items-offset: 0;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id css-var-test-id"
+    style="--sue-cmp-steps-items-offset: 0;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-process ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-process sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Create a services site 2015-09-01
           </div>
@@ -1634,17 +1634,17 @@ exports[`renders components/timeline/demo/pending-legacy.tsx extend context corr
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-process ant-steps-item-custom ant-steps-item-active ant-steps-item-empty-header ant-timeline-item"
+      class="sue-steps-item sue-steps-item-process sue-steps-item-custom sue-steps-item-active sue-steps-item-empty-header sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         >
           <span
             aria-label="loading"
-            class="anticon anticon-loading anticon-spin"
+            class="sue-icon sue-icon-loading sue-icon-spin"
             role="img"
           >
             <svg
@@ -1663,13 +1663,13 @@ exports[`renders components/timeline/demo/pending-legacy.tsx extend context corr
           </span>
         </div>
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           />
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Recording...
           </div>
@@ -1678,30 +1678,30 @@ exports[`renders components/timeline/demo/pending-legacy.tsx extend context corr
     </li>
   </ol>
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id css-var-test-id"
-    style="--ant-cmp-steps-items-offset: 0;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id css-var-test-id"
+    style="--sue-cmp-steps-items-offset: 0;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-process ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-process sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Create a services site 2015-09-01
           </div>
@@ -1709,24 +1709,24 @@ exports[`renders components/timeline/demo/pending-legacy.tsx extend context corr
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-process ant-steps-item-custom ant-steps-item-active ant-steps-item-empty-header ant-timeline-item"
+      class="sue-steps-item sue-steps-item-process sue-steps-item-custom sue-steps-item-active sue-steps-item-empty-header sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         >
           🔴
         </div>
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           />
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Recording...
           </div>
@@ -1746,30 +1746,30 @@ exports[`renders components/timeline/demo/pending-legacy.tsx extend context corr
 
 exports[`renders components/timeline/demo/semantic.tsx extend context correctly 1`] = `
 <ol
-  class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id css-var-test-id"
-  style="--ant-cmp-steps-items-offset: 0;"
+  class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id css-var-test-id"
+  style="--sue-cmp-steps-items-offset: 0;"
 >
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Create a services site 2015-09-01
         </div>
@@ -1777,28 +1777,28 @@ exports[`renders components/timeline/demo/semantic.tsx extend context correctly 
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     style="height: 100px;"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             style="border-style: dashed;"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Solve initial network problems 2015-09-01
         </div>
@@ -1806,28 +1806,28 @@ exports[`renders components/timeline/demo/semantic.tsx extend context correctly 
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     style="height: 100px;"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             style="border-style: dashed;"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
           style="opacity: 0.45;"
         >
           ...for a long time...
@@ -1836,26 +1836,26 @@ exports[`renders components/timeline/demo/semantic.tsx extend context correctly 
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Technical testing 2015-09-01
         </div>
@@ -1863,22 +1863,22 @@ exports[`renders components/timeline/demo/semantic.tsx extend context correctly 
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         />
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Network problems being solved 2015-09-01
         </div>
@@ -1892,39 +1892,39 @@ exports[`renders components/timeline/demo/semantic.tsx extend context correctly 
 
 exports[`renders components/timeline/demo/style-class.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id ant-timeline-horizontal css-var-test-id acss-14g82y5"
-    style="--ant-cmp-steps-items-offset: 0;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id sue-timeline-horizontal css-var-test-id acss-14g82y5"
+    style="--sue-cmp-steps-items-offset: 0;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
           style="border-color: rgb(24, 144, 255);"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               2015-09-01
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Create a services site
           </div>
@@ -1932,32 +1932,32 @@ exports[`renders components/timeline/demo/style-class.tsx extend context correct
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
           style="border-color: rgb(24, 144, 255);"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               2015-09-01 09:12:11
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Solve initial network problems
           </div>
@@ -1965,23 +1965,23 @@ exports[`renders components/timeline/demo/style-class.tsx extend context correct
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
           style="border-color: rgb(24, 144, 255);"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           />
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Technical testing
           </div>
@@ -1990,36 +1990,36 @@ exports[`renders components/timeline/demo/style-class.tsx extend context correct
     </li>
   </ol>
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id ant-timeline-layout-alternate css-var-test-id acss-14g82y5"
-    style="--ant-cmp-steps-items-offset: 0; padding: 10px 6px; border: 1px solid rgb(162, 148, 249);"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id sue-timeline-layout-alternate css-var-test-id acss-14g82y5"
+    style="--sue-cmp-steps-items-offset: 0; padding: 10px 6px; border: 1px solid rgb(162, 148, 249);"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
           style="border-color: rgb(162, 148, 249);"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               2015-09-01
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Create a services site
           </div>
@@ -2027,32 +2027,32 @@ exports[`renders components/timeline/demo/style-class.tsx extend context correct
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
           style="border-color: rgb(162, 148, 249);"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               2015-09-01 09:12:11
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Solve initial network problems
           </div>
@@ -2060,23 +2060,23 @@ exports[`renders components/timeline/demo/style-class.tsx extend context correct
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
           style="border-color: rgb(162, 148, 249);"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           />
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Technical testing
           </div>
@@ -2092,99 +2092,99 @@ exports[`renders components/timeline/demo/style-class.tsx extend context correct
 exports[`renders components/timeline/demo/title.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-radio-group ant-radio-group-outline css-var-test-id ant-radio-css-var"
+    class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
     role="radiogroup"
     style="margin-bottom: 20px;"
   >
     <label
-      class="ant-radio-wrapper ant-radio-wrapper-checked css-var-test-id ant-radio-css-var"
+      class="sue-radio-wrapper sue-radio-wrapper-checked css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio ant-wave-target ant-radio-checked"
+        class="sue-radio sue-wave-target sue-radio-checked"
       >
         <input
           checked=""
-          class="ant-radio-input"
+          class="sue-radio-input"
           name="test-id"
           type="radio"
           value="start"
         />
       </span>
       <span
-        class="ant-radio-label"
+        class="sue-radio-label"
       >
         Start
       </span>
     </label>
     <label
-      class="ant-radio-wrapper css-var-test-id ant-radio-css-var"
+      class="sue-radio-wrapper css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio ant-wave-target"
+        class="sue-radio sue-wave-target"
       >
         <input
-          class="ant-radio-input"
+          class="sue-radio-input"
           name="test-id"
           type="radio"
           value="end"
         />
       </span>
       <span
-        class="ant-radio-label"
+        class="sue-radio-label"
       >
         End
       </span>
     </label>
     <label
-      class="ant-radio-wrapper css-var-test-id ant-radio-css-var"
+      class="sue-radio-wrapper css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio ant-wave-target"
+        class="sue-radio sue-wave-target"
       >
         <input
-          class="ant-radio-input"
+          class="sue-radio-input"
           name="test-id"
           type="radio"
           value="alternate"
         />
       </span>
       <span
-        class="ant-radio-label"
+        class="sue-radio-label"
       >
         Alternate
       </span>
     </label>
   </div>,
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id ant-timeline-layout-alternate css-var-test-id"
-    style="--ant-cmp-steps-items-offset: 0;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id sue-timeline-layout-alternate css-var-test-id"
+    style="--sue-cmp-steps-items-offset: 0;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               2015-09-01
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Create a services
           </div>
@@ -2192,31 +2192,31 @@ Array [
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               2015-09-01 09:12:11
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Solve initial network problems
           </div>
@@ -2224,26 +2224,26 @@ Array [
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Technical testing
           </div>
@@ -2251,28 +2251,28 @@ Array [
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               2015-09-01 09:12:11
             </div>
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Network problems being solved
           </div>
@@ -2287,44 +2287,44 @@ exports[`renders components/timeline/demo/title.tsx extend context correctly 2`]
 
 exports[`renders components/timeline/demo/title-span.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <h5
-    class="ant-typography css-var-test-id"
+    class="sue-typography css-var-test-id"
     style="margin: 0px;"
   >
     titleSpan = 100px
   </h5>
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id ant-timeline-layout-alternate css-var-test-id"
-    style="--ant-cmp-steps-items-offset: 0; --ant-timeline-head-span-ptg: 100px;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id sue-timeline-layout-alternate css-var-test-id"
+    style="--sue-cmp-steps-items-offset: 0; --sue-timeline-head-span-ptg: 100px;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               05:10
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Create a services
           </div>
@@ -2332,31 +2332,31 @@ exports[`renders components/timeline/demo/title-span.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               09:03
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Solve initial network problems
           </div>
@@ -2364,26 +2364,26 @@ exports[`renders components/timeline/demo/title-span.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Technical testing
           </div>
@@ -2391,28 +2391,28 @@ exports[`renders components/timeline/demo/title-span.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               11:28
             </div>
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Network problems being solved
           </div>
@@ -2421,41 +2421,41 @@ exports[`renders components/timeline/demo/title-span.tsx extend context correctl
     </li>
   </ol>
   <h5
-    class="ant-typography css-var-test-id"
+    class="sue-typography css-var-test-id"
     style="margin: 0px;"
   >
     titleSpan = 25%
   </h5>
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id ant-timeline-layout-alternate css-var-test-id"
-    style="--ant-cmp-steps-items-offset: 0; --ant-timeline-head-span-ptg: 25%;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id sue-timeline-layout-alternate css-var-test-id"
+    style="--sue-cmp-steps-items-offset: 0; --sue-timeline-head-span-ptg: 25%;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               05:10
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Create a services
           </div>
@@ -2463,31 +2463,31 @@ exports[`renders components/timeline/demo/title-span.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               09:03
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Solve initial network problems
           </div>
@@ -2495,26 +2495,26 @@ exports[`renders components/timeline/demo/title-span.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Technical testing
           </div>
@@ -2522,28 +2522,28 @@ exports[`renders components/timeline/demo/title-span.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-timeline-item-placement-start ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-timeline-item-placement-start sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               11:28
             </div>
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Network problems being solved
           </div>
@@ -2552,41 +2552,41 @@ exports[`renders components/timeline/demo/title-span.tsx extend context correctl
     </li>
   </ol>
   <h5
-    class="ant-typography css-var-test-id"
+    class="sue-typography css-var-test-id"
     style="margin: 0px;"
   >
     titleSpan = 18, mode = end
   </h5>
   <ol
-    class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-outlined ant-steps-dot ant-timeline css-var-test-id ant-timeline-layout-alternate css-var-test-id"
-    style="--ant-cmp-steps-items-offset: 0; --ant-timeline-head-span: 18;"
+    class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-timeline css-var-test-id sue-timeline-layout-alternate css-var-test-id"
+    style="--sue-cmp-steps-items-offset: 0; --sue-timeline-head-span: 18;"
   >
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-end sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               05:10
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Create a services
           </div>
@@ -2594,31 +2594,31 @@ exports[`renders components/timeline/demo/title-span.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-timeline-item-placement-end sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               09:03
             </div>
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Solve initial network problems
           </div>
@@ -2626,26 +2626,26 @@ exports[`renders components/timeline/demo/title-span.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-end sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+              class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
             />
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Technical testing
           </div>
@@ -2653,28 +2653,28 @@ exports[`renders components/timeline/demo/title-span.tsx extend context correctl
       </div>
     </li>
     <li
-      class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-timeline-item-placement-end ant-timeline-item"
+      class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-timeline-item-placement-end sue-timeline-item"
     >
       <div
-        class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+        class="sue-steps-item-wrapper sue-timeline-item-wrapper"
       >
         <div
-          class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+          class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
         />
         <div
-          class="ant-steps-item-section ant-timeline-item-section"
+          class="sue-steps-item-section sue-timeline-item-section"
         >
           <div
-            class="ant-steps-item-header ant-timeline-item-header"
+            class="sue-steps-item-header sue-timeline-item-header"
           >
             <div
-              class="ant-steps-item-title ant-timeline-item-title"
+              class="sue-steps-item-title sue-timeline-item-title"
             >
               11:28
             </div>
           </div>
           <div
-            class="ant-steps-item-content ant-timeline-item-content"
+            class="sue-steps-item-content sue-timeline-item-content"
           >
             Network problems being solved
           </div>
@@ -2689,30 +2689,30 @@ exports[`renders components/timeline/demo/title-span.tsx extend context correctl
 
 exports[`renders components/timeline/demo/variant.tsx extend context correctly 1`] = `
 <ol
-  class="ant-steps ant-steps-vertical ant-steps-title-horizontal ant-steps-filled ant-steps-dot ant-timeline css-var-test-id css-var-test-id"
-  style="--ant-cmp-steps-items-offset: 0;"
+  class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-filled sue-steps-dot sue-timeline css-var-test-id css-var-test-id"
+  style="--sue-cmp-steps-items-offset: 0;"
 >
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Create a services site 2015-09-01
         </div>
@@ -2720,26 +2720,26 @@ exports[`renders components/timeline/demo/variant.tsx extend context correctly 1
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Solve initial network problems 2015-09-01
         </div>
@@ -2747,26 +2747,26 @@ exports[`renders components/timeline/demo/variant.tsx extend context correctly 1
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         >
           <div
-            class="ant-steps-item-rail ant-steps-item-rail-finish ant-timeline-item-rail"
+            class="sue-steps-item-rail sue-steps-item-rail-finish sue-timeline-item-rail"
           />
         </div>
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Technical testing 2015-09-01
         </div>
@@ -2774,22 +2774,22 @@ exports[`renders components/timeline/demo/variant.tsx extend context correctly 1
     </div>
   </li>
   <li
-    class="ant-steps-item ant-steps-item-finish ant-steps-item-active ant-steps-item-empty-header ant-timeline-item-placement-start ant-timeline-item"
+    class="sue-steps-item sue-steps-item-finish sue-steps-item-active sue-steps-item-empty-header sue-timeline-item-placement-start sue-timeline-item"
   >
     <div
-      class="ant-steps-item-wrapper ant-timeline-item-wrapper"
+      class="sue-steps-item-wrapper sue-timeline-item-wrapper"
     >
       <div
-        class="ant-steps-item-icon ant-wave-target ant-timeline-item-icon"
+        class="sue-steps-item-icon sue-wave-target sue-timeline-item-icon"
       />
       <div
-        class="ant-steps-item-section ant-timeline-item-section"
+        class="sue-steps-item-section sue-timeline-item-section"
       >
         <div
-          class="ant-steps-item-header ant-timeline-item-header"
+          class="sue-steps-item-header sue-timeline-item-header"
         />
         <div
-          class="ant-steps-item-content ant-timeline-item-content"
+          class="sue-steps-item-content sue-timeline-item-content"
         >
           Network problems being solved 2015-09-01
         </div>

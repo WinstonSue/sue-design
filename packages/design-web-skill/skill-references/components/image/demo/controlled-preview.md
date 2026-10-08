@@ -27,11 +27,11 @@ const scaleStep = ref(0.5)
     alt="basic image"
     :width="200"
     style="display: none;"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+    src="/demo/placeholder.svg"
     :preview="{
       open,
       scaleStep,
-      src: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      src: '/demo/placeholder.svg',
       onOpenChange(val: boolean) {
         open = val
       },

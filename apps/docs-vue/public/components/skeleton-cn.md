@@ -137,7 +137,7 @@ function showSkeleton() {
   <sue-space vertical style="width: 100%" :size="16">
     <sue-skeleton :loading="loading" active>
       <h4 style="margin-bottom: 16px">
-        Antdv Next, a design language
+        Sue Design, a design language
       </h4>
       <p>
         We supply a series of design principles, practical patterns and high quality design

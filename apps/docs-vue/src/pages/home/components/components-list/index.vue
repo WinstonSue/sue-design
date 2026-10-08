@@ -61,7 +61,7 @@ const splitterBackground = computed(() => darkMode.value ? '#1f1f1f' : '#ffffff'
       <!-- Tour -->
       <ComponentItem title="Tour" type="new" :index="1">
         <TourPanel
-          title="Antdv Next"
+          title="Sue Design"
           :description="t('homePage.componentsList.tour')"
           :style="{ width: '350px' }"
           :current="3"

@@ -5,7 +5,7 @@ const sharedItem = (
   <Form.Item
     label={
       <a
-        href="https://github.com/ant-design/ant-design/issues/36459"
+        href="#"
         target="_blank"
         rel="noopener noreferrer"
       >

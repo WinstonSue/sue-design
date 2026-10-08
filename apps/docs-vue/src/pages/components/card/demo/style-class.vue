@@ -85,7 +85,7 @@ const stylesCardMeta = {
       </template>
       <sue-card-meta title="Object Card Meta title" description="This is the description">
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="/demo/avatar.svg" />
         </template>
       </sue-card-meta>
     </sue-card>
@@ -110,7 +110,7 @@ const stylesCardMeta = {
         :styles="stylesCardMeta"
       >
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="/demo/avatar.svg" />
         </template>
       </sue-card-meta>
     </sue-card>

@@ -68,13 +68,13 @@ describe('Statistic.Semantic', () => {
       <Statistic {...baseProps} classNames={fnClassNames} styles={fnStyles} />,
     );
 
-    const root = container.querySelector('.ant-statistic');
-    const header = container.querySelector('.ant-statistic-header');
-    const title = container.querySelector('.ant-statistic-title');
-    const content = container.querySelector('.ant-statistic-content');
-    const value = container.querySelector('.ant-statistic-content-value');
-    const prefix = container.querySelector('.ant-statistic-content-prefix');
-    const suffix = container.querySelector('.ant-statistic-content-suffix');
+    const root = container.querySelector('.sue-statistic');
+    const header = container.querySelector('.sue-statistic-header');
+    const title = container.querySelector('.sue-statistic-title');
+    const content = container.querySelector('.sue-statistic-content');
+    const value = container.querySelector('.sue-statistic-content-value');
+    const prefix = container.querySelector('.sue-statistic-content-prefix');
+    const suffix = container.querySelector('.sue-statistic-content-suffix');
 
     expect(root).toHaveClass('test-statistic-root-positive');
     expect(header).toHaveClass('test-statistic-header');
@@ -148,6 +148,6 @@ describe('Statistic.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-statistic'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-statistic'));
   });
 });

@@ -7,13 +7,13 @@ title: Use custom date library
 
 By default, Sue Design uses [Day.js](https://day.js.org) to handle time and date. Day.js is an immutable date-time library alternative to Moment.js with the same API.
 
-You might want to use another date library (**Ant design currently supports [moment](http://momentjs.com/), [date-fns](https://date-fns.org), and [luxon](https://moment.github.io/luxon/)**). We provide two ways to customize:
+You might want to use another date library (**Sue Design currently supports [moment](http://momentjs.com/), [date-fns](https://date-fns.org), and [luxon](https://moment.github.io/luxon/)**). We provide two ways to customize:
 
 ## Custom component
 
 The first way is to use `generatePicker` (or `generateCalendar`) to help create Picker components.
 
-First, we initialize an antd demo. You can refer to [Scaffolding Guide](https://u.ant.design/guide), or you can start directly here [init antd](https://github.com/xiaohuoni/antd4-generate-picker/commit/47fec964e36d48bd15760f8f5abcb9655c259aa6)
+First, we initialize a Sue Design demo. You can refer to Scaffolding Guide, or you can start directly here.
 
 ### DatePicker.tsx
 
@@ -97,7 +97,7 @@ Modify `src/App.tsx`,import `moment` and custom component.
 
 ## antd-moment-webpack-plugin
 
-We also provide another implementation, which we provide with `@sue-design/moment-webpack-plugin`, replacing `Day.js` with `moment` directly without changing a line of existing code. More info can be found at [@sue-design/moment-webpack-plugin](https://github.com/sue-design/antd-moment-webpack-plugin).
+We also provide another implementation, which we provide with `@sue-design/moment-webpack-plugin`, replacing `Day.js` with `moment` directly without changing a line of existing code. More info can be found at @sue-design/moment-webpack-plugin.
 
 ```js
 // webpack-config.js
@@ -111,7 +111,7 @@ module.exports = {
 
 ## Use date-fns
 
-[date-fns](https://date-fns.org/) currently supports custom component methods similar to `dayjs`. The difference is that the parameter types used are different. Support is provided in antd 4.5.0 and above.
+[date-fns](https://date-fns.org/) currently supports custom component methods similar to `dayjs`. The difference is that the parameter types used are different. Support is provided in Sue Design 4.5.0 and above.
 
 For Example:
 
@@ -132,7 +132,7 @@ export default MyDatePicker;
 
 ## Use luxon
 
-Since `antd 5.4.0`, [luxon](https://moment.github.io/luxon/) can be used instead of `dayjs` and supports the same functionality, but it does introduce some differences in behavior that we will explain below.
+Since `Sue Design 5.4.0`, [luxon](https://moment.github.io/luxon/) can be used instead of `dayjs` and supports the same functionality, but it does introduce some differences in behavior that we will explain below.
 
 ### Implementation
 

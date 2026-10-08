@@ -9,7 +9,6 @@ Custom `prefix` and `suffixIcon`.
 <script setup lang="ts">
 import { Smile } from '@lucide/vue'
 import type { Dayjs } from 'dayjs'
-import { Smile } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const smileIcon = h(Smile)

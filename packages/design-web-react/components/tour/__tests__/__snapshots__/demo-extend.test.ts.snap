@@ -3,7 +3,7 @@
 exports[`renders components/tour/demo/actions-render.tsx extend context correctly 1`] = `
 Array [
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -11,17 +11,17 @@ Array [
     </span>
   </button>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -30,10 +30,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span>
@@ -42,18 +42,18 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -75,27 +75,27 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-tour css-var-test-id ant-tour-placement-bottom"
+    class="sue-tour css-var-test-id sue-tour-placement-bottom"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1001;"
   >
     <div
-      class="ant-tour-arrow"
+      class="sue-tour-arrow"
       style="position: absolute; top: 0px; left: 0px;"
     />
     <div
-      class="ant-tour-panel"
+      class="sue-tour-panel"
     >
       <div
-        class="ant-tour-section"
+        class="sue-tour-section"
       >
         <button
           aria-label="Close"
-          class="ant-tour-close"
+          class="sue-tour-close"
           type="button"
         >
           <span
             aria-label="close"
-            class="anticon anticon-close ant-tour-close-icon"
+            class="sue-icon sue-icon-close sue-tour-close-icon"
             role="img"
           >
             <svg
@@ -115,40 +115,40 @@ Array [
           </span>
         </button>
         <div
-          class="ant-tour-header"
+          class="sue-tour-header"
         >
           <div
-            class="ant-tour-title"
+            class="sue-tour-title"
           >
             Upload File
           </div>
         </div>
         <div
-          class="ant-tour-description"
+          class="sue-tour-description"
         >
           Put your files here.
         </div>
         <div
-          class="ant-tour-footer"
+          class="sue-tour-footer"
         >
           <div
-            class="ant-tour-indicators"
+            class="sue-tour-indicators"
           >
             <span
-              class="ant-tour-indicator-active ant-tour-indicator"
+              class="sue-tour-indicator-active sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
           </div>
           <div
-            class="ant-tour-actions"
+            class="sue-tour-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-sm"
+              class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-sm"
               type="button"
             >
               <span>
@@ -156,7 +156,7 @@ Array [
               </span>
             </button>
             <button
-              class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm ant-tour-next-btn"
+              class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm sue-tour-next-btn"
               type="button"
             >
               <span>
@@ -176,7 +176,7 @@ exports[`renders components/tour/demo/actions-render.tsx extend context correctl
 exports[`renders components/tour/demo/basic.tsx extend context correctly 1`] = `
 Array [
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -184,17 +184,17 @@ Array [
     </span>
   </button>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -203,10 +203,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span>
@@ -215,18 +215,18 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -248,27 +248,27 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-tour css-var-test-id ant-tour-placement-bottom"
+    class="sue-tour css-var-test-id sue-tour-placement-bottom"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1001;"
   >
     <div
-      class="ant-tour-arrow"
+      class="sue-tour-arrow"
       style="position: absolute; top: 0px; left: 0px;"
     />
     <div
-      class="ant-tour-panel"
+      class="sue-tour-panel"
     >
       <div
-        class="ant-tour-section"
+        class="sue-tour-section"
       >
         <button
           aria-label="Close"
-          class="ant-tour-close"
+          class="sue-tour-close"
           type="button"
         >
           <span
             aria-label="close"
-            class="anticon anticon-close ant-tour-close-icon"
+            class="sue-icon sue-icon-close sue-tour-close-icon"
             role="img"
           >
             <svg
@@ -288,7 +288,7 @@ Array [
           </span>
         </button>
         <div
-          class="ant-tour-cover"
+          class="sue-tour-cover"
         >
           <img
             alt="tour.png"
@@ -297,40 +297,40 @@ Array [
           />
         </div>
         <div
-          class="ant-tour-header"
+          class="sue-tour-header"
         >
           <div
-            class="ant-tour-title"
+            class="sue-tour-title"
           >
             Upload File
           </div>
         </div>
         <div
-          class="ant-tour-description"
+          class="sue-tour-description"
         >
           Put your files here.
         </div>
         <div
-          class="ant-tour-footer"
+          class="sue-tour-footer"
         >
           <div
-            class="ant-tour-indicators"
+            class="sue-tour-indicators"
           >
             <span
-              class="ant-tour-indicator-active ant-tour-indicator"
+              class="sue-tour-indicator-active sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
           </div>
           <div
-            class="ant-tour-actions"
+            class="sue-tour-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm ant-tour-next-btn"
+              class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm sue-tour-next-btn"
               type="button"
             >
               <span>
@@ -350,7 +350,7 @@ exports[`renders components/tour/demo/basic.tsx extend context correctly 2`] = `
 exports[`renders components/tour/demo/gap.tsx extend context correctly 1`] = `
 <div>
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -358,39 +358,39 @@ exports[`renders components/tour/demo/gap.tsx extend context correctly 1`] = `
     </span>
   </button>
   <div
-    class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="display: flex; margin-top: 12px;"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-row css-var-test-id"
+        class="sue-row css-var-test-id"
       >
         <div
-          class="ant-col ant-col-6 css-var-test-id"
+          class="sue-col sue-col-6 css-var-test-id"
         >
           <span
-            class="ant-typography css-var-test-id"
+            class="sue-typography css-var-test-id"
           >
             Radius:
           </span>
         </div>
         <div
-          class="ant-col ant-col-12 css-var-test-id"
+          class="sue-col sue-col-12 css-var-test-id"
         >
           <div
-            class="ant-slider css-var-test-id ant-slider-horizontal"
+            class="sue-slider css-var-test-id sue-slider-horizontal"
           >
             <div
-              class="ant-slider-rail"
+              class="sue-slider-rail"
             />
             <div
-              class="ant-slider-track"
+              class="sue-slider-track"
               style="left: 0%; width: 8%;"
             />
             <div
-              class="ant-slider-step"
+              class="sue-slider-step"
             />
             <div
               aria-describedby="test-id"
@@ -399,25 +399,25 @@ exports[`renders components/tour/demo/gap.tsx extend context correctly 1`] = `
               aria-valuemax="100"
               aria-valuemin="0"
               aria-valuenow="8"
-              class="ant-slider-handle"
+              class="sue-slider-handle"
               role="slider"
               style="left: 8%; transform: translateX(-50%);"
               tabindex="0"
             />
             <div
-              class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-slider-tooltip ant-tooltip-placement-top"
+              class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-slider-tooltip sue-tooltip-placement-top"
               style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
             >
               <div
-                class="ant-tooltip-arrow"
+                class="sue-tooltip-arrow"
                 style="position: absolute; bottom: 0px; left: 0px;"
               >
                 <span
-                  class="ant-tooltip-arrow-content"
+                  class="sue-tooltip-arrow-content"
                 />
               </div>
               <div
-                class="ant-tooltip-container"
+                class="sue-tooltip-container"
                 id="test-id"
                 role="tooltip"
               >
@@ -429,35 +429,35 @@ exports[`renders components/tour/demo/gap.tsx extend context correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-row css-var-test-id"
+        class="sue-row css-var-test-id"
       >
         <div
-          class="ant-col ant-col-6 css-var-test-id"
+          class="sue-col sue-col-6 css-var-test-id"
         >
           <span
-            class="ant-typography css-var-test-id"
+            class="sue-typography css-var-test-id"
           >
              offset:
           </span>
         </div>
         <div
-          class="ant-col ant-col-12 css-var-test-id"
+          class="sue-col sue-col-12 css-var-test-id"
         >
           <div
-            class="ant-slider css-var-test-id ant-slider-horizontal"
+            class="sue-slider css-var-test-id sue-slider-horizontal"
           >
             <div
-              class="ant-slider-rail"
+              class="sue-slider-rail"
             />
             <div
-              class="ant-slider-track"
+              class="sue-slider-track"
               style="left: 0%; width: 4%;"
             />
             <div
-              class="ant-slider-step"
+              class="sue-slider-step"
             />
             <div
               aria-describedby="test-id"
@@ -466,25 +466,25 @@ exports[`renders components/tour/demo/gap.tsx extend context correctly 1`] = `
               aria-valuemax="50"
               aria-valuemin="0"
               aria-valuenow="2"
-              class="ant-slider-handle"
+              class="sue-slider-handle"
               role="slider"
               style="left: 4%; transform: translateX(-50%);"
               tabindex="0"
             />
             <div
-              class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-slider-tooltip ant-tooltip-placement-top"
+              class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-slider-tooltip sue-tooltip-placement-top"
               style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
             >
               <div
-                class="ant-tooltip-arrow"
+                class="sue-tooltip-arrow"
                 style="position: absolute; bottom: 0px; left: 0px;"
               >
                 <span
-                  class="ant-tooltip-arrow-content"
+                  class="sue-tooltip-arrow-content"
                 />
               </div>
               <div
-                class="ant-tooltip-container"
+                class="sue-tooltip-container"
                 id="test-id"
                 role="tooltip"
               >
@@ -496,35 +496,35 @@ exports[`renders components/tour/demo/gap.tsx extend context correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-row css-var-test-id"
+        class="sue-row css-var-test-id"
       >
         <div
-          class="ant-col ant-col-6 css-var-test-id"
+          class="sue-col sue-col-6 css-var-test-id"
         >
           <span
-            class="ant-typography css-var-test-id"
+            class="sue-typography css-var-test-id"
           >
             Horizontal offset:
           </span>
         </div>
         <div
-          class="ant-col ant-col-12 css-var-test-id"
+          class="sue-col sue-col-12 css-var-test-id"
         >
           <div
-            class="ant-slider css-var-test-id ant-slider-horizontal"
+            class="sue-slider css-var-test-id sue-slider-horizontal"
           >
             <div
-              class="ant-slider-rail"
+              class="sue-slider-rail"
             />
             <div
-              class="ant-slider-track"
+              class="sue-slider-track"
               style="left: 0%; width: 4%;"
             />
             <div
-              class="ant-slider-step"
+              class="sue-slider-step"
             />
             <div
               aria-describedby="test-id"
@@ -533,25 +533,25 @@ exports[`renders components/tour/demo/gap.tsx extend context correctly 1`] = `
               aria-valuemax="50"
               aria-valuemin="0"
               aria-valuenow="2"
-              class="ant-slider-handle"
+              class="sue-slider-handle"
               role="slider"
               style="left: 4%; transform: translateX(-50%);"
               tabindex="0"
             />
             <div
-              class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-slider-tooltip ant-tooltip-placement-top"
+              class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-slider-tooltip sue-tooltip-placement-top"
               style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
             >
               <div
-                class="ant-tooltip-arrow"
+                class="sue-tooltip-arrow"
                 style="position: absolute; bottom: 0px; left: 0px;"
               >
                 <span
-                  class="ant-tooltip-arrow-content"
+                  class="sue-tooltip-arrow-content"
                 />
               </div>
               <div
-                class="ant-tooltip-container"
+                class="sue-tooltip-container"
                 id="test-id"
                 role="tooltip"
               >
@@ -563,35 +563,35 @@ exports[`renders components/tour/demo/gap.tsx extend context correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-row css-var-test-id"
+        class="sue-row css-var-test-id"
       >
         <div
-          class="ant-col ant-col-6 css-var-test-id"
+          class="sue-col sue-col-6 css-var-test-id"
         >
           <span
-            class="ant-typography css-var-test-id"
+            class="sue-typography css-var-test-id"
           >
             Vertical offset:
           </span>
         </div>
         <div
-          class="ant-col ant-col-12 css-var-test-id"
+          class="sue-col sue-col-12 css-var-test-id"
         >
           <div
-            class="ant-slider css-var-test-id ant-slider-horizontal"
+            class="sue-slider css-var-test-id sue-slider-horizontal"
           >
             <div
-              class="ant-slider-rail"
+              class="sue-slider-rail"
             />
             <div
-              class="ant-slider-track"
+              class="sue-slider-track"
               style="left: 0%; width: 4%;"
             />
             <div
-              class="ant-slider-step"
+              class="sue-slider-step"
             />
             <div
               aria-describedby="test-id"
@@ -600,25 +600,25 @@ exports[`renders components/tour/demo/gap.tsx extend context correctly 1`] = `
               aria-valuemax="50"
               aria-valuemin="0"
               aria-valuenow="2"
-              class="ant-slider-handle"
+              class="sue-slider-handle"
               role="slider"
               style="left: 4%; transform: translateX(-50%);"
               tabindex="0"
             />
             <div
-              class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-slider-tooltip ant-tooltip-placement-top"
+              class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-slider-tooltip sue-tooltip-placement-top"
               style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
             >
               <div
-                class="ant-tooltip-arrow"
+                class="sue-tooltip-arrow"
                 style="position: absolute; bottom: 0px; left: 0px;"
               >
                 <span
-                  class="ant-tooltip-arrow-content"
+                  class="sue-tooltip-arrow-content"
                 />
               </div>
               <div
-                class="ant-tooltip-container"
+                class="sue-tooltip-container"
                 id="test-id"
                 role="tooltip"
               >
@@ -631,27 +631,27 @@ exports[`renders components/tour/demo/gap.tsx extend context correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-tour css-var-test-id ant-tour-placement-bottom"
+    class="sue-tour css-var-test-id sue-tour-placement-bottom"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1001;"
   >
     <div
-      class="ant-tour-arrow"
+      class="sue-tour-arrow"
       style="position: absolute; top: 0px; left: 0px;"
     />
     <div
-      class="ant-tour-panel"
+      class="sue-tour-panel"
     >
       <div
-        class="ant-tour-section"
+        class="sue-tour-section"
       >
         <button
           aria-label="Close"
-          class="ant-tour-close"
+          class="sue-tour-close"
           type="button"
         >
           <span
             aria-label="close"
-            class="anticon anticon-close ant-tour-close-icon"
+            class="sue-icon sue-icon-close sue-tour-close-icon"
             role="img"
           >
             <svg
@@ -671,7 +671,7 @@ exports[`renders components/tour/demo/gap.tsx extend context correctly 1`] = `
           </span>
         </button>
         <div
-          class="ant-tour-cover"
+          class="sue-tour-cover"
         >
           <img
             alt="tour.png"
@@ -680,27 +680,27 @@ exports[`renders components/tour/demo/gap.tsx extend context correctly 1`] = `
           />
         </div>
         <div
-          class="ant-tour-header"
+          class="sue-tour-header"
         >
           <div
-            class="ant-tour-title"
+            class="sue-tour-title"
           >
             Upload File
           </div>
         </div>
         <div
-          class="ant-tour-description"
+          class="sue-tour-description"
         >
           Put your files here.
         </div>
         <div
-          class="ant-tour-footer"
+          class="sue-tour-footer"
         >
           <div
-            class="ant-tour-actions"
+            class="sue-tour-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm ant-tour-next-btn"
+              class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm sue-tour-next-btn"
               type="button"
             >
               <span>
@@ -720,7 +720,7 @@ exports[`renders components/tour/demo/gap.tsx extend context correctly 2`] = `[]
 exports[`renders components/tour/demo/indicator.tsx extend context correctly 1`] = `
 Array [
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -728,17 +728,17 @@ Array [
     </span>
   </button>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -747,10 +747,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span>
@@ -759,18 +759,18 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -792,27 +792,27 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-tour css-var-test-id ant-tour-placement-bottom"
+    class="sue-tour css-var-test-id sue-tour-placement-bottom"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1001;"
   >
     <div
-      class="ant-tour-arrow"
+      class="sue-tour-arrow"
       style="position: absolute; top: 0px; left: 0px;"
     />
     <div
-      class="ant-tour-panel"
+      class="sue-tour-panel"
     >
       <div
-        class="ant-tour-section"
+        class="sue-tour-section"
       >
         <button
           aria-label="Close"
-          class="ant-tour-close"
+          class="sue-tour-close"
           type="button"
         >
           <span
             aria-label="close"
-            class="anticon anticon-close ant-tour-close-icon"
+            class="sue-icon sue-icon-close sue-tour-close-icon"
             role="img"
           >
             <svg
@@ -832,34 +832,34 @@ Array [
           </span>
         </button>
         <div
-          class="ant-tour-header"
+          class="sue-tour-header"
         >
           <div
-            class="ant-tour-title"
+            class="sue-tour-title"
           >
             Upload File
           </div>
         </div>
         <div
-          class="ant-tour-description"
+          class="sue-tour-description"
         >
           Put your files here.
         </div>
         <div
-          class="ant-tour-footer"
+          class="sue-tour-footer"
         >
           <div
-            class="ant-tour-indicators"
+            class="sue-tour-indicators"
           >
             <span>
               1 / 3
             </span>
           </div>
           <div
-            class="ant-tour-actions"
+            class="sue-tour-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm ant-tour-next-btn"
+              class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm sue-tour-next-btn"
               type="button"
             >
               <span>
@@ -879,7 +879,7 @@ exports[`renders components/tour/demo/indicator.tsx extend context correctly 2`]
 exports[`renders components/tour/demo/mask.tsx extend context correctly 1`] = `
 Array [
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -887,17 +887,17 @@ Array [
     </span>
   </button>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -906,10 +906,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span>
@@ -918,18 +918,18 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -951,27 +951,27 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-tour css-var-test-id ant-tour-placement-bottom"
+    class="sue-tour css-var-test-id sue-tour-placement-bottom"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1001;"
   >
     <div
-      class="ant-tour-arrow"
+      class="sue-tour-arrow"
       style="position: absolute; top: 0px; left: 0px;"
     />
     <div
-      class="ant-tour-panel"
+      class="sue-tour-panel"
     >
       <div
-        class="ant-tour-section"
+        class="sue-tour-section"
       >
         <button
           aria-label="Close"
-          class="ant-tour-close"
+          class="sue-tour-close"
           type="button"
         >
           <span
             aria-label="close"
-            class="anticon anticon-close ant-tour-close-icon"
+            class="sue-icon sue-icon-close sue-tour-close-icon"
             role="img"
           >
             <svg
@@ -991,7 +991,7 @@ Array [
           </span>
         </button>
         <div
-          class="ant-tour-cover"
+          class="sue-tour-cover"
         >
           <img
             alt="tour.png"
@@ -1000,40 +1000,40 @@ Array [
           />
         </div>
         <div
-          class="ant-tour-header"
+          class="sue-tour-header"
         >
           <div
-            class="ant-tour-title"
+            class="sue-tour-title"
           >
             Upload File
           </div>
         </div>
         <div
-          class="ant-tour-description"
+          class="sue-tour-description"
         >
           Put your files here.
         </div>
         <div
-          class="ant-tour-footer"
+          class="sue-tour-footer"
         >
           <div
-            class="ant-tour-indicators"
+            class="sue-tour-indicators"
           >
             <span
-              class="ant-tour-indicator-active ant-tour-indicator"
+              class="sue-tour-indicator-active sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
           </div>
           <div
-            class="ant-tour-actions"
+            class="sue-tour-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm ant-tour-next-btn"
+              class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm sue-tour-next-btn"
               type="button"
             >
               <span>
@@ -1053,7 +1053,7 @@ exports[`renders components/tour/demo/mask.tsx extend context correctly 2`] = `[
 exports[`renders components/tour/demo/non-modal.tsx extend context correctly 1`] = `
 Array [
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -1061,17 +1061,17 @@ Array [
     </span>
   </button>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -1080,10 +1080,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span>
@@ -1092,18 +1092,18 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -1125,27 +1125,27 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-tour css-var-test-id ant-tour-primary ant-tour-placement-bottom"
+    class="sue-tour css-var-test-id sue-tour-primary sue-tour-placement-bottom"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1001;"
   >
     <div
-      class="ant-tour-arrow"
+      class="sue-tour-arrow"
       style="position: absolute; top: 0px; left: 0px;"
     />
     <div
-      class="ant-tour-panel"
+      class="sue-tour-panel"
     >
       <div
-        class="ant-tour-section"
+        class="sue-tour-section"
       >
         <button
           aria-label="Close"
-          class="ant-tour-close"
+          class="sue-tour-close"
           type="button"
         >
           <span
             aria-label="close"
-            class="anticon anticon-close ant-tour-close-icon"
+            class="sue-icon sue-icon-close sue-tour-close-icon"
             role="img"
           >
             <svg
@@ -1165,7 +1165,7 @@ Array [
           </span>
         </button>
         <div
-          class="ant-tour-cover"
+          class="sue-tour-cover"
         >
           <img
             alt="tour.png"
@@ -1174,40 +1174,40 @@ Array [
           />
         </div>
         <div
-          class="ant-tour-header"
+          class="sue-tour-header"
         >
           <div
-            class="ant-tour-title"
+            class="sue-tour-title"
           >
             Upload File
           </div>
         </div>
         <div
-          class="ant-tour-description"
+          class="sue-tour-description"
         >
           Put your files here.
         </div>
         <div
-          class="ant-tour-footer"
+          class="sue-tour-footer"
         >
           <div
-            class="ant-tour-indicators"
+            class="sue-tour-indicators"
           >
             <span
-              class="ant-tour-indicator-active ant-tour-indicator"
+              class="sue-tour-indicator-active sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
           </div>
           <div
-            class="ant-tour-actions"
+            class="sue-tour-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-sm ant-tour-next-btn"
+              class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-sm sue-tour-next-btn"
               type="button"
             >
               <span>
@@ -1227,7 +1227,7 @@ exports[`renders components/tour/demo/non-modal.tsx extend context correctly 2`]
 exports[`renders components/tour/demo/placement.tsx extend context correctly 1`] = `
 Array [
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -1235,23 +1235,23 @@ Array [
     </span>
   </button>,
   <div
-    class="ant-tour css-var-test-id"
+    class="sue-tour css-var-test-id"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1001;"
   >
     <div
-      class="ant-tour-panel"
+      class="sue-tour-panel"
     >
       <div
-        class="ant-tour-section"
+        class="sue-tour-section"
       >
         <button
           aria-label="Close"
-          class="ant-tour-close"
+          class="sue-tour-close"
           type="button"
         >
           <span
             aria-label="close"
-            class="anticon anticon-close ant-tour-close-icon"
+            class="sue-icon sue-icon-close sue-tour-close-icon"
             role="img"
           >
             <svg
@@ -1271,40 +1271,40 @@ Array [
           </span>
         </button>
         <div
-          class="ant-tour-header"
+          class="sue-tour-header"
         >
           <div
-            class="ant-tour-title"
+            class="sue-tour-title"
           >
             Center
           </div>
         </div>
         <div
-          class="ant-tour-description"
+          class="sue-tour-description"
         >
           Displayed in the center of screen.
         </div>
         <div
-          class="ant-tour-footer"
+          class="sue-tour-footer"
         >
           <div
-            class="ant-tour-indicators"
+            class="sue-tour-indicators"
           >
             <span
-              class="ant-tour-indicator-active ant-tour-indicator"
+              class="sue-tour-indicator-active sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
           </div>
           <div
-            class="ant-tour-actions"
+            class="sue-tour-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm ant-tour-next-btn"
+              class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm sue-tour-next-btn"
               type="button"
             >
               <span>
@@ -1326,31 +1326,31 @@ exports[`renders components/tour/demo/render-panel.tsx extend context correctly 
   style="display: flex; flex-direction: column; row-gap: 16px; background: rgba(50, 0, 0, 0.65); padding: 8px;"
 >
   <div
-    class="ant-tour ant-tour-pure ant-tour-placement-top ant-tour-pure"
+    class="sue-tour sue-tour-pure sue-tour-placement-top sue-tour-pure"
   >
     <div
-      class="ant-tour-arrow"
+      class="sue-tour-arrow"
     />
     <div
-      class="ant-tour-panel"
+      class="sue-tour-panel"
     >
       <div
-        class="ant-tour-inner"
+        class="sue-tour-inner"
         role="tooltip"
       >
         <div
-          class="ant-tour-panel"
+          class="sue-tour-panel"
         >
           <div
-            class="ant-tour-inner"
+            class="sue-tour-inner"
           >
             <button
-              class="ant-tour-close"
+              class="sue-tour-close"
               type="button"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close ant-tour-close-icon"
+                class="sue-icon sue-icon-close sue-tour-close-icon"
                 role="img"
               >
                 <svg
@@ -1370,49 +1370,49 @@ exports[`renders components/tour/demo/render-panel.tsx extend context correctly 
               </span>
             </button>
             <div
-              class="ant-tour-header"
+              class="sue-tour-header"
             >
               <div
-                class="ant-tour-title"
+                class="sue-tour-title"
               >
                 Hello World!
               </div>
             </div>
             <div
-              class="ant-tour-description"
+              class="sue-tour-description"
             >
               Hello World?!
             </div>
             <div
-              class="ant-tour-footer"
+              class="sue-tour-footer"
             >
               <div
-                class="ant-tour-indicators"
+                class="sue-tour-indicators"
               >
                 <span
-                  class="ant-tour-indicator-active ant-tour-indicator"
+                  class="sue-tour-indicator-active sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
               </div>
               <div
-                class="ant-tour-buttons"
+                class="sue-tour-buttons"
               >
                 <button
-                  class="ant-btn ant-btn-primary ant-btn-sm ant-tour-next-btn"
+                  class="sue-btn sue-btn-primary sue-btn-sm sue-tour-next-btn"
                   type="button"
                 >
                   <span>
@@ -1427,31 +1427,31 @@ exports[`renders components/tour/demo/render-panel.tsx extend context correctly 
     </div>
   </div>
   <div
-    class="ant-tour ant-tour-pure ant-tour-placement-top ant-tour-pure"
+    class="sue-tour sue-tour-pure sue-tour-placement-top sue-tour-pure"
   >
     <div
-      class="ant-tour-arrow"
+      class="sue-tour-arrow"
     />
     <div
-      class="ant-tour-panel"
+      class="sue-tour-panel"
     >
       <div
-        class="ant-tour-inner"
+        class="sue-tour-inner"
         role="tooltip"
       >
         <div
-          class="ant-tour-panel"
+          class="sue-tour-panel"
         >
           <div
-            class="ant-tour-inner"
+            class="sue-tour-inner"
           >
             <button
-              class="ant-tour-close"
+              class="sue-tour-close"
               type="button"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close ant-tour-close-icon"
+                class="sue-icon sue-icon-close sue-tour-close-icon"
                 role="img"
               >
                 <svg
@@ -1471,7 +1471,7 @@ exports[`renders components/tour/demo/render-panel.tsx extend context correctly 
               </span>
             </button>
             <div
-              class="ant-tour-cover"
+              class="sue-tour-cover"
             >
               <img
                 alt="tour.png"
@@ -1479,52 +1479,52 @@ exports[`renders components/tour/demo/render-panel.tsx extend context correctly 
               />
             </div>
             <div
-              class="ant-tour-header"
+              class="sue-tour-header"
             >
               <div
-                class="ant-tour-title"
+                class="sue-tour-title"
               >
                 Hello World!
               </div>
             </div>
             <div
-              class="ant-tour-description"
+              class="sue-tour-description"
             >
               Hello World?!
             </div>
             <div
-              class="ant-tour-footer"
+              class="sue-tour-footer"
             >
               <div
-                class="ant-tour-indicators"
+                class="sue-tour-indicators"
               >
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator-active ant-tour-indicator"
+                  class="sue-tour-indicator-active sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
               </div>
               <div
-                class="ant-tour-buttons"
+                class="sue-tour-buttons"
               >
                 <button
-                  class="ant-btn ant-btn-default ant-btn-sm ant-tour-prev-btn"
+                  class="sue-btn sue-btn-default sue-btn-sm sue-tour-prev-btn"
                   type="button"
                 >
                   <span>
@@ -1532,7 +1532,7 @@ exports[`renders components/tour/demo/render-panel.tsx extend context correctly 
                   </span>
                 </button>
                 <button
-                  class="ant-btn ant-btn-primary ant-btn-sm ant-tour-next-btn"
+                  class="sue-btn sue-btn-primary sue-btn-sm sue-tour-next-btn"
                   type="button"
                 >
                   <span>
@@ -1547,31 +1547,31 @@ exports[`renders components/tour/demo/render-panel.tsx extend context correctly 
     </div>
   </div>
   <div
-    class="ant-tour ant-tour-pure ant-tour-placement-top ant-tour-pure ant-tour-primary"
+    class="sue-tour sue-tour-pure sue-tour-placement-top sue-tour-pure sue-tour-primary"
   >
     <div
-      class="ant-tour-arrow"
+      class="sue-tour-arrow"
     />
     <div
-      class="ant-tour-panel"
+      class="sue-tour-panel"
     >
       <div
-        class="ant-tour-inner"
+        class="sue-tour-inner"
         role="tooltip"
       >
         <div
-          class="ant-tour-panel"
+          class="sue-tour-panel"
         >
           <div
-            class="ant-tour-inner"
+            class="sue-tour-inner"
           >
             <button
-              class="ant-tour-close"
+              class="sue-tour-close"
               type="button"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close ant-tour-close-icon"
+                class="sue-icon sue-icon-close sue-tour-close-icon"
                 role="img"
               >
                 <svg
@@ -1591,46 +1591,46 @@ exports[`renders components/tour/demo/render-panel.tsx extend context correctly 
               </span>
             </button>
             <div
-              class="ant-tour-header"
+              class="sue-tour-header"
             >
               <div
-                class="ant-tour-title"
+                class="sue-tour-title"
               >
                 Hello World!
               </div>
             </div>
             <div
-              class="ant-tour-description"
+              class="sue-tour-description"
             >
               Hello World?!
             </div>
             <div
-              class="ant-tour-footer"
+              class="sue-tour-footer"
             >
               <div
-                class="ant-tour-indicators"
+                class="sue-tour-indicators"
               >
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator"
+                  class="sue-tour-indicator"
                 />
                 <span
-                  class="ant-tour-indicator-active ant-tour-indicator"
+                  class="sue-tour-indicator-active sue-tour-indicator"
                 />
               </div>
               <div
-                class="ant-tour-buttons"
+                class="sue-tour-buttons"
               >
                 <button
-                  class="ant-btn ant-btn-default ant-btn-sm ant-btn-background-ghost ant-tour-prev-btn"
+                  class="sue-btn sue-btn-default sue-btn-sm sue-btn-background-ghost sue-tour-prev-btn"
                   type="button"
                 >
                   <span>
@@ -1638,7 +1638,7 @@ exports[`renders components/tour/demo/render-panel.tsx extend context correctly 
                   </span>
                 </button>
                 <button
-                  class="ant-btn ant-btn-default ant-btn-sm ant-tour-next-btn"
+                  class="sue-btn sue-btn-default sue-btn-sm sue-tour-next-btn"
                   type="button"
                 >
                   <span>
@@ -1659,13 +1659,13 @@ exports[`renders components/tour/demo/render-panel.tsx extend context correctly 
 
 exports[`renders components/tour/demo/style-class.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-flex css-var-test-id ant-flex-gap-medium"
+    class="sue-flex css-var-test-id sue-flex-gap-medium"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -1673,7 +1673,7 @@ exports[`renders components/tour/demo/style-class.tsx extend context correctly 1
       </span>
     </button>
     <button
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -1682,28 +1682,28 @@ exports[`renders components/tour/demo/style-class.tsx extend context correctly 1
     </button>
   </div>
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />
   <div
-    class="ant-tour css-var-test-id acss-1rj0z6b ant-tour-placement-bottom"
+    class="sue-tour css-var-test-id acss-1rj0z6b sue-tour-placement-bottom"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1001;"
   >
     <div
-      class="ant-tour-panel"
+      class="sue-tour-panel"
     >
       <div
-        class="ant-tour-section acss-1ts3ij4"
+        class="sue-tour-section acss-1ts3ij4"
         style="box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); border: 2px solid rgb(64, 150, 255);"
       >
         <button
           aria-label="Close"
-          class="ant-tour-close"
+          class="sue-tour-close"
           type="button"
         >
           <span
             aria-label="close"
-            class="anticon anticon-close ant-tour-close-icon"
+            class="sue-icon sue-icon-close sue-tour-close-icon"
             role="img"
           >
             <svg
@@ -1723,7 +1723,7 @@ exports[`renders components/tour/demo/style-class.tsx extend context correctly 1
           </span>
         </button>
         <div
-          class="ant-tour-cover"
+          class="sue-tour-cover"
           style="border-radius: 12px 12px 0 0;"
         >
           <img
@@ -1732,40 +1732,40 @@ exports[`renders components/tour/demo/style-class.tsx extend context correctly 1
           />
         </div>
         <div
-          class="ant-tour-header"
+          class="sue-tour-header"
         >
           <div
-            class="ant-tour-title"
+            class="sue-tour-title"
           >
             Upload File
           </div>
         </div>
         <div
-          class="ant-tour-description"
+          class="sue-tour-description"
         >
           Put your files here.
         </div>
         <div
-          class="ant-tour-footer"
+          class="sue-tour-footer"
         >
           <div
-            class="ant-tour-indicators"
+            class="sue-tour-indicators"
           >
             <span
-              class="ant-tour-indicator-active ant-tour-indicator"
+              class="sue-tour-indicator-active sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
           </div>
           <div
-            class="ant-tour-actions"
+            class="sue-tour-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm ant-tour-next-btn"
+              class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm sue-tour-next-btn"
               type="button"
             >
               <span>
@@ -1778,24 +1778,24 @@ exports[`renders components/tour/demo/style-class.tsx extend context correctly 1
     </div>
   </div>
   <div
-    class="ant-tour css-var-test-id acss-1rj0z6b ant-tour-primary ant-tour-placement-bottom"
+    class="sue-tour css-var-test-id acss-1rj0z6b sue-tour-primary sue-tour-placement-bottom"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1001;"
   >
     <div
-      class="ant-tour-panel"
+      class="sue-tour-panel"
     >
       <div
-        class="ant-tour-section acss-1ts3ij4"
+        class="sue-tour-section acss-1ts3ij4"
         style="background-color: rgba(205, 193, 255, 0.8); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);"
       >
         <button
           aria-label="Close"
-          class="ant-tour-close"
+          class="sue-tour-close"
           type="button"
         >
           <span
             aria-label="close"
-            class="anticon anticon-close ant-tour-close-icon"
+            class="sue-icon sue-icon-close sue-tour-close-icon"
             role="img"
           >
             <svg
@@ -1815,7 +1815,7 @@ exports[`renders components/tour/demo/style-class.tsx extend context correctly 1
           </span>
         </button>
         <div
-          class="ant-tour-cover"
+          class="sue-tour-cover"
           style="border-radius: 12px 12px 0 0;"
         >
           <img
@@ -1824,40 +1824,40 @@ exports[`renders components/tour/demo/style-class.tsx extend context correctly 1
           />
         </div>
         <div
-          class="ant-tour-header"
+          class="sue-tour-header"
         >
           <div
-            class="ant-tour-title"
+            class="sue-tour-title"
           >
             Upload File
           </div>
         </div>
         <div
-          class="ant-tour-description"
+          class="sue-tour-description"
         >
           Put your files here.
         </div>
         <div
-          class="ant-tour-footer"
+          class="sue-tour-footer"
         >
           <div
-            class="ant-tour-indicators"
+            class="sue-tour-indicators"
           >
             <span
-              class="ant-tour-indicator-active ant-tour-indicator"
+              class="sue-tour-indicator-active sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
             <span
-              class="ant-tour-indicator"
+              class="sue-tour-indicator"
             />
           </div>
           <div
-            class="ant-tour-actions"
+            class="sue-tour-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-sm ant-tour-next-btn"
+              class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-sm sue-tour-next-btn"
               style="border: 1px solid rgb(205, 193, 255); color: rgb(205, 193, 255);"
               type="button"
             >
@@ -1871,13 +1871,13 @@ exports[`renders components/tour/demo/style-class.tsx extend context correctly 1
     </div>
   </div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span>
@@ -1886,10 +1886,10 @@ exports[`renders components/tour/demo/style-class.tsx extend context correctly 1
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -1898,10 +1898,10 @@ exports[`renders components/tour/demo/style-class.tsx extend context correctly 1
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-dashed ant-btn-color-default ant-btn-variant-dashed"
+        class="sue-btn css-var-test-id sue-btn-dashed sue-btn-color-default sue-btn-variant-dashed"
         type="button"
       >
         <span>

@@ -23,9 +23,9 @@ describe('Spin.Semantic', () => {
     const section = container.querySelector(`.${classNames.section}`)!;
     const indicator = container.querySelector(`.${classNames.indicator}`)!;
 
-    expect(root).toHaveClass('ant-spin');
+    expect(root).toHaveClass('sue-spin');
     expect(root).toHaveStyle(styles.root);
-    expect(section).toHaveClass('ant-spin-section');
+    expect(section).toHaveClass('sue-spin-section');
     expect(section).toHaveStyle(styles.section);
     expect(indicator).toHaveStyle(styles.indicator);
   });
@@ -58,14 +58,14 @@ describe('Spin.Semantic', () => {
     const containerEl = container.querySelector(`.${classNames.container}`)!;
     const description = container.querySelector(`.${classNames.description}`)!;
 
-    expect(root).toHaveClass('ant-spin');
+    expect(root).toHaveClass('sue-spin');
     expect(root).toHaveStyle(styles.root);
-    expect(section).toHaveClass('ant-spin-section');
+    expect(section).toHaveClass('sue-spin-section');
     expect(section).toHaveStyle(styles.section);
     expect(indicator).toHaveStyle(styles.indicator);
-    expect(containerEl).toHaveClass('ant-spin-container');
+    expect(containerEl).toHaveClass('sue-spin-container');
     expect(containerEl).toHaveStyle(styles.container);
-    expect(description).toHaveClass('ant-spin-description');
+    expect(description).toHaveClass('sue-spin-description');
     expect(description).toHaveStyle(styles.description);
   });
 
@@ -92,13 +92,13 @@ describe('Spin.Semantic', () => {
     const indicator = container.querySelector(`.${classNames.indicator}`)!;
     const description = container.querySelector(`.${classNames.description}`)!;
 
-    expect(root).toHaveClass('ant-spin');
-    expect(root).toHaveClass('ant-spin-fullscreen');
+    expect(root).toHaveClass('sue-spin');
+    expect(root).toHaveClass('sue-spin-fullscreen');
     expect(root).toHaveStyle(styles.root);
-    expect(section).toHaveClass('ant-spin-section');
+    expect(section).toHaveClass('sue-spin-section');
     expect(section).toHaveStyle(styles.section);
     expect(indicator).toHaveStyle(styles.indicator);
-    expect(description).toHaveClass('ant-spin-description');
+    expect(description).toHaveClass('sue-spin-description');
     expect(description).toHaveStyle(styles.description);
   });
 
@@ -126,7 +126,7 @@ describe('Spin.Semantic', () => {
     );
     expect(container.querySelector('.fn-root')).toBeTruthy();
     expect(container.querySelector('.fn-section')).toBeTruthy();
-    expect(container.querySelector('.ant-spin-dot')).toHaveStyle({ color: 'rgb(255, 0, 0)' });
+    expect(container.querySelector('.sue-spin-dot')).toHaveStyle({ color: 'rgb(255, 0, 0)' });
 
     rerender(
       <Spin
@@ -140,7 +140,7 @@ describe('Spin.Semantic', () => {
     expect(container.querySelector('.fn-root-full')).toBeTruthy();
     expect(container.querySelector('.fn-section-full')).toBeTruthy();
     expect(container.querySelector('.fn-desc-full')).toBeTruthy();
-    expect(container.querySelector('.ant-spin-dot')).toHaveStyle({ color: 'rgb(255, 0, 0)' });
+    expect(container.querySelector('.sue-spin-dot')).toHaveStyle({ color: 'rgb(255, 0, 0)' });
   });
 
   it('classNames.root and styles.root apply on fullscreen spin', () => {
@@ -165,14 +165,14 @@ describe('Spin.Semantic', () => {
       />,
     );
 
-    const root = container.querySelector('.ant-spin')!;
+    const root = container.querySelector('.sue-spin')!;
     const indicator = container.querySelector(`.${classNames.indicator}`)!;
 
     expect(root).toHaveClass('custom-root');
     expect(root).toHaveStyle(styles.root);
-    expect(root).toHaveClass('ant-spin-fullscreen');
-    expect(container.querySelector('.ant-spin-description')).toHaveClass('custom-description');
-    expect(container.querySelector('.ant-spin-description')).toHaveStyle(styles.description);
+    expect(root).toHaveClass('sue-spin-fullscreen');
+    expect(container.querySelector('.sue-spin-description')).toHaveClass('custom-description');
+    expect(container.querySelector('.sue-spin-description')).toHaveStyle(styles.description);
     expect(indicator).toHaveStyle(styles.indicator);
   });
 });

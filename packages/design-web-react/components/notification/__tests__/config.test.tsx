@@ -64,7 +64,7 @@ describe('notification.config', () => {
 
       await triggerMotionEnd(false);
 
-      const count = document.querySelectorAll('.ant-notification-notice').length;
+      const count = document.querySelectorAll('.sue-notification-notice').length;
       expect(count).toBeLessThanOrEqual(5);
     }
 
@@ -82,8 +82,8 @@ describe('notification.config', () => {
     });
     await triggerMotionEnd(false);
 
-    expect(document.querySelectorAll('.ant-notification-notice')).toHaveLength(5);
-    expect(document.querySelectorAll('.ant-notification-notice')[4].textContent).toBe(
+    expect(document.querySelectorAll('.sue-notification-notice')).toHaveLength(5);
+    expect(document.querySelectorAll('.sue-notification-notice')[4].textContent).toBe(
       'Notification last',
     );
 
@@ -102,7 +102,7 @@ describe('notification.config', () => {
 
     notification.open({ title: 'Notification message' });
     await awaitPromise();
-    expect(document.querySelectorAll('.ant-message')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-message')).toHaveLength(0);
     expect(document.querySelectorAll('.lucide-x')).toHaveLength(0);
     expect(document.querySelectorAll('.test-notification')).toHaveLength(1);
     expect(document.querySelectorAll('.icon-close')).toHaveLength(1);
@@ -116,21 +116,21 @@ describe('notification.config', () => {
     });
     notification.open({ title: 'Notification message' });
     await awaitPromise();
-    expect(document.querySelector('.ant-notification-rtl')).toBeTruthy();
+    expect(document.querySelector('.sue-notification-rtl')).toBeTruthy();
 
     document.body.innerHTML = '';
     actDestroy();
     notification.config({ rtl: true });
     notification.open({ title: 'Notification message' });
     await awaitPromise();
-    expect(document.querySelector('.ant-notification-rtl')).toBeTruthy();
+    expect(document.querySelector('.sue-notification-rtl')).toBeTruthy();
 
     document.body.innerHTML = '';
     actDestroy();
     notification.config({ rtl: false });
     notification.open({ title: 'Notification message' });
     await awaitPromise();
-    expect(document.querySelector('.ant-notification-rtl')).toBeFalsy();
+    expect(document.querySelector('.sue-notification-rtl')).toBeFalsy();
 
     notification.config({ rtl: undefined });
     ConfigProvider.config({ holderRender: undefined });
@@ -181,8 +181,8 @@ describe('notification.config', () => {
     await awaitPromise();
 
     const noticeWithoutLeaving = Array.from(
-      document.querySelectorAll<HTMLElement>('.ant-notification-notice'),
-    ).filter((ele) => !ele.classList.contains('ant-notification-fade-leave'));
+      document.querySelectorAll<HTMLElement>('.sue-notification-notice'),
+    ).filter((ele) => !ele.classList.contains('sue-notification-fade-leave'));
 
     expect(noticeWithoutLeaving).toHaveLength(1);
 

@@ -2,16 +2,16 @@
 
 exports[`renders components/upload/demo/avatar.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-medium"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-medium"
 >
   <span
-    class="ant-upload-wrapper avatar-uploader css-var-test-id ant-upload-picture-card-wrapper"
+    class="sue-upload-wrapper avatar-uploader css-var-test-id sue-upload-picture-card-wrapper"
   >
     <div
-      class="ant-upload ant-upload-select"
+      class="sue-upload sue-upload-select"
     >
       <span
-        class="ant-upload"
+        class="sue-upload"
       >
         <input
           accept=""
@@ -25,7 +25,7 @@ exports[`renders components/upload/demo/avatar.tsx extend context correctly 1`] 
         >
           <span
             aria-label="plus"
-            class="anticon anticon-plus"
+            class="sue-icon sue-icon-plus"
             role="img"
           >
             <svg
@@ -55,13 +55,13 @@ exports[`renders components/upload/demo/avatar.tsx extend context correctly 1`] 
     </div>
   </span>
   <span
-    class="ant-upload-wrapper avatar-uploader css-var-test-id ant-upload-picture-circle-wrapper"
+    class="sue-upload-wrapper avatar-uploader css-var-test-id sue-upload-picture-circle-wrapper"
   >
     <div
-      class="ant-upload ant-upload-select"
+      class="sue-upload sue-upload-select"
     >
       <span
-        class="ant-upload"
+        class="sue-upload"
       >
         <input
           accept=""
@@ -75,7 +75,7 @@ exports[`renders components/upload/demo/avatar.tsx extend context correctly 1`] 
         >
           <span
             aria-label="plus"
-            class="anticon anticon-plus"
+            class="sue-icon sue-icon-plus"
             role="img"
           >
             <svg
@@ -111,13 +111,13 @@ exports[`renders components/upload/demo/avatar.tsx extend context correctly 2`] 
 
 exports[`renders components/upload/demo/basic.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id"
+  class="sue-upload-wrapper css-var-test-id"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -126,15 +126,15 @@ exports[`renders components/upload/demo/basic.tsx extend context correctly 1`] =
         type="file"
       />
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="upload"
-            class="anticon anticon-upload"
+            class="sue-icon sue-icon-upload"
             role="img"
           >
             <svg
@@ -159,7 +159,7 @@ exports[`renders components/upload/demo/basic.tsx extend context correctly 1`] =
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   />
 </span>
 `;
@@ -168,13 +168,13 @@ exports[`renders components/upload/demo/basic.tsx extend context correctly 2`] =
 
 exports[`renders components/upload/demo/component-token.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id"
+  class="sue-upload-wrapper css-var-test-id"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -183,15 +183,15 @@ exports[`renders components/upload/demo/component-token.tsx extend context corre
         type="file"
       />
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="upload"
-            class="anticon anticon-upload"
+            class="sue-icon sue-icon-upload"
             role="img"
           >
             <svg
@@ -216,20 +216,20 @@ exports[`renders components/upload/demo/component-token.tsx extend context corre
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-uploading"
+        class="sue-upload-list-item sue-upload-list-item-uploading"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="loading"
-            class="anticon anticon-loading anticon-spin"
+            class="sue-icon sue-icon-loading sue-icon-spin"
             role="img"
           >
             <svg
@@ -248,7 +248,7 @@ exports[`renders components/upload/demo/component-token.tsx extend context corre
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="http://www.baidu.com/xxx.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -257,19 +257,19 @@ exports[`renders components/upload/demo/component-token.tsx extend context corre
           xxx.png
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -293,17 +293,17 @@ exports[`renders components/upload/demo/component-token.tsx extend context corre
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="paper-clip"
-            class="anticon anticon-paper-clip"
+            class="sue-icon sue-icon-paper-clip"
             role="img"
           >
             <svg
@@ -322,7 +322,7 @@ exports[`renders components/upload/demo/component-token.tsx extend context corre
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="http://www.baidu.com/yyy.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -331,19 +331,19 @@ exports[`renders components/upload/demo/component-token.tsx extend context corre
           yyy.png
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -367,18 +367,18 @@ exports[`renders components/upload/demo/component-token.tsx extend context corre
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
         aria-describedby="test-id"
-        class="ant-upload-list-item ant-upload-list-item-error"
+        class="sue-upload-list-item sue-upload-list-item-error"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="paper-clip"
-            class="anticon anticon-paper-clip"
+            class="sue-icon sue-icon-paper-clip"
             role="img"
           >
             <svg
@@ -397,7 +397,7 @@ exports[`renders components/upload/demo/component-token.tsx extend context corre
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="http://www.baidu.com/zzz.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -406,19 +406,19 @@ exports[`renders components/upload/demo/component-token.tsx extend context corre
           zzz.png
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -441,19 +441,19 @@ exports[`renders components/upload/demo/component-token.tsx extend context corre
         </span>
       </div>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -469,13 +469,13 @@ exports[`renders components/upload/demo/component-token.tsx extend context corre
 
 exports[`renders components/upload/demo/customize-progress-bar.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id"
+  class="sue-upload-wrapper css-var-test-id"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -484,15 +484,15 @@ exports[`renders components/upload/demo/customize-progress-bar.tsx extend contex
         type="file"
       />
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="upload"
-            class="anticon anticon-upload"
+            class="sue-icon sue-icon-upload"
             role="img"
           >
             <svg
@@ -517,7 +517,7 @@ exports[`renders components/upload/demo/customize-progress-bar.tsx extend contex
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   />
 </span>
 `;
@@ -526,19 +526,19 @@ exports[`renders components/upload/demo/customize-progress-bar.tsx extend contex
 
 exports[`renders components/upload/demo/debug-disabled.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-upload-wrapper css-var-test-id"
+      class="sue-upload-wrapper css-var-test-id"
     >
       <div
-        class="ant-upload ant-upload-select ant-upload-disabled"
+        class="sue-upload sue-upload-select sue-upload-disabled"
       >
         <span
-          class="ant-upload ant-upload-disabled"
+          class="sue-upload sue-upload-disabled"
         >
           <input
             accept=""
@@ -551,21 +551,21 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
         </span>
       </div>
       <div
-        class="ant-upload-list ant-upload-list-text"
+        class="sue-upload-list sue-upload-list-text"
       />
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-upload-wrapper css-var-test-id"
+      class="sue-upload-wrapper css-var-test-id"
     >
       <div
-        class="ant-upload ant-upload-select ant-upload-disabled"
+        class="sue-upload sue-upload-select sue-upload-disabled"
       >
         <span
-          class="ant-upload ant-upload-disabled"
+          class="sue-upload sue-upload-disabled"
         >
           <input
             accept=""
@@ -575,15 +575,15 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
             type="file"
           />
           <button
-            class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="upload"
-                class="anticon anticon-upload"
+                class="sue-icon sue-icon-upload"
                 role="img"
               >
                 <svg
@@ -608,39 +608,39 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
         </span>
       </div>
       <div
-        class="ant-upload-list ant-upload-list-text"
+        class="sue-upload-list sue-upload-list-text"
       />
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-upload-wrapper css-var-test-id ant-upload-picture-card-wrapper"
+      class="sue-upload-wrapper css-var-test-id sue-upload-picture-card-wrapper"
     >
       <div
-        class="ant-upload-list ant-upload-list-picture-card"
+        class="sue-upload-list sue-upload-list-picture-card"
       >
         <div
-          class="ant-upload-list-item-container"
+          class="sue-upload-list-item-container"
         >
           <div
-            class="ant-upload-list-item ant-upload-list-item-done"
+            class="sue-upload-list-item sue-upload-list-item-done"
           >
             <a
-              class="ant-upload-list-item-thumbnail"
+              class="sue-upload-list-item-thumbnail"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
             >
               <img
                 alt="image.png"
-                class="ant-upload-list-item-image"
+                class="sue-upload-list-item-image"
                 src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               />
             </a>
             <a
-              class="ant-upload-list-item-name"
+              class="sue-upload-list-item-name"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
@@ -649,7 +649,7 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
               image.png
             </a>
             <span
-              class="ant-upload-list-item-actions"
+              class="sue-upload-list-item-actions"
             >
               <a
                 href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
@@ -659,7 +659,7 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
               >
                 <span
                   aria-label="eye"
-                  class="anticon anticon-eye"
+                  class="sue-icon sue-icon-eye"
                   role="img"
                 >
                   <svg
@@ -681,25 +681,25 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
           </div>
         </div>
         <div
-          class="ant-upload-list-item-container"
+          class="sue-upload-list-item-container"
         >
           <div
-            class="ant-upload-list-item ant-upload-list-item-done"
+            class="sue-upload-list-item sue-upload-list-item-done"
           >
             <a
-              class="ant-upload-list-item-thumbnail"
+              class="sue-upload-list-item-thumbnail"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
             >
               <img
                 alt="image.png"
-                class="ant-upload-list-item-image"
+                class="sue-upload-list-item-image"
                 src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               />
             </a>
             <a
-              class="ant-upload-list-item-name"
+              class="sue-upload-list-item-name"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
@@ -708,7 +708,7 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
               image.png
             </a>
             <span
-              class="ant-upload-list-item-actions"
+              class="sue-upload-list-item-actions"
             >
               <a
                 href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
@@ -718,7 +718,7 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
               >
                 <span
                   aria-label="eye"
-                  class="anticon anticon-eye"
+                  class="sue-icon sue-icon-eye"
                   role="img"
                 >
                   <svg
@@ -740,18 +740,18 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
           </div>
         </div>
         <div
-          class="ant-upload-list-item-container"
+          class="sue-upload-list-item-container"
         >
           <div
-            class="ant-upload-list-item ant-upload-list-item-uploading"
+            class="sue-upload-list-item sue-upload-list-item-uploading"
           >
             <div
-              class="ant-upload-list-item-thumbnail"
+              class="sue-upload-list-item-thumbnail"
             >
               Uploading...
             </div>
             <a
-              class="ant-upload-list-item-name"
+              class="sue-upload-list-item-name"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
@@ -762,18 +762,18 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
           </div>
         </div>
         <div
-          class="ant-upload-list-item-container"
+          class="sue-upload-list-item-container"
         >
           <div
             aria-describedby="test-id"
-            class="ant-upload-list-item ant-upload-list-item-error"
+            class="sue-upload-list-item sue-upload-list-item-error"
           >
             <div
-              class="ant-upload-list-item-thumbnail ant-upload-list-item-file"
+              class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
             >
               <span
                 aria-label="picture"
-                class="anticon anticon-picture"
+                class="sue-icon sue-icon-picture"
                 role="img"
               >
                 <svg
@@ -792,7 +792,7 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
               </span>
             </div>
             <span
-              class="ant-upload-list-item-name"
+              class="sue-upload-list-item-name"
               role="button"
               tabindex="0"
               title="image.png"
@@ -800,23 +800,23 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
               image.png
             </span>
             <span
-              class="ant-upload-list-item-actions"
+              class="sue-upload-list-item-actions"
             />
           </div>
           <div
-            class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+            class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
             style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
           >
             <div
-              class="ant-tooltip-arrow"
+              class="sue-tooltip-arrow"
               style="position: absolute; bottom: 0px; left: 0px;"
             >
               <span
-                class="ant-tooltip-arrow-content"
+                class="sue-tooltip-arrow-content"
               />
             </div>
             <div
-              class="ant-tooltip-container"
+              class="sue-tooltip-container"
               id="test-id"
               role="tooltip"
             >
@@ -825,10 +825,10 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
           </div>
         </div>
         <div
-          class="ant-upload ant-upload-select ant-upload-disabled"
+          class="sue-upload sue-upload-select sue-upload-disabled"
         >
           <span
-            class="ant-upload ant-upload-disabled"
+            class="sue-upload sue-upload-disabled"
           >
             <input
               accept=""
@@ -843,7 +843,7 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
             >
               <span
                 aria-label="plus"
-                class="anticon anticon-plus"
+                class="sue-icon sue-icon-plus"
                 role="img"
               >
                 <svg
@@ -875,34 +875,34 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-upload-wrapper css-var-test-id ant-upload-picture-circle-wrapper"
+      class="sue-upload-wrapper css-var-test-id sue-upload-picture-circle-wrapper"
     >
       <div
-        class="ant-upload-list ant-upload-list-picture-circle"
+        class="sue-upload-list sue-upload-list-picture-circle"
       >
         <div
-          class="ant-upload-list-item-container"
+          class="sue-upload-list-item-container"
         >
           <div
-            class="ant-upload-list-item ant-upload-list-item-done"
+            class="sue-upload-list-item sue-upload-list-item-done"
           >
             <a
-              class="ant-upload-list-item-thumbnail"
+              class="sue-upload-list-item-thumbnail"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
             >
               <img
                 alt="image.png"
-                class="ant-upload-list-item-image"
+                class="sue-upload-list-item-image"
                 src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               />
             </a>
             <a
-              class="ant-upload-list-item-name"
+              class="sue-upload-list-item-name"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
@@ -911,7 +911,7 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
               image.png
             </a>
             <span
-              class="ant-upload-list-item-actions"
+              class="sue-upload-list-item-actions"
             >
               <a
                 href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
@@ -921,7 +921,7 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
               >
                 <span
                   aria-label="eye"
-                  class="anticon anticon-eye"
+                  class="sue-icon sue-icon-eye"
                   role="img"
                 >
                   <svg
@@ -943,25 +943,25 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
           </div>
         </div>
         <div
-          class="ant-upload-list-item-container"
+          class="sue-upload-list-item-container"
         >
           <div
-            class="ant-upload-list-item ant-upload-list-item-done"
+            class="sue-upload-list-item sue-upload-list-item-done"
           >
             <a
-              class="ant-upload-list-item-thumbnail"
+              class="sue-upload-list-item-thumbnail"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
             >
               <img
                 alt="image.png"
-                class="ant-upload-list-item-image"
+                class="sue-upload-list-item-image"
                 src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               />
             </a>
             <a
-              class="ant-upload-list-item-name"
+              class="sue-upload-list-item-name"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
@@ -970,7 +970,7 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
               image.png
             </a>
             <span
-              class="ant-upload-list-item-actions"
+              class="sue-upload-list-item-actions"
             >
               <a
                 href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
@@ -980,7 +980,7 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
               >
                 <span
                   aria-label="eye"
-                  class="anticon anticon-eye"
+                  class="sue-icon sue-icon-eye"
                   role="img"
                 >
                   <svg
@@ -1002,18 +1002,18 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
           </div>
         </div>
         <div
-          class="ant-upload-list-item-container"
+          class="sue-upload-list-item-container"
         >
           <div
-            class="ant-upload-list-item ant-upload-list-item-uploading"
+            class="sue-upload-list-item sue-upload-list-item-uploading"
           >
             <div
-              class="ant-upload-list-item-thumbnail"
+              class="sue-upload-list-item-thumbnail"
             >
               Uploading...
             </div>
             <a
-              class="ant-upload-list-item-name"
+              class="sue-upload-list-item-name"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
@@ -1024,18 +1024,18 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
           </div>
         </div>
         <div
-          class="ant-upload-list-item-container"
+          class="sue-upload-list-item-container"
         >
           <div
             aria-describedby="test-id"
-            class="ant-upload-list-item ant-upload-list-item-error"
+            class="sue-upload-list-item sue-upload-list-item-error"
           >
             <div
-              class="ant-upload-list-item-thumbnail ant-upload-list-item-file"
+              class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
             >
               <span
                 aria-label="picture"
-                class="anticon anticon-picture"
+                class="sue-icon sue-icon-picture"
                 role="img"
               >
                 <svg
@@ -1054,7 +1054,7 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
               </span>
             </div>
             <span
-              class="ant-upload-list-item-name"
+              class="sue-upload-list-item-name"
               role="button"
               tabindex="0"
               title="image.png"
@@ -1062,23 +1062,23 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
               image.png
             </span>
             <span
-              class="ant-upload-list-item-actions"
+              class="sue-upload-list-item-actions"
             />
           </div>
           <div
-            class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+            class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
             style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
           >
             <div
-              class="ant-tooltip-arrow"
+              class="sue-tooltip-arrow"
               style="position: absolute; bottom: 0px; left: 0px;"
             >
               <span
-                class="ant-tooltip-arrow-content"
+                class="sue-tooltip-arrow-content"
               />
             </div>
             <div
-              class="ant-tooltip-container"
+              class="sue-tooltip-container"
               id="test-id"
               role="tooltip"
             >
@@ -1087,10 +1087,10 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
           </div>
         </div>
         <div
-          class="ant-upload ant-upload-select ant-upload-disabled"
+          class="sue-upload sue-upload-select sue-upload-disabled"
         >
           <span
-            class="ant-upload ant-upload-disabled"
+            class="sue-upload sue-upload-disabled"
           >
             <input
               accept=""
@@ -1105,7 +1105,7 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
             >
               <span
                 aria-label="plus"
-                class="anticon anticon-plus"
+                class="sue-icon sue-icon-plus"
                 role="img"
               >
                 <svg
@@ -1137,16 +1137,16 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-upload-wrapper css-var-test-id"
+      class="sue-upload-wrapper css-var-test-id"
     >
       <div
-        class="ant-upload ant-upload-drag ant-upload-disabled"
+        class="sue-upload sue-upload-drag sue-upload-disabled"
       >
         <span
-          class="ant-upload ant-upload-disabled ant-upload-btn"
+          class="sue-upload sue-upload-disabled sue-upload-btn"
           role="button"
         >
           <input
@@ -1157,14 +1157,14 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
             type="file"
           />
           <div
-            class="ant-upload-drag-container"
+            class="sue-upload-drag-container"
           >
             <p
-              class="ant-upload-drag-icon"
+              class="sue-upload-drag-icon"
             >
               <span
                 aria-label="inbox"
-                class="anticon anticon-inbox"
+                class="sue-icon sue-icon-inbox"
                 role="img"
               >
                 <svg
@@ -1183,12 +1183,12 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
               </span>
             </p>
             <p
-              class="ant-upload-text"
+              class="sue-upload-text"
             >
               Click or drag file to this area to upload
             </p>
             <p
-              class="ant-upload-hint"
+              class="sue-upload-hint"
             >
               Support for a single or bulk upload. Strictly prohibited from uploading company data or other banned files.
             </p>
@@ -1196,7 +1196,7 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
         </span>
       </div>
       <div
-        class="ant-upload-list ant-upload-list-text"
+        class="sue-upload-list sue-upload-list-text"
       />
     </span>
   </div>
@@ -1207,13 +1207,13 @@ exports[`renders components/upload/demo/debug-disabled.tsx extend context correc
 
 exports[`renders components/upload/demo/defaultFileList.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id"
+  class="sue-upload-wrapper css-var-test-id"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -1222,15 +1222,15 @@ exports[`renders components/upload/demo/defaultFileList.tsx extend context corre
         type="file"
       />
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="upload"
-            class="anticon anticon-upload"
+            class="sue-icon sue-icon-upload"
             role="img"
           >
             <svg
@@ -1255,20 +1255,20 @@ exports[`renders components/upload/demo/defaultFileList.tsx extend context corre
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-uploading"
+        class="sue-upload-list-item sue-upload-list-item-uploading"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="loading"
-            class="anticon anticon-loading anticon-spin"
+            class="sue-icon sue-icon-loading sue-icon-spin"
             role="img"
           >
             <svg
@@ -1287,7 +1287,7 @@ exports[`renders components/upload/demo/defaultFileList.tsx extend context corre
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="http://www.baidu.com/xxx.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -1296,19 +1296,19 @@ exports[`renders components/upload/demo/defaultFileList.tsx extend context corre
           xxx.png
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -1332,17 +1332,17 @@ exports[`renders components/upload/demo/defaultFileList.tsx extend context corre
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="paper-clip"
-            class="anticon anticon-paper-clip"
+            class="sue-icon sue-icon-paper-clip"
             role="img"
           >
             <svg
@@ -1361,7 +1361,7 @@ exports[`renders components/upload/demo/defaultFileList.tsx extend context corre
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="http://www.baidu.com/yyy.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -1370,19 +1370,19 @@ exports[`renders components/upload/demo/defaultFileList.tsx extend context corre
           yyy.png
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -1406,18 +1406,18 @@ exports[`renders components/upload/demo/defaultFileList.tsx extend context corre
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
         aria-describedby="test-id"
-        class="ant-upload-list-item ant-upload-list-item-error"
+        class="sue-upload-list-item sue-upload-list-item-error"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="paper-clip"
-            class="anticon anticon-paper-clip"
+            class="sue-icon sue-icon-paper-clip"
             role="img"
           >
             <svg
@@ -1436,7 +1436,7 @@ exports[`renders components/upload/demo/defaultFileList.tsx extend context corre
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="http://www.baidu.com/zzz.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -1445,19 +1445,19 @@ exports[`renders components/upload/demo/defaultFileList.tsx extend context corre
           zzz.png
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -1480,19 +1480,19 @@ exports[`renders components/upload/demo/defaultFileList.tsx extend context corre
         </span>
       </div>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -1508,13 +1508,13 @@ exports[`renders components/upload/demo/defaultFileList.tsx extend context corre
 
 exports[`renders components/upload/demo/directory.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id"
+  class="sue-upload-wrapper css-var-test-id"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -1525,15 +1525,15 @@ exports[`renders components/upload/demo/directory.tsx extend context correctly 1
         webkitdirectory="webkitdirectory"
       />
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="upload"
-            class="anticon anticon-upload"
+            class="sue-icon sue-icon-upload"
             role="img"
           >
             <svg
@@ -1558,7 +1558,7 @@ exports[`renders components/upload/demo/directory.tsx extend context correctly 1
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   />
 </span>
 `;
@@ -1567,13 +1567,13 @@ exports[`renders components/upload/demo/directory.tsx extend context correctly 2
 
 exports[`renders components/upload/demo/drag.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id"
+  class="sue-upload-wrapper css-var-test-id"
 >
   <div
-    class="ant-upload ant-upload-drag"
+    class="sue-upload sue-upload-drag"
   >
     <span
-      class="ant-upload ant-upload-btn"
+      class="sue-upload sue-upload-btn"
       role="button"
       tabindex="0"
     >
@@ -1585,14 +1585,14 @@ exports[`renders components/upload/demo/drag.tsx extend context correctly 1`] = 
         type="file"
       />
       <div
-        class="ant-upload-drag-container"
+        class="sue-upload-drag-container"
       >
         <p
-          class="ant-upload-drag-icon"
+          class="sue-upload-drag-icon"
         >
           <span
             aria-label="inbox"
-            class="anticon anticon-inbox"
+            class="sue-icon sue-icon-inbox"
             role="img"
           >
             <svg
@@ -1611,12 +1611,12 @@ exports[`renders components/upload/demo/drag.tsx extend context correctly 1`] = 
           </span>
         </p>
         <p
-          class="ant-upload-text"
+          class="sue-upload-text"
         >
           Click or drag file to this area to upload
         </p>
         <p
-          class="ant-upload-hint"
+          class="sue-upload-hint"
         >
           Support for a single or bulk upload. Strictly prohibited from uploading company data or other banned files.
         </p>
@@ -1624,7 +1624,7 @@ exports[`renders components/upload/demo/drag.tsx extend context correctly 1`] = 
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   />
 </span>
 `;
@@ -1634,13 +1634,13 @@ exports[`renders components/upload/demo/drag.tsx extend context correctly 2`] = 
 exports[`renders components/upload/demo/drag-sorting.tsx extend context correctly 1`] = `
 Array [
   <span
-    class="ant-upload-wrapper"
+    class="sue-upload-wrapper"
   >
     <div
-      class="ant-upload ant-upload-select"
+      class="sue-upload sue-upload-select"
     >
       <span
-        class="ant-upload"
+        class="sue-upload"
       >
         <input
           accept=""
@@ -1649,15 +1649,15 @@ Array [
           type="file"
         />
         <button
-          class="ant-btn ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           type="button"
         >
           <span
-            class="ant-btn-icon"
+            class="sue-btn-icon"
           >
             <span
               aria-label="upload"
-              class="anticon anticon-upload"
+              class="sue-icon sue-icon-upload"
               role="img"
             >
               <svg
@@ -1682,10 +1682,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-upload-list ant-upload-list-text"
+      class="sue-upload-list sue-upload-list-text"
     >
       <div
-        class="ant-upload-list-item-container"
+        class="sue-upload-list-item-container"
       >
         <div
           aria-describedby="DndDescribedBy-1"
@@ -1697,14 +1697,14 @@ Array [
           tabindex="0"
         >
           <div
-            class="ant-upload-list-item ant-upload-list-item-done"
+            class="sue-upload-list-item sue-upload-list-item-done"
           >
             <div
-              class="ant-upload-icon"
+              class="sue-upload-icon"
             >
               <span
                 aria-label="paper-clip"
-                class="anticon anticon-paper-clip"
+                class="sue-icon sue-icon-paper-clip"
                 role="img"
               >
                 <svg
@@ -1723,7 +1723,7 @@ Array [
               </span>
             </div>
             <a
-              class="ant-upload-list-item-name"
+              class="sue-upload-list-item-name"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
@@ -1732,19 +1732,19 @@ Array [
               image1.png
             </a>
             <span
-              class="ant-upload-list-item-actions"
+              class="sue-upload-list-item-actions"
             >
               <button
-                class="ant-btn ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+                class="sue-btn sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
                 title="Remove file"
                 type="button"
               >
                 <span
-                  class="ant-btn-icon"
+                  class="sue-btn-icon"
                 >
                   <span
                     aria-label="delete"
-                    class="anticon anticon-delete"
+                    class="sue-icon sue-icon-delete"
                     role="img"
                     tabindex="-1"
                   >
@@ -1769,7 +1769,7 @@ Array [
         </div>
       </div>
       <div
-        class="ant-upload-list-item-container"
+        class="sue-upload-list-item-container"
       >
         <div
           aria-describedby="DndDescribedBy-1"
@@ -1781,14 +1781,14 @@ Array [
           tabindex="0"
         >
           <div
-            class="ant-upload-list-item ant-upload-list-item-done"
+            class="sue-upload-list-item sue-upload-list-item-done"
           >
             <div
-              class="ant-upload-icon"
+              class="sue-upload-icon"
             >
               <span
                 aria-label="paper-clip"
-                class="anticon anticon-paper-clip"
+                class="sue-icon sue-icon-paper-clip"
                 role="img"
               >
                 <svg
@@ -1807,7 +1807,7 @@ Array [
               </span>
             </div>
             <a
-              class="ant-upload-list-item-name"
+              class="sue-upload-list-item-name"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
@@ -1816,19 +1816,19 @@ Array [
               image2.png
             </a>
             <span
-              class="ant-upload-list-item-actions"
+              class="sue-upload-list-item-actions"
             >
               <button
-                class="ant-btn ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+                class="sue-btn sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
                 title="Remove file"
                 type="button"
               >
                 <span
-                  class="ant-btn-icon"
+                  class="sue-btn-icon"
                 >
                   <span
                     aria-label="delete"
-                    class="anticon anticon-delete"
+                    class="sue-icon sue-icon-delete"
                     role="img"
                     tabindex="-1"
                   >
@@ -1853,7 +1853,7 @@ Array [
         </div>
       </div>
       <div
-        class="ant-upload-list-item-container"
+        class="sue-upload-list-item-container"
       >
         <div
           aria-describedby="DndDescribedBy-1"
@@ -1865,14 +1865,14 @@ Array [
           tabindex="0"
         >
           <div
-            class="ant-upload-list-item ant-upload-list-item-done"
+            class="sue-upload-list-item sue-upload-list-item-done"
           >
             <div
-              class="ant-upload-icon"
+              class="sue-upload-icon"
             >
               <span
                 aria-label="paper-clip"
-                class="anticon anticon-paper-clip"
+                class="sue-icon sue-icon-paper-clip"
                 role="img"
               >
                 <svg
@@ -1891,7 +1891,7 @@ Array [
               </span>
             </div>
             <a
-              class="ant-upload-list-item-name"
+              class="sue-upload-list-item-name"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
@@ -1900,19 +1900,19 @@ Array [
               image3.png
             </a>
             <span
-              class="ant-upload-list-item-actions"
+              class="sue-upload-list-item-actions"
             >
               <button
-                class="ant-btn ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+                class="sue-btn sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
                 title="Remove file"
                 type="button"
               >
                 <span
-                  class="ant-btn-icon"
+                  class="sue-btn-icon"
                 >
                   <span
                     aria-label="delete"
-                    class="anticon anticon-delete"
+                    class="sue-icon sue-icon-delete"
                     role="img"
                     tabindex="-1"
                   >
@@ -1937,7 +1937,7 @@ Array [
         </div>
       </div>
       <div
-        class="ant-upload-list-item-container"
+        class="sue-upload-list-item-container"
       >
         <div
           aria-describedby="DndDescribedBy-1"
@@ -1949,14 +1949,14 @@ Array [
           tabindex="0"
         >
           <div
-            class="ant-upload-list-item ant-upload-list-item-done"
+            class="sue-upload-list-item sue-upload-list-item-done"
           >
             <div
-              class="ant-upload-icon"
+              class="sue-upload-icon"
             >
               <span
                 aria-label="paper-clip"
-                class="anticon anticon-paper-clip"
+                class="sue-icon sue-icon-paper-clip"
                 role="img"
               >
                 <svg
@@ -1975,7 +1975,7 @@ Array [
               </span>
             </div>
             <a
-              class="ant-upload-list-item-name"
+              class="sue-upload-list-item-name"
               href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
               rel="noopener noreferrer"
               target="_blank"
@@ -1984,19 +1984,19 @@ Array [
               image4.png
             </a>
             <span
-              class="ant-upload-list-item-actions"
+              class="sue-upload-list-item-actions"
             >
               <button
-                class="ant-btn ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+                class="sue-btn sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
                 title="Remove file"
                 type="button"
               >
                 <span
-                  class="ant-btn-icon"
+                  class="sue-btn-icon"
                 >
                   <span
                     aria-label="delete"
-                    class="anticon anticon-delete"
+                    class="sue-icon sue-icon-delete"
                     role="img"
                     tabindex="-1"
                   >
@@ -2021,7 +2021,7 @@ Array [
         </div>
       </div>
       <div
-        class="ant-upload-list-item-container"
+        class="sue-upload-list-item-container"
       >
         <div
           aria-describedby="DndDescribedBy-1"
@@ -2033,14 +2033,14 @@ Array [
           tabindex="0"
         >
           <div
-            class="ant-upload-list-item ant-upload-list-item-error"
+            class="sue-upload-list-item sue-upload-list-item-error"
           >
             <div
-              class="ant-upload-icon"
+              class="sue-upload-icon"
             >
               <span
                 aria-label="paper-clip"
-                class="anticon anticon-paper-clip"
+                class="sue-icon sue-icon-paper-clip"
                 role="img"
               >
                 <svg
@@ -2059,25 +2059,25 @@ Array [
               </span>
             </div>
             <span
-              class="ant-upload-list-item-name"
+              class="sue-upload-list-item-name"
               title="image.png"
             >
               image.png
             </span>
             <span
-              class="ant-upload-list-item-actions"
+              class="sue-upload-list-item-actions"
             >
               <button
-                class="ant-btn ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+                class="sue-btn sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
                 title="Remove file"
                 type="button"
               >
                 <span
-                  class="ant-btn-icon"
+                  class="sue-btn-icon"
                 >
                   <span
                     aria-label="delete"
-                    class="anticon anticon-delete"
+                    class="sue-icon sue-icon-delete"
                     role="img"
                     tabindex="-1"
                   >
@@ -2100,18 +2100,18 @@ Array [
             </span>
           </div>
           <div
-            class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-placement-top"
+            class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-placement-top"
             style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; box-sizing: border-box;"
           >
             <div
-              class="ant-tooltip-arrow"
+              class="sue-tooltip-arrow"
               style="position: absolute; bottom: 0px; left: 0px;"
             />
             <div
-              class="ant-tooltip-content"
+              class="sue-tooltip-content"
             >
               <div
-                class="ant-tooltip-inner"
+                class="sue-tooltip-inner"
                 role="tooltip"
               >
                 Upload error
@@ -2144,26 +2144,26 @@ exports[`renders components/upload/demo/drag-sorting.tsx extend context correctl
 
 exports[`renders components/upload/demo/file-type.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id ant-upload-picture-card-wrapper"
+  class="sue-upload-wrapper css-var-test-id sue-upload-picture-card-wrapper"
 >
   <div
-    class="ant-upload-list ant-upload-list-picture-card"
+    class="sue-upload-list sue-upload-list-picture-card"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail ant-upload-list-item-file"
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
           href="http://cdn07.foxitsoftware.cn/pub/foxit/cpdf/FoxitCompanyProfile.pdf"
           rel="noopener noreferrer"
           target="_blank"
         >
           <span
             aria-label="file-pdf"
-            class="anticon anticon-file-pdf"
+            class="sue-icon sue-icon-file-pdf"
             role="img"
           >
             <svg
@@ -2199,7 +2199,7 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
           </span>
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="http://cdn07.foxitsoftware.cn/pub/foxit/cpdf/FoxitCompanyProfile.pdf"
           rel="noopener noreferrer"
           target="_blank"
@@ -2208,7 +2208,7 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
           pdf.pdf
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <a
             href="http://cdn07.foxitsoftware.cn/pub/foxit/cpdf/FoxitCompanyProfile.pdf"
@@ -2218,7 +2218,7 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
           >
             <span
               aria-label="eye"
-              class="anticon anticon-eye"
+              class="sue-icon sue-icon-eye"
               role="img"
             >
               <svg
@@ -2237,16 +2237,16 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
             </span>
           </a>
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -2270,20 +2270,20 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail ant-upload-list-item-file"
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.doc"
           rel="noopener noreferrer"
           target="_blank"
         >
           <span
             aria-label="file-word"
-            class="anticon anticon-file-word"
+            class="sue-icon sue-icon-file-word"
             role="img"
           >
             <svg
@@ -2311,7 +2311,7 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
           </span>
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.doc"
           rel="noopener noreferrer"
           target="_blank"
@@ -2320,7 +2320,7 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
           doc.doc
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <a
             href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.doc"
@@ -2330,7 +2330,7 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
           >
             <span
               aria-label="eye"
-              class="anticon anticon-eye"
+              class="sue-icon sue-icon-eye"
               role="img"
             >
               <svg
@@ -2349,16 +2349,16 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
             </span>
           </a>
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -2382,18 +2382,18 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
         aria-describedby="test-id"
-        class="ant-upload-list-item ant-upload-list-item-error"
+        class="sue-upload-list-item sue-upload-list-item-error"
       >
         <div
-          class="ant-upload-list-item-thumbnail ant-upload-list-item-file"
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
         >
           <span
             aria-label="picture"
-            class="anticon anticon-picture"
+            class="sue-icon sue-icon-picture"
             role="img"
           >
             <svg
@@ -2429,7 +2429,7 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
           </span>
         </div>
         <span
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           role="button"
           tabindex="0"
           title="image.png"
@@ -2437,19 +2437,19 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
           image.png
         </span>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -2472,19 +2472,19 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
         </span>
       </div>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -2493,18 +2493,18 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
         aria-describedby="test-id"
-        class="ant-upload-list-item ant-upload-list-item-error"
+        class="sue-upload-list-item sue-upload-list-item-error"
       >
         <div
-          class="ant-upload-list-item-thumbnail ant-upload-list-item-file"
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
         >
           <span
             aria-label="file-pdf"
-            class="anticon anticon-file-pdf"
+            class="sue-icon sue-icon-file-pdf"
             role="img"
           >
             <svg
@@ -2540,7 +2540,7 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
           </span>
         </div>
         <span
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           role="button"
           tabindex="0"
           title="pdf.pdf"
@@ -2548,19 +2548,19 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
           pdf.pdf
         </span>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -2583,19 +2583,19 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
         </span>
       </div>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -2604,18 +2604,18 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
         aria-describedby="test-id"
-        class="ant-upload-list-item ant-upload-list-item-error"
+        class="sue-upload-list-item sue-upload-list-item-error"
       >
         <div
-          class="ant-upload-list-item-thumbnail ant-upload-list-item-file"
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
         >
           <span
             aria-label="file-word"
-            class="anticon anticon-file-word"
+            class="sue-icon sue-icon-file-word"
             role="img"
           >
             <svg
@@ -2643,7 +2643,7 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
           </span>
         </div>
         <span
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           role="button"
           tabindex="0"
           title="doc.doc"
@@ -2651,19 +2651,19 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
           doc.doc
         </span>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -2686,19 +2686,19 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
         </span>
       </div>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -2707,10 +2707,10 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
       </div>
     </div>
     <div
-      class="ant-upload ant-upload-select"
+      class="sue-upload sue-upload-select"
     >
       <span
-        class="ant-upload"
+        class="sue-upload"
       >
         <input
           accept=""
@@ -2724,7 +2724,7 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 1
         >
           <span
             aria-label="plus"
-            class="anticon anticon-plus"
+            class="sue-icon sue-icon-plus"
             role="img"
           >
             <svg
@@ -2760,13 +2760,13 @@ exports[`renders components/upload/demo/file-type.tsx extend context correctly 2
 
 exports[`renders components/upload/demo/fileList.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id"
+  class="sue-upload-wrapper css-var-test-id"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -2776,15 +2776,15 @@ exports[`renders components/upload/demo/fileList.tsx extend context correctly 1`
         type="file"
       />
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="upload"
-            class="anticon anticon-upload"
+            class="sue-icon sue-icon-upload"
             role="img"
           >
             <svg
@@ -2809,20 +2809,20 @@ exports[`renders components/upload/demo/fileList.tsx extend context correctly 1`
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="paper-clip"
-            class="anticon anticon-paper-clip"
+            class="sue-icon sue-icon-paper-clip"
             role="img"
           >
             <svg
@@ -2841,7 +2841,7 @@ exports[`renders components/upload/demo/fileList.tsx extend context correctly 1`
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="http://www.baidu.com/xxx.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -2850,19 +2850,19 @@ exports[`renders components/upload/demo/fileList.tsx extend context correctly 1`
           xxx.png
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -2893,20 +2893,20 @@ exports[`renders components/upload/demo/fileList.tsx extend context correctly 2`
 
 exports[`renders components/upload/demo/max-count.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-large ant-space-gap-col-large css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-large sue-space-gap-col-large css-var-test-id"
   style="width: 100%;"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-upload-wrapper css-var-test-id"
+      class="sue-upload-wrapper css-var-test-id"
     >
       <div
-        class="ant-upload ant-upload-select"
+        class="sue-upload sue-upload-select"
       >
         <span
-          class="ant-upload"
+          class="sue-upload"
         >
           <input
             accept=""
@@ -2915,15 +2915,15 @@ exports[`renders components/upload/demo/max-count.tsx extend context correctly 1
             type="file"
           />
           <button
-            class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="upload"
-                class="anticon anticon-upload"
+                class="sue-icon sue-icon-upload"
                 role="img"
               >
                 <svg
@@ -2948,21 +2948,21 @@ exports[`renders components/upload/demo/max-count.tsx extend context correctly 1
         </span>
       </div>
       <div
-        class="ant-upload-list ant-upload-list-picture"
+        class="sue-upload-list sue-upload-list-picture"
       />
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-upload-wrapper css-var-test-id"
+      class="sue-upload-wrapper css-var-test-id"
     >
       <div
-        class="ant-upload ant-upload-select"
+        class="sue-upload sue-upload-select"
       >
         <span
-          class="ant-upload"
+          class="sue-upload"
         >
           <input
             accept=""
@@ -2972,15 +2972,15 @@ exports[`renders components/upload/demo/max-count.tsx extend context correctly 1
             type="file"
           />
           <button
-            class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="upload"
-                class="anticon anticon-upload"
+                class="sue-icon sue-icon-upload"
                 role="img"
               >
                 <svg
@@ -3005,7 +3005,7 @@ exports[`renders components/upload/demo/max-count.tsx extend context correctly 1
         </span>
       </div>
       <div
-        class="ant-upload-list ant-upload-list-picture"
+        class="sue-upload-list sue-upload-list-picture"
       />
     </span>
   </div>
@@ -3016,13 +3016,13 @@ exports[`renders components/upload/demo/max-count.tsx extend context correctly 2
 
 exports[`renders components/upload/demo/paste.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id"
+  class="sue-upload-wrapper css-var-test-id"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -3031,15 +3031,15 @@ exports[`renders components/upload/demo/paste.tsx extend context correctly 1`] =
         type="file"
       />
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="upload"
-            class="anticon anticon-upload"
+            class="sue-icon sue-icon-upload"
             role="img"
           >
             <svg
@@ -3064,7 +3064,7 @@ exports[`renders components/upload/demo/paste.tsx extend context correctly 1`] =
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   />
 </span>
 `;
@@ -3073,31 +3073,31 @@ exports[`renders components/upload/demo/paste.tsx extend context correctly 2`] =
 
 exports[`renders components/upload/demo/picture-card.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id ant-upload-picture-card-wrapper"
+  class="sue-upload-wrapper css-var-test-id sue-upload-picture-card-wrapper"
 >
   <div
-    class="ant-upload-list ant-upload-list-picture-card"
+    class="sue-upload-list sue-upload-list-picture-card"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image.png"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -3106,7 +3106,7 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
           image.png
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <a
             href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
@@ -3116,7 +3116,7 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
           >
             <span
               aria-label="eye"
-              class="anticon anticon-eye"
+              class="sue-icon sue-icon-eye"
               role="img"
             >
               <svg
@@ -3135,16 +3135,16 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
             </span>
           </a>
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -3168,25 +3168,25 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image.png"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -3195,7 +3195,7 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
           image.png
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <a
             href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
@@ -3205,7 +3205,7 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
           >
             <span
               aria-label="eye"
-              class="anticon anticon-eye"
+              class="sue-icon sue-icon-eye"
               role="img"
             >
               <svg
@@ -3224,16 +3224,16 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
             </span>
           </a>
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -3257,25 +3257,25 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image.png"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -3284,7 +3284,7 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
           image.png
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <a
             href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
@@ -3294,7 +3294,7 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
           >
             <span
               aria-label="eye"
-              class="anticon anticon-eye"
+              class="sue-icon sue-icon-eye"
               role="img"
             >
               <svg
@@ -3313,16 +3313,16 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
             </span>
           </a>
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -3346,25 +3346,25 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image.png"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -3373,7 +3373,7 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
           image.png
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <a
             href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
@@ -3383,7 +3383,7 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
           >
             <span
               aria-label="eye"
-              class="anticon anticon-eye"
+              class="sue-icon sue-icon-eye"
               role="img"
             >
               <svg
@@ -3402,16 +3402,16 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
             </span>
           </a>
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -3435,18 +3435,18 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-uploading"
+        class="sue-upload-list-item sue-upload-list-item-uploading"
       >
         <div
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
         >
           Uploading...
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -3457,18 +3457,18 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
         aria-describedby="test-id"
-        class="ant-upload-list-item ant-upload-list-item-error"
+        class="sue-upload-list-item sue-upload-list-item-error"
       >
         <div
-          class="ant-upload-list-item-thumbnail ant-upload-list-item-file"
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
         >
           <span
             aria-label="picture"
-            class="anticon anticon-picture"
+            class="sue-icon sue-icon-picture"
             role="img"
           >
             <svg
@@ -3487,7 +3487,7 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
           </span>
         </div>
         <span
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           role="button"
           tabindex="0"
           title="image.png"
@@ -3495,19 +3495,19 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
           image.png
         </span>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -3530,19 +3530,19 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
         </span>
       </div>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -3551,10 +3551,10 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
       </div>
     </div>
     <div
-      class="ant-upload ant-upload-select"
+      class="sue-upload sue-upload-select"
     >
       <span
-        class="ant-upload"
+        class="sue-upload"
       >
         <input
           accept=""
@@ -3568,7 +3568,7 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
         >
           <span
             aria-label="plus"
-            class="anticon anticon-plus"
+            class="sue-icon sue-icon-plus"
             role="img"
           >
             <svg
@@ -3604,31 +3604,31 @@ exports[`renders components/upload/demo/picture-card.tsx extend context correctl
 
 exports[`renders components/upload/demo/picture-circle.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id ant-upload-picture-circle-wrapper"
+  class="sue-upload-wrapper css-var-test-id sue-upload-picture-circle-wrapper"
 >
   <div
-    class="ant-upload-list ant-upload-list-picture-circle"
+    class="sue-upload-list sue-upload-list-picture-circle"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image.png"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -3637,7 +3637,7 @@ exports[`renders components/upload/demo/picture-circle.tsx extend context correc
           image.png
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <a
             href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
@@ -3647,7 +3647,7 @@ exports[`renders components/upload/demo/picture-circle.tsx extend context correc
           >
             <span
               aria-label="eye"
-              class="anticon anticon-eye"
+              class="sue-icon sue-icon-eye"
               role="img"
             >
               <svg
@@ -3666,16 +3666,16 @@ exports[`renders components/upload/demo/picture-circle.tsx extend context correc
             </span>
           </a>
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -3699,18 +3699,18 @@ exports[`renders components/upload/demo/picture-circle.tsx extend context correc
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-uploading"
+        class="sue-upload-list-item sue-upload-list-item-uploading"
       >
         <div
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
         >
           Uploading...
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -3721,18 +3721,18 @@ exports[`renders components/upload/demo/picture-circle.tsx extend context correc
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
         aria-describedby="test-id"
-        class="ant-upload-list-item ant-upload-list-item-error"
+        class="sue-upload-list-item sue-upload-list-item-error"
       >
         <div
-          class="ant-upload-list-item-thumbnail ant-upload-list-item-file"
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
         >
           <span
             aria-label="picture"
-            class="anticon anticon-picture"
+            class="sue-icon sue-icon-picture"
             role="img"
           >
             <svg
@@ -3751,7 +3751,7 @@ exports[`renders components/upload/demo/picture-circle.tsx extend context correc
           </span>
         </div>
         <span
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           role="button"
           tabindex="0"
           title="image.png"
@@ -3759,19 +3759,19 @@ exports[`renders components/upload/demo/picture-circle.tsx extend context correc
           image.png
         </span>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -3794,19 +3794,19 @@ exports[`renders components/upload/demo/picture-circle.tsx extend context correc
         </span>
       </div>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -3815,10 +3815,10 @@ exports[`renders components/upload/demo/picture-circle.tsx extend context correc
       </div>
     </div>
     <div
-      class="ant-upload ant-upload-select"
+      class="sue-upload sue-upload-select"
     >
       <span
-        class="ant-upload"
+        class="sue-upload"
       >
         <input
           accept=""
@@ -3832,7 +3832,7 @@ exports[`renders components/upload/demo/picture-circle.tsx extend context correc
         >
           <span
             aria-label="plus"
-            class="anticon anticon-plus"
+            class="sue-icon sue-icon-plus"
             role="img"
           >
             <svg
@@ -3868,13 +3868,13 @@ exports[`renders components/upload/demo/picture-circle.tsx extend context correc
 
 exports[`renders components/upload/demo/picture-style.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id"
+  class="sue-upload-wrapper css-var-test-id"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -3883,15 +3883,15 @@ exports[`renders components/upload/demo/picture-style.tsx extend context correct
         type="file"
       />
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="upload"
-            class="anticon anticon-upload"
+            class="sue-icon sue-icon-upload"
             role="img"
           >
             <svg
@@ -3916,20 +3916,20 @@ exports[`renders components/upload/demo/picture-style.tsx extend context correct
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-picture"
+    class="sue-upload-list sue-upload-list-picture"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-uploading"
+        class="sue-upload-list-item sue-upload-list-item-uploading"
       >
         <div
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
         >
           <span
             aria-label="loading"
-            class="anticon anticon-loading anticon-spin"
+            class="sue-icon sue-icon-loading sue-icon-spin"
             role="img"
           >
             <svg
@@ -3948,7 +3948,7 @@ exports[`renders components/upload/demo/picture-style.tsx extend context correct
           </span>
         </div>
         <span
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           role="button"
           tabindex="0"
           title="xxx.png"
@@ -3956,19 +3956,19 @@ exports[`renders components/upload/demo/picture-style.tsx extend context correct
           xxx.png
         </span>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -3992,25 +3992,25 @@ exports[`renders components/upload/demo/picture-style.tsx extend context correct
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="yyy.png"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -4019,19 +4019,19 @@ exports[`renders components/upload/demo/picture-style.tsx extend context correct
           yyy.png
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -4055,18 +4055,18 @@ exports[`renders components/upload/demo/picture-style.tsx extend context correct
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
         aria-describedby="test-id"
-        class="ant-upload-list-item ant-upload-list-item-error"
+        class="sue-upload-list-item sue-upload-list-item-error"
       >
         <div
-          class="ant-upload-list-item-thumbnail ant-upload-list-item-file"
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
         >
           <span
             aria-label="picture"
-            class="anticon anticon-picture"
+            class="sue-icon sue-icon-picture"
             role="img"
           >
             <svg
@@ -4085,7 +4085,7 @@ exports[`renders components/upload/demo/picture-style.tsx extend context correct
           </span>
         </div>
         <span
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           role="button"
           tabindex="0"
           title="zzz.png"
@@ -4093,19 +4093,19 @@ exports[`renders components/upload/demo/picture-style.tsx extend context correct
           zzz.png
         </span>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -4128,19 +4128,19 @@ exports[`renders components/upload/demo/picture-style.tsx extend context correct
         </span>
       </div>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -4156,13 +4156,13 @@ exports[`renders components/upload/demo/picture-style.tsx extend context correct
 
 exports[`renders components/upload/demo/preview-file.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id"
+  class="sue-upload-wrapper css-var-test-id"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -4171,15 +4171,15 @@ exports[`renders components/upload/demo/preview-file.tsx extend context correctl
         type="file"
       />
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="upload"
-            class="anticon anticon-upload"
+            class="sue-icon sue-icon-upload"
             role="img"
           >
             <svg
@@ -4204,7 +4204,7 @@ exports[`renders components/upload/demo/preview-file.tsx extend context correctl
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-picture"
+    class="sue-upload-list sue-upload-list-picture"
   />
 </span>
 `;
@@ -4213,17 +4213,17 @@ exports[`renders components/upload/demo/preview-file.tsx extend context correctl
 
 exports[`renders components/upload/demo/style-class.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-large ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-large sue-flex-vertical"
 >
   <span
-    class="ant-upload-wrapper css-var-test-id acss-1f6kc14"
+    class="sue-upload-wrapper css-var-test-id acss-1f6kc14"
   >
     <div
-      class="ant-upload ant-upload-select"
+      class="sue-upload sue-upload-select"
       style="background-color: rgba(84, 89, 172, 0.1); padding: 8px; border-radius: 4px;"
     >
       <span
-        class="ant-upload"
+        class="sue-upload"
       >
         <input
           accept=""
@@ -4232,15 +4232,15 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
           type="file"
         />
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           type="button"
         >
           <span
-            class="ant-btn-icon"
+            class="sue-btn-icon"
           >
             <span
               aria-label="upload"
-              class="anticon anticon-upload"
+              class="sue-icon sue-icon-upload"
               role="img"
             >
               <svg
@@ -4265,21 +4265,21 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
       </span>
     </div>
     <div
-      class="ant-upload-list ant-upload-list-text"
+      class="sue-upload-list sue-upload-list-text"
     >
       <div
-        class="ant-upload-list-item-container"
+        class="sue-upload-list-item-container"
       >
         <div
-          class="ant-upload-list-item ant-upload-list-item-uploading"
+          class="sue-upload-list-item sue-upload-list-item-uploading"
           style="border-radius: 2px; background-color: rgba(5, 5, 5, 0.06); height: 30px;"
         >
           <div
-            class="ant-upload-icon"
+            class="sue-upload-icon"
           >
             <span
               aria-label="loading"
-              class="anticon anticon-loading anticon-spin"
+              class="sue-icon sue-icon-loading sue-icon-spin"
               role="img"
             >
               <svg
@@ -4298,7 +4298,7 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
             </span>
           </div>
           <a
-            class="ant-upload-list-item-name"
+            class="sue-upload-list-item-name"
             href="http://www.baidu.com/xxx.png"
             rel="noopener noreferrer"
             target="_blank"
@@ -4307,19 +4307,19 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
             xxx.png
           </a>
           <span
-            class="ant-upload-list-item-actions"
+            class="sue-upload-list-item-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+              class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
               title="Remove file"
               type="button"
             >
               <span
-                class="ant-btn-icon"
+                class="sue-btn-icon"
               >
                 <span
                   aria-label="delete"
-                  class="anticon anticon-delete"
+                  class="sue-icon sue-icon-delete"
                   role="img"
                   tabindex="-1"
                 >
@@ -4343,18 +4343,18 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
         </div>
       </div>
       <div
-        class="ant-upload-list-item-container"
+        class="sue-upload-list-item-container"
       >
         <div
-          class="ant-upload-list-item ant-upload-list-item-done"
+          class="sue-upload-list-item sue-upload-list-item-done"
           style="border-radius: 2px; background-color: rgba(5, 5, 5, 0.06); height: 30px;"
         >
           <div
-            class="ant-upload-icon"
+            class="sue-upload-icon"
           >
             <span
               aria-label="paper-clip"
-              class="anticon anticon-paper-clip"
+              class="sue-icon sue-icon-paper-clip"
               role="img"
             >
               <svg
@@ -4373,7 +4373,7 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
             </span>
           </div>
           <a
-            class="ant-upload-list-item-name"
+            class="sue-upload-list-item-name"
             href="http://www.baidu.com/yyy.png"
             rel="noopener noreferrer"
             target="_blank"
@@ -4382,19 +4382,19 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
             yyy.png
           </a>
           <span
-            class="ant-upload-list-item-actions"
+            class="sue-upload-list-item-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+              class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
               title="Remove file"
               type="button"
             >
               <span
-                class="ant-btn-icon"
+                class="sue-btn-icon"
               >
                 <span
                   aria-label="delete"
-                  class="anticon anticon-delete"
+                  class="sue-icon sue-icon-delete"
                   role="img"
                   tabindex="-1"
                 >
@@ -4418,19 +4418,19 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
         </div>
       </div>
       <div
-        class="ant-upload-list-item-container"
+        class="sue-upload-list-item-container"
       >
         <div
           aria-describedby="test-id"
-          class="ant-upload-list-item ant-upload-list-item-error"
+          class="sue-upload-list-item sue-upload-list-item-error"
           style="border-radius: 2px; background-color: rgba(5, 5, 5, 0.06); height: 30px;"
         >
           <div
-            class="ant-upload-icon"
+            class="sue-upload-icon"
           >
             <span
               aria-label="paper-clip"
-              class="anticon anticon-paper-clip"
+              class="sue-icon sue-icon-paper-clip"
               role="img"
             >
               <svg
@@ -4449,7 +4449,7 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
             </span>
           </div>
           <a
-            class="ant-upload-list-item-name"
+            class="sue-upload-list-item-name"
             href="http://www.baidu.com/zzz.png"
             rel="noopener noreferrer"
             target="_blank"
@@ -4458,19 +4458,19 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
             zzz.png
           </a>
           <span
-            class="ant-upload-list-item-actions"
+            class="sue-upload-list-item-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+              class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
               title="Remove file"
               type="button"
             >
               <span
-                class="ant-btn-icon"
+                class="sue-btn-icon"
               >
                 <span
                   aria-label="delete"
-                  class="anticon anticon-delete"
+                  class="sue-icon sue-icon-delete"
                   role="img"
                   tabindex="-1"
                 >
@@ -4493,19 +4493,19 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
           </span>
         </div>
         <div
-          class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
           style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
         >
           <div
-            class="ant-tooltip-arrow"
+            class="sue-tooltip-arrow"
             style="position: absolute; bottom: 0px; left: 0px;"
           >
             <span
-              class="ant-tooltip-arrow-content"
+              class="sue-tooltip-arrow-content"
             />
           </div>
           <div
-            class="ant-tooltip-container"
+            class="sue-tooltip-container"
             id="test-id"
             role="tooltip"
           >
@@ -4516,15 +4516,15 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
     </div>
   </span>
   <span
-    class="ant-upload-wrapper css-var-test-id acss-1f6kc14"
+    class="sue-upload-wrapper css-var-test-id acss-1f6kc14"
     style="border: 1px solid rgb(84, 89, 172);"
   >
     <div
-      class="ant-upload ant-upload-select"
+      class="sue-upload sue-upload-select"
       style="background-color: rgba(84, 89, 172, 0.2); padding: 8px; border-radius: 4px;"
     >
       <span
-        class="ant-upload"
+        class="sue-upload"
       >
         <input
           accept=""
@@ -4534,15 +4534,15 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
           type="file"
         />
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           type="button"
         >
           <span
-            class="ant-btn-icon"
+            class="sue-btn-icon"
           >
             <span
               aria-label="upload"
-              class="anticon anticon-upload"
+              class="sue-icon sue-icon-upload"
               role="img"
             >
               <svg
@@ -4567,21 +4567,21 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
       </span>
     </div>
     <div
-      class="ant-upload-list ant-upload-list-text"
+      class="sue-upload-list sue-upload-list-text"
     >
       <div
-        class="ant-upload-list-item-container"
+        class="sue-upload-list-item-container"
       >
         <div
-          class="ant-upload-list-item ant-upload-list-item-uploading"
+          class="sue-upload-list-item sue-upload-list-item-uploading"
           style="border-radius: 2px; background-color: rgba(5, 5, 5, 0.06); height: 30px;"
         >
           <div
-            class="ant-upload-icon"
+            class="sue-upload-icon"
           >
             <span
               aria-label="loading"
-              class="anticon anticon-loading anticon-spin"
+              class="sue-icon sue-icon-loading sue-icon-spin"
               role="img"
             >
               <svg
@@ -4600,7 +4600,7 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
             </span>
           </div>
           <a
-            class="ant-upload-list-item-name"
+            class="sue-upload-list-item-name"
             href="http://www.baidu.com/xxx.png"
             rel="noopener noreferrer"
             target="_blank"
@@ -4609,19 +4609,19 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
             xxx.png
           </a>
           <span
-            class="ant-upload-list-item-actions"
+            class="sue-upload-list-item-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+              class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
               title="Remove file"
               type="button"
             >
               <span
-                class="ant-btn-icon"
+                class="sue-btn-icon"
               >
                 <span
                   aria-label="delete"
-                  class="anticon anticon-delete"
+                  class="sue-icon sue-icon-delete"
                   role="img"
                   tabindex="-1"
                 >
@@ -4645,18 +4645,18 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
         </div>
       </div>
       <div
-        class="ant-upload-list-item-container"
+        class="sue-upload-list-item-container"
       >
         <div
-          class="ant-upload-list-item ant-upload-list-item-done"
+          class="sue-upload-list-item sue-upload-list-item-done"
           style="border-radius: 2px; background-color: rgba(5, 5, 5, 0.06); height: 30px;"
         >
           <div
-            class="ant-upload-icon"
+            class="sue-upload-icon"
           >
             <span
               aria-label="paper-clip"
-              class="anticon anticon-paper-clip"
+              class="sue-icon sue-icon-paper-clip"
               role="img"
             >
               <svg
@@ -4675,7 +4675,7 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
             </span>
           </div>
           <a
-            class="ant-upload-list-item-name"
+            class="sue-upload-list-item-name"
             href="http://www.baidu.com/yyy.png"
             rel="noopener noreferrer"
             target="_blank"
@@ -4684,19 +4684,19 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
             yyy.png
           </a>
           <span
-            class="ant-upload-list-item-actions"
+            class="sue-upload-list-item-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+              class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
               title="Remove file"
               type="button"
             >
               <span
-                class="ant-btn-icon"
+                class="sue-btn-icon"
               >
                 <span
                   aria-label="delete"
-                  class="anticon anticon-delete"
+                  class="sue-icon sue-icon-delete"
                   role="img"
                   tabindex="-1"
                 >
@@ -4720,19 +4720,19 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
         </div>
       </div>
       <div
-        class="ant-upload-list-item-container"
+        class="sue-upload-list-item-container"
       >
         <div
           aria-describedby="test-id"
-          class="ant-upload-list-item ant-upload-list-item-error"
+          class="sue-upload-list-item sue-upload-list-item-error"
           style="border-radius: 2px; background-color: rgba(5, 5, 5, 0.06); height: 30px;"
         >
           <div
-            class="ant-upload-icon"
+            class="sue-upload-icon"
           >
             <span
               aria-label="paper-clip"
-              class="anticon anticon-paper-clip"
+              class="sue-icon sue-icon-paper-clip"
               role="img"
             >
               <svg
@@ -4751,7 +4751,7 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
             </span>
           </div>
           <a
-            class="ant-upload-list-item-name"
+            class="sue-upload-list-item-name"
             href="http://www.baidu.com/zzz.png"
             rel="noopener noreferrer"
             target="_blank"
@@ -4760,19 +4760,19 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
             zzz.png
           </a>
           <span
-            class="ant-upload-list-item-actions"
+            class="sue-upload-list-item-actions"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+              class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
               title="Remove file"
               type="button"
             >
               <span
-                class="ant-btn-icon"
+                class="sue-btn-icon"
               >
                 <span
                   aria-label="delete"
-                  class="anticon anticon-delete"
+                  class="sue-icon sue-icon-delete"
                   role="img"
                   tabindex="-1"
                 >
@@ -4795,19 +4795,19 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
           </span>
         </div>
         <div
-          class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
           style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
         >
           <div
-            class="ant-tooltip-arrow"
+            class="sue-tooltip-arrow"
             style="position: absolute; bottom: 0px; left: 0px;"
           >
             <span
-              class="ant-tooltip-arrow-content"
+              class="sue-tooltip-arrow-content"
             />
           </div>
           <div
-            class="ant-tooltip-container"
+            class="sue-tooltip-container"
             id="test-id"
             role="tooltip"
           >
@@ -4824,13 +4824,13 @@ exports[`renders components/upload/demo/style-class.tsx extend context correctly
 
 exports[`renders components/upload/demo/transform-file.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id"
+  class="sue-upload-wrapper css-var-test-id"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -4839,15 +4839,15 @@ exports[`renders components/upload/demo/transform-file.tsx extend context correc
         type="file"
       />
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="upload"
-            class="anticon anticon-upload"
+            class="sue-icon sue-icon-upload"
             role="img"
           >
             <svg
@@ -4872,7 +4872,7 @@ exports[`renders components/upload/demo/transform-file.tsx extend context correc
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-picture"
+    class="sue-upload-list sue-upload-list-picture"
   />
 </span>
 `;
@@ -4881,13 +4881,13 @@ exports[`renders components/upload/demo/transform-file.tsx extend context correc
 
 exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id"
+  class="sue-upload-wrapper css-var-test-id"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -4896,15 +4896,15 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
         type="file"
       />
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="upload"
-            class="anticon anticon-upload"
+            class="sue-icon sue-icon-upload"
             role="img"
           >
             <svg
@@ -4929,20 +4929,20 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="paper-clip"
-            class="anticon anticon-paper-clip"
+            class="sue-icon sue-icon-paper-clip"
             role="img"
           >
             <svg
@@ -4961,7 +4961,7 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="http://www.baidu.com/xxx.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -4969,7 +4969,7 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
         >
           xxx.png
           <span
-            class="ant-upload-list-item-extra"
+            class="sue-upload-list-item-extra"
           >
             <span
               style="color: rgb(204, 204, 204);"
@@ -4979,10 +4979,10 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
           </span>
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-upload-list-item-action"
             title="Download file"
             type="button"
           >
@@ -4991,16 +4991,16 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
             </span>
           </button>
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="star"
-                class="anticon anticon-star"
+                class="sue-icon sue-icon-star"
                 role="img"
                 tabindex="-1"
               >
@@ -5024,17 +5024,17 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="paper-clip"
-            class="anticon anticon-paper-clip"
+            class="sue-icon sue-icon-paper-clip"
             role="img"
           >
             <svg
@@ -5053,7 +5053,7 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="http://www.baidu.com/yyy.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -5061,7 +5061,7 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
         >
           yyy.png
           <span
-            class="ant-upload-list-item-extra"
+            class="sue-upload-list-item-extra"
           >
             <span
               style="color: rgb(204, 204, 204);"
@@ -5071,10 +5071,10 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
           </span>
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-upload-list-item-action"
             title="Download file"
             type="button"
           >
@@ -5083,16 +5083,16 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
             </span>
           </button>
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="star"
-                class="anticon anticon-star"
+                class="sue-icon sue-icon-star"
                 role="img"
                 tabindex="-1"
               >
@@ -5116,18 +5116,18 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
         aria-describedby="test-id"
-        class="ant-upload-list-item ant-upload-list-item-error"
+        class="sue-upload-list-item sue-upload-list-item-error"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="paper-clip"
-            class="anticon anticon-paper-clip"
+            class="sue-icon sue-icon-paper-clip"
             role="img"
           >
             <svg
@@ -5146,7 +5146,7 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="http://www.baidu.com/zzz.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -5154,7 +5154,7 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
         >
           zzz.png
           <span
-            class="ant-upload-list-item-extra"
+            class="sue-upload-list-item-extra"
           >
             <span
               style="color: rgb(204, 204, 204);"
@@ -5164,19 +5164,19 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
           </span>
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="star"
-                class="anticon anticon-star"
+                class="sue-icon sue-icon-star"
                 role="img"
                 tabindex="-1"
               >
@@ -5199,19 +5199,19 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
         </span>
       </div>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -5228,13 +5228,13 @@ exports[`renders components/upload/demo/upload-custom-action-icon.tsx extend con
 exports[`renders components/upload/demo/upload-manually.tsx extend context correctly 1`] = `
 Array [
   <span
-    class="ant-upload-wrapper css-var-test-id"
+    class="sue-upload-wrapper css-var-test-id"
   >
     <div
-      class="ant-upload ant-upload-select"
+      class="sue-upload sue-upload-select"
     >
       <span
-        class="ant-upload"
+        class="sue-upload"
       >
         <input
           accept=""
@@ -5243,15 +5243,15 @@ Array [
           type="file"
         />
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           type="button"
         >
           <span
-            class="ant-btn-icon"
+            class="sue-btn-icon"
           >
             <span
               aria-label="upload"
-              class="anticon anticon-upload"
+              class="sue-icon sue-icon-upload"
               role="img"
             >
               <svg
@@ -5276,11 +5276,11 @@ Array [
       </span>
     </div>
     <div
-      class="ant-upload-list ant-upload-list-text"
+      class="sue-upload-list sue-upload-list-text"
     />
   </span>,
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     disabled=""
     style="margin-top: 16px;"
     type="button"
@@ -5296,13 +5296,13 @@ exports[`renders components/upload/demo/upload-manually.tsx extend context corre
 
 exports[`renders components/upload/demo/upload-png-only.tsx extend context correctly 1`] = `
 <span
-  class="ant-upload-wrapper css-var-test-id"
+  class="sue-upload-wrapper css-var-test-id"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -5311,15 +5311,15 @@ exports[`renders components/upload/demo/upload-png-only.tsx extend context corre
         type="file"
       />
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="upload"
-            class="anticon anticon-upload"
+            class="sue-icon sue-icon-upload"
             role="img"
           >
             <svg
@@ -5344,7 +5344,7 @@ exports[`renders components/upload/demo/upload-png-only.tsx extend context corre
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   />
 </span>
 `;
@@ -5353,16 +5353,16 @@ exports[`renders components/upload/demo/upload-png-only.tsx extend context corre
 
 exports[`renders components/upload/demo/upload-with-aliyun-oss.tsx extend context correctly 1`] = `
 <form
-  class="ant-form ant-form-horizontal css-var-test-id ant-form-css-var"
+  class="sue-form sue-form-horizontal css-var-test-id sue-form-css-var"
 >
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-test-id"
+        class="sue-col sue-col-4 sue-form-item-label css-var-test-id"
       >
         <label
           class=""
@@ -5373,22 +5373,22 @@ exports[`renders components/upload/demo/upload-with-aliyun-oss.tsx extend contex
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control css-var-test-id"
+        class="sue-col sue-form-item-control css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <span
-              class="ant-upload-wrapper css-var-test-id"
+              class="sue-upload-wrapper css-var-test-id"
             >
               <div
-                class="ant-upload ant-upload-select"
+                class="sue-upload sue-upload-select"
               >
                 <span
-                  class="ant-upload"
+                  class="sue-upload"
                 >
                   <input
                     accept=""
@@ -5397,15 +5397,15 @@ exports[`renders components/upload/demo/upload-with-aliyun-oss.tsx extend contex
                     type="file"
                   />
                   <button
-                    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+                    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
                     type="button"
                   >
                     <span
-                      class="ant-btn-icon"
+                      class="sue-btn-icon"
                     >
                       <span
                         aria-label="upload"
-                        class="anticon anticon-upload"
+                        class="sue-icon sue-icon-upload"
                         role="img"
                       >
                         <svg
@@ -5430,7 +5430,7 @@ exports[`renders components/upload/demo/upload-with-aliyun-oss.tsx extend contex
                 </span>
               </div>
               <div
-                class="ant-upload-list ant-upload-list-text"
+                class="sue-upload-list sue-upload-list-text"
               />
             </span>
           </div>

@@ -8,7 +8,7 @@ The most basic usage.
 
 ```vue
 <template>
-  <sue-watermark content="Antdv Next">
+  <sue-watermark content="Sue Design">
     <div class="h-500px" />
   </sue-watermark>
 </template>

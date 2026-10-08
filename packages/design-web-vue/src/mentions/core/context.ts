@@ -2,7 +2,7 @@ import type { InjectionKey, Ref } from 'vue'
 import { inject, provide } from 'vue'
 
 export interface UnstableContextProps {
-  /** Only used for antd site v6 preview usage. */
+  /** Only used for Sue Design site v6 preview usage. */
   open?: Ref<boolean>
 }
 

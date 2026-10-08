@@ -22,18 +22,25 @@ const fetching = shallowRef(false)
 
 let fetchId = 0
 
+const MOCK_USERS: UserValue[] = [
+  { label: 'Alice', value: '1', avatar: '/demo/avatar.svg' },
+  { label: 'Bob', value: '2', avatar: '/demo/avatar-2.svg' },
+  { label: 'Carol', value: '3', avatar: '/demo/avatar-3.svg' },
+  { label: 'David', value: '4', avatar: '/demo/avatar.svg' },
+  { label: 'Ellen', value: '5', avatar: '/demo/avatar-2.svg' },
+]
+
 async function fetchUserList(username: string): Promise<UserValue[]> {
-  console.log('fetching user', username)
-  return fetch(`https://660d2bd96ddfa2943b33731c.mockapi.io/api/users/?search=${username}`)
-    .then(res => res.json())
-    .then((res) => {
-      const results = Array.isArray(res) ? res : []
-      return results.map((user: { name: string, id: string, avatar: string }) => ({
-        label: user.name,
-        value: user.id,
-        avatar: user.avatar,
-      }))
-    })
+  const keyword = username.toLowerCase()
+  return new Promise((resolve) => {
+    window.setTimeout(() => {
+      resolve(
+        MOCK_USERS.filter(
+          user => user.label.toLowerCase().includes(keyword) || user.value.includes(keyword),
+        ),
+      )
+    }, 240)
+  })
 }
 
 const debounceFetcher = debounce((val: string) => {

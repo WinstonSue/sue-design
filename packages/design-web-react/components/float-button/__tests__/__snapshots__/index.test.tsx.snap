@@ -2,15 +2,15 @@
 
 exports[`FloatButton rtl render component should be rendered correctly in RTL direction 1`] = `
 <button
-  class="ant-btn css-var-root ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg ant-btn-rtl css-var-root ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-rtl ant-float-btn-individual ant-float-btn-icon-only"
+  class="sue-btn css-var-root sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg sue-btn-rtl css-var-root sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-rtl sue-float-btn-individual sue-float-btn-icon-only"
   type="button"
 >
   <span
-    class="ant-btn-icon ant-float-btn-icon"
+    class="sue-btn-icon sue-float-btn-icon"
   >
     <span
       aria-label="file-text"
-      class="anticon anticon-file-text"
+      class="sue-icon sue-icon-file-text"
       role="img"
     >
       <svg
@@ -33,15 +33,15 @@ exports[`FloatButton rtl render component should be rendered correctly in RTL di
 
 exports[`FloatButton should correct render 1`] = `
 <button
-  class="ant-btn css-var-root ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-root ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+  class="sue-btn css-var-root sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-root sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
   type="button"
 >
   <span
-    class="ant-btn-icon ant-float-btn-icon"
+    class="sue-btn-icon sue-float-btn-icon"
   >
     <span
       aria-label="file-text"
-      class="anticon anticon-file-text"
+      class="sue-icon sue-icon-file-text"
       role="img"
     >
       <svg

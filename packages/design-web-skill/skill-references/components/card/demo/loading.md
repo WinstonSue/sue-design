@@ -25,7 +25,7 @@ const loading = ref(true)
       </template>
       <sue-card-meta title="Card title">
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="/demo/avatar.svg" />
         </template>
         <template #description>
           <p>This is the description</p>
@@ -41,7 +41,7 @@ const loading = ref(true)
       </template>
       <sue-card-meta title="Card title">
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=2" />
+          <sue-avatar src="/demo/avatar-2.svg" />
         </template>
         <template #description>
           <p>This is the description</p>

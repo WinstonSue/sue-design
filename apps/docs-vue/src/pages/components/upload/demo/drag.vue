@@ -38,7 +38,7 @@ const handleDrop: UploadEmits['drop'] = (event) => {
   <sue-upload-dragger
     name="file"
     multiple
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     @change="handleChange"
     @drop="handleDrop"
   >

@@ -4,7 +4,7 @@
 
 A button means an operation (or a series of operations). Clicking a button will trigger its corresponding business logic.
 
-In Antdv Next we provide 5 types of button.
+In Sue Design we provide 5 types of button.
 
 - 🔵 Primary button: used for the main action, there can be at most one primary button in a section.
 - ⚪️ Default button: used for a series of actions without priority.
@@ -242,7 +242,7 @@ import { Search as SearchIcon } from '@lucide/vue'
         </template>
         Search
       </sue-button>
-      <sue-button href="https://www.google.com" target="_blank">
+      <sue-button href="#" target="_blank">
         <template #icon>
           <SearchIcon  />
         </template>
@@ -336,7 +336,7 @@ const position = ref<'start' | 'end'>('end')
         Search
       </sue-button>
       <sue-button
-        href="https://www.google.com"
+        href="#"
         target="_blank"
         :icon-placement="position"
       >
@@ -395,10 +395,10 @@ To mark a button as disabled, add the `disabled` property to the `Button`.
       </sue-button>
     </sue-flex>
     <sue-flex gap="small">
-      <sue-button type="primary" href="https://antdv-next.com/index-cn">
+      <sue-button type="primary" href="#">
         Href Primary
       </sue-button>
-      <sue-button type="primary" href="https://antdv-next.com/index-cn" disabled>
+      <sue-button type="primary" href="#" disabled>
         Href Primary(disabled)
       </sue-button>
     </sue-flex>
@@ -596,7 +596,7 @@ function cancel() {
 </template>
 ```
 ### Size
-Antdv Next supports three sizes of buttons: small, medium and large.
+Sue Design supports three sizes of buttons: small, medium and large.
 
 If a large or small button is desired, set the `size` property to either `large` or `small` respectively. Omit the `size` property for a button with the medium size.
 ```vue
@@ -692,7 +692,7 @@ The `ghost` property will make a button's background transparent, this is common
 </template>
 ```
 ### Danger Buttons
-The `danger` is a property of buttons after antd 4.0.
+The `danger` is a property of buttons after Sue Design 4.0.
 ```vue
 <template>
   <sue-flex wrap gap="small">

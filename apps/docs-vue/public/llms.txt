@@ -1,6 +1,6 @@
 # Sue Design - Vue 3 UI library
 
-- Sue Design provides Vue 3 components aligned with Ant Design, focusing on API parity and consistent visual semantics.
+- Sue Design provides Vue 3 components aligned with Sue Design, focusing on API parity and consistent visual semantics.
 
 ## Navigation
 
@@ -12,7 +12,6 @@
 ## Docs (EN)
 
 - [Advanced](https://www.ylib.design/docs/vue/compatible-style.md)
-- [Ant Design of Vue](https://www.ylib.design/docs/vue/introduce.md)
 - [Common Props](https://www.ylib.design/docs/vue/common-props.md)
 - [Customize Theme](https://www.ylib.design/docs/vue/customize-theme.md)
 - [FAQ](https://www.ylib.design/docs/vue/faq.md)
@@ -21,15 +20,16 @@
 - [LLMs.txt](https://www.ylib.design/docs/vue/llms.md)
 - [Nuxt](https://www.ylib.design/docs/vue/nuxt.md)
 - [Skills](https://www.ylib.design/docs/vue/skills.md)
+- [Sue Design](https://www.ylib.design/docs/vue/introduce.md)
 - [Tailwind CSS](https://www.ylib.design/docs/vue/tailwindcss.md)
 - [UnoCSS](https://www.ylib.design/docs/vue/unocss.md)
 
 ## Docs (CN)
 
-- [Ant Design of Vue](https://www.ylib.design/docs/vue/introduce-cn.md)
 - [FAQ](https://www.ylib.design/docs/vue/faq-cn.md)
 - [LLMs.txt](https://www.ylib.design/docs/vue/llms-cn.md)
 - [Nuxt支持](https://www.ylib.design/docs/vue/nuxt-cn.md)
+- [Sue Design](https://www.ylib.design/docs/vue/introduce-cn.md)
 - [Tailwind CSS](https://www.ylib.design/docs/vue/tailwindcss-cn.md)
 - [UnoCSS](https://www.ylib.design/docs/vue/unocss-cn.md)
 - [国际化](https://www.ylib.design/docs/vue/i18n-cn.md)

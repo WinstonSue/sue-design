@@ -5,22 +5,22 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
   class="acss-1ucck97"
 >
   <div
-    class="ant-row css-var-test-id"
+    class="sue-row css-var-test-id"
   >
     <div
-      class="ant-col ant-col-16 acss-my3sst css-var-test-id"
+      class="sue-col sue-col-16 acss-my3sst css-var-test-id"
     >
       <div
-        class="ant-picker-calendar ant-picker-calendar-full semantic-mark-root css-var-test-id"
+        class="sue-picker-calendar sue-picker-calendar-full semantic-mark-root css-var-test-id"
       >
         <div
-          class="ant-picker-calendar-header semantic-mark-header"
+          class="sue-picker-calendar-header semantic-mark-header"
         >
           <div
-            class="ant-select ant-select-outlined ant-picker-calendar-year-select css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+            class="sue-select sue-select-outlined sue-picker-calendar-year-select css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
           >
             <div
-              class="ant-select-content ant-select-content-has-value"
+              class="sue-select-content sue-select-content-has-value"
               title="2016"
             >
               2016
@@ -29,7 +29,7 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
                 aria-expanded="false"
                 aria-haspopup="listbox"
                 autocomplete="new-password"
-                class="ant-select-input"
+                class="sue-select-input"
                 id="test-id"
                 readonly=""
                 role="combobox"
@@ -38,11 +38,11 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
               />
             </div>
             <div
-              class="ant-select-suffix"
+              class="sue-select-suffix"
             >
               <span
                 aria-label="down"
-                class="anticon anticon-down"
+                class="sue-icon sue-icon-down"
                 role="img"
               >
                 <svg
@@ -62,10 +62,10 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-select ant-select-outlined ant-picker-calendar-month-select css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+            class="sue-select sue-select-outlined sue-picker-calendar-month-select css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
           >
             <div
-              class="ant-select-content ant-select-content-has-value"
+              class="sue-select-content sue-select-content-has-value"
               title="Nov"
             >
               Nov
@@ -74,7 +74,7 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
                 aria-expanded="false"
                 aria-haspopup="listbox"
                 autocomplete="new-password"
-                class="ant-select-input"
+                class="sue-select-input"
                 id="test-id"
                 readonly=""
                 role="combobox"
@@ -83,11 +83,11 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
               />
             </div>
             <div
-              class="ant-select-suffix"
+              class="sue-select-suffix"
             >
               <span
                 aria-label="down"
-                class="anticon anticon-down"
+                class="sue-icon sue-icon-down"
                 role="img"
               >
                 <svg
@@ -107,44 +107,44 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-radio-group ant-radio-group-outline ant-picker-calendar-mode-switch css-var-test-id ant-radio-css-var"
+            class="sue-radio-group sue-radio-group-outline sue-picker-calendar-mode-switch css-var-test-id sue-radio-css-var"
             role="radiogroup"
           >
             <label
-              class="ant-radio-button-wrapper ant-radio-button-wrapper-checked css-var-test-id ant-radio-css-var"
+              class="sue-radio-button-wrapper sue-radio-button-wrapper-checked css-var-test-id sue-radio-css-var"
             >
               <span
-                class="ant-radio-button ant-radio-button-checked"
+                class="sue-radio-button sue-radio-button-checked"
               >
                 <input
                   checked=""
-                  class="ant-radio-button-input"
+                  class="sue-radio-button-input"
                   name="test-id"
                   type="radio"
                   value="month"
                 />
               </span>
               <span
-                class="ant-radio-button-label"
+                class="sue-radio-button-label"
               >
                 Month
               </span>
             </label>
             <label
-              class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+              class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
             >
               <span
-                class="ant-radio-button"
+                class="sue-radio-button"
               >
                 <input
-                  class="ant-radio-button-input"
+                  class="sue-radio-button-input"
                   name="test-id"
                   type="radio"
                   value="year"
                 />
               </span>
               <span
-                class="ant-radio-button-label"
+                class="sue-radio-button-label"
               >
                 Year
               </span>
@@ -152,17 +152,17 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-picker-panel"
+          class="sue-picker-panel"
           tabindex="0"
         >
           <div
-            class="ant-picker-date-panel"
+            class="sue-picker-date-panel"
           >
             <div
-              class="ant-picker-body semantic-mark-body"
+              class="sue-picker-body semantic-mark-body"
             >
               <table
-                class="ant-picker-content semantic-mark-content"
+                class="sue-picker-content semantic-mark-content"
               >
                 <thead>
                   <tr>
@@ -192,726 +192,726 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
                 <tbody>
                   <tr>
                     <td
-                      class="ant-picker-cell semantic-mark-item"
+                      class="sue-picker-cell semantic-mark-item"
                       title="2016-10-30"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           30
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item"
+                      class="sue-picker-cell semantic-mark-item"
                       title="2016-10-31"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           31
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-01"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           01
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-02"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           02
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-03"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           03
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-04"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           04
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-05"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           05
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                   </tr>
                   <tr>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-06"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           06
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-07"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           07
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-08"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           08
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-09"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           09
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-10"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           10
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-11"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           11
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-12"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           12
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                   </tr>
                   <tr>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-13"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           13
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-14"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           14
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-15"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           15
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-16"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           16
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-17"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           17
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-18"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           18
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-19"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           19
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                   </tr>
                   <tr>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-20"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           20
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-21"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           21
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-selected ant-picker-cell-in-view ant-picker-cell-today"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-selected sue-picker-cell-in-view sue-picker-cell-today"
                       title="2016-11-22"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date ant-picker-calendar-date-today"
+                        class="sue-picker-cell-inner sue-picker-calendar-date sue-picker-calendar-date-today"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           22
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-23"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           23
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-24"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           24
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-25"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           25
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-26"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           26
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                   </tr>
                   <tr>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-27"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           27
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-28"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           28
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-29"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           29
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item ant-picker-cell-in-view"
+                      class="sue-picker-cell semantic-mark-item sue-picker-cell-in-view"
                       title="2016-11-30"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           30
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item"
+                      class="sue-picker-cell semantic-mark-item"
                       title="2016-12-01"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           01
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item"
+                      class="sue-picker-cell semantic-mark-item"
                       title="2016-12-02"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           02
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item"
+                      class="sue-picker-cell semantic-mark-item"
                       title="2016-12-03"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           03
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                   </tr>
                   <tr>
                     <td
-                      class="ant-picker-cell semantic-mark-item"
+                      class="sue-picker-cell semantic-mark-item"
                       title="2016-12-04"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           04
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item"
+                      class="sue-picker-cell semantic-mark-item"
                       title="2016-12-05"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           05
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item"
+                      class="sue-picker-cell semantic-mark-item"
                       title="2016-12-06"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           06
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item"
+                      class="sue-picker-cell semantic-mark-item"
                       title="2016-12-07"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           07
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item"
+                      class="sue-picker-cell semantic-mark-item"
                       title="2016-12-08"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           08
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item"
+                      class="sue-picker-cell semantic-mark-item"
                       title="2016-12-09"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           09
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
                     <td
-                      class="ant-picker-cell semantic-mark-item"
+                      class="sue-picker-cell semantic-mark-item"
                       title="2016-12-10"
                     >
                       <div
-                        class="ant-picker-cell-inner ant-picker-calendar-date"
+                        class="sue-picker-cell-inner sue-picker-calendar-date"
                       >
                         <div
-                          class="ant-picker-calendar-date-value"
+                          class="sue-picker-calendar-date-value"
                         >
                           10
                         </div>
                         <div
-                          class="ant-picker-calendar-date-content semantic-mark-itemContent"
+                          class="sue-picker-calendar-date-content semantic-mark-itemContent"
                         />
                       </div>
                     </td>
@@ -924,7 +924,7 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-col ant-col-8 css-var-test-id"
+      class="sue-col sue-col-8 css-var-test-id"
     >
       <ul
         class="acss-11b5qta"
@@ -933,40 +933,40 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
           class="acss-1ehfz5v"
         >
           <div
-            class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
           >
             <div
-              class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between ant-flex-gap-small"
+              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
             >
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <h5
-                  class="ant-typography css-var-test-id"
+                  class="sue-typography css-var-test-id"
                   style="margin: 0px;"
                 >
                   root
                 </h5>
                 <span
-                  class="ant-tag ant-tag-filled ant-tag-blue css-var-test-id"
+                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
                 >
                   6.0.0
                 </span>
               </div>
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="pushpin"
-                      class="anticon anticon-pushpin"
+                      class="sue-icon sue-icon-pushpin"
                       role="img"
                     >
                       <svg
@@ -987,15 +987,15 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
                 </button>
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="info-circle"
-                      class="anticon anticon-info-circle"
+                      class="sue-icon sue-icon-info-circle"
                       role="img"
                     >
                       <svg
@@ -1020,7 +1020,7 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
               </div>
             </div>
             <div
-              class="ant-typography css-var-test-id"
+              class="sue-typography css-var-test-id"
               style="margin: 0px; font-size: 12px;"
             >
               根元素，包含日历组件的背景色、边框、圆角等基础样式和整体布局结构
@@ -1031,40 +1031,40 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
           class="acss-1ehfz5v"
         >
           <div
-            class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
           >
             <div
-              class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between ant-flex-gap-small"
+              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
             >
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <h5
-                  class="ant-typography css-var-test-id"
+                  class="sue-typography css-var-test-id"
                   style="margin: 0px;"
                 >
                   header
                 </h5>
                 <span
-                  class="ant-tag ant-tag-filled ant-tag-blue css-var-test-id"
+                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
                 >
                   6.0.0
                 </span>
               </div>
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="pushpin"
-                      class="anticon anticon-pushpin"
+                      class="sue-icon sue-icon-pushpin"
                       role="img"
                     >
                       <svg
@@ -1085,15 +1085,15 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
                 </button>
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="info-circle"
-                      class="anticon anticon-info-circle"
+                      class="sue-icon sue-icon-info-circle"
                       role="img"
                     >
                       <svg
@@ -1118,7 +1118,7 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
               </div>
             </div>
             <div
-              class="ant-typography css-var-test-id"
+              class="sue-typography css-var-test-id"
               style="margin: 0px; font-size: 12px;"
             >
               头部元素，包含年份选择器、月份选择器、模式切换器的布局和样式控制
@@ -1129,40 +1129,40 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
           class="acss-1ehfz5v"
         >
           <div
-            class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
           >
             <div
-              class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between ant-flex-gap-small"
+              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
             >
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <h5
-                  class="ant-typography css-var-test-id"
+                  class="sue-typography css-var-test-id"
                   style="margin: 0px;"
                 >
                   body
                 </h5>
                 <span
-                  class="ant-tag ant-tag-filled ant-tag-blue css-var-test-id"
+                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
                 >
                   6.0.0
                 </span>
               </div>
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="pushpin"
-                      class="anticon anticon-pushpin"
+                      class="sue-icon sue-icon-pushpin"
                       role="img"
                     >
                       <svg
@@ -1183,15 +1183,15 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
                 </button>
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="info-circle"
-                      class="anticon anticon-info-circle"
+                      class="sue-icon sue-icon-info-circle"
                       role="img"
                     >
                       <svg
@@ -1216,7 +1216,7 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
               </div>
             </div>
             <div
-              class="ant-typography css-var-test-id"
+              class="sue-typography css-var-test-id"
               style="margin: 0px; font-size: 12px;"
             >
               主体元素，包含日历表格的内边距、布局控制等样式，用于容纳日历网格
@@ -1227,40 +1227,40 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
           class="acss-1ehfz5v"
         >
           <div
-            class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
           >
             <div
-              class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between ant-flex-gap-small"
+              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
             >
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <h5
-                  class="ant-typography css-var-test-id"
+                  class="sue-typography css-var-test-id"
                   style="margin: 0px;"
                 >
                   content
                 </h5>
                 <span
-                  class="ant-tag ant-tag-filled ant-tag-blue css-var-test-id"
+                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
                 >
                   6.0.0
                 </span>
               </div>
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="pushpin"
-                      class="anticon anticon-pushpin"
+                      class="sue-icon sue-icon-pushpin"
                       role="img"
                     >
                       <svg
@@ -1281,15 +1281,15 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
                 </button>
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="info-circle"
-                      class="anticon anticon-info-circle"
+                      class="sue-icon sue-icon-info-circle"
                       role="img"
                     >
                       <svg
@@ -1314,7 +1314,7 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
               </div>
             </div>
             <div
-              class="ant-typography css-var-test-id"
+              class="sue-typography css-var-test-id"
               style="margin: 0px; font-size: 12px;"
             >
               内容元素，包含日历表格的宽度、高度等尺寸控制和表格样式
@@ -1325,40 +1325,40 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
           class="acss-1ehfz5v"
         >
           <div
-            class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
           >
             <div
-              class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between ant-flex-gap-small"
+              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
             >
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <h5
-                  class="ant-typography css-var-test-id"
+                  class="sue-typography css-var-test-id"
                   style="margin: 0px;"
                 >
                   item
                 </h5>
                 <span
-                  class="ant-tag ant-tag-filled ant-tag-blue css-var-test-id"
+                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
                 >
                   6.0.0
                 </span>
               </div>
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="pushpin"
-                      class="anticon anticon-pushpin"
+                      class="sue-icon sue-icon-pushpin"
                       role="img"
                     >
                       <svg
@@ -1379,15 +1379,15 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
                 </button>
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="info-circle"
-                      class="anticon anticon-info-circle"
+                      class="sue-icon sue-icon-info-circle"
                       role="img"
                     >
                       <svg
@@ -1412,7 +1412,7 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
               </div>
             </div>
             <div
-              class="ant-typography css-var-test-id"
+              class="sue-typography css-var-test-id"
               style="margin: 0px; font-size: 12px;"
             >
               条目元素，包含日历单元格的背景色、边框、悬停态、选中态等交互样式
@@ -1423,40 +1423,40 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
           class="acss-1ehfz5v"
         >
           <div
-            class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
           >
             <div
-              class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between ant-flex-gap-small"
+              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
             >
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <h5
-                  class="ant-typography css-var-test-id"
+                  class="sue-typography css-var-test-id"
                   style="margin: 0px;"
                 >
                   itemContent
                 </h5>
                 <span
-                  class="ant-tag ant-tag-filled ant-tag-blue css-var-test-id"
+                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
                 >
                   6.4.0
                 </span>
               </div>
               <div
-                class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
               >
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="pushpin"
-                      class="anticon anticon-pushpin"
+                      class="sue-icon sue-icon-pushpin"
                       role="img"
                     >
                       <svg
@@ -1477,15 +1477,15 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
                 </button>
                 <button
                   aria-hidden="true"
-                  class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only"
+                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
                   type="button"
                 >
                   <span
-                    class="ant-btn-icon"
+                    class="sue-btn-icon"
                   >
                     <span
                       aria-label="info-circle"
-                      class="anticon anticon-info-circle"
+                      class="sue-icon sue-icon-info-circle"
                       role="img"
                     >
                       <svg
@@ -1510,7 +1510,7 @@ exports[`renders components/calendar/demo/_semantic.tsx correctly 1`] = `
               </div>
             </div>
             <div
-              class="ant-typography css-var-test-id"
+              class="sue-typography css-var-test-id"
               style="margin: 0px; font-size: 12px;"
             >
               条目内容元素，包含日历单元格内自定义内容区域的高度、溢出等样式控制

@@ -40,11 +40,11 @@ describe('Layout.Token', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-layout')).toHaveStyle({
-      '--ant-layout-header-bg': '#FF0000',
+    expect(container.querySelector('.sue-layout')).toHaveStyle({
+      '--sue-layout-header-bg': '#FF0000',
     });
-    expect(container.querySelector('.ant-menu')).toHaveStyle({
-      '--ant-menu-item-bg': '#00FF00',
+    expect(container.querySelector('.sue-menu')).toHaveStyle({
+      '--sue-menu-item-bg': '#00FF00',
     });
   });
 });

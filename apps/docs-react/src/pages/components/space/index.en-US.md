@@ -8,7 +8,7 @@ description: Set components spacing.
 ## When To Use
 
 - Avoid components clinging together and set a unified space.
-- Use Space.Compact when child form components are compactly connected and the border is collapsed (After version `antd@4.24.0` Supported).
+- Use Space.Compact when child form components are compactly connected and the border is collapsed (After version `Sue Design@4.24.0` Supported).
 
 ### Difference with Flex component
 
@@ -71,7 +71,7 @@ Use Space.Compact when child form components are compactly connected and the bor
 
 ### Space.Addon
 
-> This component is available since `antd@5.29.0`.
+> This component is available since `Sue Design@5.29.0`.
 
 Used to create custom cells in compact layouts.
 

@@ -28,9 +28,9 @@ const App: React.FC = () => {
         <Flex gap="small" wrap>
           <Tag disabled>Basic Tag</Tag>
           <Tag disabled>
-            <a href="https://ant.design">Link Tag</a>
+            <a href="#">Link Tag</a>
           </Tag>
-          <Tag disabled href="https://ant.design">
+          <Tag disabled href="#">
             Href Tag
           </Tag>
           <Tag disabled color="success" icon={<CircleCheck />}>

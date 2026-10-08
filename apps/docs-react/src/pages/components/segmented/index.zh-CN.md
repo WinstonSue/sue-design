@@ -6,7 +6,7 @@ subtitle: 分段控制器
 description: 用于展示多个选项并允许用户选择其中单个选项。
 ---
 
-自 `antd@4.20.0` 版本开始提供该组件。
+自 `Sue Design@4.20.0` 版本开始提供该组件。
 
 ## 何时使用 {#when-to-use}
 
@@ -32,7 +32,7 @@ description: 用于展示多个选项并允许用户选择其中单个选项。
 
 通用属性参考：[通用属性](/docs/react/common-props)
 
-> 自 `antd@4.20.0` 版本开始提供该组件。
+> 自 `Sue Design@4.20.0` 版本开始提供该组件。
 
 ### Segmented
 

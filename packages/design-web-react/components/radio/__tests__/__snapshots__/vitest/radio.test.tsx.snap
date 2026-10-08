@@ -2,13 +2,13 @@
 
 exports[`Radio > rtl render > component should be rendered correctly in RTL direction 1`] = `
 <label
-  class="ant-radio-wrapper ant-radio-wrapper-rtl css-var-root ant-radio-css-var"
+  class="sue-radio-wrapper sue-radio-wrapper-rtl css-var-root sue-radio-css-var"
 >
   <span
-    class="ant-radio ant-wave-target"
+    class="sue-radio sue-wave-target"
   >
     <input
-      class="ant-radio-input"
+      class="sue-radio-input"
       type="radio"
     />
   </span>
@@ -17,20 +17,20 @@ exports[`Radio > rtl render > component should be rendered correctly in RTL dire
 
 exports[`Radio > rtl render > component should be rendered correctly in RTL direction 2`] = `
 <div
-  class="ant-radio-group ant-radio-group-outline ant-radio-group-rtl css-var-root ant-radio-css-var"
+  class="sue-radio-group sue-radio-group-outline sue-radio-group-rtl css-var-root sue-radio-css-var"
   role="radiogroup"
 />
 `;
 
 exports[`Radio > rtl render > component should be rendered correctly in RTL direction 3`] = `
 <label
-  class="ant-radio-button-wrapper ant-radio-button-wrapper-rtl css-var-root ant-radio-css-var"
+  class="sue-radio-button-wrapper sue-radio-button-wrapper-rtl css-var-root sue-radio-css-var"
 >
   <span
-    class="ant-radio-button"
+    class="sue-radio-button"
   >
     <input
-      class="ant-radio-button-input"
+      class="sue-radio-button-input"
       type="radio"
     />
   </span>
@@ -39,18 +39,18 @@ exports[`Radio > rtl render > component should be rendered correctly in RTL dire
 
 exports[`Radio > should render correctly 1`] = `
 <label
-  class="ant-radio-wrapper customized css-var-root ant-radio-css-var"
+  class="sue-radio-wrapper customized css-var-root sue-radio-css-var"
 >
   <span
-    class="ant-radio ant-wave-target"
+    class="sue-radio sue-wave-target"
   >
     <input
-      class="ant-radio-input"
+      class="sue-radio-input"
       type="radio"
     />
   </span>
   <span
-    class="ant-radio-label"
+    class="sue-radio-label"
   >
     Test
   </span>

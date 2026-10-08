@@ -3,7 +3,7 @@
 ## 何时使用 {#when-to-use}
 
 - 提供可消费 provider/inject 的 `message.xxx`、`Modal.xxx`、`notification.xxx` 的静态方法，可以简化 useMessage 等方法需要手动植入 `contextHolder` 的问题。
-- 提供基于 `.sue-app` 的默认重置样式，解决原生元素没有 antd 规范样式的问题。
+- 提供基于 `.sue-app` 的默认重置样式，解决原生元素没有 Sue Design 规范样式的问题。
 
 ## 代码演示 {#examples}
 
@@ -63,7 +63,7 @@ import MyPage2 from './myPage2.vue'
   const showNotification = () => {
     notification.info({
       message: `Notification topLeft`,
-      description: 'Hello, Antdv Next!!',
+      description: 'Hello, Sue Design!!',
       placement: 'topLeft',
     });
   };
@@ -84,7 +84,7 @@ import MyPage2 from './myPage2.vue'
   const showNotification = () => {
     notification.info({
       title: 'Notification',
-      description: 'Hello, Antdv Next!!',
+      description: 'Hello, Sue Design!!',
     });
   };
 </script>

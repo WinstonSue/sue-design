@@ -158,7 +158,7 @@ const genDescriptionStyles: GenerateStyle<DescriptionsToken, CSSObject> = (token
         // `width: 100%` so the view still fills its container in normal layout,
         // but won't contribute an extreme intrinsic width when nested inside a
         // `max-content` sized ancestor (e.g. Table with
-        // `scroll={{ x: 'max-content' }}`). See antd #54268.
+        // `scroll={{ x: 'max-content' }}`). See Sue Design #54268.
         width: 0,
         minWidth: '100%',
         borderRadius: token.borderRadiusLG,

@@ -170,9 +170,9 @@ describe('Skeleton', () => {
         </ConfigProvider>,
       );
 
-      expect(container.querySelector('.ant-skeleton-avatar-sm')).toBeTruthy();
-      expect(container.querySelector('.ant-skeleton-button-sm')).toBeTruthy();
-      expect(container.querySelector('.ant-skeleton-input-sm')).toBeTruthy();
+      expect(container.querySelector('.sue-skeleton-avatar-sm')).toBeTruthy();
+      expect(container.querySelector('.sue-skeleton-button-sm')).toBeTruthy();
+      expect(container.querySelector('.sue-skeleton-input-sm')).toBeTruthy();
 
       rerender(
         <ConfigProvider componentSize="large">
@@ -182,9 +182,9 @@ describe('Skeleton', () => {
         </ConfigProvider>,
       );
 
-      expect(container.querySelector('.ant-skeleton-avatar-lg')).toBeTruthy();
-      expect(container.querySelector('.ant-skeleton-button-lg')).toBeTruthy();
-      expect(container.querySelector('.ant-skeleton-input-lg')).toBeTruthy();
+      expect(container.querySelector('.sue-skeleton-avatar-lg')).toBeTruthy();
+      expect(container.querySelector('.sue-skeleton-button-lg')).toBeTruthy();
+      expect(container.querySelector('.sue-skeleton-input-lg')).toBeTruthy();
     });
 
     it('explicit size should override componentSize', () => {
@@ -196,12 +196,12 @@ describe('Skeleton', () => {
         </ConfigProvider>,
       );
 
-      expect(container.querySelector('.ant-skeleton-avatar-sm')).toBeTruthy();
-      expect(container.querySelector('.ant-skeleton-button-sm')).toBeTruthy();
-      expect(container.querySelector('.ant-skeleton-input-sm')).toBeTruthy();
-      expect(container.querySelector('.ant-skeleton-avatar-lg')).toBeFalsy();
-      expect(container.querySelector('.ant-skeleton-button-lg')).toBeFalsy();
-      expect(container.querySelector('.ant-skeleton-input-lg')).toBeFalsy();
+      expect(container.querySelector('.sue-skeleton-avatar-sm')).toBeTruthy();
+      expect(container.querySelector('.sue-skeleton-button-sm')).toBeTruthy();
+      expect(container.querySelector('.sue-skeleton-input-sm')).toBeTruthy();
+      expect(container.querySelector('.sue-skeleton-avatar-lg')).toBeFalsy();
+      expect(container.querySelector('.sue-skeleton-button-lg')).toBeFalsy();
+      expect(container.querySelector('.sue-skeleton-input-lg')).toBeFalsy();
     });
   });
 
@@ -251,11 +251,11 @@ describe('Skeleton', () => {
       classNames: customClassNames.avatar,
     });
 
-    const avatarRootElement = avatarContainer.querySelector('.ant-skeleton');
+    const avatarRootElement = avatarContainer.querySelector('.sue-skeleton');
     expect(avatarRootElement).toHaveStyle(rootStyle);
     expect(avatarRootElement).toHaveClass(customClassNames.avatar!.root);
 
-    const avatarElement = avatarContainer.querySelector('.ant-skeleton-avatar');
+    const avatarElement = avatarContainer.querySelector('.sue-skeleton-avatar');
     expect(avatarElement).toHaveStyle(elementStyle);
     expect(avatarElement).toHaveClass(customClassNames.avatar!.content);
 
@@ -264,11 +264,11 @@ describe('Skeleton', () => {
       classNames: customClassNames.button,
     });
 
-    const buttonRootElement = buttonContainer.querySelector('.ant-skeleton');
+    const buttonRootElement = buttonContainer.querySelector('.sue-skeleton');
     expect(buttonRootElement).toHaveStyle(rootStyle);
     expect(buttonRootElement).toHaveClass(customClassNames.button!.root);
 
-    const buttonElement = buttonContainer.querySelector('.ant-skeleton-button');
+    const buttonElement = buttonContainer.querySelector('.sue-skeleton-button');
     expect(buttonElement).toHaveStyle(elementStyle);
     expect(buttonElement).toHaveClass(customClassNames.button!.content);
 
@@ -277,11 +277,11 @@ describe('Skeleton', () => {
       classNames: customClassNames.input,
     });
 
-    const inputRootElement = inputContainer.querySelector('.ant-skeleton');
+    const inputRootElement = inputContainer.querySelector('.sue-skeleton');
     expect(inputRootElement).toHaveStyle(rootStyle);
     expect(inputRootElement).toHaveClass(customClassNames.input!.root);
 
-    const inputElement = inputContainer.querySelector('.ant-skeleton-input');
+    const inputElement = inputContainer.querySelector('.sue-skeleton-input');
     expect(inputElement).toHaveStyle(elementStyle);
     expect(inputElement).toHaveClass(customClassNames.input!.content);
 
@@ -290,11 +290,11 @@ describe('Skeleton', () => {
       classNames: customClassNames.node,
     });
 
-    const nodeRootElement = nodeContainer.querySelector('.ant-skeleton');
+    const nodeRootElement = nodeContainer.querySelector('.sue-skeleton');
     expect(nodeRootElement).toHaveStyle(rootStyle);
     expect(nodeRootElement).toHaveClass(customClassNames.node!.root);
 
-    const nodeElement = nodeContainer.querySelector('.ant-skeleton-node');
+    const nodeElement = nodeContainer.querySelector('.sue-skeleton-node');
     expect(nodeElement).toHaveStyle(elementStyle);
     expect(nodeElement).toHaveClass(customClassNames.node!.content);
 
@@ -303,11 +303,11 @@ describe('Skeleton', () => {
       classNames: customClassNames.image,
     });
 
-    const imageRootElement = imageContainer.querySelector('.ant-skeleton');
+    const imageRootElement = imageContainer.querySelector('.sue-skeleton');
     expect(imageRootElement).toHaveStyle(rootStyle);
     expect(imageRootElement).toHaveClass(customClassNames.image!.root);
 
-    const imageElement = imageContainer.querySelector('.ant-skeleton-image');
+    const imageElement = imageContainer.querySelector('.sue-skeleton-image');
     expect(imageElement).toHaveStyle(elementStyle);
     expect(imageElement).toHaveClass(customClassNames.image!.content);
   });

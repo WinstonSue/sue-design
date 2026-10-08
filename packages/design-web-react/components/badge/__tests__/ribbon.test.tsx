@@ -18,14 +18,14 @@ describe('Ribbon', () => {
           <div />
         </Badge.Ribbon>,
       );
-      expect(wrapperStart.querySelectorAll('.ant-ribbon-placement-start').length).toBe(1);
+      expect(wrapperStart.querySelectorAll('.sue-ribbon-placement-start').length).toBe(1);
 
       const { container: wrapperEnd } = render(
         <Badge.Ribbon placement="end">
           <div />
         </Badge.Ribbon>,
       );
-      expect(wrapperEnd.querySelectorAll('.ant-ribbon-placement-end').length).toBe(1);
+      expect(wrapperEnd.querySelectorAll('.sue-ribbon-placement-end').length).toBe(1);
     });
   });
 
@@ -36,7 +36,7 @@ describe('Ribbon', () => {
           <div />
         </Badge.Ribbon>,
       );
-      expect(container.querySelectorAll('.ant-ribbon-color-green').length).toBe(1);
+      expect(container.querySelectorAll('.sue-ribbon-color-green').length).toBe(1);
     });
     it('works with custom color', () => {
       const { container, rerender } = render(
@@ -44,10 +44,10 @@ describe('Ribbon', () => {
           <div />
         </Badge.Ribbon>,
       );
-      expect(container.querySelector<HTMLElement>('.ant-ribbon')).toHaveStyle({
+      expect(container.querySelector<HTMLElement>('.sue-ribbon')).toHaveStyle({
         backgroundColor: 'rgb(136, 136, 136)',
       });
-      expect(container.querySelector<HTMLElement>('.ant-ribbon-corner')).toHaveStyle({
+      expect(container.querySelector<HTMLElement>('.sue-ribbon-corner')).toHaveStyle({
         color: 'rgb(136, 136, 136)',
       });
       rerender(
@@ -55,10 +55,10 @@ describe('Ribbon', () => {
           <div />
         </Badge.Ribbon>,
       );
-      expect(container.querySelector<HTMLElement>('.ant-ribbon')).toHaveStyle({
+      expect(container.querySelector<HTMLElement>('.sue-ribbon')).toHaveStyle({
         backgroundColor: 'rgb(136, 136, 136)',
       });
-      expect(container.querySelector<HTMLElement>('.ant-ribbon-corner')).toHaveStyle({
+      expect(container.querySelector<HTMLElement>('.sue-ribbon-corner')).toHaveStyle({
         color: 'rgb(136, 136, 136)',
       });
     });
@@ -71,7 +71,7 @@ describe('Ribbon', () => {
           <div />
         </Badge.Ribbon>,
       );
-      expect(container.querySelector('.ant-ribbon')?.textContent).toBe('cool');
+      expect(container.querySelector('.sue-ribbon')?.textContent).toBe('cool');
     });
     it('works with element', () => {
       const { container } = render(
@@ -101,9 +101,9 @@ describe('Ribbon', () => {
       </Badge.Ribbon>,
     );
 
-    const rootElement = container.querySelector<HTMLElement>('.ant-ribbon-wrapper');
-    const indicatorElement = container.querySelector<HTMLElement>('.ant-ribbon');
-    const contentElement = container.querySelector<HTMLElement>('.ant-ribbon-content');
+    const rootElement = container.querySelector<HTMLElement>('.sue-ribbon-wrapper');
+    const indicatorElement = container.querySelector<HTMLElement>('.sue-ribbon');
+    const contentElement = container.querySelector<HTMLElement>('.sue-ribbon-content');
 
     // check classNames
     expect(rootElement).toHaveClass(customClassNames.root);
@@ -140,9 +140,9 @@ describe('Ribbon', () => {
       </Badge.Ribbon>,
     );
 
-    const rootElement = container.querySelector<HTMLElement>('.ant-ribbon-wrapper');
-    const indicatorElement = container.querySelector<HTMLElement>('.ant-ribbon');
-    const contentElement = container.querySelector<HTMLElement>('.ant-ribbon-content');
+    const rootElement = container.querySelector<HTMLElement>('.sue-ribbon-wrapper');
+    const indicatorElement = container.querySelector<HTMLElement>('.sue-ribbon');
+    const contentElement = container.querySelector<HTMLElement>('.sue-ribbon-content');
 
     // check function-based classNames
     expect(rootElement).toHaveClass('ribbon-start');

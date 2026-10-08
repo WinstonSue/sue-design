@@ -3,16 +3,16 @@
 exports[`renders components/alert/demo/action.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-alert ant-alert-success ant-alert-outlined css-var-test-id"
+    class="sue-alert sue-alert-success sue-alert-outlined css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="check-circle"
-        class="anticon anticon-check-circle"
+        class="sue-icon sue-icon-check-circle"
         role="img"
       >
         <svg
@@ -31,19 +31,19 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Success Tips
       </div>
     </div>
     <div
-      class="ant-alert-actions"
+      class="sue-alert-actions"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm"
+        class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm"
         type="button"
       >
         <span>
@@ -52,13 +52,13 @@ Array [
       </button>
     </div>
     <button
-      class="ant-alert-close-icon"
+      class="sue-alert-close-icon"
       tabindex="0"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close"
+        class="sue-icon sue-icon-close"
         role="img"
       >
         <svg
@@ -80,16 +80,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-error ant-alert-outlined ant-alert-with-description css-var-test-id"
+    class="sue-alert sue-alert-error sue-alert-outlined sue-alert-with-description css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -109,24 +109,24 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Error Text
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         Error Description Error Description Error Description Error Description
       </div>
     </div>
     <div
-      class="ant-alert-actions"
+      class="sue-alert-actions"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-dangerous ant-btn-color-dangerous ant-btn-variant-outlined ant-btn-sm"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-dangerous sue-btn-color-dangerous sue-btn-variant-outlined sue-btn-sm"
         type="button"
       >
         <span>
@@ -137,24 +137,24 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-warning ant-alert-outlined ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-warning sue-alert-outlined sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Warning Text
       </div>
     </div>
     <div
-      class="ant-alert-actions"
+      class="sue-alert-actions"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm"
+        class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm"
         type="button"
       >
         <span>
@@ -163,13 +163,13 @@ Array [
       </button>
     </div>
     <button
-      class="ant-alert-close-icon"
+      class="sue-alert-close-icon"
       tabindex="0"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close"
+        class="sue-icon sue-icon-close"
         role="img"
       >
         <svg
@@ -191,33 +191,33 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-info ant-alert-outlined ant-alert-with-description ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-info sue-alert-outlined sue-alert-with-description sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Info Text
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         Info Description Info Description Info Description Info Description
       </div>
     </div>
     <div
-      class="ant-alert-actions"
+      class="sue-alert-actions"
     >
       <div
-        class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+        class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
         style="min-width: 80px;"
       >
         <button
-          class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm ant-btn-block"
+          class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm sue-btn-block"
           type="button"
         >
           <span>
@@ -225,7 +225,7 @@ Array [
           </span>
         </button>
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-dangerous ant-btn-color-dangerous ant-btn-variant-outlined ant-btn-sm ant-btn-background-ghost ant-btn-block"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-dangerous sue-btn-color-dangerous sue-btn-variant-outlined sue-btn-sm sue-btn-background-ghost sue-btn-block"
           type="button"
         >
           <span>
@@ -235,13 +235,13 @@ Array [
       </div>
     </div>
     <button
-      class="ant-alert-close-icon"
+      class="sue-alert-close-icon"
       tabindex="0"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close"
+        class="sue-icon sue-icon-close"
         role="img"
       >
         <svg
@@ -269,16 +269,16 @@ exports[`renders components/alert/demo/action.tsx extend context correctly 2`] =
 exports[`renders components/alert/demo/banner.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-alert ant-alert-warning ant-alert-outlined ant-alert-banner css-var-test-id"
+    class="sue-alert sue-alert-warning sue-alert-outlined sue-alert-banner css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="exclamation-circle"
-        class="anticon anticon-exclamation-circle"
+        class="sue-icon sue-icon-exclamation-circle"
         role="img"
       >
         <svg
@@ -297,10 +297,10 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Warning text
       </div>
@@ -308,16 +308,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-warning ant-alert-outlined ant-alert-banner css-var-test-id"
+    class="sue-alert sue-alert-warning sue-alert-outlined sue-alert-banner css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="exclamation-circle"
-        class="anticon anticon-exclamation-circle"
+        class="sue-icon sue-icon-exclamation-circle"
         role="img"
       >
         <svg
@@ -336,22 +336,22 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Very long warning text warning text text text text text text text
       </div>
     </div>
     <button
-      class="ant-alert-close-icon"
+      class="sue-alert-close-icon"
       tabindex="0"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close"
+        class="sue-icon sue-icon-close"
         role="img"
       >
         <svg
@@ -373,15 +373,15 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-warning ant-alert-outlined ant-alert-no-icon ant-alert-banner css-var-test-id"
+    class="sue-alert sue-alert-warning sue-alert-outlined sue-alert-no-icon sue-alert-banner css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Warning text without icon
       </div>
@@ -389,16 +389,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-error ant-alert-outlined ant-alert-banner css-var-test-id"
+    class="sue-alert sue-alert-error sue-alert-outlined sue-alert-banner css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -418,10 +418,10 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Error text
       </div>
@@ -434,15 +434,15 @@ exports[`renders components/alert/demo/banner.tsx extend context correctly 2`] =
 
 exports[`renders components/alert/demo/basic.tsx extend context correctly 1`] = `
 <div
-  class="ant-alert ant-alert-success ant-alert-outlined ant-alert-no-icon css-var-test-id"
+  class="sue-alert sue-alert-success sue-alert-outlined sue-alert-no-icon css-var-test-id"
   data-show="true"
   role="alert"
 >
   <div
-    class="ant-alert-section"
+    class="sue-alert-section"
   >
     <div
-      class="ant-alert-title"
+      class="sue-alert-title"
     >
       Success Text
     </div>
@@ -455,28 +455,28 @@ exports[`renders components/alert/demo/basic.tsx extend context correctly 2`] = 
 exports[`renders components/alert/demo/closable.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-alert ant-alert-warning ant-alert-outlined ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-warning sue-alert-outlined sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Warning Title
       </div>
     </div>
     <button
       aria-label="close"
-      class="ant-alert-close-icon"
+      class="sue-alert-close-icon"
       tabindex="0"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close"
+        class="sue-icon sue-icon-close"
         role="img"
       >
         <svg
@@ -498,28 +498,28 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-success ant-alert-outlined ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-success sue-alert-outlined sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Success Title
       </div>
     </div>
     <button
       aria-label="close"
-      class="ant-alert-close-icon"
+      class="sue-alert-close-icon"
       tabindex="0"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close"
+        class="sue-icon sue-icon-close"
         role="img"
       >
         <svg
@@ -541,28 +541,28 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-info ant-alert-outlined ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-info sue-alert-outlined sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Info Title
       </div>
     </div>
     <button
       aria-label="close"
-      class="ant-alert-close-icon"
+      class="sue-alert-close-icon"
       tabindex="0"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close"
+        class="sue-icon sue-icon-close"
         role="img"
       >
         <svg
@@ -584,28 +584,28 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-error ant-alert-outlined ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-error sue-alert-outlined sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Error Title
       </div>
     </div>
     <button
       aria-label="close"
-      class="ant-alert-close-icon"
+      class="sue-alert-close-icon"
       tabindex="0"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close"
+        class="sue-icon sue-icon-close"
         role="img"
       >
         <svg
@@ -633,15 +633,15 @@ exports[`renders components/alert/demo/closable.tsx extend context correctly 2`]
 exports[`renders components/alert/demo/custom-icon.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-alert ant-alert-success ant-alert-outlined ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-success sue-alert-outlined sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         showIcon = false
       </div>
@@ -649,16 +649,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-success ant-alert-outlined css-var-test-id"
+    class="sue-alert sue-alert-success sue-alert-outlined css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="smile"
-        class="anticon anticon-smile"
+        class="sue-icon sue-icon-smile"
         role="img"
       >
         <svg
@@ -677,10 +677,10 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Success Tips
       </div>
@@ -688,16 +688,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-info ant-alert-outlined css-var-test-id"
+    class="sue-alert sue-alert-info sue-alert-outlined css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="smile"
-        class="anticon anticon-smile"
+        class="sue-icon sue-icon-smile"
         role="img"
       >
         <svg
@@ -716,10 +716,10 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Informational Notes
       </div>
@@ -727,16 +727,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-warning ant-alert-outlined css-var-test-id"
+    class="sue-alert sue-alert-warning sue-alert-outlined css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="smile"
-        class="anticon anticon-smile"
+        class="sue-icon sue-icon-smile"
         role="img"
       >
         <svg
@@ -755,10 +755,10 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Warning
       </div>
@@ -766,16 +766,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-error ant-alert-outlined css-var-test-id"
+    class="sue-alert sue-alert-error sue-alert-outlined css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="smile"
-        class="anticon anticon-smile"
+        class="sue-icon sue-icon-smile"
         role="img"
       >
         <svg
@@ -794,10 +794,10 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Error
       </div>
@@ -805,16 +805,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-success ant-alert-outlined ant-alert-with-description css-var-test-id"
+    class="sue-alert sue-alert-success sue-alert-outlined sue-alert-with-description css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="smile"
-        class="anticon anticon-smile"
+        class="sue-icon sue-icon-smile"
         role="img"
       >
         <svg
@@ -833,15 +833,15 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Success Tips
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         Detailed description and advice about successful copywriting.
       </div>
@@ -849,16 +849,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-info ant-alert-outlined ant-alert-with-description css-var-test-id"
+    class="sue-alert sue-alert-info sue-alert-outlined sue-alert-with-description css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="smile"
-        class="anticon anticon-smile"
+        class="sue-icon sue-icon-smile"
         role="img"
       >
         <svg
@@ -877,15 +877,15 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Informational Notes
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         Additional description and information about copywriting.
       </div>
@@ -893,16 +893,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-warning ant-alert-outlined ant-alert-with-description css-var-test-id"
+    class="sue-alert sue-alert-warning sue-alert-outlined sue-alert-with-description css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="smile"
-        class="anticon anticon-smile"
+        class="sue-icon sue-icon-smile"
         role="img"
       >
         <svg
@@ -921,15 +921,15 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Warning
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         This is a warning notice about copywriting.
       </div>
@@ -937,16 +937,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-error ant-alert-outlined ant-alert-with-description css-var-test-id"
+    class="sue-alert sue-alert-error sue-alert-outlined sue-alert-with-description css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="smile"
-        class="anticon anticon-smile"
+        class="sue-icon sue-icon-smile"
         role="img"
       >
         <svg
@@ -965,15 +965,15 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Error
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         This is an error message about copywriting.
       </div>
@@ -986,22 +986,22 @@ exports[`renders components/alert/demo/custom-icon.tsx extend context correctly 
 
 exports[`renders components/alert/demo/custom-title-alignment.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-middle ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-middle sue-flex-vertical"
   style="width: 360px;"
 >
   <div
-    class="ant-alert ant-alert-info ant-alert-outlined css-var-test-id"
+    class="sue-alert sue-alert-info sue-alert-outlined css-var-test-id"
     data-show="true"
     role="alert"
     style="align-items: flex-start;"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
       style="margin-block-start: 4px;"
     >
       <span
         aria-label="info-circle"
-        class="anticon anticon-info-circle"
+        class="sue-icon sue-icon-info-circle"
         role="img"
       >
         <svg
@@ -1020,23 +1020,23 @@ exports[`renders components/alert/demo/custom-title-alignment.tsx extend context
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Long alert title wraps to multiple lines when the alert container is narrow enough.
       </div>
     </div>
     <button
-      class="ant-alert-close-icon"
+      class="sue-alert-close-icon"
       style="margin-block-start: 5px;"
       tabindex="0"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close"
+        class="sue-icon sue-icon-close"
         role="img"
       >
         <svg
@@ -1057,18 +1057,18 @@ exports[`renders components/alert/demo/custom-title-alignment.tsx extend context
     </button>
   </div>
   <div
-    class="ant-alert ant-alert-success ant-alert-outlined css-var-test-id"
+    class="sue-alert sue-alert-success sue-alert-outlined css-var-test-id"
     data-show="true"
     role="alert"
     style="align-items: flex-start;"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
       style="margin-block-start: 4px;"
     >
       <span
         aria-label="check-circle"
-        class="anticon anticon-check-circle"
+        class="sue-icon sue-icon-check-circle"
         role="img"
       >
         <svg
@@ -1087,20 +1087,20 @@ exports[`renders components/alert/demo/custom-title-alignment.tsx extend context
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Long alert title wraps to multiple lines when the alert container is narrow enough.
       </div>
     </div>
     <div
-      class="ant-alert-actions"
+      class="sue-alert-actions"
       style="margin-block-start: -1px;"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm"
+        class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm"
         type="button"
       >
         <span>
@@ -1109,14 +1109,14 @@ exports[`renders components/alert/demo/custom-title-alignment.tsx extend context
       </button>
     </div>
     <button
-      class="ant-alert-close-icon"
+      class="sue-alert-close-icon"
       style="margin-block-start: 5px;"
       tabindex="0"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close"
+        class="sue-icon sue-icon-close"
         role="img"
       >
         <svg
@@ -1144,20 +1144,20 @@ exports[`renders components/alert/demo/custom-title-alignment.tsx extend context
 exports[`renders components/alert/demo/description.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-alert ant-alert-success ant-alert-outlined ant-alert-with-description ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-success sue-alert-outlined sue-alert-with-description sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Success Text
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         Success Description Success Description Success Description
       </div>
@@ -1165,20 +1165,20 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-info ant-alert-outlined ant-alert-with-description ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-info sue-alert-outlined sue-alert-with-description sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Info Text
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         Info Description Info Description Info Description Info Description
       </div>
@@ -1186,20 +1186,20 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-warning ant-alert-outlined ant-alert-with-description ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-warning sue-alert-outlined sue-alert-with-description sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Warning Text
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         Warning Description Warning Description Warning Description Warning Description
       </div>
@@ -1207,20 +1207,20 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-error ant-alert-outlined ant-alert-with-description ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-error sue-alert-outlined sue-alert-with-description sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Error Text
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         Error Description Error Description Error Description Error Description
       </div>
@@ -1233,7 +1233,7 @@ exports[`renders components/alert/demo/description.tsx extend context correctly 
 
 exports[`renders components/alert/demo/error-boundary.tsx extend context correctly 1`] = `
 <button
-  class="ant-btn css-var-test-id ant-btn-default ant-btn-dangerous ant-btn-color-dangerous ant-btn-variant-outlined"
+  class="sue-btn css-var-test-id sue-btn-default sue-btn-dangerous sue-btn-color-dangerous sue-btn-variant-outlined"
   type="button"
 >
   <span>
@@ -1246,15 +1246,15 @@ exports[`renders components/alert/demo/error-boundary.tsx extend context correct
 
 exports[`renders components/alert/demo/filled.tsx extend context correctly 1`] = `
 <div
-  class="ant-alert ant-alert-info ant-alert-filled ant-alert-no-icon css-var-test-id"
+  class="sue-alert sue-alert-info sue-alert-filled sue-alert-no-icon css-var-test-id"
   data-show="true"
   role="alert"
 >
   <div
-    class="ant-alert-section"
+    class="sue-alert-section"
   >
     <div
-      class="ant-alert-title"
+      class="sue-alert-title"
     >
       Info Text
     </div>
@@ -1267,16 +1267,16 @@ exports[`renders components/alert/demo/filled.tsx extend context correctly 2`] =
 exports[`renders components/alert/demo/icon.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-alert ant-alert-success ant-alert-outlined css-var-test-id"
+    class="sue-alert sue-alert-success sue-alert-outlined css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="check-circle"
-        class="anticon anticon-check-circle"
+        class="sue-icon sue-icon-check-circle"
         role="img"
       >
         <svg
@@ -1295,10 +1295,10 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Success Tips
       </div>
@@ -1306,16 +1306,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-info ant-alert-outlined css-var-test-id"
+    class="sue-alert sue-alert-info sue-alert-outlined css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="info-circle"
-        class="anticon anticon-info-circle"
+        class="sue-icon sue-icon-info-circle"
         role="img"
       >
         <svg
@@ -1334,10 +1334,10 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Informational Notes
       </div>
@@ -1345,16 +1345,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-warning ant-alert-outlined css-var-test-id"
+    class="sue-alert sue-alert-warning sue-alert-outlined css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="exclamation-circle"
-        class="anticon anticon-exclamation-circle"
+        class="sue-icon sue-icon-exclamation-circle"
         role="img"
       >
         <svg
@@ -1373,22 +1373,22 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Warning
       </div>
     </div>
     <button
-      class="ant-alert-close-icon"
+      class="sue-alert-close-icon"
       tabindex="0"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close"
+        class="sue-icon sue-icon-close"
         role="img"
       >
         <svg
@@ -1410,16 +1410,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-error ant-alert-outlined css-var-test-id"
+    class="sue-alert sue-alert-error sue-alert-outlined css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -1439,10 +1439,10 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Error
       </div>
@@ -1450,16 +1450,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-success ant-alert-outlined ant-alert-with-description css-var-test-id"
+    class="sue-alert sue-alert-success sue-alert-outlined sue-alert-with-description css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="check-circle"
-        class="anticon anticon-check-circle"
+        class="sue-icon sue-icon-check-circle"
         role="img"
       >
         <svg
@@ -1478,15 +1478,15 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Success Tips
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         Detailed description and advice about successful copywriting.
       </div>
@@ -1494,16 +1494,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-info ant-alert-outlined ant-alert-with-description css-var-test-id"
+    class="sue-alert sue-alert-info sue-alert-outlined sue-alert-with-description css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="info-circle"
-        class="anticon anticon-info-circle"
+        class="sue-icon sue-icon-info-circle"
         role="img"
       >
         <svg
@@ -1522,15 +1522,15 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Informational Notes
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         Additional description and information about copywriting.
       </div>
@@ -1538,16 +1538,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-warning ant-alert-outlined ant-alert-with-description css-var-test-id"
+    class="sue-alert sue-alert-warning sue-alert-outlined sue-alert-with-description css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="exclamation-circle"
-        class="anticon anticon-exclamation-circle"
+        class="sue-icon sue-icon-exclamation-circle"
         role="img"
       >
         <svg
@@ -1566,27 +1566,27 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Warning
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         This is a warning notice about copywriting.
       </div>
     </div>
     <button
-      class="ant-alert-close-icon"
+      class="sue-alert-close-icon"
       tabindex="0"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close"
+        class="sue-icon sue-icon-close"
         role="img"
       >
         <svg
@@ -1608,16 +1608,16 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-error ant-alert-outlined ant-alert-with-description css-var-test-id"
+    class="sue-alert sue-alert-error sue-alert-outlined sue-alert-with-description css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -1637,15 +1637,15 @@ Array [
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Error
       </div>
       <div
-        class="ant-alert-description"
+        class="sue-alert-description"
       >
         This is an error message about copywriting.
       </div>
@@ -1659,27 +1659,27 @@ exports[`renders components/alert/demo/icon.tsx extend context correctly 2`] = `
 exports[`renders components/alert/demo/smooth-closed.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-alert ant-alert-success ant-alert-outlined ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-success sue-alert-outlined sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Alert Message Text
       </div>
     </div>
     <button
-      class="ant-alert-close-icon"
+      class="sue-alert-close-icon"
       tabindex="0"
       type="button"
     >
       <span
         aria-label="close"
-        class="anticon anticon-close"
+        class="sue-icon sue-icon-close"
         role="img"
       >
         <svg
@@ -1704,22 +1704,22 @@ Array [
   </p>,
   <button
     aria-checked="true"
-    class="ant-switch css-var-test-id ant-switch-checked ant-switch-disabled"
+    class="sue-switch css-var-test-id sue-switch-checked sue-switch-disabled"
     disabled=""
     role="switch"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       />
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       />
     </span>
   </button>,
@@ -1731,15 +1731,15 @@ exports[`renders components/alert/demo/smooth-closed.tsx extend context correctl
 exports[`renders components/alert/demo/style.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-alert ant-alert-success ant-alert-outlined ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-success sue-alert-outlined sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Success Text
       </div>
@@ -1747,15 +1747,15 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-info ant-alert-outlined ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-info sue-alert-outlined sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Info Text
       </div>
@@ -1763,15 +1763,15 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-warning ant-alert-outlined ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-warning sue-alert-outlined sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Warning Text
       </div>
@@ -1779,15 +1779,15 @@ Array [
   </div>,
   <br />,
   <div
-    class="ant-alert ant-alert-error ant-alert-outlined ant-alert-no-icon css-var-test-id"
+    class="sue-alert sue-alert-error sue-alert-outlined sue-alert-no-icon css-var-test-id"
     data-show="true"
     role="alert"
   >
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Error Text
       </div>
@@ -1800,20 +1800,20 @@ exports[`renders components/alert/demo/style.tsx extend context correctly 2`] = 
 
 exports[`renders components/alert/demo/style-class.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-alert ant-alert-info ant-alert-outlined acss-hrwuh css-var-test-id"
+    class="sue-alert sue-alert-info sue-alert-outlined acss-hrwuh css-var-test-id"
     data-show="true"
     role="alert"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
       style="font-size: 18px;"
     >
       <span
         aria-label="info-circle"
-        class="anticon anticon-info-circle"
+        class="sue-icon sue-icon-info-circle"
         role="img"
       >
         <svg
@@ -1832,20 +1832,20 @@ exports[`renders components/alert/demo/style-class.tsx extend context correctly 
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
       style="font-weight: 500;"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Object styles
       </div>
     </div>
     <div
-      class="ant-alert-actions"
+      class="sue-alert-actions"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-sm"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-sm"
         type="button"
       >
         <span>
@@ -1855,18 +1855,18 @@ exports[`renders components/alert/demo/style-class.tsx extend context correctly 
     </div>
   </div>
   <div
-    class="ant-alert ant-alert-success ant-alert-outlined acss-hrwuh css-var-test-id"
+    class="sue-alert sue-alert-success sue-alert-outlined acss-hrwuh css-var-test-id"
     data-show="true"
     role="alert"
     style="background-color: rgba(82, 196, 26, 0.1); border-color: rgb(183, 235, 143);"
   >
     <span
-      class="ant-alert-icon"
+      class="sue-alert-icon"
       style="color: rgb(82, 196, 26);"
     >
       <span
         aria-label="check-circle"
-        class="anticon anticon-check-circle"
+        class="sue-icon sue-icon-check-circle"
         role="img"
       >
         <svg
@@ -1885,10 +1885,10 @@ exports[`renders components/alert/demo/style-class.tsx extend context correctly 
       </span>
     </span>
     <div
-      class="ant-alert-section"
+      class="sue-alert-section"
     >
       <div
-        class="ant-alert-title"
+        class="sue-alert-title"
       >
         Function styles
       </div>

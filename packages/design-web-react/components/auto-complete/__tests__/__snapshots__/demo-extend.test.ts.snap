@@ -2,18 +2,18 @@
 
 exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
   style="gap: 16px;"
 >
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
   >
     <div
-      class="ant-select ant-select-sm ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-sm sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       style="width: 200px;"
     >
       <div
-        class="ant-select-content ant-select-content-has-value ant-select-content-has-search-value"
+        class="sue-select-content sue-select-content-has-value sue-select-content-has-search-value"
         title="centered"
       >
         centered
@@ -22,7 +22,7 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -30,11 +30,11 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -54,20 +54,20 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
       </div>
     </div>
     <div
-      class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div>
         <div
-          class="ant-select-item-empty"
+          class="sue-select-item-empty"
           id="test-id_list"
           role="listbox"
         >
           <div
-            class="css-var-test-id ant-empty ant-empty-normal ant-empty-small"
+            class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
           >
             <div
-              class="ant-empty-image"
+              class="sue-empty-image"
             >
               <svg
                 height="41"
@@ -106,7 +106,7 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
               </svg>
             </div>
             <div
-              class="ant-empty-description"
+              class="sue-empty-description"
             >
               No data
             </div>
@@ -115,11 +115,11 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
       </div>
     </div>
     <div
-      class="ant-select ant-select-sm ant-select-outlined ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+      class="sue-select sue-select-sm sue-select-outlined sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
       style="width: 200px;"
     >
       <div
-        class="ant-select-content ant-select-content-has-value ant-select-content-has-search-value"
+        class="sue-select-content sue-select-content-has-value sue-select-content-has-search-value"
         title="centered"
       >
         centered
@@ -128,7 +128,7 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -137,12 +137,12 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
       </div>
     </div>
     <div
-      class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div>
         <div
-          class="ant-select-item-empty"
+          class="sue-select-item-empty"
           id="test-id_list"
           role="listbox"
         />
@@ -150,14 +150,14 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       style="width: 200px;"
     >
       <div
-        class="ant-select-content ant-select-content-has-value ant-select-content-has-search-value"
+        class="sue-select-content sue-select-content-has-value sue-select-content-has-search-value"
         title="centered"
       >
         centered
@@ -166,7 +166,7 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -174,11 +174,11 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -198,20 +198,20 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
       </div>
     </div>
     <div
-      class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div>
         <div
-          class="ant-select-item-empty"
+          class="sue-select-item-empty"
           id="test-id_list"
           role="listbox"
         >
           <div
-            class="css-var-test-id ant-empty ant-empty-normal ant-empty-small"
+            class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
           >
             <div
-              class="ant-empty-image"
+              class="sue-empty-image"
             >
               <svg
                 height="41"
@@ -250,7 +250,7 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
               </svg>
             </div>
             <div
-              class="ant-empty-description"
+              class="sue-empty-description"
             >
               No data
             </div>
@@ -259,11 +259,11 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
       </div>
     </div>
     <div
-      class="ant-select ant-select-outlined ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+      class="sue-select sue-select-outlined sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
       style="width: 200px;"
     >
       <div
-        class="ant-select-content ant-select-content-has-value ant-select-content-has-search-value"
+        class="sue-select-content sue-select-content-has-value sue-select-content-has-search-value"
         title="centered"
       >
         centered
@@ -272,7 +272,7 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -281,12 +281,12 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
       </div>
     </div>
     <div
-      class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div>
         <div
-          class="ant-select-item-empty"
+          class="sue-select-item-empty"
           id="test-id_list"
           role="listbox"
         />
@@ -294,14 +294,14 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
   >
     <div
-      class="ant-select ant-select-lg ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-lg sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       style="width: 200px;"
     >
       <div
-        class="ant-select-content ant-select-content-has-value ant-select-content-has-search-value"
+        class="sue-select-content sue-select-content-has-value sue-select-content-has-search-value"
         title="centered"
       >
         centered
@@ -310,7 +310,7 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -318,11 +318,11 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -342,20 +342,20 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
       </div>
     </div>
     <div
-      class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div>
         <div
-          class="ant-select-item-empty"
+          class="sue-select-item-empty"
           id="test-id_list"
           role="listbox"
         >
           <div
-            class="css-var-test-id ant-empty ant-empty-normal ant-empty-small"
+            class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
           >
             <div
-              class="ant-empty-image"
+              class="sue-empty-image"
             >
               <svg
                 height="41"
@@ -394,7 +394,7 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
               </svg>
             </div>
             <div
-              class="ant-empty-description"
+              class="sue-empty-description"
             >
               No data
             </div>
@@ -403,11 +403,11 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
       </div>
     </div>
     <div
-      class="ant-select ant-select-lg ant-select-outlined ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+      class="sue-select sue-select-lg sue-select-outlined sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
       style="width: 200px;"
     >
       <div
-        class="ant-select-content ant-select-content-has-value ant-select-content-has-search-value"
+        class="sue-select-content sue-select-content-has-value sue-select-content-has-search-value"
         title="centered"
       >
         centered
@@ -416,7 +416,7 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -425,12 +425,12 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
       </div>
     </div>
     <div
-      class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div>
         <div
-          class="ant-select-item-empty"
+          class="sue-select-item-empty"
           id="test-id_list"
           role="listbox"
         />
@@ -445,14 +445,14 @@ exports[`renders components/auto-complete/demo/AutoComplete-and-Select.tsx exten
 exports[`renders components/auto-complete/demo/allowClear.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-select ant-select-outlined ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+    class="sue-select sue-select-outlined sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility: visible;"
       >
         UnClearable
@@ -462,7 +462,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -471,12 +471,12 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
       <div
-        class="ant-select-item-empty"
+        class="sue-select-item-empty"
         id="test-id_list"
         role="listbox"
       />
@@ -485,14 +485,14 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-select ant-select-outlined ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+    class="sue-select sue-select-outlined sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility: visible;"
       >
         Customized clear icon
@@ -502,7 +502,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -511,12 +511,12 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
       <div
-        class="ant-select-item-empty"
+        class="sue-select-item-empty"
         id="test-id_list"
         role="listbox"
       />
@@ -530,14 +530,14 @@ exports[`renders components/auto-complete/demo/allowClear.tsx extend context cor
 exports[`renders components/auto-complete/demo/basic.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-select ant-select-outlined ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+    class="sue-select sue-select-outlined sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility: visible;"
       >
         input here
@@ -547,7 +547,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -556,12 +556,12 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
       <div
-        class="ant-select-item-empty"
+        class="sue-select-item-empty"
         id="test-id_list"
         role="listbox"
       />
@@ -570,14 +570,14 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-select ant-select-outlined ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+    class="sue-select sue-select-outlined sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility: visible;"
       >
         control mode
@@ -587,7 +587,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -596,12 +596,12 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
       <div
-        class="ant-select-item-empty"
+        class="sue-select-item-empty"
         id="test-id_list"
         role="listbox"
       />
@@ -615,21 +615,21 @@ exports[`renders components/auto-complete/demo/basic.tsx extend context correctl
 exports[`renders components/auto-complete/demo/certain-category.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-select ant-select-outlined ant-select-auto-complete ant-select-customize css-var-test-id ant-select-css-var ant-select-single ant-select-customize-input ant-select-show-search"
+    class="sue-select sue-select-outlined sue-select-auto-complete sue-select-customize css-var-test-id sue-select-css-var sue-select-single sue-select-customize-input sue-select-show-search"
     style="width: 250px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-space-compact ant-input-search css-var-test-id ant-input-search-large ant-select-input"
+        class="sue-space-compact sue-input-search css-var-test-id sue-input-search-large sue-select-input"
       >
         <input
           aria-autocomplete="list"
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-input ant-input-lg ant-input-outlined css-var-test-id ant-input-css-var ant-input-compact-item ant-input-compact-first-item"
+          class="sue-input sue-input-lg sue-input-outlined css-var-test-id sue-input-css-var sue-input-compact-item sue-input-compact-first-item"
           id="test-id"
           placeholder="input here"
           role="combobox"
@@ -637,15 +637,15 @@ Array [
           value=""
         />
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg ant-btn-icon-only ant-btn-compact-item ant-btn-compact-last-item ant-input-search-btn"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item sue-input-search-btn"
           type="button"
         >
           <span
-            class="ant-btn-icon"
+            class="sue-btn-icon"
           >
             <span
               aria-label="search"
-              class="anticon anticon-search"
+              class="sue-icon sue-icon-search"
               role="img"
             >
               <svg
@@ -668,7 +668,7 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up acss-1pp3wun css-var-test-id ant-select-css-var ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up acss-1pp3wun css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; width: 500px;"
   >
     <div>
@@ -697,10 +697,10 @@ Array [
               style="display: flex; flex-direction: column;"
             >
               <div
-                class="ant-select-item ant-select-item-group"
+                class="sue-select-item sue-select-item-group"
               >
                 <div
-                  class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between"
+                  class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
                 >
                   Libraries
                   <a
@@ -714,19 +714,19 @@ Array [
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option ant-select-item-option-grouped"
+                class="sue-select-item sue-select-item-option sue-select-item-option-grouped"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   <div
-                    class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between"
+                    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
                   >
                     AntDesign
                     <span>
                       <span
                         aria-label="user"
-                        class="anticon anticon-user"
+                        class="sue-icon sue-icon-user"
                         role="img"
                       >
                         <svg
@@ -749,26 +749,26 @@ Array [
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option ant-select-item-option-grouped"
+                class="sue-select-item sue-select-item-option sue-select-item-option-grouped"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   <div
-                    class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between"
+                    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
                   >
                     AntDesign UI
                     <span>
                       <span
                         aria-label="user"
-                        class="anticon anticon-user"
+                        class="sue-icon sue-icon-user"
                         role="img"
                       >
                         <svg
@@ -791,16 +791,16 @@ Array [
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
-                class="ant-select-item ant-select-item-group"
+                class="sue-select-item sue-select-item-group"
               >
                 <div
-                  class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between"
+                  class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
                 >
                   Solutions
                   <a
@@ -814,19 +814,19 @@ Array [
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option ant-select-item-option-grouped"
+                class="sue-select-item sue-select-item-option sue-select-item-option-grouped"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   <div
-                    class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between"
+                    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
                   >
                     AntDesign UI FAQ
                     <span>
                       <span
                         aria-label="user"
-                        class="anticon anticon-user"
+                        class="sue-icon sue-icon-user"
                         role="img"
                       >
                         <svg
@@ -849,26 +849,26 @@ Array [
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option ant-select-item-option-grouped"
+                class="sue-select-item sue-select-item-option sue-select-item-option-grouped"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   <div
-                    class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between"
+                    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
                   >
                     AntDesign FAQ
                     <span>
                       <span
                         aria-label="user"
-                        class="anticon anticon-user"
+                        class="sue-icon sue-icon-user"
                         role="img"
                       >
                         <svg
@@ -891,16 +891,16 @@ Array [
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
-                class="ant-select-item ant-select-item-group"
+                class="sue-select-item sue-select-item-group"
               >
                 <div
-                  class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between"
+                  class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
                 >
                   Articles
                   <a
@@ -914,19 +914,19 @@ Array [
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option ant-select-item-option-grouped"
+                class="sue-select-item sue-select-item-option sue-select-item-option-grouped"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   <div
-                    class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between"
+                    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
                   >
                     AntDesign design language
                     <span>
                       <span
                         aria-label="user"
-                        class="anticon anticon-user"
+                        class="sue-icon sue-icon-user"
                         role="img"
                       >
                         <svg
@@ -949,7 +949,7 @@ Array [
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
@@ -968,18 +968,18 @@ exports[`renders components/auto-complete/demo/certain-category.tsx extend conte
 exports[`renders components/auto-complete/demo/custom.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-select ant-select-outlined ant-select-auto-complete ant-select-customize css-var-test-id ant-select-css-var ant-select-single ant-select-customize-input ant-select-show-search"
+    class="sue-select sue-select-outlined sue-select-auto-complete sue-select-customize css-var-test-id sue-select-css-var sue-select-single sue-select-customize-input sue-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <textarea
         aria-autocomplete="list"
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-input ant-input-outlined css-var-test-id ant-input-css-var custom"
+        class="sue-input sue-input-outlined css-var-test-id sue-input-css-var custom"
         id="test-id"
         placeholder="input here"
         role="combobox"
@@ -989,12 +989,12 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
       <div
-        class="ant-select-item-empty"
+        class="sue-select-item-empty"
         id="test-id_list"
         role="listbox"
       />
@@ -1007,28 +1007,28 @@ exports[`renders components/auto-complete/demo/custom.tsx extend context correct
 
 exports[`renders components/auto-complete/demo/disabled-custom-debug.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap"
   style="gap: 12px;"
 >
   <input
-    class="ant-input ant-input-disabled ant-input-outlined css-var-test-id ant-input-css-var"
+    class="sue-input sue-input-disabled sue-input-outlined css-var-test-id sue-input-css-var"
     disabled=""
     placeholder="Regular Input"
     type="text"
     value=""
   />
   <div
-    class="ant-select ant-select-outlined ant-select-auto-complete ant-select-customize css-var-test-id ant-select-css-var ant-select-single ant-select-disabled ant-select-customize-input ant-select-show-search"
+    class="sue-select sue-select-outlined sue-select-auto-complete sue-select-customize css-var-test-id sue-select-css-var sue-select-single sue-select-disabled sue-select-customize-input sue-select-show-search"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <textarea
         aria-autocomplete="list"
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-input ant-input-outlined css-var-test-id ant-input-css-var ant-select-input ant-input-disabled"
+        class="sue-input sue-input-outlined css-var-test-id sue-input-css-var sue-select-input sue-input-disabled"
         disabled=""
         id="test-id"
         role="combobox"
@@ -1037,25 +1037,25 @@ exports[`renders components/auto-complete/demo/disabled-custom-debug.tsx extend 
     </div>
   </div>
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
       <div
-        class="ant-select-item-empty"
+        class="sue-select-item-empty"
         id="test-id_list"
         role="listbox"
       />
     </div>
   </div>
   <div
-    class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled"
+    class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility: visible;"
       />
       <input
@@ -1063,7 +1063,7 @@ exports[`renders components/auto-complete/demo/disabled-custom-debug.tsx extend 
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         disabled=""
         id="test-id"
         readonly=""
@@ -1073,11 +1073,11 @@ exports[`renders components/auto-complete/demo/disabled-custom-debug.tsx extend 
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1097,20 +1097,20 @@ exports[`renders components/auto-complete/demo/disabled-custom-debug.tsx extend 
     </div>
   </div>
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
       <div
-        class="ant-select-item-empty"
+        class="sue-select-item-empty"
         id="test-id_list"
         role="listbox"
       >
         <div
-          class="css-var-test-id ant-empty ant-empty-normal ant-empty-small"
+          class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
         >
           <div
-            class="ant-empty-image"
+            class="sue-empty-image"
           >
             <svg
               height="41"
@@ -1149,7 +1149,7 @@ exports[`renders components/auto-complete/demo/disabled-custom-debug.tsx extend 
             </svg>
           </div>
           <div
-            class="ant-empty-description"
+            class="sue-empty-description"
           >
             No data
           </div>
@@ -1164,21 +1164,21 @@ exports[`renders components/auto-complete/demo/disabled-custom-debug.tsx extend 
 
 exports[`renders components/auto-complete/demo/filled-custom-debug.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap"
   style="gap: 24px;"
 >
   <form
-    class="ant-form ant-form-vertical css-var-test-id ant-form-css-var"
+    class="sue-form sue-form-vertical css-var-test-id sue-form-css-var"
     style="width: 280px;"
   >
     <div
-      class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-vertical"
+      class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-vertical"
     >
       <div
-        class="ant-row ant-form-item-row css-var-test-id"
+        class="sue-row sue-form-item-row css-var-test-id"
       >
         <div
-          class="ant-col ant-form-item-label css-var-test-id"
+          class="sue-col sue-form-item-label css-var-test-id"
         >
           <label
             class=""
@@ -1188,26 +1188,26 @@ exports[`renders components/auto-complete/demo/filled-custom-debug.tsx extend co
           </label>
         </div>
         <div
-          class="ant-col ant-form-item-control css-var-test-id"
+          class="sue-col sue-form-item-control css-var-test-id"
         >
           <div
-            class="ant-form-item-control-input"
+            class="sue-form-item-control-input"
           >
             <div
-              class="ant-form-item-control-input-content"
+              class="sue-form-item-control-input-content"
             >
               <div
-                class="ant-select ant-select-filled ant-select-in-form-item ant-select-auto-complete ant-select-customize css-var-test-id ant-select-css-var ant-select-single ant-select-customize-input ant-select-show-search"
+                class="sue-select sue-select-filled sue-select-in-form-item sue-select-auto-complete sue-select-customize css-var-test-id sue-select-css-var sue-select-single sue-select-customize-input sue-select-show-search"
               >
                 <div
-                  class="ant-select-content"
+                  class="sue-select-content"
                 >
                   <textarea
                     aria-autocomplete="list"
                     aria-expanded="false"
                     aria-haspopup="listbox"
                     autocomplete="new-password"
-                    class="ant-input ant-input-filled css-var-test-id ant-input-css-var ant-select-input"
+                    class="sue-input sue-input-filled css-var-test-id sue-input-css-var sue-select-input"
                     id="test-id"
                     placeholder="Custom TextArea"
                     role="combobox"
@@ -1216,7 +1216,7 @@ exports[`renders components/auto-complete/demo/filled-custom-debug.tsx extend co
                 </div>
               </div>
               <div
-                class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-placement-bottomLeft"
+                class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
                 style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
               >
                 <div>
@@ -1248,51 +1248,51 @@ exports[`renders components/auto-complete/demo/filled-custom-debug.tsx extend co
                         >
                           <div
                             aria-disabled="false"
-                            class="ant-select-item ant-select-item-option"
+                            class="sue-select-item sue-select-item-option"
                             title="Burnaby"
                           >
                             <div
-                              class="ant-select-item-option-content"
+                              class="sue-select-item-option-content"
                             >
                               Burnaby
                             </div>
                             <span
                               aria-hidden="true"
-                              class="ant-select-item-option-state"
+                              class="sue-select-item-option-state"
                               style="user-select: none;"
                               unselectable="on"
                             />
                           </div>
                           <div
                             aria-disabled="false"
-                            class="ant-select-item ant-select-item-option"
+                            class="sue-select-item sue-select-item-option"
                             title="Seattle"
                           >
                             <div
-                              class="ant-select-item-option-content"
+                              class="sue-select-item-option-content"
                             >
                               Seattle
                             </div>
                             <span
                               aria-hidden="true"
-                              class="ant-select-item-option-state"
+                              class="sue-select-item-option-state"
                               style="user-select: none;"
                               unselectable="on"
                             />
                           </div>
                           <div
                             aria-disabled="false"
-                            class="ant-select-item ant-select-item-option"
+                            class="sue-select-item sue-select-item-option"
                             title="Los Angeles"
                           >
                             <div
-                              class="ant-select-item-option-content"
+                              class="sue-select-item-option-content"
                             >
                               Los Angeles
                             </div>
                             <span
                               aria-hidden="true"
-                              class="ant-select-item-option-state"
+                              class="sue-select-item-option-state"
                               style="user-select: none;"
                               unselectable="on"
                             />
@@ -1309,13 +1309,13 @@ exports[`renders components/auto-complete/demo/filled-custom-debug.tsx extend co
       </div>
     </div>
     <div
-      class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-vertical"
+      class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-vertical"
     >
       <div
-        class="ant-row ant-form-item-row css-var-test-id"
+        class="sue-row sue-form-item-row css-var-test-id"
       >
         <div
-          class="ant-col ant-form-item-label css-var-test-id"
+          class="sue-col sue-form-item-label css-var-test-id"
         >
           <label
             class=""
@@ -1325,16 +1325,16 @@ exports[`renders components/auto-complete/demo/filled-custom-debug.tsx extend co
           </label>
         </div>
         <div
-          class="ant-col ant-form-item-control css-var-test-id"
+          class="sue-col sue-form-item-control css-var-test-id"
         >
           <div
-            class="ant-form-item-control-input"
+            class="sue-form-item-control-input"
           >
             <div
-              class="ant-form-item-control-input-content"
+              class="sue-form-item-control-input-content"
             >
               <textarea
-                class="ant-input ant-input-filled css-var-test-id ant-input-css-var"
+                class="sue-input sue-input-filled css-var-test-id sue-input-css-var"
                 placeholder="Compare TextArea"
               />
             </div>
@@ -1350,17 +1350,17 @@ exports[`renders components/auto-complete/demo/filled-custom-debug.tsx extend co
 
 exports[`renders components/auto-complete/demo/form-debug.tsx extend context correctly 1`] = `
 <form
-  class="ant-form ant-form-horizontal css-var-test-id ant-form-css-var"
+  class="sue-form sue-form-horizontal css-var-test-id sue-form-css-var"
   style="margin: 0px auto;"
 >
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-form-item-label ant-col-xs-24 ant-col-sm-8 css-var-test-id"
+        class="sue-col sue-form-item-label sue-col-xs-24 sue-col-sm-8 css-var-test-id"
       >
         <label
           class=""
@@ -1370,22 +1370,22 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control ant-col-xs-24 ant-col-sm-16 css-var-test-id"
+        class="sue-col sue-form-item-control sue-col-xs-24 sue-col-sm-16 css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-select ant-select-outlined ant-select-in-form-item ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+              class="sue-select sue-select-outlined sue-select-in-form-item sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
             >
               <div
-                class="ant-select-content"
+                class="sue-select-content"
               >
                 <div
-                  class="ant-select-placeholder"
+                  class="sue-select-placeholder"
                   style="visibility: visible;"
                 />
                 <input
@@ -1393,7 +1393,7 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                   aria-expanded="false"
                   aria-haspopup="listbox"
                   autocomplete="new-password"
-                  class="ant-select-input"
+                  class="sue-select-input"
                   id="test-id"
                   role="combobox"
                   type="text"
@@ -1402,12 +1402,12 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
               </div>
             </div>
             <div
-              class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+              class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
               style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
             >
               <div>
                 <div
-                  class="ant-select-item-empty"
+                  class="sue-select-item-empty"
                   id="test-id_list"
                   role="listbox"
                 />
@@ -1419,13 +1419,13 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
     </div>
   </div>
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-form-item-label ant-col-xs-24 ant-col-sm-8 css-var-test-id"
+        class="sue-col sue-form-item-label sue-col-xs-24 sue-col-sm-8 css-var-test-id"
       >
         <label
           class=""
@@ -1435,22 +1435,22 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control ant-col-xs-24 ant-col-sm-16 css-var-test-id"
+        class="sue-col sue-form-item-control sue-col-xs-24 sue-col-sm-16 css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-select ant-tree-select ant-select-outlined ant-select-in-form-item css-var-test-id ant-select-css-var ant-tree-select-css-var ant-select-single ant-select-show-arrow"
+              class="sue-select sue-tree-select sue-select-outlined sue-select-in-form-item css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
             >
               <div
-                class="ant-select-content"
+                class="sue-select-content"
               >
                 <div
-                  class="ant-select-placeholder"
+                  class="sue-select-placeholder"
                   style="visibility: visible;"
                 />
                 <input
@@ -1458,7 +1458,7 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                   aria-expanded="false"
                   aria-haspopup="listbox"
                   autocomplete="new-password"
-                  class="ant-select-input"
+                  class="sue-select-input"
                   id="test-id"
                   readonly=""
                   role="combobox"
@@ -1467,11 +1467,11 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                 />
               </div>
               <div
-                class="ant-select-suffix"
+                class="sue-select-suffix"
               >
                 <span
                   aria-label="down"
-                  class="anticon anticon-down"
+                  class="sue-icon sue-icon-down"
                   role="img"
                 >
                   <svg
@@ -1491,19 +1491,19 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
               </div>
             </div>
             <div
-              class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up ant-tree-select-dropdown css-var-test-id ant-select-css-var ant-tree-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+              class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up sue-tree-select-dropdown css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
               style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
             >
               <div>
                 <div
-                  class="ant-select-empty"
+                  class="sue-select-empty"
                   role="listbox"
                 >
                   <div
-                    class="css-var-test-id ant-empty ant-empty-normal ant-empty-small"
+                    class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
                   >
                     <div
-                      class="ant-empty-image"
+                      class="sue-empty-image"
                     >
                       <svg
                         height="41"
@@ -1542,7 +1542,7 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                       </svg>
                     </div>
                     <div
-                      class="ant-empty-description"
+                      class="sue-empty-description"
                     >
                       No data
                     </div>
@@ -1556,13 +1556,13 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
     </div>
   </div>
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-form-item-label ant-col-xs-24 ant-col-sm-8 css-var-test-id"
+        class="sue-col sue-form-item-label sue-col-xs-24 sue-col-sm-8 css-var-test-id"
       >
         <label
           class=""
@@ -1572,26 +1572,26 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control ant-col-xs-24 ant-col-sm-16 css-var-test-id"
+        class="sue-col sue-form-item-control sue-col-xs-24 sue-col-sm-16 css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-space-compact ant-input-group css-var-test-id ant-input-group-compact"
+              class="sue-space-compact sue-input-group css-var-test-id sue-input-group-compact"
             >
               <div
-                class="ant-select ant-tree-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item css-var-test-id ant-select-css-var ant-tree-select-css-var ant-select-single ant-select-show-arrow"
+                class="sue-select sue-tree-select sue-select-outlined sue-select-compact-item sue-select-compact-first-item css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
                 style="width: 30%;"
               >
                 <div
-                  class="ant-select-content"
+                  class="sue-select-content"
                 >
                   <div
-                    class="ant-select-placeholder"
+                    class="sue-select-placeholder"
                     style="visibility: visible;"
                   />
                   <input
@@ -1599,7 +1599,7 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                     aria-expanded="false"
                     aria-haspopup="listbox"
                     autocomplete="new-password"
-                    class="ant-select-input"
+                    class="sue-select-input"
                     id="test-id"
                     readonly=""
                     role="combobox"
@@ -1608,11 +1608,11 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                   />
                 </div>
                 <div
-                  class="ant-select-suffix"
+                  class="sue-select-suffix"
                 >
                   <span
                     aria-label="down"
-                    class="anticon anticon-down"
+                    class="sue-icon sue-icon-down"
                     role="img"
                   >
                     <svg
@@ -1632,19 +1632,19 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                 </div>
               </div>
               <div
-                class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up ant-tree-select-dropdown css-var-test-id ant-select-css-var ant-tree-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+                class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up sue-tree-select-dropdown css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
                 style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
               >
                 <div>
                   <div
-                    class="ant-select-empty"
+                    class="sue-select-empty"
                     role="listbox"
                   >
                     <div
-                      class="css-var-test-id ant-empty ant-empty-normal ant-empty-small"
+                      class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
                     >
                       <div
-                        class="ant-empty-image"
+                        class="sue-empty-image"
                       >
                         <svg
                           height="41"
@@ -1683,7 +1683,7 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                         </svg>
                       </div>
                       <div
-                        class="ant-empty-description"
+                        class="sue-empty-description"
                       >
                         No data
                       </div>
@@ -1692,13 +1692,13 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                 </div>
               </div>
               <div
-                class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-last-item ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+                class="sue-select sue-select-outlined sue-select-compact-item sue-select-compact-last-item sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
               >
                 <div
-                  class="ant-select-content"
+                  class="sue-select-content"
                 >
                   <div
-                    class="ant-select-placeholder"
+                    class="sue-select-placeholder"
                     style="visibility: visible;"
                   />
                   <input
@@ -1706,7 +1706,7 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                     aria-expanded="false"
                     aria-haspopup="listbox"
                     autocomplete="new-password"
-                    class="ant-select-input"
+                    class="sue-select-input"
                     id="test-id"
                     role="combobox"
                     type="text"
@@ -1715,12 +1715,12 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                 </div>
               </div>
               <div
-                class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+                class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
                 style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
               >
                 <div>
                   <div
-                    class="ant-select-item-empty"
+                    class="sue-select-item-empty"
                     id="test-id_list"
                     role="listbox"
                   />
@@ -1733,13 +1733,13 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
     </div>
   </div>
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-form-item-label ant-col-xs-24 ant-col-sm-8 css-var-test-id"
+        class="sue-col sue-form-item-label sue-col-xs-24 sue-col-sm-8 css-var-test-id"
       >
         <label
           class=""
@@ -1749,40 +1749,40 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control ant-col-xs-24 ant-col-sm-16 css-var-test-id"
+        class="sue-col sue-form-item-control sue-col-xs-24 sue-col-sm-16 css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-select ant-select-outlined ant-select-in-form-item ant-select-auto-complete ant-select-customize css-var-test-id ant-select-css-var ant-select-single ant-select-customize-input ant-select-show-search"
+              class="sue-select sue-select-outlined sue-select-in-form-item sue-select-auto-complete sue-select-customize css-var-test-id sue-select-css-var sue-select-single sue-select-customize-input sue-select-show-search"
             >
               <div
-                class="ant-select-content"
+                class="sue-select-content"
               >
                 <span
-                  class="ant-input-affix-wrapper ant-input-outlined ant-select-input css-var-test-id ant-input-css-var"
+                  class="sue-input-affix-wrapper sue-input-outlined sue-select-input css-var-test-id sue-input-css-var"
                 >
                   <input
                     aria-autocomplete="list"
                     aria-expanded="false"
                     aria-haspopup="listbox"
                     autocomplete="new-password"
-                    class="ant-input"
+                    class="sue-input"
                     id="test-id"
                     role="combobox"
                     type="text"
                     value=""
                   />
                   <span
-                    class="ant-input-suffix"
+                    class="sue-input-suffix"
                   >
                     <span
                       aria-label="search"
-                      class="anticon anticon-search"
+                      class="sue-icon sue-icon-search"
                       role="img"
                     >
                       <svg
@@ -1804,12 +1804,12 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
               </div>
             </div>
             <div
-              class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+              class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
               style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
             >
               <div>
                 <div
-                  class="ant-select-item-empty"
+                  class="sue-select-item-empty"
                   id="test-id_list"
                   role="listbox"
                 />
@@ -1821,13 +1821,13 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
     </div>
   </div>
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-form-item-label ant-col-xs-24 ant-col-sm-8 css-var-test-id"
+        class="sue-col sue-form-item-label sue-col-xs-24 sue-col-sm-8 css-var-test-id"
       >
         <label
           class=""
@@ -1837,26 +1837,26 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control ant-col-xs-24 ant-col-sm-16 css-var-test-id"
+        class="sue-col sue-form-item-control sue-col-xs-24 sue-col-sm-16 css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-space-compact ant-input-group css-var-test-id ant-input-group-compact"
+              class="sue-space-compact sue-input-group css-var-test-id sue-input-group-compact"
             >
               <div
-                class="ant-select ant-tree-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item css-var-test-id ant-select-css-var ant-tree-select-css-var ant-select-single ant-select-show-arrow"
+                class="sue-select sue-tree-select sue-select-outlined sue-select-compact-item sue-select-compact-first-item css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
                 style="width: 30%;"
               >
                 <div
-                  class="ant-select-content"
+                  class="sue-select-content"
                 >
                   <div
-                    class="ant-select-placeholder"
+                    class="sue-select-placeholder"
                     style="visibility: visible;"
                   />
                   <input
@@ -1864,7 +1864,7 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                     aria-expanded="false"
                     aria-haspopup="listbox"
                     autocomplete="new-password"
-                    class="ant-select-input"
+                    class="sue-select-input"
                     id="test-id"
                     readonly=""
                     role="combobox"
@@ -1873,11 +1873,11 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                   />
                 </div>
                 <div
-                  class="ant-select-suffix"
+                  class="sue-select-suffix"
                 >
                   <span
                     aria-label="down"
-                    class="anticon anticon-down"
+                    class="sue-icon sue-icon-down"
                     role="img"
                   >
                     <svg
@@ -1897,19 +1897,19 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                 </div>
               </div>
               <div
-                class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up ant-tree-select-dropdown css-var-test-id ant-select-css-var ant-tree-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+                class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up sue-tree-select-dropdown css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
                 style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
               >
                 <div>
                   <div
-                    class="ant-select-empty"
+                    class="sue-select-empty"
                     role="listbox"
                   >
                     <div
-                      class="css-var-test-id ant-empty ant-empty-normal ant-empty-small"
+                      class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
                     >
                       <div
-                        class="ant-empty-image"
+                        class="sue-empty-image"
                       >
                         <svg
                           height="41"
@@ -1948,7 +1948,7 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                         </svg>
                       </div>
                       <div
-                        class="ant-empty-description"
+                        class="sue-empty-description"
                       >
                         No data
                       </div>
@@ -1957,31 +1957,31 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                 </div>
               </div>
               <div
-                class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-last-item ant-select-auto-complete ant-select-customize css-var-test-id ant-select-css-var ant-select-single ant-select-customize-input ant-select-show-search"
+                class="sue-select sue-select-outlined sue-select-compact-item sue-select-compact-last-item sue-select-auto-complete sue-select-customize css-var-test-id sue-select-css-var sue-select-single sue-select-customize-input sue-select-show-search"
               >
                 <div
-                  class="ant-select-content"
+                  class="sue-select-content"
                 >
                   <span
-                    class="ant-input-affix-wrapper ant-input-outlined ant-select-input css-var-test-id ant-input-css-var ant-input-compact-item ant-input-compact-last-item"
+                    class="sue-input-affix-wrapper sue-input-outlined sue-select-input css-var-test-id sue-input-css-var sue-input-compact-item sue-input-compact-last-item"
                   >
                     <input
                       aria-autocomplete="list"
                       aria-expanded="false"
                       aria-haspopup="listbox"
                       autocomplete="new-password"
-                      class="ant-input"
+                      class="sue-input"
                       id="test-id"
                       role="combobox"
                       type="text"
                       value=""
                     />
                     <span
-                      class="ant-input-suffix"
+                      class="sue-input-suffix"
                     >
                       <span
                         aria-label="search"
-                        class="anticon anticon-search"
+                        class="sue-icon sue-icon-search"
                         role="img"
                       >
                         <svg
@@ -2003,12 +2003,12 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                 </div>
               </div>
               <div
-                class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+                class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
                 style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
               >
                 <div>
                   <div
-                    class="ant-select-item-empty"
+                    class="sue-select-item-empty"
                     id="test-id_list"
                     role="listbox"
                   />
@@ -2021,13 +2021,13 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
     </div>
   </div>
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-form-item-label ant-col-xs-24 ant-col-sm-8 css-var-test-id"
+        class="sue-col sue-form-item-label sue-col-xs-24 sue-col-sm-8 css-var-test-id"
       >
         <label
           class=""
@@ -2037,26 +2037,26 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control ant-col-xs-24 ant-col-sm-16 css-var-test-id"
+        class="sue-col sue-form-item-control sue-col-xs-24 sue-col-sm-16 css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-space-compact ant-input-group css-var-test-id ant-input-group-compact"
+              class="sue-space-compact sue-input-group css-var-test-id sue-input-group-compact"
             >
               <div
-                class="ant-select ant-tree-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item css-var-test-id ant-select-css-var ant-tree-select-css-var ant-select-single ant-select-show-arrow"
+                class="sue-select sue-tree-select sue-select-outlined sue-select-compact-item sue-select-compact-first-item css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
                 style="width: 30%;"
               >
                 <div
-                  class="ant-select-content"
+                  class="sue-select-content"
                 >
                   <div
-                    class="ant-select-placeholder"
+                    class="sue-select-placeholder"
                     style="visibility: visible;"
                   />
                   <input
@@ -2064,7 +2064,7 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                     aria-expanded="false"
                     aria-haspopup="listbox"
                     autocomplete="new-password"
-                    class="ant-select-input"
+                    class="sue-select-input"
                     id="test-id"
                     readonly=""
                     role="combobox"
@@ -2073,11 +2073,11 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                   />
                 </div>
                 <div
-                  class="ant-select-suffix"
+                  class="sue-select-suffix"
                 >
                   <span
                     aria-label="down"
-                    class="anticon anticon-down"
+                    class="sue-icon sue-icon-down"
                     role="img"
                   >
                     <svg
@@ -2097,19 +2097,19 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                 </div>
               </div>
               <div
-                class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up ant-tree-select-dropdown css-var-test-id ant-select-css-var ant-tree-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+                class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up sue-tree-select-dropdown css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
                 style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
               >
                 <div>
                   <div
-                    class="ant-select-empty"
+                    class="sue-select-empty"
                     role="listbox"
                   >
                     <div
-                      class="css-var-test-id ant-empty ant-empty-normal ant-empty-small"
+                      class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
                     >
                       <div
-                        class="ant-empty-image"
+                        class="sue-empty-image"
                       >
                         <svg
                           height="41"
@@ -2148,7 +2148,7 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                         </svg>
                       </div>
                       <div
-                        class="ant-empty-description"
+                        class="sue-empty-description"
                       >
                         No data
                       </div>
@@ -2157,35 +2157,35 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                 </div>
               </div>
               <div
-                class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-last-item ant-select-auto-complete ant-select-customize css-var-test-id ant-select-css-var ant-select-single ant-select-customize-input ant-select-show-search"
+                class="sue-select sue-select-outlined sue-select-compact-item sue-select-compact-last-item sue-select-auto-complete sue-select-customize css-var-test-id sue-select-css-var sue-select-single sue-select-customize-input sue-select-show-search"
               >
                 <div
-                  class="ant-select-content"
+                  class="sue-select-content"
                 >
                   <div
-                    class="ant-space-compact ant-input-search css-var-test-id ant-select-input"
+                    class="sue-space-compact sue-input-search css-var-test-id sue-select-input"
                   >
                     <input
                       aria-autocomplete="list"
                       aria-expanded="false"
                       aria-haspopup="listbox"
                       autocomplete="new-password"
-                      class="ant-input ant-input-outlined css-var-test-id ant-input-css-var ant-input-compact-item"
+                      class="sue-input sue-input-outlined css-var-test-id sue-input-css-var sue-input-compact-item"
                       id="test-id"
                       role="combobox"
                       type="search"
                       value=""
                     />
                     <button
-                      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-compact-item ant-btn-compact-last-item ant-input-search-btn"
+                      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item sue-input-search-btn"
                       type="button"
                     >
                       <span
-                        class="ant-btn-icon"
+                        class="sue-btn-icon"
                       >
                         <span
                           aria-label="search"
-                          class="anticon anticon-search"
+                          class="sue-icon sue-icon-search"
                           role="img"
                         >
                           <svg
@@ -2208,12 +2208,12 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                 </div>
               </div>
               <div
-                class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+                class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
                 style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
               >
                 <div>
                   <div
-                    class="ant-select-item-empty"
+                    class="sue-select-item-empty"
                     id="test-id_list"
                     role="listbox"
                   />
@@ -2226,13 +2226,13 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
     </div>
   </div>
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-form-item-label ant-col-xs-24 ant-col-sm-8 css-var-test-id"
+        class="sue-col sue-form-item-label sue-col-xs-24 sue-col-sm-8 css-var-test-id"
       >
         <label
           class=""
@@ -2242,26 +2242,26 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control ant-col-xs-24 ant-col-sm-16 css-var-test-id"
+        class="sue-col sue-form-item-control sue-col-xs-24 sue-col-sm-16 css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-space-compact ant-input-group css-var-test-id ant-input-group-compact"
+              class="sue-space-compact sue-input-group css-var-test-id sue-input-group-compact"
             >
               <div
-                class="ant-select ant-tree-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item css-var-test-id ant-select-css-var ant-tree-select-css-var ant-select-single ant-select-show-arrow"
+                class="sue-select sue-tree-select sue-select-outlined sue-select-compact-item sue-select-compact-first-item css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
                 style="width: 20%;"
               >
                 <div
-                  class="ant-select-content"
+                  class="sue-select-content"
                 >
                   <div
-                    class="ant-select-placeholder"
+                    class="sue-select-placeholder"
                     style="visibility: visible;"
                   />
                   <input
@@ -2269,7 +2269,7 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                     aria-expanded="false"
                     aria-haspopup="listbox"
                     autocomplete="new-password"
-                    class="ant-select-input"
+                    class="sue-select-input"
                     id="test-id"
                     readonly=""
                     role="combobox"
@@ -2278,11 +2278,11 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                   />
                 </div>
                 <div
-                  class="ant-select-suffix"
+                  class="sue-select-suffix"
                 >
                   <span
                     aria-label="down"
-                    class="anticon anticon-down"
+                    class="sue-icon sue-icon-down"
                     role="img"
                   >
                     <svg
@@ -2302,19 +2302,19 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                 </div>
               </div>
               <div
-                class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up ant-tree-select-dropdown css-var-test-id ant-select-css-var ant-tree-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+                class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up sue-tree-select-dropdown css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
                 style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
               >
                 <div>
                   <div
-                    class="ant-select-empty"
+                    class="sue-select-empty"
                     role="listbox"
                   >
                     <div
-                      class="css-var-test-id ant-empty ant-empty-normal ant-empty-small"
+                      class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
                     >
                       <div
-                        class="ant-empty-image"
+                        class="sue-empty-image"
                       >
                         <svg
                           height="41"
@@ -2353,7 +2353,7 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                         </svg>
                       </div>
                       <div
-                        class="ant-empty-description"
+                        class="sue-empty-description"
                       >
                         No data
                       </div>
@@ -2362,35 +2362,35 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                 </div>
               </div>
               <div
-                class="ant-select ant-select-outlined ant-select-compact-item ant-select-auto-complete ant-select-customize css-var-test-id ant-select-css-var ant-select-single ant-select-customize-input ant-select-show-search"
+                class="sue-select sue-select-outlined sue-select-compact-item sue-select-auto-complete sue-select-customize css-var-test-id sue-select-css-var sue-select-single sue-select-customize-input sue-select-show-search"
               >
                 <div
-                  class="ant-select-content"
+                  class="sue-select-content"
                 >
                   <div
-                    class="ant-space-compact ant-input-search css-var-test-id ant-select-input"
+                    class="sue-space-compact sue-input-search css-var-test-id sue-select-input"
                   >
                     <input
                       aria-autocomplete="list"
                       aria-expanded="false"
                       aria-haspopup="listbox"
                       autocomplete="new-password"
-                      class="ant-input ant-input-outlined css-var-test-id ant-input-css-var ant-input-compact-item"
+                      class="sue-input sue-input-outlined css-var-test-id sue-input-css-var sue-input-compact-item"
                       id="test-id"
                       role="combobox"
                       type="search"
                       value=""
                     />
                     <button
-                      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-compact-item ant-input-search-btn"
+                      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-input-search-btn"
                       type="button"
                     >
                       <span
-                        class="ant-btn-icon"
+                        class="sue-btn-icon"
                       >
                         <span
                           aria-label="search"
-                          class="anticon anticon-search"
+                          class="sue-icon sue-icon-search"
                           role="img"
                         >
                           <svg
@@ -2413,27 +2413,27 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
                 </div>
               </div>
               <div
-                class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+                class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
                 style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
               >
                 <div>
                   <div
-                    class="ant-select-item-empty"
+                    class="sue-select-item-empty"
                     id="test-id_list"
                     role="listbox"
                   />
                 </div>
               </div>
               <button
-                class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-compact-item ant-btn-compact-last-item"
+                class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-compact-item sue-btn-compact-last-item"
                 type="button"
               >
                 <span
-                  class="ant-btn-icon"
+                  class="sue-btn-icon"
                 >
                   <span
                     aria-label="search"
-                    class="anticon anticon-search"
+                    class="sue-icon sue-icon-search"
                     role="img"
                   >
                     <svg
@@ -2469,14 +2469,14 @@ exports[`renders components/auto-complete/demo/form-debug.tsx extend context cor
 exports[`renders components/auto-complete/demo/non-case-sensitive.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-select ant-select-outlined ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+    class="sue-select sue-select-outlined sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility: visible;"
       >
         try to type \`b\`
@@ -2486,7 +2486,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -2495,7 +2495,7 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
@@ -2527,51 +2527,51 @@ Array [
             >
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option"
+                class="sue-select-item sue-select-item-option"
                 title="Burns Bay Road"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   Burns Bay Road
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option"
+                class="sue-select-item sue-select-item-option"
                 title="Downing Street"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   Downing Street
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option"
+                class="sue-select-item sue-select-item-option"
                 title="Wall Street"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   Wall Street
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
@@ -2590,14 +2590,14 @@ exports[`renders components/auto-complete/demo/non-case-sensitive.tsx extend con
 exports[`renders components/auto-complete/demo/options.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-select ant-select-outlined ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+    class="sue-select sue-select-outlined sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility: visible;"
       >
         input here
@@ -2607,7 +2607,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -2616,12 +2616,12 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
       <div
-        class="ant-select-item-empty"
+        class="sue-select-item-empty"
         id="test-id_list"
         role="listbox"
       />
@@ -2634,25 +2634,25 @@ exports[`renders components/auto-complete/demo/options.tsx extend context correc
 
 exports[`renders components/auto-complete/demo/render-panel.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-start ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-start sue-flex-gap-small sue-flex-vertical"
 >
   <button
     aria-checked="false"
-    class="ant-switch css-var-test-id"
+    class="sue-switch css-var-test-id"
     role="switch"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       />
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       />
     </span>
   </button>
@@ -2660,11 +2660,11 @@ exports[`renders components/auto-complete/demo/render-panel.tsx extend context c
     style="padding-bottom: 0px; position: relative; min-width: 0;"
   >
     <div
-      class="ant-select ant-select-outlined ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+      class="sue-select sue-select-outlined sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
       style="width: 120px; margin: 0px;"
     >
       <div
-        class="ant-select-content ant-select-content-has-value ant-select-content-has-search-value"
+        class="sue-select-content sue-select-content-has-value sue-select-content-has-search-value"
         title="Lucy"
       >
         Lucy
@@ -2673,7 +2673,7 @@ exports[`renders components/auto-complete/demo/render-panel.tsx extend context c
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -2682,7 +2682,7 @@ exports[`renders components/auto-complete/demo/render-panel.tsx extend context c
       </div>
     </div>
     <div
-      class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-placement-bottomLeft"
+      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div>
@@ -2715,68 +2715,68 @@ exports[`renders components/auto-complete/demo/render-panel.tsx extend context c
               >
                 <div
                   aria-disabled="false"
-                  class="ant-select-item ant-select-item-option"
+                  class="sue-select-item sue-select-item-option"
                   title="Jack"
                 >
                   <div
-                    class="ant-select-item-option-content"
+                    class="sue-select-item-option-content"
                   >
                     Jack
                   </div>
                   <span
                     aria-hidden="true"
-                    class="ant-select-item-option-state"
+                    class="sue-select-item-option-state"
                     style="user-select: none;"
                     unselectable="on"
                   />
                 </div>
                 <div
                   aria-disabled="false"
-                  class="ant-select-item ant-select-item-option"
+                  class="sue-select-item sue-select-item-option"
                   title="Lucy"
                 >
                   <div
-                    class="ant-select-item-option-content"
+                    class="sue-select-item-option-content"
                   >
                     Lucy
                   </div>
                   <span
                     aria-hidden="true"
-                    class="ant-select-item-option-state"
+                    class="sue-select-item-option-state"
                     style="user-select: none;"
                     unselectable="on"
                   />
                 </div>
                 <div
                   aria-disabled="false"
-                  class="ant-select-item ant-select-item-option"
+                  class="sue-select-item sue-select-item-option"
                   title="Disabled"
                 >
                   <div
-                    class="ant-select-item-option-content"
+                    class="sue-select-item-option-content"
                   >
                     Disabled
                   </div>
                   <span
                     aria-hidden="true"
-                    class="ant-select-item-option-state"
+                    class="sue-select-item-option-state"
                     style="user-select: none;"
                     unselectable="on"
                   />
                 </div>
                 <div
                   aria-disabled="false"
-                  class="ant-select-item ant-select-item-option"
+                  class="sue-select-item sue-select-item-option"
                   title="Bamboo"
                 >
                   <div
-                    class="ant-select-item-option-content"
+                    class="sue-select-item-option-content"
                   >
                     Bamboo
                   </div>
                   <span
                     aria-hidden="true"
-                    class="ant-select-item-option-state"
+                    class="sue-select-item-option-state"
                     style="user-select: none;"
                     unselectable="on"
                   />
@@ -2795,21 +2795,21 @@ exports[`renders components/auto-complete/demo/render-panel.tsx extend context c
 
 exports[`renders components/auto-complete/demo/status.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   style="width: 100%;"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined ant-select-status-error ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+      class="sue-select sue-select-outlined sue-select-status-error sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
       style="width: 200px;"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility: visible;"
         />
         <input
@@ -2817,7 +2817,7 @@ exports[`renders components/auto-complete/demo/status.tsx extend context correct
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -2826,12 +2826,12 @@ exports[`renders components/auto-complete/demo/status.tsx extend context correct
       </div>
     </div>
     <div
-      class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div>
         <div
-          class="ant-select-item-empty"
+          class="sue-select-item-empty"
           id="test-id_list"
           role="listbox"
         />
@@ -2839,17 +2839,17 @@ exports[`renders components/auto-complete/demo/status.tsx extend context correct
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined ant-select-status-warning ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+      class="sue-select sue-select-outlined sue-select-status-warning sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
       style="width: 200px;"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility: visible;"
         />
         <input
@@ -2857,7 +2857,7 @@ exports[`renders components/auto-complete/demo/status.tsx extend context correct
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -2866,12 +2866,12 @@ exports[`renders components/auto-complete/demo/status.tsx extend context correct
       </div>
     </div>
     <div
-      class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div>
         <div
-          class="ant-select-item-empty"
+          class="sue-select-item-empty"
           id="test-id_list"
           role="listbox"
         />
@@ -2885,17 +2885,17 @@ exports[`renders components/auto-complete/demo/status.tsx extend context correct
 
 exports[`renders components/auto-complete/demo/style-class.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-select ant-select-outlined ant-select-auto-complete acss-1rj0z6b css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+    class="sue-select sue-select-outlined sue-select-auto-complete acss-1rj0z6b css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility: visible;"
       >
         object styles
@@ -2905,7 +2905,7 @@ exports[`renders components/auto-complete/demo/style-class.tsx extend context co
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -2914,7 +2914,7 @@ exports[`renders components/auto-complete/demo/style-class.tsx extend context co
     </div>
   </div>
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; border-width: 1px; border-color: rgb(24, 144, 255);"
   >
     <div>
@@ -2946,90 +2946,90 @@ exports[`renders components/auto-complete/demo/style-class.tsx extend context co
             >
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option"
+                class="sue-select-item sue-select-item-option"
                 style="color: rgb(39, 39, 39);"
                 title="Burnaby"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   Burnaby
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option"
+                class="sue-select-item sue-select-item-option"
                 style="color: rgb(39, 39, 39);"
                 title="Seattle"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   Seattle
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option"
+                class="sue-select-item sue-select-item-option"
                 style="color: rgb(39, 39, 39);"
                 title="Los Angeles"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   Los Angeles
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option"
+                class="sue-select-item sue-select-item-option"
                 style="color: rgb(39, 39, 39);"
                 title="San Francisco"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   San Francisco
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option"
+                class="sue-select-item sue-select-item-option"
                 style="color: rgb(39, 39, 39);"
                 title="Meet student"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   Meet student
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
@@ -3041,14 +3041,14 @@ exports[`renders components/auto-complete/demo/style-class.tsx extend context co
     </div>
   </div>
   <div
-    class="ant-select ant-select-filled ant-select-auto-complete acss-1rj0z6b css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+    class="sue-select sue-select-filled sue-select-auto-complete acss-1rj0z6b css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility: visible;"
       >
         function styles
@@ -3058,7 +3058,7 @@ exports[`renders components/auto-complete/demo/style-class.tsx extend context co
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -3067,7 +3067,7 @@ exports[`renders components/auto-complete/demo/style-class.tsx extend context co
     </div>
   </div>
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; border-width: 1px; border-color: rgb(204, 204, 204);"
   >
     <div>
@@ -3099,90 +3099,90 @@ exports[`renders components/auto-complete/demo/style-class.tsx extend context co
             >
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option"
+                class="sue-select-item sue-select-item-option"
                 style="color: rgb(39, 39, 39);"
                 title="Burnaby"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   Burnaby
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option"
+                class="sue-select-item sue-select-item-option"
                 style="color: rgb(39, 39, 39);"
                 title="Seattle"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   Seattle
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option"
+                class="sue-select-item sue-select-item-option"
                 style="color: rgb(39, 39, 39);"
                 title="Los Angeles"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   Los Angeles
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option"
+                class="sue-select-item sue-select-item-option"
                 style="color: rgb(39, 39, 39);"
                 title="San Francisco"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   San Francisco
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
               </div>
               <div
                 aria-disabled="false"
-                class="ant-select-item ant-select-item-option"
+                class="sue-select-item sue-select-item-option"
                 style="color: rgb(39, 39, 39);"
                 title="Meet student"
               >
                 <div
-                  class="ant-select-item-option-content"
+                  class="sue-select-item-option-content"
                 >
                   Meet student
                 </div>
                 <span
                   aria-hidden="true"
-                  class="ant-select-item-option-state"
+                  class="sue-select-item-option-state"
                   style="user-select: none;"
                   unselectable="on"
                 />
@@ -3201,21 +3201,21 @@ exports[`renders components/auto-complete/demo/style-class.tsx extend context co
 exports[`renders components/auto-complete/demo/uncertain-category.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-select ant-select-outlined ant-select-auto-complete ant-select-customize css-var-test-id ant-select-css-var ant-select-single ant-select-customize-input ant-select-show-search"
+    class="sue-select sue-select-outlined sue-select-auto-complete sue-select-customize css-var-test-id sue-select-css-var sue-select-single sue-select-customize-input sue-select-show-search"
     style="width: 300px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-space-compact ant-input-search css-var-test-id ant-input-search-large ant-input-search-with-button ant-select-input"
+        class="sue-space-compact sue-input-search css-var-test-id sue-input-search-large sue-input-search-with-button sue-select-input"
       >
         <input
           aria-autocomplete="list"
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-input ant-input-lg ant-input-outlined css-var-test-id ant-input-css-var ant-input-compact-item ant-input-compact-first-item"
+          class="sue-input sue-input-lg sue-input-outlined css-var-test-id sue-input-css-var sue-input-compact-item sue-input-compact-first-item"
           id="test-id"
           placeholder="input here"
           role="combobox"
@@ -3223,15 +3223,15 @@ Array [
           value=""
         />
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-primary ant-btn-variant-solid ant-btn-lg ant-btn-compact-item ant-btn-compact-last-item ant-input-search-btn"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-primary sue-btn-variant-solid sue-btn-lg sue-btn-compact-item sue-btn-compact-last-item sue-input-search-btn"
           type="button"
         >
           <span
-            class="ant-btn-icon"
+            class="sue-btn-icon"
           >
             <span
               aria-label="search"
-              class="anticon anticon-search"
+              class="sue-icon sue-icon-search"
               role="img"
             >
               <svg
@@ -3254,12 +3254,12 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; width: 252px;"
   >
     <div>
       <div
-        class="ant-select-item-empty"
+        class="sue-select-item-empty"
         id="test-id_list"
         role="listbox"
       />
@@ -3272,18 +3272,18 @@ exports[`renders components/auto-complete/demo/uncertain-category.tsx extend con
 
 exports[`renders components/auto-complete/demo/variant.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
   style="gap: 12px;"
 >
   <div
-    class="ant-select ant-select-outlined ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+    class="sue-select sue-select-outlined sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility: visible;"
       >
         Outlined
@@ -3293,7 +3293,7 @@ exports[`renders components/auto-complete/demo/variant.tsx extend context correc
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -3302,26 +3302,26 @@ exports[`renders components/auto-complete/demo/variant.tsx extend context correc
     </div>
   </div>
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
       <div
-        class="ant-select-item-empty"
+        class="sue-select-item-empty"
         id="test-id_list"
         role="listbox"
       />
     </div>
   </div>
   <div
-    class="ant-select ant-select-filled ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+    class="sue-select sue-select-filled sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility: visible;"
       >
         Filled
@@ -3331,7 +3331,7 @@ exports[`renders components/auto-complete/demo/variant.tsx extend context correc
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -3340,26 +3340,26 @@ exports[`renders components/auto-complete/demo/variant.tsx extend context correc
     </div>
   </div>
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
       <div
-        class="ant-select-item-empty"
+        class="sue-select-item-empty"
         id="test-id_list"
         role="listbox"
       />
     </div>
   </div>
   <div
-    class="ant-select ant-select-borderless ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+    class="sue-select sue-select-borderless sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility: visible;"
       >
         Borderless
@@ -3369,7 +3369,7 @@ exports[`renders components/auto-complete/demo/variant.tsx extend context correc
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -3378,26 +3378,26 @@ exports[`renders components/auto-complete/demo/variant.tsx extend context correc
     </div>
   </div>
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
       <div
-        class="ant-select-item-empty"
+        class="sue-select-item-empty"
         id="test-id_list"
         role="listbox"
       />
     </div>
   </div>
   <div
-    class="ant-select ant-select-underlined ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-show-search"
+    class="sue-select sue-select-underlined sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-show-search"
     style="width: 200px;"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility: visible;"
       >
         Underlined
@@ -3407,7 +3407,7 @@ exports[`renders components/auto-complete/demo/variant.tsx extend context correc
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -3416,12 +3416,12 @@ exports[`renders components/auto-complete/demo/variant.tsx extend context correc
     </div>
   </div>
   <div
-    class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
       <div
-        class="ant-select-item-empty"
+        class="sue-select-item-empty"
         id="test-id_list"
         role="listbox"
       />

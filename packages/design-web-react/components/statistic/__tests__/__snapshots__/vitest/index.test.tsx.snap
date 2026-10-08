@@ -2,16 +2,16 @@
 
 exports[`Statistic > rtl render > component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-statistic ant-statistic-rtl css-var-root"
+  class="sue-statistic sue-statistic-rtl css-var-root"
 >
   <div
-    class="ant-statistic-content"
+    class="sue-statistic-content"
   >
     <span
-      class="ant-statistic-content-value"
+      class="sue-statistic-content-value"
     >
       <span
-        class="ant-statistic-content-value-int"
+        class="sue-statistic-content-value-int"
       >
         0
       </span>
@@ -22,30 +22,30 @@ exports[`Statistic > rtl render > component should be rendered correctly in RTL 
 
 exports[`Statistic > support negative number 1`] = `
 <div
-  class="ant-statistic css-var-root"
+  class="sue-statistic css-var-root"
 >
   <div
-    class="ant-statistic-header"
+    class="sue-statistic-header"
   >
     <div
-      class="ant-statistic-title"
+      class="sue-statistic-title"
     >
       Account Balance (CNY)
     </div>
   </div>
   <div
-    class="ant-statistic-content"
+    class="sue-statistic-content"
   >
     <span
-      class="ant-statistic-content-value"
+      class="sue-statistic-content-value"
     >
       <span
-        class="ant-statistic-content-value-int"
+        class="sue-statistic-content-value-int"
       >
         -112,893
       </span>
       <span
-        class="ant-statistic-content-value-decimal"
+        class="sue-statistic-content-value-decimal"
       >
         .12
       </span>

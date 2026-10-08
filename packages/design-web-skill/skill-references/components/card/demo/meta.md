@@ -17,7 +17,7 @@ import { Pencil, Ellipsis, Settings } from '@lucide/vue'
       <img
         draggable="false"
         alt="example"
-        src="https://gw.alipayobjects.com/zos/rmsportal/JiqGstEfoWAOHiTxclqi.png"
+        src="/demo/cover.svg"
       >
     </template>
     <template #actions>
@@ -27,7 +27,7 @@ import { Pencil, Ellipsis, Settings } from '@lucide/vue'
     </template>
     <sue-card-meta title="Card title" description="This is the description">
       <template #avatar>
-        <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+        <sue-avatar src="/demo/avatar.svg" />
       </template>
     </sue-card-meta>
   </sue-card>

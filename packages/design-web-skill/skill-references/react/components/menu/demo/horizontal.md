@@ -49,7 +49,7 @@ const items: MenuItem[] = [
   {
     key: 'alipay',
     label: (
-      <a href="https://ant.design" target="_blank" rel="noopener noreferrer">
+      <a href="#" target="_blank" rel="noopener noreferrer">
         Navigation Four - Link
       </a>
     ),

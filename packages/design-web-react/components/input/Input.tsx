@@ -157,7 +157,7 @@ const Input = forwardRef<InputRef, InputProps>((props, ref) => {
         warning(
           document.activeElement === inputRef.current?.input,
           'usage',
-          `When Input is focused, dynamic add or remove prefix / suffix will make it lose focus caused by dom structure change. Read more: https://ant.design/components/input/#FAQ`,
+          `When Input is focused, dynamic add or remove prefix / suffix will make it lose focus caused by dom structure change. Read more: /components/input/#FAQ`,
         );
       }
       prevHasPrefixSuffixRef.current = inputHasPrefixSuffix;

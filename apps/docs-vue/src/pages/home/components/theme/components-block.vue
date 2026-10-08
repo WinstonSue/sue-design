@@ -3,7 +3,7 @@ import { Check, ChevronDown, X } from '@lucide/vue'
 import type { ConfigProviderProps } from '@sue/design-web-vue'
 
 import { Modal } from '@sue/design-web-vue'
-import { createStyles } from 'antdv-style'
+import { createStyles } from '@sue/design-web-style'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'
 
@@ -125,7 +125,7 @@ const segmentedOptions = computed(() => [
     <sue-card :class="[containerClassName, styles.container, compact && styles.compactCard]">
       <sue-app>
         <sue-flex vertical gap="middle" :style="style" :class="[className, compact && styles.compactContent]">
-          <ModalPanel title="Antdv Next" width="100%">
+          <ModalPanel title="Sue Design" width="100%">
             {{ t('homePage.componentsBlock.text') }}
           </ModalPanel>
 

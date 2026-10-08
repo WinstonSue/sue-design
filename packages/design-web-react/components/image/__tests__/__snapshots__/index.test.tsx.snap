@@ -5,45 +5,45 @@ exports[`Image Default Group preview props 1`] = `
   <div>
     <div
       aria-label="test image"
-      class="ant-image css-var-root ant-image-css-var"
+      class="sue-image css-var-root sue-image-css-var"
       role="button"
       tabindex="0"
     >
       <img
         alt="test image"
-        class="ant-image-img"
+        class="sue-image-img"
         src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
       />
       <div
-        class="ant-image-cover ant-image-cover-center"
+        class="sue-image-cover sue-image-cover-center"
       />
     </div>
   </div>
   <div>
     <div
       aria-modal="true"
-      class="ant-image-preview css-var-root ant-image-css-var ant-image-preview-fade-appear ant-image-preview-fade-appear-start ant-image-preview-fade ant-image-preview-movable"
+      class="sue-image-preview css-var-root sue-image-css-var sue-image-preview-fade-appear sue-image-preview-fade-appear-start sue-image-preview-fade sue-image-preview-movable"
       role="dialog"
       tabindex="-1"
     >
       <div
-        class="ant-image-preview-mask"
+        class="sue-image-preview-mask"
       />
       <div
-        class="ant-image-preview-body"
+        class="sue-image-preview-body"
       >
         <img
-          class="ant-image-preview-img"
+          class="sue-image-preview-img"
           src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
           style="transform: translate3d(0px, 0px, 0) scale3d(1, 1, 1) rotate(0deg);"
         />
       </div>
       <button
-        class="ant-image-preview-close"
+        class="sue-image-preview-close"
       >
         <span
           aria-label="close"
-          class="anticon anticon-close"
+          class="sue-icon sue-icon-close"
           role="img"
         >
           <svg
@@ -63,26 +63,26 @@ exports[`Image Default Group preview props 1`] = `
         </span>
       </button>
       <div
-        class="ant-image-preview-footer"
+        class="sue-image-preview-footer"
       >
         <div
-          class="ant-image-preview-progress"
+          class="sue-image-preview-progress"
         >
           <bdi>
             1 / 1
           </bdi>
         </div>
         <div
-          class="ant-image-preview-actions"
+          class="sue-image-preview-actions"
         >
           <button
             aria-label="flipY"
-            class="ant-image-preview-actions-action ant-image-preview-actions-action-flipY"
+            class="sue-image-preview-actions-action sue-image-preview-actions-action-flipY"
             type="button"
           >
             <span
               aria-label="swap"
-              class="anticon anticon-swap"
+              class="sue-icon sue-icon-swap"
               role="img"
             >
               <svg
@@ -103,12 +103,12 @@ exports[`Image Default Group preview props 1`] = `
           </button>
           <button
             aria-label="flipX"
-            class="ant-image-preview-actions-action ant-image-preview-actions-action-flipX"
+            class="sue-image-preview-actions-action sue-image-preview-actions-action-flipX"
             type="button"
           >
             <span
               aria-label="swap"
-              class="anticon anticon-swap"
+              class="sue-icon sue-icon-swap"
               role="img"
             >
               <svg
@@ -128,12 +128,12 @@ exports[`Image Default Group preview props 1`] = `
           </button>
           <button
             aria-label="rotateLeft"
-            class="ant-image-preview-actions-action ant-image-preview-actions-action-rotateLeft"
+            class="sue-image-preview-actions-action sue-image-preview-actions-action-rotateLeft"
             type="button"
           >
             <span
               aria-label="rotate-left"
-              class="anticon anticon-rotate-left"
+              class="sue-icon sue-icon-rotate-left"
               role="img"
             >
               <svg
@@ -156,12 +156,12 @@ exports[`Image Default Group preview props 1`] = `
           </button>
           <button
             aria-label="rotateRight"
-            class="ant-image-preview-actions-action ant-image-preview-actions-action-rotateRight"
+            class="sue-image-preview-actions-action sue-image-preview-actions-action-rotateRight"
             type="button"
           >
             <span
               aria-label="rotate-right"
-              class="anticon anticon-rotate-right"
+              class="sue-icon sue-icon-rotate-right"
               role="img"
             >
               <svg
@@ -184,13 +184,13 @@ exports[`Image Default Group preview props 1`] = `
           </button>
           <button
             aria-label="zoomOut"
-            class="ant-image-preview-actions-action ant-image-preview-actions-action-zoomOut ant-image-preview-actions-action-disabled"
+            class="sue-image-preview-actions-action sue-image-preview-actions-action-zoomOut sue-image-preview-actions-action-disabled"
             disabled=""
             type="button"
           >
             <span
               aria-label="zoom-out"
-              class="anticon anticon-zoom-out"
+              class="sue-icon sue-icon-zoom-out"
               role="img"
             >
               <svg
@@ -210,12 +210,12 @@ exports[`Image Default Group preview props 1`] = `
           </button>
           <button
             aria-label="zoomIn"
-            class="ant-image-preview-actions-action ant-image-preview-actions-action-zoomIn"
+            class="sue-image-preview-actions-action sue-image-preview-actions-action-zoomIn"
             type="button"
           >
             <span
               aria-label="zoom-in"
-              class="anticon anticon-zoom-in"
+              class="sue-icon sue-icon-zoom-in"
               role="img"
             >
               <svg
@@ -242,15 +242,15 @@ exports[`Image Default Group preview props 1`] = `
 
 exports[`Image rtl render component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-image css-var-root ant-image-css-var"
+  class="sue-image css-var-root sue-image-css-var"
   role="button"
   tabindex="0"
 >
   <img
-    class="ant-image-img"
+    class="sue-image-img"
   />
   <div
-    class="ant-image-cover ant-image-cover-center"
+    class="sue-image-cover sue-image-cover-center"
   />
 </div>
 `;

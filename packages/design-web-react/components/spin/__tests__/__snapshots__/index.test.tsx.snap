@@ -4,25 +4,25 @@ exports[`Spin if indicator set null should not be render default indicator 1`] =
 <div
   aria-busy="true"
   aria-live="polite"
-  class="ant-spin ant-spin-spinning ant-spin-section css-var-root"
+  class="sue-spin sue-spin-spinning sue-spin-section css-var-root"
 >
   <span
-    class="ant-spin-dot-holder"
+    class="sue-spin-dot-holder"
   >
     <span
-      class="ant-spin-dot ant-spin-dot-spin"
+      class="sue-spin-dot sue-spin-dot-spin"
     >
       <i
-        class="ant-spin-dot-item"
+        class="sue-spin-dot-item"
       />
       <i
-        class="ant-spin-dot-item"
+        class="sue-spin-dot-item"
       />
       <i
-        class="ant-spin-dot-item"
+        class="sue-spin-dot-item"
       />
       <i
-        class="ant-spin-dot-item"
+        class="sue-spin-dot-item"
       />
     </span>
   </span>
@@ -33,25 +33,25 @@ exports[`Spin rtl render component should be rendered correctly in RTL direction
 <div
   aria-busy="true"
   aria-live="polite"
-  class="ant-spin ant-spin-spinning ant-spin-rtl ant-spin-section css-var-root"
+  class="sue-spin sue-spin-spinning sue-spin-rtl sue-spin-section css-var-root"
 >
   <span
-    class="ant-spin-dot-holder"
+    class="sue-spin-dot-holder"
   >
     <span
-      class="ant-spin-dot ant-spin-dot-spin"
+      class="sue-spin-dot sue-spin-dot-spin"
     >
       <i
-        class="ant-spin-dot-item"
+        class="sue-spin-dot-item"
       />
       <i
-        class="ant-spin-dot-item"
+        class="sue-spin-dot-item"
       />
       <i
-        class="ant-spin-dot-item"
+        class="sue-spin-dot-item"
       />
       <i
-        class="ant-spin-dot-item"
+        class="sue-spin-dot-item"
       />
     </span>
   </span>
@@ -62,10 +62,10 @@ exports[`Spin should render custom indicator when it's set 1`] = `
 <div
   aria-busy="true"
   aria-live="polite"
-  class="ant-spin ant-spin-spinning ant-spin-section css-var-root"
+  class="sue-spin sue-spin-spinning sue-spin-section css-var-root"
 >
   <div
-    class="custom-indicator ant-spin-dot"
+    class="custom-indicator sue-spin-dot"
   />
 </div>
 `;
@@ -74,10 +74,10 @@ exports[`Spin should support static method Spin.setDefaultIndicator 1`] = `
 <div
   aria-busy="true"
   aria-live="polite"
-  class="ant-spin ant-spin-spinning ant-spin-section css-var-root"
+  class="sue-spin sue-spin-spinning sue-spin-section css-var-root"
 >
   <em
-    class="custom-spinner ant-spin-dot"
+    class="custom-spinner sue-spin-dot"
   />
 </div>
 `;

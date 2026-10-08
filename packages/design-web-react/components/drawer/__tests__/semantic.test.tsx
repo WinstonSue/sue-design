@@ -45,14 +45,14 @@ describe('Drawer.Semantic', () => {
       </Drawer>,
     );
 
-    const rootElement = container.querySelector<HTMLElement>('.ant-drawer');
-    const maskElement = container.querySelector<HTMLElement>('.ant-drawer-mask');
-    const headerElement = container.querySelector<HTMLElement>('.ant-drawer-header');
-    const titleElement = container.querySelector<HTMLElement>('.ant-drawer-title');
-    const extraElement = container.querySelector<HTMLElement>('.ant-drawer-extra');
-    const sectionElement = container.querySelector<HTMLElement>('.ant-drawer-section');
-    const bodyElement = container.querySelector<HTMLElement>('.ant-drawer-body');
-    const closeElement = container.querySelector<HTMLElement>('.ant-drawer-close');
+    const rootElement = container.querySelector<HTMLElement>('.sue-drawer');
+    const maskElement = container.querySelector<HTMLElement>('.sue-drawer-mask');
+    const headerElement = container.querySelector<HTMLElement>('.sue-drawer-header');
+    const titleElement = container.querySelector<HTMLElement>('.sue-drawer-title');
+    const extraElement = container.querySelector<HTMLElement>('.sue-drawer-extra');
+    const sectionElement = container.querySelector<HTMLElement>('.sue-drawer-section');
+    const bodyElement = container.querySelector<HTMLElement>('.sue-drawer-body');
+    const closeElement = container.querySelector<HTMLElement>('.sue-drawer-close');
 
     expect(rootElement).toHaveClass('custom-root');
     expect(maskElement).toHaveClass('custom-mask');
@@ -137,14 +137,14 @@ describe('Drawer.Semantic', () => {
       </Drawer>,
     );
 
-    const rootElement = container.querySelector<HTMLElement>('.ant-drawer');
-    const maskElement = container.querySelector<HTMLElement>('.ant-drawer-mask');
-    const headerElement = container.querySelector<HTMLElement>('.ant-drawer-header');
-    const titleElement = container.querySelector<HTMLElement>('.ant-drawer-title');
-    const extraElement = container.querySelector<HTMLElement>('.ant-drawer-extra');
-    const sectionElement = container.querySelector<HTMLElement>('.ant-drawer-section');
-    const bodyElement = container.querySelector<HTMLElement>('.ant-drawer-body');
-    const closeElement = container.querySelector<HTMLElement>('.ant-drawer-close');
+    const rootElement = container.querySelector<HTMLElement>('.sue-drawer');
+    const maskElement = container.querySelector<HTMLElement>('.sue-drawer-mask');
+    const headerElement = container.querySelector<HTMLElement>('.sue-drawer-header');
+    const titleElement = container.querySelector<HTMLElement>('.sue-drawer-title');
+    const extraElement = container.querySelector<HTMLElement>('.sue-drawer-extra');
+    const sectionElement = container.querySelector<HTMLElement>('.sue-drawer-section');
+    const bodyElement = container.querySelector<HTMLElement>('.sue-drawer-body');
+    const closeElement = container.querySelector<HTMLElement>('.sue-drawer-close');
 
     expect(rootElement).toHaveClass('custom-root-default');
     expect(maskElement).toHaveClass('custom-mask-default');

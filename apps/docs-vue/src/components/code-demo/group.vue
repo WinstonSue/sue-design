@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { VNode } from 'vue'
 import type { DocPage } from '@/composables/doc-page.ts'
-import { filterEmpty } from 'antdv-next/_util/core/props-util'
+import { filterEmpty } from '@sue/design-web-vue/_util/core/props-util'
 import { computed, inject, onMounted, onUnmounted, ref, useSlots } from 'vue'
 
 defineOptions({

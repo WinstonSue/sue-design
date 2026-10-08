@@ -23,25 +23,25 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image1.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
     name: 'image2.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-3',
     name: 'image3.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-4',
     name: 'image4.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-5',
@@ -85,7 +85,7 @@ function handleDrop(overUid: string, event: DragEvent) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     @change="handleChange"
   >
     <template #itemRender="{ originNode, file }">

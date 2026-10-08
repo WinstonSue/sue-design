@@ -2,41 +2,41 @@
 
 exports[`Table renders JSX correctly 1`] = `
 <div
-  class="css-var-root ant-table-css-var ant-table-wrapper"
+  class="css-var-root sue-table-css-var sue-table-wrapper"
 >
   <div
     aria-busy="false"
     aria-live="polite"
-    class="ant-spin css-var-root"
+    class="sue-spin css-var-root"
   >
     <div
-      class="ant-spin-container"
+      class="sue-spin-container"
     >
       <div
-        class="ant-table css-var-root ant-table-css-var"
+        class="sue-table css-var-root sue-table-css-var"
       >
         <div
-          class="ant-table-container"
+          class="sue-table-container"
         >
           <div
-            class="ant-table-content"
+            class="sue-table-content"
           >
             <table
               style="table-layout: auto;"
             >
               <thead
-                class="ant-table-thead"
+                class="sue-table-thead"
               >
                 <tr>
                   <th
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                     colspan="2"
                     scope="colgroup"
                   >
                     Name
                   </th>
                   <th
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                     rowspan="2"
                     scope="col"
                   >
@@ -45,13 +45,13 @@ exports[`Table renders JSX correctly 1`] = `
                 </tr>
                 <tr>
                   <th
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                     scope="col"
                   >
                     First Name
                   </th>
                   <th
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                     scope="col"
                   >
                     Last Name
@@ -59,44 +59,44 @@ exports[`Table renders JSX correctly 1`] = `
                 </tr>
               </thead>
               <tbody
-                class="ant-table-tbody"
+                class="sue-table-tbody"
               >
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="1"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     John
                   </td>
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Brown
                   </td>
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     32
                   </td>
                 </tr>
                 <tr
-                  class="ant-table-row ant-table-row-level-0"
+                  class="sue-table-row sue-table-row-level-0"
                   data-row-key="2"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Jim
                   </td>
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     Green
                   </td>
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     42
                   </td>
@@ -113,51 +113,51 @@ exports[`Table renders JSX correctly 1`] = `
 
 exports[`Table rtl render component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="css-var-root ant-table-css-var ant-table-wrapper ant-table-wrapper-rtl"
+  class="css-var-root sue-table-css-var sue-table-wrapper sue-table-wrapper-rtl"
 >
   <div
     aria-busy="false"
     aria-live="polite"
-    class="ant-spin ant-spin-rtl css-var-root"
+    class="sue-spin sue-spin-rtl css-var-root"
   >
     <div
-      class="ant-spin-container"
+      class="sue-spin-container"
     >
       <div
-        class="ant-table ant-table-empty css-var-root ant-table-css-var ant-table-rtl"
+        class="sue-table sue-table-empty css-var-root sue-table-css-var sue-table-rtl"
       >
         <div
-          class="ant-table-container"
+          class="sue-table-container"
         >
           <div
-            class="ant-table-content"
+            class="sue-table-content"
           >
             <table
               style="table-layout: auto;"
             >
               <thead
-                class="ant-table-thead"
+                class="sue-table-thead"
               >
                 <tr>
                   <th
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   />
                 </tr>
               </thead>
               <tbody
-                class="ant-table-tbody"
+                class="sue-table-tbody"
               >
                 <tr
-                  class="ant-table-placeholder"
+                  class="sue-table-placeholder"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     <div
-                      class="css-var-root ant-empty ant-empty-normal ant-empty-rtl"
+                      class="css-var-root sue-empty sue-empty-normal sue-empty-rtl"
                     >
                       <div
-                        class="ant-empty-image"
+                        class="sue-empty-image"
                       >
                         <svg
                           height="41"
@@ -196,7 +196,7 @@ exports[`Table rtl render component should be rendered correctly in RTL directio
                         </svg>
                       </div>
                       <div
-                        class="ant-empty-description"
+                        class="sue-empty-description"
                       >
                         No data
                       </div>
@@ -216,44 +216,44 @@ exports[`Table rtl render component should be rendered correctly in RTL directio
 exports[`Table should render title 1`] = `
 <div>
   <div
-    class="css-var-root ant-table-css-var ant-table-wrapper"
+    class="css-var-root sue-table-css-var sue-table-wrapper"
   >
     <div
       aria-busy="false"
       aria-live="polite"
-      class="ant-spin css-var-root"
+      class="sue-spin css-var-root"
     >
       <div
-        class="ant-spin-container"
+        class="sue-spin-container"
       >
         <div
-          class="ant-table ant-table-empty css-var-root ant-table-css-var"
+          class="sue-table sue-table-empty css-var-root sue-table-css-var"
         >
           <div
-            class="ant-table-container"
+            class="sue-table-container"
           >
             <div
-              class="ant-table-content"
+              class="sue-table-content"
             >
               <table
                 style="table-layout: auto;"
               >
                 <thead
-                  class="ant-table-thead"
+                  class="sue-table-thead"
                 >
                   <tr>
                     <th
                       aria-description="sortable"
                       aria-label=""
-                      class="ant-table-cell ant-table-column-has-sorters"
+                      class="sue-table-cell sue-table-column-has-sorters"
                       scope="col"
                       tabindex="0"
                     >
                       <div
-                        class="ant-table-column-sorters"
+                        class="sue-table-column-sorters"
                       >
                         <span
-                          class="ant-table-column-title"
+                          class="sue-table-column-title"
                         >
                           <div>
                             <span>
@@ -265,15 +265,15 @@ exports[`Table should render title 1`] = `
                           </div>
                         </span>
                         <span
-                          class="ant-table-column-sorter ant-table-column-sorter-full"
+                          class="sue-table-column-sorter sue-table-column-sorter-full"
                         >
                           <span
                             aria-hidden="true"
-                            class="ant-table-column-sorter-inner"
+                            class="sue-table-column-sorter-inner"
                           >
                             <span
                               aria-label="caret-up"
-                              class="anticon anticon-caret-up ant-table-column-sorter-up"
+                              class="sue-icon sue-icon-caret-up sue-table-column-sorter-up"
                               role="img"
                             >
                               <svg
@@ -292,7 +292,7 @@ exports[`Table should render title 1`] = `
                             </span>
                             <span
                               aria-label="caret-down"
-                              class="anticon anticon-caret-down ant-table-column-sorter-down"
+                              class="sue-icon sue-icon-caret-down sue-table-column-sorter-down"
                               role="img"
                             >
                               <svg
@@ -316,30 +316,30 @@ exports[`Table should render title 1`] = `
                     <th
                       aria-description="sortable"
                       aria-label=""
-                      class="ant-table-cell ant-table-column-has-sorters"
+                      class="sue-table-cell sue-table-column-has-sorters"
                       scope="col"
                       tabindex="0"
                     >
                       <div
-                        class="ant-table-column-sorters"
+                        class="sue-table-column-sorters"
                       >
                         <span
-                          class="ant-table-column-title"
+                          class="sue-table-column-title"
                         >
                           <div>
                             <i />
                           </div>
                         </span>
                         <span
-                          class="ant-table-column-sorter ant-table-column-sorter-full"
+                          class="sue-table-column-sorter sue-table-column-sorter-full"
                         >
                           <span
                             aria-hidden="true"
-                            class="ant-table-column-sorter-inner"
+                            class="sue-table-column-sorter-inner"
                           >
                             <span
                               aria-label="caret-up"
-                              class="anticon anticon-caret-up ant-table-column-sorter-up"
+                              class="sue-icon sue-icon-caret-up sue-table-column-sorter-up"
                               role="img"
                             >
                               <svg
@@ -358,7 +358,7 @@ exports[`Table should render title 1`] = `
                             </span>
                             <span
                               aria-label="caret-down"
-                              class="anticon anticon-caret-down ant-table-column-sorter-down"
+                              class="sue-icon sue-icon-caret-down sue-table-column-sorter-down"
                               role="img"
                             >
                               <svg
@@ -382,15 +382,15 @@ exports[`Table should render title 1`] = `
                     <th
                       aria-description="sortable"
                       aria-label=""
-                      class="ant-table-cell ant-table-column-has-sorters"
+                      class="sue-table-cell sue-table-column-has-sorters"
                       scope="col"
                       tabindex="0"
                     >
                       <div
-                        class="ant-table-column-sorters"
+                        class="sue-table-column-sorters"
                       >
                         <span
-                          class="ant-table-column-title"
+                          class="sue-table-column-title"
                         >
                           <div>
                             <span>
@@ -402,15 +402,15 @@ exports[`Table should render title 1`] = `
                           </div>
                         </span>
                         <span
-                          class="ant-table-column-sorter ant-table-column-sorter-full"
+                          class="sue-table-column-sorter sue-table-column-sorter-full"
                         >
                           <span
                             aria-hidden="true"
-                            class="ant-table-column-sorter-inner"
+                            class="sue-table-column-sorter-inner"
                           >
                             <span
                               aria-label="caret-up"
-                              class="anticon anticon-caret-up ant-table-column-sorter-up"
+                              class="sue-icon sue-icon-caret-up sue-table-column-sorter-up"
                               role="img"
                             >
                               <svg
@@ -429,7 +429,7 @@ exports[`Table should render title 1`] = `
                             </span>
                             <span
                               aria-label="caret-down"
-                              class="anticon anticon-caret-down ant-table-column-sorter-down"
+                              class="sue-icon sue-icon-caret-down sue-table-column-sorter-down"
                               role="img"
                             >
                               <svg
@@ -453,28 +453,28 @@ exports[`Table should render title 1`] = `
                     <th
                       aria-description="sortable"
                       aria-label="color"
-                      class="ant-table-cell ant-table-column-has-sorters"
+                      class="sue-table-cell sue-table-column-has-sorters"
                       scope="col"
                       tabindex="0"
                     >
                       <div
-                        class="ant-table-column-sorters"
+                        class="sue-table-column-sorters"
                       >
                         <span
-                          class="ant-table-column-title"
+                          class="sue-table-column-title"
                         >
                           color
                         </span>
                         <span
-                          class="ant-table-column-sorter ant-table-column-sorter-full"
+                          class="sue-table-column-sorter sue-table-column-sorter-full"
                         >
                           <span
                             aria-hidden="true"
-                            class="ant-table-column-sorter-inner"
+                            class="sue-table-column-sorter-inner"
                           >
                             <span
                               aria-label="caret-up"
-                              class="anticon anticon-caret-up ant-table-column-sorter-up"
+                              class="sue-icon sue-icon-caret-up sue-table-column-sorter-up"
                               role="img"
                             >
                               <svg
@@ -493,7 +493,7 @@ exports[`Table should render title 1`] = `
                             </span>
                             <span
                               aria-label="caret-down"
-                              class="anticon anticon-caret-down ant-table-column-sorter-down"
+                              class="sue-icon sue-icon-caret-down sue-table-column-sorter-down"
                               role="img"
                             >
                               <svg
@@ -517,28 +517,28 @@ exports[`Table should render title 1`] = `
                     <th
                       aria-description="sortable"
                       aria-label="sex"
-                      class="ant-table-cell ant-table-column-has-sorters"
+                      class="sue-table-cell sue-table-column-has-sorters"
                       scope="col"
                       tabindex="0"
                     >
                       <div
-                        class="ant-table-column-sorters"
+                        class="sue-table-column-sorters"
                       >
                         <span
-                          class="ant-table-column-title"
+                          class="sue-table-column-title"
                         >
                           sex
                         </span>
                         <span
-                          class="ant-table-column-sorter ant-table-column-sorter-full"
+                          class="sue-table-column-sorter sue-table-column-sorter-full"
                         >
                           <span
                             aria-hidden="true"
-                            class="ant-table-column-sorter-inner"
+                            class="sue-table-column-sorter-inner"
                           >
                             <span
                               aria-label="caret-up"
-                              class="anticon anticon-caret-up ant-table-column-sorter-up"
+                              class="sue-icon sue-icon-caret-up sue-table-column-sorter-up"
                               role="img"
                             >
                               <svg
@@ -557,7 +557,7 @@ exports[`Table should render title 1`] = `
                             </span>
                             <span
                               aria-label="caret-down"
-                              class="anticon anticon-caret-down ant-table-column-sorter-down"
+                              class="sue-icon sue-icon-caret-down sue-table-column-sorter-down"
                               role="img"
                             >
                               <svg
@@ -581,20 +581,20 @@ exports[`Table should render title 1`] = `
                   </tr>
                 </thead>
                 <tbody
-                  class="ant-table-tbody"
+                  class="sue-table-tbody"
                 >
                   <tr
-                    class="ant-table-placeholder"
+                    class="sue-table-placeholder"
                   >
                     <td
-                      class="ant-table-cell"
+                      class="sue-table-cell"
                       colspan="5"
                     >
                       <div
-                        class="css-var-root ant-empty ant-empty-normal"
+                        class="css-var-root sue-empty sue-empty-normal"
                       >
                         <div
-                          class="ant-empty-image"
+                          class="sue-empty-image"
                         >
                           <svg
                             height="41"
@@ -633,7 +633,7 @@ exports[`Table should render title 1`] = `
                           </svg>
                         </div>
                         <div
-                          class="ant-empty-description"
+                          class="sue-empty-description"
                         >
                           No data
                         </div>
@@ -653,34 +653,34 @@ exports[`Table should render title 1`] = `
 
 exports[`Table support wireframe 1`] = `
 <div
-  class="css-var-test-id ant-table-css-var ant-table-wrapper"
+  class="css-var-test-id sue-table-css-var sue-table-wrapper"
 >
   <div
     aria-busy="false"
     aria-live="polite"
-    class="ant-spin css-var-test-id"
+    class="sue-spin css-var-test-id"
   >
     <div
-      class="ant-spin-container"
+      class="sue-spin-container"
     >
       <div
-        class="ant-table ant-table-empty css-var-test-id ant-table-css-var"
+        class="sue-table sue-table-empty css-var-test-id sue-table-css-var"
       >
         <div
-          class="ant-table-container"
+          class="sue-table-container"
         >
           <div
-            class="ant-table-content"
+            class="sue-table-content"
           >
             <table
               style="table-layout: auto;"
             >
               <thead
-                class="ant-table-thead"
+                class="sue-table-thead"
               >
                 <tr>
                   <th
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                     scope="col"
                   >
                     Name
@@ -688,19 +688,19 @@ exports[`Table support wireframe 1`] = `
                 </tr>
               </thead>
               <tbody
-                class="ant-table-tbody"
+                class="sue-table-tbody"
               >
                 <tr
-                  class="ant-table-placeholder"
+                  class="sue-table-placeholder"
                 >
                   <td
-                    class="ant-table-cell"
+                    class="sue-table-cell"
                   >
                     <div
-                      class="css-var-test-id ant-empty ant-empty-normal"
+                      class="css-var-test-id sue-empty sue-empty-normal"
                     >
                       <div
-                        class="ant-empty-image"
+                        class="sue-empty-image"
                       >
                         <svg
                           height="41"
@@ -739,7 +739,7 @@ exports[`Table support wireframe 1`] = `
                         </svg>
                       </div>
                       <div
-                        class="ant-empty-description"
+                        class="sue-empty-description"
                       >
                         No data
                       </div>
@@ -758,7 +758,7 @@ exports[`Table support wireframe 1`] = `
 
 exports[`Table title should support ReactNode 1`] = `
 <th
-  class="ant-table-cell"
+  class="sue-table-cell"
   scope="col"
 >
   <div>

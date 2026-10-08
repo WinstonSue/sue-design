@@ -27,38 +27,38 @@ describe('Statistic', () => {
 
   it('`-` is not a number', () => {
     const { container } = render(<Statistic value="-" />);
-    expect(container.querySelector('.ant-statistic-content')!.textContent).toBe('-');
+    expect(container.querySelector('.sue-statistic-content')!.textContent).toBe('-');
   });
 
   it('customize formatter', () => {
     const formatter = jest.fn(() => 93);
     const { container } = render(<Statistic value={1128} formatter={formatter} />);
     expect(formatter).toHaveBeenCalledWith(1128);
-    expect(container.querySelector('.ant-statistic-content-value')!.textContent).toBe('93');
+    expect(container.querySelector('.sue-statistic-content-value')!.textContent).toBe('93');
   });
 
   it('groupSeparator', () => {
     const { container } = render(<Statistic value={1128} groupSeparator="__TEST__" />);
-    expect(container.querySelector('.ant-statistic-content-value')!.textContent).toBe(
+    expect(container.querySelector('.sue-statistic-content-value')!.textContent).toBe(
       '1__TEST__128',
     );
   });
 
   it('fallback groupSeparator to empty string in internal number', () => {
-    const { container } = render(<StatisticNumber value={1128} prefixCls="ant-statistic" />);
-    expect(container.querySelector('.ant-statistic-content-value-int')?.textContent).toBe('1128');
+    const { container } = render(<StatisticNumber value={1128} prefixCls="sue-statistic" />);
+    expect(container.querySelector('.sue-statistic-content-value-int')?.textContent).toBe('1128');
   });
 
   it('fallback empty integer part to 0 in internal number', () => {
     const { container } = render(
-      <StatisticNumber value=".5" prefixCls="ant-statistic" decimalSeparator="." />,
+      <StatisticNumber value=".5" prefixCls="sue-statistic" decimalSeparator="." />,
     );
     expect(container.textContent).toBe('0.5');
   });
 
   it('not a number', () => {
     const { container } = render(<Statistic value="bamboo" />);
-    expect(container.querySelector('.ant-statistic-content-value')!.textContent).toBe('bamboo');
+    expect(container.querySelector('.sue-statistic-content-value')!.textContent).toBe('bamboo');
   });
 
   it('support negative number', () => {
@@ -77,10 +77,10 @@ describe('Statistic', () => {
       [-1, 1112893, '1,112,893'],
     ].forEach(([precision, value, expectValue]) => {
       const { container } = render(<Statistic precision={precision as any} value={value} />);
-      expect(container.querySelector('.ant-statistic-content-value-int')!.textContent).toBe(
+      expect(container.querySelector('.sue-statistic-content-value-int')!.textContent).toBe(
         expectValue,
       );
-      expect(container.querySelectorAll('.ant-statistic-content-value-decimal').length).toBe(0);
+      expect(container.querySelectorAll('.sue-statistic-content-value-decimal').length).toBe(0);
     });
   });
 
@@ -89,33 +89,33 @@ describe('Statistic', () => {
     const { container, rerender } = render(
       <Statistic title="Active Users" value={112112} loading={loading} />,
     );
-    expect(container.querySelectorAll('.ant-skeleton')).toHaveLength(0);
-    expect(container.querySelectorAll('.ant-statistic-content')).toHaveLength(1);
+    expect(container.querySelectorAll('.sue-skeleton')).toHaveLength(0);
+    expect(container.querySelectorAll('.sue-statistic-content')).toHaveLength(1);
 
     loading = true;
     rerender(<Statistic title="Active Users" value={112112} loading={loading} />);
-    expect(container.querySelectorAll('.ant-skeleton')).toHaveLength(1);
-    expect(container.querySelectorAll('.ant-statistic-content')).toHaveLength(0);
+    expect(container.querySelectorAll('.sue-skeleton')).toHaveLength(1);
+    expect(container.querySelectorAll('.sue-statistic-content')).toHaveLength(0);
   });
 
   it('data attrs', () => {
     const { container } = render(
       <Statistic value={1128} data-abc="1" aria-label="label" role="status" />,
     );
-    expect(container.querySelector('.ant-statistic')!.getAttribute('data-abc')).toBe('1');
-    expect(container.querySelector('.ant-statistic')!.getAttribute('aria-label')).toBe('label');
-    expect(container.querySelector('.ant-statistic')!.getAttribute('role')).toBe('status');
+    expect(container.querySelector('.sue-statistic')!.getAttribute('data-abc')).toBe('1');
+    expect(container.querySelector('.sue-statistic')!.getAttribute('aria-label')).toBe('label');
+    expect(container.querySelector('.sue-statistic')!.getAttribute('role')).toBe('status');
 
     const { container: countdownContainer } = render(
       <Statistic.Timer type="countdown" data-xyz="x" aria-label="y" role="contentinfo" />,
     );
-    expect(countdownContainer.querySelector('.ant-statistic')!.getAttribute('data-xyz')).toBe(
+    expect(countdownContainer.querySelector('.sue-statistic')!.getAttribute('data-xyz')).toBe(
       'x',
     );
-    expect(countdownContainer.querySelector('.ant-statistic')!.getAttribute('aria-label')).toBe(
+    expect(countdownContainer.querySelector('.sue-statistic')!.getAttribute('aria-label')).toBe(
       'y',
     );
-    expect(countdownContainer.querySelector('.ant-statistic')!.getAttribute('role')).toBe(
+    expect(countdownContainer.querySelector('.sue-statistic')!.getAttribute('role')).toBe(
       'contentinfo',
     );
   });
@@ -138,12 +138,12 @@ describe('Statistic', () => {
       );
 
       // Data attributes
-      expect(container.querySelector('.ant-statistic')!).toHaveAttribute('data-xyz', 'x');
-      expect(container.querySelector('.ant-statistic')!).toHaveAttribute('aria-label', 'y');
-      expect(container.querySelector('.ant-statistic')!).toHaveAttribute('role', 'contentinfo');
+      expect(container.querySelector('.sue-statistic')!).toHaveAttribute('data-xyz', 'x');
+      expect(container.querySelector('.sue-statistic')!).toHaveAttribute('aria-label', 'y');
+      expect(container.querySelector('.sue-statistic')!).toHaveAttribute('role', 'contentinfo');
 
       // Now value
-      expect(container.querySelector('.ant-statistic-content-value')!.textContent).toBe(
+      expect(container.querySelector('.sue-statistic-content-value')!.textContent).toBe(
         '00:00:01',
       );
 
@@ -162,7 +162,7 @@ describe('Statistic', () => {
       act(() => {
         jest.advanceTimersByTime(5000);
       });
-      expect(container.querySelector('.ant-statistic-content-value')!.textContent).toBe(
+      expect(container.querySelector('.sue-statistic-content-value')!.textContent).toBe(
         '00:00:00',
       );
       expect(onFinish).toHaveBeenCalled();
@@ -186,12 +186,12 @@ describe('Statistic', () => {
       );
 
       // Data attributes
-      expect(container.querySelector('.ant-statistic')!).toHaveAttribute('data-xyz', 'x');
-      expect(container.querySelector('.ant-statistic')!).toHaveAttribute('aria-label', 'y');
-      expect(container.querySelector('.ant-statistic')!).toHaveAttribute('role', 'contentinfo');
+      expect(container.querySelector('.sue-statistic')!).toHaveAttribute('data-xyz', 'x');
+      expect(container.querySelector('.sue-statistic')!).toHaveAttribute('aria-label', 'y');
+      expect(container.querySelector('.sue-statistic')!).toHaveAttribute('role', 'contentinfo');
 
       // Now value
-      expect(container.querySelector('.ant-statistic-content-value')!.textContent).toBe(
+      expect(container.querySelector('.sue-statistic-content-value')!.textContent).toBe(
         '00:30:00',
       );
 
@@ -203,7 +203,7 @@ describe('Statistic', () => {
       expect(onFinish).not.toHaveBeenCalled();
 
       // Now value
-      expect(container.querySelector('.ant-statistic-content-value')!.textContent).toBe(
+      expect(container.querySelector('.sue-statistic-content-value')!.textContent).toBe(
         '00:30:01',
       );
     });
@@ -223,7 +223,7 @@ describe('Statistic', () => {
 
       document.body.innerHTML = html;
 
-      expect(document.querySelector('.ant-statistic-content-value')!.textContent).toBe('-');
+      expect(document.querySelector('.sue-statistic-content-value')!.textContent).toBe('-');
     });
   });
 
@@ -245,7 +245,7 @@ describe('Statistic', () => {
         const { container } = render(
           <Statistic.Timer type="countdown" format={format} value={now} />,
         );
-        expect(container.querySelector('.ant-statistic-content-value')!.textContent).toBe(value);
+        expect(container.querySelector('.sue-statistic-content-value')!.textContent).toBe(value);
       });
     });
 
@@ -348,19 +348,19 @@ describe('Statistic', () => {
       </Tooltip>,
     );
 
-    expect(container.getElementsByClassName('ant-statistic')).toHaveLength(1);
-    const statistic = container.getElementsByClassName('ant-statistic')[0];
+    expect(container.getElementsByClassName('sue-statistic')).toHaveLength(1);
+    const statistic = container.getElementsByClassName('sue-statistic')[0];
 
     fireEvent.mouseEnter(statistic);
     await waitFakeTimer();
     expect(onOpenChange).toHaveBeenCalledWith(true);
-    expect(document.querySelector('.ant-tooltip')).not.toHaveClass('ant-tooltip-hidden');
-    expect(container.querySelector('.ant-tooltip-open')).not.toBeNull();
+    expect(document.querySelector('.sue-tooltip')).not.toHaveClass('sue-tooltip-hidden');
+    expect(container.querySelector('.sue-tooltip-open')).not.toBeNull();
 
     fireEvent.mouseLeave(statistic);
     await waitFakeTimer();
     expect(onOpenChange).toHaveBeenCalledWith(false);
-    expect(document.querySelector('.ant-tooltip')).toHaveClass('ant-tooltip-hidden');
-    expect(container.querySelector('.ant-tooltip-open')).toBeNull();
+    expect(document.querySelector('.sue-tooltip')).toHaveClass('sue-tooltip-hidden');
+    expect(container.querySelector('.sue-tooltip-open')).toBeNull();
   });
 });

@@ -20,8 +20,6 @@ const scrollingEffectClassNameReg = new RegExp(
   'g',
 )
 
-// https://github.com/ant-design/ant-design/issues/19340
-// https://github.com/ant-design/ant-design/issues/19332
 const cacheStyle = new Map<Element, CSSProperties>()
 
 export default class ScrollLocker {
@@ -105,7 +103,6 @@ export default class ScrollLocker {
       )
     }
 
-    // https://github.com/ant-design/ant-design/issues/19729
     if (!scrollingEffectClassNameReg.test(containerClassName)) {
       const addClassName = `${containerClassName} ${scrollingEffectClassName}`
       container.className = addClassName.trim()

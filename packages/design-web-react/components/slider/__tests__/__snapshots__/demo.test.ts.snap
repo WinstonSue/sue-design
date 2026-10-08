@@ -3,17 +3,17 @@
 exports[`renders components/slider/demo/basic.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="left:0%;width:30%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -21,24 +21,24 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="30"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="left:30%;transform:translateX(-50%)"
       tabindex="0"
     />
   </div>,
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track ant-slider-track-1"
+      class="sue-slider-track sue-slider-track-1"
       style="left:20%;width:30%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -46,7 +46,7 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="20"
-      class="ant-slider-handle ant-slider-handle-1"
+      class="sue-slider-handle sue-slider-handle-1"
       role="slider"
       style="left:20%;transform:translateX(-50%)"
       tabindex="0"
@@ -57,7 +57,7 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-slider-handle ant-slider-handle-2"
+      class="sue-slider-handle sue-slider-handle-2"
       role="slider"
       style="left:50%;transform:translateX(-50%)"
       tabindex="0"
@@ -66,21 +66,21 @@ Array [
   Disabled: ,
   <button
     aria-checked="false"
-    class="ant-switch ant-switch-small css-var-test-id"
+    class="sue-switch sue-switch-small css-var-test-id"
     role="switch"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       />
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       />
     </span>
   </button>,
@@ -90,17 +90,17 @@ Array [
 exports[`renders components/slider/demo/component-token.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-slider css-var-test-id ant-slider-disabled ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-disabled sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="left:0%;width:30%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="true"
@@ -108,23 +108,23 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="30"
-      class="ant-slider-handle ant-slider-handle-disabled"
+      class="sue-slider-handle sue-slider-handle-disabled"
       role="slider"
       style="left:30%;transform:translateX(-50%)"
     />
   </div>,
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track ant-slider-track-1 ant-slider-track-draggable"
+      class="sue-slider-track sue-slider-track-1 sue-slider-track-draggable"
       style="left:20%;width:30%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -132,7 +132,7 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="20"
-      class="ant-slider-handle ant-slider-handle-1"
+      class="sue-slider-handle sue-slider-handle-1"
       role="slider"
       style="left:20%;transform:translateX(-50%)"
       tabindex="0"
@@ -143,7 +143,7 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-slider-handle ant-slider-handle-2"
+      class="sue-slider-handle sue-slider-handle-2"
       role="slider"
       style="left:50%;transform:translateX(-50%)"
       tabindex="0"
@@ -153,17 +153,17 @@ Array [
     style="display:inline-block;height:300px;margin-inline-start:70px"
   >
     <div
-      class="ant-slider css-var-test-id ant-slider-vertical"
+      class="sue-slider css-var-test-id sue-slider-vertical"
     >
       <div
-        class="ant-slider-rail"
+        class="sue-slider-rail"
       />
       <div
-        class="ant-slider-track"
+        class="sue-slider-track"
         style="bottom:0%;height:30%"
       />
       <div
-        class="ant-slider-step"
+        class="sue-slider-step"
       />
       <div
         aria-disabled="false"
@@ -171,7 +171,7 @@ Array [
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="30"
-        class="ant-slider-handle"
+        class="sue-slider-handle"
         role="slider"
         style="bottom:30%;transform:translateY(50%)"
         tabindex="0"
@@ -182,17 +182,17 @@ Array [
     style="display:inline-block;height:300px;margin-inline-start:70px"
   >
     <div
-      class="ant-slider css-var-test-id ant-slider-vertical"
+      class="sue-slider css-var-test-id sue-slider-vertical"
     >
       <div
-        class="ant-slider-rail"
+        class="sue-slider-rail"
       />
       <div
-        class="ant-slider-track ant-slider-track-1"
+        class="sue-slider-track sue-slider-track-1"
         style="bottom:20%;height:30%"
       />
       <div
-        class="ant-slider-step"
+        class="sue-slider-step"
       />
       <div
         aria-disabled="false"
@@ -200,7 +200,7 @@ Array [
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="20"
-        class="ant-slider-handle ant-slider-handle-1"
+        class="sue-slider-handle sue-slider-handle-1"
         role="slider"
         style="bottom:20%;transform:translateY(50%)"
         tabindex="0"
@@ -211,7 +211,7 @@ Array [
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-slider-handle ant-slider-handle-2"
+        class="sue-slider-handle sue-slider-handle-2"
         role="slider"
         style="bottom:50%;transform:translateY(50%)"
         tabindex="0"
@@ -222,32 +222,32 @@ Array [
     style="display:inline-block;height:300px;margin-inline-start:70px"
   >
     <div
-      class="ant-slider css-var-test-id ant-slider-vertical ant-slider-with-marks"
+      class="sue-slider css-var-test-id sue-slider-vertical sue-slider-with-marks"
     >
       <div
-        class="ant-slider-rail"
+        class="sue-slider-rail"
       />
       <div
-        class="ant-slider-track ant-slider-track-1"
+        class="sue-slider-track sue-slider-track-1"
         style="bottom:26%;height:11%"
       />
       <div
-        class="ant-slider-step"
+        class="sue-slider-step"
       >
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="bottom:0%;transform:translateY(50%)"
         />
         <span
-          class="ant-slider-dot ant-slider-dot-active"
+          class="sue-slider-dot sue-slider-dot-active"
           style="bottom:26%;transform:translateY(50%)"
         />
         <span
-          class="ant-slider-dot ant-slider-dot-active"
+          class="sue-slider-dot sue-slider-dot-active"
           style="bottom:37%;transform:translateY(50%)"
         />
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="bottom:100%;transform:translateY(50%)"
         />
       </div>
@@ -257,7 +257,7 @@ Array [
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="26"
-        class="ant-slider-handle ant-slider-handle-1"
+        class="sue-slider-handle sue-slider-handle-1"
         role="slider"
         style="bottom:26%;transform:translateY(50%)"
         tabindex="0"
@@ -268,34 +268,34 @@ Array [
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="37"
-        class="ant-slider-handle ant-slider-handle-2"
+        class="sue-slider-handle sue-slider-handle-2"
         role="slider"
         style="bottom:37%;transform:translateY(50%)"
         tabindex="0"
       />
       <div
-        class="ant-slider-mark"
+        class="sue-slider-mark"
       >
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="bottom:0%;transform:translateY(50%)"
         >
           0°C
         </span>
         <span
-          class="ant-slider-mark-text ant-slider-mark-text-active"
+          class="sue-slider-mark-text sue-slider-mark-text-active"
           style="bottom:26%;transform:translateY(50%)"
         >
           26°C
         </span>
         <span
-          class="ant-slider-mark-text ant-slider-mark-text-active"
+          class="sue-slider-mark-text sue-slider-mark-text-active"
           style="bottom:37%;transform:translateY(50%)"
         >
           37°C
         </span>
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="bottom:100%;transform:translateY(50%);color:#f50"
         >
           <strong>
@@ -311,21 +311,21 @@ Array [
 exports[`renders components/slider/demo/disabled-handle.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track ant-slider-track-1 ant-slider-track-draggable"
+      class="sue-slider-track sue-slider-track-1 sue-slider-track-draggable"
       style="left:20%;width:30%"
     />
     <div
-      class="ant-slider-track ant-slider-track-2 ant-slider-track-draggable"
+      class="sue-slider-track sue-slider-track-2 sue-slider-track-draggable"
       style="left:50%;width:30%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -333,7 +333,7 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="20"
-      class="ant-slider-handle ant-slider-handle-1"
+      class="sue-slider-handle sue-slider-handle-1"
       role="slider"
       style="left:20%;transform:translateX(-50%)"
       tabindex="0"
@@ -344,7 +344,7 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-slider-handle ant-slider-handle-2"
+      class="sue-slider-handle sue-slider-handle-2"
       role="slider"
       style="left:50%;transform:translateX(-50%)"
       tabindex="0"
@@ -355,63 +355,63 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="80"
-      class="ant-slider-handle ant-slider-handle-3"
+      class="sue-slider-handle sue-slider-handle-3"
       role="slider"
       style="left:80%;transform:translateX(-50%)"
       tabindex="0"
     />
   </div>,
   <div
-    class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-flex-start ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-flex-start sue-flex-gap-small"
     style="margin-top:16px"
   >
     <label
-      class="ant-checkbox-wrapper css-var-test-id ant-checkbox-css-var"
+      class="sue-checkbox-wrapper css-var-test-id sue-checkbox-css-var"
     >
       <span
-        class="ant-checkbox ant-wave-target"
+        class="sue-checkbox sue-wave-target"
       >
         <input
-          class="ant-checkbox-input"
+          class="sue-checkbox-input"
           type="checkbox"
         />
       </span>
       <span
-        class="ant-checkbox-label"
+        class="sue-checkbox-label"
       >
         Disabled Handle 1
       </span>
     </label>
     <label
-      class="ant-checkbox-wrapper css-var-test-id ant-checkbox-css-var"
+      class="sue-checkbox-wrapper css-var-test-id sue-checkbox-css-var"
     >
       <span
-        class="ant-checkbox ant-wave-target"
+        class="sue-checkbox sue-wave-target"
       >
         <input
-          class="ant-checkbox-input"
+          class="sue-checkbox-input"
           type="checkbox"
         />
       </span>
       <span
-        class="ant-checkbox-label"
+        class="sue-checkbox-label"
       >
         Disabled Handle 2
       </span>
     </label>
     <label
-      class="ant-checkbox-wrapper css-var-test-id ant-checkbox-css-var"
+      class="sue-checkbox-wrapper css-var-test-id sue-checkbox-css-var"
     >
       <span
-        class="ant-checkbox ant-wave-target"
+        class="sue-checkbox sue-wave-target"
       >
         <input
-          class="ant-checkbox-input"
+          class="sue-checkbox-input"
           type="checkbox"
         />
       </span>
       <span
-        class="ant-checkbox-label"
+        class="sue-checkbox-label"
       >
         Disabled Handle 3
       </span>
@@ -422,17 +422,17 @@ Array [
 
 exports[`renders components/slider/demo/draggableTrack.tsx correctly 1`] = `
 <div
-  class="ant-slider css-var-test-id ant-slider-horizontal"
+  class="sue-slider css-var-test-id sue-slider-horizontal"
 >
   <div
-    class="ant-slider-rail"
+    class="sue-slider-rail"
   />
   <div
-    class="ant-slider-track ant-slider-track-1 ant-slider-track-draggable"
+    class="sue-slider-track sue-slider-track-1 sue-slider-track-draggable"
     style="left:20%;width:30%"
   />
   <div
-    class="ant-slider-step"
+    class="sue-slider-step"
   />
   <div
     aria-disabled="false"
@@ -440,7 +440,7 @@ exports[`renders components/slider/demo/draggableTrack.tsx correctly 1`] = `
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="20"
-    class="ant-slider-handle ant-slider-handle-1"
+    class="sue-slider-handle sue-slider-handle-1"
     role="slider"
     style="left:20%;transform:translateX(-50%)"
     tabindex="0"
@@ -451,7 +451,7 @@ exports[`renders components/slider/demo/draggableTrack.tsx correctly 1`] = `
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="50"
-    class="ant-slider-handle ant-slider-handle-2"
+    class="sue-slider-handle sue-slider-handle-2"
     role="slider"
     style="left:50%;transform:translateX(-50%)"
     tabindex="0"
@@ -461,17 +461,17 @@ exports[`renders components/slider/demo/draggableTrack.tsx correctly 1`] = `
 
 exports[`renders components/slider/demo/editable.tsx correctly 1`] = `
 <div
-  class="ant-slider css-var-test-id ant-slider-horizontal"
+  class="sue-slider css-var-test-id sue-slider-horizontal"
 >
   <div
-    class="ant-slider-rail"
+    class="sue-slider-rail"
   />
   <div
-    class="ant-slider-track ant-slider-track-1"
+    class="sue-slider-track sue-slider-track-1"
     style="left:20%;width:60%"
   />
   <div
-    class="ant-slider-step"
+    class="sue-slider-step"
   />
   <div
     aria-disabled="false"
@@ -479,7 +479,7 @@ exports[`renders components/slider/demo/editable.tsx correctly 1`] = `
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="20"
-    class="ant-slider-handle ant-slider-handle-1"
+    class="sue-slider-handle sue-slider-handle-1"
     role="slider"
     style="left:20%;transform:translateX(-50%)"
     tabindex="0"
@@ -490,7 +490,7 @@ exports[`renders components/slider/demo/editable.tsx correctly 1`] = `
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="80"
-    class="ant-slider-handle ant-slider-handle-2"
+    class="sue-slider-handle sue-slider-handle-2"
     role="slider"
     style="left:80%;transform:translateX(-50%)"
     tabindex="0"
@@ -501,17 +501,17 @@ exports[`renders components/slider/demo/editable.tsx correctly 1`] = `
 exports[`renders components/slider/demo/event.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="left:0%;width:30%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -519,24 +519,24 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="30"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="left:30%;transform:translateX(-50%)"
       tabindex="0"
     />
   </div>,
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track ant-slider-track-1"
+      class="sue-slider-track sue-slider-track-1"
       style="left:20%;width:30%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -544,7 +544,7 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="20"
-      class="ant-slider-handle ant-slider-handle-1"
+      class="sue-slider-handle sue-slider-handle-1"
       role="slider"
       style="left:20%;transform:translateX(-50%)"
       tabindex="0"
@@ -555,7 +555,7 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-slider-handle ant-slider-handle-2"
+      class="sue-slider-handle sue-slider-handle-2"
       role="slider"
       style="left:50%;transform:translateX(-50%)"
       tabindex="0"
@@ -566,11 +566,11 @@ Array [
 
 exports[`renders components/slider/demo/icon-slider.tsx correctly 1`] = `
 <div
-  class="acss-10rh5vf ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between ant-flex-gap-small"
+  class="acss-10rh5vf sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
 >
   <span
     aria-label="frown"
-    class="anticon anticon-frown isActive"
+    class="sue-icon sue-icon-frown isActive"
     role="img"
   >
     <svg
@@ -588,17 +588,17 @@ exports[`renders components/slider/demo/icon-slider.tsx correctly 1`] = `
     </svg>
   </span>
   <div
-    class="ant-slider acss-hhsnnh css-var-test-id ant-slider-horizontal"
+    class="sue-slider acss-hhsnnh css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="left:0%;width:0%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -606,7 +606,7 @@ exports[`renders components/slider/demo/icon-slider.tsx correctly 1`] = `
       aria-valuemax="20"
       aria-valuemin="0"
       aria-valuenow="0"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="left:0%;transform:translateX(-50%)"
       tabindex="0"
@@ -614,7 +614,7 @@ exports[`renders components/slider/demo/icon-slider.tsx correctly 1`] = `
   </div>
   <span
     aria-label="smile"
-    class="anticon anticon-smile"
+    class="sue-icon sue-icon-smile"
     role="img"
   >
     <svg
@@ -636,30 +636,30 @@ exports[`renders components/slider/demo/icon-slider.tsx correctly 1`] = `
 
 exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   style="width:100%"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-row css-var-test-id"
+      class="sue-row css-var-test-id"
     >
       <div
-        class="ant-col ant-col-12 css-var-test-id"
+        class="sue-col sue-col-12 css-var-test-id"
       >
         <div
-          class="ant-slider css-var-test-id ant-slider-horizontal"
+          class="sue-slider css-var-test-id sue-slider-horizontal"
         >
           <div
-            class="ant-slider-rail"
+            class="sue-slider-rail"
           />
           <div
-            class="ant-slider-track"
+            class="sue-slider-track"
             style="left:0%;width:0%"
           />
           <div
-            class="ant-slider-step"
+            class="sue-slider-step"
           />
           <div
             aria-disabled="false"
@@ -667,7 +667,7 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
             aria-valuemax="20"
             aria-valuemin="1"
             aria-valuenow="1"
-            class="ant-slider-handle"
+            class="sue-slider-handle"
             role="slider"
             style="left:0%;transform:translateX(-50%)"
             tabindex="0"
@@ -675,10 +675,10 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-col ant-col-4 css-var-test-id"
+        class="sue-col sue-col-4 css-var-test-id"
       >
         <div
-          class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+          class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
           style="margin:0 16px"
         >
           <input
@@ -686,24 +686,24 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
             aria-valuemin="1"
             aria-valuenow="1"
             autocomplete="off"
-            class="ant-input-number-input"
+            class="sue-input-number-input"
             role="spinbutton"
             step="1"
             value="1"
           />
           <div
-            class="ant-input-number-actions"
+            class="sue-input-number-actions"
           >
             <span
               aria-disabled="false"
               aria-label="Increase Value"
-              class="ant-input-number-action ant-input-number-action-up"
+              class="sue-input-number-action sue-input-number-action-up"
               role="button"
               unselectable="on"
             >
               <span
                 aria-label="up"
-                class="anticon anticon-up"
+                class="sue-icon sue-icon-up"
                 role="img"
               >
                 <svg
@@ -724,13 +724,13 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
             <span
               aria-disabled="true"
               aria-label="Decrease Value"
-              class="ant-input-number-action ant-input-number-action-down ant-input-number-action-down-disabled"
+              class="sue-input-number-action sue-input-number-action-down sue-input-number-action-down-disabled"
               role="button"
               unselectable="on"
             >
               <span
                 aria-label="down"
-                class="anticon anticon-down"
+                class="sue-icon sue-icon-down"
                 role="img"
               >
                 <svg
@@ -754,26 +754,26 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-row css-var-test-id"
+      class="sue-row css-var-test-id"
     >
       <div
-        class="ant-col ant-col-12 css-var-test-id"
+        class="sue-col sue-col-12 css-var-test-id"
       >
         <div
-          class="ant-slider css-var-test-id ant-slider-horizontal"
+          class="sue-slider css-var-test-id sue-slider-horizontal"
         >
           <div
-            class="ant-slider-rail"
+            class="sue-slider-rail"
           />
           <div
-            class="ant-slider-track"
+            class="sue-slider-track"
             style="left:0%;width:0%"
           />
           <div
-            class="ant-slider-step"
+            class="sue-slider-step"
           />
           <div
             aria-disabled="false"
@@ -781,7 +781,7 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
             aria-valuemax="1"
             aria-valuemin="0"
             aria-valuenow="0"
-            class="ant-slider-handle"
+            class="sue-slider-handle"
             role="slider"
             style="left:0%;transform:translateX(-50%)"
             tabindex="0"
@@ -789,10 +789,10 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-col ant-col-4 css-var-test-id"
+        class="sue-col sue-col-4 css-var-test-id"
       >
         <div
-          class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+          class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
           style="margin:0 16px"
         >
           <input
@@ -800,24 +800,24 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
             aria-valuemin="0"
             aria-valuenow="0"
             autocomplete="off"
-            class="ant-input-number-input"
+            class="sue-input-number-input"
             role="spinbutton"
             step="0.01"
             value="0.00"
           />
           <div
-            class="ant-input-number-actions"
+            class="sue-input-number-actions"
           >
             <span
               aria-disabled="false"
               aria-label="Increase Value"
-              class="ant-input-number-action ant-input-number-action-up"
+              class="sue-input-number-action sue-input-number-action-up"
               role="button"
               unselectable="on"
             >
               <span
                 aria-label="up"
-                class="anticon anticon-up"
+                class="sue-icon sue-icon-up"
                 role="img"
               >
                 <svg
@@ -838,13 +838,13 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
             <span
               aria-disabled="true"
               aria-label="Decrease Value"
-              class="ant-input-number-action ant-input-number-action-down ant-input-number-action-down-disabled"
+              class="sue-input-number-action sue-input-number-action-down sue-input-number-action-down-disabled"
               role="button"
               unselectable="on"
             >
               <span
                 aria-label="down"
-                class="anticon anticon-down"
+                class="sue-icon sue-icon-down"
                 role="img"
               >
                 <svg
@@ -878,33 +878,33 @@ Array [
     included=true
   </h4>,
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal ant-slider-with-marks"
+    class="sue-slider css-var-test-id sue-slider-horizontal sue-slider-with-marks"
     style="margin-bottom:48px"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="left:0%;width:37%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     >
       <span
-        class="ant-slider-dot ant-slider-dot-active"
+        class="sue-slider-dot sue-slider-dot-active"
         style="left:0%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot ant-slider-dot-active"
+        class="sue-slider-dot sue-slider-dot-active"
         style="left:26%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot ant-slider-dot-active"
+        class="sue-slider-dot sue-slider-dot-active"
         style="left:37%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot"
+        class="sue-slider-dot"
         style="left:100%;transform:translateX(-50%)"
       />
     </div>
@@ -914,34 +914,34 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="37"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="left:37%;transform:translateX(-50%)"
       tabindex="0"
     />
     <div
-      class="ant-slider-mark"
+      class="sue-slider-mark"
     >
       <span
-        class="ant-slider-mark-text ant-slider-mark-text-active"
+        class="sue-slider-mark-text sue-slider-mark-text-active"
         style="left:0%;transform:translateX(-50%)"
       >
         0°C
       </span>
       <span
-        class="ant-slider-mark-text ant-slider-mark-text-active"
+        class="sue-slider-mark-text sue-slider-mark-text-active"
         style="left:26%;transform:translateX(-50%)"
       >
         26°C
       </span>
       <span
-        class="ant-slider-mark-text ant-slider-mark-text-active"
+        class="sue-slider-mark-text sue-slider-mark-text-active"
         style="left:37%;transform:translateX(-50%)"
       >
         37°C
       </span>
       <span
-        class="ant-slider-mark-text"
+        class="sue-slider-mark-text"
         style="left:100%;transform:translateX(-50%);color:#f50"
       >
         <strong>
@@ -951,33 +951,33 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal ant-slider-with-marks"
+    class="sue-slider css-var-test-id sue-slider-horizontal sue-slider-with-marks"
     style="margin-bottom:48px"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track ant-slider-track-1"
+      class="sue-slider-track sue-slider-track-1"
       style="left:26%;width:11%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     >
       <span
-        class="ant-slider-dot"
+        class="sue-slider-dot"
         style="left:0%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot ant-slider-dot-active"
+        class="sue-slider-dot sue-slider-dot-active"
         style="left:26%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot ant-slider-dot-active"
+        class="sue-slider-dot sue-slider-dot-active"
         style="left:37%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot"
+        class="sue-slider-dot"
         style="left:100%;transform:translateX(-50%)"
       />
     </div>
@@ -987,7 +987,7 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="26"
-      class="ant-slider-handle ant-slider-handle-1"
+      class="sue-slider-handle sue-slider-handle-1"
       role="slider"
       style="left:26%;transform:translateX(-50%)"
       tabindex="0"
@@ -998,34 +998,34 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="37"
-      class="ant-slider-handle ant-slider-handle-2"
+      class="sue-slider-handle sue-slider-handle-2"
       role="slider"
       style="left:37%;transform:translateX(-50%)"
       tabindex="0"
     />
     <div
-      class="ant-slider-mark"
+      class="sue-slider-mark"
     >
       <span
-        class="ant-slider-mark-text"
+        class="sue-slider-mark-text"
         style="left:0%;transform:translateX(-50%)"
       >
         0°C
       </span>
       <span
-        class="ant-slider-mark-text ant-slider-mark-text-active"
+        class="sue-slider-mark-text sue-slider-mark-text-active"
         style="left:26%;transform:translateX(-50%)"
       >
         26°C
       </span>
       <span
-        class="ant-slider-mark-text ant-slider-mark-text-active"
+        class="sue-slider-mark-text sue-slider-mark-text-active"
         style="left:37%;transform:translateX(-50%)"
       >
         37°C
       </span>
       <span
-        class="ant-slider-mark-text"
+        class="sue-slider-mark-text"
         style="left:100%;transform:translateX(-50%);color:#f50"
       >
         <strong>
@@ -1040,29 +1040,29 @@ Array [
     included=false
   </h4>,
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal ant-slider-with-marks"
+    class="sue-slider css-var-test-id sue-slider-horizontal sue-slider-with-marks"
     style="margin-bottom:48px"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     >
       <span
-        class="ant-slider-dot"
+        class="sue-slider-dot"
         style="left:0%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot"
+        class="sue-slider-dot"
         style="left:26%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot"
+        class="sue-slider-dot"
         style="left:37%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot"
+        class="sue-slider-dot"
         style="left:100%;transform:translateX(-50%)"
       />
     </div>
@@ -1072,34 +1072,34 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="37"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="left:37%;transform:translateX(-50%)"
       tabindex="0"
     />
     <div
-      class="ant-slider-mark"
+      class="sue-slider-mark"
     >
       <span
-        class="ant-slider-mark-text"
+        class="sue-slider-mark-text"
         style="left:0%;transform:translateX(-50%)"
       >
         0°C
       </span>
       <span
-        class="ant-slider-mark-text"
+        class="sue-slider-mark-text"
         style="left:26%;transform:translateX(-50%)"
       >
         26°C
       </span>
       <span
-        class="ant-slider-mark-text"
+        class="sue-slider-mark-text"
         style="left:37%;transform:translateX(-50%)"
       >
         37°C
       </span>
       <span
-        class="ant-slider-mark-text"
+        class="sue-slider-mark-text"
         style="left:100%;transform:translateX(-50%);color:#f50"
       >
         <strong>
@@ -1114,33 +1114,33 @@ Array [
     marks & step
   </h4>,
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal ant-slider-with-marks"
+    class="sue-slider css-var-test-id sue-slider-horizontal sue-slider-with-marks"
     style="margin-bottom:48px"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="left:0%;width:37%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     >
       <span
-        class="ant-slider-dot ant-slider-dot-active"
+        class="sue-slider-dot sue-slider-dot-active"
         style="left:0%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot ant-slider-dot-active"
+        class="sue-slider-dot sue-slider-dot-active"
         style="left:26%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot ant-slider-dot-active"
+        class="sue-slider-dot sue-slider-dot-active"
         style="left:37%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot"
+        class="sue-slider-dot"
         style="left:100%;transform:translateX(-50%)"
       />
     </div>
@@ -1150,34 +1150,34 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="37"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="left:37%;transform:translateX(-50%)"
       tabindex="0"
     />
     <div
-      class="ant-slider-mark"
+      class="sue-slider-mark"
     >
       <span
-        class="ant-slider-mark-text ant-slider-mark-text-active"
+        class="sue-slider-mark-text sue-slider-mark-text-active"
         style="left:0%;transform:translateX(-50%)"
       >
         0°C
       </span>
       <span
-        class="ant-slider-mark-text ant-slider-mark-text-active"
+        class="sue-slider-mark-text sue-slider-mark-text-active"
         style="left:26%;transform:translateX(-50%)"
       >
         26°C
       </span>
       <span
-        class="ant-slider-mark-text ant-slider-mark-text-active"
+        class="sue-slider-mark-text sue-slider-mark-text-active"
         style="left:37%;transform:translateX(-50%)"
       >
         37°C
       </span>
       <span
-        class="ant-slider-mark-text"
+        class="sue-slider-mark-text"
         style="left:100%;transform:translateX(-50%);color:#f50"
       >
         <strong>
@@ -1192,33 +1192,33 @@ Array [
     step=null
   </h4>,
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal ant-slider-with-marks"
+    class="sue-slider css-var-test-id sue-slider-horizontal sue-slider-with-marks"
     style="margin-bottom:48px"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="left:0%;width:37%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     >
       <span
-        class="ant-slider-dot ant-slider-dot-active"
+        class="sue-slider-dot sue-slider-dot-active"
         style="left:0%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot ant-slider-dot-active"
+        class="sue-slider-dot sue-slider-dot-active"
         style="left:26%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot ant-slider-dot-active"
+        class="sue-slider-dot sue-slider-dot-active"
         style="left:37%;transform:translateX(-50%)"
       />
       <span
-        class="ant-slider-dot"
+        class="sue-slider-dot"
         style="left:100%;transform:translateX(-50%)"
       />
     </div>
@@ -1228,34 +1228,34 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="37"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="left:37%;transform:translateX(-50%)"
       tabindex="0"
     />
     <div
-      class="ant-slider-mark"
+      class="sue-slider-mark"
     >
       <span
-        class="ant-slider-mark-text ant-slider-mark-text-active"
+        class="sue-slider-mark-text sue-slider-mark-text-active"
         style="left:0%;transform:translateX(-50%)"
       >
         0°C
       </span>
       <span
-        class="ant-slider-mark-text ant-slider-mark-text-active"
+        class="sue-slider-mark-text sue-slider-mark-text-active"
         style="left:26%;transform:translateX(-50%)"
       >
         26°C
       </span>
       <span
-        class="ant-slider-mark-text ant-slider-mark-text-active"
+        class="sue-slider-mark-text sue-slider-mark-text-active"
         style="left:37%;transform:translateX(-50%)"
       >
         37°C
       </span>
       <span
-        class="ant-slider-mark-text"
+        class="sue-slider-mark-text"
         style="left:100%;transform:translateX(-50%);color:#f50"
       >
         <strong>
@@ -1269,25 +1269,25 @@ Array [
 
 exports[`renders components/slider/demo/multiple.tsx correctly 1`] = `
 <div
-  class="ant-slider css-var-test-id ant-slider-horizontal"
+  class="sue-slider css-var-test-id sue-slider-horizontal"
 >
   <div
-    class="ant-slider-rail"
+    class="sue-slider-rail"
   />
   <div
-    class="ant-slider-tracks"
+    class="sue-slider-tracks"
     style="left:0%;width:20%;background:linear-gradient(to right, rgb(135,208,104) 0%, rgb(159,207,123) 100%)"
   />
   <div
-    class="ant-slider-track ant-slider-track-1"
+    class="sue-slider-track sue-slider-track-1"
     style="left:0%;width:10%;background:transparent"
   />
   <div
-    class="ant-slider-track ant-slider-track-2"
+    class="sue-slider-track sue-slider-track-2"
     style="left:10%;width:10%;background:transparent"
   />
   <div
-    class="ant-slider-step"
+    class="sue-slider-step"
   />
   <div
     aria-disabled="false"
@@ -1295,7 +1295,7 @@ exports[`renders components/slider/demo/multiple.tsx correctly 1`] = `
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="0"
-    class="ant-slider-handle ant-slider-handle-1"
+    class="sue-slider-handle sue-slider-handle-1"
     role="slider"
     style="left:0%;transform:translateX(-50%)"
     tabindex="0"
@@ -1306,7 +1306,7 @@ exports[`renders components/slider/demo/multiple.tsx correctly 1`] = `
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="10"
-    class="ant-slider-handle ant-slider-handle-2"
+    class="sue-slider-handle sue-slider-handle-2"
     role="slider"
     style="left:10%;transform:translateX(-50%)"
     tabindex="0"
@@ -1317,7 +1317,7 @@ exports[`renders components/slider/demo/multiple.tsx correctly 1`] = `
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="20"
-    class="ant-slider-handle ant-slider-handle-3"
+    class="sue-slider-handle sue-slider-handle-3"
     role="slider"
     style="left:20%;transform:translateX(-50%)"
     tabindex="0"
@@ -1328,17 +1328,17 @@ exports[`renders components/slider/demo/multiple.tsx correctly 1`] = `
 exports[`renders components/slider/demo/reverse.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="right:0%;width:30%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -1346,24 +1346,24 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="30"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="right:30%;transform:translateX(50%)"
       tabindex="0"
     />
   </div>,
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track ant-slider-track-1"
+      class="sue-slider-track sue-slider-track-1"
       style="right:20%;width:30%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -1371,7 +1371,7 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="20"
-      class="ant-slider-handle ant-slider-handle-1"
+      class="sue-slider-handle sue-slider-handle-1"
       role="slider"
       style="right:20%;transform:translateX(50%)"
       tabindex="0"
@@ -1382,7 +1382,7 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-slider-handle ant-slider-handle-2"
+      class="sue-slider-handle sue-slider-handle-2"
       role="slider"
       style="right:50%;transform:translateX(50%)"
       tabindex="0"
@@ -1391,21 +1391,21 @@ Array [
   Reversed: ,
   <button
     aria-checked="true"
-    class="ant-switch ant-switch-small css-var-test-id ant-switch-checked"
+    class="sue-switch sue-switch-small css-var-test-id sue-switch-checked"
     role="switch"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       />
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       />
     </span>
   </button>,
@@ -1414,20 +1414,20 @@ Array [
 
 exports[`renders components/slider/demo/style-class.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-slider acss-1pw5qi4 css-var-test-id ant-slider-horizontal"
+    class="sue-slider acss-1pw5qi4 css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="left:0%;width:30%;background-image:linear-gradient(180deg, #91caff, #1677ff)"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -1435,25 +1435,25 @@ exports[`renders components/slider/demo/style-class.tsx correctly 1`] = `
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="30"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="left:30%;transform:translateX(-50%);border-color:#1677ff;box-shadow:0 2px 8px #1677ff"
       tabindex="0"
     />
   </div>
   <div
-    class="ant-slider acss-jrq36w css-var-test-id ant-slider-vertical"
+    class="sue-slider acss-jrq36w css-var-test-id sue-slider-vertical"
     style="height:300px"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="top:0%;height:30%;background-image:linear-gradient(180deg, #722cc0, #722ed1)"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -1461,7 +1461,7 @@ exports[`renders components/slider/demo/style-class.tsx correctly 1`] = `
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="30"
-      class="ant-slider-handle acss-4cyuny"
+      class="sue-slider-handle acss-4cyuny"
       role="slider"
       style="top:30%;transform:translateY(-50%);border-color:#722ed1;box-shadow:0 2px 8px #722ed1"
       tabindex="0"
@@ -1473,17 +1473,17 @@ exports[`renders components/slider/demo/style-class.tsx correctly 1`] = `
 exports[`renders components/slider/demo/tip-formatter.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="left:0%;width:0%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -1491,24 +1491,24 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="0"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="left:0%;transform:translateX(-50%)"
       tabindex="0"
     />
   </div>,
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="left:0%;width:0%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -1516,7 +1516,7 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="0"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="left:0%;transform:translateX(-50%)"
       tabindex="0"
@@ -1531,17 +1531,17 @@ Array [
     style="display:inline-block;height:300px;margin-inline-start:70px"
   >
     <div
-      class="ant-slider css-var-test-id ant-slider-vertical"
+      class="sue-slider css-var-test-id sue-slider-vertical"
     >
       <div
-        class="ant-slider-rail"
+        class="sue-slider-rail"
       />
       <div
-        class="ant-slider-track"
+        class="sue-slider-track"
         style="bottom:0%;height:30%"
       />
       <div
-        class="ant-slider-step"
+        class="sue-slider-step"
       />
       <div
         aria-disabled="false"
@@ -1549,7 +1549,7 @@ Array [
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="30"
-        class="ant-slider-handle"
+        class="sue-slider-handle"
         role="slider"
         style="bottom:30%;transform:translateY(50%)"
         tabindex="0"
@@ -1560,17 +1560,17 @@ Array [
     style="display:inline-block;height:300px;margin-inline-start:70px"
   >
     <div
-      class="ant-slider css-var-test-id ant-slider-vertical"
+      class="sue-slider css-var-test-id sue-slider-vertical"
     >
       <div
-        class="ant-slider-rail"
+        class="sue-slider-rail"
       />
       <div
-        class="ant-slider-track ant-slider-track-1"
+        class="sue-slider-track sue-slider-track-1"
         style="bottom:20%;height:30%"
       />
       <div
-        class="ant-slider-step"
+        class="sue-slider-step"
       />
       <div
         aria-disabled="false"
@@ -1578,7 +1578,7 @@ Array [
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="20"
-        class="ant-slider-handle ant-slider-handle-1"
+        class="sue-slider-handle sue-slider-handle-1"
         role="slider"
         style="bottom:20%;transform:translateY(50%)"
         tabindex="0"
@@ -1589,7 +1589,7 @@ Array [
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-slider-handle ant-slider-handle-2"
+        class="sue-slider-handle sue-slider-handle-2"
         role="slider"
         style="bottom:50%;transform:translateY(50%)"
         tabindex="0"
@@ -1600,32 +1600,32 @@ Array [
     style="display:inline-block;height:300px;margin-inline-start:70px"
   >
     <div
-      class="ant-slider css-var-test-id ant-slider-vertical ant-slider-with-marks"
+      class="sue-slider css-var-test-id sue-slider-vertical sue-slider-with-marks"
     >
       <div
-        class="ant-slider-rail"
+        class="sue-slider-rail"
       />
       <div
-        class="ant-slider-track ant-slider-track-1"
+        class="sue-slider-track sue-slider-track-1"
         style="bottom:26%;height:11%"
       />
       <div
-        class="ant-slider-step"
+        class="sue-slider-step"
       >
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="bottom:0%;transform:translateY(50%)"
         />
         <span
-          class="ant-slider-dot ant-slider-dot-active"
+          class="sue-slider-dot sue-slider-dot-active"
           style="bottom:26%;transform:translateY(50%)"
         />
         <span
-          class="ant-slider-dot ant-slider-dot-active"
+          class="sue-slider-dot sue-slider-dot-active"
           style="bottom:37%;transform:translateY(50%)"
         />
         <span
-          class="ant-slider-dot"
+          class="sue-slider-dot"
           style="bottom:100%;transform:translateY(50%)"
         />
       </div>
@@ -1635,7 +1635,7 @@ Array [
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="26"
-        class="ant-slider-handle ant-slider-handle-1"
+        class="sue-slider-handle sue-slider-handle-1"
         role="slider"
         style="bottom:26%;transform:translateY(50%)"
         tabindex="0"
@@ -1646,34 +1646,34 @@ Array [
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="37"
-        class="ant-slider-handle ant-slider-handle-2"
+        class="sue-slider-handle sue-slider-handle-2"
         role="slider"
         style="bottom:37%;transform:translateY(50%)"
         tabindex="0"
       />
       <div
-        class="ant-slider-mark"
+        class="sue-slider-mark"
       >
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="bottom:0%;transform:translateY(50%)"
         >
           0°C
         </span>
         <span
-          class="ant-slider-mark-text ant-slider-mark-text-active"
+          class="sue-slider-mark-text sue-slider-mark-text-active"
           style="bottom:26%;transform:translateY(50%)"
         >
           26°C
         </span>
         <span
-          class="ant-slider-mark-text ant-slider-mark-text-active"
+          class="sue-slider-mark-text sue-slider-mark-text-active"
           style="bottom:37%;transform:translateY(50%)"
         >
           37°C
         </span>
         <span
-          class="ant-slider-mark-text"
+          class="sue-slider-mark-text"
           style="bottom:100%;transform:translateY(50%);color:#f50"
         >
           <strong>

@@ -5,55 +5,55 @@ Array [
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented css-var-test-id"
+    class="sue-segmented css-var-test-id"
     role="radiogroup"
     style="margin-bottom: 24px;"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Show"
         >
           Show
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Hide"
         >
           Hide
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Center"
         >
           Center
@@ -62,15 +62,15 @@ Array [
     </div>
   </div>,
   <div
-    class="demo ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-center ant-flex-vertical"
+    class="demo sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center sue-flex-vertical"
   >
     <div
-      class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-center"
+      class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
       style="white-space: nowrap;"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width: 80px; margin: 4px;"
         type="button"
       >
@@ -79,19 +79,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-topLeft"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-topLeft"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -102,7 +102,7 @@ Array [
       </div>
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width: 80px; margin: 4px;"
         type="button"
       >
@@ -111,19 +111,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -134,7 +134,7 @@ Array [
       </div>
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width: 80px; margin: 4px;"
         type="button"
       >
@@ -143,19 +143,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-topRight"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-topRight"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -166,15 +166,15 @@ Array [
       </div>
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between"
+      class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
       style="width: 432px;"
     >
       <div
-        class="ant-flex css-var-test-id ant-flex-align-center ant-flex-vertical"
+        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-vertical"
       >
         <button
           aria-describedby="test-id"
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="width: 80px; margin: 4px;"
           type="button"
         >
@@ -183,19 +183,19 @@ Array [
           </span>
         </button>
         <div
-          class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-leftTop"
+          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-leftTop"
           style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
         >
           <div
-            class="ant-tooltip-arrow"
+            class="sue-tooltip-arrow"
             style="position: absolute;"
           >
             <span
-              class="ant-tooltip-arrow-content"
+              class="sue-tooltip-arrow-content"
             />
           </div>
           <div
-            class="ant-tooltip-container"
+            class="sue-tooltip-container"
             id="test-id"
             role="tooltip"
           >
@@ -206,7 +206,7 @@ Array [
         </div>
         <button
           aria-describedby="test-id"
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="width: 80px; margin: 4px;"
           type="button"
         >
@@ -215,19 +215,19 @@ Array [
           </span>
         </button>
         <div
-          class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-left"
+          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-left"
           style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
         >
           <div
-            class="ant-tooltip-arrow"
+            class="sue-tooltip-arrow"
             style="position: absolute; top: 0px; right: 0px;"
           >
             <span
-              class="ant-tooltip-arrow-content"
+              class="sue-tooltip-arrow-content"
             />
           </div>
           <div
-            class="ant-tooltip-container"
+            class="sue-tooltip-container"
             id="test-id"
             role="tooltip"
           >
@@ -238,7 +238,7 @@ Array [
         </div>
         <button
           aria-describedby="test-id"
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="width: 80px; margin: 4px;"
           type="button"
         >
@@ -247,19 +247,19 @@ Array [
           </span>
         </button>
         <div
-          class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-leftBottom"
+          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-leftBottom"
           style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
         >
           <div
-            class="ant-tooltip-arrow"
+            class="sue-tooltip-arrow"
             style="position: absolute;"
           >
             <span
-              class="ant-tooltip-arrow-content"
+              class="sue-tooltip-arrow-content"
             />
           </div>
           <div
-            class="ant-tooltip-container"
+            class="sue-tooltip-container"
             id="test-id"
             role="tooltip"
           >
@@ -270,11 +270,11 @@ Array [
         </div>
       </div>
       <div
-        class="ant-flex css-var-test-id ant-flex-align-center ant-flex-vertical"
+        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-vertical"
       >
         <button
           aria-describedby="test-id"
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="width: 80px; margin: 4px;"
           type="button"
         >
@@ -283,19 +283,19 @@ Array [
           </span>
         </button>
         <div
-          class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-rightTop"
+          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-rightTop"
           style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
         >
           <div
-            class="ant-tooltip-arrow"
+            class="sue-tooltip-arrow"
             style="position: absolute;"
           >
             <span
-              class="ant-tooltip-arrow-content"
+              class="sue-tooltip-arrow-content"
             />
           </div>
           <div
-            class="ant-tooltip-container"
+            class="sue-tooltip-container"
             id="test-id"
             role="tooltip"
           >
@@ -306,7 +306,7 @@ Array [
         </div>
         <button
           aria-describedby="test-id"
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="width: 80px; margin: 4px;"
           type="button"
         >
@@ -315,19 +315,19 @@ Array [
           </span>
         </button>
         <div
-          class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-right"
+          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-right"
           style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
         >
           <div
-            class="ant-tooltip-arrow"
+            class="sue-tooltip-arrow"
             style="position: absolute; top: 0px; left: 0px;"
           >
             <span
-              class="ant-tooltip-arrow-content"
+              class="sue-tooltip-arrow-content"
             />
           </div>
           <div
-            class="ant-tooltip-container"
+            class="sue-tooltip-container"
             id="test-id"
             role="tooltip"
           >
@@ -338,7 +338,7 @@ Array [
         </div>
         <button
           aria-describedby="test-id"
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="width: 80px; margin: 4px;"
           type="button"
         >
@@ -347,19 +347,19 @@ Array [
           </span>
         </button>
         <div
-          class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-rightBottom"
+          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-rightBottom"
           style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
         >
           <div
-            class="ant-tooltip-arrow"
+            class="sue-tooltip-arrow"
             style="position: absolute;"
           >
             <span
-              class="ant-tooltip-arrow-content"
+              class="sue-tooltip-arrow-content"
             />
           </div>
           <div
-            class="ant-tooltip-container"
+            class="sue-tooltip-container"
             id="test-id"
             role="tooltip"
           >
@@ -371,12 +371,12 @@ Array [
       </div>
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-center"
+      class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
       style="white-space: nowrap;"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width: 80px; margin: 4px;"
         type="button"
       >
@@ -385,19 +385,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-bottomLeft"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-bottomLeft"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -408,7 +408,7 @@ Array [
       </div>
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width: 80px; margin: 4px;"
         type="button"
       >
@@ -417,19 +417,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-bottom"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-bottom"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; top: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -440,7 +440,7 @@ Array [
       </div>
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width: 80px; margin: 4px;"
         type="button"
       >
@@ -449,19 +449,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-bottomRight"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-bottomRight"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -479,14 +479,14 @@ exports[`renders components/tooltip/demo/arrow.tsx extend context correctly 2`] 
 
 exports[`renders components/tooltip/demo/arrow-point-at-center.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <button
       aria-describedby="test-id"
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       type="button"
     >
       <span>
@@ -494,19 +494,19 @@ exports[`renders components/tooltip/demo/arrow-point-at-center.tsx extend contex
       </span>
     </button>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-topLeft"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-topLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -515,11 +515,11 @@ exports[`renders components/tooltip/demo/arrow-point-at-center.tsx extend contex
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <button
       aria-describedby="test-id"
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       type="button"
     >
       <span>
@@ -527,19 +527,19 @@ exports[`renders components/tooltip/demo/arrow-point-at-center.tsx extend contex
       </span>
     </button>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-topLeft"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-topLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -557,7 +557,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context
   style="display: flex; flex-direction: column; row-gap: 16px;"
 >
   <h5
-    class="ant-typography css-var-test-id"
+    class="sue-typography css-var-test-id"
   >
     With \`getPopupContainer\`
   </h5>
@@ -569,7 +569,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -577,19 +577,19 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-left"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-left"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; top: 0px; right: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -598,7 +598,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context
       </div>
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -606,19 +606,19 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-left"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-left"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; top: 0px; right: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -628,7 +628,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context
     </div>
   </div>
   <h5
-    class="ant-typography css-var-test-id"
+    class="sue-typography css-var-test-id"
   >
     Without \`getPopupContainer\`
   </h5>
@@ -640,7 +640,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -648,19 +648,19 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-left"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-left"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; top: 0px; right: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -669,7 +669,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context
       </div>
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -677,19 +677,19 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-left"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-left"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; top: 0px; right: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -711,19 +711,19 @@ Array [
     Tooltip will show on mouse enter.
   </span>,
   <div
-    class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+    class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div
-      class="ant-tooltip-arrow"
+      class="sue-tooltip-arrow"
       style="position: absolute; bottom: 0px; left: 0px;"
     >
       <span
-        class="ant-tooltip-arrow-content"
+        class="sue-tooltip-arrow-content"
       />
     </div>
     <div
-      class="ant-tooltip-container"
+      class="sue-tooltip-container"
       id="test-id"
       role="tooltip"
     >
@@ -738,31 +738,31 @@ exports[`renders components/tooltip/demo/basic.tsx extend context correctly 2`] 
 exports[`renders components/tooltip/demo/colorful.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Presets
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="flex-wrap: wrap;"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -770,19 +770,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-pink ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-pink sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -791,11 +791,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -803,19 +803,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-red ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-red sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -824,11 +824,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -836,19 +836,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-yellow ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-yellow sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -857,11 +857,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -869,19 +869,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-orange ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-orange sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -890,11 +890,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -902,19 +902,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-cyan ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-cyan sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -923,11 +923,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -935,19 +935,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-green ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-green sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -956,11 +956,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -968,19 +968,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-blue ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-blue sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -989,11 +989,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -1001,19 +1001,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-purple ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-purple sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -1022,11 +1022,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -1034,19 +1034,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-geekblue ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-geekblue sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -1055,11 +1055,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -1067,19 +1067,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-magenta ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-magenta sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -1088,11 +1088,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -1100,19 +1100,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-volcano ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-volcano sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -1121,11 +1121,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -1133,19 +1133,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-gold ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-gold sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -1154,11 +1154,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -1166,19 +1166,19 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-lime ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-lime sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -1188,31 +1188,31 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Custom
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="flex-wrap: wrap;"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -1220,33 +1220,33 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
-        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; --ant-tooltip-arrow-background-color: #f50;"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
+        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; --sue-tooltip-arrow-background-color: #f50;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
-          style="background: rgb(255, 85, 0); --ant-tooltip-overlay-color: #FFF;"
+          style="background: rgb(255, 85, 0); --sue-tooltip-overlay-color: #FFF;"
         >
           prompt text
         </div>
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -1254,33 +1254,33 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
-        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; --ant-tooltip-arrow-background-color: #2db7f5;"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
+        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; --sue-tooltip-arrow-background-color: #2db7f5;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
-          style="background: rgb(45, 183, 245); --ant-tooltip-overlay-color: #000;"
+          style="background: rgb(45, 183, 245); --sue-tooltip-overlay-color: #000;"
         >
           prompt text
         </div>
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -1288,33 +1288,33 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
-        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; --ant-tooltip-arrow-background-color: #87d068;"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
+        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; --sue-tooltip-arrow-background-color: #87d068;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
-          style="background: rgb(135, 208, 104); --ant-tooltip-overlay-color: #000;"
+          style="background: rgb(135, 208, 104); --sue-tooltip-overlay-color: #000;"
         >
           prompt text
         </div>
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -1322,22 +1322,22 @@ Array [
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
-        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; --ant-tooltip-arrow-background-color: #108ee9;"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
+        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; --sue-tooltip-arrow-background-color: #108ee9;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
-          style="background: rgb(16, 142, 233); --ant-tooltip-overlay-color: #FFF;"
+          style="background: rgb(16, 142, 233); --sue-tooltip-overlay-color: #FFF;"
         >
           prompt text
         </div>
@@ -1357,19 +1357,19 @@ Array [
     Dom will destroyed when Tooltip close
   </span>,
   <div
-    class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+    class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div
-      class="ant-tooltip-arrow"
+      class="sue-tooltip-arrow"
       style="position: absolute; bottom: 0px; left: 0px;"
     >
       <span
-        class="ant-tooltip-arrow-content"
+        class="sue-tooltip-arrow-content"
       />
     </div>
     <div
-      class="ant-tooltip-container"
+      class="sue-tooltip-container"
       id="test-id"
       role="tooltip"
     >
@@ -1385,7 +1385,7 @@ exports[`renders components/tooltip/demo/disabled.tsx extend context correctly 1
 Array [
   <button
     aria-describedby="test-id"
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -1393,19 +1393,19 @@ Array [
     </span>
   </button>,
   <div
-    class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+    class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div
-      class="ant-tooltip-arrow"
+      class="sue-tooltip-arrow"
       style="position: absolute; bottom: 0px; left: 0px;"
     >
       <span
-        class="ant-tooltip-arrow-content"
+        class="sue-tooltip-arrow-content"
       />
     </div>
     <div
-      class="ant-tooltip-container"
+      class="sue-tooltip-container"
       id="test-id"
       role="tooltip"
     />
@@ -1417,14 +1417,14 @@ exports[`renders components/tooltip/demo/disabled.tsx extend context correctly 2
 
 exports[`renders components/tooltip/demo/disabled-children.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <button
       aria-describedby="test-id"
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       disabled=""
       type="button"
     >
@@ -1433,19 +1433,19 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
       </span>
     </button>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute; bottom: 0px; left: 0px;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -1454,30 +1454,30 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <input
       aria-describedby="test-id"
-      class="ant-input ant-input-disabled ant-input-outlined css-var-test-id ant-input-css-var"
+      class="sue-input sue-input-disabled sue-input-outlined css-var-test-id sue-input-css-var"
       disabled=""
       placeholder="disabled"
       type="text"
       value=""
     />
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute; bottom: 0px; left: 0px;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -1486,15 +1486,15 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined ant-input-number-without-controls ant-input-number-disabled"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined sue-input-number-without-controls sue-input-number-disabled"
     >
       <input
         aria-describedby="test-id"
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         disabled=""
         role="spinbutton"
         step="1"
@@ -1502,19 +1502,19 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
       />
     </div>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute; bottom: 0px; left: 0px;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -1523,36 +1523,36 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <label
-      class="ant-checkbox-wrapper ant-checkbox-wrapper-disabled css-var-test-id ant-checkbox-css-var"
+      class="sue-checkbox-wrapper sue-checkbox-wrapper-disabled css-var-test-id sue-checkbox-css-var"
     >
       <span
-        class="ant-checkbox ant-wave-target ant-checkbox-disabled"
+        class="sue-checkbox sue-wave-target sue-checkbox-disabled"
       >
         <input
           aria-describedby="test-id"
-          class="ant-checkbox-input"
+          class="sue-checkbox-input"
           disabled=""
           type="checkbox"
         />
       </span>
     </label>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute; bottom: 0px; left: 0px;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -1561,16 +1561,16 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility: visible;"
         />
         <input
@@ -1579,7 +1579,7 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           disabled=""
           id="test-id"
           readonly=""
@@ -1589,11 +1589,11 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -1613,20 +1613,20 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
       </div>
     </div>
     <div
-      class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"
+      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1150;"
     >
       <div>
         <div
-          class="ant-select-item-empty"
+          class="sue-select-item-empty"
           id="test-id_list"
           role="listbox"
         >
           <div
-            class="css-var-test-id ant-empty ant-empty-normal ant-empty-small"
+            class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
           >
             <div
-              class="ant-empty-image"
+              class="sue-empty-image"
             >
               <svg
                 height="41"
@@ -1665,7 +1665,7 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
               </svg>
             </div>
             <div
-              class="ant-empty-description"
+              class="sue-empty-description"
             >
               No data
             </div>
@@ -1674,19 +1674,19 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
       </div>
     </div>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute; bottom: 0px; left: 0px;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -1701,15 +1701,15 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
 
 exports[`renders components/tooltip/demo/placement.tsx extend context correctly 1`] = `
 <div
-  class="demo ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-center ant-flex-vertical"
+  class="demo sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center sue-flex-vertical"
 >
   <div
-    class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-center"
+    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
     style="white-space: nowrap;"
   >
     <button
       aria-describedby="test-id"
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       style="width: 80px; margin: 4px;"
       type="button"
     >
@@ -1718,19 +1718,19 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
       </span>
     </button>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-topLeft"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-topLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -1741,7 +1741,7 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
     </div>
     <button
       aria-describedby="test-id"
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       style="width: 80px; margin: 4px;"
       type="button"
     >
@@ -1750,19 +1750,19 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
       </span>
     </button>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute; bottom: 0px; left: 0px;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -1773,7 +1773,7 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
     </div>
     <button
       aria-describedby="test-id"
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       style="width: 80px; margin: 4px;"
       type="button"
     >
@@ -1782,19 +1782,19 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
       </span>
     </button>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-topRight"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-topRight"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -1805,15 +1805,15 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between"
+    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
     style="width: 432px;"
   >
     <div
-      class="ant-flex css-var-test-id ant-flex-align-center ant-flex-vertical"
+      class="sue-flex css-var-test-id sue-flex-align-center sue-flex-vertical"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width: 80px; margin: 4px;"
         type="button"
       >
@@ -1822,19 +1822,19 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-leftTop"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-leftTop"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -1845,7 +1845,7 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
       </div>
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width: 80px; margin: 4px;"
         type="button"
       >
@@ -1854,19 +1854,19 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-left"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-left"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; top: 0px; right: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -1877,7 +1877,7 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
       </div>
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width: 80px; margin: 4px;"
         type="button"
       >
@@ -1886,19 +1886,19 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-leftBottom"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-leftBottom"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -1909,11 +1909,11 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
       </div>
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-align-center ant-flex-vertical"
+      class="sue-flex css-var-test-id sue-flex-align-center sue-flex-vertical"
     >
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width: 80px; margin: 4px;"
         type="button"
       >
@@ -1922,19 +1922,19 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-rightTop"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-rightTop"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -1945,7 +1945,7 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
       </div>
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width: 80px; margin: 4px;"
         type="button"
       >
@@ -1954,19 +1954,19 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-right"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-right"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; top: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -1977,7 +1977,7 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
       </div>
       <button
         aria-describedby="test-id"
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width: 80px; margin: 4px;"
         type="button"
       >
@@ -1986,19 +1986,19 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
         </span>
       </button>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-rightBottom"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-rightBottom"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -2010,12 +2010,12 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-center"
+    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
     style="white-space: nowrap;"
   >
     <button
       aria-describedby="test-id"
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       style="width: 80px; margin: 4px;"
       type="button"
     >
@@ -2024,19 +2024,19 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
       </span>
     </button>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-bottomLeft"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-bottomLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -2047,7 +2047,7 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
     </div>
     <button
       aria-describedby="test-id"
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       style="width: 80px; margin: 4px;"
       type="button"
     >
@@ -2056,19 +2056,19 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
       </span>
     </button>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-bottom"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-bottom"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute; top: 0px; left: 0px;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -2079,7 +2079,7 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
     </div>
     <button
       aria-describedby="test-id"
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       style="width: 80px; margin: 4px;"
       type="button"
     >
@@ -2088,19 +2088,19 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
       </span>
     </button>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-bottomRight"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-bottomRight"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -2118,41 +2118,41 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
 exports[`renders components/tooltip/demo/render-panel.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-tooltip-css-var css-var-test-id ant-tooltip ant-tooltip-pure ant-tooltip-placement-top ant-tooltip-pink"
+    class="sue-tooltip-css-var css-var-test-id sue-tooltip sue-tooltip-pure sue-tooltip-placement-top sue-tooltip-pink"
   >
     <div
-      class="ant-tooltip-arrow"
+      class="sue-tooltip-arrow"
     />
     <div
-      class="ant-tooltip-container"
+      class="sue-tooltip-container"
       role="tooltip"
     >
       Hello, Pink Pure Panel!
     </div>
   </div>,
   <div
-    class="ant-tooltip-css-var css-var-test-id ant-tooltip ant-tooltip-pure ant-tooltip-placement-top"
-    style="--ant-tooltip-arrow-background-color: #f50;"
+    class="sue-tooltip-css-var css-var-test-id sue-tooltip sue-tooltip-pure sue-tooltip-placement-top"
+    style="--sue-tooltip-arrow-background-color: #f50;"
   >
     <div
-      class="ant-tooltip-arrow"
+      class="sue-tooltip-arrow"
     />
     <div
-      class="ant-tooltip-container"
+      class="sue-tooltip-container"
       role="tooltip"
-      style="background: rgb(255, 85, 0); --ant-tooltip-overlay-color: #FFF;"
+      style="background: rgb(255, 85, 0); --sue-tooltip-overlay-color: #FFF;"
     >
       Hello, Customize Color Pure Panel!
     </div>
   </div>,
   <div
-    class="ant-tooltip-css-var css-var-test-id ant-tooltip ant-tooltip-pure ant-tooltip-placement-bottomLeft"
+    class="sue-tooltip-css-var css-var-test-id sue-tooltip sue-tooltip-pure sue-tooltip-placement-bottomLeft"
   >
     <div
-      class="ant-tooltip-arrow"
+      class="sue-tooltip-arrow"
     />
     <div
-      class="ant-tooltip-container"
+      class="sue-tooltip-container"
       role="tooltip"
       style="width: 200px;"
     >
@@ -2166,14 +2166,14 @@ exports[`renders components/tooltip/demo/render-panel.tsx extend context correct
 
 exports[`renders components/tooltip/demo/smooth-transition.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
 >
   <div
-    class="ant-flex css-var-test-id ant-flex-justify-center ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-justify-center sue-flex-gap-small"
   >
     <button
       aria-describedby="test-id"
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -2182,7 +2182,7 @@ exports[`renders components/tooltip/demo/smooth-transition.tsx extend context co
     </button>
     <button
       aria-describedby="test-id"
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -2191,11 +2191,11 @@ exports[`renders components/tooltip/demo/smooth-transition.tsx extend context co
     </button>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-justify-center ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-justify-center sue-flex-gap-small"
   >
     <button
       aria-describedby="test-id"
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -2204,7 +2204,7 @@ exports[`renders components/tooltip/demo/smooth-transition.tsx extend context co
     </button>
     <button
       aria-describedby="test-id"
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -2219,11 +2219,11 @@ exports[`renders components/tooltip/demo/smooth-transition.tsx extend context co
 
 exports[`renders components/tooltip/demo/style-class.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-gap-medium"
+  class="sue-flex css-var-test-id sue-flex-gap-medium"
 >
   <button
     aria-describedby="test-id"
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -2231,11 +2231,11 @@ exports[`renders components/tooltip/demo/style-class.tsx extend context correctl
     </span>
   </button>
   <div
-    class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+    class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div
-      class="ant-tooltip-container acss-ven0qr"
+      class="sue-tooltip-container acss-ven0qr"
       id="test-id"
       role="tooltip"
       style="border-radius: 12px; box-shadow: inset 0 0 8px #ccc;"
@@ -2245,7 +2245,7 @@ exports[`renders components/tooltip/demo/style-class.tsx extend context correctl
   </div>
   <button
     aria-describedby="test-id"
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -2253,11 +2253,11 @@ exports[`renders components/tooltip/demo/style-class.tsx extend context correctl
     </span>
   </button>
   <div
-    class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+    class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div
-      class="ant-tooltip-container acss-ven0qr"
+      class="sue-tooltip-container acss-ven0qr"
       id="test-id"
       role="tooltip"
       style="background-color: rgba(53, 71, 125, 0.8); padding: 12px; color: rgb(255, 255, 255); border-radius: 4px;"
@@ -2278,19 +2278,19 @@ Array [
     This text is inside a component with the necessary events exposed.
   </span>,
   <div
-    class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+    class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div
-      class="ant-tooltip-arrow"
+      class="sue-tooltip-arrow"
       style="position: absolute; bottom: 0px; left: 0px;"
     >
       <span
-        class="ant-tooltip-arrow-content"
+        class="sue-tooltip-arrow-content"
       />
     </div>
     <div
-      class="ant-tooltip-container"
+      class="sue-tooltip-container"
       id="test-id"
       role="tooltip"
     >

@@ -9,7 +9,7 @@ You can control the rendering logic of the QR code in different states through t
 
 <script setup lang="ts">
 
-const value = 'https://antdv-next.com'
+const value = '#'
 </script>
 
 <template>

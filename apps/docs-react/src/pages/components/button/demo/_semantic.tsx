@@ -33,7 +33,7 @@ const App: React.FC = () => {
       ]}
     >
       <Button type="primary" icon={<Hexagon  />}>
-        Ant Design
+        Sue Design
       </Button>
     </SemanticPreview>
   );

@@ -31,7 +31,6 @@ describe('Breadcrumb', () => {
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
-  // https://github.com/ant-design/ant-design/issues/5015
   it('should not display Breadcrumb Item when its children is falsy', () => {
     const { asFragment } = render(
       <Breadcrumb
@@ -49,7 +48,6 @@ describe('Breadcrumb', () => {
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
-  // https://github.com/ant-design/ant-design/issues/5542
   it('should render a menu', () => {
     const items: ItemType[] = [
       {
@@ -128,7 +126,7 @@ describe('Breadcrumb', () => {
       />,
     );
 
-    const item = container.querySelector<HTMLElement>('.ant-dropdown-menu-item');
+    const item = container.querySelector<HTMLElement>('.sue-dropdown-menu-item');
 
     expect(item?.getAttribute('data-menu-id')?.endsWith(key)).toBeTruthy();
   });
@@ -146,8 +144,8 @@ describe('Breadcrumb', () => {
         ]}
       />,
     );
-    expect(container.querySelectorAll('.ant-breadcrumb-link')[0].textContent).toBe('0');
-    expect(container.querySelectorAll('.ant-breadcrumb-link')[1].textContent).toBe('0');
+    expect(container.querySelectorAll('.sue-breadcrumb-link')[0].textContent).toBe('0');
+    expect(container.querySelectorAll('.sue-breadcrumb-link')[1].textContent).toBe('0');
     expect(container.firstChild).toMatchSnapshot();
   });
 
@@ -195,7 +193,7 @@ describe('Breadcrumb', () => {
         ]}
       />,
     );
-    expect(document.querySelector('.ant-dropdown')).toBeTruthy();
+    expect(document.querySelector('.sue-dropdown')).toBeTruthy();
   });
 
   it('should support custom dropdownIcon', () => {
@@ -310,9 +308,9 @@ describe('Breadcrumb', () => {
       />,
     );
 
-    const root = container.querySelector<HTMLElement>('.ant-breadcrumb');
+    const root = container.querySelector<HTMLElement>('.sue-breadcrumb');
     const item = container.querySelector<HTMLElement>('.custom-item');
-    const separator = container.querySelector<HTMLElement>('.ant-breadcrumb-separator');
+    const separator = container.querySelector<HTMLElement>('.sue-breadcrumb-separator');
 
     expect(root).toHaveClass(customClassNames.root);
     expect(item).toHaveClass(customClassNames.item);

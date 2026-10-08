@@ -2,27 +2,27 @@
 
 exports[`TreeSelect TreeSelect Custom Icons should support customized icons 1`] = `
 <div
-  class="ant-select ant-tree-select ant-select-outlined css-var-root ant-select-css-var ant-tree-select-css-var ant-select-multiple ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-tree-select sue-select-outlined css-var-root sue-select-css-var sue-tree-select-css-var sue-select-multiple sue-select-allow-clear sue-select-show-arrow sue-select-show-search"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-content-item"
+      class="sue-select-content-item"
       style="opacity: 1;"
     >
       <span
-        class="ant-select-selection-item"
+        class="sue-select-selection-item"
         title="my leaf"
       >
         <span
-          class="ant-select-selection-item-content"
+          class="sue-select-selection-item-content"
         >
           my leaf
         </span>
         <span
           aria-hidden="true"
-          class="ant-select-selection-item-remove"
+          class="sue-select-selection-item-remove"
           style="user-select: none;"
           unselectable="on"
         >
@@ -33,21 +33,21 @@ exports[`TreeSelect TreeSelect Custom Icons should support customized icons 1`] 
       </span>
     </div>
     <div
-      class="ant-select-content-item"
+      class="sue-select-content-item"
       style="opacity: 1;"
     >
       <span
-        class="ant-select-selection-item"
+        class="sue-select-selection-item"
         title="your leaf"
       >
         <span
-          class="ant-select-selection-item-content"
+          class="sue-select-selection-item-content"
         >
           your leaf
         </span>
         <span
           aria-hidden="true"
-          class="ant-select-selection-item-remove"
+          class="sue-select-selection-item-remove"
           style="user-select: none;"
           unselectable="on"
         >
@@ -58,7 +58,7 @@ exports[`TreeSelect TreeSelect Custom Icons should support customized icons 1`] 
       </span>
     </div>
     <div
-      class="ant-select-content-item ant-select-content-item-suffix"
+      class="sue-select-content-item sue-select-content-item-suffix"
       style="opacity: 1;"
     >
       <input
@@ -66,7 +66,7 @@ exports[`TreeSelect TreeSelect Custom Icons should support customized icons 1`] 
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         style="--select-input-width: 0;"
@@ -76,11 +76,11 @@ exports[`TreeSelect TreeSelect Custom Icons should support customized icons 1`] 
     </div>
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -99,7 +99,7 @@ exports[`TreeSelect TreeSelect Custom Icons should support customized icons 1`] 
     </span>
   </div>
   <div
-    class="ant-select-clear"
+    class="sue-select-clear"
   >
     <span>
       clear
@@ -110,13 +110,13 @@ exports[`TreeSelect TreeSelect Custom Icons should support customized icons 1`] 
 
 exports[`TreeSelect rtl render component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-select ant-tree-select ant-select-rtl ant-select-outlined css-var-root ant-select-css-var ant-tree-select-css-var ant-select-single ant-select-show-arrow"
+  class="sue-select sue-tree-select sue-select-rtl sue-select-outlined css-var-root sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility: visible;"
     />
     <input
@@ -124,7 +124,7 @@ exports[`TreeSelect rtl render component should be rendered correctly in RTL dir
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -133,11 +133,11 @@ exports[`TreeSelect rtl render component should be rendered correctly in RTL dir
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg

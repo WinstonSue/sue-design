@@ -12,7 +12,7 @@ const copy = computed(() => {
     return {
       badge: '企业赞助',
       title: '感谢以下企业赞助者',
-      description: '企业赞助将用于 Antdv Next 的持续维护、文档建设与社区基础设施投入。',
+      description: '企业赞助将用于 Sue Design 的持续维护、文档建设与社区基础设施投入。',
       viewAll: '查看所有 Sponsors',
       sponsorNow: '成为企业 Sponsor',
     }
@@ -21,14 +21,14 @@ const copy = computed(() => {
   return {
     badge: 'Enterprise Sponsor',
     title: 'Thanks to our enterprise sponsors',
-    description: 'Enterprise sponsorship helps sustain Antdv Next maintenance, documentation, and community infrastructure.',
+    description: 'Enterprise sponsorship helps sustain Sue Design maintenance, documentation, and community infrastructure.',
     viewAll: 'View all Sponsors',
     sponsorNow: 'Become a Sponsor',
   }
 })
 
-const sponsorTierUrl = 'https://opencollective.com/ant-design/contribute/sponsors-218'
-const sponsorCheckoutUrl = 'https://opencollective.com/ant-design/contribute/sponsors-218/checkout'
+const sponsorTierUrl = '#'
+const sponsorCheckoutUrl = '#'
 </script>
 
 <template>
@@ -39,18 +39,6 @@ const sponsorCheckoutUrl = 'https://opencollective.com/ant-design/contribute/spo
         <h2>{{ copy.title }}</h2>
         <p>{{ copy.description }}</p>
       </div>
-      <a
-        class="enterprise-sponsors-tier"
-        :href="sponsorTierUrl"
-        target="_blank"
-        rel="noreferrer"
-        aria-label="OpenCollective Sponsors"
-      >
-        <img
-          src="https://opencollective.com/ant-design/tiers/sponsors/badge.svg?label=Sponsors&color=brightgreen"
-          alt="Sponsors"
-        >
-      </a>
     </div>
 
     <div class="enterprise-sponsors-list">

@@ -33,7 +33,7 @@ describe('Alert.Semantic', () => {
     expect(classNamesFn).toHaveBeenCalled();
     expect(stylesFn).toHaveBeenCalled();
 
-    const rootElement = document.querySelector<HTMLElement>('.ant-alert');
+    const rootElement = document.querySelector<HTMLElement>('.sue-alert');
     expect(rootElement).toHaveClass('error-alert');
     expect(rootElement).toHaveStyle({ backgroundColor: 'rgb(255, 247, 230)' });
 
@@ -41,7 +41,7 @@ describe('Alert.Semantic', () => {
       <Alert title="Test Alert" type="success" classNames={classNamesFn} styles={stylesFn} />,
     );
 
-    const updatedRootElement = document.querySelector<HTMLElement>('.ant-alert');
+    const updatedRootElement = document.querySelector<HTMLElement>('.sue-alert');
     expect(updatedRootElement).toHaveClass('default-alert');
     expect(updatedRootElement).toHaveStyle({ backgroundColor: 'rgb(246, 255, 237)' });
   });
@@ -75,9 +75,9 @@ describe('Alert.Semantic', () => {
       </ConfigProvider>,
     );
 
-    const rootElement = document.querySelector<HTMLElement>('.ant-alert');
-    const iconElement = document.querySelector<HTMLElement>('.ant-alert-icon');
-    const titleElement = document.querySelector<HTMLElement>('.ant-alert-title');
+    const rootElement = document.querySelector<HTMLElement>('.sue-alert');
+    const iconElement = document.querySelector<HTMLElement>('.sue-alert-icon');
+    const titleElement = document.querySelector<HTMLElement>('.sue-alert-title');
 
     // Check merged classNames
     expect(rootElement).toHaveClass(clsx(contextClassNames.root, componentClassNames.root));
@@ -108,6 +108,6 @@ describe('Alert.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(document.querySelector('.ant-alert'));
+    expectSemanticRootStylePriority(document.querySelector('.sue-alert'));
   });
 });

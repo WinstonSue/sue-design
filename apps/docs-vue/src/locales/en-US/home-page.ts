@@ -1,7 +1,7 @@
 export default {
   theme: {
     themeTitle: 'Flexible theme customization',
-    themeDesc: 'Antdv Next enable extendable algorithm, make custom theme easier',
+    themeDesc: 'Sue Design enable extendable algorithm, make custom theme easier',
     copyTheme: 'Copy theme code',
     copySuccess: 'Copied',
     customizeTheme: 'Customize Theme',
@@ -33,7 +33,7 @@ export default {
     lastYear: 'Last Year',
     new: 'New',
     update: 'Update',
-    sampleContent: 'Antdv Next use CSS-in-JS technology to provide dynamic & mix theme ability. And which use component level CSS-in-JS solution get your application a better performance.',
+    sampleContent: 'Sue Design use CSS-in-JS technology to provide dynamic & mix theme ability. And which use component level CSS-in-JS solution get your application a better performance.',
     inProgress: 'In Progress',
     success: 'Success',
     taskFailed: 'Task Failed',
@@ -51,12 +51,12 @@ export default {
     guide: 'Design guide',
     guideDesc: 'Global style and design pattern',
     lib: 'Components Libraries',
-    libDesc: 'Antdv Next of Vue 3',
+    libDesc: 'Sue Design of Vue 3',
   },
 
   componentsBlock: {
     range: 'Set Range',
-    text: 'Antdv Next use CSS-in-JS technology to provide dynamic & mix theme ability. And which use component level CSS-in-JS solution get your application a better performance.',
+    text: 'Sue Design use CSS-in-JS technology to provide dynamic & mix theme ability. And which use component level CSS-in-JS solution get your application a better performance.',
     infoText: 'Info Text',
     dropdown: 'Dropdown',
     finished: 'Finished',
@@ -72,8 +72,8 @@ export default {
     default: 'Default',
     dashed: 'Dashed',
     icon: 'Icon',
-    hello: 'Hello, Antdv Next!',
-    release: 'Antdv Next 1.0 is released!',
+    hello: 'Hello, Sue Design!',
+    release: 'Sue Design 1.0 is released!',
     segmentedDaily: 'Daily',
     segmentedWeekly: 'Weekly',
     segmentedMonthly: 'Monthly',

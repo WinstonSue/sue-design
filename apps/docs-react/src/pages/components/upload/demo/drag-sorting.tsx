@@ -67,25 +67,25 @@ const App: React.FC = () => {
       uid: '-1',
       name: 'image1.png',
       status: 'done',
-      url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      url: '/demo/placeholder.svg',
     },
     {
       uid: '-2',
       name: 'image2.png',
       status: 'done',
-      url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      url: '/demo/placeholder.svg',
     },
     {
       uid: '-3',
       name: 'image3.png',
       status: 'done',
-      url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      url: '/demo/placeholder.svg',
     },
     {
       uid: '-4',
       name: 'image4.png',
       status: 'done',
-      url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      url: '/demo/placeholder.svg',
     },
     {
       uid: '-5',
@@ -116,7 +116,7 @@ const App: React.FC = () => {
     <DndContext sensors={[sensor]} onDragEnd={onDragEnd}>
       <SortableContext items={fileList.map((i) => i.uid)} strategy={verticalListSortingStrategy}>
         <Upload
-          action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+          action="/upload"
           fileList={fileList}
           onChange={onChange}
           itemRender={(originNode, file) => (

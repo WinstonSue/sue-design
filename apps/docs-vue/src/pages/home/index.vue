@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ThemeProvider } from 'antdv-style'
+import { ThemeProvider } from '@sue/design-web-style'
 import { storeToRefs } from 'pinia'
 import { defineAsyncComponent } from 'vue'
 import { useLocale } from '@/composables/use-locale'
@@ -19,7 +19,7 @@ const { t } = useLocale()
 </script>
 
 <template>
-  <div class="antdv-home-page min-h-100vh">
+  <div class="sue-home-page min-h-100vh">
     <section>
       <Suspense>
         <PreviewBanner />
@@ -65,7 +65,7 @@ const { t } = useLocale()
           <template #decoration>
             <img
               draggable="false"
-              class="antdv-home-design-framework-decoration-image"
+              class="sue-home-design-framework-decoration-image"
               src="https://gw.alipayobjects.com/zos/bmw-prod/ba37a413-28e6-4be4-b1c5-01be1a0ebb1c.svg"
               alt="bg"
             >
@@ -83,7 +83,7 @@ const { t } = useLocale()
 </template>
 
 <style>
-.antdv-home-design-framework-decoration-image {
+.sue-home-design-framework-decoration-image {
   position: absolute;
   inset-inline-start: 0;
   top: -50px;

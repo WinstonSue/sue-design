@@ -22,7 +22,7 @@ function handleUpload() {
     formData.append('files[]', file as File)
   })
   uploading.value = true
-  fetch('https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload', {
+  fetch('/upload', {
     method: 'POST',
     body: formData,
   })

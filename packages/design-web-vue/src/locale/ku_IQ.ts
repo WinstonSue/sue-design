@@ -5,7 +5,7 @@ import Calendar from '../calendar/locale/kmr_IQ'
 import DatePicker from '../date-picker/locale/kmr_IQ'
 import TimePicker from '../time-picker/locale/kmr_IQ'
 
-// please use antd/locale/kmr_IQ instead
+// please use Sue Design/locale/kmr_IQ instead
 // keep this file for compatibility
 
 const localeValues: Locale = {

@@ -61,7 +61,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | --- | --- | --- | --- | --- | --- |
 | classNames | Customize class for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | colon | Configure the default value of `colon` for Form.Item. Indicates whether the colon after the label is displayed (only effective when prop layout is horizontal) | boolean | true |  | 4.18.0 |
-| disabled | Set form component disable, only available for antd components | boolean | false | 4.21.0 | × |
+| disabled | Set form component disable, only available for Sue Design components | boolean | false | 4.21.0 | × |
 | component | Set the Form rendering element. Do not create a DOM node for `false` | ComponentType \| false | form |  | × |
 | fields | Control of form fields through state management (such as redux). Not recommended for non-strong demand. View [example](#form-demo-global-state) | [FieldData](#fielddata)\[] | - |  | × |
 | form | Form control instance created by `Form.useForm()`. Automatically created when not provided | [FormInstance](#forminstance) | - |  | × |
@@ -74,11 +74,11 @@ Common props ref：[Common props](/docs/react/common-props)
 | name | Form name. Will be the prefix of Field `id` | string | - |  | × |
 | preserve | Keep field value even when field removed. You can get the preserve field value by `getFieldsValue(true)` | boolean | true | 4.4.0 | × |
 | requiredMark | Required mark style. Can use required mark or optional mark. You can not config to single Form.Item since this is a Form level config | boolean \| `optional` \| ((label: ReactNode, info: { required: boolean }) => ReactNode) | true | `renderProps`: 5.9.0 | 4.8.0 |
-| scrollToFirstError | Auto scroll to first failed field when submit | boolean \| [Options](https://github.com/stipsan/scroll-into-view-if-needed/tree/ece40bd9143f48caf4b99503425ecb16b0ad8249#options) \| { focus: boolean } | false | focus: 5.24.0 | 5.2.0 |
-| size | Set field component size (antd components only) | `small` \| `medium` \| `large` | - |  | × |
+| scrollToFirstError | Auto scroll to first failed field when submit | boolean \| Options \| { focus: boolean } | false | focus: 5.24.0 | 5.2.0 |
+| size | Set field component size (Sue Design components only) | `small` \| `medium` \| `large` | - |  | × |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | tooltip | Config tooltip props | [TooltipProps](/components/tooltip#api) & { icon?: ReactNode } | - | 6.3.0 | 6.3.0 |
-| validateMessages | Validation prompt template, description [see below](#validatemessages) | [ValidateMessages](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134) | - |  | 4.0.0 |
+| validateMessages | Validation prompt template, description [see below](#validatemessages) | ValidateMessages | - |  | 4.0.0 |
 | validateTrigger | Config field validate trigger | string \| string\[] | `onChange` | 4.3.0 | × |
 | variant | Variant of components inside form | `outlined` \| `borderless` \| `filled` \| `underlined` | `outlined` | 5.13.0 \| `underlined`: 5.24.0 | 5.19.0 |
 | wrapperCol | The layout for input controls, same as `labelCol` | [object](/components/grid/#col) | - |  | × |
@@ -92,7 +92,7 @@ Common props ref：[Common props](/docs/react/common-props)
 
 ### validateMessages
 
-Form provides [default verification error messages](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134). You can modify the template by configuring `validateMessages` property. A common usage is to configure localization:
+Form provides default verification error messages. You can modify the template by configuring `validateMessages` property. A common usage is to configure localization:
 
 ```jsx
 const validateMessages = {
@@ -175,7 +175,7 @@ Form updates only the modified field-related components for performance optimiza
 
 When `shouldUpdate` is `true`, any Form update will cause the Form.Item to be re-rendered. This is very helpful for custom rendering some areas. It should be noted that the child component should be returned in a function, otherwise `shouldUpdate` won't behave correctly:
 
-related issue: [#34500](https://github.com/sue-design/sue-design/issues/34500)
+related issue: #34500
 
 ```jsx
 <Form.Item shouldUpdate>
@@ -314,7 +314,7 @@ Provide linkage between forms. If a sub form with `name` prop update, it will au
 | isFieldTouched | Check if a field has been operated | (name: [NamePath](#namepath)) => boolean |  |
 | isFieldValidating | Check field if is in validating | (name: [NamePath](#namepath)) => boolean |  |
 | resetFields | Reset fields to `initialValues` | (fields?: [NamePath](#namepath)\[]) => void |  |
-| scrollToField | Scroll to field position | (name: [NamePath](#namepath), options: [ScrollOptions](https://github.com/stipsan/scroll-into-view-if-needed/tree/ece40bd9143f48caf4b99503425ecb16b0ad8249#options) \| { focus: boolean }) => void | focus: 5.24.0 |
+| scrollToField | Scroll to field position | (name: [NamePath](#namepath), options: ScrollOptions \| { focus: boolean }) => void | focus: 5.24.0 |
 | setFields | Set fields status | (fields: [FieldData](#fielddata)\[]) => void |  |
 | setFieldValue | Set fields value(Will directly pass to form store and **reset validation message**. If you do not want to modify passed object, please clone first) | (name: [NamePath](#namepath), value: any) => void | 4.22.0 |
 | setFieldsValue | Set fields value(Will directly pass to form store and **reset validation message**. If you do not want to modify passed object, please clone first). Use `setFieldValue` instead if you want to only config single value in Form.List | (values) => void |  |
@@ -573,7 +573,7 @@ type Rule = RuleConfig | ((form: FormInstance) => RuleConfig);
 
 ### Why can't Segmented be disabled by Form `disabled`? {#faq-segmented-cannot-disabled}
 
-Segmented is designed as a data display component, not a form control component. Although it can be used as a form control similar to Radio, it was not designed for this purpose. Therefore, its behavior is more similar to the Tabs component and will not be disabled by Form's `disabled` prop. For related discussions, see [#54749](https://github.com/sue-design/sue-design/pull/54749#issuecomment-3797737096).
+Segmented is designed as a data display component, not a form control component. Although it can be used as a form control similar to Radio, it was not designed for this purpose. Therefore, its behavior is more similar to the Tabs component and will not be disabled by Form's `disabled` prop. For related discussions, see #54749.
 
 ### Why can't Switch, Checkbox bind data? {#faq-switch-checkbox-binding}
 
@@ -646,7 +646,7 @@ In each `onFieldsChange`, you will get `false` > `true` > `false` with `isFieldV
 
 ### Why doesn't Form.List support `label` and need ErrorList to show errors? {#faq-form-list-no-label}
 
-Form.List use renderProps which mean internal structure is flexible. Thus `label` and `error` can not have best place. If you want to use antd `label`, you can wrap with Form.Item instead.
+Form.List use renderProps which mean internal structure is flexible. Thus `label` and `error` can not have best place. If you want to use Sue Design `label`, you can wrap with Form.Item instead.
 
 ### Why can't Form.Item `dependencies` work on Form.List field? {#faq-dependencies-form-list}
 
@@ -675,7 +675,7 @@ React cannot get correct interaction of controlled components with async value u
 
 1. use custom form control
 
-See similar issues: [#28370](https://github.com/sue-design/sue-design/issues/28370) [#27994](https://github.com/sue-design/sue-design/issues/27994)
+See similar issues: #28370 #27994
 
 Starting from version `5.17.0`, the sliding operation will prioritize using the ref element forwarded by the form control elements. Therefore, when considering custom components to support verification scrolling, please consider forwarding it to the form control elements first.
 
@@ -727,7 +727,7 @@ const MyInput = (props) => (
 
 ### Why does clicking the label in the form change the component state? {#faq-label-click-change}
 
-> Related issue: [#47031](https://github.com/sue-design/sue-design/issues/47031), [#43175](https://github.com/sue-design/sue-design/issues/43175), [#52152](https://github.com/sue-design/sue-design/issues/52152)
+> Related issue: #47031, #43175, #52152
 
 Form label use [HTML label](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label) elements to wrap form controls, which focuses the corresponding control when clicked. This is the native behavior of label elements, designed to improve accessibility and user experience. This standard interaction pattern makes it easier for users to interact with form controls. If you need to disable this behavior, you can use `htmlFor={null}`, though it's generally not recommended.
 
@@ -740,6 +740,6 @@ Form label use [HTML label](https://developer.mozilla.org/en-US/docs/Web/HTML/El
 
 ### Is there more reference documentation? {#faq-more-docs}
 
-- You can read [《antd v4 Form Best Practices》](https://zhuanlan.zhihu.com/p/375753910) for some usage tips and suggestions (Chinese).
+- You can read [《Sue Design v4 Form Best Practices》](https://zhuanlan.zhihu.com/p/375753910) for some usage tips and suggestions (Chinese).
 - Want to use before and after in DatePicker and Switch? You can refer to [《How to elegantly add before and after to Form.Item children》](https://zhuanlan.zhihu.com/p/422752055) (Chinese).
 - Elegant Form + Modal combination solution [《How to elegantly use Form + Modal》](https://zhuanlan.zhihu.com/p/388222294) (Chinese).

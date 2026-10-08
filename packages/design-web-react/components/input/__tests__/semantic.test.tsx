@@ -55,12 +55,12 @@ describe('Input.Semantic', () => {
       />,
     );
 
-    const root = container.querySelector('.ant-input-affix-wrapper');
-    const input = container.querySelector('.ant-input');
-    const prefix = container.querySelector('.ant-input-prefix');
-    const suffix = container.querySelector('.ant-input-suffix');
+    const root = container.querySelector('.sue-input-affix-wrapper');
+    const input = container.querySelector('.sue-input');
+    const prefix = container.querySelector('.sue-input-prefix');
+    const suffix = container.querySelector('.sue-input-suffix');
     const clear = container.querySelector('.custom-clear');
-    const count = container.querySelector('.ant-input-show-count-suffix');
+    const count = container.querySelector('.sue-input-show-count-suffix');
 
     expect(root).toHaveClass(testClassNames.root);
     expect(root).toHaveStyle(testStyles.root);
@@ -81,10 +81,10 @@ describe('Input.Semantic', () => {
       <Input.TextArea allowClear classNames={testClassNames} styles={testStyles} showCount />,
     );
 
-    const root = container.querySelector('.ant-input-textarea-affix-wrapper');
+    const root = container.querySelector('.sue-input-textarea-affix-wrapper');
     const textarea = container.querySelector('textarea');
     const clear = container.querySelector('.custom-clear');
-    const count = container.querySelector('.ant-input-data-count');
+    const count = container.querySelector('.sue-input-data-count');
 
     expect(root).toHaveClass(testClassNames.root);
     expect(root).toHaveStyle(testStyles.root);
@@ -110,15 +110,15 @@ describe('Input.Semantic', () => {
       />,
     );
 
-    const root = container.querySelector('.ant-input-search');
-    const input = container.querySelector('.ant-input');
-    const prefix = container.querySelector('.ant-input-prefix');
-    const suffix = container.querySelector('.ant-input-suffix');
+    const root = container.querySelector('.sue-input-search');
+    const input = container.querySelector('.sue-input');
+    const prefix = container.querySelector('.sue-input-prefix');
+    const suffix = container.querySelector('.sue-input-suffix');
     const clear = container.querySelector('.custom-clear');
-    const button = container.querySelector('.ant-btn');
-    const buttonIcon = container.querySelector('.ant-btn-icon');
+    const button = container.querySelector('.sue-btn');
+    const buttonIcon = container.querySelector('.sue-btn-icon');
     const buttonContent = getByText('button text');
-    const count = container.querySelector('.ant-input-show-count-suffix');
+    const count = container.querySelector('.sue-input-show-count-suffix');
 
     expect(root).toHaveClass(testClassNames.root);
     expect(root).toHaveStyle(testStyles.root);
@@ -151,12 +151,12 @@ describe('Input.Semantic', () => {
         suffix="suffix"
       />,
     );
-    const root = container.querySelector('.ant-input-affix-wrapper');
-    const input = container.querySelector('.ant-input');
-    const prefix = container.querySelector('.ant-input-prefix');
-    const suffix = container.querySelector('.ant-input-suffix');
+    const root = container.querySelector('.sue-input-affix-wrapper');
+    const input = container.querySelector('.sue-input');
+    const prefix = container.querySelector('.sue-input-prefix');
+    const suffix = container.querySelector('.sue-input-suffix');
     const clear = container.querySelector('.custom-clear');
-    const count = container.querySelector('.ant-input-show-count-suffix');
+    const count = container.querySelector('.sue-input-show-count-suffix');
 
     expect(root).toHaveClass(testClassNames.root);
     expect(root).toHaveStyle(testStyles.root);
@@ -176,9 +176,9 @@ describe('Input.Semantic', () => {
     const { container } = render(
       <Input.OTP separator="-" classNames={testClassNames} styles={testStyles} />,
     );
-    const root = container.querySelector('.ant-otp');
-    const input = container.querySelector('.ant-input');
-    const separator = container.querySelector('.ant-otp-separator');
+    const root = container.querySelector('.sue-otp');
+    const input = container.querySelector('.sue-input');
+    const separator = container.querySelector('.sue-otp-separator');
     expect(root).toHaveClass(testClassNames.root);
     expect(root).toHaveStyle(testStyles.root);
     expect(input).toHaveClass(testClassNames.input);
@@ -204,12 +204,12 @@ describe('Input.Semantic', () => {
     const { rerender, container } = render(
       <Input size="large" classNames={classNames} styles={styles} />,
     );
-    expect(container.querySelector('.ant-input')).toHaveClass('input-enabled');
-    expect(container.querySelector('.ant-input')).toHaveStyle({ background: 'red' });
+    expect(container.querySelector('.sue-input')).toHaveClass('input-enabled');
+    expect(container.querySelector('.sue-input')).toHaveStyle({ background: 'red' });
 
     rerender(<Input disabled classNames={classNames} styles={styles} />);
-    expect(container.querySelector('.ant-input')).toHaveClass('input-disabled');
-    expect(container.querySelector('.ant-input')).toHaveStyle({ background: 'blue' });
+    expect(container.querySelector('.sue-input')).toHaveClass('input-disabled');
+    expect(container.querySelector('.sue-input')).toHaveStyle({ background: 'blue' });
   });
   it('input should follow root style priority', () => {
     const { container } = render(
@@ -227,7 +227,7 @@ describe('Input.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-input-affix-wrapper'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-input-affix-wrapper'));
   });
 
   it('textarea should follow root style priority', () => {
@@ -246,7 +246,7 @@ describe('Input.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-input-textarea-affix-wrapper'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-input-textarea-affix-wrapper'));
   });
 
   it('otp should follow root style priority', () => {
@@ -264,6 +264,6 @@ describe('Input.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-otp'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-otp'));
   });
 });

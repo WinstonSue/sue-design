@@ -74,7 +74,7 @@ const steps = [
         >
           <template #coverRender="{ index }">
             <template v-if="index === 0">
-              <img src="https://user-images.githubusercontent.com/5378891/197385811-55df8480-7ff4-44bd-9d43-a7dade598d70.png" alt="img">
+              <img src="/demo/tour.svg" alt="img">
             </template>
           </template>
         </sue-tour>

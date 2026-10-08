@@ -25,7 +25,7 @@ const semantics = computed(() => [
         <template #icon>
           <Hexagon  />
         </template>
-        Antdv Next
+        Sue Design
       </sue-button>
     </template>
   </SemanticPreview>

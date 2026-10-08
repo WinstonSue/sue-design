@@ -88,8 +88,6 @@ const genFilterStyle: GenerateStyle<TableToken> = (token) => {
 
           // Reset menu
           [`${dropdownPrefixCls}-menu`]: {
-            // https://github.com/ant-design/ant-design/issues/4916
-            // https://github.com/ant-design/ant-design/issues/19542
             maxHeight: tableFilterDropdownHeight,
             overflowX: 'hidden',
             border: 0,

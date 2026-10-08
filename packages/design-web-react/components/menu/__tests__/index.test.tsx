@@ -39,11 +39,11 @@ describe('Menu', () => {
   ) => {
     const { container } = instance;
 
-    expect(container.querySelectorAll('ul.ant-menu-sub')).toHaveLength(0);
+    expect(container.querySelectorAll('ul.sue-menu-sub')).toHaveLength(0);
     const animationClassNames = {
-      horizontal: 'ant-slide-up-leave',
-      inline: 'ant-motion-collapse-leave',
-      vertical: 'ant-zoom-big-leave',
+      horizontal: 'sue-slide-up-leave',
+      inline: 'sue-motion-collapse-leave',
+      vertical: 'sue-zoom-big-leave',
     };
 
     const mode = defaultTestProps.mode || 'horizontal';
@@ -57,12 +57,12 @@ describe('Menu', () => {
 
     const getSubMenu = () =>
       container.querySelector<HTMLElement>(
-        mode === 'inline' ? 'ul.ant-menu-sub.ant-menu-inline' : 'div.ant-menu-submenu-popup',
+        mode === 'inline' ? 'ul.sue-menu-sub.sue-menu-inline' : 'div.sue-menu-submenu-popup',
       );
 
     if (getSubMenu()) {
       expect(getSubMenu()).not.toHaveClass(
-        new RegExp(`(${['ant-menu-hidden', animationClassNames[mode]].join('|')})`),
+        new RegExp(`(${['sue-menu-hidden', animationClassNames[mode]].join('|')})`),
       );
     }
 
@@ -75,7 +75,7 @@ describe('Menu', () => {
 
     if (getSubMenu()) {
       expect(getSubMenu()).toHaveClass(
-        new RegExp(`(${['ant-menu-hidden', animationClassNames[mode]].join('|')})`),
+        new RegExp(`(${['sue-menu-hidden', animationClassNames[mode]].join('|')})`),
       );
     }
   };
@@ -146,7 +146,7 @@ describe('Menu', () => {
         <Menu.Item key="2">menu2</Menu.Item>
       </Menu>,
     );
-    expect(container.querySelectorAll('li.ant-menu-submenu-selected').length).toBe(1);
+    expect(container.querySelectorAll('li.sue-menu-submenu-selected').length).toBe(1);
   });
 
   it('forceSubMenuRender', () => {
@@ -186,7 +186,7 @@ describe('Menu', () => {
     );
 
     expect(
-      container.querySelector('.ant-menu-submenu-open')?.querySelector('.ant-menu-submenu-title')
+      container.querySelector('.sue-menu-submenu-open')?.querySelector('.sue-menu-submenu-title')
         ?.textContent,
     ).toBe('submenu1');
   });
@@ -203,7 +203,7 @@ describe('Menu', () => {
     );
 
     expect(
-      container.querySelector('.ant-menu-submenu-open')?.querySelector('.ant-menu-submenu-title')
+      container.querySelector('.sue-menu-submenu-open')?.querySelector('.sue-menu-submenu-title')
         ?.textContent,
     ).toBe('submenu1');
   });
@@ -218,7 +218,7 @@ describe('Menu', () => {
         <Menu.Item key="2">menu2</Menu.Item>
       </Menu>,
     );
-    expect(container.querySelector('.ant-menu-sub')).toBeFalsy();
+    expect(container.querySelector('.sue-menu-sub')).toBeFalsy();
   });
 
   it('should accept openKeys in mode horizontal', () => {
@@ -232,8 +232,8 @@ describe('Menu', () => {
       </Menu>,
     );
     triggerAllTimer();
-    expect(container.querySelector('div.ant-menu-submenu-popup')).not.toHaveClass(
-      'ant-menu-submenu-hidden',
+    expect(container.querySelector('div.sue-menu-submenu-popup')).not.toHaveClass(
+      'sue-menu-submenu-hidden',
     );
   });
 
@@ -247,7 +247,7 @@ describe('Menu', () => {
         <Menu.Item key="2">menu2</Menu.Item>
       </Menu>,
     );
-    expect(container.querySelector('ul.ant-menu-sub')).not.toHaveClass('ant-menu-hidden');
+    expect(container.querySelector('ul.sue-menu-sub')).not.toHaveClass('sue-menu-hidden');
   });
 
   it('should accept openKeys in mode vertical', () => {
@@ -261,8 +261,8 @@ describe('Menu', () => {
       </Menu>,
     );
     triggerAllTimer();
-    expect(container.querySelector('div.ant-menu-submenu-popup')).not.toHaveClass(
-      'ant-menu-submenu-hidden',
+    expect(container.querySelector('div.sue-menu-submenu-popup')).not.toHaveClass(
+      'sue-menu-submenu-hidden',
     );
   });
 
@@ -350,14 +350,12 @@ describe('Menu', () => {
           jest.runAllTimers();
         });
 
-        expect(container.querySelector('ul.ant-menu-root')).toHaveClass('ant-menu-dark');
-        expect(container.querySelector('div.ant-menu-submenu-popup')).toHaveClass('ant-menu-light');
+        expect(container.querySelector('ul.sue-menu-root')).toHaveClass('sue-menu-dark');
+        expect(container.querySelector('div.sue-menu-submenu-popup')).toHaveClass('sue-menu-light');
       });
     });
   });
 
-  // https://github.com/ant-design/ant-design/pulls/4677
-  // https://github.com/ant-design/ant-design/issues/4692
   // TypeError: Cannot read property 'indexOf' of undefined
   it('pr #4677 and issue #4692', () => {
     render(
@@ -387,13 +385,13 @@ describe('Menu', () => {
     );
 
     const { container, rerender } = render(<Demo />);
-    expect(container.querySelector('ul.ant-menu-sub')).not.toHaveClass('ant-menu-hidden');
+    expect(container.querySelector('ul.sue-menu-sub')).not.toHaveClass('sue-menu-hidden');
 
     rerender(<Demo mode="vertical" />);
-    expect(container.querySelector('ul.ant-menu-sub')).not.toHaveClass('ant-menu-hidden');
+    expect(container.querySelector('ul.sue-menu-sub')).not.toHaveClass('sue-menu-hidden');
 
     rerender(<Demo mode="inline" />);
-    expect(container.querySelector('ul.ant-menu-sub')).not.toHaveClass('ant-menu-hidden');
+    expect(container.querySelector('ul.sue-menu-sub')).not.toHaveClass('sue-menu-hidden');
   });
 
   it('should always follow openKeys when inlineCollapsed is switched', () => {
@@ -410,8 +408,8 @@ describe('Menu', () => {
     );
     const { container, rerender } = render(<Demo />);
 
-    expect(container.querySelector('li.ant-menu-submenu-inline')).toHaveClass(
-      'ant-menu-submenu-open',
+    expect(container.querySelector('li.sue-menu-submenu-inline')).toHaveClass(
+      'sue-menu-submenu-open',
     );
     // inlineCollapsed
     rerender(<Demo inlineCollapsed />);
@@ -420,8 +418,8 @@ describe('Menu', () => {
       jest.runAllTimers();
     });
 
-    expect(container.querySelector('ul.ant-menu-root')).toHaveClass('ant-menu-vertical');
-    expect(container.querySelector('.ant-menu-submenu-popup')).toBeFalsy();
+    expect(container.querySelector('ul.sue-menu-root')).toHaveClass('sue-menu-vertical');
+    expect(container.querySelector('.sue-menu-submenu-popup')).toBeFalsy();
 
     // !inlineCollapsed
     rerender(<Demo inlineCollapsed={false} />);
@@ -430,9 +428,9 @@ describe('Menu', () => {
       jest.runAllTimers();
     });
 
-    expect(container.querySelector('ul.ant-menu-sub')).toHaveClass('ant-menu-inline');
-    expect(container.querySelector('li.ant-menu-submenu-inline')).toHaveClass(
-      'ant-menu-submenu-open',
+    expect(container.querySelector('ul.sue-menu-sub')).toHaveClass('sue-menu-inline');
+    expect(container.querySelector('li.sue-menu-submenu-inline')).toHaveClass(
+      'sue-menu-submenu-open',
     );
   });
 
@@ -450,7 +448,7 @@ describe('Menu', () => {
     );
     const { container, rerender } = render(<Demo />);
 
-    expect(container.querySelectorAll('.ant-menu-sub')).toHaveLength(0);
+    expect(container.querySelectorAll('.sue-menu-sub')).toHaveLength(0);
 
     rerender(<Demo inlineCollapsed />);
     act(() => {
@@ -463,13 +461,13 @@ describe('Menu', () => {
       jest.runAllTimers();
     });
 
-    fireEvent.mouseEnter(container.querySelector('.ant-menu-submenu-title')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-menu-submenu-title')!);
     triggerAllTimer();
 
-    expect(container.querySelector('.ant-menu-submenu')).toHaveClass('ant-menu-submenu-vertical');
-    expect(container.querySelector('.ant-menu-submenu')).toHaveClass('ant-menu-submenu-open');
-    expect(container.querySelector('ul.ant-menu-sub')).toHaveClass('ant-menu-vertical');
-    expect(container.querySelector('ul.ant-menu-sub')).not.toHaveClass('ant-menu-hidden');
+    expect(container.querySelector('.sue-menu-submenu')).toHaveClass('sue-menu-submenu-vertical');
+    expect(container.querySelector('.sue-menu-submenu')).toHaveClass('sue-menu-submenu-open');
+    expect(container.querySelector('ul.sue-menu-sub')).toHaveClass('sue-menu-vertical');
+    expect(container.querySelector('ul.sue-menu-sub')).not.toHaveClass('sue-menu-hidden');
   });
 
   it('inlineCollapsed Menu.Item Tooltip can be removed', () => {
@@ -498,19 +496,19 @@ describe('Menu', () => {
         </Menu.Item>
       </Menu>,
     );
-    fireEvent.mouseEnter(container.querySelectorAll('li.ant-menu-item')[0]);
-    fireEvent.mouseEnter(container.querySelectorAll('li.ant-menu-item')[1]);
-    fireEvent.mouseEnter(container.querySelectorAll('li.ant-menu-item')[2]);
-    fireEvent.mouseEnter(container.querySelectorAll('li.ant-menu-item')[3]);
-    fireEvent.mouseEnter(container.querySelectorAll('li.ant-menu-item')[4]);
-    fireEvent.mouseEnter(container.querySelectorAll('li.ant-menu-item')[5]);
+    fireEvent.mouseEnter(container.querySelectorAll('li.sue-menu-item')[0]);
+    fireEvent.mouseEnter(container.querySelectorAll('li.sue-menu-item')[1]);
+    fireEvent.mouseEnter(container.querySelectorAll('li.sue-menu-item')[2]);
+    fireEvent.mouseEnter(container.querySelectorAll('li.sue-menu-item')[3]);
+    fireEvent.mouseEnter(container.querySelectorAll('li.sue-menu-item')[4]);
+    fireEvent.mouseEnter(container.querySelectorAll('li.sue-menu-item')[5]);
 
     triggerAllTimer();
     // when title is null or '' and false, tooltip will not render.
-    expect(container.querySelectorAll('.ant-tooltip-container').length).toBe(3);
-    expect(container.querySelectorAll('.ant-tooltip-container')[0].textContent).toBe('item');
-    expect(container.querySelectorAll('.ant-tooltip-container')[1].textContent).toBe('title');
-    expect(container.querySelectorAll('.ant-tooltip-container')[2].textContent).toBe('item');
+    expect(container.querySelectorAll('.sue-tooltip-container').length).toBe(3);
+    expect(container.querySelectorAll('.sue-tooltip-container')[0].textContent).toBe('item');
+    expect(container.querySelectorAll('.sue-tooltip-container')[1].textContent).toBe('title');
+    expect(container.querySelectorAll('.sue-tooltip-container')[2].textContent).toBe('item');
   });
 
   it('inlineCollapsed Menu.Item Tooltip can be disabled by prop', () => {
@@ -526,10 +524,10 @@ describe('Menu', () => {
       </Menu>,
     );
 
-    fireEvent.mouseEnter(container.querySelectorAll('li.ant-menu-item')[0]);
+    fireEvent.mouseEnter(container.querySelectorAll('li.sue-menu-item')[0]);
     triggerAllTimer();
 
-    expect(container.querySelector('.ant-tooltip-container')).toBeFalsy();
+    expect(container.querySelector('.sue-tooltip-container')).toBeFalsy();
   });
 
   it('inlineCollapsed Menu.Item Tooltip should support custom props', () => {
@@ -547,14 +545,14 @@ describe('Menu', () => {
       </Menu>,
     );
 
-    fireEvent.mouseEnter(container.querySelectorAll('li.ant-menu-item')[0]);
+    fireEvent.mouseEnter(container.querySelectorAll('li.sue-menu-item')[0]);
     triggerAllTimer();
 
-    const tooltipNode = container.querySelector('.ant-tooltip');
-    expect(container.querySelector('.ant-tooltip-container')?.textContent).toBe('Custom Title');
-    expect(tooltipNode).toHaveClass('ant-tooltip-placement-left');
+    const tooltipNode = container.querySelector('.sue-tooltip');
+    expect(container.querySelector('.sue-tooltip-container')?.textContent).toBe('Custom Title');
+    expect(tooltipNode).toHaveClass('sue-tooltip-placement-left');
     expect(tooltipNode).toHaveClass('custom-root');
-    expect(tooltipNode).toHaveClass('ant-menu-inline-collapsed-tooltip');
+    expect(tooltipNode).toHaveClass('sue-menu-inline-collapsed-tooltip');
   });
 
   it('inlineCollapsed Menu.Item Tooltip should support classNames function', () => {
@@ -571,13 +569,13 @@ describe('Menu', () => {
       </Menu>,
     );
 
-    fireEvent.mouseEnter(container.querySelectorAll('li.ant-menu-item')[0]);
+    fireEvent.mouseEnter(container.querySelectorAll('li.sue-menu-item')[0]);
     triggerAllTimer();
 
     expect(classNamesFn).toHaveBeenCalled();
-    const tooltipNode = container.querySelector('.ant-tooltip');
+    const tooltipNode = container.querySelector('.sue-tooltip');
     expect(tooltipNode).toHaveClass('fn-root');
-    expect(tooltipNode).toHaveClass('ant-menu-inline-collapsed-tooltip');
+    expect(tooltipNode).toHaveClass('sue-menu-inline-collapsed-tooltip');
   });
 
   it('Menu.Item should not render Tooltip when inlineCollapsed is false even with tooltip prop', () => {
@@ -592,12 +590,12 @@ describe('Menu', () => {
       </Menu>,
     );
 
-    fireEvent.mouseEnter(container.querySelectorAll('li.ant-menu-item')[0]);
+    fireEvent.mouseEnter(container.querySelectorAll('li.sue-menu-item')[0]);
     act(() => {
       jest.runAllTimers();
     });
 
-    expect(container.querySelector('.ant-tooltip-container')).toBeFalsy();
+    expect(container.querySelector('.sue-tooltip-container')).toBeFalsy();
   });
 
   describe('open submenu when click submenu title', () => {
@@ -606,7 +604,7 @@ describe('Menu', () => {
       index: number,
       event: MouseEvent,
     ): void => {
-      fireEvent[event](instance.container.querySelectorAll('.ant-menu-submenu-title')[index]);
+      fireEvent[event](instance.container.querySelectorAll('.sue-menu-submenu-title')[index]);
       triggerAllTimer();
     };
 
@@ -651,7 +649,7 @@ describe('Menu', () => {
         </Menu>,
       );
 
-      fireEvent.click(container.querySelector('.ant-menu-submenu-title')!);
+      fireEvent.click(container.querySelector('.sue-menu-submenu-title')!);
 
       triggerAllTimer();
 
@@ -761,9 +759,9 @@ describe('Menu', () => {
         </Menu.Item>
       </Menu>,
     );
-    fireEvent.mouseEnter(container.querySelector('.ant-menu-item')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-menu-item')!);
     triggerAllTimer();
-    expect(container.querySelector('.ant-tooltip-container')?.textContent).toBe('bamboo lucky');
+    expect(container.querySelector('.sue-tooltip-container')?.textContent).toBe('bamboo lucky');
   });
 
   it('render correctly when using with Layout.Sider', () => {
@@ -791,16 +789,16 @@ describe('Menu', () => {
 
     const { container } = render(<Demo />);
 
-    expect(container.querySelector('ul.ant-menu-root')).toHaveClass('ant-menu-inline');
+    expect(container.querySelector('ul.sue-menu-root')).toHaveClass('sue-menu-inline');
 
-    fireEvent.click(container.querySelector('.ant-menu-submenu-title')!);
-    fireEvent.click(container.querySelector('.ant-layout-sider-trigger')!);
+    fireEvent.click(container.querySelector('.sue-menu-submenu-title')!);
+    fireEvent.click(container.querySelector('.sue-layout-sider-trigger')!);
     triggerAllTimer();
-    expect(container.querySelector('ul.ant-menu-root')).toHaveClass('ant-menu-inline-collapsed');
+    expect(container.querySelector('ul.sue-menu-root')).toHaveClass('sue-menu-inline-collapsed');
 
-    fireEvent.mouseEnter(container.querySelector('ul.ant-menu-root')!);
-    expect(container.querySelector('ul.ant-menu-root')).not.toHaveClass('ant-menu-inline');
-    expect(container.querySelector('ul.ant-menu-root')).toHaveClass('ant-menu-vertical');
+    fireEvent.mouseEnter(container.querySelector('ul.sue-menu-root')!);
+    expect(container.querySelector('ul.sue-menu-root')).not.toHaveClass('sue-menu-inline');
+    expect(container.querySelector('ul.sue-menu-root')).toHaveClass('sue-menu-vertical');
   });
 
   it('onMouseEnter should work', () => {
@@ -811,7 +809,7 @@ describe('Menu', () => {
         <Menu.Item key="test2">Navigation Two</Menu.Item>
       </Menu>,
     );
-    fireEvent.mouseEnter(container.querySelector('ul.ant-menu-root')!);
+    fireEvent.mouseEnter(container.querySelector('ul.sue-menu-root')!);
     expect(onMouseEnter).toHaveBeenCalled();
   });
 
@@ -825,19 +823,19 @@ describe('Menu', () => {
           Navigation Two
         </Menu.Item>
         <Menu.Item key="alipay">
-          <a href="https://ant.design" target="_blank" rel="noopener noreferrer">
+          <a href="" target="_blank" rel="noopener noreferrer">
             Navigation Four - Link
           </a>
         </Menu.Item>
       </Menu>,
     );
 
-    fireEvent.mouseEnter(container.querySelector('li.ant-menu-item')!);
+    fireEvent.mouseEnter(container.querySelector('li.sue-menu-item')!);
     act(() => {
       jest.runAllTimers();
     });
 
-    expect(container.querySelector('.ant-tooltip-container')).toBeFalsy();
+    expect(container.querySelector('.sue-tooltip-container')).toBeFalsy();
   });
 
   it('MenuItem should render icon and icon should be the first child when icon exists', () => {
@@ -848,7 +846,7 @@ describe('Menu', () => {
         </Menu.Item>
       </Menu>,
     );
-    expect(container.querySelector('.ant-menu-item .lucide')).toHaveClass('lucide-mail');
+    expect(container.querySelector('.sue-menu-item .lucide')).toHaveClass('lucide-mail');
   });
 
   it('should controlled collapse work', () => {
@@ -882,12 +880,12 @@ describe('Menu', () => {
         </Menu.Item>
       </Menu>,
     );
-    fireEvent.mouseEnter(container.querySelector('.ant-menu-item')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-menu-item')!);
     act(() => {
       jest.runAllTimers();
     });
 
-    expect(container.querySelector('.ant-tooltip-container')).toBeFalsy();
+    expect(container.querySelector('.sue-tooltip-container')).toBeFalsy();
 
     jest.useRealTimers();
   });
@@ -920,15 +918,13 @@ describe('Menu', () => {
     render(<Demo />);
     expect(errorSpy.mock.calls.length).toBe(1);
     expect(errorSpy.mock.calls[0][0]).not.toContain(
-      '`onOpen` and `onClose` are removed, please use `onOpenChange` instead, see: https://u.ant.design/menu-on-open-change.',
+      '`onOpen` and `onClose` are removed, please use `onOpenChange` instead.',
     );
     expect(onOpen).not.toHaveBeenCalled();
     expect(onClose).not.toHaveBeenCalled();
     errorSpy.mockRestore();
   });
 
-  // https://github.com/ant-design/ant-design/issues/18825
-  // https://github.com/ant-design/ant-design/issues/8587
   it('should keep selectedKeys in state when collapsed to 0px', () => {
     jest.useFakeTimers();
     const Demo: React.FC<MenuProps> = (props) => {
@@ -952,19 +948,19 @@ describe('Menu', () => {
     };
 
     const { container, rerender } = render(<Demo />);
-    expect(container.querySelector('li.ant-menu-item-selected')?.textContent).toBe('Option 1');
-    fireEvent.click(container.querySelectorAll('li.ant-menu-item')[1]);
-    expect(container.querySelector('li.ant-menu-item-selected')?.textContent).toBe('Option 2');
+    expect(container.querySelector('li.sue-menu-item-selected')?.textContent).toBe('Option 1');
+    fireEvent.click(container.querySelectorAll('li.sue-menu-item')[1]);
+    expect(container.querySelector('li.sue-menu-item-selected')?.textContent).toBe('Option 2');
 
     rerender(<Demo inlineCollapsed />);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('li.ant-menu-item-selected')?.textContent).toBe('O');
+    expect(container.querySelector('li.sue-menu-item-selected')?.textContent).toBe('O');
 
     rerender(<Demo inlineCollapsed={false} />);
 
-    expect(container.querySelector('li.ant-menu-item-selected')?.textContent).toBe('Option 2');
+    expect(container.querySelector('li.sue-menu-item-selected')?.textContent).toBe('Option 2');
     jest.useRealTimers();
   });
 
@@ -984,7 +980,6 @@ describe('Menu', () => {
     expect(asFragment()).toMatchSnapshot();
   });
 
-  // https://github.com/ant-design/ant-design/issues/23755
   it('should trigger onOpenChange when collapse inline menu', () => {
     const onOpenChange = jest.fn();
     function App() {
@@ -1020,10 +1015,10 @@ describe('Menu', () => {
         <Menu.Item>Bamboo</Menu.Item>
       </Menu>,
     );
-    expect(container.querySelectorAll('.ant-menu-inline-collapsed-noicon')[0]?.textContent).toBe(
+    expect(container.querySelectorAll('.sue-menu-inline-collapsed-noicon')[0]?.textContent).toBe(
       'L',
     );
-    expect(container.querySelectorAll('.ant-menu-inline-collapsed-noicon')[1]?.textContent).toBe(
+    expect(container.querySelectorAll('.sue-menu-inline-collapsed-noicon')[1]?.textContent).toBe(
       'B',
     );
   });
@@ -1045,8 +1040,8 @@ describe('Menu', () => {
       </Menu>,
     );
 
-    expect(container.querySelectorAll('li.ant-menu-item-divider').length).toBe(2);
-    expect(container.querySelectorAll('li.ant-menu-item-divider-dashed').length).toBe(1);
+    expect(container.querySelectorAll('li.sue-menu-item-divider').length).toBe(2);
+    expect(container.querySelectorAll('li.sue-menu-item-divider-dashed').length).toBe(1);
   });
 
   it('should support ref', async () => {
@@ -1144,7 +1139,6 @@ describe('Menu', () => {
     expect(container.querySelector('.custom-expand-icon')).toBeTruthy();
   });
 
-  // https://github.com/ant-design/ant-design/issues/40041
   it('should not show icon when inlineCollapsed', () => {
     const { container } = render(
       <Menu
@@ -1190,7 +1184,7 @@ describe('Menu', () => {
         />
       </TriggerMockContext.Provider>,
     );
-    expect(container.querySelector('.ant-menu.ant-menu-light.custom-popover')).toBeTruthy();
+    expect(container.querySelector('.sue-menu.sue-menu-light.custom-popover')).toBeTruthy();
   });
 
   it('hide expand icon when pass null or false into expandIcon', () => {
@@ -1213,37 +1207,37 @@ describe('Menu', () => {
       />
     );
     const { container, rerender } = render(<App />);
-    expect(container.querySelector('.ant-menu-submenu-arrow')).toBeTruthy();
+    expect(container.querySelector('.sue-menu-submenu-arrow')).toBeTruthy();
 
     rerender(<App expand={null} />);
 
-    expect(container.querySelector('.ant-menu-submenu-arrow')).toBeFalsy();
+    expect(container.querySelector('.sue-menu-submenu-arrow')).toBeFalsy();
 
     rerender(<App expand={false} />);
 
-    expect(container.querySelector('.ant-menu-submenu-arrow')).toBeFalsy();
+    expect(container.querySelector('.sue-menu-submenu-arrow')).toBeFalsy();
 
     rerender(
       <OverrideContext.Provider value={{ expandIcon: null }}>
         <App />
       </OverrideContext.Provider>,
     );
-    expect(container.querySelector('.ant-menu-submenu-arrow')).toBeFalsy();
+    expect(container.querySelector('.sue-menu-submenu-arrow')).toBeFalsy();
 
     rerender(
       <OverrideContext.Provider value={{ expandIcon: false }}>
         <App />
       </OverrideContext.Provider>,
     );
-    expect(container.querySelector('.ant-menu-submenu-arrow')).toBeFalsy();
+    expect(container.querySelector('.sue-menu-submenu-arrow')).toBeFalsy();
   });
 
   it('menu item with extra prop', () => {
     const text = '⌘P';
     const { container } = render(<Menu items={[{ label: 'profile', key: '1', extra: text }]} />);
 
-    expect(container.querySelector('.ant-menu-title-content-with-extra')).toBeInTheDocument();
-    expect(container.querySelector('.ant-menu-item-extra')?.textContent).toBe(text);
+    expect(container.querySelector('.sue-menu-title-content-with-extra')).toBeInTheDocument();
+    expect(container.querySelector('.sue-menu-item-extra')?.textContent).toBe(text);
   });
 
   it('should prevent click events when disabled MenuItem with link', () => {
@@ -1256,7 +1250,7 @@ describe('Menu', () => {
             key: '1',
             disabled: true,
             label: (
-              <a href="https://ant.design" onClick={onClick}>
+              <a href="" onClick={onClick}>
                 Disabled Link
               </a>
             ),
@@ -1265,7 +1259,7 @@ describe('Menu', () => {
       />,
     );
     const link = container.querySelector('a')!;
-    expect(container.querySelector('.ant-menu-item')).toHaveClass('ant-menu-item-disabled');
+    expect(container.querySelector('.sue-menu-item')).toHaveClass('sue-menu-item-disabled');
     expect(link).toHaveStyle({ pointerEvents: 'none', cursor: 'not-allowed' });
   });
   it('test classNames for popup', () => {
@@ -1321,7 +1315,7 @@ describe('Menu', () => {
     ];
     const { container } = render(<Menu onClick={onClick} items={items} />);
 
-    fireEvent.click(container.querySelectorAll('.ant-menu-item')[0]);
+    fireEvent.click(container.querySelectorAll('.sue-menu-item')[0]);
     expect(onClick).toHaveBeenCalledWith(
       expect.objectContaining({
         key: '1',
@@ -1339,7 +1333,7 @@ describe('Menu', () => {
       </Menu>,
     );
 
-    fireEvent.click(container.querySelector('.ant-menu-item')!);
+    fireEvent.click(container.querySelector('.sue-menu-item')!);
     expect(onClick).toHaveBeenCalledWith(
       expect.objectContaining({
         key: '1',

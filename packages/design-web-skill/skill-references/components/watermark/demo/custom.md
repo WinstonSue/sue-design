@@ -12,7 +12,7 @@ import type { ColorValueType, WatermarkProps } from '@sue/design-web-vue'
 import { computed, reactive } from 'vue'
 
 const formState = reactive({
-  content: 'Antdv Next',
+  content: 'Sue Design',
   color: 'rgba(0, 0, 0, 0.15)' as ColorValueType,
   fontSize: 16,
   zIndex: 11,
@@ -58,7 +58,7 @@ const watermarkProps = computed<WatermarkProps>(() => ({
           The light-speed iteration of the digital world makes products more complex. However,
           human consciousness and attention resources are limited. Facing this design
           contradiction, the pursuit of natural interaction will be the consistent direction of
-          Ant Design.
+          Sue Design.
         </sue-editable-paragraph>
         <sue-editable-paragraph>
           Natural user cognition: According to cognitive psychology, about 80% of external
@@ -81,7 +81,7 @@ const watermarkProps = computed<WatermarkProps>(() => ({
       <img
         draggable="false"
         style="z-index: 10; width: 100%; max-width: 800px; position: relative;"
-        src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*zx7LTI_ECSAAAAAAAAAAAABkARQnAQ"
+        src="/demo/cover.svg"
         alt="img"
       >
     </sue-watermark>

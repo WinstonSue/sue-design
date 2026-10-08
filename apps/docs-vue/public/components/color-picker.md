@@ -14,7 +14,7 @@ Basic Usage.
 </template>
 ```
 ### Trigger size
-Antdv Next supports three trigger sizes: small, medium and large.
+Sue Design supports three trigger sizes: small, medium and large.
 
 If a large or small trigger is desired, set the `size` property to either `large` or `small` respectively. Omit the `size` property for a trigger with the medium size.
 ```vue

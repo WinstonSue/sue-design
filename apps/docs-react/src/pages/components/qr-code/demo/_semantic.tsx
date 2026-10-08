@@ -18,7 +18,7 @@ const locales = {
 
 const App: React.FC = () => {
   const [locale] = useLocale(locales);
-  const value = 'https://ant.design';
+  const value = 'https://design.example';
   return (
     <SemanticPreview
       componentName="QRCode"

@@ -7,7 +7,7 @@
 ```vue
 <script setup lang="ts">
 const sharedProps = {
-  src: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+  src: '/demo/placeholder.svg',
   width: 160,
   alt: '示例图片',
 }

@@ -11,7 +11,7 @@
 The most basic usage.
 ```vue
 <template>
-  <sue-watermark content="Antdv Next">
+  <sue-watermark content="Sue Design">
     <div class="h-500px" />
   </sue-watermark>
 </template>
@@ -20,7 +20,7 @@ The most basic usage.
 Use `content` to set a string array to specify multi-line text watermark content.
 ```vue
 <template>
-  <sue-watermark :content="['Antdv Next', 'Happy Working']">
+  <sue-watermark :content="['Sue Design', 'Happy Working']">
     <div class="h-500px" />
   </sue-watermark>
 </template>
@@ -29,7 +29,7 @@ Use `content` to set a string array to specify multi-line text watermark content
 Specify the image address via `image`. To ensure that the image is high definition and not stretched, set the width and height, and upload at least twice the width and height of the logo image address.
 ```vue
 <template>
-  <sue-watermark :height="30" :width="130" image="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*lkAoRbywo0oAAAAAAAAAAAAADrJ8AQ/original">
+  <sue-watermark :height="30" :width="130" image="/demo/watermark.svg">
     <div class="h-500px" />
   </sue-watermark>
 </template>
@@ -42,7 +42,7 @@ import type { ColorValueType, WatermarkProps } from '@sue/design-web-vue'
 import { computed, reactive } from 'vue'
 
 const formState = reactive({
-  content: 'Antdv Next',
+  content: 'Sue Design',
   color: 'rgba(0, 0, 0, 0.15)' as ColorValueType,
   fontSize: 16,
   zIndex: 11,
@@ -88,7 +88,7 @@ const watermarkProps = computed<WatermarkProps>(() => ({
           The light-speed iteration of the digital world makes products more complex. However,
           human consciousness and attention resources are limited. Facing this design
           contradiction, the pursuit of natural interaction will be the consistent direction of
-          Ant Design.
+          Sue Design.
         </sue-editable-paragraph>
         <sue-editable-paragraph>
           Natural user cognition: According to cognitive psychology, about 80% of external
@@ -111,7 +111,7 @@ const watermarkProps = computed<WatermarkProps>(() => ({
       <img
         draggable="false"
         style="z-index: 10; width: 100%; max-width: 800px; position: relative;"
-        src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*zx7LTI_ECSAAAAAAAAAAAABkARQnAQ"
+        src="/demo/cover.svg"
         alt="img"
       >
     </sue-watermark>
@@ -186,7 +186,7 @@ const placeholderStyle = {
       Not Show in Drawer
     </sue-button>
   </sue-flex>
-  <sue-watermark content="Antdv Next">
+  <sue-watermark content="Sue Design">
     <sue-modal
       v-model:open="showModal"
       destroy-on-hidden
@@ -209,7 +209,7 @@ const placeholderStyle = {
       </div>
     </sue-drawer>
   </sue-watermark>
-  <sue-watermark content="Antdv Next" :inherit="false">
+  <sue-watermark content="Sue Design" :inherit="false">
     <sue-drawer
       v-model:open="showDrawer2"
       destroy-on-hidden
@@ -277,7 +277,7 @@ When using an image watermark and the image loads abnormally, you can add `conte
   <sue-watermark
     :height="30"
     :width="130"
-    content="Antdv Next"
+    content="Sue Design"
     image="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*lkAoRbywo0oAAAAAAAAAAAAADrJ8AQ/original"
   >
     <div style="height: 500px" />

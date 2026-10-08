@@ -45,12 +45,12 @@ describe('Card.Semantic', () => {
       </Card>,
     );
 
-    const root = container.querySelector('.ant-card');
-    const header = container.querySelector('.ant-card-head');
-    const body = container.querySelector('.ant-card-body');
-    const actions = container.querySelector('.ant-card-actions');
-    const title = container.querySelector('.ant-card-head-title');
-    const extra = container.querySelector('.ant-card-extra');
+    const root = container.querySelector('.sue-card');
+    const header = container.querySelector('.sue-card-head');
+    const body = container.querySelector('.sue-card-body');
+    const actions = container.querySelector('.sue-card-actions');
+    const title = container.querySelector('.sue-card-head-title');
+    const extra = container.querySelector('.sue-card-extra');
 
     // Check semantic class names
     expect(root).toHaveClass(semanticClassNames.root);
@@ -107,12 +107,12 @@ describe('Card.Semantic', () => {
       </Card>,
     );
 
-    const root = container.querySelector('.ant-card');
-    const header = container.querySelector('.ant-card-head');
-    const body = container.querySelector('.ant-card-body');
-    const actions = container.querySelector('.ant-card-actions');
-    const title = container.querySelector('.ant-card-head-title');
-    const extra = container.querySelector('.ant-card-extra');
+    const root = container.querySelector('.sue-card');
+    const header = container.querySelector('.sue-card-head');
+    const body = container.querySelector('.sue-card-body');
+    const actions = container.querySelector('.sue-card-actions');
+    const title = container.querySelector('.sue-card-head-title');
+    const extra = container.querySelector('.sue-card-extra');
 
     expect(root).toHaveClass('dynamic-card-root-small');
     expect(header).toHaveClass('dynamic-card-header');
@@ -142,7 +142,7 @@ describe('Card.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-card'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-card'));
   });
 
   it('Card.Meta should follow root style priority', () => {
@@ -162,6 +162,6 @@ describe('Card.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-card-meta'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-card-meta'));
   });
 });

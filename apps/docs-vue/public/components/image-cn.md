@@ -14,7 +14,7 @@
   <sue-image
     :width="200"
     alt="basic"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
   />
 </template>
 ```
@@ -46,12 +46,12 @@ function setRandom() {
 
 <template>
   <sue-space :size="12">
-    <sue-image :width="200" alt="basic image" :src="`https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?${random}`">
+    <sue-image :width="200" alt="basic image" :src="`/demo/placeholder.svg`">
       <template #placeholder>
         <sue-image
           :preview="false"
           alt="placeholder image"
-          src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+          src="/demo/placeholder.svg"
           :width="200"
         />
       </template>
@@ -73,12 +73,12 @@ function setRandom() {
     <sue-image
       alt="svg image"
       :width="200"
-      src="https://www.@sue/design-web-vue.com/antdv-next.svg"
+      src="/demo/logo.svg"
     />
     <sue-image
       :width="200"
       alt="svg image"
-      src="https://cn.vuejs.org/logo.svg"
+      src="/demo/logo-alt.svg"
     />
   </sue-image-preview-group>
 </template>
@@ -88,15 +88,15 @@ function setRandom() {
 ```vue
 <script setup lang="ts">
 const items = [
-  'https://gw.alipayobjects.com/zos/antfincdn/LlvErxo8H9/photo-1503185912284-5271ff81b9a8.webp',
-  'https://gw.alipayobjects.com/zos/antfincdn/cV16ZqzMjW/photo-1473091540282-9b846e7965e3.webp',
-  'https://gw.alipayobjects.com/zos/antfincdn/x43I27A55%26/photo-1438109491414-7198515b166b.webp',
+  '/demo/photo-1.svg',
+  '/demo/photo-1.svg',
+  '/demo/photo-1.svg',
 ]
 </script>
 
 <template>
   <sue-image-preview-group :items="items">
-    <sue-image alt="webp image" :width="200" src="https://gw.alipayobjects.com/zos/antfincdn/LlvErxo8H9/photo-1503185912284-5271ff81b9a8.webp" />
+    <sue-image alt="webp image" :width="200" src="/demo/photo-1.svg" />
   </sue-image-preview-group>
 </template>
 ```
@@ -107,9 +107,9 @@ const items = [
   <sue-image
     :width="200"
     alt="basic image"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+    src="/demo/placeholder.svg"
     :preview="{
-      src: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      src: '/demo/placeholder.svg',
     }"
   />
 </template>
@@ -137,11 +137,11 @@ const scaleStep = ref(0.5)
     alt="basic image"
     :width="200"
     style="display: none;"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+    src="/demo/placeholder.svg"
     :preview="{
       open,
       scaleStep,
-      src: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      src: '/demo/placeholder.svg',
       onOpenChange(val: boolean) {
         open = val
       },
@@ -158,8 +158,8 @@ import { ArrowLeftRight, ChevronLeft, ChevronRight, Download, RotateCcw, RotateC
 import { ref } from 'vue'
 
 const imageList = [
-  'https://www.@sue/design-web-vue.com/antdv-next.svg',
-  'https://cn.vuejs.org/logo.svg',
+  '/demo/logo.svg',
+  '/demo/logo-alt.svg',
 ]
 const current = ref(0)
 function handlePreviewChange(val: number) {
@@ -246,18 +246,18 @@ const imageRender = h('video', {
   muted: true,
   width: '100%',
   controls: true,
-  src: 'https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*uYT7SZwhJnUAAAAAAAAAAAAADgCCAQ',
+  src: '/demo/placeholder.svg',
 })
 </script>
 
 <template>
-  <sue-image :width="200" alt="slot image" src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png" :preview="{ actionsRender: () => null }">
+  <sue-image :width="200" alt="slot image" src="/demo/placeholder.svg" :preview="{ actionsRender: () => null }">
     <template #imageRender>
       <video
         muted
         width="100%"
         controls
-        src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*uYT7SZwhJnUAAAAAAAAAAAAADgCCAQ"
+        src="/demo/placeholder.svg"
       />
     </template>
   </sue-image>
@@ -265,7 +265,7 @@ const imageRender = h('video', {
   <sue-image
     :width="200"
     alt="preview image"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
     :preview="{
       imageRender: () => imageRender,
       actionsRender: () => null,
@@ -280,7 +280,7 @@ const imageRender = h('video', {
   <sue-image
     :width="100"
     alt="Default blur"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
     :preview="{
       mask: true,
     }"
@@ -294,7 +294,7 @@ const imageRender = h('video', {
   <sue-image
     :width="100"
     alt="Dimmed mask"
-    src="https://www.@sue/design-web-vue.com/antdv-next.svg"
+    src="/demo/logo.svg"
     :preview="{
       mask: { blur: false },
     }"
@@ -308,7 +308,7 @@ const imageRender = h('video', {
   <sue-image
     :width="100"
     alt="No mask"
-    src="https://cn.vuejs.org/logo.svg"
+    src="/demo/logo-alt.svg"
     :preview="{
       mask: false,
     }"
@@ -326,7 +326,7 @@ const imageRender = h('video', {
 ```vue
 <script setup lang="ts">
 const sharedProps = {
-  src: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+  src: '/demo/placeholder.svg',
   width: 160,
   alt: '示例图片',
 }
@@ -406,7 +406,7 @@ function handlePreviewGroupChange(current: number, prev: number) {
         <sue-image
           :width="200"
           alt="svg image"
-          src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+          src="/demo/logo.svg"
         />
         <sue-divider />
         <sue-image-preview-group
@@ -417,11 +417,11 @@ function handlePreviewGroupChange(current: number, prev: number) {
           <sue-image
             :width="200"
             alt="svg image"
-            src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+            src="/demo/logo.svg"
           />
           <sue-image
             :width="200"
-            src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
+            src="/demo/logo-alt.svg"
           />
         </sue-image-preview-group>
       </sue-modal>

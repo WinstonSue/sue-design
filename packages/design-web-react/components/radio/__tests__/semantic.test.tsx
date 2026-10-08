@@ -20,7 +20,7 @@ describe('Radio.Semantic', () => {
       </Radio>,
     );
 
-    const rootElement = container.querySelector<HTMLElement>('.ant-radio-wrapper');
+    const rootElement = container.querySelector<HTMLElement>('.sue-radio-wrapper');
     expect(rootElement).toHaveStyle({ padding: '10px', margin: '5px' });
   });
 
@@ -32,9 +32,9 @@ describe('Radio.Semantic', () => {
 
     const { container } = render(<Radio styles={customStyles} />);
 
-    const rootElement = container.querySelector<HTMLElement>('.ant-radio-wrapper');
-    const iconElement = container.querySelector<HTMLElement>('.ant-radio');
-    const labelElement = container.querySelector<HTMLElement>('.ant-radio-label');
+    const rootElement = container.querySelector<HTMLElement>('.sue-radio-wrapper');
+    const iconElement = container.querySelector<HTMLElement>('.sue-radio');
+    const labelElement = container.querySelector<HTMLElement>('.sue-radio-label');
 
     expect(rootElement).toHaveStyle({ backgroundColor: customStyles.root.backgroundColor });
     expect(iconElement).toHaveStyle({ backgroundColor: customStyles.icon.backgroundColor });
@@ -59,7 +59,7 @@ describe('Radio.Semantic', () => {
       </Radio.Group>,
     );
 
-    const radioElements = container.querySelectorAll<HTMLElement>('.ant-radio-wrapper');
+    const radioElements = container.querySelectorAll<HTMLElement>('.sue-radio-wrapper');
     expect(radioElements[0]).toHaveClass('checked-radio');
     expect(radioElements[1]).toHaveClass('unchecked-radio');
   });
@@ -77,6 +77,6 @@ describe('Radio.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-radio-wrapper'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-radio-wrapper'));
   });
 });

@@ -12,18 +12,13 @@ import type { UploadProps } from '@sue/design-web-vue'
 
 const previewFile: UploadProps['previewFile'] = (file) => {
   console.log('Your upload file:', file)
-  return fetch('https://next.json-generator.com/api/json/get/4ytyBoLK8', {
-    method: 'POST',
-    body: file as BodyInit,
-  })
-    .then(res => res.json())
-    .then(({ thumbnail }) => thumbnail)
+  return Promise.resolve('/demo/placeholder.svg')
 }
 </script>
 
 <template>
   <sue-upload
-    action="//jsonplaceholder.typicode.com/posts/"
+    action="/upload"
     list-type="picture"
     :preview-file="previewFile"
   >

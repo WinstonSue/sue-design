@@ -14,7 +14,6 @@ describe('InputNumber', () => {
   mountTest(InputNumber);
   rtlTest(InputNumber);
 
-  // https://github.com/ant-design/ant-design/issues/13896
   it('should return null when blur a empty input number', () => {
     const onChange = jest.fn();
     const { container } = render(<InputNumber defaultValue="1" onChange={onChange} />);
@@ -25,11 +24,11 @@ describe('InputNumber', () => {
   it('should call onStep when press up or down button', () => {
     const onStep = jest.fn();
     const { container } = render(<InputNumber defaultValue={1} onStep={onStep} />);
-    fireEvent.mouseDown(container.querySelector('.ant-input-number-action-up')!);
+    fireEvent.mouseDown(container.querySelector('.sue-input-number-action-up')!);
     expect(onStep).toHaveBeenCalledTimes(1);
     expect(onStep).toHaveBeenLastCalledWith(2, { emitter: 'handler', offset: 1, type: 'up' });
 
-    fireEvent.mouseDown(container.querySelector('.ant-input-number-action-down')!);
+    fireEvent.mouseDown(container.querySelector('.sue-input-number-action-down')!);
     expect(onStep).toHaveBeenCalledTimes(2);
     expect(onStep).toHaveBeenLastCalledWith(1, { emitter: 'handler', offset: 1, type: 'down' });
   });
@@ -66,8 +65,8 @@ describe('InputNumber', () => {
         }}
       />,
     );
-    expect(container.querySelector('.ant-input-number-action-up')).toHaveTextContent('foo');
-    expect(container.querySelector('.ant-input-number-action-down')).toHaveTextContent('bar');
+    expect(container.querySelector('.sue-input-number-action-up')).toHaveTextContent('foo');
+    expect(container.querySelector('.sue-input-number-action-down')).toHaveTextContent('bar');
   });
 
   it('should support className', () => {
@@ -108,8 +107,8 @@ describe('InputNumber', () => {
     fireEvent.click(container.querySelector('button')!);
     expect(
       container
-        .querySelector('.ant-input-number')
-        ?.className.includes('ant-input-number-out-of-range'),
+        .querySelector('.sue-input-number')
+        ?.className.includes('sue-input-number-out-of-range'),
     ).toBe(true);
   });
 
@@ -117,7 +116,7 @@ describe('InputNumber', () => {
     const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
     render(<InputNumber variant="borderless" type="number" changeOnWheel />);
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: InputNumber] When `type=number` is used together with `changeOnWheel`, changeOnWheel may not work properly. Please delete `type=number` if it is not necessary.',
+      'Warning: [sue: InputNumber] When `type=number` is used together with `changeOnWheel`, changeOnWheel may not work properly. Please delete `type=number` if it is not necessary.',
     );
     errorSpy.mockRestore();
   });

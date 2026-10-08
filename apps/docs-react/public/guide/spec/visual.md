@@ -2,7 +2,7 @@
 
 The visual language is based on a set of design guidelines with data visualization features derived from the intermediate design language Sue Design, which makes the data expression more in line with the user's psychology, helping the “designer” to incubate visual solutions with more business characteristics to meet the individualization. Design requirements, shielding unnecessary design differences and implementation costs, thus liberating the "designer" and front-end R&D resources, and achieving comprehensive improvement of data chart development efficiency.
 
-At the same time, this is a dynamically updated design document, your reading and feedback is the driving force for us to continue to advance, here is our [GitHub feedback url](https://github.com/antvis/site/issues).
+At the same time, this is a dynamically updated design document, your reading and feedback is the driving force for us to continue to advance, here is our GitHub feedback url.
 
 ## Design Resources
 
@@ -21,7 +21,7 @@ We encapsulate a set of AntV component libraries based on native JavaScript, whi
 - [G6: Graph Visualization Framework](https://g6.antv.vision/en)
 - [F2: Mobile Charts](https://f2.antv.vision/en)
 - [L7: Geospatial Visualization Analysis](https://l7.antv.vision/en)
-- [React AntV](https://charts.ant.design/en)
+- React AntV
 
 ## How to Design
 

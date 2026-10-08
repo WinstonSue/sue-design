@@ -14,7 +14,7 @@ export default {
       links: 'Links',
     },
     madeWith: 'Made with',
-    teamName: 'Antdv Next Team',
+    teamName: 'Sue Design Team',
   },
 
   contributors: {

@@ -2,7 +2,7 @@
 
 可视化语言是基于 Sue Design 衍生的一套具有数据可视化特性的设计指导原则，让数据表达更符合用户心理，以帮助『设计者』孵化出更具业务特性的数据可视化解决方案，屏蔽不必要的设计差异和实现成本，从而解放『设计者』和前端的生产力，实现数据图表的研发效能全面提高。
 
-同时，这是一份动态更新的设计文档，你的阅读和互动正是我们不断前进的动力，[GitHub 反馈地址](https://github.com/antvis/site/issues)。
+同时，这是一份动态更新的设计文档，你的阅读和互动正是我们不断前进的动力，GitHub 反馈地址。
 
 ## 前端实现
 
@@ -13,7 +13,7 @@
 - [G6 图可视化引擎](https://g6.antv.vision/zh)
 - [L7 地理空间数据可视分析引擎](https://l7.antv.vision/zh)
 - [F2 移动端可视化方案](https://f2.antv.vision/zh)
-- [AntV React 版](https://charts.ant.design)
+- AntV React 版
 
 ## 如何设计
 

@@ -2,14 +2,14 @@
   "items": {
     "cn": [
       {
-        "title": "Antdv Next：Vue 3 的 Ant Design 体系",
+        "title": "Sue Design：Vue 3 的 Sue Design 体系",
         "description": "从安装、按需使用到主题能力，快速开始构建一致、灵活的产品体验。",
         "date": "Getting Started",
         "source": "docs",
         "href": "/docs/vue/introduce"
       },
       {
-        "title": "Antdv Next：Vue 3 的 Ant Design 体系",
+        "title": "Sue Design：Vue 3 的 Sue Design 体系",
         "description": "从安装、按需使用到主题能力，快速开始构建一致、灵活的产品体验。",
         "date": "Getting Started",
         "source": "docs",
@@ -25,14 +25,14 @@
     ],
     "en": [
       {
-        "title": "Antdv Next for Vue 3",
+        "title": "Sue Design for Vue 3",
         "description": "Start from installation, on-demand usage, and theme capabilities for consistent product UI.",
         "date": "Getting Started",
         "source": "docs",
         "href": "/docs/vue/introduce"
       },
       {
-        "title": "Antdv Next for Vue 3",
+        "title": "Sue Design for Vue 3",
         "description": "Start from installation, on-demand usage, and theme capabilities for consistent product UI.",
         "date": "Getting Started",
         "source": "docs",
@@ -50,15 +50,15 @@
   "icons": [
     {
       "name": "blog",
-      "href": "/antdv-next.svg"
+      "href": "/sue-design.svg"
     },
     {
       "name": "docs",
-      "href": "/antdv-next.svg"
+      "href": "/sue-design.svg"
     },
     {
       "name": "components",
-      "href": "/antdv-next.svg"
+      "href": "/sue-design.svg"
     }
   ]
 }

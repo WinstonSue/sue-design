@@ -1,15 +1,13 @@
 ---
-title: Ant Design of Vue
+title: Sue Design
 ---
 
-Following the Ant Design specification, we developed a Vue UI library `@sue/design-web-vue` that contains a set of high quality components for building rich, interactive user interfaces.
+Following the Sue Design specification, we developed a Vue UI library `@sue/design-web-vue` that contains a set of high quality components for building rich, interactive user interfaces.
 
 <div class="pic-plus">
-  <img width="150" draggable="false" src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"/>
-  <span>+</span>
   <img width="150" draggable="false" src="../../../assets/vue.svg"/>
   <span>=</span>
-  <img width="190" draggable="false" src="../../../assets/antdv-next.svg"/>
+  <img width="190" draggable="false" src="../../../assets/sue-design.svg"/>
 </div>
 
 ---
@@ -19,7 +17,7 @@ Following the Ant Design specification, we developed a Vue UI library `@sue/desi
 - 🌈 Enterprise-class UI designed for web applications.
 - 📦 A set of high-quality Vue3 components out of the box.
 - 🛡 Written in TypeScript with predictable static types.
-- ⚙️ Share the <a href="https://ant.design/docs/resources-cn" target="_blank" rel="noopener noreferrer">Ant Design of React</a> design resource system.
+- ⚙️ Share the Sue Design React design resource system.
 - 🌍 Internationalization support for dozens of languages.
 - 🎨 Powerful theme customization in every detail.
 
@@ -29,7 +27,7 @@ Following the Ant Design specification, we developed a Vue UI library `@sue/desi
 - Server-side Rendering
 - [Electron](https://www.electronjs.org/)
 
-| [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/edge/edge_48x48.png" alt="Edge" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Edge | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" alt="Firefox" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Firefox | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" alt="Chrome" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Chrome | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/safari/safari_48x48.png" alt="Safari" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Safari | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/opera/opera_48x48.png" alt="Opera" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Opera | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/electron/electron_48x48.png" alt="Electron" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Electron |
+| Edge | Firefox | Chrome | Safari | Opera | Electron |
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
@@ -37,15 +35,13 @@ Following the Ant Design specification, we developed a Vue UI library `@sue/desi
 
 ## Version
 
-- Stable: [![npm package](https://img.shields.io/npm/v/antdv-next.svg?style=flat-square)](https://www.npmjs.org/package/antdv-next)
-
 ## Installation
 
 ### Using npm or yarn or pnpm or bun
 
 **We recommend using [npm](https://www.npmjs.com/) or [yarn] or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/) to install**, it not only makes development easier, but also allow you to take advantage of the rich ecosystem of Javascript packages and tooling.
 
-<InstallDependencies npm='$ npm install @sue/design-web-vue --save' yarn='$ yarn add @sue/design-web-vue' pnpm='$ pnpm install @sue/design-web-vue --save' bun='$ bun add @sue/design-web-vue'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-vue @sue/design-spec --save' yarn='$ yarn add @sue/design-web-vue @sue/design-spec' pnpm='$ pnpm install @sue/design-web-vue @sue/design-spec --save' bun='$ bun add @sue/design-web-vue @sue/design-spec'></InstallDependencies>
 
 If you are in a bad network environment, you can try other registries and tools like [cnpm].
 

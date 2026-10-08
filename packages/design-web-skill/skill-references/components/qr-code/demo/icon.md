@@ -10,8 +10,8 @@ QRCode with Icon.
 <template>
   <sue-qrcode
     error-level="H"
-    value="'https://www.@sue/design-web-vue.com"
-    icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+    value="'https://design.example"
+    icon="/demo/logo.svg"
   />
 </template>
 ```

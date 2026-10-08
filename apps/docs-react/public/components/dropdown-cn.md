@@ -66,4 +66,4 @@
 
 ### Dropdown 在水平方向超出屏幕时会被挤压该怎么办？ {#faq-dropdown-squeezed}
 
-你可以通过 `width: max-content` 来解决这个问题，参考 [#43025](https://github.com/sue-design/sue-design/issues/43025#issuecomment-1594394135)。
+你可以通过 `width: max-content` 来解决这个问题，参考 #43025。

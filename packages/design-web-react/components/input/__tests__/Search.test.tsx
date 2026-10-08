@@ -32,7 +32,7 @@ describe('Input.Search', () => {
       <Search enterButton={<Button className="custom-search-button">ok</Button>} />,
     );
     const button = container.querySelector('button');
-    expect(button).toHaveClass('ant-input-search-btn');
+    expect(button).toHaveClass('sue-input-search-btn');
     expect(button).toHaveClass('custom-search-button');
   });
 
@@ -49,7 +49,7 @@ describe('Input.Search', () => {
 
   it('should disable enter button when disabled prop is true', () => {
     const { container } = render(<Search placeholder="input search text" enterButton disabled />);
-    expect(container.querySelectorAll('.ant-btn[disabled]')).toHaveLength(1);
+    expect(container.querySelectorAll('.sue-btn[disabled]')).toHaveLength(1);
   });
 
   it('should disable custom Button when disabled prop is true', () => {
@@ -207,7 +207,6 @@ describe('Input.Search', () => {
     expect(onSearch).toHaveBeenCalledWith('search text', expect.anything(), { source: 'input' });
   });
 
-  // https://github.com/ant-design/ant-design/issues/34844
   it('should not trigger onSearch when press enter using chinese inputting method', () => {
     const onSearch = jest.fn();
     const { container } = render(<Search defaultValue="search text" onSearch={onSearch} />);
@@ -223,7 +222,6 @@ describe('Input.Search', () => {
     expect(onSearch).toHaveBeenCalledWith('search text', expect.anything(), { source: 'input' });
   });
 
-  // https://github.com/ant-design/ant-design/issues/14785
   it('should support addonAfter', () => {
     const addonAfter = <span>Addon After</span>;
     const { asFragment } = render(<Search addonAfter={addonAfter} />);
@@ -234,14 +232,13 @@ describe('Input.Search', () => {
     expect(asFragmentWithEnterButton().firstChild).toMatchSnapshot();
   });
 
-  // https://github.com/ant-design/ant-design/issues/18729
   it('should trigger onSearch when click clear icon', () => {
     const onSearch = jest.fn();
     const onChange = jest.fn();
     const { container } = render(
       <Search allowClear defaultValue="value" onSearch={onSearch} onChange={onChange} />,
     );
-    fireEvent.click(container.querySelector('.ant-input-clear-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-clear-icon')!);
     expect(onSearch).toHaveBeenLastCalledWith('', expect.anything(), { source: 'clear' });
     expect(onChange).toHaveBeenCalled();
   });
@@ -298,15 +295,13 @@ describe('Input.Search', () => {
     }).not.toThrow();
   });
 
-  // https://github.com/ant-design/ant-design/issues/27258
   it('Search with allowClear should have one className only', () => {
     const { container } = render(<Search allowClear className="bamboo" />);
     expect(container.querySelectorAll('.bamboo')).toHaveLength(1);
-    expect(container.querySelector('.ant-input-search')).toHaveClass('bamboo');
-    expect(container.querySelector('.ant-input-affix-wrapper')).not.toHaveClass('bamboo');
+    expect(container.querySelector('.sue-input-search')).toHaveClass('bamboo');
+    expect(container.querySelector('.sue-input-affix-wrapper')).not.toHaveClass('bamboo');
   });
 
-  // https://github.com/ant-design/ant-design/issues/53897
   it('should trigger onPressEnter when press enter', () => {
     const onPressEnter = jest.fn();
     const { container } = render(<Search onPressEnter={onPressEnter} />);
@@ -350,19 +345,19 @@ describe('Input.Search', () => {
         showCount
         prefix={<User  />}
         suffix={<Pencil  />}
-        defaultValue="Hello, Ant Design"
+        defaultValue="Hello, Sue Design"
         classNames={functionClassNames}
         styles={functionStyles}
         disabled
       />,
     );
-    const root = container.querySelector('.ant-input-search');
-    const input = container.querySelector('.ant-input');
-    const prefix = container.querySelector('.ant-input-prefix');
-    const suffix = container.querySelector('.ant-input-suffix');
-    const count = container.querySelector('.ant-input-show-count-suffix');
-    const button = container.querySelector('.ant-btn');
-    const buttonIcon = container.querySelector('.ant-btn-icon');
+    const root = container.querySelector('.sue-input-search');
+    const input = container.querySelector('.sue-input');
+    const prefix = container.querySelector('.sue-input-prefix');
+    const suffix = container.querySelector('.sue-input-suffix');
+    const count = container.querySelector('.sue-input-show-count-suffix');
+    const button = container.querySelector('.sue-btn');
+    const buttonIcon = container.querySelector('.sue-btn-icon');
 
     expect(root).toHaveClass('dynamic-root');
     expect(input).toHaveClass('dynamic-input-without-button');
@@ -409,7 +404,7 @@ describe('Input.Search', () => {
         showCount
         prefix={<User  />}
         suffix={<Pencil  />}
-        defaultValue="Hello, Ant Design"
+        defaultValue="Hello, Sue Design"
         classNames={objectClassNames}
         styles={objectStyles}
         disabled
@@ -425,7 +420,7 @@ describe('Input.Search', () => {
       />,
     );
 
-    const buttonContent = container.querySelector('.ant-btn > .ant-btn-icon + span');
+    const buttonContent = container.querySelector('.sue-btn > .sue-btn-icon + span');
 
     expect(root).toHaveClass('dynamic-root-default');
     expect(input).toHaveClass('dynamic-input-default');
@@ -449,7 +444,7 @@ describe('Input.Search', () => {
   describe('searchIcon', () => {
     it('should support custom searchIcon', () => {
       const { container } = render(<Search searchIcon={<div>bamboo</div>} />);
-      expect(container.querySelector('.ant-input-search-btn')).toHaveTextContent('bamboo');
+      expect(container.querySelector('.sue-input-search-btn')).toHaveTextContent('bamboo');
     });
 
     it('should support ConfigProvider searchIcon', () => {
@@ -458,7 +453,7 @@ describe('Input.Search', () => {
           <Search />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-input-search-btn')).toHaveTextContent('foobar');
+      expect(container.querySelector('.sue-input-search-btn')).toHaveTextContent('foobar');
     });
 
     it('should prefer prop searchIcon over ConfigProvider searchIcon', () => {
@@ -467,7 +462,7 @@ describe('Input.Search', () => {
           <Search searchIcon={<div>bamboo</div>} />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-input-search-btn')).toHaveTextContent('bamboo');
+      expect(container.querySelector('.sue-input-search-btn')).toHaveTextContent('bamboo');
     });
   });
 
@@ -483,7 +478,7 @@ describe('Input.Search', () => {
       </ConfigProvider>,
     );
 
-    const root = container.querySelector('.ant-input-search');
+    const root = container.querySelector('.sue-input-search');
     expect(root).toHaveClass('bamboo');
     expect(root).toHaveStyle({
       color: 'rgb(0, 0, 255)',

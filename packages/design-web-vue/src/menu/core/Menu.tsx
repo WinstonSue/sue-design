@@ -40,8 +40,8 @@ import { parseItems } from './utils/nodeUtil'
  * - openTransitionName
  * - openAnimation
  * - onDestroy
- * - siderCollapsed: Seems antd do not use this prop (Need test in antd)
- * - collapsedWidth: Seems this logic should be handle by antd Layout.Sider
+ * - siderCollapsed: Seems Sue Design do not use this prop (Need test in Sue Design)
+ * - collapsedWidth: Seems this logic should be handle by Sue Design Layout.Sider
  */
 
 // optimize for render
@@ -142,7 +142,7 @@ export interface MenuProps {
 
   /**
    * @private NEVER! EVER! USE IN PRODUCTION!!!
-   * This is a hack API for `antd` to fix `findDOMNode` issue.
+   * This is a hack API for `Sue Design` to fix `findDOMNode` issue.
    * Not use it! Not accept any PR try to make it as normal API.
    * By zombieJ
    */

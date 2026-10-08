@@ -42,7 +42,7 @@ describe('Table.rowSelection', () => {
   function renderedNames(container: ReturnType<typeof render>['container']) {
     const namesList: Node['textContent'][] = [];
     container
-      ?.querySelector('.ant-table-tbody')
+      ?.querySelector('.sue-table-tbody')
       ?.querySelectorAll<HTMLTableRowElement>('tr')
       ?.forEach((tr) => {
         namesList.push(tr?.querySelectorAll<HTMLTableCellElement>('td')?.[1]?.textContent);
@@ -52,7 +52,7 @@ describe('Table.rowSelection', () => {
 
   const getSelections = (container: HTMLElement) => {
     const keys: React.Key[] = [];
-    container.querySelectorAll<HTMLTableRowElement>('.ant-table-tbody tr').forEach((row) => {
+    container.querySelectorAll<HTMLTableRowElement>('.sue-table-tbody tr').forEach((row) => {
       const key = row.getAttribute('data-row-key');
       if (key && row.querySelector<HTMLInputElement>('input')?.checked) {
         if (Number.isNaN(Number(key))) {
@@ -68,9 +68,9 @@ describe('Table.rowSelection', () => {
 
   const getIndeterminateSelection = (container: HTMLElement) => {
     const keys: React.Key[] = [];
-    container.querySelectorAll<HTMLTableRowElement>('.ant-table-tbody tr').forEach((row) => {
+    container.querySelectorAll<HTMLTableRowElement>('.sue-table-tbody tr').forEach((row) => {
       const key = row.getAttribute('data-row-key');
-      if (key && row.querySelector<HTMLElement>('.ant-checkbox-indeterminate')) {
+      if (key && row.querySelector<HTMLElement>('.sue-checkbox-indeterminate')) {
         if (Number.isNaN(Number(key))) {
           // rowKey
           keys.push(key);
@@ -201,7 +201,7 @@ describe('Table.rowSelection', () => {
   it('works with pagination', () => {
     const { container } = render(createTable({ pagination: { pageSize: 2 } }));
 
-    const pagers = container.querySelectorAll('.ant-pagination-item');
+    const pagers = container.querySelectorAll('.sue-pagination-item');
     const checkboxAll = container.querySelector<HTMLInputElement>('input[type="checkbox"]');
 
     const objectContaining: { checked?: boolean; indeterminate?: boolean } = {};
@@ -221,7 +221,6 @@ describe('Table.rowSelection', () => {
     expect.objectContaining(objectContaining);
   });
 
-  // https://github.com/ant-design/ant-design/issues/4020
   it('handles defaultChecked', () => {
     resetWarned();
     const rowSelection = {
@@ -233,7 +232,7 @@ describe('Table.rowSelection', () => {
     render(createTable({ rowSelection }));
 
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Table] Do not set `checked` or `defaultChecked` in `getCheckboxProps`. Please use `selectedRowKeys` instead.',
+      'Warning: [sue: Table] Do not set `checked` or `defaultChecked` in `getCheckboxProps`. Please use `selectedRowKeys` instead.',
     );
   });
 
@@ -404,11 +403,11 @@ describe('Table.rowSelection', () => {
     expect(onChange).toHaveBeenLastCalledWith([0]);
 
     // Reset last select key when bulk operations
-    fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
     act(() => {
       jest.runAllTimers();
     });
-    fireEvent.click(baseElement.querySelector('li.ant-dropdown-menu-item')!);
+    fireEvent.click(baseElement.querySelector('li.sue-dropdown-menu-item')!);
     expect(onChange).toHaveBeenLastCalledWith([]);
     fireEvent.click(first(), {
       shiftKey: true,
@@ -447,12 +446,12 @@ describe('Table.rowSelection', () => {
     const { container } = render(createTable({ rowSelection }));
 
     // Open
-    fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
     act(() => {
       jest.runAllTimers();
     });
 
-    fireEvent.click(container.querySelectorAll('.ant-dropdown-menu-item')[0]);
+    fireEvent.click(container.querySelectorAll('.sue-dropdown-menu-item')[0]);
 
     expect(handleChange.mock.calls[0][0]).toEqual([0, 1, 2, 3]);
   });
@@ -463,12 +462,12 @@ describe('Table.rowSelection', () => {
       selections: true,
     };
     const { container } = render(createTable({ rowSelection }));
-    fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
     act(() => {
       jest.runAllTimers();
     });
 
-    expect(container.querySelector('.ant-dropdown')).toMatchSnapshot();
+    expect(container.querySelector('.sue-dropdown')).toMatchSnapshot();
   });
 
   it('fires selectInvert via onChange', () => {
@@ -484,15 +483,15 @@ describe('Table.rowSelection', () => {
     };
     const { container } = render(createTable({ rowSelection }));
 
-    fireEvent.click(container.querySelectorAll('.ant-checkbox')[1]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox')[1]);
     // Open
-    fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
 
     act(() => {
       jest.runAllTimers();
     });
 
-    fireEvent.click(container.querySelectorAll('li.ant-dropdown-menu-item')[1]);
+    fireEvent.click(container.querySelectorAll('li.sue-dropdown-menu-item')[1]);
 
     expect(order).toEqual(['onChange:single', 'onChange:invert']);
 
@@ -511,13 +510,13 @@ describe('Table.rowSelection', () => {
     };
     const { container } = render(createTable({ rowSelection }));
 
-    fireEvent.click(container.querySelectorAll('.ant-checkbox')[1]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox')[1]);
     // Open
-    fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
     act(() => {
       jest.runAllTimers();
     });
-    const dropdownMenuItems = container.querySelectorAll('.ant-dropdown-menu-item');
+    const dropdownMenuItems = container.querySelectorAll('.sue-dropdown-menu-item');
     fireEvent.click(dropdownMenuItems[dropdownMenuItems.length - 1]);
 
     expect(order).toEqual(['onChange:single', 'onChange:none']);
@@ -546,12 +545,12 @@ describe('Table.rowSelection', () => {
     const { container } = render(createTable({ rowSelection }));
 
     // Open
-    fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
     act(() => {
       jest.runAllTimers();
     });
 
-    const dropdownMenuItems = container.querySelectorAll('.ant-dropdown-menu-item');
+    const dropdownMenuItems = container.querySelectorAll('.sue-dropdown-menu-item');
 
     expect(dropdownMenuItems.length).toBe(4);
 
@@ -586,13 +585,13 @@ describe('Table.rowSelection', () => {
         }),
       );
 
-      fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+      fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
 
       act(() => {
         jest.runAllTimers();
       });
 
-      fireEvent.click(container.querySelector('li.ant-dropdown-menu-item')!);
+      fireEvent.click(container.querySelector('li.sue-dropdown-menu-item')!);
       expect(onChange).toHaveBeenCalledWith([0, 2], expect.anything(), { type: 'all' });
     });
 
@@ -611,13 +610,13 @@ describe('Table.rowSelection', () => {
         }),
       );
 
-      fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+      fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
 
       act(() => {
         jest.runAllTimers();
       });
 
-      fireEvent.click(container.querySelector('li.ant-dropdown-menu-item')!);
+      fireEvent.click(container.querySelector('li.sue-dropdown-menu-item')!);
 
       expect(onChange).toHaveBeenCalledWith([0], expect.anything(), { type: 'invert' });
     });
@@ -637,13 +636,13 @@ describe('Table.rowSelection', () => {
         }),
       );
 
-      fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+      fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
 
       act(() => {
         jest.runAllTimers();
       });
 
-      fireEvent.click(container.querySelector('li.ant-dropdown-menu-item')!);
+      fireEvent.click(container.querySelector('li.sue-dropdown-menu-item')!);
 
       expect(onChange).toHaveBeenCalledWith([1], expect.anything(), { type: 'none' });
     });
@@ -654,7 +653,7 @@ describe('Table.rowSelection', () => {
       hideSelectAll: true,
     };
     const { container } = render(createTable({ rowSelection }));
-    expect(container.querySelector('.ant-selection')).toBeFalsy();
+    expect(container.querySelector('.sue-selection')).toBeFalsy();
   });
 
   it('handle custom selection onSelect correctly when hide default selection options', () => {
@@ -678,12 +677,12 @@ describe('Table.rowSelection', () => {
     const { container } = render(createTable({ rowSelection }));
 
     // Open
-    fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
     act(() => {
       jest.runAllTimers();
     });
 
-    const dropdownMenuItems = container.querySelectorAll('li.ant-dropdown-menu-item');
+    const dropdownMenuItems = container.querySelectorAll('li.sue-dropdown-menu-item');
     expect(dropdownMenuItems.length).toBe(2);
 
     fireEvent.click(dropdownMenuItems[0]);
@@ -693,7 +692,6 @@ describe('Table.rowSelection', () => {
     expect(handleSelectEven).toHaveBeenCalledWith([0, 1, 2, 3]);
   });
 
-  // https://github.com/ant-design/ant-design/issues/4245
   it('handles disabled checkbox correctly when dataSource changes', () => {
     const rowSelection: TableProps<any>['rowSelection'] = {
       getCheckboxProps: (record) => ({ disabled: record.disabled }),
@@ -710,7 +708,6 @@ describe('Table.rowSelection', () => {
     });
   });
 
-  // https://github.com/ant-design/ant-design/issues/4245
   it('should allow dynamic getCheckboxProps', () => {
     const { container, rerender } = render(
       <Table
@@ -740,7 +737,6 @@ describe('Table.rowSelection', () => {
     expect(checkboxList[2]).toHaveAttribute('disabled');
   });
 
-  // https://github.com/ant-design/ant-design/issues/4779
   it('should not switch pagination when select record', () => {
     const newData: Record<'key' | 'name', string>[] = [];
     for (let i = 0; i < 20; i += 1) {
@@ -755,8 +751,8 @@ describe('Table.rowSelection', () => {
         dataSource: newData,
       }),
     );
-    fireEvent.click(container.querySelectorAll('.ant-pagination-item')[1]); // switch to second page
-    fireEvent.click(container.querySelector('.ant-checkbox')!);
+    fireEvent.click(container.querySelectorAll('.sue-pagination-item')[1]); // switch to second page
+    fireEvent.click(container.querySelector('.sue-checkbox')!);
 
     expect(renderedNames(container)).toEqual([
       '10',
@@ -777,7 +773,7 @@ describe('Table.rowSelection', () => {
 
     fireEvent.click(container.querySelectorAll('input')[1]);
     expect(
-      container.querySelectorAll('tbody tr')[0].className.includes('ant-table-row-selected'),
+      container.querySelectorAll('tbody tr')[0].className.includes('sue-table-row-selected'),
     ).toBe(true);
   });
 
@@ -789,8 +785,8 @@ describe('Table.rowSelection', () => {
       }),
     );
 
-    expect(container.querySelector('.ant-table-selection-column')).toHaveClass(
-      'ant-table-cell-fix-start',
+    expect(container.querySelector('.sue-table-selection-column')).toHaveClass(
+      'sue-table-cell-fix-start',
     );
   });
 
@@ -807,8 +803,8 @@ describe('Table.rowSelection', () => {
       }),
     );
 
-    expect(container.querySelector('.ant-table-selection-column')).toHaveClass(
-      'ant-table-cell-fix-start',
+    expect(container.querySelector('.sue-table-selection-column')).toHaveClass(
+      'sue-table-cell-fix-start',
     );
   });
 
@@ -831,8 +827,8 @@ describe('Table.rowSelection', () => {
       }),
     );
 
-    expect(container.querySelector('.ant-table-selection-column')).toHaveClass(
-      'ant-table-cell-fix-start',
+    expect(container.querySelector('.sue-table-selection-column')).toHaveClass(
+      'sue-table-cell-fix-start',
     );
   });
 
@@ -853,7 +849,6 @@ describe('Table.rowSelection', () => {
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
-  // https://github.com/ant-design/ant-design/issues/10629
   it('should keep all checked state when remove item from dataSource', () => {
     const { container, rerender } = render(
       <Table
@@ -864,11 +859,11 @@ describe('Table.rowSelection', () => {
         dataSource={data}
       />,
     );
-    const checkboxes = container.querySelectorAll('.ant-checkbox');
+    const checkboxes = container.querySelectorAll('.sue-checkbox');
     expect(checkboxes.length).toBe(5);
     checkboxes.forEach((checkbox) => {
       expect(checkbox.querySelector('input')?.checked).toBe(true);
-      expect(checkbox.className.includes('ant-checkbox-indeterminate')).toBe(false);
+      expect(checkbox.className.includes('sue-checkbox-indeterminate')).toBe(false);
     });
 
     rerender(
@@ -881,14 +876,13 @@ describe('Table.rowSelection', () => {
       />,
     );
 
-    expect(container.querySelectorAll('.ant-checkbox').length).toBe(4);
-    container.querySelectorAll('.ant-checkbox').forEach((checkbox) => {
+    expect(container.querySelectorAll('.sue-checkbox').length).toBe(4);
+    container.querySelectorAll('.sue-checkbox').forEach((checkbox) => {
       expect(checkbox.querySelector('input')?.checked).toBe(true);
-      expect(checkbox.className.includes('ant-checkbox-indeterminate')).toBe(false);
+      expect(checkbox.className.includes('sue-checkbox-indeterminate')).toBe(false);
     });
   });
 
-  // https://github.com/ant-design/ant-design/issues/11042
   it('add columnTitle for rowSelection', () => {
     const { container, rerender } = render(
       <Table columns={columns} dataSource={data} rowSelection={{ columnTitle: '多选' }} />,
@@ -928,13 +922,12 @@ describe('Table.rowSelection', () => {
     );
 
     fireEvent.click(container.querySelector('thead tr th input')!);
-    container.querySelectorAll('.ant-checkbox').forEach((checkbox) => {
+    container.querySelectorAll('.sue-checkbox').forEach((checkbox) => {
       expect(checkbox.querySelector('input')?.checked).toBe(true);
-      expect(checkbox.className.includes('ant-checkbox-indeterminate')).toBe(false);
+      expect(checkbox.className.includes('sue-checkbox-indeterminate')).toBe(false);
     });
   });
 
-  // https://github.com/ant-design/ant-design/issues/11384
   it('should keep item even if in filter', () => {
     const filterColumns: TableProps['columns'] = [
       {
@@ -967,20 +960,20 @@ describe('Table.rowSelection', () => {
     function clickFilter(indexList: number[]) {
       indexList.forEach((index) => {
         fireEvent.click(
-          container.querySelectorAll('.ant-dropdown-menu-item .ant-checkbox-wrapper')[index],
+          container.querySelectorAll('.sue-dropdown-menu-item .sue-checkbox-wrapper')[index],
         );
       });
-      // wrapper.find('.ant-table-filter-dropdown-btns .ant-btn-color-primary.ant-btn-variant-solid').simulate('click');
+      // wrapper.find('.sue-table-filter-dropdown-btns .sue-btn-color-primary.sue-btn-variant-solid').simulate('click');
       fireEvent.click(
         container.querySelector(
-          '.ant-table-filter-dropdown-btns .ant-btn-color-primary.ant-btn-variant-solid',
+          '.sue-table-filter-dropdown-btns .sue-btn-color-primary.sue-btn-variant-solid',
         )!,
       );
     }
 
     function clickItem() {
       fireEvent.click(
-        container.querySelectorAll('tbody .ant-table-selection-column .ant-checkbox-input')[0],
+        container.querySelectorAll('tbody .sue-table-selection-column .sue-checkbox-input')[0],
       );
     }
 
@@ -1038,7 +1031,6 @@ describe('Table.rowSelection', () => {
     expect.objectContaining(objectContaining);
   });
 
-  // https://github.com/ant-design/ant-design/issues/16614
   it('should get selectedRows correctly when set childrenColumnName', () => {
     const onChange = jest.fn();
     const newData = [
@@ -1094,7 +1086,7 @@ describe('Table.rowSelection', () => {
     const checkboxes = container.querySelectorAll('input');
     fireEvent.click(checkboxes[1]);
 
-    expect(container.querySelectorAll('tr.ant-table-row-selected').length).toBe(1);
+    expect(container.querySelectorAll('tr.sue-table-row-selected').length).toBe(1);
 
     rerender(
       <Table
@@ -1106,13 +1098,13 @@ describe('Table.rowSelection', () => {
       />,
     );
 
-    expect(container.querySelectorAll('tr.ant-table-row-selected').length).toBe(0);
+    expect(container.querySelectorAll('tr.sue-table-row-selected').length).toBe(0);
   });
 
   it('select by checkbox to trigger stopPropagation', () => {
     const { container } = render(createTable());
     expect(() => {
-      fireEvent.click(container.querySelectorAll('.ant-checkbox')[4]);
+      fireEvent.click(container.querySelectorAll('.sue-checkbox')[4]);
     }).not.toThrow();
   });
 
@@ -1126,10 +1118,10 @@ describe('Table.rowSelection', () => {
     );
 
     expect(
-      container.querySelector<HTMLInputElement>('thead .ant-checkbox-input')?.disabled,
+      container.querySelector<HTMLInputElement>('thead .sue-checkbox-input')?.disabled,
     ).toBeTruthy();
     expect(
-      container.querySelector<HTMLInputElement>('thead .ant-checkbox-input')?.checked,
+      container.querySelector<HTMLInputElement>('thead .sue-checkbox-input')?.checked,
     ).toBeFalsy();
   });
 
@@ -1146,10 +1138,10 @@ describe('Table.rowSelection', () => {
     );
 
     expect(
-      container.querySelector<HTMLInputElement>('thead .ant-checkbox-input')?.disabled,
+      container.querySelector<HTMLInputElement>('thead .sue-checkbox-input')?.disabled,
     ).toBeTruthy();
     expect(
-      container.querySelector<HTMLInputElement>('thead .ant-checkbox-input')?.checked,
+      container.querySelector<HTMLInputElement>('thead .sue-checkbox-input')?.checked,
     ).toBeTruthy();
   });
 
@@ -1166,13 +1158,13 @@ describe('Table.rowSelection', () => {
     );
 
     expect(
-      container.querySelector<HTMLInputElement>('thead .ant-checkbox-input')?.disabled,
+      container.querySelector<HTMLInputElement>('thead .sue-checkbox-input')?.disabled,
     ).toBeTruthy();
     expect(
-      container.querySelector<HTMLInputElement>('thead .ant-checkbox-input')?.checked,
+      container.querySelector<HTMLInputElement>('thead .sue-checkbox-input')?.checked,
     ).toBeFalsy();
     expect(
-      container.querySelector('thead .ant-checkbox-indeterminate.ant-checkbox-disabled'),
+      container.querySelector('thead .sue-checkbox-indeterminate.sue-checkbox-disabled'),
     ).toBeTruthy();
   });
 
@@ -1189,10 +1181,10 @@ describe('Table.rowSelection', () => {
     );
 
     expect(
-      container.querySelector<HTMLInputElement>('thead .ant-checkbox-input')?.disabled,
+      container.querySelector<HTMLInputElement>('thead .sue-checkbox-input')?.disabled,
     ).toBeFalsy();
     expect(
-      container.querySelector<HTMLInputElement>('thead .ant-checkbox-input')?.checked,
+      container.querySelector<HTMLInputElement>('thead .sue-checkbox-input')?.checked,
     ).toBeTruthy();
   });
 
@@ -1209,12 +1201,12 @@ describe('Table.rowSelection', () => {
     );
 
     expect(
-      container.querySelector<HTMLInputElement>('thead .ant-checkbox-input')?.disabled,
+      container.querySelector<HTMLInputElement>('thead .sue-checkbox-input')?.disabled,
     ).toBeFalsy();
     expect(
-      container.querySelector<HTMLInputElement>('thead .ant-checkbox-input')?.checked,
+      container.querySelector<HTMLInputElement>('thead .sue-checkbox-input')?.checked,
     ).toBeFalsy();
-    expect(container.querySelector('thead .ant-checkbox-indeterminate')).toBeTruthy();
+    expect(container.querySelector('thead .sue-checkbox-indeterminate')).toBeTruthy();
   });
 
   it('should onRowClick not called when checkbox clicked', () => {
@@ -1245,7 +1237,7 @@ describe('Table.rowSelection', () => {
       }),
     );
     jest.useFakeTimers();
-    fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
     act(() => {
       jest.runAllTimers();
     });
@@ -1263,7 +1255,7 @@ describe('Table.rowSelection', () => {
       </ConfigProvider>,
     );
     jest.useFakeTimers();
-    fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
     act(() => {
       jest.runAllTimers();
     });
@@ -1622,7 +1614,7 @@ describe('Table.rowSelection', () => {
         }),
       );
       expect(errorSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Table] set `indeterminate` using `rowSelection.getCheckboxProps` is not allowed with tree structured dataSource.',
+        'Warning: [sue: Table] set `indeterminate` using `rowSelection.getCheckboxProps` is not allowed with tree structured dataSource.',
       );
     });
   });
@@ -2104,31 +2096,31 @@ describe('Table.rowSelection', () => {
       />,
     );
 
-    let firstRowCheckbox = container.querySelector('tbody tr:first-child input.ant-checkbox-input');
+    let firstRowCheckbox = container.querySelector('tbody tr:first-child input.sue-checkbox-input');
     let secondRowCheckbox = container.querySelector(
-      'tbody tr:nth-child(2) input.ant-checkbox-input',
+      'tbody tr:nth-child(2) input.sue-checkbox-input',
     );
-    const nextPageBtn = container.querySelector('.ant-pagination-next .ant-pagination-item-link');
-    const prevPageBtn = container.querySelector('.ant-pagination-prev .ant-pagination-item-link');
+    const nextPageBtn = container.querySelector('.sue-pagination-next .sue-pagination-item-link');
+    const prevPageBtn = container.querySelector('.sue-pagination-prev .sue-pagination-item-link');
     // Check the first row and the second row, then click the next page.
     fireEvent.click(firstRowCheckbox!);
     fireEvent.click(secondRowCheckbox!);
     fireEvent.click(nextPageBtn!);
     // update row checkbox element.
-    firstRowCheckbox = container.querySelector('tbody tr:first-child input.ant-checkbox-input');
-    secondRowCheckbox = container.querySelector('tbody tr:nth-child(2) input.ant-checkbox-input');
+    firstRowCheckbox = container.querySelector('tbody tr:first-child input.sue-checkbox-input');
+    secondRowCheckbox = container.querySelector('tbody tr:nth-child(2) input.sue-checkbox-input');
     // Check the first row and the second row again, then click the previous page.
     fireEvent.click(firstRowCheckbox!);
     fireEvent.click(secondRowCheckbox!);
     fireEvent.click(prevPageBtn!);
 
     const firstRowExpandBtn = container?.querySelector(
-      'tbody tr:first-child .ant-table-cell-with-append .ant-table-row-expand-icon',
+      'tbody tr:first-child .sue-table-cell-with-append .sue-table-row-expand-icon',
     );
     fireEvent.click(firstRowExpandBtn!);
     await waitFakeTimer();
     const checkboxOfRowWithKey12 = container.querySelector(
-      'tbody tr[data-row-key="12"] input.ant-checkbox-input',
+      'tbody tr[data-row-key="12"] input.sue-checkbox-input',
     ) as HTMLInputElement;
 
     expect(checkboxOfRowWithKey12).toBeTruthy();
@@ -2148,7 +2140,7 @@ describe('Table.rowSelection', () => {
         }}
       />,
     );
-    const checkbox = container.querySelector('.ant-checkbox-input');
+    const checkbox = container.querySelector('.sue-checkbox-input');
     expect(checkbox).toBeDisabled();
     expect(checkbox).toHaveAttribute('aria-label', 'Custom label');
   });

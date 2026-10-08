@@ -21,7 +21,7 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'xxx.png',
     status: 'done',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
   },
 ])
 
@@ -43,7 +43,7 @@ const handleChange: UploadEmits['change'] = (info) => {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     multiple
     :file-list="fileList"
     @change="handleChange"

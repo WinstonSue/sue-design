@@ -36,7 +36,7 @@ const App: React.FC = () => {
     >
       <Input.TextArea
         allowClear
-        defaultValue="Hello, Ant Design"
+        defaultValue="Hello, Sue Design"
         rows={3}
         count={{ max: 100, show: true }}
       />

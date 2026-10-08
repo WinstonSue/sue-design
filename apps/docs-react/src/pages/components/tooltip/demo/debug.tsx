@@ -8,7 +8,7 @@ const App: React.FC = () => (
     <span />
     <Tooltip
       open
-      title="Thanks for using antd. Have a nice day !"
+      title="Thanks for using Sue Design. Have a nice day !"
       arrow={{ pointAtCenter: true }}
       placement="topLeft"
     >

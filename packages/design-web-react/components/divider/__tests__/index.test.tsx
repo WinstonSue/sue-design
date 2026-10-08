@@ -14,7 +14,7 @@ describe('Divider', () => {
     const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
 
     const { container } = render(<Divider orientation="vertical">Bamboo</Divider>);
-    expect(container.querySelector<HTMLSpanElement>('.ant-divider-inner-text')).toBeFalsy();
+    expect(container.querySelector<HTMLSpanElement>('.sue-divider-inner-text')).toBeFalsy();
 
     errSpy.mockRestore();
   });
@@ -25,21 +25,21 @@ describe('Divider', () => {
         test test test
       </Divider>,
     );
-    expect(container?.querySelector<HTMLSpanElement>('.ant-divider-inner-text')).toHaveStyle({
+    expect(container?.querySelector<HTMLSpanElement>('.sue-divider-inner-text')).toHaveStyle({
       marginInlineEnd: 10,
     });
   });
 
   it('support bool dashed', () => {
     const { container } = render(<Divider dashed>test test test</Divider>);
-    expect(container?.querySelector<HTMLSpanElement>('.ant-divider-dashed')).toHaveStyle({
+    expect(container?.querySelector<HTMLSpanElement>('.sue-divider-dashed')).toHaveStyle({
       borderStyle: 'dashed',
     });
   });
 
   it('support string variant', () => {
     const { container } = render(<Divider variant="dotted">test dotted</Divider>);
-    expect(container?.querySelector<HTMLSpanElement>('.ant-divider-dotted')).toHaveStyle({
+    expect(container?.querySelector<HTMLSpanElement>('.sue-divider-dotted')).toHaveStyle({
       borderStyle: 'dotted',
     });
   });
@@ -50,22 +50,22 @@ describe('Divider', () => {
         <Divider />
       </ConfigProvider>,
     );
-    expect(container.querySelector<HTMLSpanElement>('.ant-divider-md')).toBeTruthy();
+    expect(container.querySelector<HTMLSpanElement>('.sue-divider-md')).toBeTruthy();
 
     rerender(
       <ConfigProvider componentSize="small">
         <Divider />
       </ConfigProvider>,
     );
-    expect(container.querySelector<HTMLSpanElement>('.ant-divider-sm')).toBeTruthy();
+    expect(container.querySelector<HTMLSpanElement>('.sue-divider-sm')).toBeTruthy();
   });
 
   it('support vertical size', () => {
     const { container, rerender } = render(<Divider orientation="vertical" size="medium" />);
-    expect(container.querySelector<HTMLSpanElement>('.ant-divider-md')).toBeTruthy();
+    expect(container.querySelector<HTMLSpanElement>('.sue-divider-md')).toBeTruthy();
 
     rerender(<Divider orientation="vertical" size="small" />);
-    expect(container.querySelector<HTMLSpanElement>('.ant-divider-sm')).toBeTruthy();
+    expect(container.querySelector<HTMLSpanElement>('.sue-divider-sm')).toBeTruthy();
   });
 
   describe('orientation and placement attribute', () => {
@@ -82,13 +82,13 @@ describe('Divider', () => {
         expected: string,
       ]
     > = [
-      [['right'], '.ant-divider-with-text-end'],
-      [['vertical', undefined, 'horizontal'], '.ant-divider-vertical'],
-      [[undefined, undefined, 'vertical'], '.ant-divider-vertical'],
-      [['center', undefined, undefined, 'left'], '.ant-divider-with-text-start'],
-      [['horizontal', true, undefined], '.ant-divider-horizontal'],
-      [[undefined, true, 'horizontal'], '.ant-divider-vertical'],
-      [['center', undefined, 'horizontal', 'left', 20], '.ant-divider-with-text-start'],
+      [['right'], '.sue-divider-with-text-end'],
+      [['vertical', undefined, 'horizontal'], '.sue-divider-vertical'],
+      [[undefined, undefined, 'vertical'], '.sue-divider-vertical'],
+      [['center', undefined, undefined, 'left'], '.sue-divider-with-text-start'],
+      [['horizontal', true, undefined], '.sue-divider-horizontal'],
+      [[undefined, true, 'horizontal'], '.sue-divider-vertical'],
+      [['center', undefined, 'horizontal', 'left', 20], '.sue-divider-with-text-start'],
     ];
     it.each(testCases)('with args %j should have %s node', (params, expected) => {
       const { container } = render(
@@ -105,7 +105,7 @@ describe('Divider', () => {
       );
       expect(container.querySelector<HTMLSpanElement>(expected)).not.toBeNull();
       if (params[4]) {
-        expect(container.querySelector<HTMLSpanElement>('.ant-divider-inner-text')).toHaveStyle({
+        expect(container.querySelector<HTMLSpanElement>('.sue-divider-inner-text')).toHaveStyle({
           marginInlineStart: `${params[4]}px`,
         });
       }

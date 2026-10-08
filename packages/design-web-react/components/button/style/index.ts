@@ -46,13 +46,11 @@ const genSharedButtonStyle: GenerateStyle<ButtonToken, CSSObject> = (token) => {
         pointerEvents: 'none',
       },
 
-      // https://github.com/ant-design/ant-design/issues/51380
       [`${componentCls}-icon > svg`]: {
         ...resetIcon(),
         ...resetLucideSvg(),
       },
 
-      // https://github.com/ant-design/ant-design/issues/57727
       [`${componentCls}-icon`]: {
         display: 'inline-flex',
         alignItems: 'center',
@@ -64,7 +62,6 @@ const genSharedButtonStyle: GenerateStyle<ButtonToken, CSSObject> = (token) => {
           // Baseline will align the first element.
           // So the Button with SVG will make the baseline to be the bottom of the SVG.
           // Let's use `:before` to add a space to make the baseline to be the center of the Button.
-          // https://github.com/ant-design/ant-design/issues/58428
           '&:before': {
             content: '"\\a0"',
             display: 'inline-block',

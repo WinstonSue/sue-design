@@ -7,7 +7,7 @@ import React from 'react';
 import { Input, QRCode, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => {
-  const [text, setText] = React.useState('https://ant.design/');
+  const [text, setText] = React.useState('https://design.example');
 
   return (
     <Space vertical align="center">

@@ -12,7 +12,7 @@ const App: React.FC = () => (
       <img
         draggable={false}
         alt="example"
-        src="https://gw.alipayobjects.com/zos/rmsportal/JiqGstEfoWAOHiTxclqi.png"
+        src="/demo/cover.svg"
       />
     }
     actions={[
@@ -22,7 +22,7 @@ const App: React.FC = () => (
     ]}
   >
     <Meta
-      avatar={<Avatar src="https://api.dicebear.com/10.x/lorelei/svg?seed=8" />}
+      avatar={<Avatar src="/demo/avatar.svg" />}
       title="Card title"
       description="This is the description"
     />

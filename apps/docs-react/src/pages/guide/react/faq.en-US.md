@@ -5,17 +5,17 @@ order: 2
 title: FAQ
 ---
 
-Here are the frequently asked questions about Sue Design and antd that you should look up before you ask in the community or create a new issue. We also maintain a [FAQ issues label](http://u.ant.design/faq) for common GitHub issues.
+Here are the frequently asked questions about Sue Design and Sue Design that you should look up before you ask in the community or create a new issue. We also maintain a FAQ issues label for common GitHub issues.
 
 ---
 
-## Is there a difference between `undefined` and `null` in the controlled components of `antd`?
+## Is there a difference between `undefined` and `null` in the controlled components of `Sue Design`?
 
-**Yes. antd will treat `undefined` as uncontrolled but `null` as controlled component which means empty value of it.**
+**Yes. Sue Design will treat `undefined` as uncontrolled but `null` as controlled component which means empty value of it.**
 
 As input element, React treats both `undefined` and `null` as uncontrolled. When the `value` is converted from a valid value to `undefined` or `null`, the component is no longer controlled, which causes some unexpected cases.
 
-But in antd, `undefined` is treated as uncontrolled, and `null` is used as an explicit empty value of controlled components. To deal with some cases (e.g. `allowClear`) like clearing the `value` when the `value` is non-primitive. If you need a component controlled with the `value` valid, just set the `value` as `null`.
+But in Sue Design, `undefined` is treated as uncontrolled, and `null` is used as an explicit empty value of controlled components. To deal with some cases (e.g. `allowClear`) like clearing the `value` when the `value` is non-primitive. If you need a component controlled with the `value` valid, just set the `value` as `null`.
 
 Note: For `options` in `Select-like` components, it is **strongly recommended not** to use `undefined` and `null` as `value` in `option`. Please use `string | number` as a valid `value` in `option`.
 
@@ -31,9 +31,9 @@ We are cautious when adding APIs because some APIs may not be abstract enough to
 
 This is an old bug that has been fixed since `v3.11.x`. If you're using an older version, you can use `<Select getPopupContainer={trigger => trigger.parentElement}>` to render a component inside Popover. (Or other `getXxxxContainer` props)
 
-https://ant.design/components/select/#Select-props
+/components/select/#Select-props
 
-Related issue: [#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
+Related issue: #3487 #3438
 
 ## How do I prevent `Select Dropdown DatePicker TimePicker Popover Popconfirm` scrolling with the page?
 
@@ -41,7 +41,7 @@ Use `<Select getPopupContainer={trigger => trigger.parentElement}>` ([API refere
 
 And make sure that parentElement is `position: relative` or `position: absolute`.
 
-Related issue: [#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
+Related issue: #3487 #3438
 
 ## How do I modify the default theme of Sue Design?
 
@@ -49,7 +49,7 @@ See: [customize-theme](/docs/react/customize-theme).
 
 ## How do I modify `Menu`/`Button`(etc.)'s style?
 
-While you can override a component's style, we don't recommend doing so. antd is not only a set of React components, but also a design specification as well.
+While you can override a component's style, we don't recommend doing so. Sue Design is not only a set of React components, but also a design specification as well.
 
 ## How to use other data-time lib like Moment.js?
 
@@ -61,7 +61,7 @@ The `defaultXxxx` (e.g. `defaultValue`) of `Input`/`Select`(etc...) only works o
 
 ## Why does modifying props in mutable way not trigger a component update?
 
-antd use shallow compare of props to optimize performance. You should always pass the new object when updating the state. Please ref [React's document](https://react.dev/learn/thinking-in-react)
+Sue Design use shallow compare of props to optimize performance. You should always pass the new object when updating the state. Please ref [React's document](https://react.dev/learn/thinking-in-react)
 
 ## After I set the `value` of an `Input`/`Select`(etc.) component, the value cannot be changed by user's action.
 
@@ -69,43 +69,43 @@ Try `onChange` to change `value`, and please read [React's documentation](https:
 
 ## Components are not vertically aligned when placed in single row.
 
-Try [Space](https://ant.design/components/space/) component to make them aligned.
+Try Space component to make them aligned.
 
-## antd overrides my global styles
+## Sue Design overrides my global styles
 
-Yes, antd is designed to help you develop a complete background application. To do so, we override some global styles for styling convenience, and currently these cannot be removed or changed. More info at https://github.com/sue-design/sue-design/issues/4331 .
+Yes, Sue Design is designed to help you develop a complete background application. To do so, we override some global styles for styling convenience, and currently these cannot be removed or changed. More info at  .
 
 Alternatively, follow the instructions in [How to avoid modifying global styles?](/docs/react/customize-theme#how-to-avoid-modifying-global-styles)
 
-## I cannot install `antd` and `antd`'s dependencies in mainland China.
+## I cannot install `Sue Design` and `Sue Design`'s dependencies in mainland China.
 
 To potentially solve this, try [npm mirror china](https://npmmirror.com) and [cnpm](https://github.com/cnpm/cnpm).
 
 ## I set `dependencies.antd` as the git repository in `package.json`, but it doesn't work.
 
-Please install `antd` with either npm or yarn.
+Please install `Sue Design` with either npm or yarn.
 
 ## `message` and `notification` is lower case, but other components are capitalized. Is this a typo?
 
 No, `message` is just a function, not a React Component, thus it is not a typo that it is in lower case.
 
-## `antd` doesn't work well in mobile.
+## `Sue Design` doesn't work well in mobile.
 
-Please check [Sue Design Mobile](http://mobile.ant.design) as a possible solution, as `antd` has not been optimized to work well on mobile. You can also try the [react-component](https://github.com/react-component/) repositories which start with 'm-' 'rn-', which are also designed for mobile.
+Please check Sue Design Mobile as a possible solution, as `Sue Design` has not been optimized to work well on mobile. You can also try the [react-component](https://github.com/react-component/) repositories which start with 'm-' 'rn-', which are also designed for mobile.
 
-## Does `antd` supply standalone files like 'React'?
+## Does `Sue Design` supply standalone files like 'React'?
 
-Yes, you can [import `antd` with script tag](https://ant.design/docs/react/introduce#import-in-browser), but we recommend using `npm` to import `antd`, as it is simple and easy to maintain.
+Yes, you can import `Sue Design` with script tag, but we recommend using `npm` to import `Sue Design`, as it is simple and easy to maintain.
 
-## How do I extend antd's components?
+## How do I extend Sue Design's components?
 
-If you need some features which should not be included in antd, try to extend antd's component with [HOC](https://gist.github.com/sebmarkbage/ef0bf1f338a7182b6775). [more](https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750#.eeu8q01s1)
+If you need some features which should not be included in Sue Design, try to extend Sue Design's component with [HOC](https://gist.github.com/sebmarkbage/ef0bf1f338a7182b6775). [more](https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750#.eeu8q01s1)
 
-antd will have a strict discussion on the demand for new components to prevent API corruption and become [historical debt](/docs/blog/historical-debt). And it is also more inclined to provide atomic capabilities for APIs so that developers can customize the features they need more flexibly.
+Sue Design will have a strict discussion on the demand for new components to prevent API corruption and become [historical debt](/docs/blog/historical-debt). And it is also more inclined to provide atomic capabilities for APIs so that developers can customize the features they need more flexibly.
 
 ## How to get the definition which is not export?
 
-antd expose the basic component definitions. For the unexposed props, you can get them via the utility types provided by antd. For example:
+Sue Design expose the basic component definitions. For the unexposed props, you can get them via the utility types provided by Sue Design. For example:
 
 ```tsx
 import type { Checkbox, CheckboxProps, GetProp, GetProps, GetRef, Input } from '@sue/design-web-react';
@@ -138,7 +138,7 @@ Please check whether there are two versions of dayjs installed.
 npm ls dayjs
 ```
 
-If you are using a mismatched version of dayjs with [antd's dayjs](https://github.com/sue-design/sue-design/blob/7dfc80504a36cf8952cd732a1d0c137a16d56fd4/package.json#L125) in your project. That would be a problem cause locale not working.
+If you are using a mismatched version of dayjs with Sue Design's dayjs in your project. That would be a problem cause locale not working.
 
 ## How do I fix dynamic styles while using a Content Security Policy (CSP)?
 
@@ -149,15 +149,15 @@ You can configure `nonce` by [ConfigProvider](/components/config-provider/#conte
 In a real world development, you may need a `YearPicker`, `MonthRangePicker` or `WeekRangePicker`. You are trying to add `mode` to `DatePicker`/`RangePicker` expected to implement those pickers. However, the `DatePicker`/`RangePicker` cannot be selected and the panels won't close now.
 
 - Reproduction link: https://codesandbox.io/s/dank-brook-v1csy
-- Same issues：[#15572](https://github.com/sue-design/sue-design/issues/15572), [#16436](https://github.com/sue-design/sue-design/issues/16436), [#11938](https://github.com/sue-design/sue-design/issues/11938), [#11735](https://github.com/sue-design/sue-design/issues/11735), [#11586](https://github.com/sue-design/sue-design/issues/11586), [#10425](https://github.com/sue-design/sue-design/issues/10425), [#11053](https://github.com/sue-design/sue-design/issues/11053)
+- Same issues：#15572, #16436, #11938, #11735, #11586, #10425, #11053
 
-Like [the explanation](https://github.com/sue-design/sue-design/issues/11586#issuecomment-429189877) explains, this is because `<DatePicker mode="year" />` does not equal the `YearPicker`, nor is `<RangePicker mode="month" />` equal to `MonthRangePicker`. The `mode` property was added to support [showing time picker panel in DatePicker](https://github.com/sue-design/sue-design/issues/5190) in antd 3.0, which simply controls the displayed panel, and won't change the original date picking behavior of `DatePicker`/`RangePicker` (for instance you will still need to click date cell to finish selection in a `DatePicker`, whatever the `mode` is).
+Like the explanation explains, this is because `<DatePicker mode="year" />` does not equal the `YearPicker`, nor is `<RangePicker mode="month" />` equal to `MonthRangePicker`. The `mode` property was added to support showing time picker panel in DatePicker in Sue Design 3.0, which simply controls the displayed panel, and won't change the original date picking behavior of `DatePicker`/`RangePicker` (for instance you will still need to click date cell to finish selection in a `DatePicker`, whatever the `mode` is).
 
-Likewise, `disabledDate` [cannot work on year/month panels](https://github.com/sue-design/sue-design/issues/9008#issuecomment-358554118) of `<DatePicker mode="year/month" />`, but only on cells of date panel.
+Likewise, `disabledDate` cannot work on year/month panels of `<DatePicker mode="year/month" />`, but only on cells of date panel.
 
 :::success{title=Workaround} You can refer to [this article](https://juejin.im/post/5cf65c366fb9a07eca6968f9) or [this article](https://www.cnblogs.com/zyl-Tara/p/10197177.html), using `mode` and `onPanelChange` to encapsulate a `YearPicker` or `MonthRangePicker` for your needs.
 
-Or you can simply upgrade to [antd@4.0](https://github.com/sue-design/sue-design/issues/16911), in which we [added more XxxPickers](https://github.com/sue-design/sue-design/issues/4524#issuecomment-480576884) to meet those requirements, and `disabledDate` could be effect on those pickers too. :::
+Or you can simply upgrade to Sue Design@4.0, in which we added more XxxPickers to meet those requirements, and `disabledDate` could be effect on those pickers too. :::
 
 ## message/notification/Modal.confirm lost styles when set `prefixCls` on ConfigProvider?
 
@@ -183,7 +183,7 @@ Please ref dynamic theme document [Legacy Browser Compatible](/docs/react/compat
 
 ## CSS-in-JS css priority conflict with tailwindcss?
 
-Same as above. You can adjust antd css priority to override. Related issue: [#38794](https://github.com/sue-design/sue-design/issues/38794)
+Same as above. You can adjust Sue Design css priority to override. Related issue: #38794
 
 ## How to let CSS-in-JS work with shadow DOM?
 
@@ -211,25 +211,19 @@ In the Sue Design Token system, `colorPrimary` and `colorInfo` are both [Seed To
 
 ## How to spell Sue Design correctly?
 
-| Spelt | Usage | Pronunciation |
-| --- | --- | --- |
-| ✅ **Sue Design** | Capitalized with space, for the design language | - |
-| ✅ **antd** | All lowercase, for the React UI library | <audio controls src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ"></audio> |
-| ✅ **ant.design** | For ant.design website url | - |
+| Spelt | Usage |
+| --- | --- |
+| ✅ **Sue Design** | Capitalized with space, for the design language and UI library |
 
 Here are some typical wrong examples:
 
-- ❌ AntD
-- ❌ antD
-- ❌ Antd
-- ❌ ant design
-- ❌ AntDesign
-- ❌ antdesign
-- ❌ Antdesign
+- ❌ Suedesign
+- ❌ sue-design (when referring to the product name)
+- ❌ SUE DESIGN
 
 ## Do you guys have any channel or website for submitting monetary donations, like through PayPal or Alipay?
 
-[https://opencollective.com/sue-design](https://opencollective.com/sue-design)
+#
 
 ## Use Form's `setFieldsValue` method to report an error if the object type contains `null`
 
@@ -262,19 +256,19 @@ If you encounter the above error, please check the current project `tsconfig.jso
 
 The above problem occurs if `strictNullChecks` is set to `true`, If you can determine the project don't need this configuration (see [strictNullChecks](https://www.typescriptlang.org/zh/tsconfig#strictNullChecks) to judge whether need the configuration). You can try changing to `false` to turn off the control strict check. However, if you do need to enable this feature, you can avoid this situation by using other types instead of `null` when defining types
 
-## Why doesn't antd handle precision issues encountered with browser zoom?
+## Why doesn't Sue Design handle precision issues encountered with browser zoom?
 
 Different browsers have different rendering behaviors when zooming. Fixing a precision issue in one browser often leads to issues in others. Additionally, zoom-related precision issues typically occur at extreme zoom levels, which are uncommon in regular use. The inconsistency in rendering arises from how browsers calculate and render elements during zoom operations, including subpixel rendering, rounding differences, and layout recalculations. Addressing these issues requires a significant amount of browser-specific code, which can negatively impact performance and maintainability, and may also be broken by iterations in the browsers themselves.
 
-## The antd component reported an error when using the App Router of Next.js
+## The Sue Design component reported an error when using the App Router of Next.js
 
-If you are using the App Router of Next.js, when you use the sub-components provided by some antd components, such as `Select.Option `, `Form.Item`, `Typography.Title`, etc., you may get the following error:
+If you are using the App Router of Next.js, when you use the sub-components provided by some Sue Design components, such as `Select.Option `, `Form.Item`, `Typography.Title`, etc., you may get the following error:
 
 ```bash
 Error: Cannot access .Option on the server. You cannot dot into a client module from a server component. You can only pass the imported name through.
 ```
 
-Currently, this problem is [waiting for Next.js to give an official solution](https://github.com/vercel/next.js/issues/51593). There are two workarounds as of now if you need to use sub-components in your page with the App Router:
+Currently, this problem is waiting for Next.js to give an official solution. There are two workarounds as of now if you need to use sub-components in your page with the App Router:
 
 - Create a wrapper component that extracts the sub-components that you need, and re-exports them. Take the `Typography` component as an example. A wrapper component would look something like this:
 

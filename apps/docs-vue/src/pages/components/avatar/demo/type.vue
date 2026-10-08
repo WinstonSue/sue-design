@@ -9,7 +9,7 @@ Image, Icon and letter are supported, and the latter two kinds of avatar can hav
 
 <script setup lang="ts">
 
-const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg'
+const url = '/demo/logo.svg'
 </script>
 
 <template>

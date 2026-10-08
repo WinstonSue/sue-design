@@ -133,12 +133,10 @@ const Password = React.forwardRef<InputRef, PasswordProps>((props, ref) => {
         aria-label={visible ? locale.hide : locale.show}
         onMouseDown={(e) => {
           // Prevent focused state lost
-          // https://github.com/ant-design/ant-design/issues/15173
           e.preventDefault();
         }}
         onMouseUp={(e) => {
           // Prevent caret position change
-          // https://github.com/ant-design/ant-design/issues/23524
           e.preventDefault();
         }}
         onKeyDown={(e) => {

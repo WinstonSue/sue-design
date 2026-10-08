@@ -159,7 +159,6 @@ const genBorderedStyle: GenerateStyle<TableToken, CSSObject> = (token) => {
         `]: {
           [varName('nested-border-top')]: 0,
         },
-        // https://github.com/ant-design/ant-design/issues/35577
         '&-scrollbar:not([rowspan])': {
           boxShadow: `0 ${unit(lineWidth)} 0 ${unit(lineWidth)} ${tableHeaderBg}`,
         },

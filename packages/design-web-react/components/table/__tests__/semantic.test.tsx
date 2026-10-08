@@ -131,19 +131,19 @@ describe('Table', () => {
         footer={() => <>table footer</>}
       />,
     );
-    const root = container.querySelector('.ant-table-wrapper');
-    const section = container.querySelector('.ant-table-container');
-    const title = container.querySelector('.ant-table-title');
-    const footer = container.querySelector('.ant-table-footer');
-    const content = container.querySelector('.ant-table-content');
-    const headerWrapper = container.querySelector('.ant-table-thead');
-    const headerCell = container.querySelector('.ant-table-cell');
+    const root = container.querySelector('.sue-table-wrapper');
+    const section = container.querySelector('.sue-table-container');
+    const title = container.querySelector('.sue-table-title');
+    const footer = container.querySelector('.sue-table-footer');
+    const content = container.querySelector('.sue-table-content');
+    const headerWrapper = container.querySelector('.sue-table-thead');
+    const headerCell = container.querySelector('.sue-table-cell');
     const headerRow = container.querySelector('tr');
-    const bodyWrapper = container.querySelector('.ant-table-tbody');
-    const bodyCell = container.querySelector('.ant-table-tbody .ant-table-cell');
-    const bodyRow = container.querySelector('.ant-table-row');
-    const paginationRoot = container.querySelector('.ant-pagination');
-    const paginationItem = container.querySelector('.ant-pagination-item');
+    const bodyWrapper = container.querySelector('.sue-table-tbody');
+    const bodyCell = container.querySelector('.sue-table-tbody .sue-table-cell');
+    const bodyRow = container.querySelector('.sue-table-row');
+    const paginationRoot = container.querySelector('.sue-pagination');
+    const paginationItem = container.querySelector('.sue-pagination-item');
 
     expect(root).toHaveClass(testClassNames.root);
     expect(root).toHaveStyle(testStyles.root);
@@ -280,10 +280,10 @@ describe('Table', () => {
       />,
     );
 
-    const root = container.querySelector('.ant-table-wrapper');
-    const header = container.querySelector('.ant-table-thead');
-    const body = container.querySelector('.ant-table-tbody');
-    const pagination = container.querySelector('.ant-pagination');
+    const root = container.querySelector('.sue-table-wrapper');
+    const header = container.querySelector('.sue-table-thead');
+    const body = container.querySelector('.sue-table-tbody');
+    const pagination = container.querySelector('.sue-pagination');
 
     // Check function-based classNames
     expect(root).toHaveClass('test-bordered-root');
@@ -323,6 +323,6 @@ describe('Table', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-table-wrapper'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-table-wrapper'));
   });
 });

@@ -9,7 +9,7 @@ Basic Usage.
 <script setup lang="ts">
 import { ref } from 'vue'
 
-const text = ref('https://www.@sue/design-web-vue.com')
+const text = ref('https://design.example')
 </script>
 
 <template>

@@ -24,7 +24,7 @@ import SplitBar from '../SplitBar';
 type PanelProps = GetProps<typeof Splitter.Panel>;
 
 const resizeSplitter = async () => {
-  triggerResize(document.body.querySelector<HTMLElement>('.ant-splitter')!);
+  triggerResize(document.body.querySelector<HTMLElement>('.sue-splitter')!);
   await waitFakeTimer();
 };
 
@@ -77,9 +77,9 @@ describe('Splitter', () => {
 
   it('should correct render', () => {
     const { container } = render(<SplitterDemo />);
-    expect(container.querySelector('.ant-splitter')).toBeTruthy();
-    expect(container.querySelectorAll('.ant-splitter-panel')).toHaveLength(2);
-    expect(container.querySelector('.ant-splitter-bar')).toBeTruthy();
+    expect(container.querySelector('.sue-splitter')).toBeTruthy();
+    expect(container.querySelectorAll('.sue-splitter-panel')).toHaveLength(2);
+    expect(container.querySelector('.sue-splitter-bar')).toBeTruthy();
   });
 
   it('should correct render panel size', async () => {
@@ -87,7 +87,7 @@ describe('Splitter', () => {
 
     await resizeSplitter();
 
-    const panels = container.querySelectorAll('.ant-splitter-panel');
+    const panels = container.querySelectorAll('.sue-splitter-panel');
 
     expect(panels?.[0]).toHaveStyle('flex-basis: 20px');
     expect(panels?.[1]).toHaveStyle('flex-basis: 45px');
@@ -100,7 +100,7 @@ describe('Splitter', () => {
       const { container } = render(
         <SplitterDemo items={[{}, {}]} onDraggerDoubleClick={onDraggerDoubleClick} />,
       );
-      const dragger = container.querySelector('.ant-splitter-bar-dragger')!;
+      const dragger = container.querySelector('.sue-splitter-bar-dragger')!;
 
       fireEvent.doubleClick(dragger);
 
@@ -119,7 +119,7 @@ describe('Splitter', () => {
       const { container } = render(
         <SplitterDemo items={[{}, {}]} onDraggerDoubleClick={onDraggerDoubleClick} />,
       );
-      const dragger = container.querySelector('.ant-splitter-bar-dragger')!;
+      const dragger = container.querySelector('.sue-splitter-bar-dragger')!;
 
       fireEvent.mouseDown(dragger);
       fireEvent.mouseUp(dragger);
@@ -142,7 +142,7 @@ describe('Splitter', () => {
         <SplitterDemo items={[{}, {}, {}]} onDraggerDoubleClick={onDraggerDoubleClick} />,
       );
 
-      const draggers = container.querySelectorAll('.ant-splitter-bar-dragger');
+      const draggers = container.querySelectorAll('.sue-splitter-bar-dragger');
       const secondDragger = draggers[1];
 
       fireEvent.doubleClick(secondDragger);
@@ -175,7 +175,7 @@ describe('Splitter', () => {
       );
 
       const innerWrapper = getByTestId('inner-wrapper');
-      const innerDragger = innerWrapper.querySelector('.ant-splitter-bar-dragger')!;
+      const innerDragger = innerWrapper.querySelector('.sue-splitter-bar-dragger')!;
 
       fireEvent.doubleClick(innerDragger);
       act(() => {
@@ -194,7 +194,7 @@ describe('Splitter', () => {
         <SplitBar
           index={0}
           active={false}
-          prefixCls="ant-splitter"
+          prefixCls="sue-splitter"
           rootPrefixCls="ant"
           resizable
           vertical={false}
@@ -213,7 +213,7 @@ describe('Splitter', () => {
         />,
       );
 
-      const dragger = container.querySelector('.ant-splitter-bar-dragger')!;
+      const dragger = container.querySelector('.sue-splitter-bar-dragger')!;
 
       fireEvent.mouseDown(dragger);
 
@@ -233,22 +233,22 @@ describe('Splitter', () => {
 
   it('The layout should work fine', () => {
     const { container, rerender } = render(<SplitterDemo />);
-    expect(container.querySelector('.ant-splitter-horizontal')).toBeTruthy();
+    expect(container.querySelector('.sue-splitter-horizontal')).toBeTruthy();
 
     rerender(<SplitterDemo items={[{}, {}, {}]} orientation="vertical" />);
-    expect(container.querySelector('.ant-splitter-vertical')).toBeTruthy();
+    expect(container.querySelector('.sue-splitter-vertical')).toBeTruthy();
   });
 
   it('The resizable should work fine', () => {
     const { container, rerender } = render(
       <SplitterDemo items={[{ size: 20 }, { resizable: false }, {}]} />,
     );
-    expect(container.querySelectorAll('.ant-splitter-bar-dragger')).toHaveLength(2);
-    expect(container.querySelectorAll('.ant-splitter-bar-dragger-disabled')).toHaveLength(2);
+    expect(container.querySelectorAll('.sue-splitter-bar-dragger')).toHaveLength(2);
+    expect(container.querySelectorAll('.sue-splitter-bar-dragger-disabled')).toHaveLength(2);
 
     rerender(<SplitterDemo items={[{ size: 20 }, {}, { resizable: false }]} />);
-    expect(container.querySelectorAll('.ant-splitter-bar-dragger')).toHaveLength(2);
-    expect(container.querySelectorAll('.ant-splitter-bar-dragger-disabled')).toHaveLength(1);
+    expect(container.querySelectorAll('.sue-splitter-bar-dragger')).toHaveLength(2);
+    expect(container.querySelectorAll('.sue-splitter-bar-dragger-disabled')).toHaveLength(1);
   });
 
   it('Splitter.Panel is syntactic sugar', () => {
@@ -275,7 +275,7 @@ describe('Splitter', () => {
 
       // mask should exist
       if (container) {
-        expect(container.querySelector('.ant-splitter-mask')).toBeTruthy();
+        expect(container.querySelector('.sue-splitter-mask')).toBeTruthy();
       }
 
       // Up
@@ -312,18 +312,18 @@ describe('Splitter', () => {
       await resizeSplitter();
 
       // Right
-      mockDrag(container.querySelector('.ant-splitter-bar-dragger')!, 40, container);
+      mockDrag(container.querySelector('.sue-splitter-bar-dragger')!, 40, container);
       expect(onResize).toHaveBeenCalledWith([90, 10]);
       expect(onResizeEnd).toHaveBeenCalledTimes(1);
       expect(onResizeEnd).toHaveBeenCalledWith([90, 10]);
 
       // Left
-      mockDrag(container.querySelector('.ant-splitter-bar-dragger')!, -200);
+      mockDrag(container.querySelector('.sue-splitter-bar-dragger')!, -200);
       expect(onResize).toHaveBeenCalledWith([0, 100]);
       expect(onResizeEnd).toHaveBeenCalledWith([0, 100]);
 
       // mask should hide
-      expect(container.querySelector('.ant-splitter-mask')).toBeFalsy();
+      expect(container.querySelector('.sue-splitter-mask')).toBeFalsy();
     });
 
     it('The touchMove should work fine', async () => {
@@ -337,13 +337,13 @@ describe('Splitter', () => {
       await resizeSplitter();
 
       // Right
-      mockTouchDrag(container.querySelector('.ant-splitter-bar-dragger')!, 40);
+      mockTouchDrag(container.querySelector('.sue-splitter-bar-dragger')!, 40);
       expect(onResize).toHaveBeenCalledWith([90, 10]);
       expect(onResizeEnd).toHaveBeenCalledTimes(1);
       expect(onResizeEnd).toHaveBeenCalledWith([90, 10]);
 
       // Left
-      mockTouchDrag(container.querySelector('.ant-splitter-bar-dragger')!, -200);
+      mockTouchDrag(container.querySelector('.sue-splitter-bar-dragger')!, -200);
       expect(onResize).toHaveBeenCalledWith([0, 100]);
       expect(onResizeEnd).toHaveBeenCalledWith([0, 100]);
     });
@@ -358,7 +358,7 @@ describe('Splitter', () => {
 
       await resizeSplitter();
 
-      mockDrag(container.querySelector('.ant-splitter-bar-dragger')!, -100);
+      mockDrag(container.querySelector('.sue-splitter-bar-dragger')!, -100);
       expect(onResize).toHaveBeenCalledWith([10, 90]);
       expect(onResizeEnd).toHaveBeenCalledWith([10, 90]);
     });
@@ -373,7 +373,7 @@ describe('Splitter', () => {
 
       await resizeSplitter();
 
-      mockDrag(container.querySelector('.ant-splitter-bar-dragger')!, 100);
+      mockDrag(container.querySelector('.sue-splitter-bar-dragger')!, 100);
 
       expect(onResize).toHaveBeenCalledWith([90, 10]);
       expect(onResizeEnd).toHaveBeenCalledWith([90, 10]);
@@ -396,11 +396,11 @@ describe('Splitter', () => {
 
       await resizeSplitter();
 
-      mockDrag(container.querySelector('.ant-splitter-bar-dragger')!, -100);
+      mockDrag(container.querySelector('.sue-splitter-bar-dragger')!, -100);
       expect(onResize).toHaveBeenCalledWith([20, 80]);
       expect(onResizeEnd).toHaveBeenCalledWith([20, 80]);
 
-      mockDrag(container.querySelector('.ant-splitter-bar-dragger')!, 100);
+      mockDrag(container.querySelector('.sue-splitter-bar-dragger')!, 100);
       expect(onResize).toHaveBeenCalledWith([80, 20]);
       expect(onResizeEnd).toHaveBeenCalledWith([80, 20]);
     });
@@ -417,7 +417,7 @@ describe('Splitter', () => {
 
       await resizeSplitter();
 
-      mockDrag(container.querySelector('.ant-splitter-bar-dragger')!, -40);
+      mockDrag(container.querySelector('.sue-splitter-bar-dragger')!, -40);
       expect(onResize).toHaveBeenCalledWith([90, 10]);
       expect(onResizeEnd).toHaveBeenCalledWith([90, 10]);
     });
@@ -436,7 +436,7 @@ describe('Splitter', () => {
 
       await resizeSplitter();
 
-      mockDrag(container.querySelectorAll<HTMLDivElement>('.ant-splitter-bar-dragger')[1], -100);
+      mockDrag(container.querySelectorAll<HTMLDivElement>('.sue-splitter-bar-dragger')[1], -100);
       expect(onResize).toHaveBeenCalledWith([0, 50, 50]);
       expect(onResizeEnd).toHaveBeenCalledWith([0, 50, 50]);
     });
@@ -455,7 +455,7 @@ describe('Splitter', () => {
 
       await resizeSplitter();
 
-      mockDrag(container.querySelectorAll<HTMLDivElement>('.ant-splitter-bar-dragger')[1], -100);
+      mockDrag(container.querySelectorAll<HTMLDivElement>('.sue-splitter-bar-dragger')[1], -100);
       expect(onResize).toHaveBeenCalledWith([50, 0, 50]);
       expect(onResizeEnd).toHaveBeenCalledWith([50, 0, 50]);
     });
@@ -469,8 +469,8 @@ describe('Splitter', () => {
 
       await resizeSplitter();
 
-      mockDrag(container.querySelectorAll<HTMLDivElement>('.ant-splitter-bar-dragger')[1], -100);
-      triggerResize(container.querySelector('.ant-splitter')!);
+      mockDrag(container.querySelectorAll<HTMLDivElement>('.sue-splitter-bar-dragger')[1], -100);
+      triggerResize(container.querySelector('.sue-splitter')!);
       await act(async () => {
         await waitFakeTimer();
       });
@@ -491,7 +491,7 @@ describe('Splitter', () => {
         />,
       );
 
-      expect(container.querySelectorAll('.ant-splitter-bar-dragger')[1]).toHaveAttribute(
+      expect(container.querySelectorAll('.sue-splitter-bar-dragger')[1]).toHaveAttribute(
         'aria-valuemax',
         '80',
       );
@@ -507,9 +507,9 @@ describe('Splitter', () => {
 
       await resizeSplitter();
 
-      expect(container.querySelectorAll('.ant-splitter-bar-collapse-icon')).toHaveLength(2);
-      expect(container.querySelector('.ant-splitter-bar-collapse-start')).toBeTruthy();
-      expect(container.querySelector('.ant-splitter-bar-collapse-end')).toBeTruthy();
+      expect(container.querySelectorAll('.sue-splitter-bar-collapse-icon')).toHaveLength(2);
+      expect(container.querySelector('.sue-splitter-bar-collapse-start')).toBeTruthy();
+      expect(container.querySelector('.sue-splitter-bar-collapse-end')).toBeTruthy();
 
       // support collapsible is object
       rerender(
@@ -527,8 +527,8 @@ describe('Splitter', () => {
         />,
       );
 
-      expect(container.querySelectorAll('.ant-splitter-bar-collapse-start')).toHaveLength(2);
-      expect(container.querySelectorAll('.ant-splitter-bar-collapse-end')).toHaveLength(1);
+      expect(container.querySelectorAll('.sue-splitter-bar-collapse-start')).toHaveLength(2);
+      expect(container.querySelectorAll('.sue-splitter-bar-collapse-end')).toHaveLength(1);
     });
 
     it('collapsible - true', async () => {
@@ -551,7 +551,7 @@ describe('Splitter', () => {
 
       await resizeSplitter();
 
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-start')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-start')!);
       expect(onResize).toHaveBeenCalledWith([0, 100]);
       expect(onResizeEnd).toHaveBeenCalledWith([0, 100]);
     });
@@ -579,10 +579,10 @@ describe('Splitter', () => {
 
       await resizeSplitter();
 
-      expect(container.querySelector('.ant-splitter-bar-collapse-start')).toBeFalsy();
-      expect(container.querySelector('.ant-splitter-bar-collapse-end')).toBeTruthy();
+      expect(container.querySelector('.sue-splitter-bar-collapse-start')).toBeFalsy();
+      expect(container.querySelector('.sue-splitter-bar-collapse-end')).toBeTruthy();
 
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-end')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-end')!);
       expect(onResize).toHaveBeenCalledWith([60, 0, 40]);
       expect(onResizeEnd).toHaveBeenCalledWith([60, 0, 40]);
     });
@@ -610,10 +610,10 @@ describe('Splitter', () => {
 
       await resizeSplitter();
 
-      expect(container.querySelector('.ant-splitter-bar-collapse-start')).toBeTruthy();
-      expect(container.querySelector('.ant-splitter-bar-collapse-end')).toBeFalsy();
+      expect(container.querySelector('.sue-splitter-bar-collapse-start')).toBeTruthy();
+      expect(container.querySelector('.sue-splitter-bar-collapse-end')).toBeFalsy();
 
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-start')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-start')!);
       expect(onResize).toHaveBeenCalledWith([40, 0, 60]);
       expect(onResizeEnd).toHaveBeenCalledWith([40, 0, 60]);
     });
@@ -636,7 +636,7 @@ describe('Splitter', () => {
       );
       await resizeSplitter();
       expect(
-        container.querySelectorAll('.ant-splitter-bar-collapse-bar-always-visible'),
+        container.querySelectorAll('.sue-splitter-bar-collapse-bar-always-visible'),
       ).toHaveLength(2);
 
       rerender(
@@ -656,7 +656,7 @@ describe('Splitter', () => {
       );
       await resizeSplitter();
       expect(
-        container.querySelectorAll('.ant-splitter-bar-collapse-bar-always-visible'),
+        container.querySelectorAll('.sue-splitter-bar-collapse-bar-always-visible'),
       ).toHaveLength(1);
 
       rerender(
@@ -689,26 +689,26 @@ describe('Splitter', () => {
       await resizeSplitter();
 
       expect(
-        container.querySelectorAll('.ant-splitter-bar-collapse-bar-always-visible'),
+        container.querySelectorAll('.sue-splitter-bar-collapse-bar-always-visible'),
       ).toHaveLength(4);
-      fireEvent.click(container.querySelectorAll('.ant-splitter-bar-collapse-start')[0]);
+      fireEvent.click(container.querySelectorAll('.sue-splitter-bar-collapse-start')[0]);
       expect(
-        container.querySelectorAll('.ant-splitter-bar-collapse-bar-always-visible'),
+        container.querySelectorAll('.sue-splitter-bar-collapse-bar-always-visible'),
       ).toHaveLength(3);
-      expect(container.querySelectorAll('.ant-splitter-bar-collapse-bar-end')).toHaveLength(2);
-      expect(container.querySelectorAll('.ant-splitter-bar-collapse-bar-start')).toHaveLength(1);
+      expect(container.querySelectorAll('.sue-splitter-bar-collapse-bar-end')).toHaveLength(2);
+      expect(container.querySelectorAll('.sue-splitter-bar-collapse-bar-start')).toHaveLength(1);
 
-      fireEvent.click(container.querySelectorAll('.ant-splitter-bar-collapse-end')[0]);
-      fireEvent.click(container.querySelectorAll('.ant-splitter-bar-collapse-end')[0]);
+      fireEvent.click(container.querySelectorAll('.sue-splitter-bar-collapse-end')[0]);
+      fireEvent.click(container.querySelectorAll('.sue-splitter-bar-collapse-end')[0]);
       expect(
-        container.querySelectorAll('.ant-splitter-bar-collapse-bar-always-visible'),
+        container.querySelectorAll('.sue-splitter-bar-collapse-bar-always-visible'),
       ).toHaveLength(2);
-      expect(container.querySelectorAll('.ant-splitter-bar-collapse-bar-start')).toHaveLength(1);
-      expect(container.querySelectorAll('.ant-splitter-bar-collapse-bar-end')).toHaveLength(1);
+      expect(container.querySelectorAll('.sue-splitter-bar-collapse-bar-start')).toHaveLength(1);
+      expect(container.querySelectorAll('.sue-splitter-bar-collapse-bar-end')).toHaveLength(1);
 
-      fireEvent.click(container.querySelectorAll('.ant-splitter-bar-collapse-end')[0]);
+      fireEvent.click(container.querySelectorAll('.sue-splitter-bar-collapse-end')[0]);
       expect(
-        container.querySelectorAll('.ant-splitter-bar-collapse-bar-always-visible'),
+        container.querySelectorAll('.sue-splitter-bar-collapse-bar-always-visible'),
       ).toHaveLength(4);
     });
 
@@ -735,7 +735,7 @@ describe('Splitter', () => {
       );
       await resizeSplitter();
       expect(
-        container.querySelectorAll('.ant-splitter-bar-collapse-bar-always-hidden'),
+        container.querySelectorAll('.sue-splitter-bar-collapse-bar-always-hidden'),
       ).toHaveLength(2);
 
       rerender(
@@ -769,7 +769,7 @@ describe('Splitter', () => {
 
       await resizeSplitter();
       expect(
-        container.querySelectorAll('.ant-splitter-bar-collapse-bar-always-hidden'),
+        container.querySelectorAll('.sue-splitter-bar-collapse-bar-always-hidden'),
       ).toHaveLength(2);
     });
 
@@ -787,7 +787,7 @@ describe('Splitter', () => {
         />,
       );
       await resizeSplitter();
-      expect(container.querySelectorAll('.ant-splitter-bar-collapse-bar-hover-only')).toHaveLength(
+      expect(container.querySelectorAll('.sue-splitter-bar-collapse-bar-hover-only')).toHaveLength(
         2,
       );
 
@@ -805,7 +805,7 @@ describe('Splitter', () => {
         />,
       );
       await resizeSplitter();
-      expect(container.querySelectorAll('.ant-splitter-bar-collapse-bar-hover-only')).toHaveLength(
+      expect(container.querySelectorAll('.sue-splitter-bar-collapse-bar-hover-only')).toHaveLength(
         1,
       );
 
@@ -825,7 +825,7 @@ describe('Splitter', () => {
         />,
       );
       await resizeSplitter();
-      expect(container.querySelectorAll('.ant-splitter-bar-collapse-bar-hover-only')).toHaveLength(
+      expect(container.querySelectorAll('.sue-splitter-bar-collapse-bar-hover-only')).toHaveLength(
         2,
       );
     });
@@ -860,10 +860,10 @@ describe('Splitter', () => {
         expect(onResizeEnd).toHaveBeenCalledWith(size);
       }
 
-      expectClick(container.querySelector('.ant-splitter-bar-collapse-start')!, [0, 100]);
-      expectClick(container.querySelector('.ant-splitter-bar-collapse-end')!, [50, 50]);
-      expectClick(container.querySelector('.ant-splitter-bar-collapse-end')!, [100, 0]);
-      expectClick(container.querySelector('.ant-splitter-bar-collapse-start')!, [50, 50]);
+      expectClick(container.querySelector('.sue-splitter-bar-collapse-start')!, [0, 100]);
+      expectClick(container.querySelector('.sue-splitter-bar-collapse-end')!, [50, 50]);
+      expectClick(container.querySelector('.sue-splitter-bar-collapse-end')!, [100, 0]);
+      expectClick(container.querySelector('.sue-splitter-bar-collapse-start')!, [50, 50]);
     });
 
     it('collapsible with cache', async () => {
@@ -891,26 +891,26 @@ describe('Splitter', () => {
       await resizeSplitter();
 
       // Collapse left
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-start')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-start')!);
       expect(onResize).toHaveBeenCalledWith([0, 100]);
       expect(onResizeEnd).toHaveBeenCalledWith([0, 100]);
-      expect(container.querySelector('.ant-splitter-bar-dragger-disabled')).toBeTruthy();
+      expect(container.querySelector('.sue-splitter-bar-dragger-disabled')).toBeTruthy();
 
       // Collapse back
       onResize.mockReset();
       onResizeEnd.mockReset();
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-end')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-end')!);
       expect(onResize).toHaveBeenCalledWith([20, 80]);
       expect(onResizeEnd).toHaveBeenCalledWith([20, 80]);
-      expect(container.querySelector('.ant-splitter-bar-dragger-disabled')).toBeFalsy();
+      expect(container.querySelector('.sue-splitter-bar-dragger-disabled')).toBeFalsy();
 
       // Collapse right
       onResize.mockReset();
       onResizeEnd.mockReset();
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-end')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-end')!);
       expect(onResize).toHaveBeenCalledWith([100, 0]);
       expect(onResizeEnd).toHaveBeenCalledWith([100, 0]);
-      expect(container.querySelector('.ant-splitter-bar-dragger-disabled')).toBeTruthy();
+      expect(container.querySelector('.sue-splitter-bar-dragger-disabled')).toBeTruthy();
     });
 
     it('collapsible with fallback', async () => {
@@ -939,21 +939,21 @@ describe('Splitter', () => {
       await resizeSplitter();
 
       // Collapse left
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-start')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-start')!);
       expect(onResize).toHaveBeenCalledWith([0, 500]);
       expect(onResizeEnd).toHaveBeenCalledWith([0, 500]);
 
       // Collapse back
       onResize.mockReset();
       onResizeEnd.mockReset();
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-end')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-end')!);
       expect(onResize).toHaveBeenCalledWith([100, 400]);
       expect(onResizeEnd).toHaveBeenCalledWith([100, 400]);
 
       // Collapse right
       onResize.mockReset();
       onResizeEnd.mockReset();
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-end')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-end')!);
       expect(onResize).toHaveBeenCalledWith([500, 0]);
       expect(onResizeEnd).toHaveBeenCalledWith([500, 0]);
     });
@@ -984,21 +984,21 @@ describe('Splitter', () => {
       await resizeSplitter();
 
       // Collapse left
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-start')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-start')!);
       expect(onResize).toHaveBeenCalledWith([0, 440]);
       expect(onResizeEnd).toHaveBeenCalledWith([0, 440]);
 
       // Collapse back
       onResize.mockReset();
       onResizeEnd.mockReset();
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-end')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-end')!);
       expect(onResize).toHaveBeenCalledWith([150, 290]);
       expect(onResizeEnd).toHaveBeenCalledWith([150, 290]);
 
       // Collapse right
       onResize.mockReset();
       onResizeEnd.mockReset();
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-end')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-end')!);
       expect(onResize).toHaveBeenCalledWith([440, 0]);
       expect(onResizeEnd).toHaveBeenCalledWith([440, 0]);
     });
@@ -1014,11 +1014,11 @@ describe('Splitter', () => {
 
       await resizeSplitter();
 
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-start')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-start')!);
       expect(onCollapse).toHaveBeenCalledTimes(1);
       expect(onCollapse).toHaveBeenCalledWith([true, false], [0, 100]);
 
-      fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-end')!);
+      fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-end')!);
       expect(onCollapse).toHaveBeenCalledTimes(2);
       expect(onCollapse).toHaveBeenCalledWith([false, false], [50, 50]);
     });
@@ -1034,13 +1034,13 @@ describe('Splitter', () => {
 
       await resizeSplitter();
 
-      fireEvent.keyDown(container.querySelector('.ant-splitter-bar-collapse-start')!, {
+      fireEvent.keyDown(container.querySelector('.sue-splitter-bar-collapse-start')!, {
         key: 'Enter',
       });
       expect(onCollapse).toHaveBeenCalledTimes(1);
       expect(onCollapse).toHaveBeenCalledWith([true, false], [0, 100]);
 
-      fireEvent.keyDown(container.querySelector('.ant-splitter-bar-collapse-end')!, {
+      fireEvent.keyDown(container.querySelector('.sue-splitter-bar-collapse-end')!, {
         key: ' ',
       });
       expect(onCollapse).toHaveBeenCalledTimes(2);
@@ -1057,8 +1057,8 @@ describe('Splitter', () => {
         />,
       );
 
-      expect(container.querySelector('.ant-splitter-panel')).toHaveClass(
-        'ant-splitter-panel-transition',
+      expect(container.querySelector('.sue-splitter-panel')).toHaveClass(
+        'sue-splitter-panel-transition',
       );
     });
   });
@@ -1079,13 +1079,13 @@ describe('Splitter', () => {
       />,
     );
 
-    triggerResize(container.querySelector('.ant-splitter')!);
+    triggerResize(container.querySelector('.sue-splitter')!);
 
     await act(async () => {
       await waitFakeTimer();
     });
 
-    fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-start')!);
+    fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-start')!);
     expect(onResize).toHaveBeenCalledWith([0, 200]);
   });
 
@@ -1095,10 +1095,10 @@ describe('Splitter', () => {
       const { container } = render(
         <SplitterDemo draggerIcon={<Columns3 className="customize-dragger-icon" />} />,
       );
-      const draggerEle = container.querySelector('.ant-splitter-bar-dragger')!;
+      const draggerEle = container.querySelector('.sue-splitter-bar-dragger')!;
 
-      expect(draggerEle).toHaveClass('ant-splitter-bar-dragger-customize');
-      expect(draggerEle.querySelector('.ant-splitter-bar-dragger-icon')).toBeTruthy();
+      expect(draggerEle).toHaveClass('sue-splitter-bar-dragger-customize');
+      expect(draggerEle.querySelector('.sue-splitter-bar-dragger-icon')).toBeTruthy();
       expect(draggerEle.querySelector('.customize-dragger-icon')).toBeTruthy();
     });
 
@@ -1116,11 +1116,11 @@ describe('Splitter', () => {
       );
 
       await resizeSplitter();
-      const startEle = container.querySelector('.ant-splitter-bar-collapse-bar-start')!;
-      const endEle = container.querySelector('.ant-splitter-bar-collapse-bar-end')!;
+      const startEle = container.querySelector('.sue-splitter-bar-collapse-bar-start')!;
+      const endEle = container.querySelector('.sue-splitter-bar-collapse-bar-end')!;
 
-      expect(startEle).toHaveClass('ant-splitter-bar-collapse-bar-customize');
-      expect(endEle).toHaveClass('ant-splitter-bar-collapse-bar-customize');
+      expect(startEle).toHaveClass('sue-splitter-bar-collapse-bar-customize');
+      expect(endEle).toHaveClass('sue-splitter-bar-collapse-bar-customize');
 
       expect(startEle.querySelector('.customize-icon-start')).toBeTruthy();
       expect(endEle.querySelector('.customize-icon-end')).toBeTruthy();
@@ -1146,14 +1146,14 @@ describe('Splitter', () => {
         <SplitterDemo styles={customStyles} classNames={customClassNames} />,
       );
 
-      const root = container.querySelector('.ant-splitter');
+      const root = container.querySelector('.sue-splitter');
       expect(root).toHaveStyle(customStyles.root as Record<string, string>);
       expect(root).toHaveClass(customClassNames.root as string);
 
-      const panel = container.querySelector('.ant-splitter-panel');
+      const panel = container.querySelector('.sue-splitter-panel');
       expect(panel).toHaveStyle(customStyles.panel as Record<string, string>);
       expect(panel).toHaveClass(customClassNames.panel as string);
-      const dragger = container.querySelector('.ant-splitter-bar-dragger');
+      const dragger = container.querySelector('.sue-splitter-bar-dragger');
       expect(dragger).toHaveStyle(customStyles.dragger?.default as Record<string, string>);
 
       expect(dragger).toHaveClass(customClassNames.dragger?.default as string);
@@ -1180,7 +1180,7 @@ describe('Splitter', () => {
       const { container } = render(
         <SplitterDemo items={[{}, {}, {}]} orientation={params[0]} vertical={params[1]} />,
       );
-      expect(container.querySelector<HTMLSpanElement>(`.ant-splitter-${expected}`)).toBeTruthy();
+      expect(container.querySelector<HTMLSpanElement>(`.sue-splitter-${expected}`)).toBeTruthy();
     });
   });
 
@@ -1212,7 +1212,7 @@ describe('Splitter', () => {
     expect(container.querySelector('[data-testid="panel-2"]')).toBeTruthy();
 
     // Collapse the first panel (inherits destroyOnHidden from Splitter)
-    fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-start')!);
+    fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-start')!);
     expect(onResize).toHaveBeenCalledWith([0, 100]);
 
     // Panel 1 should be destroyed, panel 2 should remain
@@ -1221,7 +1221,7 @@ describe('Splitter', () => {
 
     // Collapse the second panel (has destroyOnHidden=false override)
     onResize.mockReset();
-    fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-end')!);
+    fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-end')!);
 
     // Panel 1 should restore (expanded back), panel 2 should remain (override)
     expect(container.querySelector('[data-testid="panel-1"]')).toBeTruthy();
@@ -1229,7 +1229,7 @@ describe('Splitter', () => {
 
     // Collapse panel 2 fully
     onResize.mockReset();
-    fireEvent.click(container.querySelector('.ant-splitter-bar-collapse-end')!);
+    fireEvent.click(container.querySelector('.sue-splitter-bar-collapse-end')!);
 
     // Panel 1 should exist, panel 2 should still exist (destroyOnHidden=false)
     expect(container.querySelector('[data-testid="panel-1"]')).toBeTruthy();

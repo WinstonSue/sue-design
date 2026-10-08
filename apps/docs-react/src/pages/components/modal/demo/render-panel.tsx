@@ -37,7 +37,7 @@ export default () => (
       footer={customFooterFn}
     >
       <Typography.Paragraph>
-        <Typography.Link href="https://github.com/ant-design/ant-design/pull/44318">
+        <Typography.Link href="#">
           Feature #44318
         </Typography.Link>
       </Typography.Paragraph>

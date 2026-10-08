@@ -19,8 +19,6 @@ export function getOpenCount() {
   return process.env.NODE_ENV === 'test' ? openCount : 0
 }
 
-// https://github.com/ant-design/ant-design/issues/19340
-// https://github.com/ant-design/ant-design/issues/19332
 let cacheOverflow: CSSProperties = {}
 
 function getParent(getContainer: GetContainer) {

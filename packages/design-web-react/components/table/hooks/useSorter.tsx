@@ -303,7 +303,6 @@ const generateSorterInfo = <RecordType extends AnyObject = AnyObject>(
   }, []);
 
   // =========== Legacy compatible support ===========
-  // https://github.com/ant-design/ant-design/pull/19226
   if (activeSorters.length === 0 && sorterStates.length) {
     const lastIndex = sorterStates.length - 1;
     return {
@@ -419,7 +418,6 @@ const useFilterSorter = <RecordType extends AnyObject = AnyObject>(
   // Use base (pre-responsive) columns to seed sort states so that
   // `defaultSortOrder` on a `responsive` column is honored even when the
   // column is not visible at the current breakpoint.
-  // See: https://github.com/ant-design/ant-design/issues/32847
   const collectColumns = baseColumns ?? mergedColumns;
 
   const [sortStates, setSortStates] = React.useState<SortState<RecordType>[]>(() =>

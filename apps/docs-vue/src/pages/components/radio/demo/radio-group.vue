@@ -39,7 +39,7 @@ const val = shallowRef()
   <sue-radio-group v-model:value="val" :options="options">
     <template #labelRender="{ item }">
       <sue-flex gap="small" justify="center" align="center" vertical>
-        <component :is="iconsMap[item.value]" />
+        <component :is="iconsMap[item.value]" size="1em" />
         {{ item.label }}
       </sue-flex>
     </template>

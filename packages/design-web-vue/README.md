@@ -28,13 +28,35 @@ extended 组件清单（低频）：`Affix`, `Anchor`, `App`, `AutoComplete`, `A
 
 `useConfig`, `useLayoutSider`, `useMessage`, `useModal`, `useNotification` 等 hook 不纳入组件清单。
 
+## 安装
+
+```bash
+npm install @sue/design-web-vue @sue/design-spec --save
+```
+
+pnpm / yarn / bun 同样需要同时安装 `@sue/design-spec`，以便按官方路径引入 `reset.css`。
+
 ## 样式接入
+
+运行时 CSS-in-JS 是默认来源。`dist/sue.css` 是全量静态抽取（含日期、时间、日历），发布时已经包在 `@layer sue` 里。`zeroRuntime: true` 时引入它，运行时不再注入。不要写成 `@import ".../sue.css" layer(sue)`，否则会嵌套成 `sue.sue`。
 
 ```ts
 import '@sue/design-spec/reset.css'
-// zeroRuntime 时额外引入：
+// zeroRuntime 时额外引入（文件内已是 @layer sue）：
 import '@sue/design-web-vue/dist/sue.css'
 ```
+
+与 Tailwind v4 一起用时，先声明层顺序。`sue` 在 `base` 之后、`utilities` 之前：
+
+```css
+@layer theme, base, reset, sue, components, utilities;
+
+@import "tailwindcss";
+@import "@sue/design-spec/reset.css" layer(reset);
+@import "@sue/design-web-vue/dist/sue.css";
+```
+
+`StyleProvider` 的 `layer` 是布尔开关，运行时样式此时才进入 `@layer sue`。层顺序必须写在任何 `@layer sue` 之前，包括 SSR 注入的样式。
 
 - `reset` / seed token SSOT：`@sue/design-spec`
 - 全量组件 CSS：`pnpm run build:style` → `dist/sue.css`（不再提供 `antd.css` / `dist/reset.css`）

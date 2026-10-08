@@ -1,7 +1,7 @@
 import type { CSSObject } from '@ant-design/cssinjs';
 import { unit } from '@ant-design/cssinjs';
 
-import { clearFix, genFocusOutline, resetComponent } from '../../style';
+import { clearFix, genFocusOutline, resetComponent, resetLucideSvg } from '../../style';
 import { genCompactItemStyle } from '../../style/compact-item';
 import type { GenerateStyle } from '../../theme/internal';
 import { genStyleHooks, mergeToken } from '../../theme/internal';
@@ -26,7 +26,7 @@ export const genPlaceholderStyle = (color: string): CSSObject => ({
   },
   '&::placeholder': {
     color,
-    userSelect: 'none', // https://github.com/ant-design/ant-design/pull/32639
+ userSelect: 'none', //
   },
   '&:placeholder-shown': {
     textOverflow: 'ellipsis',
@@ -119,7 +119,6 @@ export const genInputGroupStyle: GenerateStyle<InputToken, CSSObject> = (token) 
       ...genInputSmallStyle(token),
     },
 
-    // Fix https://github.com/ant-design/ant-design/issues/5754
     [`&-lg ${antCls}-select-single`]: {
       height: token.controlHeightLG,
     },
@@ -177,7 +176,6 @@ export const genInputGroupStyle: GenerateStyle<InputToken, CSSObject> = (token) 
             },
         },
 
-        // https://github.com/ant-design/ant-design/issues/31333
         [`${antCls}-cascader-picker`]: {
           margin: `-9px ${unit(token.calc(token.paddingInline).mul(-1).equal())}`,
           backgroundColor: 'transparent',
@@ -270,7 +268,7 @@ export const genInputGroupStyle: GenerateStyle<InputToken, CSSObject> = (token) 
       '& > *': {
         display: 'inline-flex',
         float: 'none',
-        verticalAlign: 'top', // https://github.com/ant-design/ant-design-pro/issues/139
+ verticalAlign: 'top', //
         borderRadius: 0,
       },
 
@@ -311,7 +309,7 @@ export const genInputGroupStyle: GenerateStyle<InputToken, CSSObject> = (token) 
 
       // update z-index for arrow icon
       [`& > ${antCls}-select > ${antCls}-select-arrow`]: {
-        zIndex: 1, // https://github.com/ant-design/ant-design/issues/20371
+ zIndex: 1, //
       },
 
       [`& > *:first-child,
@@ -331,7 +329,6 @@ export const genInputGroupStyle: GenerateStyle<InputToken, CSSObject> = (token) 
         borderEndEndRadius: token.borderRadius,
       },
 
-      // https://github.com/ant-design/ant-design/issues/12493
       [`& > ${antCls}-select-auto-complete ${componentCls}`]: {
         verticalAlign: 'top',
       },
@@ -399,13 +396,13 @@ const genAllowClearStyle: GenerateStyle<InputToken, CSSObject> = (token) => {
       color: token.colorTextQuaternary,
       fontSize: token.fontSizeIcon,
       verticalAlign: -1,
-      // https://github.com/ant-design/ant-design/pull/18151
       // https://codesandbox.io/s/wizardly-sun-u10br
       cursor: 'pointer',
       transition: `color ${token.motionDurationSlow}`,
       border: 'none',
       outline: 'none',
       backgroundColor: 'transparent',
+      svg: resetLucideSvg(),
       '&:hover': {
         color: token.colorIcon,
       },
@@ -486,6 +483,7 @@ export const genAffixStyle: GenerateStyle<InputToken, CSSObject> = (token) => {
           display: 'flex',
           flex: 'none',
           alignItems: 'center',
+          svg: resetLucideSvg(),
 
           '> *:not(:last-child)': {
             marginInlineEnd: token.paddingXS,
@@ -561,7 +559,7 @@ const genGroupStyle: GenerateStyle<InputToken, CSSObject> = (token) => {
         display: 'inline-block',
         width: '100%',
         textAlign: 'start',
-        verticalAlign: 'top', // https://github.com/ant-design/ant-design/issues/6403
+ verticalAlign: 'top', //
 
         '&-rtl': {
           direction: 'rtl',
@@ -591,7 +589,6 @@ const genGroupStyle: GenerateStyle<InputToken, CSSObject> = (token) => {
         // },
 
         // Fix the issue of using icons in Space Compact mode
-        // https://github.com/ant-design/ant-design/issues/42122
         [`&:not(${componentCls}-compact-first-item):not(${componentCls}-compact-last-item)${componentCls}-compact-item`]:
           {
             [`${componentCls}, ${componentCls}-group-addon`]: {
@@ -614,7 +611,6 @@ const genGroupStyle: GenerateStyle<InputToken, CSSObject> = (token) => {
         },
 
         // Fix the issue of input use show-count param in space compact mode
-        // https://github.com/ant-design/ant-design/issues/46872
         [`&:not(${componentCls}-compact-last-item)${componentCls}-compact-item`]: {
           [`${componentCls}-affix-wrapper`]: {
             borderStartEndRadius: 0,
@@ -622,7 +618,6 @@ const genGroupStyle: GenerateStyle<InputToken, CSSObject> = (token) => {
           },
         },
         // Fix the issue of input use `addonAfter` param in space compact mode
-        // https://github.com/ant-design/ant-design/issues/52483
         [`&:not(${componentCls}-compact-first-item)${componentCls}-compact-item`]: {
           [`${componentCls}-affix-wrapper`]: {
             borderStartStartRadius: 0,

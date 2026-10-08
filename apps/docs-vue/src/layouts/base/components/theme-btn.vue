@@ -95,18 +95,12 @@ function handleMenuClick(info: { key: string, domEvent: MouseEvent }) {
       okText: t('ui.themeBtn.aiThemeModal.okText'),
       cancelText: t('ui.themeBtn.aiThemeModal.cancelText'),
       onOk() {
-        if (local === 'zh-CN')
-          window.open('https://ant.design/index-cn', '_blank')
-        else
-          window.open('https://ant.design', '_blank')
+        window.location.assign(local === 'zh-CN' ? '/docs/vue/customize-theme-cn' : '/docs/vue/customize-theme')
       },
     })
   }
   else if (key === 'theme-editor') {
-    if (local === 'zh-CN')
-      window.open('https://ant.design/theme-editor-cn', '_blank')
-    else
-      window.open('https://ant.design/theme-editor', '_blank')
+    window.location.assign(local === 'zh-CN' ? '/docs/vue/customize-theme-cn' : '/docs/vue/customize-theme')
   }
 }
 </script>

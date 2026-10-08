@@ -43,7 +43,6 @@ const genSpaceStyle: GenerateStyle<SpaceToken, CSSObject> = (token) => {
       [`${componentCls}-item:empty`]: {
         display: 'none',
       },
-      // https://github.com/ant-design/ant-design/issues/47875
       [`${componentCls}-item > ${antCls}-badge-not-a-wrapper:only-child`]: {
         display: 'block',
       },
@@ -93,7 +92,6 @@ export default genStyleHooks(
   () => ({}),
   {
     // Space component don't apply extra font style
-    // https://github.com/ant-design/ant-design/issues/40315
     resetStyle: false,
   },
 );

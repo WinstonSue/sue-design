@@ -7,7 +7,7 @@ describe('dropIndicatorRender', () => {
       dropPosition: 1,
       dropLevelOffset: 0,
       indent: 24,
-      prefixCls: 'ant',
+      prefixCls: 'sue',
       direction: 'ltr',
     });
     const { container } = render(indicator);
@@ -18,7 +18,7 @@ describe('dropIndicatorRender', () => {
       dropPosition: 0,
       dropLevelOffset: 0,
       indent: 24,
-      prefixCls: 'ant',
+      prefixCls: 'sue',
       direction: 'ltr',
     });
     const { container } = render(indicator);
@@ -32,7 +32,7 @@ describe('dropIndicatorRender', () => {
       dropPosition: -1,
       dropLevelOffset: 0,
       indent: 24,
-      prefixCls: 'ant',
+      prefixCls: 'sue',
       direction: 'ltr',
     });
     const { container } = render(indicator);
@@ -43,7 +43,7 @@ describe('dropIndicatorRender', () => {
       dropPosition: -1,
       dropLevelOffset: 2,
       indent: 24,
-      prefixCls: 'ant',
+      prefixCls: 'sue',
       direction: 'ltr',
     });
     const { container } = render(indicator);
@@ -56,7 +56,7 @@ describe('dropIndicatorRender', () => {
       dropPosition: -1,
       dropLevelOffset: 2,
       indent: 24,
-      prefixCls: 'ant',
+      prefixCls: 'sue',
       direction: 'rtl',
     });
     const { container } = render(indicator);

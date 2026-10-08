@@ -2,11 +2,11 @@
 
 exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
 <ul
-  class="ant-rate css-var-test-id"
+  class="sue-rate css-var-test-id"
   tabindex="0"
 >
   <li
-    class="ant-rate-star ant-rate-star-zero"
+    class="sue-rate-star sue-rate-star-zero"
   >
     <div
       aria-checked="false"
@@ -16,11 +16,11 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -39,11 +39,11 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -64,7 +64,7 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-zero"
+    class="sue-rate-star sue-rate-star-zero"
   >
     <div
       aria-checked="false"
@@ -74,11 +74,11 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -97,11 +97,11 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -122,7 +122,7 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-zero"
+    class="sue-rate-star sue-rate-star-zero"
   >
     <div
       aria-checked="false"
@@ -132,11 +132,11 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -155,11 +155,11 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -180,7 +180,7 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-zero"
+    class="sue-rate-star sue-rate-star-zero"
   >
     <div
       aria-checked="false"
@@ -190,11 +190,11 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -213,11 +213,11 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -238,7 +238,7 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-zero"
+    class="sue-rate-star sue-rate-star-zero"
   >
     <div
       aria-checked="false"
@@ -248,11 +248,11 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -271,11 +271,11 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -300,14 +300,14 @@ exports[`renders components/rate/demo/basic.tsx correctly 1`] = `
 
 exports[`renders components/rate/demo/character.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <ul
-    class="ant-rate css-var-test-id"
+    class="sue-rate css-var-test-id"
     tabindex="0"
   >
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -317,11 +317,11 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="heart"
-            class="anticon anticon-heart"
+            class="sue-icon sue-icon-heart"
             role="img"
           >
             <svg
@@ -340,11 +340,11 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="heart"
-            class="anticon anticon-heart"
+            class="sue-icon sue-icon-heart"
             role="img"
           >
             <svg
@@ -365,7 +365,7 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -375,11 +375,11 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="heart"
-            class="anticon anticon-heart"
+            class="sue-icon sue-icon-heart"
             role="img"
           >
             <svg
@@ -398,11 +398,11 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="heart"
-            class="anticon anticon-heart"
+            class="sue-icon sue-icon-heart"
             role="img"
           >
             <svg
@@ -423,7 +423,7 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -433,11 +433,11 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="heart"
-            class="anticon anticon-heart"
+            class="sue-icon sue-icon-heart"
             role="img"
           >
             <svg
@@ -456,11 +456,11 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="heart"
-            class="anticon anticon-heart"
+            class="sue-icon sue-icon-heart"
             role="img"
           >
             <svg
@@ -481,7 +481,7 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -491,11 +491,11 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="heart"
-            class="anticon anticon-heart"
+            class="sue-icon sue-icon-heart"
             role="img"
           >
             <svg
@@ -514,11 +514,11 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="heart"
-            class="anticon anticon-heart"
+            class="sue-icon sue-icon-heart"
             role="img"
           >
             <svg
@@ -539,7 +539,7 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -549,11 +549,11 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="heart"
-            class="anticon anticon-heart"
+            class="sue-icon sue-icon-heart"
             role="img"
           >
             <svg
@@ -572,11 +572,11 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="heart"
-            class="anticon anticon-heart"
+            class="sue-icon sue-icon-heart"
             role="img"
           >
             <svg
@@ -598,12 +598,12 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
     </li>
   </ul>
   <ul
-    class="ant-rate css-var-test-id"
+    class="sue-rate css-var-test-id"
     style="font-size:36px"
     tabindex="0"
   >
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -613,19 +613,19 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           A
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           A
         </div>
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -635,19 +635,19 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           A
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           A
         </div>
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -657,19 +657,19 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           A
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           A
         </div>
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -679,19 +679,19 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           A
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           A
         </div>
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -701,12 +701,12 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           A
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           A
         </div>
@@ -714,11 +714,11 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
     </li>
   </ul>
   <ul
-    class="ant-rate css-var-test-id"
+    class="sue-rate css-var-test-id"
     tabindex="0"
   >
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -728,19 +728,19 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           好
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           好
         </div>
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -750,19 +750,19 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           好
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           好
         </div>
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -772,19 +772,19 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           好
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           好
         </div>
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -794,19 +794,19 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           好
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           好
         </div>
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -816,12 +816,12 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           好
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           好
         </div>
@@ -833,14 +833,14 @@ exports[`renders components/rate/demo/character.tsx correctly 1`] = `
 
 exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <ul
-    class="ant-rate css-var-test-id"
+    class="sue-rate css-var-test-id"
     tabindex="0"
   >
     <li
-      class="ant-rate-star ant-rate-star-full"
+      class="sue-rate-star sue-rate-star-full"
     >
       <div
         aria-checked="true"
@@ -850,19 +850,19 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           1
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           1
         </div>
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-full"
+      class="sue-rate-star sue-rate-star-full"
     >
       <div
         aria-checked="true"
@@ -872,19 +872,19 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           2
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           2
         </div>
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -894,19 +894,19 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           3
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           3
         </div>
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -916,19 +916,19 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           4
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           4
         </div>
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -938,12 +938,12 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           5
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           5
         </div>
@@ -951,11 +951,11 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
     </li>
   </ul>
   <ul
-    class="ant-rate css-var-test-id"
+    class="sue-rate css-var-test-id"
     tabindex="0"
   >
     <li
-      class="ant-rate-star ant-rate-star-full"
+      class="sue-rate-star sue-rate-star-full"
     >
       <div
         aria-checked="true"
@@ -965,11 +965,11 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="frown"
-            class="anticon anticon-frown"
+            class="sue-icon sue-icon-frown"
             role="img"
           >
             <svg
@@ -988,11 +988,11 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="frown"
-            class="anticon anticon-frown"
+            class="sue-icon sue-icon-frown"
             role="img"
           >
             <svg
@@ -1013,7 +1013,7 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-full"
+      class="sue-rate-star sue-rate-star-full"
     >
       <div
         aria-checked="true"
@@ -1023,11 +1023,11 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="frown"
-            class="anticon anticon-frown"
+            class="sue-icon sue-icon-frown"
             role="img"
           >
             <svg
@@ -1046,11 +1046,11 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="frown"
-            class="anticon anticon-frown"
+            class="sue-icon sue-icon-frown"
             role="img"
           >
             <svg
@@ -1071,7 +1071,7 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-full"
+      class="sue-rate-star sue-rate-star-full"
     >
       <div
         aria-checked="true"
@@ -1081,11 +1081,11 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="meh"
-            class="anticon anticon-meh"
+            class="sue-icon sue-icon-meh"
             role="img"
           >
             <svg
@@ -1104,11 +1104,11 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="meh"
-            class="anticon anticon-meh"
+            class="sue-icon sue-icon-meh"
             role="img"
           >
             <svg
@@ -1129,7 +1129,7 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -1139,11 +1139,11 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="smile"
-            class="anticon anticon-smile"
+            class="sue-icon sue-icon-smile"
             role="img"
           >
             <svg
@@ -1162,11 +1162,11 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="smile"
-            class="anticon anticon-smile"
+            class="sue-icon sue-icon-smile"
             role="img"
           >
             <svg
@@ -1187,7 +1187,7 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -1197,11 +1197,11 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="smile"
-            class="anticon anticon-smile"
+            class="sue-icon sue-icon-smile"
             role="img"
           >
             <svg
@@ -1220,11 +1220,11 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="smile"
-            class="anticon anticon-smile"
+            class="sue-icon sue-icon-smile"
             role="img"
           >
             <svg
@@ -1250,17 +1250,17 @@ exports[`renders components/rate/demo/character-function.tsx correctly 1`] = `
 
 exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-flex css-var-test-id ant-flex-gap-medium"
+    class="sue-flex css-var-test-id sue-flex-gap-medium"
   >
     <ul
-      class="ant-rate css-var-test-id"
+      class="sue-rate css-var-test-id"
       tabindex="0"
     >
       <li
-        class="ant-rate-star ant-rate-star-full"
+        class="sue-rate-star sue-rate-star-full"
       >
         <div
           aria-checked="true"
@@ -1270,11 +1270,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
           tabindex="0"
         >
           <div
-            class="ant-rate-star-first"
+            class="sue-rate-star-first"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1293,11 +1293,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
             </span>
           </div>
           <div
-            class="ant-rate-star-second"
+            class="sue-rate-star-second"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1318,7 +1318,7 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
         </div>
       </li>
       <li
-        class="ant-rate-star ant-rate-star-full"
+        class="sue-rate-star sue-rate-star-full"
       >
         <div
           aria-checked="true"
@@ -1328,11 +1328,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
           tabindex="0"
         >
           <div
-            class="ant-rate-star-first"
+            class="sue-rate-star-first"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1351,11 +1351,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
             </span>
           </div>
           <div
-            class="ant-rate-star-second"
+            class="sue-rate-star-second"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1376,7 +1376,7 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
         </div>
       </li>
       <li
-        class="ant-rate-star ant-rate-star-full"
+        class="sue-rate-star sue-rate-star-full"
       >
         <div
           aria-checked="true"
@@ -1386,11 +1386,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
           tabindex="0"
         >
           <div
-            class="ant-rate-star-first"
+            class="sue-rate-star-first"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1409,11 +1409,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
             </span>
           </div>
           <div
-            class="ant-rate-star-second"
+            class="sue-rate-star-second"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1434,7 +1434,7 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
         </div>
       </li>
       <li
-        class="ant-rate-star ant-rate-star-zero"
+        class="sue-rate-star sue-rate-star-zero"
       >
         <div
           aria-checked="false"
@@ -1444,11 +1444,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
           tabindex="0"
         >
           <div
-            class="ant-rate-star-first"
+            class="sue-rate-star-first"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1467,11 +1467,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
             </span>
           </div>
           <div
-            class="ant-rate-star-second"
+            class="sue-rate-star-second"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1492,7 +1492,7 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
         </div>
       </li>
       <li
-        class="ant-rate-star ant-rate-star-zero"
+        class="sue-rate-star sue-rate-star-zero"
       >
         <div
           aria-checked="false"
@@ -1502,11 +1502,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
           tabindex="0"
         >
           <div
-            class="ant-rate-star-first"
+            class="sue-rate-star-first"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1525,11 +1525,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
             </span>
           </div>
           <div
-            class="ant-rate-star-second"
+            class="sue-rate-star-second"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1555,14 +1555,14 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
     </span>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-gap-medium"
+    class="sue-flex css-var-test-id sue-flex-gap-medium"
   >
     <ul
-      class="ant-rate css-var-test-id"
+      class="sue-rate css-var-test-id"
       tabindex="0"
     >
       <li
-        class="ant-rate-star ant-rate-star-full"
+        class="sue-rate-star sue-rate-star-full"
       >
         <div
           aria-checked="true"
@@ -1572,11 +1572,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
           tabindex="0"
         >
           <div
-            class="ant-rate-star-first"
+            class="sue-rate-star-first"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1595,11 +1595,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
             </span>
           </div>
           <div
-            class="ant-rate-star-second"
+            class="sue-rate-star-second"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1620,7 +1620,7 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
         </div>
       </li>
       <li
-        class="ant-rate-star ant-rate-star-full"
+        class="sue-rate-star sue-rate-star-full"
       >
         <div
           aria-checked="true"
@@ -1630,11 +1630,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
           tabindex="0"
         >
           <div
-            class="ant-rate-star-first"
+            class="sue-rate-star-first"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1653,11 +1653,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
             </span>
           </div>
           <div
-            class="ant-rate-star-second"
+            class="sue-rate-star-second"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1678,7 +1678,7 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
         </div>
       </li>
       <li
-        class="ant-rate-star ant-rate-star-full"
+        class="sue-rate-star sue-rate-star-full"
       >
         <div
           aria-checked="true"
@@ -1688,11 +1688,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
           tabindex="0"
         >
           <div
-            class="ant-rate-star-first"
+            class="sue-rate-star-first"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1711,11 +1711,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
             </span>
           </div>
           <div
-            class="ant-rate-star-second"
+            class="sue-rate-star-second"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1736,7 +1736,7 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
         </div>
       </li>
       <li
-        class="ant-rate-star ant-rate-star-zero"
+        class="sue-rate-star sue-rate-star-zero"
       >
         <div
           aria-checked="false"
@@ -1746,11 +1746,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
           tabindex="0"
         >
           <div
-            class="ant-rate-star-first"
+            class="sue-rate-star-first"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1769,11 +1769,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
             </span>
           </div>
           <div
-            class="ant-rate-star-second"
+            class="sue-rate-star-second"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1794,7 +1794,7 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
         </div>
       </li>
       <li
-        class="ant-rate-star ant-rate-star-zero"
+        class="sue-rate-star sue-rate-star-zero"
       >
         <div
           aria-checked="false"
@@ -1804,11 +1804,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
           tabindex="0"
         >
           <div
-            class="ant-rate-star-first"
+            class="sue-rate-star-first"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1827,11 +1827,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
             </span>
           </div>
           <div
-            class="ant-rate-star-second"
+            class="sue-rate-star-second"
           >
             <span
               aria-label="star"
-              class="anticon anticon-star"
+              class="sue-icon sue-icon-star"
               role="img"
             >
               <svg
@@ -1861,11 +1861,11 @@ exports[`renders components/rate/demo/clear.tsx correctly 1`] = `
 
 exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
 <ul
-  class="ant-rate css-var-test-id"
+  class="sue-rate css-var-test-id"
   tabindex="0"
 >
   <li
-    class="ant-rate-star ant-rate-star-full"
+    class="sue-rate-star sue-rate-star-full"
   >
     <div
       aria-checked="true"
@@ -1875,11 +1875,11 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -1898,11 +1898,11 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -1923,7 +1923,7 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-full"
+    class="sue-rate-star sue-rate-star-full"
   >
     <div
       aria-checked="true"
@@ -1933,11 +1933,11 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -1956,11 +1956,11 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -1981,7 +1981,7 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-zero"
+    class="sue-rate-star sue-rate-star-zero"
   >
     <div
       aria-checked="true"
@@ -1991,11 +1991,11 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2014,11 +2014,11 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2039,7 +2039,7 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-zero"
+    class="sue-rate-star sue-rate-star-zero"
   >
     <div
       aria-checked="false"
@@ -2049,11 +2049,11 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2072,11 +2072,11 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2097,7 +2097,7 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-zero"
+    class="sue-rate-star sue-rate-star-zero"
   >
     <div
       aria-checked="false"
@@ -2107,11 +2107,11 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2130,11 +2130,11 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2159,11 +2159,11 @@ exports[`renders components/rate/demo/component-token.tsx correctly 1`] = `
 
 exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
 <ul
-  class="ant-rate css-var-test-id ant-rate-disabled"
+  class="sue-rate css-var-test-id sue-rate-disabled"
   tabindex="-1"
 >
   <li
-    class="ant-rate-star ant-rate-star-full"
+    class="sue-rate-star sue-rate-star-full"
   >
     <div
       aria-checked="true"
@@ -2173,11 +2173,11 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
       tabindex="-1"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2196,11 +2196,11 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2221,7 +2221,7 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-full"
+    class="sue-rate-star sue-rate-star-full"
   >
     <div
       aria-checked="true"
@@ -2231,11 +2231,11 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
       tabindex="-1"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2254,11 +2254,11 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2279,7 +2279,7 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-zero"
+    class="sue-rate-star sue-rate-star-zero"
   >
     <div
       aria-checked="false"
@@ -2289,11 +2289,11 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
       tabindex="-1"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2312,11 +2312,11 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2337,7 +2337,7 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-zero"
+    class="sue-rate-star sue-rate-star-zero"
   >
     <div
       aria-checked="false"
@@ -2347,11 +2347,11 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
       tabindex="-1"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2370,11 +2370,11 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2395,7 +2395,7 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-zero"
+    class="sue-rate-star sue-rate-star-zero"
   >
     <div
       aria-checked="false"
@@ -2405,11 +2405,11 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
       tabindex="-1"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2428,11 +2428,11 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2457,11 +2457,11 @@ exports[`renders components/rate/demo/disabled.tsx correctly 1`] = `
 
 exports[`renders components/rate/demo/half.tsx correctly 1`] = `
 <ul
-  class="ant-rate css-var-test-id"
+  class="sue-rate css-var-test-id"
   tabindex="0"
 >
   <li
-    class="ant-rate-star ant-rate-star-full"
+    class="sue-rate-star sue-rate-star-full"
   >
     <div
       aria-checked="true"
@@ -2471,11 +2471,11 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2494,11 +2494,11 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2519,7 +2519,7 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-full"
+    class="sue-rate-star sue-rate-star-full"
   >
     <div
       aria-checked="true"
@@ -2529,11 +2529,11 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2552,11 +2552,11 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2577,7 +2577,7 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-half ant-rate-star-active"
+    class="sue-rate-star sue-rate-star-half sue-rate-star-active"
   >
     <div
       aria-checked="true"
@@ -2587,11 +2587,11 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2610,11 +2610,11 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2635,7 +2635,7 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-zero"
+    class="sue-rate-star sue-rate-star-zero"
   >
     <div
       aria-checked="false"
@@ -2645,11 +2645,11 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2668,11 +2668,11 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2693,7 +2693,7 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
     </div>
   </li>
   <li
-    class="ant-rate-star ant-rate-star-zero"
+    class="sue-rate-star sue-rate-star-zero"
   >
     <div
       aria-checked="false"
@@ -2703,11 +2703,11 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
       tabindex="0"
     >
       <div
-        class="ant-rate-star-first"
+        class="sue-rate-star-first"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2726,11 +2726,11 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-rate-star-second"
+        class="sue-rate-star-second"
       >
         <span
           aria-label="star"
-          class="anticon anticon-star"
+          class="sue-icon sue-icon-star"
           role="img"
         >
           <svg
@@ -2755,14 +2755,14 @@ exports[`renders components/rate/demo/half.tsx correctly 1`] = `
 
 exports[`renders components/rate/demo/size.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <ul
-    class="ant-rate ant-rate-large css-var-test-id"
+    class="sue-rate sue-rate-large css-var-test-id"
     tabindex="0"
   >
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -2772,11 +2772,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -2795,11 +2795,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -2820,7 +2820,7 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -2830,11 +2830,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -2853,11 +2853,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -2878,7 +2878,7 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -2888,11 +2888,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -2911,11 +2911,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -2936,7 +2936,7 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -2946,11 +2946,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -2969,11 +2969,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -2994,7 +2994,7 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -3004,11 +3004,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3027,11 +3027,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3053,11 +3053,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
     </li>
   </ul>
   <ul
-    class="ant-rate css-var-test-id"
+    class="sue-rate css-var-test-id"
     tabindex="0"
   >
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -3067,11 +3067,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3090,11 +3090,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3115,7 +3115,7 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -3125,11 +3125,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3148,11 +3148,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3173,7 +3173,7 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -3183,11 +3183,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3206,11 +3206,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3231,7 +3231,7 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -3241,11 +3241,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3264,11 +3264,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3289,7 +3289,7 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -3299,11 +3299,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3322,11 +3322,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3348,11 +3348,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
     </li>
   </ul>
   <ul
-    class="ant-rate ant-rate-small css-var-test-id"
+    class="sue-rate sue-rate-small css-var-test-id"
     tabindex="0"
   >
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -3362,11 +3362,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3385,11 +3385,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3410,7 +3410,7 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -3420,11 +3420,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3443,11 +3443,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3468,7 +3468,7 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -3478,11 +3478,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3501,11 +3501,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3526,7 +3526,7 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -3536,11 +3536,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3559,11 +3559,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3584,7 +3584,7 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -3594,11 +3594,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3617,11 +3617,11 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3647,14 +3647,14 @@ exports[`renders components/rate/demo/size.tsx correctly 1`] = `
 
 exports[`renders components/rate/demo/text.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <ul
-    class="ant-rate css-var-test-id"
+    class="sue-rate css-var-test-id"
     tabindex="0"
   >
     <li
-      class="ant-rate-star ant-rate-star-full"
+      class="sue-rate-star sue-rate-star-full"
     >
       <div
         aria-checked="true"
@@ -3664,11 +3664,11 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3687,11 +3687,11 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3712,7 +3712,7 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-full"
+      class="sue-rate-star sue-rate-star-full"
     >
       <div
         aria-checked="true"
@@ -3722,11 +3722,11 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3745,11 +3745,11 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3770,7 +3770,7 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-full"
+      class="sue-rate-star sue-rate-star-full"
     >
       <div
         aria-checked="true"
@@ -3780,11 +3780,11 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3803,11 +3803,11 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3828,7 +3828,7 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -3838,11 +3838,11 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3861,11 +3861,11 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3886,7 +3886,7 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
       </div>
     </li>
     <li
-      class="ant-rate-star ant-rate-star-zero"
+      class="sue-rate-star sue-rate-star-zero"
     >
       <div
         aria-checked="false"
@@ -3896,11 +3896,11 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
         tabindex="0"
       >
         <div
-          class="ant-rate-star-first"
+          class="sue-rate-star-first"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg
@@ -3919,11 +3919,11 @@ exports[`renders components/rate/demo/text.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-rate-star-second"
+          class="sue-rate-star-second"
         >
           <span
             aria-label="star"
-            class="anticon anticon-star"
+            class="sue-icon sue-icon-star"
             role="img"
           >
             <svg

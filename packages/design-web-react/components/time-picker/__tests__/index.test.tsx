@@ -55,7 +55,7 @@ describe('TimePicker', () => {
     const time = dayjs('00:00:00', 'HH:mm:ss');
     const { container } = render(<TimePicker defaultValue={time} onClear={onClear} />);
 
-    fireEvent.click(container.querySelector('.ant-picker-clear')!);
+    fireEvent.click(container.querySelector('.sue-picker-clear')!);
 
     expect(onClear).toHaveBeenCalledTimes(1);
   });
@@ -67,7 +67,7 @@ describe('TimePicker', () => {
       <TimePicker.RangePicker defaultValue={[time, time]} onClear={rangeOnClear} />,
     );
 
-    fireEvent.click(container.querySelector('.ant-picker-clear')!);
+    fireEvent.click(container.querySelector('.sue-picker-clear')!);
 
     expect(rangeOnClear).toHaveBeenCalledTimes(1);
   });
@@ -163,19 +163,19 @@ describe('TimePicker', () => {
       expect(element).toHaveStyle(styleString);
     };
     const testSelectors: { key: keyof typeof testClassNames; selector: string }[] = [
-      { key: 'root', selector: '.ant-picker' },
-      { key: 'prefix', selector: '.ant-picker-prefix' },
-      { key: 'input', selector: '.ant-picker-input input' },
-      { key: 'suffix', selector: '.ant-picker-suffix' },
+      { key: 'root', selector: '.sue-picker' },
+      { key: 'prefix', selector: '.sue-picker-prefix' },
+      { key: 'input', selector: '.sue-picker-input input' },
+      { key: 'suffix', selector: '.sue-picker-suffix' },
     ];
 
     const testPopupSelectors: {
       key: keyof typeof testPopupClassNames;
       selector: string;
     }[] = [
-      { key: 'root', selector: '.ant-picker-dropdown' },
-      { key: 'content', selector: '.ant-picker-content' },
-      { key: 'item', selector: '.ant-picker-time-panel-cell' },
+      { key: 'root', selector: '.sue-picker-dropdown' },
+      { key: 'content', selector: '.sue-picker-content' },
+      { key: 'item', selector: '.sue-picker-time-panel-cell' },
     ];
 
     // Test TimePicker
@@ -234,11 +234,11 @@ describe('TimePicker', () => {
       />,
     );
 
-    const rootElement = container.querySelector('.ant-picker');
+    const rootElement = container.querySelector('.sue-picker');
     expect(rootElement).toHaveClass('component-root');
     expect(rootElement).toHaveStyle('padding: 8px');
 
-    const prefixElement = container.querySelector('.ant-picker-prefix');
+    const prefixElement = container.querySelector('.sue-picker-prefix');
     expect(prefixElement).toHaveClass('component-prefix');
     expect(prefixElement).toHaveStyle('color: rgb(255, 0, 0)');
   });

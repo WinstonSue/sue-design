@@ -2,16 +2,16 @@
 
 exports[`Alert > custom action 1`] = `
 <div
-  class="ant-alert ant-alert-success ant-alert-outlined css-var-root"
+  class="sue-alert sue-alert-success sue-alert-outlined css-var-root"
   data-show="true"
   role="alert"
 >
   <span
-    class="ant-alert-icon"
+    class="sue-alert-icon"
   >
     <span
       aria-label="check-circle"
-      class="anticon anticon-check-circle"
+      class="sue-icon sue-icon-check-circle"
       role="img"
     >
       <svg
@@ -30,19 +30,19 @@ exports[`Alert > custom action 1`] = `
     </span>
   </span>
   <div
-    class="ant-alert-section"
+    class="sue-alert-section"
   >
     <div
-      class="ant-alert-title"
+      class="sue-alert-title"
     >
       Success Tips
     </div>
   </div>
   <div
-    class="ant-alert-actions"
+    class="sue-alert-actions"
   >
     <button
-      class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm"
+      class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm"
       type="button"
     >
       <span>
@@ -51,13 +51,13 @@ exports[`Alert > custom action 1`] = `
     </button>
   </div>
   <button
-    class="ant-alert-close-icon"
+    class="sue-alert-close-icon"
     tabindex="0"
     type="button"
   >
     <span
       aria-label="close"
-      class="anticon anticon-close"
+      class="sue-icon sue-icon-close"
       role="img"
     >
       <svg
@@ -81,12 +81,12 @@ exports[`Alert > custom action 1`] = `
 
 exports[`Alert > rtl render > component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-alert ant-alert-info ant-alert-outlined ant-alert-no-icon ant-alert-rtl css-var-root"
+  class="sue-alert sue-alert-info sue-alert-outlined sue-alert-no-icon sue-alert-rtl css-var-root"
   data-show="true"
   role="alert"
 >
   <div
-    class="ant-alert-section"
+    class="sue-alert-section"
   />
 </div>
 `;

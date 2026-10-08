@@ -121,7 +121,6 @@ const customs = ['#f50', '#2db7f5', '#87d068', '#108ee9']
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
 import type { CSSProperties } from 'vue'
-import { Plus } from '@sue/design-web-vue'
 import { theme } from '@sue/design-web-vue'
 import { ref, watch } from 'vue'
 
@@ -432,9 +431,9 @@ function handleClose(tagName: string) {
         Basic Tag
       </sue-tag>
       <sue-tag disabled>
-        <a href="https://ant.design">Link Tag</a>
+        <a href="#">Link Tag</a>
       </sue-tag>
-      <sue-tag disabled href="https://ant.design">
+      <sue-tag disabled href="#">
         Href Tag
       </sue-tag>
       <sue-tag disabled color="success">

@@ -15,7 +15,7 @@ const App: React.FC = () => {
       uid: '-1',
       name: 'xxx.png',
       status: 'done',
-      url: 'http://www.baidu.com/xxx.png',
+      url: '/demo/placeholder.svg',
     },
   ]);
 
@@ -39,7 +39,7 @@ const App: React.FC = () => {
   };
 
   const props = {
-    action: 'https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload',
+    action: '/upload',
     onChange: handleChange,
     multiple: true,
   };

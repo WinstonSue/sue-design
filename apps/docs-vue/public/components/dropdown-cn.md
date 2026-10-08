@@ -40,9 +40,9 @@ const items: MenuItemType[] = [
   },
 ]
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 </script>
 
@@ -132,9 +132,9 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 </script>
 
@@ -247,9 +247,9 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 </script>
 
@@ -367,8 +367,8 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  0: 'https://www.antgroup.com',
-  1: 'https://www.aliyun.com',
+  0: '#',
+  1: '#',
 }
 </script>
 
@@ -415,9 +415,9 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 </script>
 
@@ -534,8 +534,8 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  0: 'https://www.antgroup.com',
-  1: 'https://www.aliyun.com',
+  0: '#',
+  1: '#',
 }
 </script>
 
@@ -761,9 +761,9 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 
 const { token } = theme.useToken()

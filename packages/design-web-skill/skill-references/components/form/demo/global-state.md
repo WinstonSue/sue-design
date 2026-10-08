@@ -11,7 +11,7 @@ Store form data in outer reactive state.
 import { reactive } from 'vue'
 
 const model = reactive({
-  username: 'Antdv Next',
+  username: 'Sue Design',
 })
 </script>
 

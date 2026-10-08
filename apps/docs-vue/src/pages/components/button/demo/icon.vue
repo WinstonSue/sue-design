@@ -63,7 +63,7 @@ You can add an icon using the `icon`/`slot` property.
         </template>
         Search
       </sue-button>
-      <sue-button href="https://www.google.com" target="_blank">
+      <sue-button href="#" target="_blank">
         <template #icon>
           <SearchIcon  />
         </template>

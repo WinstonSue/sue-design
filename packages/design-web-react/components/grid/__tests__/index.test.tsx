@@ -71,8 +71,8 @@ describe('Grid', () => {
 
   it('should support responsive zero flex', () => {
     const { container } = render(<Col xs={{ flex: 0 }} />);
-    expect(container.firstElementChild).toHaveClass('ant-col-xs-flex');
-    expect(container.firstElementChild).toHaveStyle({ '--ant-col-xs-flex': '0 0 auto' });
+    expect(container.firstElementChild).toHaveClass('sue-col-xs-flex');
+    expect(container.firstElementChild).toHaveStyle({ '--sue-col-xs-flex': '0 0 auto' });
   });
 
   it('should render Row', () => {
@@ -186,24 +186,23 @@ describe('Grid', () => {
   it(`should align by responsive align prop`, () => {
     jest.spyOn(window, 'matchMedia').mockImplementation(createImplFn('(max-width: 575px)') as any);
     const { container } = render(<Row align="middle" />);
-    expect(container.innerHTML).toContain('ant-row-middle');
+    expect(container.innerHTML).toContain('sue-row-middle');
     const { container: container2 } = render(<Row align={{ xs: 'middle' }} />);
-    expect(container2.innerHTML).toContain('ant-row-middle');
+    expect(container2.innerHTML).toContain('sue-row-middle');
     const { container: container3 } = render(<Row align={{ lg: 'middle' }} />);
-    expect(container3.innerHTML).not.toContain('ant-row-middle');
+    expect(container3.innerHTML).not.toContain('sue-row-middle');
   });
 
   it(`should justify by responsive justify prop`, () => {
     jest.spyOn(window, 'matchMedia').mockImplementation(createImplFn('(max-width: 575px)') as any);
     const { container } = render(<Row justify="center" />);
-    expect(container.innerHTML).toContain('ant-row-center');
+    expect(container.innerHTML).toContain('sue-row-center');
     const { container: container2 } = render(<Row justify={{ xs: 'center' }} />);
-    expect(container2.innerHTML).toContain('ant-row-center');
+    expect(container2.innerHTML).toContain('sue-row-center');
     const { container: container3 } = render(<Row justify={{ lg: 'center' }} />);
-    expect(container3.innerHTML).not.toContain('ant-row-center');
+    expect(container3.innerHTML).not.toContain('sue-row-center');
   });
 
-  // https://github.com/ant-design/ant-design/issues/39690
   it('Justify and align properties should reactive for Row', () => {
     const ReactiveTest: React.FC = () => {
       const [justify, setJustify] = useState<any>('start');
@@ -218,9 +217,9 @@ describe('Grid', () => {
       );
     };
     const { container } = render(<ReactiveTest />);
-    expect(container.innerHTML).toContain('ant-row-start');
+    expect(container.innerHTML).toContain('sue-row-start');
     fireEvent.click(container.querySelector('span')!);
-    expect(container.innerHTML).toContain('ant-row-end');
+    expect(container.innerHTML).toContain('sue-row-end');
   });
 
   it('The column spacing should be evenly spaced', () => {
@@ -230,7 +229,7 @@ describe('Grid', () => {
         <Col span={4}>col-2</Col>
       </Row>,
     );
-    const row = container.querySelector('.ant-row-space-evenly');
+    const row = container.querySelector('.sue-row-space-evenly');
     expect(row).toBeTruthy();
     expect(row).toHaveStyle({ justifyContent: 'space-evenly' });
   });

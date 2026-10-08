@@ -142,6 +142,7 @@ export { default as Col } from './col';
 export type { ColProps } from './col';
 export { default as Row } from './row';
 export type { RowProps } from './row';
+export { default as Grid } from './grid';
 export { default as useBreakpoint } from './grid/hooks/useBreakpoint';
 
 import Image from './image';
@@ -333,6 +334,8 @@ import Upload from './upload';
 export { Upload };
 export const UploadDragger = Upload.Dragger;
 export type { DraggerProps, UploadFile, UploadProps } from './upload';
+
+export { StyleProvider } from '@ant-design/cssinjs';
 
 export { default as version } from './version';
 export { default as Watermark } from './watermark';

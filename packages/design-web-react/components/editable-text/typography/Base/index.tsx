@@ -361,7 +361,6 @@ const Base = React.forwardRef<HTMLElement, BlockProps>((props, ref) => {
     ellipsisWidth,
   ]);
 
-  // https://github.com/ant-design/ant-design/issues/36786
   // Use IntersectionObserver to check if element is invisible
   React.useEffect(() => {
     const textEle = typographyRef.current;

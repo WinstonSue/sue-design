@@ -15,7 +15,6 @@ export default (close: any) => {
   if (!isBodyOverflowing() && !close)
     return
 
-  // https://github.com/ant-design/ant-design/issues/19729
   const scrollingEffectClassName = 'ant-scrolling-effect'
   const scrollingEffectClassNameReg = new RegExp(
     `${scrollingEffectClassName}`,

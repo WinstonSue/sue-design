@@ -94,7 +94,7 @@ See `token.md` for component token definitions.</ComponentTokenTable>
 
 Please use `onChange` to manage control state. `onSearch` is used for searching input which is not the same as `onChange`. Besides, clicking on the option will not trigger the `onSearch` event.
 
-Related issue: [#18230](https://github.com/sue-design/sue-design/issues/18230) [#17916](https://github.com/sue-design/sue-design/issues/17916)
+Related issue: #18230 #17916
 
 ### Why won't a controlled open AutoComplete display a drop-down menu when options are empty? {#faq-empty-options-controlled-open}
 

@@ -1,4 +1,4 @@
-import type { AntdvMenuItem } from './interface'
+import type { DocsMenuItem } from './interface'
 import type { InnerLocale } from '@/utils/locale'
 import locales from '@/locales'
 
@@ -33,7 +33,7 @@ export const proLocales: Record<string, Record<InnerLocale, string>> = (() => {
   return result
 })()
 
-export const proMenus: AntdvMenuItem[] = [
+export const proMenus: DocsMenuItem[] = [
   {
     key: '/pro/scrollbar',
     label: '/pro/scrollbar',

@@ -13,7 +13,7 @@ import { Upload } from '@lucide/vue'
 
 const previewFile: UploadProps['previewFile'] = (file) => {
   console.log('Your upload file:', file)
-  return fetch('https://next.json-generator.com/api/json/get/4ytyBoLK8', {
+  return fetch('/preview-file', {
     method: 'POST',
     body: file as BodyInit,
   })
@@ -24,7 +24,7 @@ const previewFile: UploadProps['previewFile'] = (file) => {
 
 <template>
   <sue-upload
-    action="//jsonplaceholder.typicode.com/posts/"
+    action="/upload"
     list-type="picture"
     :preview-file="previewFile"
   >

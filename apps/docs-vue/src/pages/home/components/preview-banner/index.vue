@@ -11,19 +11,19 @@ const router = useRouter()
 
 <template>
   <GroupMaskLayer>
-    <div class="antdv-home-preview-banner-holder">
+    <div class="sue-home-preview-banner-holder">
       <LuminousBg />
 
-      <article class="antdv-home-preview-banner-typography">
-        <h1 class="antdv-home-preview-banner-title">
-          Antdv Next
+      <article class="sue-home-preview-banner-typography">
+        <h1 class="sue-home-preview-banner-title">
+          Sue Design
         </h1>
-        <p class="antdv-home-preview-banner-slogan">
+        <p class="sue-home-preview-banner-slogan">
           {{ t('home.slogan') }}
         </p>
       </article>
 
-      <sue-flex gap="middle" class="antdv-home-preview-banner-buttons">
+      <sue-flex gap="middle" class="sue-home-preview-banner-buttons">
         <sue-button type="primary" size="large" @click="router.push('/components/overview')">
           {{ t('home.start') }}
         </sue-button>
@@ -32,7 +32,7 @@ const router = useRouter()
         </sue-button>
       </sue-flex>
 
-      <div class="antdv-home-preview-banner-child">
+      <div class="sue-home-preview-banner-child">
         <BannerRecommends />
       </div>
 
@@ -41,7 +41,7 @@ const router = useRouter()
 </template>
 
 <style scoped>
-.antdv-home-preview-banner-holder {
+.sue-home-preview-banner-holder {
   height: 640px;
   display: flex;
   flex-direction: column;
@@ -54,7 +54,7 @@ const router = useRouter()
   row-gap: var(--sue-margin-xl);
 }
 
-.antdv-home-preview-banner-typography {
+.sue-home-preview-banner-typography {
   text-align: center;
   position: relative;
   z-index: 1;
@@ -67,26 +67,26 @@ const router = useRouter()
     0 0 4px var(--sue-color-bg-container);
 }
 
-.antdv-home-preview-banner-title {
+.sue-home-preview-banner-title {
   font-weight: 900 !important;
   font-size: calc(var(--sue-font-size-heading-1) * 2) !important;
   line-height: var(--sue-line-height-heading-1) !important;
 }
 
-.antdv-home-preview-banner-slogan {
+.sue-home-preview-banner-slogan {
   font-size: calc(var(--sue-font-size-lg) * 1.5) !important;
   font-weight: 400 !important;
   margin-bottom: 0 !important;
   color: var(--sue-color-text-tertiary) !important;
 }
 
-.antdv-home-preview-banner-buttons {
+.sue-home-preview-banner-buttons {
   position: relative;
   z-index: 1;
   margin-bottom: var(--sue-margin-xl);
 }
 
-.antdv-home-preview-banner-child {
+.sue-home-preview-banner-child {
   position: relative;
   width: 100%;
   max-width: 1200px;
@@ -95,27 +95,27 @@ const router = useRouter()
 }
 
 @media (max-width: 767px) {
-  .antdv-home-preview-banner-holder {
+  .sue-home-preview-banner-holder {
     height: auto;
     min-height: 640px;
     padding: 96px 16px 48px;
     row-gap: var(--sue-margin-lg);
   }
 
-  .antdv-home-preview-banner-typography {
+  .sue-home-preview-banner-typography {
     padding-inline: 0;
   }
 
-  .antdv-home-preview-banner-title {
+  .sue-home-preview-banner-title {
     font-size: 44px !important;
   }
 
-  .antdv-home-preview-banner-slogan {
+  .sue-home-preview-banner-slogan {
     font-size: var(--sue-font-size-lg) !important;
     line-height: 1.6 !important;
   }
 
-  .antdv-home-preview-banner-buttons {
+  .sue-home-preview-banner-buttons {
     margin-bottom: var(--sue-margin-lg);
   }
 }

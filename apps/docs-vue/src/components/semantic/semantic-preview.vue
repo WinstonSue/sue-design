@@ -4,7 +4,7 @@ import { Info, Pin } from '@lucide/vue'
 import vueLang from '@shikijs/langs/vue-html'
 import darkTheme from '@shikijs/themes/vitesse-dark'
 import lightTheme from '@shikijs/themes/vitesse-light'
-import { set } from 'antdv-next/_util/core'
+import { set } from '@sue/design-web-vue/_util/core'
 import { theme } from '@sue/design-web-vue'
 import { createHighlighterCoreSync } from 'shiki/core'
 import { createJavaScriptRegexEngine } from 'shiki/engine/javascript'
@@ -194,7 +194,7 @@ function togglePin(semanticName: string) {
                     @click="togglePin(semantic.name)"
                   >
                     <template #icon>
-                      <Pin  />
+                      <Pin size="1em" />
                     </template>
                   </sue-button>
                   <sue-popover :title="t('components.semanticPreview.usage')">
@@ -205,7 +205,7 @@ function togglePin(semanticName: string) {
                     </template>
                     <sue-button size="small" type="text">
                       <template #icon>
-                        <Info  />
+                        <Info size="1em" />
                       </template>
                     </sue-button>
                   </sue-popover>

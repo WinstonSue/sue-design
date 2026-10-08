@@ -18,15 +18,15 @@ const { SHOW_CHILD, SHOW_PARENT } = Cascader;
 type SingleValueType = (string | number)[];
 
 function toggleOpen(container: ReturnType<typeof render>['container']) {
-  fireEvent.mouseDown(container.querySelector('.ant-select')!);
+  fireEvent.mouseDown(container.querySelector('.sue-select')!);
 }
 
 function isOpen(container: ReturnType<typeof render>['container']) {
-  return container.querySelector('.ant-cascader')?.className.includes('ant-select-open');
+  return container.querySelector('.sue-cascader')?.className.includes('sue-select-open');
 }
 
 function getDropdown(container: ReturnType<typeof render>['container']) {
-  return container.querySelector('.ant-select-dropdown');
+  return container.querySelector('.sue-select-dropdown');
 }
 
 function clickOption(
@@ -35,8 +35,8 @@ function clickOption(
   itemIndex: number,
   type = 'click',
 ) {
-  const menu = container.querySelectorAll('ul.ant-cascader-menu')[menuIndex];
-  const itemList = menu.querySelectorAll('li.ant-cascader-menu-item');
+  const menu = container.querySelectorAll('ul.sue-cascader-menu')[menuIndex];
+  const itemList = menu.querySelectorAll('li.sue-cascader-menu-item');
   fireEvent?.[type as keyof typeof fireEvent]?.(itemList[itemIndex]);
 }
 
@@ -225,7 +225,7 @@ describe('Cascader', () => {
     });
     const dropdown = getDropdown(container);
     expect(dropdown).toBeTruthy();
-    const notFoundElement = dropdown?.querySelector('.ant-cascader-menu-item-content');
+    const notFoundElement = dropdown?.querySelector('.sue-cascader-menu-item-content');
     expect(notFoundElement?.textContent).toBe('no data');
     expect(dropdown).toMatchSnapshot();
   });
@@ -234,9 +234,9 @@ describe('Cascader', () => {
     const { container } = render(
       <Cascader options={options} defaultValue={['zhejiang', 'hangzhou']} />,
     );
-    expect(container.querySelector('.ant-select-content')).toHaveTextContent('Zhejiang / Hangzhou');
-    fireEvent.mouseDown(container.querySelector('.ant-select-clear')!);
-    expect(container.querySelector('.ant-select-content')).toHaveTextContent('');
+    expect(container.querySelector('.sue-select-content')).toHaveTextContent('Zhejiang / Hangzhou');
+    fireEvent.mouseDown(container.querySelector('.sue-select-clear')!);
+    expect(container.querySelector('.sue-select-content')).toHaveTextContent('');
   });
 
   it('should clear search input when clear selection', () => {
@@ -244,27 +244,27 @@ describe('Cascader', () => {
       <Cascader options={options} defaultValue={['zhejiang', 'hangzhou']} showSearch />,
     );
     fireEvent.change(container.querySelector('input')!, { target: { value: 'xxx' } });
-    fireEvent.mouseDown(container.querySelector('.ant-select-clear')!);
+    fireEvent.mouseDown(container.querySelector('.sue-select-clear')!);
     expect(container.querySelector('input')?.value).toBe('');
   });
 
   it('should change filtered item when options are changed', () => {
     const { container, rerender } = render(<Cascader options={options} showSearch={{ filter }} />);
     fireEvent.change(container.querySelector('input')!, { target: { value: 'a' } });
-    expect(container.querySelectorAll('.ant-cascader-menu-item').length).toBe(2);
+    expect(container.querySelectorAll('.sue-cascader-menu-item').length).toBe(2);
 
     rerender(<Cascader options={[options[0]]} showSearch={{ filter }} />);
-    expect(container.querySelectorAll('.ant-cascader-menu-item').length).toBe(1);
+    expect(container.querySelectorAll('.sue-cascader-menu-item').length).toBe(1);
   });
 
   it('should select item immediately when searching and pressing down arrow key', () => {
     const { container } = render(<Cascader options={options} showSearch={{ filter }} />);
     fireEvent.change(container.querySelector('input')!, { target: { value: 'a' } });
 
-    expect(container.querySelectorAll('.ant-cascader-menu-item').length).toBe(2);
-    expect(container.querySelectorAll('.ant-cascader-menu-item-active').length).toBe(0);
+    expect(container.querySelectorAll('.sue-cascader-menu-item').length).toBe(2);
+    expect(container.querySelectorAll('.sue-cascader-menu-item-active').length).toBe(0);
     fireEvent.keyDown(container.querySelector('input')!, { key: 'Down', keyCode: 40 });
-    expect(container.querySelectorAll('.ant-cascader-menu-item-active').length).toBe(1);
+    expect(container.querySelectorAll('.sue-cascader-menu-item-active').length).toBe(1);
   });
 
   it('can use fieldNames', () => {
@@ -321,7 +321,7 @@ describe('Cascader', () => {
     clickOption(container, 0, 0);
     clickOption(container, 1, 0);
     clickOption(container, 2, 0);
-    expect(container.querySelector('.ant-select-content')).toHaveTextContent(
+    expect(container.querySelector('.sue-select-content')).toHaveTextContent(
       'Zhejiang / Hangzhou / West Lake',
     );
     expect(onChange).toHaveBeenCalledWith(['zhejiang', 'hangzhou', 'xihu'], expect.anything());
@@ -335,7 +335,7 @@ describe('Cascader', () => {
 
   it('not found content should be disabled', () => {
     const { container } = render(<Cascader options={[]} open />);
-    expect(container.querySelectorAll('.ant-cascader-menu-item-disabled').length).toBe(1);
+    expect(container.querySelectorAll('.sue-cascader-menu-item-disabled').length).toBe(1);
   });
 
   describe('limit filtered item count', () => {
@@ -350,7 +350,7 @@ describe('Cascader', () => {
         <Cascader options={options} showSearch={{ filter, limit: 1 }} />,
       );
       fireEvent.change(container.querySelector('input')!, { target: { value: 'a' } });
-      expect(container.querySelectorAll('.ant-cascader-menu-item')).toHaveLength(1);
+      expect(container.querySelectorAll('.sue-cascader-menu-item')).toHaveLength(1);
     });
 
     it('not limit', () => {
@@ -358,7 +358,7 @@ describe('Cascader', () => {
         <Cascader options={options} showSearch={{ filter, limit: false }} />,
       );
       fireEvent.change(container.querySelector('input')!, { target: { value: 'a' } });
-      expect(container.querySelectorAll('.ant-cascader-menu-item')).toHaveLength(2);
+      expect(container.querySelectorAll('.sue-cascader-menu-item')).toHaveLength(2);
     });
 
     it('negative limit', () => {
@@ -367,7 +367,7 @@ describe('Cascader', () => {
       );
       fireEvent.click(container.querySelector('input')!);
       fireEvent.change(container.querySelector('input')!, { target: { value: 'a' } });
-      expect(container.querySelectorAll('.ant-cascader-menu-item')).toHaveLength(2);
+      expect(container.querySelectorAll('.sue-cascader-menu-item')).toHaveLength(2);
     });
   });
 
@@ -377,12 +377,11 @@ describe('Cascader', () => {
     const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
     render(<Cascader options={[{ label: 'a', value: 'a', children: [{ label: 'b' }] }]} />);
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Cascader] Not found `value` in `options`.',
+      'Warning: [sue: Cascader] Not found `value` in `options`.',
     );
     errorSpy.mockRestore();
   });
 
-  // https://github.com/ant-design/ant-design/issues/17690
   it('should not breaks when children is null', () => {
     const optionsWithChildrenNull = [
       {
@@ -404,11 +403,11 @@ describe('Cascader', () => {
 
   it('placeholder works correctly', () => {
     const { container, rerender } = render(<Cascader options={[]} />);
-    expect(container.querySelector('.ant-select-placeholder')?.textContent).toBe('');
+    expect(container.querySelector('.sue-select-placeholder')?.textContent).toBe('');
 
     const customPlaceholder = 'Custom placeholder';
     rerender(<Cascader options={[]} placeholder={customPlaceholder} />);
-    expect(container.querySelector('.ant-select-placeholder')?.textContent).toBe(
+    expect(container.querySelector('.sue-select-placeholder')?.textContent).toBe(
       customPlaceholder,
     );
   });
@@ -507,7 +506,7 @@ describe('Cascader', () => {
     const { container } = render(
       <Cascader options={options} defaultValue={['options1', 'options2']} />,
     );
-    expect(container.querySelector('.ant-select-content')).toHaveTextContent('options1 / options2');
+    expect(container.querySelector('.sue-select-content')).toHaveTextContent('options1 / options2');
   });
 
   it('can be selected when showSearch', () => {
@@ -515,7 +514,7 @@ describe('Cascader', () => {
     const { container } = render(<Cascader options={options} onChange={onChange} showSearch />);
     fireEvent.change(container.querySelector('input')!, { target: { value: 'Zh' } });
 
-    expect(container.querySelectorAll('.ant-cascader-menu').length).toBe(1);
+    expect(container.querySelectorAll('.sue-cascader-menu').length).toBe(1);
     clickOption(container, 0, 0);
     expect(onChange).toHaveBeenCalledWith(['zhejiang', 'hangzhou', 'xihu'], expect.anything());
   });
@@ -705,21 +704,21 @@ describe('Cascader', () => {
         ]}
       />,
     );
-    fireEvent.mouseDown(container.querySelector('.ant-select')!);
+    fireEvent.mouseDown(container.querySelector('.sue-select')!);
     // disabled className
-    fireEvent.click(container.querySelector('.ant-cascader-menu-item')!);
-    expect(container.querySelectorAll('.ant-cascader-checkbox-disabled')).toHaveLength(1);
+    fireEvent.click(container.querySelector('.sue-cascader-menu-item')!);
+    expect(container.querySelectorAll('.sue-cascader-checkbox-disabled')).toHaveLength(1);
     // Check all children except disableCheckbox When the parent checkbox is checked
-    expect(container.querySelectorAll('.ant-cascader-checkbox')).toHaveLength(4);
-    fireEvent.click(container.querySelector('.ant-cascader-checkbox')!);
-    expect(container.querySelectorAll('.ant-cascader-checkbox-checked')).toHaveLength(3);
+    expect(container.querySelectorAll('.sue-cascader-checkbox')).toHaveLength(4);
+    fireEvent.click(container.querySelector('.sue-cascader-checkbox')!);
+    expect(container.querySelectorAll('.sue-cascader-checkbox-checked')).toHaveLength(3);
   });
 
   it('Support aria-* and data-* in options', () => {
     const { container } = render(
       <Cascader options={options} open defaultValue={['zhejiang', 'hangzhou']} />,
     );
-    const menuItems = container.querySelectorAll('.ant-cascader-menu-item');
+    const menuItems = container.querySelectorAll('.sue-cascader-menu-item');
     expect(menuItems[0].getAttribute('aria-label')).toBe('Zhejiang');
     expect(menuItems[0].getAttribute('data-title')).toBe('Zhejiang');
     expect(menuItems[2].getAttribute('aria-label')).toBe('Hangzhou');
@@ -750,7 +749,7 @@ describe('Cascader', () => {
     );
 
     const compactButton = container.querySelector('.test-button');
-    const popupElement = document.querySelector('.ant-select-dropdown');
+    const popupElement = document.querySelector('.sue-select-dropdown');
     // selector should have compact
     expect(compactButton).toBeInTheDocument();
     expect(compactButton!.className.includes('compact')).toBeTruthy();

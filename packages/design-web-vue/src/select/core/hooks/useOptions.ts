@@ -61,7 +61,6 @@ export default function useOptions<OptionType extends DefaultOptionType = Defaul
         if (!option[optionsKey] || isChildren) {
           valueOptions.set(option[valueKey] as RawValueType, option)
           setLabelOptions(labelOptions, option, labelKey)
-          // https://github.com/ant-design/ant-design/issues/35304
           setLabelOptions(labelOptions, option, optionFilterProp.value)
           setLabelOptions(labelOptions, option, optionLabelProp.value)
         }

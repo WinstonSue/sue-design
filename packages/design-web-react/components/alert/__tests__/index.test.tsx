@@ -43,7 +43,7 @@ describe('Alert', () => {
       />,
     );
 
-    fireEvent.click(container.querySelector('.ant-alert-close-icon')!);
+    fireEvent.click(container.querySelector('.sue-alert-close-icon')!);
     expect(onClose).toHaveBeenCalledTimes(1);
     expect(errSpy).not.toHaveBeenCalled();
     errSpy.mockRestore();
@@ -60,7 +60,7 @@ describe('Alert', () => {
       />,
     );
 
-    fireEvent.click(container.querySelector('.ant-alert-close-icon')!);
+    fireEvent.click(container.querySelector('.sue-alert-close-icon')!);
 
     expect(handleClosableClose).toHaveBeenCalledTimes(1);
     expect(errSpy).not.toHaveBeenCalled();
@@ -131,7 +131,7 @@ describe('Alert', () => {
 
     await waitFakeTimer();
 
-    expect(document.querySelector<HTMLDivElement>('.ant-tooltip')).toBeInTheDocument();
+    expect(document.querySelector<HTMLDivElement>('.sue-tooltip')).toBeInTheDocument();
   });
 
   it('could be used with Popconfirm', async () => {
@@ -163,18 +163,18 @@ describe('Alert', () => {
 
   it('should not render title div when no title', () => {
     const { container } = render(<Alert description="description" />);
-    expect(!!container.querySelector('.ant-alert-title')).toBe(false);
+    expect(!!container.querySelector('.sue-alert-title')).toBe(false);
   });
 
   it('close button should be hidden when closable.closeIcon setting to null or false', () => {
     const { container, rerender } = render(<Alert closable={{ closeIcon: null }} />);
-    expect(container.querySelector('.ant-alert-close-icon')).toBeFalsy();
+    expect(container.querySelector('.sue-alert-close-icon')).toBeFalsy();
     rerender(<Alert closable={{ closeIcon: false }} />);
-    expect(container.querySelector('.ant-alert-close-icon')).toBeFalsy();
+    expect(container.querySelector('.sue-alert-close-icon')).toBeFalsy();
     rerender(<Alert closable={{ closeIcon: true }} />);
-    expect(container.querySelector('.ant-alert-close-icon')).toBeTruthy();
+    expect(container.querySelector('.sue-alert-close-icon')).toBeTruthy();
     rerender(<Alert />);
-    expect(container.querySelector('.ant-alert-close-icon')).toBeFalsy();
+    expect(container.querySelector('.sue-alert-close-icon')).toBeFalsy();
   });
 
   it('close button should be support aria-* by closable', () => {
@@ -189,11 +189,11 @@ describe('Alert', () => {
   });
   it('close button should be support custom icon by closable', () => {
     const { container, rerender } = render(<Alert />);
-    expect(container.querySelector('.ant-alert-close-icon')).toBeFalsy();
+    expect(container.querySelector('.sue-alert-close-icon')).toBeFalsy();
     rerender(<Alert closable={{ closeIcon: 'CloseBtn' }} />);
-    expect(container.querySelector('.ant-alert-close-icon')?.textContent).toBe('CloseBtn');
+    expect(container.querySelector('.sue-alert-close-icon')?.textContent).toBe('CloseBtn');
     rerender(<Alert closable={{ closeIcon: 'CloseBtn2' }} />);
-    expect(container.querySelector('.ant-alert-close-icon')?.textContent).toBe('CloseBtn2');
+    expect(container.querySelector('.sue-alert-close-icon')?.textContent).toBe('CloseBtn2');
   });
 
   it('should support id and ref', () => {
@@ -208,11 +208,11 @@ describe('Alert', () => {
   it('should add outlined variant class by default and support variant prop', () => {
     const { container, rerender } = render(<Alert title="Info" />);
 
-    expect(container.querySelector('.ant-alert')).toHaveClass('ant-alert-outlined');
+    expect(container.querySelector('.sue-alert')).toHaveClass('sue-alert-outlined');
 
     rerender(<Alert title="Info" variant="filled" />);
 
-    expect(container.querySelector('.ant-alert')).toHaveClass('ant-alert-filled');
+    expect(container.querySelector('.sue-alert')).toHaveClass('sue-alert-filled');
   });
 
   it('should support variant from ConfigProvider', () => {
@@ -222,7 +222,7 @@ describe('Alert', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-alert')).toHaveClass('ant-alert-filled');
+    expect(container.querySelector('.sue-alert')).toHaveClass('sue-alert-filled');
 
     rerender(
       <ConfigProvider alert={{ variant: 'filled' }}>
@@ -230,7 +230,7 @@ describe('Alert', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-alert')).toHaveClass('ant-alert-outlined');
+    expect(container.querySelector('.sue-alert')).toHaveClass('sue-alert-outlined');
   });
 
   it('should apply custom styles to Alert', () => {
@@ -272,13 +272,13 @@ describe('Alert', () => {
       />,
     );
 
-    const rootElement = document.querySelector<HTMLElement>('.ant-alert');
-    const iconElement = document.querySelector<HTMLElement>('.ant-alert-icon');
-    const sectionElement = document.querySelector<HTMLElement>('.ant-alert-section');
-    const titleElement = document.querySelector<HTMLElement>('.ant-alert-title');
-    const descriptionElement = document.querySelector<HTMLElement>('.ant-alert-description');
-    const actionElement = document.querySelector<HTMLElement>('.ant-alert-actions');
-    const closeElement = document.querySelector<HTMLElement>('.ant-alert-close-icon');
+    const rootElement = document.querySelector<HTMLElement>('.sue-alert');
+    const iconElement = document.querySelector<HTMLElement>('.sue-alert-icon');
+    const sectionElement = document.querySelector<HTMLElement>('.sue-alert-section');
+    const titleElement = document.querySelector<HTMLElement>('.sue-alert-title');
+    const descriptionElement = document.querySelector<HTMLElement>('.sue-alert-description');
+    const actionElement = document.querySelector<HTMLElement>('.sue-alert-actions');
+    const closeElement = document.querySelector<HTMLElement>('.sue-alert-close-icon');
 
     // check classNames
     expect(rootElement).toHaveClass(customClassNames.root);

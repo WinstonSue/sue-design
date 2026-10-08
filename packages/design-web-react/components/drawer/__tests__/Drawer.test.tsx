@@ -34,12 +34,12 @@ describe('Drawer', () => {
       jest.runAllTimers();
     });
 
-    const mask = document.querySelector('.ant-drawer-mask');
+    const mask = document.querySelector('.sue-drawer-mask');
     if (mask) {
       fireEvent.animationEnd(mask);
     }
 
-    const panel = document.querySelector('.ant-drawer-section');
+    const panel = document.querySelector('.sue-drawer-section');
     if (panel) {
       fireEvent.animationEnd(panel);
     }
@@ -70,7 +70,7 @@ describe('Drawer', () => {
 
     triggerMotion();
 
-    const drawerWrapper = container.querySelector('.ant-drawer-content-wrapper');
+    const drawerWrapper = container.querySelector('.sue-drawer-content-wrapper');
     expect(drawerWrapper).toHaveStyle({ width: '378px' });
   });
 
@@ -83,7 +83,7 @@ describe('Drawer', () => {
 
     triggerMotion();
 
-    const drawerWrapper = container.querySelector('.ant-drawer-content-wrapper');
+    const drawerWrapper = container.querySelector('.sue-drawer-content-wrapper');
     expect(drawerWrapper).toHaveStyle({ width: '736px' });
   });
 
@@ -96,7 +96,7 @@ describe('Drawer', () => {
 
     triggerMotion();
 
-    let drawerWrapper = container.querySelector('.ant-drawer-content-wrapper');
+    let drawerWrapper = container.querySelector('.sue-drawer-content-wrapper');
     expect(drawerWrapper).toHaveStyle({ width: '20vw' });
 
     rerender(
@@ -107,7 +107,7 @@ describe('Drawer', () => {
 
     triggerMotion();
 
-    drawerWrapper = container.querySelector('.ant-drawer-content-wrapper');
+    drawerWrapper = container.querySelector('.sue-drawer-content-wrapper');
     expect(drawerWrapper).toHaveStyle({ width: '500px' });
   });
 
@@ -238,7 +238,7 @@ describe('Drawer', () => {
         </Drawer>,
       );
       triggerMotion();
-      const wrapper = container.querySelector<HTMLDivElement>('.ant-skeleton');
+      const wrapper = container.querySelector<HTMLDivElement>('.sue-skeleton');
       expect(wrapper).toBeTruthy();
     });
   });
@@ -270,7 +270,7 @@ describe('Drawer', () => {
     );
 
     triggerMotion();
-    const wrapper = container.querySelector<HTMLButtonElement>('.ant-drawer-close-end');
+    const wrapper = container.querySelector<HTMLButtonElement>('.sue-drawer-close-end');
     expect(wrapper).toBeTruthy();
   });
 
@@ -290,7 +290,7 @@ describe('Drawer', () => {
 
   it('zIndex should work', () => {
     const { container } = render(<Drawer getContainer={false} open zIndex={903} />);
-    expect(container.querySelector('.ant-drawer')).toHaveStyle({
+    expect(container.querySelector('.sue-drawer')).toHaveStyle({
       zIndex: 903,
     });
   });
@@ -322,7 +322,7 @@ describe('Drawer', () => {
 
       render(<Drawer getContainer={false} style={{ position: 'absolute' }} />);
       expect(errorSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Drawer] `style` is replaced by `rootStyle` in v5. Please check that `position: absolute` is necessary.',
+        'Warning: [sue: Drawer] `style` is replaced by `rootStyle` in v5. Please check that `position: absolute` is necessary.',
       );
 
       errorSpy.mockRestore();
@@ -334,14 +334,14 @@ describe('Drawer', () => {
           Here is content of Drawer
         </Drawer>,
       );
-      expect(baseElement.querySelector('.ant-drawer-close')).toBeNull();
+      expect(baseElement.querySelector('.sue-drawer-close')).toBeNull();
 
       rerender(
         <Drawer open closeIcon={false}>
           Here is content of Drawer
         </Drawer>,
       );
-      expect(baseElement.querySelector('.ant-drawer-close')).toBeNull();
+      expect(baseElement.querySelector('.sue-drawer-close')).toBeNull();
 
       rerender(
         <Drawer open closeIcon={<span className="custom-close">Close</span>}>
@@ -369,7 +369,7 @@ describe('Drawer', () => {
           Here is content of Drawer
         </Drawer>,
       );
-      expect(baseElement.querySelector('.custom-drawer1 .ant-drawer-close')).not.toBeNull();
+      expect(baseElement.querySelector('.custom-drawer1 .sue-drawer-close')).not.toBeNull();
       expect(baseElement.querySelector('.custom-drawer1 .lucide-x')).toBeNull();
 
       rerender(
@@ -377,7 +377,7 @@ describe('Drawer', () => {
           Here is content of Drawer
         </Drawer>,
       );
-      expect(baseElement.querySelector('.custom-drawer2 .ant-drawer-close')).not.toBeNull();
+      expect(baseElement.querySelector('.custom-drawer2 .sue-drawer-close')).not.toBeNull();
       expect(baseElement.querySelector('.custom-drawer2 .lucide-x')).toBeNull();
 
       rerender(
@@ -433,7 +433,7 @@ describe('Drawer', () => {
         Here is content of Drawer
       </Drawer>,
     );
-    expect(baseElement.querySelector('.ant-drawer-close')).not.toBeNull();
+    expect(baseElement.querySelector('.sue-drawer-close')).not.toBeNull();
     expect(baseElement.querySelector('.custom-close')).not.toBeNull();
     expect(baseElement.querySelector('*[aria-label="Close"]')).not.toBeNull();
   });
@@ -545,7 +545,7 @@ describe('Drawer', () => {
         </ConfigProvider>,
       );
 
-      const maskElement = document.querySelector('.ant-drawer-mask');
+      const maskElement = document.querySelector('.sue-drawer-mask');
 
       if (!openMask) {
         expect(maskElement).toBeNull();
@@ -554,9 +554,9 @@ describe('Drawer', () => {
 
       expect(maskElement).toBeInTheDocument();
       if (expectedBlurClass) {
-        expect(maskElement!.className).toContain('ant-drawer-mask-blur');
+        expect(maskElement!.className).toContain('sue-drawer-mask-blur');
       } else {
-        expect(maskElement!.className).not.toContain('ant-drawer-mask-blur');
+        expect(maskElement!.className).not.toContain('sue-drawer-mask-blur');
       }
     });
     it('should support closable placement with start', () => {
@@ -567,9 +567,9 @@ describe('Drawer', () => {
       );
       triggerMotion();
       // 当 placement 为 'start' 时，使用默认的类名
-      expect(container.querySelector('.ant-drawer-close')).toBeInTheDocument();
-      expect(container.querySelector('.ant-drawer-close-start')).toBeNull();
-      expect(container.querySelector('.ant-drawer-close-end')).toBeNull();
+      expect(container.querySelector('.sue-drawer-close')).toBeInTheDocument();
+      expect(container.querySelector('.sue-drawer-close-start')).toBeNull();
+      expect(container.querySelector('.sue-drawer-close-end')).toBeNull();
       // 添加快照断言
       expect(container.firstChild).toMatchSnapshot();
     });
@@ -582,8 +582,8 @@ describe('Drawer', () => {
       );
       triggerMotion();
       // 当 placement 为 'end' 时，使用新的类名
-      expect(container.querySelector('.ant-drawer-close')).toBeInTheDocument();
-      expect(container.querySelector('.ant-drawer-close-end')).toBeInTheDocument();
+      expect(container.querySelector('.sue-drawer-close')).toBeInTheDocument();
+      expect(container.querySelector('.sue-drawer-close-end')).toBeInTheDocument();
       // 添加快照断言
       expect(container.firstChild).toMatchSnapshot();
     });
@@ -591,7 +591,7 @@ describe('Drawer', () => {
 
   it('should have aria-labelledby on drawer content when title is provided', () => {
     const { baseElement, rerender } = render(<Drawer open>Here is content of Drawer</Drawer>);
-    const content = baseElement.querySelector('.ant-drawer-section');
+    const content = baseElement.querySelector('.sue-drawer-section');
     expect(content).not.toHaveAttribute('aria-labelledby');
 
     rerender(
@@ -599,7 +599,7 @@ describe('Drawer', () => {
         Here is content of Drawer
       </Drawer>,
     );
-    const title = baseElement.querySelector('.ant-drawer-title');
+    const title = baseElement.querySelector('.sue-drawer-title');
     expect(content).toHaveAttribute('aria-labelledby', title?.getAttribute('id'));
 
     rerender(
@@ -625,9 +625,9 @@ describe('Drawer', () => {
     );
 
     triggerMotion();
-    const closeButton1 = container1.querySelector('.ant-drawer-close-end');
+    const closeButton1 = container1.querySelector('.sue-drawer-close-end');
     expect(closeButton1).toBeTruthy();
-    expect(container1.querySelector('.ant-drawer-close')).toBe(closeButton1);
+    expect(container1.querySelector('.sue-drawer-close')).toBe(closeButton1);
     unmount1();
 
     // Test start placement from ConfigProvider
@@ -644,9 +644,9 @@ describe('Drawer', () => {
     );
 
     triggerMotion();
-    const closeButton2 = container2.querySelector('.ant-drawer-close');
+    const closeButton2 = container2.querySelector('.sue-drawer-close');
     expect(closeButton2).toBeTruthy();
-    expect(container2.querySelector('.ant-drawer-close-end')).toBeFalsy();
+    expect(container2.querySelector('.sue-drawer-close-end')).toBeFalsy();
     unmount2();
 
     // Test props override ConfigProvider
@@ -662,9 +662,9 @@ describe('Drawer', () => {
       </ConfigProvider>,
     );
     triggerMotion();
-    const closeButton3 = container3.querySelector('.ant-drawer-close');
+    const closeButton3 = container3.querySelector('.sue-drawer-close');
     expect(closeButton3).toBeTruthy();
-    expect(container3.querySelector('.ant-drawer-close-end')).toBeFalsy();
+    expect(container3.querySelector('.sue-drawer-close-end')).toBeFalsy();
     unmount3();
   });
 });

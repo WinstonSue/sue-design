@@ -42,13 +42,13 @@ describe('Tag', () => {
     const onClose = jest.fn();
     const { container } = render(<Tag closable onClose={onClose} />);
     expect(container.querySelectorAll('.lucide-x').length).toBe(1);
-    expect(container.querySelectorAll('.ant-tag:not(.ant-tag-hidden)').length).toBe(1);
+    expect(container.querySelectorAll('.sue-tag:not(.sue-tag-hidden)').length).toBe(1);
     fireEvent.click(container.querySelectorAll('.lucide-x')[0]);
     expect(onClose).toHaveBeenCalled();
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelectorAll('.ant-tag:not(.ant-tag-hidden)').length).toBe(0);
+    expect(container.querySelectorAll('.sue-tag:not(.sue-tag-hidden)').length).toBe(0);
   });
 
   it('should not be closed when prevent default', () => {
@@ -57,12 +57,12 @@ describe('Tag', () => {
     };
     const { container } = render(<Tag closable onClose={onClose} />);
     expect(container.querySelectorAll('.lucide-x').length).toBe(1);
-    expect(container.querySelectorAll('.ant-tag:not(.ant-tag-hidden)').length).toBe(1);
+    expect(container.querySelectorAll('.sue-tag:not(.sue-tag-hidden)').length).toBe(1);
     fireEvent.click(container.querySelectorAll('.lucide-x')[0]);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelectorAll('.ant-tag:not(.ant-tag-hidden)').length).toBe(1);
+    expect(container.querySelectorAll('.sue-tag:not(.sue-tag-hidden)').length).toBe(1);
   });
 
   it('should prevent navigation when closing a link tag', () => {
@@ -72,14 +72,14 @@ describe('Tag', () => {
         Link
       </Tag>,
     );
-    const closeIcon = container.querySelector('.ant-tag-close-icon')!;
+    const closeIcon = container.querySelector('.sue-tag-close-icon')!;
     const clickEvent = createEvent.click(closeIcon);
 
     fireEvent(closeIcon, clickEvent);
 
     expect(onClose).toHaveBeenCalledTimes(1);
     expect(clickEvent.defaultPrevented).toBe(true);
-    expect(container.querySelector('.ant-tag-hidden')).toBeTruthy();
+    expect(container.querySelector('.sue-tag-hidden')).toBeTruthy();
   });
 
   it('show close button by closeIcon', () => {
@@ -100,19 +100,19 @@ describe('Tag', () => {
       </>,
     );
 
-    expect(container.querySelectorAll('.ant-tag-close-icon').length).toBe(6);
+    expect(container.querySelectorAll('.sue-tag-close-icon').length).toBe(6);
     ['tag1', 'tag2', 'tag3', 'tag4', 'tag9', 'tag10'].forEach((tag) => {
-      expect(container.querySelector(`.${tag} .ant-tag-close-icon`)).toBeTruthy();
+      expect(container.querySelector(`.${tag} .sue-tag-close-icon`)).toBeTruthy();
     });
     ['tag5', 'tag6', 'tag7', 'tag8', 'tag11', 'tag12'].forEach((tag) => {
-      expect(container.querySelector(`.${tag} .ant-tag-close-icon`)).toBeFalsy();
+      expect(container.querySelector(`.${tag} .sue-tag-close-icon`)).toBeFalsy();
     });
   });
 
   it('should trigger onClick on Tag', () => {
     const onClick = jest.fn();
     const { container } = render(<Tag onClick={onClick} />);
-    const tagElement = container.querySelector<HTMLSpanElement>('.ant-tag')!;
+    const tagElement = container.querySelector<HTMLSpanElement>('.sue-tag')!;
     fireEvent.click(tagElement);
     expect(onClick).toHaveBeenCalled();
   });
@@ -120,12 +120,11 @@ describe('Tag', () => {
   it('should trigger onClick on Tag.CheckableTag', () => {
     const onClick = jest.fn();
     const { container } = render(<Tag.CheckableTag checked={false} onClick={onClick} />);
-    const tagElement = container.querySelector<HTMLSpanElement>('.ant-tag')!;
+    const tagElement = container.querySelector<HTMLSpanElement>('.sue-tag')!;
     fireEvent.click(tagElement);
     expect(onClick).toHaveBeenCalled();
   });
 
-  // https://github.com/ant-design/ant-design/issues/20344
   it('should not trigger onClick when click close icon', () => {
     const onClose = jest.fn();
     const onClick = jest.fn();
@@ -137,21 +136,21 @@ describe('Tag', () => {
 
   it('should only render icon when no children', () => {
     const { container } = render(<Tag icon={<CircleCheck  />} />);
-    expect(container.querySelector('.ant-tag ')?.childElementCount).toBe(1);
+    expect(container.querySelector('.sue-tag ')?.childElementCount).toBe(1);
   });
 
   describe('disabled', () => {
     it('should not trigger onClick when disabled', () => {
       const onClick = jest.fn();
       const { container } = render(<Tag disabled onClick={onClick} />);
-      fireEvent.click(container.querySelector('.ant-tag')!);
+      fireEvent.click(container.querySelector('.sue-tag')!);
       expect(onClick).not.toHaveBeenCalled();
     });
 
     it('should not trigger onClose when disabled', () => {
       const onClose = jest.fn();
       const { container } = render(<Tag disabled closable onClose={onClose} />);
-      fireEvent.click(container.querySelector('.ant-tag-close-icon')!);
+      fireEvent.click(container.querySelector('.sue-tag-close-icon')!);
       expect(onClose).not.toHaveBeenCalled();
     });
 
@@ -159,7 +158,7 @@ describe('Tag', () => {
       const onClick = jest.fn();
       const { container } = render(
         <Tag disabled>
-          <a href="https://ant.design" aria-label="Ant Design website" onClick={onClick}>
+          <a href="" aria-label="Sue Design website" onClick={onClick}>
             Link
           </a>
         </Tag>,
@@ -170,7 +169,7 @@ describe('Tag', () => {
 
     it('should render correctly when disabled', () => {
       const { container } = render(<Tag disabled>Disabled Tag</Tag>);
-      expect(container.querySelector('.ant-tag-disabled')).toBeTruthy();
+      expect(container.querySelector('.sue-tag-disabled')).toBeTruthy();
     });
 
     it('should not trigger onClose and onClick when click closeIcon and disabled', () => {
@@ -186,7 +185,7 @@ describe('Tag', () => {
         />,
       );
 
-      fireEvent.click(container.querySelector('.ant-tag-close-icon')!);
+      fireEvent.click(container.querySelector('.sue-tag-close-icon')!);
       expect(onClose).not.toHaveBeenCalled();
       expect(onClick).not.toHaveBeenCalled();
     });
@@ -196,23 +195,23 @@ describe('Tag', () => {
     it('support onChange', () => {
       const onChange = jest.fn();
       const { container } = render(<Tag.CheckableTag checked={false} onChange={onChange} />);
-      fireEvent.click(container.querySelectorAll('.ant-tag')[0]);
+      fireEvent.click(container.querySelectorAll('.sue-tag')[0]);
       expect(onChange).toHaveBeenCalledWith(true);
     });
 
     it('should have checkbox aria attributes', () => {
       const { container, rerender } = render(<Tag.CheckableTag checked={false} />);
-      expect(container.querySelector('.ant-tag')).toHaveAttribute('role', 'checkbox');
-      expect(container.querySelector('.ant-tag')).toHaveAttribute('aria-checked', 'false');
+      expect(container.querySelector('.sue-tag')).toHaveAttribute('role', 'checkbox');
+      expect(container.querySelector('.sue-tag')).toHaveAttribute('aria-checked', 'false');
 
       rerender(<Tag.CheckableTag checked />);
-      expect(container.querySelector('.ant-tag')).toHaveAttribute('aria-checked', 'true');
+      expect(container.querySelector('.sue-tag')).toHaveAttribute('aria-checked', 'true');
     });
 
     it('should trigger onChange by Space key', () => {
       const onChange = jest.fn();
       const { container } = render(<Tag.CheckableTag checked={false} onChange={onChange} />);
-      fireEvent.keyDown(container.querySelector('.ant-tag')!, { key: ' ' });
+      fireEvent.keyDown(container.querySelector('.sue-tag')!, { key: ' ' });
       expect(onChange).toHaveBeenCalledWith(true);
     });
 
@@ -225,7 +224,7 @@ describe('Tag', () => {
         <Tag.CheckableTag checked={false} onChange={onChange} onKeyDown={onKeyDown} />,
       );
 
-      fireEvent.keyDown(container.querySelector('.ant-tag')!, { key: ' ' });
+      fireEvent.keyDown(container.querySelector('.sue-tag')!, { key: ' ' });
 
       expect(onKeyDown).toHaveBeenCalled();
       expect(onChange).not.toHaveBeenCalled();
@@ -239,7 +238,7 @@ describe('Tag', () => {
         </Tag.CheckableTag>,
       );
       const refElement = ref.current;
-      const queryTarget = container.querySelector('.ant-tag');
+      const queryTarget = container.querySelector('.sue-tag');
       expect(refElement instanceof HTMLSpanElement).toBe(true);
       expect(refElement?.textContent).toBe('Tag Text');
       expect(queryTarget?.textContent).toBe('Tag Text');
@@ -270,7 +269,7 @@ describe('Tag', () => {
           Checkable
         </Tag.CheckableTag>,
       );
-      fireEvent.click(container.querySelector('.ant-tag')!);
+      fireEvent.click(container.querySelector('.sue-tag')!);
       expect(onChange).not.toHaveBeenCalled();
     });
 
@@ -280,7 +279,7 @@ describe('Tag', () => {
           Checkable
         </Tag.CheckableTag>,
       );
-      expect(container.querySelector('.ant-tag-checkable-disabled')).toBeTruthy();
+      expect(container.querySelector('.sue-tag-checkable-disabled')).toBeTruthy();
 
       // Test checked state
       rerender(
@@ -288,8 +287,8 @@ describe('Tag', () => {
           Checkable
         </Tag.CheckableTag>,
       );
-      expect(container.querySelector('.ant-tag-checkable-checked')).toBeTruthy();
-      expect(container.querySelector('.ant-tag-checkable-disabled')).toBeTruthy();
+      expect(container.querySelector('.sue-tag-checkable-checked')).toBeTruthy();
+      expect(container.querySelector('.sue-tag-checkable-disabled')).toBeTruthy();
     });
 
     it('should handle context disabled state', () => {
@@ -302,37 +301,37 @@ describe('Tag', () => {
         </ConfigProvider>
       );
       const { container } = render(<Demo />);
-      expect(container.querySelector('.ant-tag-checkable-disabled')).toBeTruthy();
-      fireEvent.click(container.querySelector('.ant-tag')!);
+      expect(container.querySelector('.sue-tag-checkable-disabled')).toBeTruthy();
+      fireEvent.click(container.querySelector('.sue-tag')!);
       expect(onChange).not.toHaveBeenCalled();
     });
   });
   it('should onClick is undefined', async () => {
     const { container } = render(<Tag onClick={undefined} />);
-    fireEvent.click(container.querySelectorAll('.ant-tag')[0]);
+    fireEvent.click(container.querySelectorAll('.sue-tag')[0]);
     waitRaf();
-    expect(document.querySelector('.ant-wave')).toBeFalsy();
+    expect(document.querySelector('.sue-wave')).toBeFalsy();
   });
   it('should support aria-* in closable', () => {
     const { container } = render(<Tag closable={{ closeIcon: 'X', 'aria-label': 'CloseBtn' }} />);
-    expect(container.querySelector('.ant-tag-close-icon')?.getAttribute('aria-label')).toBe(
+    expect(container.querySelector('.sue-tag-close-icon')?.getAttribute('aria-label')).toBe(
       'CloseBtn',
     );
-    expect(container.querySelector('.ant-tag-close-icon')).toHaveAttribute('role', 'button');
-    expect(container.querySelector('.ant-tag-close-icon')?.textContent).toBe('X');
+    expect(container.querySelector('.sue-tag-close-icon')).toHaveAttribute('role', 'button');
+    expect(container.querySelector('.sue-tag-close-icon')?.textContent).toBe('X');
   });
 
   it.each(['Enter', ' '])('should close by %s key', (key) => {
     const onClose = jest.fn();
     const { container } = render(<Tag closable onClose={onClose} />);
-    expect(container.querySelector('.ant-tag-close-icon')).toHaveAttribute('role', 'button');
-    expect(container.querySelectorAll('.ant-tag:not(.ant-tag-hidden)').length).toBe(1);
+    expect(container.querySelector('.sue-tag-close-icon')).toHaveAttribute('role', 'button');
+    expect(container.querySelectorAll('.sue-tag:not(.sue-tag-hidden)').length).toBe(1);
 
-    fireEvent.keyDown(container.querySelector('.ant-tag-close-icon')!, { key });
+    fireEvent.keyDown(container.querySelector('.sue-tag-close-icon')!, { key });
 
     expect(onClose).toHaveBeenCalled();
     expect(onClose.mock.calls[0][0].type).toBe('click');
-    expect(container.querySelectorAll('.ant-tag:not(.ant-tag-hidden)').length).toBe(0);
+    expect(container.querySelectorAll('.sue-tag:not(.sue-tag-hidden)').length).toBe(0);
   });
   it('should not close when closeIcon key event is prevented', () => {
     const onClose = jest.fn();
@@ -343,7 +342,7 @@ describe('Tag', () => {
       <Tag closable closeIcon={<span onKeyDown={onKeyDown}>X</span>} onClose={onClose} />,
     );
 
-    fireEvent.keyDown(container.querySelector('.ant-tag-close-icon')!, { key: 'Enter' });
+    fireEvent.keyDown(container.querySelector('.sue-tag-close-icon')!, { key: 'Enter' });
 
     expect(onKeyDown).toHaveBeenCalled();
     expect(onClose).not.toHaveBeenCalled();
@@ -366,7 +365,7 @@ describe('Tag', () => {
       </Tag>,
     );
 
-    const rootElement = container.querySelector<HTMLElement>('.ant-tag');
+    const rootElement = container.querySelector<HTMLElement>('.sue-tag');
 
     expect(rootElement).toHaveClass('custom-root');
     expect(rootElement).toHaveStyle({ backgroundColor: 'rgb(0, 255, 0)' });
@@ -390,15 +389,15 @@ describe('Tag', () => {
         tag
       </Tag>,
     );
-    const tagElement = container.querySelector('.ant-tag-solid');
+    const tagElement = container.querySelector('.sue-tag-solid');
     expect(tagElement).not.toBeNull();
   });
 
   it('solid variant should provide default color', () => {
     const { container } = render(<Tag variant="solid">tag</Tag>);
 
-    expect(container.querySelector('.ant-tag')).toHaveClass('ant-tag-solid');
-    expect(container.querySelector('.ant-tag')).toHaveClass('ant-tag-default');
+    expect(container.querySelector('.sue-tag')).toHaveClass('sue-tag-solid');
+    expect(container.querySelector('.sue-tag')).toHaveClass('sue-tag-default');
   });
 
   it('ConfigProvider tag variant should provide default color', () => {
@@ -408,21 +407,21 @@ describe('Tag', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-tag')).toHaveClass('ant-tag-solid');
-    expect(container.querySelector('.ant-tag')).toHaveClass('ant-tag-default');
+    expect(container.querySelector('.sue-tag')).toHaveClass('sue-tag-solid');
+    expect(container.querySelector('.sue-tag')).toHaveClass('sue-tag-default');
   });
 
   it('non-solid variant should not provide default color', () => {
     const { container } = render(<Tag variant="outlined">tag</Tag>);
 
-    expect(container.querySelector('.ant-tag')).toHaveClass('ant-tag-outlined');
-    expect(container.querySelector('.ant-tag')).not.toHaveClass('ant-tag-default');
+    expect(container.querySelector('.sue-tag')).toHaveClass('sue-tag-outlined');
+    expect(container.querySelector('.sue-tag')).not.toHaveClass('sue-tag-default');
   });
 
   it('legacy color inverse', () => {
     const { container } = render(<Tag color="green-inverse">tag</Tag>);
 
-    expect(container.querySelector('.ant-tag-green')).toHaveClass('ant-tag-solid');
+    expect(container.querySelector('.sue-tag-green')).toHaveClass('sue-tag-solid');
   });
 
   describe('CheckableTagGroup', () => {
@@ -432,15 +431,15 @@ describe('Tag', () => {
       const { container } = render(
         <Tag.CheckableTagGroup defaultValue="foo" options={['foo', 'bar']} onChange={onChange} />,
       );
-      const checked = container.querySelector('.ant-tag-checkable-checked');
+      const checked = container.querySelector('.sue-tag-checkable-checked');
       expect(checked).not.toBeNull();
 
       // Click
-      fireEvent.click(container.querySelectorAll('.ant-tag-checkable')[1]);
+      fireEvent.click(container.querySelectorAll('.sue-tag-checkable')[1]);
       expect(onChange).toHaveBeenCalledWith('bar');
 
       // Click again
-      fireEvent.click(container.querySelectorAll('.ant-tag-checkable')[1]);
+      fireEvent.click(container.querySelectorAll('.sue-tag-checkable')[1]);
       expect(onChange).toHaveBeenCalledWith(null);
     });
 
@@ -458,15 +457,15 @@ describe('Tag', () => {
           onChange={onChange}
         />,
       );
-      const checked = container.querySelector('.ant-tag-checkable-checked');
+      const checked = container.querySelector('.sue-tag-checkable-checked');
       expect(checked).not.toBeNull();
 
       // Click
-      fireEvent.click(container.querySelectorAll('.ant-tag-checkable')[1]);
+      fireEvent.click(container.querySelectorAll('.sue-tag-checkable')[1]);
       expect(onChange).toHaveBeenCalledWith(['foo']);
 
       // Click again
-      fireEvent.click(container.querySelectorAll('.ant-tag-checkable')[1]);
+      fireEvent.click(container.querySelectorAll('.sue-tag-checkable')[1]);
       expect(onChange).toHaveBeenCalledWith(['foo', 'bar']);
     });
 
@@ -491,15 +490,15 @@ describe('Tag', () => {
         />,
       );
 
-      const itemElements = container.querySelectorAll('.ant-tag-checkable');
+      const itemElements = container.querySelectorAll('.sue-tag-checkable');
 
       expect(itemElements[0]).toHaveClass('foo-option');
       expect(itemElements[0]).toHaveStyle({ borderColor: 'rgb(255, 0, 0)' });
-      expect(itemElements[0]).toHaveClass('ant-tag-checkable-checked');
+      expect(itemElements[0]).toHaveClass('sue-tag-checkable-checked');
 
       expect(itemElements[1]).toHaveClass('bar-option');
       expect(itemElements[1]).toHaveStyle({ borderColor: 'rgb(0, 0, 255)' });
-      expect(itemElements[1]).not.toHaveClass('ant-tag-checkable-checked');
+      expect(itemElements[1]).not.toHaveClass('sue-tag-checkable-checked');
     });
 
     it('should apply option className and style in multiple mode', () => {
@@ -526,15 +525,15 @@ describe('Tag', () => {
         />,
       );
 
-      const itemElements = container.querySelectorAll('.ant-tag-checkable');
+      const itemElements = container.querySelectorAll('.sue-tag-checkable');
 
       expect(itemElements[0]).toHaveClass('foo-option');
       expect(itemElements[0]).toHaveStyle({ borderColor: 'rgb(255, 0, 0)' });
-      expect(itemElements[0]).toHaveClass('ant-tag-checkable-checked');
+      expect(itemElements[0]).toHaveClass('sue-tag-checkable-checked');
 
       expect(itemElements[1]).toHaveClass('bar-option');
       expect(itemElements[1]).toHaveStyle({ borderColor: 'rgb(0, 0, 255)' });
-      expect(itemElements[1]).not.toHaveClass('ant-tag-checkable-checked');
+      expect(itemElements[1]).not.toHaveClass('sue-tag-checkable-checked');
     });
 
     it('should allow option style to override group item styles', () => {
@@ -557,7 +556,7 @@ describe('Tag', () => {
         />,
       );
 
-      const itemElements = container.querySelectorAll('.ant-tag-checkable');
+      const itemElements = container.querySelectorAll('.sue-tag-checkable');
 
       expect(itemElements[0]).toHaveStyle({
         color: 'rgb(255, 0, 0)',
@@ -581,16 +580,16 @@ describe('Tag', () => {
         />,
       );
 
-      fireEvent.click(container.querySelectorAll('.ant-tag-checkable')[1]);
+      fireEvent.click(container.querySelectorAll('.sue-tag-checkable')[1]);
       expect(onChange).toHaveBeenCalledWith(['foo', 'bar']);
-      fireEvent.click(container.querySelectorAll('.ant-tag-checkable')[0]);
+      fireEvent.click(container.querySelectorAll('.sue-tag-checkable')[0]);
       expect(onChange).toHaveBeenCalledWith(['bar']);
     });
 
     it('id', () => {
       const { container } = render(<Tag.CheckableTagGroup id="test-id" />);
 
-      expect(container.querySelector('.ant-tag-checkable-group')?.id).toBe('test-id');
+      expect(container.querySelector('.sue-tag-checkable-group')?.id).toBe('test-id');
     });
   });
 
@@ -611,12 +610,12 @@ describe('Tag', () => {
       </StyleProvider>,
     );
 
-    expect(document.head.innerHTML).toContain('--ant-tag-solid-text-color:#000;');
+    expect(document.head.innerHTML).toContain('--sue-tag-solid-text-color:#000;');
   });
 
   it('variant filled', () => {
     const { container } = render(<Tag variant="filled">Tag</Tag>);
-    expect(container.querySelector('.ant-tag-filled')).toBeTruthy();
+    expect(container.querySelector('.sue-tag-filled')).toBeTruthy();
   });
 
   it('should not override aria-label in custom closeIcon', () => {
@@ -663,7 +662,7 @@ describe('Tag', () => {
       </Tag>,
     );
 
-    const tagElement = container.querySelector('.ant-tag');
+    const tagElement = container.querySelector('.sue-tag');
     const iconElement = container.querySelector('.custom-tag-icon');
     const contentElement = container.querySelector('.custom-tag-content');
 

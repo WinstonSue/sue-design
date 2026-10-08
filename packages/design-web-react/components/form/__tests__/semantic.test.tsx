@@ -47,12 +47,12 @@ describe('Form.Semantic', () => {
         </Form.Item>
       </Form>,
     );
-    const root = container.querySelector('.ant-form');
-    const label = container.querySelector('.ant-form-item-required');
-    const content = container.querySelector('.ant-form-item-control-input-content');
-    const help = container.querySelector('.ant-form-item-explain');
-    const helpItem = container.querySelector('.ant-form-item-explain-error');
-    const extra = container.querySelector('.ant-form-item-extra');
+    const root = container.querySelector('.sue-form');
+    const label = container.querySelector('.sue-form-item-required');
+    const content = container.querySelector('.sue-form-item-control-input-content');
+    const help = container.querySelector('.sue-form-item-explain');
+    const helpItem = container.querySelector('.sue-form-item-explain-error');
+    const extra = container.querySelector('.sue-form-item-extra');
     expect(root).toHaveClass(customClassNames.root);
     expect(label).toHaveClass(customClassNames.label);
     expect(content).toHaveClass(customClassNames.content);
@@ -94,9 +94,9 @@ describe('Form.Semantic', () => {
       </Form>,
     );
 
-    const root = container.querySelector('.ant-form');
-    const label = container.querySelector('.ant-form-item-label label');
-    const content = container.querySelector('.ant-form-item-control-input-content');
+    const root = container.querySelector('.sue-form');
+    const label = container.querySelector('.sue-form-item-label label');
+    const content = container.querySelector('.sue-form-item-control-input-content');
 
     // Check semantic class names
     expect(root).toHaveClass('semantic-form-root');
@@ -141,11 +141,11 @@ describe('Form.Semantic', () => {
       </Form>,
     );
 
-    const root = container.querySelector('.ant-form');
-    const label = container.querySelector('.ant-form-item-label label');
-    const help = container.querySelector('.ant-form-item-explain');
-    const helpItem = container.querySelector('.ant-form-item-explain-error');
-    const extra = container.querySelector('.ant-form-item-extra');
+    const root = container.querySelector('.sue-form');
+    const label = container.querySelector('.sue-form-item-label label');
+    const help = container.querySelector('.sue-form-item-explain');
+    const helpItem = container.querySelector('.sue-form-item-explain-error');
+    const extra = container.querySelector('.sue-form-item-extra');
 
     expect(root).toHaveClass('dynamic-form-root');
     expect(label).toHaveClass('dynamic-form-label');
@@ -174,6 +174,6 @@ describe('Form.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-form'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-form'));
   });
 });

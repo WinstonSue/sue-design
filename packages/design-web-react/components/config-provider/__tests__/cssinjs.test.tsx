@@ -28,9 +28,9 @@ describe('ConfigProvider.DynamicTheme', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-btn')).toHaveStyle({
-      '--ant-btn-color-base': 'var(--ant-color-primary)',
-      '--ant-color-primary': '#f00000',
+    expect(container.querySelector('.sue-btn')).toHaveStyle({
+      '--sue-btn-color-base': 'var(--sue-color-primary)',
+      '--sue-color-primary': '#f00000',
     });
   });
 
@@ -65,8 +65,8 @@ describe('ConfigProvider.DynamicTheme', () => {
       dynamicStyles.some((style) => {
         const { innerHTML } = style;
         return (
-          innerHTML.includes('.ant-divider') &&
-          innerHTML.includes('border-block-start:0 var(--ant-color-split)')
+          innerHTML.includes('.sue-divider') &&
+          innerHTML.includes('border-block-start:0 var(--sue-color-split)')
         );
       }),
     ).toBeTruthy();
@@ -74,7 +74,7 @@ describe('ConfigProvider.DynamicTheme', () => {
     expect(
       dynamicStyles.some((style) => {
         const { innerHTML } = style;
-        return innerHTML.includes('.css-var') && innerHTML.includes('--ant-color-split:blue');
+        return innerHTML.includes('.css-var') && innerHTML.includes('--sue-color-split:blue');
       }),
     ).toBeTruthy();
   });
@@ -137,7 +137,7 @@ describe('ConfigProvider.DynamicTheme', () => {
     const styles = Array.from(document.querySelectorAll('style'));
     expect(styles.length).toBeTruthy();
     styles.forEach((style) => {
-      expect(style.innerHTML).toContain('@layer antd');
+      expect(style.innerHTML).toContain('@layer sue');
     });
   });
 });

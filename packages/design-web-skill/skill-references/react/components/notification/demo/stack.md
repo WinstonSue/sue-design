@@ -30,7 +30,7 @@ const App: React.FC = () => {
     });
   };
 
-  const contextValue = useMemo(() => ({ name: 'Ant Design' }), []);
+  const contextValue = useMemo(() => ({ name: 'Sue Design' }), []);
 
   return (
     <Context.Provider value={contextValue}>

@@ -47,7 +47,7 @@ To increase the information viewing and searching efficiency. To raise the conve
 
 Basic Detail Pages directly show all the information at the same level of hierarchy. We suggest such method of displaying data.
 
-#### [Basic Detail Templates](https://preview.pro.ant.design/profile/basic)
+#### Basic Detail Templates
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/antfincdn/mbOatwyvyE/0fb8dd2b-b0d6-4833-8eef-4b9bb403eece.png">
@@ -83,7 +83,7 @@ Pass, reject, transfer, sign, suspend and withdraw.
 
 Deal with complex details in the following way: Divide information with high complexity and weak correlation into multiple parts. And put the parts into groups according to their relativities, with tabs, steps, cards, etc.
 
-#### [Advanced Detail Templates](https://preview.pro.ant.design/profile/advanced)
+#### Advanced Detail Templates
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/antfincdn/%241vXHbjQ2A/ad454bfb-55d8-43b1-b1fb-adfbc889045c.png">

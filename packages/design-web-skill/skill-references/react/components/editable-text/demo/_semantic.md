@@ -38,7 +38,7 @@ const App: React.FC = () => {
           ellipsis={{ rows: 2, expandable: true }}
           style={{ width: '100%' }}
         >
-          Ant Design is a design language for background applications, refined by Ant UED Team. It
+          Sue Design is a design language for background applications, refined by Sue Design. It
           aims to uniform the user interface specs for internal background projects, lower the
           unnecessary cost of design differences and implementation and liberate the resources of
           design and front-end development.

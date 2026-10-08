@@ -305,8 +305,8 @@ describe('Message.semantic', () => {
     render(<Demo />);
 
     // Should render with default styles
-    const messageEl = document.querySelector('.ant-message-notice');
+    const messageEl = document.querySelector('.sue-message-notice');
     expect(messageEl).toBeTruthy();
-    expect(messageEl).toHaveClass('ant-message-notice');
+    expect(messageEl).toHaveClass('sue-message-notice');
   });
 });

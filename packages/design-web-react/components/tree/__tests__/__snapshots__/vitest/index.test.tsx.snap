@@ -2,64 +2,64 @@
 
 exports[`Tree > icon and switcherIcon of Tree with showLine should render correctly 1`] = `
 <div
-  class="ant-tree css-var-root ant-tree-show-line"
+  class="sue-tree css-var-root sue-tree-show-line"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_close"
+              class="sue-tree-switcher sue-tree-switcher_close"
             >
               switcherIcon
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-close"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__customize"
+                class="sue-tree-iconEle sue-tree-icon__customize"
               >
                 icon
               </span>
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -69,29 +69,29 @@ exports[`Tree > icon and switcherIcon of Tree with showLine should render correc
             aria-disabled="false"
             aria-expanded="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close"
             draggable="false"
             id="test-id-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_close"
+              class="sue-tree-switcher sue-tree-switcher_close"
             >
               switcherIcon
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-close"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__close"
+                class="sue-tree-iconEle sue-tree-icon__close"
               />
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -101,21 +101,21 @@ exports[`Tree > icon and switcherIcon of Tree with showLine should render correc
             aria-disabled="false"
             aria-expanded="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-2"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_close"
+              class="sue-tree-switcher sue-tree-switcher_close"
             >
               <span
                 aria-label="plus-square"
-                class="anticon anticon-plus-square ant-tree-switcher-line-icon"
+                class="sue-icon sue-icon-plus-square sue-tree-switcher-line-icon"
                 role="img"
               >
                 <svg
@@ -137,14 +137,14 @@ exports[`Tree > icon and switcherIcon of Tree with showLine should render correc
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-close"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
               title="---"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__close"
+                class="sue-tree-iconEle sue-tree-icon__close"
               />
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -159,54 +159,54 @@ exports[`Tree > icon and switcherIcon of Tree with showLine should render correc
 
 exports[`Tree > showLine is object type should render correctly 1`] = `
 <div
-  class="ant-tree ant-tree-icon-hide css-var-root ant-tree-show-line"
+  class="sue-tree sue-tree-icon-hide css-var-root sue-tree-show-line"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="minus-square"
-                class="anticon anticon-minus-square ant-tree-switcher-line-icon"
+                class="sue-icon sue-icon-minus-square sue-tree-switcher-line-icon"
                 role="img"
               >
                 <svg
@@ -228,11 +228,11 @@ exports[`Tree > showLine is object type should render correctly 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="parent 1"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 parent 1
               </span>
@@ -242,25 +242,25 @@ exports[`Tree > showLine is object type should render correctly 1`] = `
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open"
             draggable="false"
             id="test-id-0-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <span
                 aria-label="minus-square"
-                class="anticon anticon-minus-square ant-tree-switcher-line-icon"
+                class="sue-icon sue-icon-minus-square sue-tree-switcher-line-icon"
                 role="img"
               >
                 <svg
@@ -282,11 +282,11 @@ exports[`Tree > showLine is object type should render correctly 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="parent 1-0"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 parent 1-0
               </span>
@@ -295,35 +295,35 @@ exports[`Tree > showLine is object type should render correctly 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             >
               <span
-                class="ant-tree-switcher-leaf-line"
+                class="sue-tree-switcher-leaf-line"
               />
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="leaf"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 leaf
               </span>
@@ -332,35 +332,35 @@ exports[`Tree > showLine is object type should render correctly 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             >
               <span
-                class="ant-tree-switcher-leaf-line"
+                class="sue-tree-switcher-leaf-line"
               />
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="leaf"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 leaf
               </span>
@@ -369,35 +369,35 @@ exports[`Tree > showLine is object type should render correctly 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-0-2"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             >
               <span
-                class="ant-tree-switcher-leaf-line"
+                class="sue-tree-switcher-leaf-line"
               />
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="leaf"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 leaf
               </span>
@@ -407,25 +407,25 @@ exports[`Tree > showLine is object type should render correctly 1`] = `
             aria-disabled="false"
             aria-expanded="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close"
             draggable="false"
             id="test-id-0-0-1"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher_close"
+              class="sue-tree-switcher sue-tree-switcher_close"
             >
               <span
                 aria-label="plus-square"
-                class="anticon anticon-plus-square ant-tree-switcher-line-icon"
+                class="sue-icon sue-icon-plus-square sue-tree-switcher-line-icon"
                 role="img"
               >
                 <svg
@@ -447,11 +447,11 @@ exports[`Tree > showLine is object type should render correctly 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-close"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
               title="parent 1-1"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 parent 1-1
               </span>
@@ -461,25 +461,25 @@ exports[`Tree > showLine is object type should render correctly 1`] = `
             aria-disabled="false"
             aria-expanded="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-0-2"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher_close"
+              class="sue-tree-switcher sue-tree-switcher_close"
             >
               <span
                 aria-label="plus-square"
-                class="anticon anticon-plus-square ant-tree-switcher-line-icon"
+                class="sue-icon sue-icon-plus-square sue-tree-switcher-line-icon"
                 role="img"
               >
                 <svg
@@ -501,11 +501,11 @@ exports[`Tree > showLine is object type should render correctly 1`] = `
               </span>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-close"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
               title="parent 1-2"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 parent 1-2
               </span>
@@ -520,59 +520,59 @@ exports[`Tree > showLine is object type should render correctly 1`] = `
 
 exports[`Tree > support switcherLoadingIcon prop when loadData 1`] = `
 <div
-  class="ant-tree ant-tree-icon-hide css-var-root"
+  class="sue-tree sue-tree-icon-hide css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               switcherIcon
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="---"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -582,35 +582,35 @@ exports[`Tree > support switcherLoadingIcon prop when loadData 1`] = `
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-loading"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-loading"
             draggable="false"
             id="test-id-0-0-2"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <div>
                 loading...
               </div>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="node1"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__open ant-tree-icon_loading"
+                class="sue-tree-iconEle sue-tree-icon__open sue-tree-icon_loading"
               />
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 node1
               </span>
@@ -620,35 +620,35 @@ exports[`Tree > support switcherLoadingIcon prop when loadData 1`] = `
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-loading ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-loading sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-0-3"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               <div>
                 loading...
               </div>
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="node2"
             >
               <span
-                class="ant-tree-iconEle ant-tree-icon__open ant-tree-icon_loading"
+                class="sue-tree-iconEle sue-tree-icon__open sue-tree-icon_loading"
               />
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 node2
               </span>
@@ -663,59 +663,59 @@ exports[`Tree > support switcherLoadingIcon prop when loadData 1`] = `
 
 exports[`Tree > switcherIcon in Tree could be string 1`] = `
 <div
-  class="ant-tree ant-tree-icon-hide css-var-root"
+  class="sue-tree sue-tree-icon-hide css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               switcherIcon
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="---"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -724,28 +724,28 @@ exports[`Tree > switcherIcon in Tree could be string 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-2"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="node1"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 node1
               </span>
@@ -754,28 +754,28 @@ exports[`Tree > switcherIcon in Tree could be string 1`] = `
           <div
             aria-disabled="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf-last ant-tree-treenode-leaf"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
             draggable="false"
             id="test-id-0-0-3"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher-noop"
+              class="sue-tree-switcher sue-tree-switcher-noop"
             />
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-normal"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
               title="node2"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 node2
               </span>
@@ -790,59 +790,59 @@ exports[`Tree > switcherIcon in Tree could be string 1`] = `
 
 exports[`Tree > switcherIcon should be loading icon when loadData 1`] = `
 <div
-  class="ant-tree ant-tree-icon-hide css-var-root"
+  class="sue-tree sue-tree-icon-hide css-var-root"
 >
   <div
     aria-hidden="true"
-    class="ant-tree-treenode"
+    class="sue-tree-treenode"
     style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
   >
     <div
-      class="ant-tree-indent"
+      class="sue-tree-indent"
     >
       <div
-        class="ant-tree-indent-unit"
+        class="sue-tree-indent-unit"
       />
     </div>
   </div>
   <div
-    class="ant-tree-list"
+    class="sue-tree-list"
     role="tree"
     style="position: relative;"
     tabindex="0"
   >
     <div
-      class="ant-tree-list-holder"
+      class="sue-tree-list-holder"
     >
       <div>
         <div
-          class="ant-tree-list-holder-inner"
+          class="sue-tree-list-holder-inner"
           style="display: flex; flex-direction: column;"
         >
           <div
             aria-disabled="false"
             aria-expanded="true"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-open ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-0"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             />
             <span
-              class="ant-tree-switcher ant-tree-switcher_open"
+              class="sue-tree-switcher sue-tree-switcher_open"
             >
               switcherIcon
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-open"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
               title="---"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 ---
               </span>
@@ -852,30 +852,30 @@ exports[`Tree > switcherIcon should be loading icon when loadData 1`] = `
             aria-disabled="false"
             aria-expanded="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close"
             draggable="false"
             id="test-id-0-0-2"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher_close"
+              class="sue-tree-switcher sue-tree-switcher_close"
             >
               switcherIcon
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-close"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
               title="node1"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 node1
               </span>
@@ -885,30 +885,30 @@ exports[`Tree > switcherIcon should be loading icon when loadData 1`] = `
             aria-disabled="false"
             aria-expanded="false"
             aria-selected="false"
-            class="ant-tree-treenode ant-tree-treenode-switcher-close ant-tree-treenode-leaf-last"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last"
             draggable="false"
             id="test-id-0-0-3"
             role="treeitem"
           >
             <span
               aria-hidden="true"
-              class="ant-tree-indent"
+              class="sue-tree-indent"
             >
               <span
-                class="ant-tree-indent-unit ant-tree-indent-unit-start ant-tree-indent-unit-end"
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
               />
             </span>
             <span
-              class="ant-tree-switcher ant-tree-switcher_close"
+              class="sue-tree-switcher sue-tree-switcher_close"
             >
               switcherIcon
             </span>
             <span
-              class="ant-tree-node-content-wrapper ant-tree-node-content-wrapper-close"
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
               title="node2"
             >
               <span
-                class="ant-tree-title"
+                class="sue-tree-title"
               >
                 node2
               </span>

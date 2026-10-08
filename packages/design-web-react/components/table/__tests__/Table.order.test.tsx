@@ -50,7 +50,7 @@ describe('Table.order', () => {
     );
 
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Table] Multiple `SELECTION_COLUMN` exist in `columns`.',
+      'Warning: [sue: Table] Multiple `SELECTION_COLUMN` exist in `columns`.',
     );
   });
 
@@ -73,7 +73,7 @@ describe('Table.order', () => {
 
     expect(container.querySelectorAll('tr')[1].querySelectorAll('td')).toHaveLength(3);
     expect(
-      container.querySelectorAll('tr')[1].querySelectorAll('td.ant-table-cell-fix-start'),
+      container.querySelectorAll('tr')[1].querySelectorAll('td.sue-table-cell-fix-start'),
     ).toHaveLength(2);
   });
 });

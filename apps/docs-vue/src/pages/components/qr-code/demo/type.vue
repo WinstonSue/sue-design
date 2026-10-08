@@ -8,7 +8,7 @@ Customize the rendering results by `type`, provide options `canvas` and `svg`.
 
 <template>
   <sue-space>
-    <sue-qrcode type="canvas" value="https://www.@sue/design-web-vue.com" />
-    <sue-qrcode type="svg" value="https://www.@sue/design-web-vue.com" />
+    <sue-qrcode type="canvas" value="https://design.example" />
+    <sue-qrcode type="svg" value="https://design.example" />
   </sue-space>
 </template>

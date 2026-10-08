@@ -84,7 +84,6 @@ const ActionNode: React.FC<{
       {actions.map<React.ReactNode>((action, index) => {
         // Move this out since eslint not allow index key
         // And eslint-disable makes conflict with rollup
-        // ref https://github.com/ant-design/ant-design/issues/46022
         const key = `action-${index}`;
         return (
           <li style={{ width: `${100 / actions.length}%` }} key={key}>

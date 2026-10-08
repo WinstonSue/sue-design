@@ -36,7 +36,7 @@ const GeneratingProgress: React.FC = () => {
         width={200}
         height={200}
         styles={imageStyles}
-        src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+        src="/demo/placeholder.svg"
       />
     ) : (
       <Image
@@ -124,7 +124,7 @@ const App: React.FC = () => {
             height={200}
             alt="basic image"
             styles={imageStyles}
-            src={`https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?${random}`}
+            src={`/demo/placeholder.svg`}
             placeholder={
               <div
                 style={{

@@ -11,7 +11,7 @@ Sue Design 默认使用 [Day.js](https://day.js.org) 来处理时间日期问题
 
 第一种方法是使用 `generatePicker`（或 `generateCalendar`）辅助创建 Picker 组件。
 
-我们先初始化一个 antd demo，你可以参考 [脚手架指南](https://u.ant.design/guide) 进行构建，也可以直接从这里开始[init antd](https://github.com/xiaohuoni/antd4-generate-picker/commit/47fec964e36d48bd15760f8f5abcb9655c259aa6)
+我们先初始化一个 Sue Design demo，你可以参考脚手架指南进行构建，也可以直接从这里开始。
 
 ### DatePicker.tsx
 
@@ -95,7 +95,7 @@ export { default as TimePicker } from './TimePicker';
 
 ## antd-moment-webpack-plugin
 
-我们还提供另一种实现方式。使用 `@sue-design/moment-webpack-plugin` 插件，无需对现有代码做任何修改直接替换成 `Moment.js`。请参考 [@sue-design/moment-webpack-plugin](https://github.com/sue-design/antd-moment-webpack-plugin)。
+我们还提供另一种实现方式。使用 `@sue-design/moment-webpack-plugin` 插件，无需对现有代码做任何修改直接替换成 `Moment.js`。请参考 @sue-design/moment-webpack-plugin。
 
 ```js
 // webpack-config.js
@@ -109,7 +109,7 @@ module.exports = {
 
 ## 使用 date-fns
 
-[date-fns](https://date-fns.org/) 目前支持和 dayjs 类似的自定义组件方法，区别在于使用的参数类型不同，在 antd 4.5.0 以上版本提供支持。
+[date-fns](https://date-fns.org/) 目前支持和 dayjs 类似的自定义组件方法，区别在于使用的参数类型不同，在 Sue Design 4.5.0 以上版本提供支持。
 
 做一个简单的例子：
 
@@ -130,7 +130,7 @@ export default MyDatePicker;
 
 ## 使用 luxon
 
-自 `antd 5.4.0` 起，可以使用 [luxon](https://moment.github.io/luxon/) 代替 dayjs 并支持同样的功能，但它与 dayjs 有一些差异，我们将在下面解释：
+自 `Sue Design 5.4.0` 起，可以使用 [luxon](https://moment.github.io/luxon/) 代替 dayjs 并支持同样的功能，但它与 dayjs 有一些差异，我们将在下面解释：
 
 ### 执行
 

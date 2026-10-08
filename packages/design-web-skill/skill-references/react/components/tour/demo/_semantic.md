@@ -84,7 +84,7 @@ const BlockList: React.FC<React.PropsWithChildren<TourProps>> = (props) => {
               <img
                 alt="tour.png"
                 style={{ width: 360, maxWidth: '100%' }}
-                src="https://user-images.githubusercontent.com/5378891/197385811-55df8480-7ff4-44bd-9d43-a7dade598d70.png"
+                src="/demo/tour.svg"
               />
             ),
             target: () => createBtnRef.current!,

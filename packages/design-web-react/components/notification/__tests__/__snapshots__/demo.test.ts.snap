@@ -2,7 +2,7 @@
 
 exports[`renders components/notification/demo/basic.tsx correctly 1`] = `
 <button
-  class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
   type="button"
 >
   <span>
@@ -13,11 +13,11 @@ exports[`renders components/notification/demo/basic.tsx correctly 1`] = `
 
 exports[`renders components/notification/demo/component-token.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap"
   style="gap:8px"
 >
   <button
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-green ant-btn-variant-outlined"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-green sue-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -25,7 +25,7 @@ exports[`renders components/notification/demo/component-token.tsx correctly 1`] 
     </span>
   </button>
   <button
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-blue ant-btn-variant-outlined"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-blue sue-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -33,7 +33,7 @@ exports[`renders components/notification/demo/component-token.tsx correctly 1`] 
     </span>
   </button>
   <button
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-yellow ant-btn-variant-outlined"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-yellow sue-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -41,7 +41,7 @@ exports[`renders components/notification/demo/component-token.tsx correctly 1`] 
     </span>
   </button>
   <button
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-red ant-btn-variant-outlined"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-red sue-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -53,7 +53,7 @@ exports[`renders components/notification/demo/component-token.tsx correctly 1`] 
 
 exports[`renders components/notification/demo/custom-icon.tsx correctly 1`] = `
 <button
-  class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
   type="button"
 >
   <span>
@@ -64,7 +64,7 @@ exports[`renders components/notification/demo/custom-icon.tsx correctly 1`] = `
 
 exports[`renders components/notification/demo/duration.tsx correctly 1`] = `
 <button
-  class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
   type="button"
 >
   <span>
@@ -76,21 +76,21 @@ exports[`renders components/notification/demo/duration.tsx correctly 1`] = `
 exports[`renders components/notification/demo/hooks.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="radius-upleft"
-            class="anticon anticon-radius-upleft"
+            class="sue-icon sue-icon-radius-upleft"
             role="img"
           >
             <svg
@@ -114,18 +114,18 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="radius-upright"
-            class="anticon anticon-radius-upright"
+            class="sue-icon sue-icon-radius-upright"
             role="img"
           >
             <svg
@@ -150,25 +150,25 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="radius-bottomleft"
-            class="anticon anticon-radius-bottomleft"
+            class="sue-icon sue-icon-radius-bottomleft"
             role="img"
           >
             <svg
@@ -192,18 +192,18 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="radius-bottomright"
-            class="anticon anticon-radius-bottomright"
+            class="sue-icon sue-icon-radius-bottomright"
             role="img"
           >
             <svg
@@ -233,21 +233,21 @@ Array [
 exports[`renders components/notification/demo/placement.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="border-top"
-            class="anticon anticon-border-top"
+            class="sue-icon sue-icon-border-top"
             role="img"
           >
             <svg
@@ -271,18 +271,18 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="border-bottom"
-            class="anticon anticon-border-bottom"
+            class="sue-icon sue-icon-border-bottom"
             role="img"
           >
             <svg
@@ -307,25 +307,25 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="radius-upleft"
-            class="anticon anticon-radius-upleft"
+            class="sue-icon sue-icon-radius-upleft"
             role="img"
           >
             <svg
@@ -349,18 +349,18 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="radius-upright"
-            class="anticon anticon-radius-upright"
+            class="sue-icon sue-icon-radius-upright"
             role="img"
           >
             <svg
@@ -385,25 +385,25 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="radius-bottomleft"
-            class="anticon anticon-radius-bottomleft"
+            class="sue-icon sue-icon-radius-bottomleft"
             role="img"
           >
             <svg
@@ -427,18 +427,18 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span
-          class="ant-btn-icon"
+          class="sue-btn-icon"
         >
           <span
             aria-label="radius-bottomright"
-            class="anticon anticon-radius-bottomright"
+            class="sue-icon sue-icon-radius-bottomright"
             role="img"
           >
             <svg
@@ -467,7 +467,7 @@ Array [
 
 exports[`renders components/notification/demo/progress-color.tsx correctly 1`] = `
 <button
-  class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid acss-qbrqjq"
+  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid acss-qbrqjq"
   type="button"
 >
   <span>
@@ -478,23 +478,23 @@ exports[`renders components/notification/demo/progress-color.tsx correctly 1`] =
 
 exports[`renders components/notification/demo/render-panel.tsx correctly 1`] = `
 <div
-  class="ant-notification-notice-pure-panel css-var-test-id ant-notification-css-var"
+  class="sue-notification-notice-pure-panel css-var-test-id sue-notification-css-var"
 >
   <div
-    class="ant-notification-notice ant-notification-notice-closable"
+    class="sue-notification-notice sue-notification-notice-closable"
     data-notification-index="0"
     role="alert"
     style="--notification-index:0"
   >
     <div
-      class="ant-notification-notice-wrapper"
+      class="sue-notification-notice-wrapper"
     >
       <div
-        class="ant-notification-notice-icon ant-notification-notice-icon-success"
+        class="sue-notification-notice-icon sue-notification-notice-icon-success"
       >
         <span
           aria-label="check-circle"
-          class="anticon anticon-check-circle"
+          class="sue-icon sue-icon-check-circle"
           role="img"
         >
           <svg
@@ -513,25 +513,25 @@ exports[`renders components/notification/demo/render-panel.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-notification-notice-section"
+        class="sue-notification-notice-section"
       >
         <div
-          class="ant-notification-notice-title"
+          class="sue-notification-notice-title"
         >
           Hello World!
         </div>
         <div
-          class="ant-notification-notice-description"
+          class="sue-notification-notice-description"
         >
           Hello World?
         </div>
       </div>
     </div>
     <div
-      class="ant-notification-notice-actions"
+      class="sue-notification-notice-actions"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm"
         type="button"
       >
         <span>
@@ -541,11 +541,11 @@ exports[`renders components/notification/demo/render-panel.tsx correctly 1`] = `
     </div>
     <button
       aria-label="Close"
-      class="ant-notification-notice-close"
+      class="sue-notification-notice-close"
     >
       <span
         aria-label="Close"
-        class="anticon anticon-close ant-notification-close-icon"
+        class="sue-icon sue-icon-close sue-notification-close-icon"
         role="img"
       >
         <svg
@@ -570,13 +570,13 @@ exports[`renders components/notification/demo/render-panel.tsx correctly 1`] = `
 
 exports[`renders components/notification/demo/show-with-progress.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -585,10 +585,10 @@ exports[`renders components/notification/demo/show-with-progress.tsx correctly 1
     </button>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -602,42 +602,42 @@ exports[`renders components/notification/demo/show-with-progress.tsx correctly 1
 exports[`renders components/notification/demo/stack.tsx correctly 1`] = `
 <div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-large ant-space-gap-col-large css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-large sue-space-gap-col-large css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+        class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
         style="width:100%"
       >
         <div
-          class="ant-space-item"
+          class="sue-space-item"
         >
           <span>
             Enabled: 
           </span>
         </div>
         <div
-          class="ant-space-item"
+          class="sue-space-item"
         >
           <button
             aria-checked="true"
-            class="ant-switch css-var-test-id ant-switch-checked"
+            class="sue-switch css-var-test-id sue-switch-checked"
             role="switch"
             type="button"
           >
             <div
-              class="ant-switch-handle"
+              class="sue-switch-handle"
             />
             <span
-              class="ant-switch-inner"
+              class="sue-switch-inner"
             >
               <span
-                class="ant-switch-inner-checked"
+                class="sue-switch-inner-checked"
               />
               <span
-                class="ant-switch-inner-unchecked"
+                class="sue-switch-inner-unchecked"
               />
             </span>
           </button>
@@ -645,48 +645,48 @@ exports[`renders components/notification/demo/stack.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+        class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
         style="width:100%"
       >
         <div
-          class="ant-space-item"
+          class="sue-space-item"
         >
           <span>
             Threshold: 
           </span>
         </div>
         <div
-          class="ant-space-item"
+          class="sue-space-item"
         >
           <div
-            class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+            class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
           >
             <input
               aria-valuemax="10"
               aria-valuemin="1"
               aria-valuenow="3"
               autocomplete="off"
-              class="ant-input-number-input"
+              class="sue-input-number-input"
               role="spinbutton"
               step="1"
               value="3"
             />
             <div
-              class="ant-input-number-actions"
+              class="sue-input-number-actions"
             >
               <span
                 aria-disabled="false"
                 aria-label="Increase Value"
-                class="ant-input-number-action ant-input-number-action-up"
+                class="sue-input-number-action sue-input-number-action-up"
                 role="button"
                 unselectable="on"
               >
                 <span
                   aria-label="up"
-                  class="anticon anticon-up"
+                  class="sue-icon sue-icon-up"
                   role="img"
                 >
                   <svg
@@ -707,13 +707,13 @@ exports[`renders components/notification/demo/stack.tsx correctly 1`] = `
               <span
                 aria-disabled="false"
                 aria-label="Decrease Value"
-                class="ant-input-number-action ant-input-number-action-down"
+                class="sue-input-number-action sue-input-number-action-down"
                 role="button"
                 unselectable="on"
               >
                 <span
                   aria-label="down"
-                  class="anticon anticon-down"
+                  class="sue-icon sue-icon-down"
                   role="img"
                 >
                   <svg
@@ -738,11 +738,11 @@ exports[`renders components/notification/demo/stack.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -754,13 +754,13 @@ exports[`renders components/notification/demo/stack.tsx correctly 1`] = `
 
 exports[`renders components/notification/demo/style-class.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -769,10 +769,10 @@ exports[`renders components/notification/demo/style-class.tsx correctly 1`] = `
     </button>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       type="button"
     >
       <span>
@@ -785,7 +785,7 @@ exports[`renders components/notification/demo/style-class.tsx correctly 1`] = `
 
 exports[`renders components/notification/demo/update.tsx correctly 1`] = `
 <button
-  class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
   type="button"
 >
   <span>
@@ -796,7 +796,7 @@ exports[`renders components/notification/demo/update.tsx correctly 1`] = `
 
 exports[`renders components/notification/demo/with-btn.tsx correctly 1`] = `
 <button
-  class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
   type="button"
 >
   <span>
@@ -807,11 +807,11 @@ exports[`renders components/notification/demo/with-btn.tsx correctly 1`] = `
 
 exports[`renders components/notification/demo/with-icon.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap"
   style="gap:8px"
 >
   <button
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-green ant-btn-variant-outlined"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-green sue-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -819,7 +819,7 @@ exports[`renders components/notification/demo/with-icon.tsx correctly 1`] = `
     </span>
   </button>
   <button
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-blue ant-btn-variant-outlined"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-blue sue-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -827,7 +827,7 @@ exports[`renders components/notification/demo/with-icon.tsx correctly 1`] = `
     </span>
   </button>
   <button
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-yellow ant-btn-variant-outlined"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-yellow sue-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -835,7 +835,7 @@ exports[`renders components/notification/demo/with-icon.tsx correctly 1`] = `
     </span>
   </button>
   <button
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-red ant-btn-variant-outlined"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-red sue-btn-variant-outlined"
     type="button"
   >
     <span>

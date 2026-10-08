@@ -98,11 +98,11 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div class="antdv-home-preview-banner-luminous-bg" aria-hidden="true">
+  <div class="sue-home-preview-banner-luminous-bg" aria-hidden="true">
     <div
       v-for="(bubble, index) in bubbles"
       :key="`${bubble.color}-${index}`"
-      class="antdv-home-preview-banner-luminous-bubble"
+      class="sue-home-preview-banner-luminous-bubble"
       :style="{
         opacity: bubble.opacity,
         width: `${bubble.size}px`,
@@ -117,14 +117,14 @@ onBeforeUnmount(() => {
 </template>
 
 <style scoped>
-.antdv-home-preview-banner-luminous-bg {
+.sue-home-preview-banner-luminous-bg {
   position: absolute;
   inset: 0;
   overflow: hidden;
   background: var(--sue-color-bg-container);
 }
 
-.antdv-home-preview-banner-luminous-bubble {
+.sue-home-preview-banner-luminous-bubble {
   position: absolute;
   border-radius: 50%;
   filter: blur(100px);
@@ -133,7 +133,7 @@ onBeforeUnmount(() => {
 }
 
 @media (max-width: 767px) {
-  .antdv-home-preview-banner-luminous-bg {
+  .sue-home-preview-banner-luminous-bg {
     display: none;
   }
 }

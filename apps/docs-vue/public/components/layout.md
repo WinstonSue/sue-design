@@ -210,7 +210,7 @@ const breadcrumbItems: BreadcrumbItemType[] = [
       </div>
     </sue-layout-content>
     <sue-layout-footer class="demo-footer">
-      Antdv Next ©{{ year }} Created by Ant UED
+      Sue Design ©{{ year }} Created by Sue Design
     </sue-layout-footer>
   </sue-layout>
 </template>
@@ -328,7 +328,7 @@ const breadcrumbItems: BreadcrumbItemType[] = [
       </sue-layout>
     </div>
     <sue-layout-footer class="demo-footer">
-      Antdv Next ©{{ year }} Created by Ant UED
+      Sue Design ©{{ year }} Created by Sue Design
     </sue-layout-footer>
   </sue-layout>
 </template>
@@ -574,7 +574,7 @@ const breadcrumbItems: BreadcrumbItemType[] = [
         </div>
       </sue-layout-content>
       <sue-layout-footer class="side-footer">
-        Antdv Next ©{{ year }} Created by Ant UED
+        Sue Design ©{{ year }} Created by Sue Design
       </sue-layout-footer>
     </sue-layout>
   </sue-layout>
@@ -761,7 +761,7 @@ function handleCollapse(collapsed: boolean, type: string) {
         </div>
       </sue-layout-content>
       <sue-layout-footer class="responsive-footer">
-        Antdv Next ©{{ year }} Created by Ant UED
+        Sue Design ©{{ year }} Created by Sue Design
       </sue-layout-footer>
     </sue-layout>
   </sue-layout>
@@ -840,7 +840,7 @@ const breadcrumbItems: BreadcrumbItemType[] = [
       </div>
     </sue-layout-content>
     <sue-layout-footer class="demo-footer">
-      Antdv Next ©{{ year }} Created by Ant UED
+      Sue Design ©{{ year }} Created by Sue Design
     </sue-layout-footer>
   </sue-layout>
 </template>
@@ -953,7 +953,7 @@ const items: MenuItemType[] = [
         </div>
       </sue-layout-content>
       <sue-layout-footer class="fixed-footer">
-        Antdv Next ©{{ year }} Created by Ant UED
+        Sue Design ©{{ year }} Created by Sue Design
       </sue-layout-footer>
     </sue-layout>
   </sue-layout>

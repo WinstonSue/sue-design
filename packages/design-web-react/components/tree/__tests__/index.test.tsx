@@ -158,7 +158,6 @@ describe('Tree', () => {
     expect(container.querySelectorAll('.open').length).toBe(1);
   });
 
-  // https://github.com/ant-design/ant-design/issues/23261
   it('showLine is object type should render correctly', () => {
     const { asFragment } = render(
       <Tree showLine={{ showLeafIcon: false }} defaultExpandedKeys={['0-0-0']}>
@@ -224,7 +223,7 @@ describe('Tree', () => {
           </TreeNode>
         </Tree>,
       );
-      container.querySelectorAll('.ant-tree-switcher').forEach((el) => {
+      container.querySelectorAll('.sue-tree-switcher').forEach((el) => {
         expect(el.children.length).toBe(0);
       });
     });
@@ -237,7 +236,7 @@ describe('Tree', () => {
           </TreeNode>
         </Tree>,
       );
-      container.querySelectorAll('.ant-tree-switcher').forEach((el) => {
+      container.querySelectorAll('.sue-tree-switcher').forEach((el) => {
         expect(el.children.length).toBe(0);
       });
     });
@@ -283,10 +282,10 @@ describe('Tree', () => {
         classNames={testClassNames}
       />,
     );
-    const root = container.querySelector('.ant-tree');
-    const title = container.querySelector('.ant-tree-title');
+    const root = container.querySelector('.sue-tree');
+    const title = container.querySelector('.sue-tree-title');
     const item = container.querySelector(`.${testClassNames.item}`);
-    const icon = container.querySelector('.ant-tree-iconEle');
+    const icon = container.querySelector('.sue-tree-iconEle');
 
     expect(root).toHaveStyle(testStyles.root);
     expect(root).toHaveClass(testClassNames.root);
@@ -310,7 +309,7 @@ describe('Tree', () => {
         </Form>,
       );
 
-      expect(container.querySelector('.ant-tree.ant-tree-disabled')).toBeTruthy();
+      expect(container.querySelector('.sue-tree.sue-tree-disabled')).toBeTruthy();
     });
 
     it('set Tree enabled when ConfigProvider componentDisabled is false', () => {
@@ -335,9 +334,9 @@ describe('Tree', () => {
         </Form>,
       );
 
-      const trees = container.querySelectorAll('.ant-tree');
-      expect(trees[0]).not.toHaveClass('ant-tree-disabled');
-      expect(trees[1]).toHaveClass('ant-tree-disabled');
+      const trees = container.querySelectorAll('.sue-tree');
+      expect(trees[0]).not.toHaveClass('sue-tree-disabled');
+      expect(trees[1]).toHaveClass('sue-tree-disabled');
     });
   });
 });

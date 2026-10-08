@@ -82,7 +82,6 @@ export default defineComponent({
         className,
       )
 
-      // fix: https://github.com/ant-design/ant-design/issues/43088
       // In Safari, When we fire onmousedown and onmouseup events in quick succession,
       // there may be a problem that the onmouseup events are executed first,
       // resulting in a disordered program execution.

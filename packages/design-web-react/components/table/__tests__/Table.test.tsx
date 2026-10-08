@@ -74,18 +74,17 @@ describe('Table', () => {
   it('loading with Spin', async () => {
     jest.useFakeTimers();
     const { container, rerender } = render(<Table loading={{ spinning: false, delay: 500 }} />);
-    expect(container.querySelector('.ant-spin-section')).toBeFalsy();
-    expect(container.querySelector('.ant-table-placeholder')?.textContent).not.toBe('');
+    expect(container.querySelector('.sue-spin-section')).toBeFalsy();
+    expect(container.querySelector('.sue-table-placeholder')?.textContent).not.toBe('');
     rerender(<Table loading={{ spinning: true, delay: 500 }} />);
-    expect(container.querySelector('.ant-spin-section')).toBeFalsy();
+    expect(container.querySelector('.sue-spin-section')).toBeFalsy();
     await waitFakeTimer();
     rerender(<Table loading />);
-    expect(container.querySelector('.ant-spin-section')).toBeTruthy();
+    expect(container.querySelector('.sue-spin-section')).toBeTruthy();
     jest.clearAllTimers();
     jest.useRealTimers();
   });
 
-  // https://github.com/ant-design/ant-design/issues/22733
   it('support loading tip', async () => {
     jest.useFakeTimers();
     const { container, rerender } = render(<Table loading={{ description: 'loading...' }} />);
@@ -95,7 +94,7 @@ describe('Table', () => {
         loading={{ description: 'loading...', spinning: true } as TableProps<any>['loading']}
       />,
     );
-    expect(container.querySelectorAll('.ant-spin')).toHaveLength(1);
+    expect(container.querySelectorAll('.sue-spin')).toHaveLength(1);
     jest.clearAllTimers();
     jest.useRealTimers();
   });
@@ -116,7 +115,7 @@ describe('Table', () => {
     );
 
     expect(warnSpy).not.toHaveBeenCalledWith(
-      '`columnsPageRange` and `columnsPageSize` are removed, please use fixed columns instead, see: https://u.ant.design/fixed-columns.',
+      '`columnsPageRange` and `columnsPageSize` are removed, please use fixed columns instead.',
     );
 
     expect(columnsPageRange).not.toHaveBeenCalled();
@@ -169,7 +168,7 @@ describe('Table', () => {
         dataSource={[]}
       />,
     );
-    fireEvent.touchMove(container.querySelector('.ant-table')!);
+    fireEvent.touchMove(container.querySelector('.sue-table')!);
     expect(touchmove).not.toHaveBeenCalled();
   });
 
@@ -190,7 +189,7 @@ describe('Table', () => {
     ];
     const { container } = render(<Table columns={columns} dataSource={data} />);
     container.querySelectorAll('td').forEach((td) => {
-      expect(td.className.includes('ant-table-cell-ellipsis')).toBe(true);
+      expect(td.className.includes('sue-table-cell-ellipsis')).toBe(true);
     });
   });
 
@@ -211,15 +210,14 @@ describe('Table', () => {
     ];
 
     const { container } = render(<Table columns={columns} dataSource={data} />);
-    container.querySelectorAll<HTMLTableCellElement>('.ant-table-thead th').forEach((td) => {
+    container.querySelectorAll<HTMLTableCellElement>('.sue-table-thead th').forEach((td) => {
       expect((td.attributes as any).title).toBeTruthy();
     });
-    container.querySelectorAll('.ant-table-tbody td').forEach((td) => {
+    container.querySelectorAll('.sue-table-tbody td').forEach((td) => {
       expect((td.attributes as any).title).toBeFalsy();
     });
   });
 
-  // https://github.com/ant-design/ant-design/issues/37977
   it('should render title when enable ellipsis, sorter and filters', () => {
     const data = [] as any;
     const columns = [
@@ -229,7 +227,7 @@ describe('Table', () => {
     ];
     const { container } = render(<Table columns={columns} dataSource={data} />);
     container
-      .querySelectorAll<HTMLTableCellElement>('.ant-table-thead th.ant-table-cell')
+      .querySelectorAll<HTMLTableCellElement>('.sue-table-thead th.sue-table-cell')
       .forEach((td) => {
         expect((td.attributes as any).title).toBeTruthy();
       });
@@ -266,10 +264,10 @@ describe('Table', () => {
     expect(cells).toHaveLength(4);
     expect(cells[0]).toHaveStyle({ textAlign: 'center' });
     expect(cells[0].textContent).toBe('Jack');
-    expect(cells[1].querySelector('.ant-table-row-expand-icon')).toBeTruthy();
+    expect(cells[1].querySelector('.sue-table-row-expand-icon')).toBeTruthy();
     expect(cells[2]).toHaveStyle({ textAlign: 'right' });
     expect(cells[2].textContent).toBe('20');
-    expect(cells[3].querySelector('.ant-checkbox-input')).toBeTruthy();
+    expect(cells[3].querySelector('.sue-checkbox-input')).toBeTruthy();
   });
 
   it('warn about rowKey when using index parameter', () => {
@@ -283,7 +281,7 @@ describe('Table', () => {
     ];
     render(<Table columns={columns} rowKey={(record, index) => `${record.key}${index}`} />);
     expect(warnSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Table] `index` parameter of `rowKey` function is deprecated. There is no guarantee that it will work as expected.',
+      'Warning: [sue: Table] `index` parameter of `rowKey` function is deprecated. There is no guarantee that it will work as expected.',
     );
   });
 
@@ -314,7 +312,7 @@ describe('Table', () => {
         />
       </ConfigProvider>,
     );
-    expect(container.querySelector<HTMLTableRowElement>('.ant-table-row')?.dataset.rowKey).toBe(
+    expect(container.querySelector<HTMLTableRowElement>('.sue-table-row')?.dataset.rowKey).toBe(
       '666',
     );
   });
@@ -334,7 +332,7 @@ describe('Table', () => {
         />
       </ConfigProvider>,
     );
-    expect(container.querySelector<HTMLTableRowElement>('.ant-table-row')?.dataset.rowKey).toBe(
+    expect(container.querySelector<HTMLTableRowElement>('.sue-table-row')?.dataset.rowKey).toBe(
       'Foobar',
     );
   });
@@ -356,7 +354,6 @@ describe('Table', () => {
     expect(warnSpy).not.toHaveBeenCalled();
   });
 
-  // https://github.com/ant-design/ant-design/issues/38371
   it('should render title', () => {
     const columns = [
       {
@@ -427,10 +424,9 @@ describe('Table', () => {
   it('support aria-* and data-*', async () => {
     const { container } = render(<Table aria-label="label" data-number="123" />);
     expect(container.querySelector('table')?.getAttribute('aria-label')).toBe('label');
-    expect(container.querySelector('.ant-table')?.getAttribute('data-number')).toBe('123');
+    expect(container.querySelector('.sue-table')?.getAttribute('data-number')).toBe('123');
   });
 
-  // https://github.com/ant-design/ant-design/issues/44802
   it('passes aria-* props to all tables with scroll', () => {
     const { container } = render(
       <Table
@@ -486,9 +482,9 @@ describe('Table', () => {
 
     const { container } = render(<Demo />);
 
-    fireEvent.click(container.querySelector('.ant-table-filter-trigger')!);
+    fireEvent.click(container.querySelector('.sue-table-filter-trigger')!);
     await waitFakeTimer();
-    expect(container.querySelector('.ant-dropdown')).toBeTruthy();
+    expect(container.querySelector('.sue-dropdown')).toBeTruthy();
   });
 
   it('should not render duplicated controlled Popover in column title when scroll is enabled', async () => {
@@ -528,12 +524,12 @@ describe('Table', () => {
       fireEvent.click(container.querySelector('thead button')!);
       await waitFakeTimer();
 
-      expect(document.body.querySelectorAll('.ant-popover')).toHaveLength(1);
+      expect(document.body.querySelectorAll('.sue-popover')).toHaveLength(1);
 
-      fireEvent.click(document.body.querySelector('.ant-popover button')!);
+      fireEvent.click(document.body.querySelector('.sue-popover button')!);
       await waitFakeTimer();
 
-      expect(document.body.querySelectorAll('.ant-popover')).toHaveLength(1);
+      expect(document.body.querySelectorAll('.sue-popover')).toHaveLength(1);
     } finally {
       jest.runOnlyPendingTimers();
       jest.useRealTimers();
@@ -544,9 +540,9 @@ describe('Table', () => {
     const tblRef = React.createRef<TableRef>();
     const { container } = render(<Table ref={tblRef} />);
 
-    const wrapDom = container.querySelector('.ant-table-wrapper')!;
+    const wrapDom = container.querySelector('.sue-table-wrapper')!;
 
-    expect(tblRef.current).toHaveClass('ant-table-wrapper');
+    expect(tblRef.current).toHaveClass('sue-table-wrapper');
     expect(tblRef.current?.nativeElement).toBe(wrapDom);
     expect(typeof tblRef.current?.scrollTo === 'function').toBeTruthy();
   });
@@ -569,8 +565,8 @@ describe('Table', () => {
     ];
     const { container } = render(<Table columns={columns} />);
 
-    expect(container.querySelectorAll('.ant-table-thead th')[1].innerHTML).toBe('title3');
-    expect(container.querySelectorAll('.ant-table-thead th')).toHaveLength(2);
+    expect(container.querySelectorAll('.sue-table-thead th')[1].innerHTML).toBe('title3');
+    expect(container.querySelectorAll('.sue-table-thead th')).toHaveLength(2);
   });
 
   it('support hidden columns in Group table head', () => {
@@ -602,16 +598,16 @@ describe('Table', () => {
     const { container } = render(<Table columns={columns} />);
 
     expect(
-      container.querySelectorAll('.ant-table-thead tr')[0].querySelectorAll('th')[1].innerHTML,
+      container.querySelectorAll('.sue-table-thead tr')[0].querySelectorAll('th')[1].innerHTML,
     ).toBe('title3');
     expect(
-      container.querySelectorAll('.ant-table-thead tr')[0].querySelectorAll('th'),
+      container.querySelectorAll('.sue-table-thead tr')[0].querySelectorAll('th'),
     ).toHaveLength(2);
     expect(
-      container.querySelectorAll('.ant-table-thead tr')[1].querySelectorAll('th')[0].innerHTML,
+      container.querySelectorAll('.sue-table-thead tr')[1].querySelectorAll('th')[0].innerHTML,
     ).toBe('title3-2');
     expect(
-      container.querySelectorAll('.ant-table-thead tr')[1].querySelectorAll('th'),
+      container.querySelectorAll('.sue-table-thead tr')[1].querySelectorAll('th'),
     ).toHaveLength(1);
   });
 
@@ -633,10 +629,10 @@ describe('Table', () => {
         rowHoverable={false}
       />,
     );
-    const cell = container.querySelector('.ant-table-row .ant-table-cell')!;
+    const cell = container.querySelector('.sue-table-row .sue-table-cell')!;
 
     fireEvent.mouseEnter(cell);
-    expect(container.querySelectorAll('.ant-table-cell-row-hover')).toHaveLength(0);
+    expect(container.querySelectorAll('.sue-table-cell-row-hover')).toHaveLength(0);
   });
 
   it('rowSelection should support align', () => {
@@ -648,7 +644,7 @@ describe('Table', () => {
       />,
     );
 
-    expect(wrapper.container.querySelector('.ant-table-selection-column')).toHaveStyle({
+    expect(wrapper.container.querySelector('.sue-table-selection-column')).toHaveStyle({
       textAlign: 'right',
     });
   });

@@ -5,7 +5,7 @@ order: 5
 title: 在 Rsbuild 中使用
 ---
 
-[Rsbuild](https://rsbuild.dev/zh) 由 Rspack 驱动的构建工具，本文会尝试使用 `Rsbuild` 创建一个项目，并引入 antd。
+[Rsbuild](https://rsbuild.dev/zh) 由 Rspack 驱动的构建工具，本文会尝试使用 `Rsbuild` 创建一个项目，并引入 Sue Design。
 
 ## 安装和初始化
 
@@ -26,13 +26,13 @@ $ npm run dev
 
 此时访问浏览器 http://localhost:3000 ，看到 `Rsbuild with React` 的界面就算成功了。
 
-## 引入 antd
+## 引入 Sue Design
 
-现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 antd。
+现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 Sue Design。
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
-修改 `src/App.tsx`，引入 antd 的 Button 组件。
+修改 `src/App.tsx`，引入 Sue Design 的 Button 组件。
 
 ```tsx
 import React from 'react';
@@ -47,7 +47,7 @@ const App: React.FC = () => (
 export default App;
 ```
 
-好了，现在你应该能看到页面上已经有了 antd 的蓝色按钮组件，接下来就可以继续选用其他组件开发应用了。其它开发流程你可以参考 Rsbuild 的[官方文档](https://rsbuild.dev/zh)。
+好了，现在你应该能看到页面上已经有了 Sue Design 的蓝色按钮组件，接下来就可以继续选用其他组件开发应用了。其它开发流程你可以参考 Rsbuild 的[官方文档](https://rsbuild.dev/zh)。
 
 ### 自定义主题
 
@@ -66,4 +66,4 @@ const App: React.FC = () => (
 export default App;
 ```
 
-我们现在已经把 antd 组件成功使用 Rsbuild 运行起来了，开始开发你的应用吧！
+我们现在已经把 Sue Design 组件成功使用 Rsbuild 运行起来了，开始开发你的应用吧！

@@ -38,7 +38,7 @@ jest.mock('@rc-component/trigger', () => {
 });
 
 function getCell(text: string) {
-  const cells = Array.from(document.querySelectorAll('.ant-picker-cell'));
+  const cells = Array.from(document.querySelectorAll('.sue-picker-cell'));
 
   return cells.find((cell) => cell.textContent === text);
 }
@@ -106,8 +106,8 @@ describe('DatePicker', () => {
     const disabledDate = (current: any) => current && current < dayjs().endOf('day');
     render(<DatePicker disabledDate={disabledDate} open />);
 
-    expect(getCell('21')).toHaveClass('ant-picker-cell-disabled');
-    expect(getCell('23')).not.toHaveClass('ant-picker-cell-disabled');
+    expect(getCell('21')).toHaveClass('sue-picker-cell-disabled');
+    expect(getCell('23')).not.toHaveClass('sue-picker-cell-disabled');
   });
 
   it('placeholder', () => {
@@ -161,16 +161,16 @@ describe('DatePicker', () => {
         open
       />,
     );
-    expect(container.querySelectorAll('.ant-picker-time-panel-column').length).toBe(2);
+    expect(container.querySelectorAll('.sue-picker-time-panel-column').length).toBe(2);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[0]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[0]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(24);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[1]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[1]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(60);
   });
 
@@ -183,16 +183,16 @@ describe('DatePicker', () => {
         open
       />,
     );
-    expect(container.querySelectorAll('.ant-picker-time-panel-column').length).toBe(2);
+    expect(container.querySelectorAll('.sue-picker-time-panel-column').length).toBe(2);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[0]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[0]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(60);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[1]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[1]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(60);
   });
 
@@ -205,21 +205,21 @@ describe('DatePicker', () => {
         open
       />,
     );
-    expect(container.querySelectorAll('.ant-picker-time-panel-column').length).toBe(3);
+    expect(container.querySelectorAll('.sue-picker-time-panel-column').length).toBe(3);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[0]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[0]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(24);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[1]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[1]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(60);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[2]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[2]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(60);
   });
 
@@ -232,16 +232,16 @@ describe('DatePicker', () => {
         open
       />,
     );
-    expect(container.querySelectorAll('.ant-picker-time-panel-column').length).toBe(2);
+    expect(container.querySelectorAll('.sue-picker-time-panel-column').length).toBe(2);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[0]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[0]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(24);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[1]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[1]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(60);
   });
 
@@ -254,11 +254,11 @@ describe('DatePicker', () => {
         open
       />,
     );
-    expect(container.querySelectorAll('.ant-picker-time-panel-column').length).toBe(1);
+    expect(container.querySelectorAll('.sue-picker-time-panel-column').length).toBe(1);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[0]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[0]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(60);
   });
 
@@ -271,11 +271,11 @@ describe('DatePicker', () => {
         open
       />,
     );
-    expect(container.querySelectorAll('.ant-picker-time-panel-column').length).toBe(1);
+    expect(container.querySelectorAll('.sue-picker-time-panel-column').length).toBe(1);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[0]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[0]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(60);
   });
 
@@ -283,11 +283,11 @@ describe('DatePicker', () => {
     const { container } = render(
       <DatePicker defaultValue={dayjs()} showTime={{ showHour: true }} format="YYYY-MM-DD" open />,
     );
-    expect(container.querySelectorAll('.ant-picker-time-panel-column').length).toBe(1);
+    expect(container.querySelectorAll('.sue-picker-time-panel-column').length).toBe(1);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[0]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[0]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(24);
   });
 
@@ -295,7 +295,7 @@ describe('DatePicker', () => {
     const { container } = render(
       <DatePicker defaultValue={dayjs()} showTime={{}} format="YYYY-MM-DD" open />,
     );
-    expect(container.querySelectorAll('.ant-picker-time-panel-column')).toHaveLength(3);
+    expect(container.querySelectorAll('.sue-picker-time-panel-column')).toHaveLength(3);
   });
 
   it('showTime should work correctly when format is custom function', () => {
@@ -335,26 +335,26 @@ describe('DatePicker', () => {
     const { container } = render(
       <DatePicker defaultValue={dayjs()} showTime format="YYYY-MM-DD HH:mm:ss A" open />,
     );
-    expect(container.querySelectorAll('.ant-picker-time-panel-column').length).toBe(4);
+    expect(container.querySelectorAll('.sue-picker-time-panel-column').length).toBe(4);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[0]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[0]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(12);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[1]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[1]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(60);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[2]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[2]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(60);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[3]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[3]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(2);
   });
 
@@ -362,21 +362,21 @@ describe('DatePicker', () => {
     const { container } = render(
       <DatePicker defaultValue={dayjs()} showTime format="YYYY-MM-DD HH:mm:ss" open />,
     );
-    expect(container.querySelectorAll('.ant-picker-time-panel-column').length).toBe(3);
+    expect(container.querySelectorAll('.sue-picker-time-panel-column').length).toBe(3);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[0]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[0]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(24);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[1]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[1]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(60);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[2]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[2]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(60);
   });
 
@@ -388,11 +388,11 @@ describe('DatePicker', () => {
       <DatePicker.RangePicker defaultValue={[startDate, endDate]} showTime open />,
     );
 
-    const m = container.querySelector('.ant-picker-header-view .ant-picker-month-btn')?.innerHTML;
-    const y = container.querySelector('.ant-picker-header-view .ant-picker-year-btn')?.innerHTML;
+    const m = container.querySelector('.sue-picker-header-view .sue-picker-month-btn')?.innerHTML;
+    const y = container.querySelector('.sue-picker-header-view .sue-picker-year-btn')?.innerHTML;
     expect(m).toBe(startDate.format('MMM'));
     expect(y).toBe(startDate.format('YYYY'));
-    expect(container.querySelectorAll('.ant-picker-time-panel').length).toBe(1);
+    expect(container.querySelectorAll('.sue-picker-time-panel').length).toBe(1);
   });
 
   it('DatePicker placement api work correctly', () => {
@@ -454,7 +454,7 @@ describe('DatePicker', () => {
     const { container } = render(
       <DatePicker styles={{ popup: { root: { backgroundColor: 'red' } } }} open />,
     );
-    expect(container.querySelector('.ant-picker-dropdown')).toHaveStyle(
+    expect(container.querySelector('.sue-picker-dropdown')).toHaveStyle(
       'background-color: rgb(255, 0, 0)',
     );
   });
@@ -469,16 +469,16 @@ describe('DatePicker', () => {
     const { container } = render(
       <DatePicker defaultValue={dayjs()} format="kk:mm" showTime open />,
     );
-    expect(container.querySelectorAll('.ant-picker-time-panel-column')).toHaveLength(2);
+    expect(container.querySelectorAll('.sue-picker-time-panel-column')).toHaveLength(2);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[0]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[0]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(24);
     expect(
       container
-        .querySelectorAll('.ant-picker-time-panel-column')?.[1]
-        .querySelectorAll('.ant-picker-time-panel-cell').length,
+        .querySelectorAll('.sue-picker-time-panel-column')?.[1]
+        .querySelectorAll('.sue-picker-time-panel-cell').length,
     ).toBe(60);
   });
 
@@ -508,19 +508,19 @@ describe('DatePicker', () => {
 
   it('suffixIcon', () => {
     const { rerender, container } = render(<DatePicker />);
-    expect(container.querySelector('.ant-picker-suffix')!.children.length).toBeTruthy();
+    expect(container.querySelector('.sue-picker-suffix')!.children.length).toBeTruthy();
 
     rerender(<DatePicker suffixIcon />);
-    expect(container.querySelector('.ant-picker-suffix')!.children.length).toBeTruthy();
+    expect(container.querySelector('.sue-picker-suffix')!.children.length).toBeTruthy();
 
     rerender(<DatePicker suffixIcon={false} />);
-    expect(container.querySelector('.ant-picker-suffix')).toBeFalsy();
+    expect(container.querySelector('.sue-picker-suffix')).toBeFalsy();
 
     rerender(<DatePicker suffixIcon={null} />);
-    expect(container.querySelector('.ant-picker-suffix')).toBeFalsy();
+    expect(container.querySelector('.sue-picker-suffix')).toBeFalsy();
 
     rerender(<DatePicker suffixIcon={'123'} />);
-    expect(container.querySelector('.ant-picker-suffix')?.textContent).toBe('123');
+    expect(container.querySelector('.sue-picker-suffix')?.textContent).toBe('123');
     expect(container.children).toMatchSnapshot();
   });
 
@@ -534,7 +534,7 @@ describe('DatePicker', () => {
       />,
     );
 
-    expect(container.querySelector('.ant-picker-content thead')).toHaveTextContent(
+    expect(container.querySelector('.sue-picker-content thead')).toHaveTextContent(
       '一二三四五六日',
     );
 
@@ -549,7 +549,7 @@ describe('DatePicker', () => {
   describe('suffixIcon', () => {
     it('should support suffixIcon prop', () => {
       const { container } = render(<DatePicker suffixIcon="foobar" />);
-      expect(container.querySelector('.ant-picker-suffix')!.textContent).toBe('foobar');
+      expect(container.querySelector('.sue-picker-suffix')!.textContent).toBe('foobar');
     });
 
     it('should support suffixIcon prop in config provider', () => {
@@ -558,7 +558,7 @@ describe('DatePicker', () => {
           <DatePicker />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-picker-suffix')!.textContent).toBe('foobar');
+      expect(container.querySelector('.sue-picker-suffix')!.textContent).toBe('foobar');
     });
 
     it('should prefer suffixIcon prop over config provider', () => {
@@ -567,7 +567,7 @@ describe('DatePicker', () => {
           <DatePicker suffixIcon="bamboo" />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-picker-suffix')!.textContent).toBe('bamboo');
+      expect(container.querySelector('.sue-picker-suffix')!.textContent).toBe('bamboo');
     });
 
     it('should support global colorErrorAffix token for error status suffix', async () => {
@@ -577,10 +577,10 @@ describe('DatePicker', () => {
         </ConfigProvider>,
       );
 
-      const suffix = container.querySelector('.ant-picker-suffix') as HTMLSpanElement;
+      const suffix = container.querySelector('.sue-picker-suffix') as HTMLSpanElement;
 
       await waitFor(() => {
-        expect(getComputedStyle(suffix).color).toBe('var(--ant-color-error-affix)');
+        expect(getComputedStyle(suffix).color).toBe('var(--sue-color-error-affix)');
       });
     });
 
@@ -591,10 +591,10 @@ describe('DatePicker', () => {
         </ConfigProvider>,
       );
 
-      const suffix = container.querySelector('.ant-picker-suffix') as HTMLSpanElement;
+      const suffix = container.querySelector('.sue-picker-suffix') as HTMLSpanElement;
 
       await waitFor(() => {
-        expect(getComputedStyle(suffix).color).toBe('var(--ant-color-warning-affix)');
+        expect(getComputedStyle(suffix).color).toBe('var(--sue-color-warning-affix)');
       });
     });
   });

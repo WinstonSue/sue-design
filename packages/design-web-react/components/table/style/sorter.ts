@@ -11,7 +11,6 @@ const genSorterStyle: GenerateStyle<TableToken, CSSObject> = (token) => {
         outline: 'none',
         cursor: 'pointer',
         // why left 0s? Avoid column header move with transition when left is changed
-        // https://github.com/ant-design/ant-design/issues/50588
         transition: `all ${token.motionDurationSlow}, left 0s`,
 
         '&:hover': {
@@ -26,7 +25,6 @@ const genSorterStyle: GenerateStyle<TableToken, CSSObject> = (token) => {
           color: token.colorPrimary,
         },
 
-        // https://github.com/ant-design/ant-design/issues/30969
         [`
           &${componentCls}-cell-fix-left:hover,
           &${componentCls}-cell-fix-right:hover

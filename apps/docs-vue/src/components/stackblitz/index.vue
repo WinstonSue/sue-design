@@ -14,7 +14,7 @@ const props = defineProps<{
 const containerRef = ref<HTMLElement>()
 const loading = shallowRef(true)
 const decodedCode = decodeURIComponent(props.code)
-const displayTitle = props.title || 'Ant Design Vue Demo'
+const displayTitle = props.title || 'Sue Design Demo'
 
 onMounted(async () => {
   if (containerRef.value) {

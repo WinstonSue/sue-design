@@ -17,8 +17,8 @@ export function getNode(dom: React.ReactNode, defaultNode: React.ReactNode, need
 /**
  * Check for element is native ellipsis
  * ref:
- * - https://github.com/ant-design/ant-design/issues/50143
- * - https://github.com/ant-design/ant-design/issues/50414
+ * -
+ * -
  */
 export function isEleEllipsis(ele: HTMLElement): boolean {
   // Create a new div to get the size

@@ -37,7 +37,7 @@ const useStyles = createStyles((props) => {
 const Title: React.FC<Readonly<{ title?: string }>> = (props) => (
   <Flex align="center" justify="space-between">
     {props.title}
-    <a href="https://www.google.com/search?q=antd" target="_blank" rel="noopener noreferrer">
+    <a href="#" target="_blank" rel="noopener noreferrer">
       more
     </a>
   </Flex>

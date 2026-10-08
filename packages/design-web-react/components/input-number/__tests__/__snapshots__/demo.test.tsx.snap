@@ -2,43 +2,43 @@
 
 exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-outlined ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined sue-input-number-addon css-var-test-id"
       >
         +
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-outlined"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-outlined"
       >
         <input
           aria-valuenow="100"
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           role="spinbutton"
           step="1"
           value="100"
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="false"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up"
+            class="sue-input-number-action sue-input-number-action-up"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -59,13 +59,13 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
           <span
             aria-disabled="false"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down"
+            class="sue-input-number-action sue-input-number-action-down"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -86,27 +86,27 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-last-item css-var-test-id ant-space-addon-variant-outlined ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-outlined sue-input-number-addon css-var-test-id"
       >
         $
       </div>
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-outlined ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined sue-input-number-addon css-var-test-id"
       >
         <div
-          class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-first-item css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+          class="sue-select sue-select-outlined sue-select-compact-item sue-select-compact-first-item css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
           style="width:60px"
         >
           <div
-            class="ant-select-content ant-select-content-has-value"
+            class="sue-select-content sue-select-content-has-value"
             title="+"
           >
             +
@@ -115,7 +115,7 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
               aria-expanded="false"
               aria-haspopup="listbox"
               autocomplete="new-password"
-              class="ant-select-input"
+              class="sue-select-input"
               id="test-id"
               readonly=""
               role="combobox"
@@ -124,11 +124,11 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
             />
           </div>
           <div
-            class="ant-select-suffix"
+            class="sue-select-suffix"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -149,29 +149,29 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-outlined"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-outlined"
       >
         <input
           aria-valuenow="100"
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           role="spinbutton"
           step="1"
           value="100"
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="false"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up"
+            class="sue-input-number-action sue-input-number-action-up"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -192,13 +192,13 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
           <span
             aria-disabled="false"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down"
+            class="sue-input-number-action sue-input-number-action-down"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -219,14 +219,14 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-last-item css-var-test-id ant-space-addon-variant-outlined ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-outlined sue-input-number-addon css-var-test-id"
       >
         <div
-          class="ant-select ant-select-outlined ant-select-compact-item ant-select-compact-last-item css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+          class="sue-select sue-select-outlined sue-select-compact-item sue-select-compact-last-item css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
           style="width:60px"
         >
           <div
-            class="ant-select-content ant-select-content-has-value"
+            class="sue-select-content sue-select-content-has-value"
             title="$"
           >
             $
@@ -235,7 +235,7 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
               aria-expanded="false"
               aria-haspopup="listbox"
               autocomplete="new-password"
-              class="ant-select-input"
+              class="sue-select-input"
               id="test-id"
               readonly=""
               role="combobox"
@@ -244,11 +244,11 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
             />
           </div>
           <div
-            class="ant-select-suffix"
+            class="sue-select-suffix"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -271,35 +271,35 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-compact-first-item ant-input-number-outlined"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-first-item sue-input-number-outlined"
       >
         <input
           aria-valuenow="100"
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           role="spinbutton"
           step="1"
           value="100"
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="false"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up"
+            class="sue-input-number-action sue-input-number-action-up"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -320,13 +320,13 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
           <span
             aria-disabled="false"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down"
+            class="sue-input-number-action sue-input-number-action-down"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -347,11 +347,11 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-last-item css-var-test-id ant-space-addon-variant-outlined ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-outlined sue-input-number-addon css-var-test-id"
       >
         <span
           aria-label="setting"
-          class="anticon anticon-setting"
+          class="sue-icon sue-icon-setting"
           role="img"
         >
           <svg
@@ -372,23 +372,23 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-outlined ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined sue-input-number-addon css-var-test-id"
       >
         <div
-          class="ant-select ant-cascader ant-select-outlined ant-select-compact-item ant-select-compact-first-item ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+          class="sue-select sue-cascader sue-select-outlined sue-select-compact-item sue-select-compact-first-item sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
           style="width:150px"
         >
           <div
-            class="ant-select-content"
+            class="sue-select-content"
           >
             <div
-              class="ant-select-placeholder"
+              class="sue-select-placeholder"
               style="visibility:visible"
             >
               cascader
@@ -398,7 +398,7 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
               aria-expanded="false"
               aria-haspopup="listbox"
               autocomplete="new-password"
-              class="ant-select-input"
+              class="sue-select-input"
               id="test-id"
               readonly=""
               role="combobox"
@@ -407,11 +407,11 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
             />
           </div>
           <div
-            class="ant-select-suffix"
+            class="sue-select-suffix"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -432,29 +432,29 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-compact-last-item ant-input-number-outlined"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-outlined"
       >
         <input
           aria-valuenow="100"
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           role="spinbutton"
           step="1"
           value="100"
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="false"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up"
+            class="sue-input-number-action sue-input-number-action-up"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -475,13 +475,13 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
           <span
             aria-disabled="false"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down"
+            class="sue-input-number-action sue-input-number-action-down"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -504,23 +504,23 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-outlined ant-space-addon-disabled ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined sue-space-addon-disabled sue-input-number-addon css-var-test-id"
       >
         +
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-outlined ant-input-number-without-controls ant-input-number-disabled"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-outlined sue-input-number-without-controls sue-input-number-disabled"
       >
         <input
           aria-valuenow="100"
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           disabled=""
           role="spinbutton"
           step="1"
@@ -528,11 +528,11 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-last-item css-var-test-id ant-space-addon-variant-outlined ant-space-addon-disabled ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-outlined sue-space-addon-disabled sue-input-number-addon css-var-test-id"
       >
         <span
           aria-label="setting"
-          class="anticon anticon-setting"
+          class="sue-icon sue-icon-setting"
           role="img"
         >
           <svg
@@ -553,28 +553,28 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-outlined ant-space-addon-disabled ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined sue-space-addon-disabled sue-input-number-addon css-var-test-id"
       >
         +
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-outlined ant-input-number-without-controls ant-input-number-disabled"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-outlined sue-input-number-without-controls sue-input-number-disabled"
       >
         <div
-          class="ant-input-number-prefix"
+          class="sue-input-number-prefix"
         >
           ¥
         </div>
         <input
           aria-valuenow="100"
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           disabled=""
           role="spinbutton"
           step="1"
@@ -582,11 +582,11 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-last-item css-var-test-id ant-space-addon-variant-outlined ant-space-addon-disabled ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-outlined sue-space-addon-disabled sue-input-number-addon css-var-test-id"
       >
         <span
           aria-label="setting"
-          class="anticon anticon-setting"
+          class="sue-icon sue-icon-setting"
           role="img"
         >
           <svg
@@ -611,31 +611,31 @@ exports[`renders components/input-number/demo/addon.tsx correctly 1`] = `
 
 exports[`renders components/input-number/demo/basic.tsx correctly 1`] = `
 <div
-  class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+  class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
 >
   <input
     aria-valuemax="10"
     aria-valuemin="1"
     aria-valuenow="3"
     autocomplete="off"
-    class="ant-input-number-input"
+    class="sue-input-number-input"
     role="spinbutton"
     step="1"
     value="3"
   />
   <div
-    class="ant-input-number-actions"
+    class="sue-input-number-actions"
   >
     <span
       aria-disabled="false"
       aria-label="Increase Value"
-      class="ant-input-number-action ant-input-number-action-up"
+      class="sue-input-number-action sue-input-number-action-up"
       role="button"
       unselectable="on"
     >
       <span
         aria-label="up"
-        class="anticon anticon-up"
+        class="sue-icon sue-icon-up"
         role="img"
       >
         <svg
@@ -656,13 +656,13 @@ exports[`renders components/input-number/demo/basic.tsx correctly 1`] = `
     <span
       aria-disabled="false"
       aria-label="Decrease Value"
-      class="ant-input-number-action ant-input-number-action-down"
+      class="sue-input-number-action sue-input-number-action-down"
       role="button"
       unselectable="on"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -686,37 +686,37 @@ exports[`renders components/input-number/demo/basic.tsx correctly 1`] = `
 
 exports[`renders components/input-number/demo/borderless-height-debug.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
   style="gap:16px"
 >
   <div
-    class="ant-flex css-var-test-id ant-flex-align-center"
+    class="sue-flex css-var-test-id sue-flex-align-center"
     style="gap:8px"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-borderless ant-input-number-lg"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-borderless sue-input-number-lg"
       style="width:100px;background:lightpink"
     >
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value=""
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -737,13 +737,13 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -764,20 +764,20 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
       </div>
     </div>
     <input
-      class="ant-input ant-input-lg ant-input-borderless css-var-test-id ant-input-css-var"
+      class="sue-input sue-input-lg sue-input-borderless css-var-test-id sue-input-css-var"
       style="width:100px;background:lightpink"
       type="text"
       value=""
     />
     <div
-      class="ant-select ant-select-lg ant-select-borderless css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-lg sue-select-borderless css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="width:100px;background:lightpink"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility:visible"
         />
         <input
@@ -785,7 +785,7 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -794,11 +794,11 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -819,33 +819,33 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-align-center"
+    class="sue-flex css-var-test-id sue-flex-align-center"
     style="gap:8px"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-borderless"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-borderless"
       style="width:100px;background:lightpink"
     >
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value=""
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -866,13 +866,13 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -893,20 +893,20 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
       </div>
     </div>
     <input
-      class="ant-input ant-input-borderless css-var-test-id ant-input-css-var"
+      class="sue-input sue-input-borderless css-var-test-id sue-input-css-var"
       style="width:100px;background:lightpink"
       type="text"
       value=""
     />
     <div
-      class="ant-select ant-select-borderless css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-borderless css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="width:100px;background:lightpink"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility:visible"
         />
         <input
@@ -914,7 +914,7 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -923,11 +923,11 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -948,33 +948,33 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-align-center"
+    class="sue-flex css-var-test-id sue-flex-align-center"
     style="gap:8px"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-borderless ant-input-number-sm"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-borderless sue-input-number-sm"
       style="width:100px;background:lightpink"
     >
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value=""
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -995,13 +995,13 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -1022,20 +1022,20 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
       </div>
     </div>
     <input
-      class="ant-input ant-input-sm ant-input-borderless css-var-test-id ant-input-css-var"
+      class="sue-input sue-input-sm sue-input-borderless css-var-test-id sue-input-css-var"
       style="width:100px;background:lightpink"
       type="text"
       value=""
     />
     <div
-      class="ant-select ant-select-sm ant-select-borderless css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-sm sue-select-borderless css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="width:100px;background:lightpink"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility:visible"
         />
         <input
@@ -1043,7 +1043,7 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -1052,11 +1052,11 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -1081,31 +1081,31 @@ exports[`renders components/input-number/demo/borderless-height-debug.tsx correc
 
 exports[`renders components/input-number/demo/change-on-wheel.tsx correctly 1`] = `
 <div
-  class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+  class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
 >
   <input
     aria-valuemax="10"
     aria-valuemin="1"
     aria-valuenow="3"
     autocomplete="off"
-    class="ant-input-number-input"
+    class="sue-input-number-input"
     role="spinbutton"
     step="1"
     value="3"
   />
   <div
-    class="ant-input-number-actions"
+    class="sue-input-number-actions"
   >
     <span
       aria-disabled="false"
       aria-label="Increase Value"
-      class="ant-input-number-action ant-input-number-action-up"
+      class="sue-input-number-action sue-input-number-action-up"
       role="button"
       unselectable="on"
     >
       <span
         aria-label="up"
-        class="anticon anticon-up"
+        class="sue-icon sue-icon-up"
         role="img"
       >
         <svg
@@ -1126,13 +1126,13 @@ exports[`renders components/input-number/demo/change-on-wheel.tsx correctly 1`] 
     <span
       aria-disabled="false"
       aria-label="Decrease Value"
-      class="ant-input-number-action ant-input-number-action-down"
+      class="sue-input-number-action sue-input-number-action-down"
       role="button"
       unselectable="on"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1156,28 +1156,28 @@ exports[`renders components/input-number/demo/change-on-wheel.tsx correctly 1`] 
 
 exports[`renders components/input-number/demo/controls.tsx correctly 1`] = `
 <div
-  class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+  class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
 >
   <input
     autocomplete="off"
-    class="ant-input-number-input"
+    class="sue-input-number-input"
     role="spinbutton"
     step="1"
     value=""
   />
   <div
-    class="ant-input-number-actions"
+    class="sue-input-number-actions"
   >
     <span
       aria-disabled="false"
       aria-label="Increase Value"
-      class="ant-input-number-action ant-input-number-action-up"
+      class="sue-input-number-action sue-input-number-action-up"
       role="button"
       unselectable="on"
     >
       <span
         aria-label="arrow-up"
-        class="anticon anticon-arrow-up"
+        class="sue-icon sue-icon-arrow-up"
         role="img"
       >
         <svg
@@ -1198,13 +1198,13 @@ exports[`renders components/input-number/demo/controls.tsx correctly 1`] = `
     <span
       aria-disabled="false"
       aria-label="Decrease Value"
-      class="ant-input-number-action ant-input-number-action-down"
+      class="sue-input-number-action sue-input-number-action-down"
       role="button"
       unselectable="on"
     >
       <span
         aria-label="arrow-down"
-        class="anticon anticon-arrow-down"
+        class="sue-icon sue-icon-arrow-down"
         role="img"
       >
         <svg
@@ -1228,7 +1228,7 @@ exports[`renders components/input-number/demo/controls.tsx correctly 1`] = `
 
 exports[`renders components/input-number/demo/digit.tsx correctly 1`] = `
 <div
-  class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+  class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
   style="width:200px"
 >
   <input
@@ -1236,24 +1236,24 @@ exports[`renders components/input-number/demo/digit.tsx correctly 1`] = `
     aria-valuemin="0"
     aria-valuenow="1"
     autocomplete="off"
-    class="ant-input-number-input"
+    class="sue-input-number-input"
     role="spinbutton"
     step="0.00000000000001"
     value="1.00000000000000"
   />
   <div
-    class="ant-input-number-actions"
+    class="sue-input-number-actions"
   >
     <span
       aria-disabled="false"
       aria-label="Increase Value"
-      class="ant-input-number-action ant-input-number-action-up"
+      class="sue-input-number-action sue-input-number-action-up"
       role="button"
       unselectable="on"
     >
       <span
         aria-label="up"
-        class="anticon anticon-up"
+        class="sue-icon sue-icon-up"
         role="img"
       >
         <svg
@@ -1274,13 +1274,13 @@ exports[`renders components/input-number/demo/digit.tsx correctly 1`] = `
     <span
       aria-disabled="false"
       aria-label="Decrease Value"
-      class="ant-input-number-action ant-input-number-action-down"
+      class="sue-input-number-action sue-input-number-action-down"
       role="button"
       unselectable="on"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1305,14 +1305,14 @@ exports[`renders components/input-number/demo/digit.tsx correctly 1`] = `
 exports[`renders components/input-number/demo/disabled.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined ant-input-number-without-controls ant-input-number-disabled"
+    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined sue-input-number-without-controls sue-input-number-disabled"
   >
     <input
       aria-valuemax="10"
       aria-valuemin="1"
       aria-valuenow="3"
       autocomplete="off"
-      class="ant-input-number-input"
+      class="sue-input-number-input"
       disabled=""
       role="spinbutton"
       step="1"
@@ -1323,7 +1323,7 @@ Array [
     style="margin-top:20px"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -1336,29 +1336,29 @@ Array [
 
 exports[`renders components/input-number/demo/disabled-hover-debug.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
   style="gap:16px"
 >
   <span
-    class="ant-typography ant-typography-secondary css-var-test-id"
+    class="sue-typography sue-typography-secondary css-var-test-id"
   >
     Hover the disabled step controls when the value reaches min or max.
   </span>
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap"
     style="gap:16px"
   >
     <div
-      class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+      class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
       style="gap:8px"
     >
       <span
-        class="ant-typography css-var-test-id"
+        class="sue-typography css-var-test-id"
       >
         Input mode at max
       </span>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
         style="width:180px"
       >
         <input
@@ -1366,24 +1366,24 @@ exports[`renders components/input-number/demo/disabled-hover-debug.tsx correctly
           aria-valuemin="0"
           aria-valuenow="3"
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           role="spinbutton"
           step="1"
           value="3"
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="true"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up ant-input-number-action-up-disabled"
+            class="sue-input-number-action sue-input-number-action-up sue-input-number-action-up-disabled"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -1404,13 +1404,13 @@ exports[`renders components/input-number/demo/disabled-hover-debug.tsx correctly
           <span
             aria-disabled="false"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down"
+            class="sue-input-number-action sue-input-number-action-down"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -1432,16 +1432,16 @@ exports[`renders components/input-number/demo/disabled-hover-debug.tsx correctly
       </div>
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+      class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
       style="gap:8px"
     >
       <span
-        class="ant-typography css-var-test-id"
+        class="sue-typography css-var-test-id"
       >
         Input mode at min
       </span>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
         style="width:180px"
       >
         <input
@@ -1449,24 +1449,24 @@ exports[`renders components/input-number/demo/disabled-hover-debug.tsx correctly
           aria-valuemin="0"
           aria-valuenow="0"
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           role="spinbutton"
           step="1"
           value="0"
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="false"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up"
+            class="sue-input-number-action sue-input-number-action-up"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -1487,13 +1487,13 @@ exports[`renders components/input-number/demo/disabled-hover-debug.tsx correctly
           <span
             aria-disabled="true"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down ant-input-number-action-down-disabled"
+            class="sue-input-number-action sue-input-number-action-down sue-input-number-action-down-disabled"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -1515,28 +1515,28 @@ exports[`renders components/input-number/demo/disabled-hover-debug.tsx correctly
       </div>
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+      class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
       style="gap:8px"
     >
       <span
-        class="ant-typography css-var-test-id"
+        class="sue-typography css-var-test-id"
       >
         Spinner mode at max
       </span>
       <div
-        class="ant-input-number ant-input-number-mode-spinner css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+        class="sue-input-number sue-input-number-mode-spinner css-var-test-id sue-input-number-css-var sue-input-number-outlined"
         style="width:180px"
       >
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="minus"
-            class="anticon anticon-minus"
+            class="sue-icon sue-icon-minus"
             role="img"
           >
             <svg
@@ -1559,7 +1559,7 @@ exports[`renders components/input-number/demo/disabled-hover-debug.tsx correctly
           aria-valuemin="0"
           aria-valuenow="3"
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           role="spinbutton"
           step="1"
           value="3"
@@ -1567,13 +1567,13 @@ exports[`renders components/input-number/demo/disabled-hover-debug.tsx correctly
         <span
           aria-disabled="true"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up ant-input-number-action-up-disabled"
+          class="sue-input-number-action sue-input-number-action-up sue-input-number-action-up-disabled"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="plus"
-            class="anticon anticon-plus"
+            class="sue-icon sue-icon-plus"
             role="img"
           >
             <svg
@@ -1597,28 +1597,28 @@ exports[`renders components/input-number/demo/disabled-hover-debug.tsx correctly
       </div>
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+      class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
       style="gap:8px"
     >
       <span
-        class="ant-typography css-var-test-id"
+        class="sue-typography css-var-test-id"
       >
         Spinner mode at min
       </span>
       <div
-        class="ant-input-number ant-input-number-mode-spinner css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+        class="sue-input-number sue-input-number-mode-spinner css-var-test-id sue-input-number-css-var sue-input-number-outlined"
         style="width:180px"
       >
         <span
           aria-disabled="true"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down ant-input-number-action-down-disabled"
+          class="sue-input-number-action sue-input-number-action-down sue-input-number-action-down-disabled"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="minus"
-            class="anticon anticon-minus"
+            class="sue-icon sue-icon-minus"
             role="img"
           >
             <svg
@@ -1641,7 +1641,7 @@ exports[`renders components/input-number/demo/disabled-hover-debug.tsx correctly
           aria-valuemin="0"
           aria-valuenow="0"
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           role="spinbutton"
           step="1"
           value="0"
@@ -1649,13 +1649,13 @@ exports[`renders components/input-number/demo/disabled-hover-debug.tsx correctly
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="plus"
-            class="anticon anticon-plus"
+            class="sue-icon sue-icon-plus"
             role="img"
           >
             <svg
@@ -1684,17 +1684,17 @@ exports[`renders components/input-number/demo/disabled-hover-debug.tsx correctly
 
 exports[`renders components/input-number/demo/feedback-suffix-debug.tsx correctly 1`] = `
 <form
-  class="ant-form ant-form-vertical css-var-test-id ant-form-css-var"
+  class="sue-form sue-form-vertical css-var-test-id sue-form-css-var"
   style="max-width:320px"
 >
   <div
-    class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-has-feedback ant-form-item-has-success ant-form-item-vertical"
+    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-has-feedback sue-form-item-has-success sue-form-item-vertical"
   >
     <div
-      class="ant-row ant-form-item-row css-var-test-id"
+      class="sue-row sue-form-item-row css-var-test-id"
     >
       <div
-        class="ant-col ant-form-item-label css-var-test-id"
+        class="sue-col sue-form-item-label css-var-test-id"
       >
         <label
           class=""
@@ -1704,36 +1704,36 @@ exports[`renders components/input-number/demo/feedback-suffix-debug.tsx correctl
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control css-var-test-id"
+        class="sue-col sue-form-item-control css-var-test-id"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-status-success ant-input-number-has-feedback ant-input-number-outlined ant-input-number-in-form-item"
+              class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-status-success sue-input-number-has-feedback sue-input-number-outlined sue-input-number-in-form-item"
               style="width:100%"
             >
               <input
                 aria-valuenow="100"
                 autocomplete="off"
-                class="ant-input-number-input"
+                class="sue-input-number-input"
                 role="spinbutton"
                 step="1"
                 value="100"
               />
               <div
-                class="ant-input-number-suffix"
+                class="sue-input-number-suffix"
               >
                 RMB
                 <span
-                  class="ant-form-item-feedback-icon ant-form-item-feedback-icon-success"
+                  class="sue-form-item-feedback-icon sue-form-item-feedback-icon-success"
                 >
                   <span
                     aria-label="check-circle"
-                    class="anticon anticon-check-circle"
+                    class="sue-icon sue-icon-check-circle"
                     role="img"
                   >
                     <svg
@@ -1753,18 +1753,18 @@ exports[`renders components/input-number/demo/feedback-suffix-debug.tsx correctl
                 </span>
               </div>
               <div
-                class="ant-input-number-actions"
+                class="sue-input-number-actions"
               >
                 <span
                   aria-disabled="false"
                   aria-label="Increase Value"
-                  class="ant-input-number-action ant-input-number-action-up"
+                  class="sue-input-number-action sue-input-number-action-up"
                   role="button"
                   unselectable="on"
                 >
                   <span
                     aria-label="up"
-                    class="anticon anticon-up"
+                    class="sue-icon sue-icon-up"
                     role="img"
                   >
                     <svg
@@ -1785,13 +1785,13 @@ exports[`renders components/input-number/demo/feedback-suffix-debug.tsx correctl
                 <span
                   aria-disabled="false"
                   aria-label="Decrease Value"
-                  class="ant-input-number-action ant-input-number-action-down"
+                  class="sue-input-number-action sue-input-number-action-down"
                   role="button"
                   unselectable="on"
                 >
                   <span
                     aria-label="down"
-                    class="anticon anticon-down"
+                    class="sue-icon sue-icon-down"
                     role="img"
                   >
                     <svg
@@ -1821,37 +1821,37 @@ exports[`renders components/input-number/demo/feedback-suffix-debug.tsx correctl
 
 exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
   style="gap:12px"
 >
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
     style="gap:12px"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-filled"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-filled"
     >
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         placeholder="Filled"
         role="spinbutton"
         step="1"
         value=""
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -1872,13 +1872,13 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -1899,11 +1899,11 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-filled ant-input-number-without-controls ant-input-number-disabled"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-filled sue-input-number-without-controls sue-input-number-disabled"
     >
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         disabled=""
         placeholder="Filled"
         role="spinbutton"
@@ -1912,29 +1912,29 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-status-error ant-input-number-filled"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-status-error sue-input-number-filled"
     >
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         placeholder="Filled"
         role="spinbutton"
         step="1"
         value=""
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -1955,13 +1955,13 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -1983,38 +1983,38 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
     style="gap:12px"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-filled"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-filled"
     >
       <div
-        class="ant-input-number-prefix"
+        class="sue-input-number-prefix"
       >
         $
       </div>
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         placeholder="Filled"
         role="spinbutton"
         step="1"
         value=""
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -2035,13 +2035,13 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2062,16 +2062,16 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-filled ant-input-number-without-controls ant-input-number-disabled"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-filled sue-input-number-without-controls sue-input-number-disabled"
     >
       <div
-        class="ant-input-number-prefix"
+        class="sue-input-number-prefix"
       >
         $
       </div>
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         disabled=""
         placeholder="Filled"
         role="spinbutton"
@@ -2080,34 +2080,34 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-status-error ant-input-number-filled"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-status-error sue-input-number-filled"
     >
       <div
-        class="ant-input-number-prefix"
+        class="sue-input-number-prefix"
       >
         $
       </div>
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         placeholder="Filled"
         role="spinbutton"
         step="1"
         value=""
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -2128,13 +2128,13 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2156,41 +2156,41 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
     style="gap:12px"
   >
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-filled ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-input-number-addon css-var-test-id"
       >
         http://
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-filled"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-filled"
       >
         <input
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           placeholder="Filled"
           role="spinbutton"
           step="1"
           value=""
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="false"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up"
+            class="sue-input-number-action sue-input-number-action-up"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -2211,13 +2211,13 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
           <span
             aria-disabled="false"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down"
+            class="sue-input-number-action sue-input-number-action-down"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -2238,25 +2238,25 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-last-item css-var-test-id ant-space-addon-variant-filled ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-filled sue-input-number-addon css-var-test-id"
       >
         .com
       </div>
     </div>
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-filled ant-space-addon-disabled ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-disabled sue-input-number-addon css-var-test-id"
       >
         http://
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-filled ant-input-number-without-controls ant-input-number-disabled"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-filled sue-input-number-without-controls sue-input-number-disabled"
       >
         <input
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           disabled=""
           placeholder="Filled"
           role="spinbutton"
@@ -2265,43 +2265,43 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-last-item css-var-test-id ant-space-addon-variant-filled ant-space-addon-disabled ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-disabled sue-input-number-addon css-var-test-id"
       >
         .com
       </div>
     </div>
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-filled ant-space-addon-status-error ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-status-error sue-input-number-addon css-var-test-id"
       >
         http://
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-status-error ant-input-number-filled"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-status-error sue-input-number-filled"
       >
         <input
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           placeholder="Filled"
           role="spinbutton"
           step="1"
           value=""
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="false"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up"
+            class="sue-input-number-action sue-input-number-action-up"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -2322,13 +2322,13 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
           <span
             aria-disabled="false"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down"
+            class="sue-input-number-action sue-input-number-action-down"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -2349,43 +2349,43 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-last-item css-var-test-id ant-space-addon-variant-filled ant-space-addon-status-error ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-status-error sue-input-number-addon css-var-test-id"
       >
         .com
       </div>
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
     style="gap:12px"
   >
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-compact-first-item ant-input-number-filled"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-first-item sue-input-number-filled"
       >
         <input
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           placeholder="Filled"
           role="spinbutton"
           step="1"
           value=""
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="false"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up"
+            class="sue-input-number-action sue-input-number-action-up"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -2406,13 +2406,13 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
           <span
             aria-disabled="false"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down"
+            class="sue-input-number-action sue-input-number-action-down"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -2433,20 +2433,20 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-last-item css-var-test-id ant-space-addon-variant-filled ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-filled sue-input-number-addon css-var-test-id"
       >
         .com
       </div>
     </div>
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-compact-first-item ant-input-number-filled ant-input-number-without-controls ant-input-number-disabled"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-first-item sue-input-number-filled sue-input-number-without-controls sue-input-number-disabled"
       >
         <input
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           disabled=""
           placeholder="Filled"
           role="spinbutton"
@@ -2455,38 +2455,38 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-last-item css-var-test-id ant-space-addon-variant-filled ant-space-addon-disabled ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-disabled sue-input-number-addon css-var-test-id"
       >
         .com
       </div>
     </div>
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-compact-first-item ant-input-number-status-error ant-input-number-filled"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-first-item sue-input-number-status-error sue-input-number-filled"
       >
         <input
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           placeholder="Filled"
           role="spinbutton"
           step="1"
           value=""
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="false"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up"
+            class="sue-input-number-action sue-input-number-action-up"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -2507,13 +2507,13 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
           <span
             aria-disabled="false"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down"
+            class="sue-input-number-action sue-input-number-action-down"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -2534,48 +2534,48 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-last-item css-var-test-id ant-space-addon-variant-filled ant-space-addon-status-error ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-status-error sue-input-number-addon css-var-test-id"
       >
         .com
       </div>
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
     style="gap:12px"
   >
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-filled ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-input-number-addon css-var-test-id"
       >
         http://
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-compact-last-item ant-input-number-filled"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-filled"
       >
         <input
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           placeholder="Filled"
           role="spinbutton"
           step="1"
           value=""
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="false"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up"
+            class="sue-input-number-action sue-input-number-action-up"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -2596,13 +2596,13 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
           <span
             aria-disabled="false"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down"
+            class="sue-input-number-action sue-input-number-action-down"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -2624,19 +2624,19 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-filled ant-space-addon-disabled ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-disabled sue-input-number-addon css-var-test-id"
       >
         http://
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-compact-last-item ant-input-number-filled ant-input-number-without-controls ant-input-number-disabled"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-filled sue-input-number-without-controls sue-input-number-disabled"
       >
         <input
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           disabled=""
           placeholder="Filled"
           role="spinbutton"
@@ -2646,37 +2646,37 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-filled ant-space-addon-status-error ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-status-error sue-input-number-addon css-var-test-id"
       >
         http://
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-compact-last-item ant-input-number-status-error ant-input-number-filled"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-status-error sue-input-number-filled"
       >
         <input
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           placeholder="Filled"
           role="spinbutton"
           step="1"
           value=""
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="false"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up"
+            class="sue-input-number-action sue-input-number-action-up"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -2697,13 +2697,13 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
           <span
             aria-disabled="false"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down"
+            class="sue-input-number-action sue-input-number-action-down"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -2726,41 +2726,41 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
     style="gap:12px"
   >
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-outlined ant-space-addon-status-warning ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined sue-space-addon-status-warning sue-input-number-addon css-var-test-id"
       >
         http://
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-compact-last-item ant-input-number-status-warning ant-input-number-outlined"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-status-warning sue-input-number-outlined"
       >
         <input
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           placeholder="Outlined"
           role="spinbutton"
           step="1"
           value=""
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="false"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up"
+            class="sue-input-number-action sue-input-number-action-up"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -2781,13 +2781,13 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
           <span
             aria-disabled="false"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down"
+            class="sue-input-number-action sue-input-number-action-down"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -2809,19 +2809,19 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-filled ant-space-addon-status-warning ant-space-addon-disabled ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-status-warning sue-space-addon-disabled sue-input-number-addon css-var-test-id"
       >
         http://
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-compact-last-item ant-input-number-status-warning ant-input-number-filled ant-input-number-without-controls ant-input-number-disabled"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-status-warning sue-input-number-filled sue-input-number-without-controls sue-input-number-disabled"
       >
         <input
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           disabled=""
           placeholder="Filled"
           role="spinbutton"
@@ -2831,37 +2831,37 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-space-compact"
+      class="sue-space-compact"
     >
       <div
-        class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-filled ant-space-addon-status-warning ant-input-number-addon css-var-test-id"
+        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-status-warning sue-input-number-addon css-var-test-id"
       >
         http://
       </div>
       <div
-        class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-compact-last-item ant-input-number-status-warning ant-input-number-filled"
+        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-status-warning sue-input-number-filled"
       >
         <input
           autocomplete="off"
-          class="ant-input-number-input"
+          class="sue-input-number-input"
           placeholder="Filled"
           role="spinbutton"
           step="1"
           value=""
         />
         <div
-          class="ant-input-number-actions"
+          class="sue-input-number-actions"
         >
           <span
             aria-disabled="false"
             aria-label="Increase Value"
-            class="ant-input-number-action ant-input-number-action-up"
+            class="sue-input-number-action sue-input-number-action-up"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="up"
-              class="anticon anticon-up"
+              class="sue-icon sue-icon-up"
               role="img"
             >
               <svg
@@ -2882,13 +2882,13 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
           <span
             aria-disabled="false"
             aria-label="Decrease Value"
-            class="ant-input-number-action ant-input-number-action-down"
+            class="sue-input-number-action sue-input-number-action-down"
             role="button"
             unselectable="on"
           >
             <span
               aria-label="down"
-              class="anticon anticon-down"
+              class="sue-icon sue-icon-down"
               role="img"
             >
               <svg
@@ -2915,21 +2915,21 @@ exports[`renders components/input-number/demo/filled-debug.tsx correctly 1`] = `
 
 exports[`renders components/input-number/demo/focus.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   style="width:100%"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+      class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
       style="flex-wrap:wrap"
     >
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           type="button"
         >
           <span>
@@ -2938,10 +2938,10 @@ exports[`renders components/input-number/demo/focus.tsx correctly 1`] = `
         </button>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           type="button"
         >
           <span>
@@ -2950,10 +2950,10 @@ exports[`renders components/input-number/demo/focus.tsx correctly 1`] = `
         </button>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           type="button"
         >
           <span>
@@ -2962,10 +2962,10 @@ exports[`renders components/input-number/demo/focus.tsx correctly 1`] = `
         </button>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           type="button"
         >
           <span>
@@ -2976,33 +2976,33 @@ exports[`renders components/input-number/demo/focus.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
       style="width:100%"
     >
       <input
         aria-valuenow="999"
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value="999"
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -3023,13 +3023,13 @@ exports[`renders components/input-number/demo/focus.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -3055,35 +3055,35 @@ exports[`renders components/input-number/demo/focus.tsx correctly 1`] = `
 
 exports[`renders components/input-number/demo/formatter.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     >
       <input
         aria-valuenow="1000"
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value="$ 1,000"
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -3104,13 +3104,13 @@ exports[`renders components/input-number/demo/formatter.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -3132,34 +3132,34 @@ exports[`renders components/input-number/demo/formatter.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     >
       <input
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="100"
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value="100%"
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="true"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up ant-input-number-action-up-disabled"
+          class="sue-input-number-action sue-input-number-action-up sue-input-number-action-up-disabled"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -3180,13 +3180,13 @@ exports[`renders components/input-number/demo/formatter.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -3212,37 +3212,37 @@ exports[`renders components/input-number/demo/formatter.tsx correctly 1`] = `
 
 exports[`renders components/input-number/demo/keyboard.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     >
       <input
         aria-valuemax="10"
         aria-valuemin="1"
         aria-valuenow="3"
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value="3"
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -3263,13 +3263,13 @@ exports[`renders components/input-number/demo/keyboard.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -3291,22 +3291,22 @@ exports[`renders components/input-number/demo/keyboard.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <label
-      class="ant-checkbox-wrapper ant-checkbox-wrapper-checked css-var-test-id ant-checkbox-css-var"
+      class="sue-checkbox-wrapper sue-checkbox-wrapper-checked css-var-test-id sue-checkbox-css-var"
     >
       <span
-        class="ant-checkbox ant-wave-target ant-checkbox-checked"
+        class="sue-checkbox sue-wave-target sue-checkbox-checked"
       >
         <input
           checked=""
-          class="ant-checkbox-input"
+          class="sue-checkbox-input"
           type="checkbox"
         />
       </span>
       <span
-        class="ant-checkbox-label"
+        class="sue-checkbox-label"
       >
         Toggle keyboard
       </span>
@@ -3317,37 +3317,37 @@ exports[`renders components/input-number/demo/keyboard.tsx correctly 1`] = `
 
 exports[`renders components/input-number/demo/out-of-range.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined ant-input-number-out-of-range"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined sue-input-number-out-of-range"
     >
       <input
         aria-valuemax="10"
         aria-valuemin="1"
         aria-valuenow="99"
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value="99"
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="true"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up ant-input-number-action-up-disabled"
+          class="sue-input-number-action sue-input-number-action-up sue-input-number-action-up-disabled"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -3368,13 +3368,13 @@ exports[`renders components/input-number/demo/out-of-range.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -3396,10 +3396,10 @@ exports[`renders components/input-number/demo/out-of-range.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -3412,37 +3412,37 @@ exports[`renders components/input-number/demo/out-of-range.tsx correctly 1`] = `
 
 exports[`renders components/input-number/demo/presuffix.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     style="width:100%"
   >
     <div
-      class="ant-input-number-prefix"
+      class="sue-input-number-prefix"
     >
       ￥
     </div>
     <input
       autocomplete="off"
-      class="ant-input-number-input"
+      class="sue-input-number-input"
       role="spinbutton"
       step="1"
       value=""
     />
     <div
-      class="ant-input-number-actions"
+      class="sue-input-number-actions"
     >
       <span
         aria-disabled="false"
         aria-label="Increase Value"
-        class="ant-input-number-action ant-input-number-action-up"
+        class="sue-input-number-action sue-input-number-action-up"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="up"
-          class="anticon anticon-up"
+          class="sue-icon sue-icon-up"
           role="img"
         >
           <svg
@@ -3463,13 +3463,13 @@ exports[`renders components/input-number/demo/presuffix.tsx correctly 1`] = `
       <span
         aria-disabled="false"
         aria-label="Decrease Value"
-        class="ant-input-number-action ant-input-number-action-down"
+        class="sue-input-number-action sue-input-number-action-down"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -3490,14 +3490,14 @@ exports[`renders components/input-number/demo/presuffix.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-compact ant-space-compact-block"
+    class="sue-space-compact sue-space-compact-block"
   >
     <div
-      class="ant-space-addon ant-space-addon-compact-item ant-space-addon-compact-first-item css-var-test-id ant-space-addon-variant-outlined"
+      class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined"
     >
       <span
         aria-label="user"
-        class="anticon anticon-user"
+        class="sue-icon sue-icon-user"
         role="img"
       >
         <svg
@@ -3516,34 +3516,34 @@ exports[`renders components/input-number/demo/presuffix.tsx correctly 1`] = `
       </span>
     </div>
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-compact-item ant-input-number-compact-last-item ant-input-number-outlined"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-outlined"
       style="width:100%"
     >
       <div
-        class="ant-input-number-prefix"
+        class="sue-input-number-prefix"
       >
         ￥
       </div>
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value=""
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -3564,13 +3564,13 @@ exports[`renders components/input-number/demo/presuffix.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -3592,17 +3592,17 @@ exports[`renders components/input-number/demo/presuffix.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined ant-input-number-without-controls ant-input-number-disabled"
+    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined sue-input-number-without-controls sue-input-number-disabled"
     style="width:100%"
   >
     <div
-      class="ant-input-number-prefix"
+      class="sue-input-number-prefix"
     >
       ￥
     </div>
     <input
       autocomplete="off"
-      class="ant-input-number-input"
+      class="sue-input-number-input"
       disabled=""
       role="spinbutton"
       step="1"
@@ -3610,34 +3610,34 @@ exports[`renders components/input-number/demo/presuffix.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     style="width:100%"
   >
     <input
       autocomplete="off"
-      class="ant-input-number-input"
+      class="sue-input-number-input"
       role="spinbutton"
       step="1"
       value=""
     />
     <div
-      class="ant-input-number-suffix"
+      class="sue-input-number-suffix"
     >
       RMB
     </div>
     <div
-      class="ant-input-number-actions"
+      class="sue-input-number-actions"
     >
       <span
         aria-disabled="false"
         aria-label="Increase Value"
-        class="ant-input-number-action ant-input-number-action-up"
+        class="sue-input-number-action sue-input-number-action-up"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="up"
-          class="anticon anticon-up"
+          class="sue-icon sue-icon-up"
           role="img"
         >
           <svg
@@ -3658,13 +3658,13 @@ exports[`renders components/input-number/demo/presuffix.tsx correctly 1`] = `
       <span
         aria-disabled="false"
         aria-label="Decrease Value"
-        class="ant-input-number-action ant-input-number-action-down"
+        class="sue-input-number-action sue-input-number-action-down"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -3692,29 +3692,29 @@ exports[`renders components/input-number/demo/render-panel.tsx correctly 1`] = `
   style="display:flex;flex-direction:column;row-gap:16px"
 >
   <div
-    class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     style="width:100%"
   >
     <input
       autocomplete="off"
-      class="ant-input-number-input"
+      class="sue-input-number-input"
       role="spinbutton"
       step="1"
       value=""
     />
     <div
-      class="ant-input-number-actions"
+      class="sue-input-number-actions"
     >
       <span
         aria-disabled="false"
         aria-label="Increase Value"
-        class="ant-input-number-action ant-input-number-action-up"
+        class="sue-input-number-action sue-input-number-action-up"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="up"
-          class="anticon anticon-up"
+          class="sue-icon sue-icon-up"
           role="img"
         >
           <svg
@@ -3735,13 +3735,13 @@ exports[`renders components/input-number/demo/render-panel.tsx correctly 1`] = `
       <span
         aria-disabled="false"
         aria-label="Decrease Value"
-        class="ant-input-number-action ant-input-number-action-down"
+        class="sue-input-number-action sue-input-number-action-down"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -3766,38 +3766,38 @@ exports[`renders components/input-number/demo/render-panel.tsx correctly 1`] = `
 
 exports[`renders components/input-number/demo/size.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   style="flex-wrap:wrap"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined ant-input-number-lg"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined sue-input-number-lg"
     >
       <input
         aria-valuemax="100000"
         aria-valuemin="1"
         aria-valuenow="3"
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value="3"
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -3818,13 +3818,13 @@ exports[`renders components/input-number/demo/size.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -3846,34 +3846,34 @@ exports[`renders components/input-number/demo/size.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     >
       <input
         aria-valuemax="100000"
         aria-valuemin="1"
         aria-valuenow="3"
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value="3"
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -3894,13 +3894,13 @@ exports[`renders components/input-number/demo/size.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -3922,34 +3922,34 @@ exports[`renders components/input-number/demo/size.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined ant-input-number-sm"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined sue-input-number-sm"
     >
       <input
         aria-valuemax="100000"
         aria-valuemin="1"
         aria-valuenow="3"
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value="3"
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -3970,13 +3970,13 @@ exports[`renders components/input-number/demo/size.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -4002,22 +4002,22 @@ exports[`renders components/input-number/demo/size.tsx correctly 1`] = `
 
 exports[`renders components/input-number/demo/spinner.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-input-number ant-input-number-mode-spinner css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+    class="sue-input-number sue-input-number-mode-spinner css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     style="width:150px"
   >
     <span
       aria-disabled="false"
       aria-label="Decrease Value"
-      class="ant-input-number-action ant-input-number-action-down"
+      class="sue-input-number-action sue-input-number-action-down"
       role="button"
       unselectable="on"
     >
       <span
         aria-label="minus"
-        class="anticon anticon-minus"
+        class="sue-icon sue-icon-minus"
         role="img"
       >
         <svg
@@ -4040,7 +4040,7 @@ exports[`renders components/input-number/demo/spinner.tsx correctly 1`] = `
       aria-valuemin="1"
       aria-valuenow="3"
       autocomplete="off"
-      class="ant-input-number-input"
+      class="sue-input-number-input"
       placeholder="Outlined"
       role="spinbutton"
       step="1"
@@ -4049,13 +4049,13 @@ exports[`renders components/input-number/demo/spinner.tsx correctly 1`] = `
     <span
       aria-disabled="false"
       aria-label="Increase Value"
-      class="ant-input-number-action ant-input-number-action-up"
+      class="sue-input-number-action sue-input-number-action-up"
       role="button"
       unselectable="on"
     >
       <span
         aria-label="plus"
-        class="anticon anticon-plus"
+        class="sue-icon sue-icon-plus"
         role="img"
       >
         <svg
@@ -4078,19 +4078,19 @@ exports[`renders components/input-number/demo/spinner.tsx correctly 1`] = `
     </span>
   </div>
   <div
-    class="ant-input-number ant-input-number-mode-spinner css-var-test-id ant-input-number-css-var ant-input-number-filled"
+    class="sue-input-number sue-input-number-mode-spinner css-var-test-id sue-input-number-css-var sue-input-number-filled"
     style="width:150px"
   >
     <span
       aria-disabled="false"
       aria-label="Decrease Value"
-      class="ant-input-number-action ant-input-number-action-down"
+      class="sue-input-number-action sue-input-number-action-down"
       role="button"
       unselectable="on"
     >
       <span
         aria-label="minus"
-        class="anticon anticon-minus"
+        class="sue-icon sue-icon-minus"
         role="img"
       >
         <svg
@@ -4113,7 +4113,7 @@ exports[`renders components/input-number/demo/spinner.tsx correctly 1`] = `
       aria-valuemin="1"
       aria-valuenow="3"
       autocomplete="off"
-      class="ant-input-number-input"
+      class="sue-input-number-input"
       placeholder="Filled"
       role="spinbutton"
       step="1"
@@ -4122,13 +4122,13 @@ exports[`renders components/input-number/demo/spinner.tsx correctly 1`] = `
     <span
       aria-disabled="false"
       aria-label="Increase Value"
-      class="ant-input-number-action ant-input-number-action-up"
+      class="sue-input-number-action sue-input-number-action-up"
       role="button"
       unselectable="on"
     >
       <span
         aria-label="plus"
-        class="anticon anticon-plus"
+        class="sue-icon sue-icon-plus"
         role="img"
       >
         <svg
@@ -4155,36 +4155,36 @@ exports[`renders components/input-number/demo/spinner.tsx correctly 1`] = `
 
 exports[`renders components/input-number/demo/status.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   style="width:100%"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-status-error ant-input-number-outlined"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-status-error sue-input-number-outlined"
       style="width:100%"
     >
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value=""
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -4205,13 +4205,13 @@ exports[`renders components/input-number/demo/status.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -4233,32 +4233,32 @@ exports[`renders components/input-number/demo/status.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-status-warning ant-input-number-outlined"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-status-warning sue-input-number-outlined"
       style="width:100%"
     >
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value=""
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -4279,13 +4279,13 @@ exports[`renders components/input-number/demo/status.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -4307,18 +4307,18 @@ exports[`renders components/input-number/demo/status.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-status-error ant-input-number-outlined"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-status-error sue-input-number-outlined"
       style="width:100%"
     >
       <div
-        class="ant-input-number-prefix"
+        class="sue-input-number-prefix"
       >
         <span
           aria-label="clock-circle"
-          class="anticon anticon-clock-circle"
+          class="sue-icon sue-icon-clock-circle"
           role="img"
         >
           <svg
@@ -4341,24 +4341,24 @@ exports[`renders components/input-number/demo/status.tsx correctly 1`] = `
       </div>
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value=""
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -4379,13 +4379,13 @@ exports[`renders components/input-number/demo/status.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -4407,18 +4407,18 @@ exports[`renders components/input-number/demo/status.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-status-warning ant-input-number-outlined"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-status-warning sue-input-number-outlined"
       style="width:100%"
     >
       <div
-        class="ant-input-number-prefix"
+        class="sue-input-number-prefix"
       >
         <span
           aria-label="clock-circle"
-          class="anticon anticon-clock-circle"
+          class="sue-icon sue-icon-clock-circle"
           role="img"
         >
           <svg
@@ -4441,24 +4441,24 @@ exports[`renders components/input-number/demo/status.tsx correctly 1`] = `
       </div>
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="1"
         value=""
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -4479,13 +4479,13 @@ exports[`renders components/input-number/demo/status.tsx correctly 1`] = `
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -4511,14 +4511,14 @@ exports[`renders components/input-number/demo/status.tsx correctly 1`] = `
 
 exports[`renders components/input-number/demo/style-class.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var acss-1tkizl6 ant-input-number-outlined acss-1tkizl6"
+    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var acss-1tkizl6 sue-input-number-outlined acss-1tkizl6"
   >
     <input
       autocomplete="off"
-      class="ant-input-number-input"
+      class="sue-input-number-input"
       placeholder="Object"
       role="spinbutton"
       step="1"
@@ -4526,18 +4526,18 @@ exports[`renders components/input-number/demo/style-class.tsx correctly 1`] = `
       value=""
     />
     <div
-      class="ant-input-number-actions"
+      class="sue-input-number-actions"
     >
       <span
         aria-disabled="false"
         aria-label="Increase Value"
-        class="ant-input-number-action ant-input-number-action-up"
+        class="sue-input-number-action sue-input-number-action-up"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="up"
-          class="anticon anticon-up"
+          class="sue-icon sue-icon-up"
           role="img"
         >
           <svg
@@ -4558,13 +4558,13 @@ exports[`renders components/input-number/demo/style-class.tsx correctly 1`] = `
       <span
         aria-disabled="false"
         aria-label="Decrease Value"
-        class="ant-input-number-action ant-input-number-action-down"
+        class="sue-input-number-action sue-input-number-action-down"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -4585,30 +4585,30 @@ exports[`renders components/input-number/demo/style-class.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var acss-1tkizl6 ant-input-number-outlined ant-input-number-lg acss-1tkizl6"
+    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var acss-1tkizl6 sue-input-number-outlined sue-input-number-lg acss-1tkizl6"
     style="background-color:rgba(250,250,250, 0.5);border-color:#722ed1"
   >
     <input
       autocomplete="off"
-      class="ant-input-number-input"
+      class="sue-input-number-input"
       placeholder="Function"
       role="spinbutton"
       step="1"
       value=""
     />
     <div
-      class="ant-input-number-actions"
+      class="sue-input-number-actions"
     >
       <span
         aria-disabled="false"
         aria-label="Increase Value"
-        class="ant-input-number-action ant-input-number-action-up"
+        class="sue-input-number-action sue-input-number-action-up"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="up"
-          class="anticon anticon-up"
+          class="sue-icon sue-icon-up"
           role="img"
         >
           <svg
@@ -4629,13 +4629,13 @@ exports[`renders components/input-number/demo/style-class.tsx correctly 1`] = `
       <span
         aria-disabled="false"
         aria-label="Decrease Value"
-        class="ant-input-number-action ant-input-number-action-down"
+        class="sue-input-number-action sue-input-number-action-down"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -4660,34 +4660,34 @@ exports[`renders components/input-number/demo/style-class.tsx correctly 1`] = `
 
 exports[`renders components/input-number/demo/variant.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
   style="gap:12px"
 >
   <div
-    class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     style="width:200px"
   >
     <input
       autocomplete="off"
-      class="ant-input-number-input"
+      class="sue-input-number-input"
       placeholder="Outlined"
       role="spinbutton"
       step="1"
       value=""
     />
     <div
-      class="ant-input-number-actions"
+      class="sue-input-number-actions"
     >
       <span
         aria-disabled="false"
         aria-label="Increase Value"
-        class="ant-input-number-action ant-input-number-action-up"
+        class="sue-input-number-action sue-input-number-action-up"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="up"
-          class="anticon anticon-up"
+          class="sue-icon sue-icon-up"
           role="img"
         >
           <svg
@@ -4708,13 +4708,13 @@ exports[`renders components/input-number/demo/variant.tsx correctly 1`] = `
       <span
         aria-disabled="false"
         aria-label="Decrease Value"
-        class="ant-input-number-action ant-input-number-action-down"
+        class="sue-input-number-action sue-input-number-action-down"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -4735,30 +4735,30 @@ exports[`renders components/input-number/demo/variant.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-filled"
+    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-filled"
     style="width:200px"
   >
     <input
       autocomplete="off"
-      class="ant-input-number-input"
+      class="sue-input-number-input"
       placeholder="Filled"
       role="spinbutton"
       step="1"
       value=""
     />
     <div
-      class="ant-input-number-actions"
+      class="sue-input-number-actions"
     >
       <span
         aria-disabled="false"
         aria-label="Increase Value"
-        class="ant-input-number-action ant-input-number-action-up"
+        class="sue-input-number-action sue-input-number-action-up"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="up"
-          class="anticon anticon-up"
+          class="sue-icon sue-icon-up"
           role="img"
         >
           <svg
@@ -4779,13 +4779,13 @@ exports[`renders components/input-number/demo/variant.tsx correctly 1`] = `
       <span
         aria-disabled="false"
         aria-label="Decrease Value"
-        class="ant-input-number-action ant-input-number-action-down"
+        class="sue-input-number-action sue-input-number-action-down"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -4806,30 +4806,30 @@ exports[`renders components/input-number/demo/variant.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-borderless"
+    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-borderless"
     style="width:200px"
   >
     <input
       autocomplete="off"
-      class="ant-input-number-input"
+      class="sue-input-number-input"
       placeholder="Borderless"
       role="spinbutton"
       step="1"
       value=""
     />
     <div
-      class="ant-input-number-actions"
+      class="sue-input-number-actions"
     >
       <span
         aria-disabled="false"
         aria-label="Increase Value"
-        class="ant-input-number-action ant-input-number-action-up"
+        class="sue-input-number-action sue-input-number-action-up"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="up"
-          class="anticon anticon-up"
+          class="sue-icon sue-icon-up"
           role="img"
         >
           <svg
@@ -4850,13 +4850,13 @@ exports[`renders components/input-number/demo/variant.tsx correctly 1`] = `
       <span
         aria-disabled="false"
         aria-label="Decrease Value"
-        class="ant-input-number-action ant-input-number-action-down"
+        class="sue-input-number-action sue-input-number-action-down"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -4877,30 +4877,30 @@ exports[`renders components/input-number/demo/variant.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-underlined"
+    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-underlined"
     style="width:200px"
   >
     <input
       autocomplete="off"
-      class="ant-input-number-input"
+      class="sue-input-number-input"
       placeholder="Underlined"
       role="spinbutton"
       step="1"
       value=""
     />
     <div
-      class="ant-input-number-actions"
+      class="sue-input-number-actions"
     >
       <span
         aria-disabled="false"
         aria-label="Increase Value"
-        class="ant-input-number-action ant-input-number-action-up"
+        class="sue-input-number-action sue-input-number-action-up"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="up"
-          class="anticon anticon-up"
+          class="sue-icon sue-icon-up"
           role="img"
         >
           <svg
@@ -4921,13 +4921,13 @@ exports[`renders components/input-number/demo/variant.tsx correctly 1`] = `
       <span
         aria-disabled="false"
         aria-label="Decrease Value"
-        class="ant-input-number-action ant-input-number-action-down"
+        class="sue-input-number-action sue-input-number-action-down"
         role="button"
         unselectable="on"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg

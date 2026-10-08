@@ -221,11 +221,18 @@ async function extractStyleText(customTheme?: (node: ReturnType<typeof h>) => Re
   return extractStyle(cache, { plain: true, types: 'style' })
 }
 
+function wrapSueLayer(css: string) {
+  const body = css.trim()
+  if (!body)
+    return ''
+  return `@layer sue {\n${body}\n}\n`
+}
+
 async function buildStyle() {
   const styleText = await extractStyleText()
   await fs.mkdir(path.dirname(distOutput), { recursive: true })
   await fs.rm(distOutput, { force: true })
-  await fs.writeFile(distOutput, styleText)
+  await fs.writeFile(distOutput, wrapSueLayer(styleText))
   console.log(`Style output saved to: ${distOutput}`)
 }
 

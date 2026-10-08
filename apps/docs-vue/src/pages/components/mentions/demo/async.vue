@@ -20,16 +20,21 @@ const loading = shallowRef(false)
 const users = shallowRef<SearchUser[]>([])
 let fetchId = 0
 
+const MOCK_USERS: SearchUser[] = [
+  { login: 'alice', avatar_url: '/demo/avatar.svg' },
+  { login: 'bob', avatar_url: '/demo/avatar-2.svg' },
+  { login: 'carol', avatar_url: '/demo/avatar-3.svg' },
+  { login: 'david', avatar_url: '/demo/avatar.svg' },
+  { login: 'ellen', avatar_url: '/demo/avatar-2.svg' },
+]
+
 async function fetchUsers(search: string): Promise<SearchUser[]> {
-  return fetch(`https://dummyjson.com/users/search?q=${encodeURIComponent(search)}`)
-    .then(res => res.json())
-    .then((res) => {
-      const items = Array.isArray(res?.users) ? res.users : []
-      return items.slice(0, 10).map((item: any) => ({
-        login: item.username ?? item.firstName ?? 'user',
-        avatar_url: item.image ?? '',
-      }))
-    })
+  const keyword = search.toLowerCase()
+  return new Promise((resolve) => {
+    window.setTimeout(() => {
+      resolve(MOCK_USERS.filter(user => user.login.includes(keyword)))
+    }, 240)
+  })
 }
 
 const debounceFetcher = debounce((search: string) => {

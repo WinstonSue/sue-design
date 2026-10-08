@@ -34,19 +34,19 @@ const useStyles = createStyles((props) => {
 });
 
 const imageList = [
-  'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg',
-  'https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg',
+  '/demo/logo.svg',
+  '/demo/logo-alt.svg',
 ];
 
 // you can download flipped and rotated image
-// https://codesandbox.io/s/zi-ding-yi-gong-ju-lan-antd-5-7-0-forked-c9jvmp
+
 const App: React.FC = () => {
   const { styles } = useStyles();
 
   const [current, setCurrent] = React.useState(0);
 
   // or you can download flipped and rotated image
-  // https://codesandbox.io/s/zi-ding-yi-gong-ju-lan-antd-5-7-0-forked-c9jvmp
+  
   const onDownload = () => {
     const url = imageList[current];
     const suffix = url.slice(url.lastIndexOf('.'));

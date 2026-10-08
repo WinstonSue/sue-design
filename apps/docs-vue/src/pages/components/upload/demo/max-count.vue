@@ -14,7 +14,7 @@ Limit files with `maxCount`. Will replace current one when `maxCount` is `1`.
 <template>
   <sue-space direction="vertical" style="width: 100%" size="large">
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       list-type="picture"
       :max-count="1"
     >
@@ -26,7 +26,7 @@ Limit files with `maxCount`. Will replace current one when `maxCount` is `1`.
       </sue-button>
     </sue-upload>
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       list-type="picture"
       :max-count="3"
       multiple

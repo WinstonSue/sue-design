@@ -46,7 +46,6 @@ const genSiderStyle: GenerateStyle<LayoutToken, CSSObject> = (token) => {
       [`${componentCls}-children`]: {
         height: '100%',
         // Hack for fixing margin collapse bug
-        // https://github.com/ant-design/ant-design/issues/7967
         // solution from https://stackoverflow.com/a/33132624/3040605
         marginTop: -0.1,
         paddingTop: 0.1,

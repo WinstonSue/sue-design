@@ -18,7 +18,7 @@ const Page: React.FC = () => {
   const showNotification = () => {
     notification.info({
       title: 'Notification topLeft',
-      description: 'Hello, Antdv Next!!',
+      description: 'Hello, Sue Design!!',
       placement: 'topLeft',
     });
   };

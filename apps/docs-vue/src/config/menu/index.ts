@@ -1,4 +1,4 @@
-import type { AntdvMenuItem } from './interface'
+import type { DocsMenuItem } from './interface'
 import { componentLocales } from './components'
 import { docsMenuLocales, docsMenus } from './docs'
 import { proLocales } from './pro'
@@ -11,7 +11,7 @@ const allLocales: MenuLocales = {
   ...proLocales,
 }
 
-function collectMenuKeys(items: AntdvMenuItem[]) {
+function collectMenuKeys(items: DocsMenuItem[]) {
   const result = new Set<string>()
   items.forEach((item) => {
     if (!item)
@@ -35,7 +35,7 @@ function pickLocales(keys: Set<string>) {
 
 export const menusMap: Record<string, {
   locales: MenuLocales
-  menus: AntdvMenuItem[]
+  menus: DocsMenuItem[]
 }> = Object.keys(docsMenus).reduce((acc, prefix) => {
   const menus = docsMenus[prefix] || []
   const menuKeys = collectMenuKeys(menus)
@@ -44,4 +44,4 @@ export const menusMap: Record<string, {
     menus,
   }
   return acc
-}, {} as Record<string, { locales: MenuLocales, menus: AntdvMenuItem[] }>)
+}, {} as Record<string, { locales: MenuLocales, menus: DocsMenuItem[] }>)

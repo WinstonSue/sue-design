@@ -1,6 +1,6 @@
 # Customize Theme
 
-Antdv Next allows you to customize our design tokens to satisfy UI diversity from business or brand requirements, including primary color, border radius, border color, etc.
+Sue Design allows you to customize our design tokens to satisfy UI diversity from business or brand requirements, including primary color, border radius, border color, etc.
 
 We provide a new way to customize themes. With CSS-in-JS, the ability of theming has also been enhanced, including but not limited to:
 
@@ -189,7 +189,7 @@ onBeforeUnmount(() => {
 
 ### Zero Runtime {#zero-runtime}
 
-We provide `zeroRuntime` mode to further improve application performance. When enabled, Antdv Next will no longer generate component styles at runtime, so you need to manually import the style files.
+We provide `zeroRuntime` mode to further improve application performance. When enabled, Sue Design will no longer generate component styles at runtime, so you need to manually import the style files.
 
 :::warning Notice
 This configuration is static and cannot be dynamically configured through `ConfigProvider`!
@@ -211,7 +211,7 @@ Configure the theme in `App.vue`:
 </template>
 ```
 
-`@sue/design-spec/reset.css` provides the global reset; `@sue/design-web-vue/dist/sue.css` contains all component styles, but does not include hashed className.
+`@sue/design-spec/reset.css` provides the global reset; `@sue/design-web-vue/dist/sue.css` contains all component styles, but does not include hashed className. The published file is already wrapped in `@layer sue`. Do not add `layer(sue)` when importing it.
 
 ### Switch Themes Dynamically
 
@@ -296,7 +296,7 @@ If you want to consume the Design Token under the current theme, we provide `use
 </template>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue' // or ant-design-vue
+import { theme } from '@sue/design-web-vue' // or @sue/design-web-vue
 
 const { useToken } = theme
 const { token } = useToken()
@@ -359,7 +359,7 @@ In Design Token, we provide a three-layer structure that is more suitable for th
 
 ### Seed Token
 
-Seed Token means the origin of all design intent. For example, we can change the theme color by changing `colorPrimary`, and the algorithm inside antd will automatically calculate and apply a series of corresponding colors according to the Seed Token:
+Seed Token means the origin of all design intent. For example, we can change the theme color by changing `colorPrimary`, and the algorithm inside Sue Design will automatically calculate and apply a series of corresponding colors according to the Seed Token:
 
 ```tsx
 const theme = {
@@ -425,7 +425,7 @@ const theme = {
 
 | Property | Description | Type | Default |
 | --- | --- | --- | --- |
-| `Component` (Can be any antd Component name like `Button`) | Modify Component Token or override Component used Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
+| `Component` (Can be any Sue Design Component name like `Button`) | Modify Component Token or override Component used Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
 
 > `algorithm` of component is `false` by default, which means tokens of component will only override global token. When it is set with `true`, the algorithm will be the same as global. You can also pass algorithm or Array of algorithm, and it will override algorithm of global.
 

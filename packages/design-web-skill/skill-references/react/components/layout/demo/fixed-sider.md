@@ -72,7 +72,7 @@ const App: React.FC = () => {
           </div>
         </Content>
         <Footer style={{ textAlign: 'center' }}>
-          Ant Design ©{currentYear} Created by Ant UED
+          Sue Design ©{currentYear} Created by Sue Design
         </Footer>
       </Layout>
     </Layout>

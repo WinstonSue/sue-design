@@ -1,5 +1,5 @@
 import pro from './pro'
-import antd from '@sue/design-web-vue'
+import sueDesign from '@sue/design-web-vue'
 import { createPinia } from 'pinia'
 import { createApp } from 'vue'
 import DocHeading from '@/components/docs/heading.vue'
@@ -21,7 +21,7 @@ const app = createApp(App)
 const pinia = createPinia()
 
 app.use(pinia)
-app.use(antd)
+app.use(sueDesign)
 app.use(pro)
 setupRouterGuard(router)
 app.use(router)

@@ -21,7 +21,7 @@ const SplitterDemo: React.FC<{ items?: PanelProps[] } & SplitterProps> = ({
 );
 
 const resizeSplitter = async () => {
-  triggerResize(document.body.querySelector('.ant-splitter')!);
+  triggerResize(document.body.querySelector('.sue-splitter')!);
   await waitFakeTimer();
 };
 
@@ -73,7 +73,7 @@ describe('Splitter lazy', () => {
 
     // mask should exist
     if (container) {
-      expect(container.querySelector('.ant-splitter-mask')).toBeTruthy();
+      expect(container.querySelector('.sue-splitter-mask')).toBeTruthy();
     }
 
     expect(onResize).not.toHaveBeenCalled();
@@ -128,17 +128,17 @@ describe('Splitter lazy', () => {
     await resizeSplitter();
 
     // Right
-    mockDrag(container.querySelector('.ant-splitter-bar-dragger')!, onResize, 1000, container);
+    mockDrag(container.querySelector('.sue-splitter-bar-dragger')!, onResize, 1000, container);
     expect(onResizeEnd).toHaveBeenCalledTimes(1);
     expect(onResizeEnd).toHaveBeenCalledWith([70, 30]);
 
     // Left
     onResize.mockReset();
-    mockDrag(container.querySelector('.ant-splitter-bar-dragger')!, onResize, -1000);
+    mockDrag(container.querySelector('.sue-splitter-bar-dragger')!, onResize, -1000);
     expect(onResizeEnd).toHaveBeenCalledWith([30, 70]);
 
     // mask should hide
-    expect(container.querySelector('.ant-splitter-mask')).toBeFalsy();
+    expect(container.querySelector('.sue-splitter-mask')).toBeFalsy();
   });
 
   it('should not move preview when adjacent panels have zero size', async () => {
@@ -155,7 +155,7 @@ describe('Splitter lazy', () => {
 
     await resizeSplitter();
 
-    const dragger = container.querySelector<HTMLElement>('.ant-splitter-bar-dragger')!;
+    const dragger = container.querySelector<HTMLElement>('.sue-splitter-bar-dragger')!;
     const downEvent = createEvent.mouseDown(dragger);
     Object.defineProperty(downEvent, 'pageX', { value: 0 });
     fireEvent(dragger, downEvent);
@@ -164,8 +164,8 @@ describe('Splitter lazy', () => {
     Object.defineProperty(moveEvent, 'pageX', { value: 1000 });
     fireEvent(window, moveEvent);
 
-    const preview = container.querySelector<HTMLElement>('.ant-splitter-bar-preview')!;
-    expect(preview.style.getPropertyValue('--ant-splitter-bar-preview-offset')).toBe('0px');
+    const preview = container.querySelector<HTMLElement>('.sue-splitter-bar-preview')!;
+    expect(preview.style.getPropertyValue('--sue-splitter-bar-preview-offset')).toBe('0px');
     expect(onResize).not.toHaveBeenCalled();
 
     fireEvent.mouseUp(window);
@@ -199,12 +199,12 @@ describe('Splitter lazy', () => {
     await resizeSplitter();
 
     // Right
-    mockTouchDrag(container.querySelector('.ant-splitter-bar-dragger')!, onResize, 1000);
+    mockTouchDrag(container.querySelector('.sue-splitter-bar-dragger')!, onResize, 1000);
     expect(onResizeEnd).toHaveBeenCalledWith([70, 30]);
 
     // Left
     onResize.mockReset();
-    mockTouchDrag(container.querySelector('.ant-splitter-bar-dragger')!, onResize, -1000);
+    mockTouchDrag(container.querySelector('.sue-splitter-bar-dragger')!, onResize, -1000);
     expect(onResizeEnd).toHaveBeenCalledWith([30, 70]);
   });
 
@@ -236,22 +236,22 @@ describe('Splitter lazy', () => {
     await resizeSplitter();
 
     // Drag Down
-    mockDrag(container.querySelector('.ant-splitter-bar-dragger')!, onResize, 1000);
+    mockDrag(container.querySelector('.sue-splitter-bar-dragger')!, onResize, 1000);
     expect(onResizeEnd).toHaveBeenCalledWith([70, 30]);
 
     // Drag Up
     onResize.mockReset();
-    mockDrag(container.querySelector('.ant-splitter-bar-dragger')!, onResize, -1000);
+    mockDrag(container.querySelector('.sue-splitter-bar-dragger')!, onResize, -1000);
     expect(onResizeEnd).toHaveBeenCalledWith([30, 70]);
 
     // Touch Drag Down
     onResize.mockReset();
-    mockTouchDrag(container.querySelector('.ant-splitter-bar-dragger')!, onResize, 1000);
+    mockTouchDrag(container.querySelector('.sue-splitter-bar-dragger')!, onResize, 1000);
     expect(onResizeEnd).toHaveBeenCalledWith([70, 30]);
 
     // Touch Drag Up
     onResize.mockReset();
-    mockTouchDrag(container.querySelector('.ant-splitter-bar-dragger')!, onResize, -1000);
+    mockTouchDrag(container.querySelector('.sue-splitter-bar-dragger')!, onResize, -1000);
     expect(onResizeEnd).toHaveBeenCalledWith([30, 70]);
   });
 });

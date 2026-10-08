@@ -76,8 +76,8 @@ describe('App', () => {
     expect(consumedConfig?.message).toStrictEqual({ maxCount: 1 });
     expect(consumedConfig?.notification).toStrictEqual({ maxCount: 2 });
 
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(1);
-    expect(document.querySelectorAll('.ant-notification-notice')).toHaveLength(2);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(1);
+    expect(document.querySelectorAll('.sue-notification-notice')).toHaveLength(2);
   });
 
   it('should be a merged config configured in nested app', async () => {
@@ -160,8 +160,8 @@ describe('App', () => {
     await waitFakeTimer();
 
     expect(consumedConfig?.notification).toStrictEqual(config);
-    expect(document.querySelector('.ant-notification-topRight')).not.toBeInTheDocument();
-    expect(document.querySelector('.ant-notification-bottomLeft')).toHaveStyle({
+    expect(document.querySelector('.sue-notification-topRight')).not.toBeInTheDocument();
+    expect(document.querySelector('.sue-notification-bottomLeft')).toHaveStyle({
       top: 'auto',
       left: '0px',
       bottom:
@@ -176,7 +176,7 @@ describe('App', () => {
         <div>test</div>
       </App>,
     );
-    expect(container.querySelector<HTMLDivElement>('.ant-app')).toHaveClass('test-class');
+    expect(container.querySelector<HTMLDivElement>('.sue-app')).toHaveClass('test-class');
   });
 
   it('support style', () => {
@@ -185,12 +185,11 @@ describe('App', () => {
         <div>test</div>
       </App>,
     );
-    expect(container.querySelector<HTMLDivElement>('.ant-app')).toHaveStyle(
+    expect(container.querySelector<HTMLDivElement>('.sue-app')).toHaveStyle(
       'color: rgb(0, 0, 255);',
     );
   });
 
-  // https://github.com/ant-design/ant-design/issues/41197#issuecomment-1465803061
   describe('restIcon style', () => {
     beforeEach(() => {
       Array.from(document.querySelectorAll('style')).forEach((style) => {
@@ -236,7 +235,7 @@ describe('App', () => {
         </App>,
       );
 
-      expect(container.querySelector('section.ant-app')).toBeTruthy();
+      expect(container.querySelector('section.sue-app')).toBeTruthy();
     });
 
     it('should warn if component is false and cssVarCls is not empty', () => {
@@ -247,7 +246,7 @@ describe('App', () => {
       );
 
       expect(errorSpy).toHaveBeenCalledWith(
-        'Warning: [antd: App] When using cssVar, ensure `component` is assigned a valid React component string.',
+        'Warning: [sue: App] When using cssVar, ensure `component` is assigned a valid React component string.',
       );
     });
 
@@ -256,7 +255,7 @@ describe('App', () => {
       render(<App ref={domRef} component={false} />);
 
       expect(errorSpy).toHaveBeenCalledWith(
-        'Warning: [antd: App] `ref` is not supported when `component` is `false`. Please provide a valid `component` instead.',
+        'Warning: [sue: App] `ref` is not supported when `component` is `false`. Please provide a valid `component` instead.',
       );
     });
 

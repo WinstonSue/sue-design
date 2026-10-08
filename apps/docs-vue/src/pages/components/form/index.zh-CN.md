@@ -77,8 +77,8 @@ coverDark: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*ylFATY6w-ygAAA
 | labelCol | label 标签布局，同 `Col` 组件，设置 `span` `offset` 值，如 `{span: 3, offset: 12}` 或 `sm: {span: 3, offset: 12}` | ColProps | - | - |
 | wrapperCol | 需要为输入控件设置布局样式时，使用该属性，用法同 labelCol | ColProps | - | - |
 | feedbackIcons | 当 `Form.Item` 有 `hasFeedback` 属性时可以自定义图标 | FeedbackIcons | - | - |
-| size | 设置字段组件的尺寸（仅限 antd 组件） | SizeType | - | - |
-| disabled | 设置表单组件禁用，仅对 antd 组件有效 | boolean | false | - |
+| size | 设置字段组件的尺寸（仅限 Sue Design 组件） | SizeType | - | - |
+| disabled | 设置表单组件禁用，仅对 Sue Design 组件有效 | boolean | false | - |
 | scrollToFirstError | 提交失败自动滚动到第一个错误字段 | ScrollFocusOptions \| boolean | false | - |
 | requiredMark | 必选样式，可以切换为必选或者可选展示样式。此为 Form 配置，Form.Item 无法单独配置 | RequiredMark | true | - |
 | variant | 表单内控件变体 | Variant | `outlined` | - |

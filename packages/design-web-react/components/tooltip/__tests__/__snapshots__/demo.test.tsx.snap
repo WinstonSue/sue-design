@@ -5,55 +5,55 @@ Array [
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented css-var-test-id"
+    class="sue-segmented css-var-test-id"
     role="radiogroup"
     style="margin-bottom:24px"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Show"
         >
           Show
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Hide"
         >
           Hide
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Center"
         >
           Center
@@ -62,14 +62,14 @@ Array [
     </div>
   </div>,
   <div
-    class="demo ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-center ant-flex-vertical"
+    class="demo sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center sue-flex-vertical"
   >
     <div
-      class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-center"
+      class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
       style="white-space:nowrap"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width:80px;margin:4px"
         type="button"
       >
@@ -78,7 +78,7 @@ Array [
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width:80px;margin:4px"
         type="button"
       >
@@ -87,7 +87,7 @@ Array [
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width:80px;margin:4px"
         type="button"
       >
@@ -97,14 +97,14 @@ Array [
       </button>
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between"
+      class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
       style="width:432px"
     >
       <div
-        class="ant-flex css-var-test-id ant-flex-align-center ant-flex-vertical"
+        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-vertical"
       >
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="width:80px;margin:4px"
           type="button"
         >
@@ -113,7 +113,7 @@ Array [
           </span>
         </button>
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="width:80px;margin:4px"
           type="button"
         >
@@ -122,7 +122,7 @@ Array [
           </span>
         </button>
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="width:80px;margin:4px"
           type="button"
         >
@@ -132,10 +132,10 @@ Array [
         </button>
       </div>
       <div
-        class="ant-flex css-var-test-id ant-flex-align-center ant-flex-vertical"
+        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-vertical"
       >
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="width:80px;margin:4px"
           type="button"
         >
@@ -144,7 +144,7 @@ Array [
           </span>
         </button>
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="width:80px;margin:4px"
           type="button"
         >
@@ -153,7 +153,7 @@ Array [
           </span>
         </button>
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="width:80px;margin:4px"
           type="button"
         >
@@ -164,11 +164,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-center"
+      class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
       style="white-space:nowrap"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width:80px;margin:4px"
         type="button"
       >
@@ -177,7 +177,7 @@ Array [
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width:80px;margin:4px"
         type="button"
       >
@@ -186,7 +186,7 @@ Array [
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width:80px;margin:4px"
         type="button"
       >
@@ -201,13 +201,13 @@ Array [
 
 exports[`renders components/tooltip/demo/arrow-point-at-center.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       type="button"
     >
       <span>
@@ -216,10 +216,10 @@ exports[`renders components/tooltip/demo/arrow-point-at-center.tsx correctly 1`]
     </button>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       type="button"
     >
       <span>
@@ -235,7 +235,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx correctly 1`] 
   style="display:flex;flex-direction:column;row-gap:16px"
 >
   <h5
-    class="ant-typography css-var-test-id"
+    class="sue-typography css-var-test-id"
   >
     With \`getPopupContainer\`
   </h5>
@@ -246,7 +246,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx correctly 1`] 
       style="width:200%;display:flex;flex-direction:column;align-items:center;row-gap:16px"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -254,7 +254,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx correctly 1`] 
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -264,7 +264,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx correctly 1`] 
     </div>
   </div>
   <h5
-    class="ant-typography css-var-test-id"
+    class="sue-typography css-var-test-id"
   >
     Without \`getPopupContainer\`
   </h5>
@@ -275,7 +275,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx correctly 1`] 
       style="width:200%;display:flex;flex-direction:column;align-items:center;row-gap:16px"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -283,7 +283,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx correctly 1`] 
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -304,30 +304,30 @@ exports[`renders components/tooltip/demo/basic.tsx correctly 1`] = `
 exports[`renders components/tooltip/demo/colorful.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Presets
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="flex-wrap:wrap"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -336,10 +336,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -348,10 +348,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -360,10 +360,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -372,10 +372,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -384,10 +384,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -396,10 +396,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -408,10 +408,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -420,10 +420,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -432,10 +432,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -444,10 +444,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -456,10 +456,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -468,10 +468,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -481,30 +481,30 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Custom
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="flex-wrap:wrap"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -513,10 +513,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -525,10 +525,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -537,10 +537,10 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -560,7 +560,7 @@ exports[`renders components/tooltip/demo/destroy-on-close.tsx correctly 1`] = `
 
 exports[`renders components/tooltip/demo/disabled.tsx correctly 1`] = `
 <button
-  class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
   type="button"
 >
   <span>
@@ -571,13 +571,13 @@ exports[`renders components/tooltip/demo/disabled.tsx correctly 1`] = `
 
 exports[`renders components/tooltip/demo/disabled-children.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       disabled=""
       type="button"
     >
@@ -587,10 +587,10 @@ exports[`renders components/tooltip/demo/disabled-children.tsx correctly 1`] = `
     </button>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <input
-      class="ant-input ant-input-disabled ant-input-outlined css-var-test-id ant-input-css-var"
+      class="sue-input sue-input-disabled sue-input-outlined css-var-test-id sue-input-css-var"
       disabled=""
       placeholder="disabled"
       type="text"
@@ -598,14 +598,14 @@ exports[`renders components/tooltip/demo/disabled-children.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined ant-input-number-without-controls ant-input-number-disabled"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined sue-input-number-without-controls sue-input-number-disabled"
     >
       <input
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         disabled=""
         role="spinbutton"
         step="1"
@@ -614,16 +614,16 @@ exports[`renders components/tooltip/demo/disabled-children.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <label
-      class="ant-checkbox-wrapper ant-checkbox-wrapper-disabled css-var-test-id ant-checkbox-css-var"
+      class="sue-checkbox-wrapper sue-checkbox-wrapper-disabled css-var-test-id sue-checkbox-css-var"
     >
       <span
-        class="ant-checkbox ant-wave-target ant-checkbox-disabled"
+        class="sue-checkbox sue-wave-target sue-checkbox-disabled"
       >
         <input
-          class="ant-checkbox-input"
+          class="sue-checkbox-input"
           disabled=""
           type="checkbox"
         />
@@ -631,16 +631,16 @@ exports[`renders components/tooltip/demo/disabled-children.tsx correctly 1`] = `
     </label>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility:visible"
         />
         <input
@@ -648,7 +648,7 @@ exports[`renders components/tooltip/demo/disabled-children.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           disabled=""
           id="test-id"
           readonly=""
@@ -658,11 +658,11 @@ exports[`renders components/tooltip/demo/disabled-children.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -687,14 +687,14 @@ exports[`renders components/tooltip/demo/disabled-children.tsx correctly 1`] = `
 
 exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
 <div
-  class="demo ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-center ant-flex-vertical"
+  class="demo sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center sue-flex-vertical"
 >
   <div
-    class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-center"
+    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
     style="white-space:nowrap"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       style="width:80px;margin:4px"
       type="button"
     >
@@ -703,7 +703,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
       </span>
     </button>
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       style="width:80px;margin:4px"
       type="button"
     >
@@ -712,7 +712,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
       </span>
     </button>
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       style="width:80px;margin:4px"
       type="button"
     >
@@ -722,14 +722,14 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
     </button>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between"
+    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
     style="width:432px"
   >
     <div
-      class="ant-flex css-var-test-id ant-flex-align-center ant-flex-vertical"
+      class="sue-flex css-var-test-id sue-flex-align-center sue-flex-vertical"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width:80px;margin:4px"
         type="button"
       >
@@ -738,7 +738,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width:80px;margin:4px"
         type="button"
       >
@@ -747,7 +747,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width:80px;margin:4px"
         type="button"
       >
@@ -757,10 +757,10 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
       </button>
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-align-center ant-flex-vertical"
+      class="sue-flex css-var-test-id sue-flex-align-center sue-flex-vertical"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width:80px;margin:4px"
         type="button"
       >
@@ -769,7 +769,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width:80px;margin:4px"
         type="button"
       >
@@ -778,7 +778,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         style="width:80px;margin:4px"
         type="button"
       >
@@ -789,11 +789,11 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-center"
+    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
     style="white-space:nowrap"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       style="width:80px;margin:4px"
       type="button"
     >
@@ -802,7 +802,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
       </span>
     </button>
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       style="width:80px;margin:4px"
       type="button"
     >
@@ -811,7 +811,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
       </span>
     </button>
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       style="width:80px;margin:4px"
       type="button"
     >
@@ -826,41 +826,41 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
 exports[`renders components/tooltip/demo/render-panel.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-tooltip-css-var css-var-test-id ant-tooltip ant-tooltip-pure ant-tooltip-placement-top ant-tooltip-pink"
+    class="sue-tooltip-css-var css-var-test-id sue-tooltip sue-tooltip-pure sue-tooltip-placement-top sue-tooltip-pink"
   >
     <div
-      class="ant-tooltip-arrow"
+      class="sue-tooltip-arrow"
     />
     <div
-      class="ant-tooltip-container"
+      class="sue-tooltip-container"
       role="tooltip"
     >
       Hello, Pink Pure Panel!
     </div>
   </div>,
   <div
-    class="ant-tooltip-css-var css-var-test-id ant-tooltip ant-tooltip-pure ant-tooltip-placement-top"
-    style="--ant-tooltip-arrow-background-color:#f50"
+    class="sue-tooltip-css-var css-var-test-id sue-tooltip sue-tooltip-pure sue-tooltip-placement-top"
+    style="--sue-tooltip-arrow-background-color:#f50"
   >
     <div
-      class="ant-tooltip-arrow"
+      class="sue-tooltip-arrow"
     />
     <div
-      class="ant-tooltip-container"
+      class="sue-tooltip-container"
       role="tooltip"
-      style="background:#f50;--ant-tooltip-overlay-color:#FFF"
+      style="background:#f50;--sue-tooltip-overlay-color:#FFF"
     >
       Hello, Customize Color Pure Panel!
     </div>
   </div>,
   <div
-    class="ant-tooltip-css-var css-var-test-id ant-tooltip ant-tooltip-pure ant-tooltip-placement-bottomLeft"
+    class="sue-tooltip-css-var css-var-test-id sue-tooltip sue-tooltip-pure sue-tooltip-placement-bottomLeft"
   >
     <div
-      class="ant-tooltip-arrow"
+      class="sue-tooltip-arrow"
     />
     <div
-      class="ant-tooltip-container"
+      class="sue-tooltip-container"
       role="tooltip"
       style="width:200px"
     >
@@ -872,13 +872,13 @@ Array [
 
 exports[`renders components/tooltip/demo/smooth-transition.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
 >
   <div
-    class="ant-flex css-var-test-id ant-flex-justify-center ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-justify-center sue-flex-gap-small"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -886,7 +886,7 @@ exports[`renders components/tooltip/demo/smooth-transition.tsx correctly 1`] = `
       </span>
     </button>
     <button
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -895,10 +895,10 @@ exports[`renders components/tooltip/demo/smooth-transition.tsx correctly 1`] = `
     </button>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-justify-center ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-justify-center sue-flex-gap-small"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -906,7 +906,7 @@ exports[`renders components/tooltip/demo/smooth-transition.tsx correctly 1`] = `
       </span>
     </button>
     <button
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
       type="button"
     >
       <span>
@@ -919,10 +919,10 @@ exports[`renders components/tooltip/demo/smooth-transition.tsx correctly 1`] = `
 
 exports[`renders components/tooltip/demo/style-class.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-gap-medium"
+  class="sue-flex css-var-test-id sue-flex-gap-medium"
 >
   <button
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -930,7 +930,7 @@ exports[`renders components/tooltip/demo/style-class.tsx correctly 1`] = `
     </span>
   </button>
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>

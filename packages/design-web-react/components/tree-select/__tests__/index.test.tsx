@@ -50,14 +50,14 @@ describe('TreeSelect', () => {
         </TreeSelect>,
       );
 
-      expect(container.querySelector('.ant-select-tree-treenode .bamboo')).toBeTruthy();
+      expect(container.querySelector('.sue-select-tree-treenode .bamboo')).toBeTruthy();
     });
   });
 
   it('should support notFoundContent', () => {
     const content = 'notFoundContent';
     const { container } = render(<TreeSelect treeIcon open notFoundContent={content} />);
-    expect(container.querySelector('.ant-select-empty')?.innerHTML).toBe(content);
+    expect(container.querySelector('.sue-select-empty')?.innerHTML).toBe(content);
   });
 
   it('support aria-*', async () => {
@@ -68,7 +68,7 @@ describe('TreeSelect', () => {
       />,
     );
     expect(
-      container.querySelector('.ant-select-tree-treenode-leaf-last')?.getAttribute('aria-label'),
+      container.querySelector('.sue-select-tree-treenode-leaf-last')?.getAttribute('aria-label'),
     ).toBe('label');
   });
 
@@ -110,11 +110,11 @@ describe('TreeSelect', () => {
       />,
     );
 
-    const selectRoot = container.querySelector('.ant-tree-select');
-    const prefix = container.querySelector('.ant-select-prefix');
-    const content = container.querySelector('.ant-select-content');
-    const suffix = container.querySelector('.ant-select-suffix');
-    const input = container.querySelector('.ant-select-input');
+    const selectRoot = container.querySelector('.sue-tree-select');
+    const prefix = container.querySelector('.sue-select-prefix');
+    const content = container.querySelector('.sue-select-content');
+    const suffix = container.querySelector('.sue-select-suffix');
+    const input = container.querySelector('.sue-select-input');
 
     expect(selectRoot).toHaveClass(customClassNames.root);
     expect(prefix).toHaveClass(customClassNames.prefix);
@@ -151,7 +151,7 @@ describe('TreeSelect', () => {
       />,
     );
 
-    const placeholder = container.querySelector('.ant-select-placeholder');
+    const placeholder = container.querySelector('.sue-select-placeholder');
 
     expect(placeholder).toHaveClass(customClassNames.placeholder);
     expect(placeholder).toHaveStyle(customStyles.placeholder);
@@ -212,11 +212,11 @@ describe('TreeSelect', () => {
       />,
     );
 
-    const selectedItem = container.querySelector('.ant-select-selection-item');
-    const itemContent = container.querySelector('.ant-select-selection-item-content');
-    const itemRemove = container.querySelector('.ant-select-selection-item-remove');
-    const popup = container.querySelector('.ant-tree-select-dropdown');
-    const itemTitle = container.querySelector('.ant-select-tree-title');
+    const selectedItem = container.querySelector('.sue-select-selection-item');
+    const itemContent = container.querySelector('.sue-select-selection-item-content');
+    const itemRemove = container.querySelector('.sue-select-selection-item-remove');
+    const popup = container.querySelector('.sue-tree-select-dropdown');
+    const itemTitle = container.querySelector('.sue-select-tree-title');
 
     expect(selectedItem).toHaveClass(customClassNames.item);
     expect(itemContent).toHaveClass(customClassNames.itemContent);
@@ -262,7 +262,7 @@ describe('TreeSelect', () => {
       </Space.Compact>,
     );
     const compactButton = container.querySelector('.test-button');
-    const popupElement = document.querySelector('.ant-select-dropdown');
+    const popupElement = document.querySelector('.sue-select-dropdown');
     // selector should have compact
     expect(compactButton).toBeInTheDocument();
     expect(compactButton!.className.includes('compact')).toBeTruthy();

@@ -35,7 +35,7 @@ const placeholderStyle = {
       Not Show in Drawer
     </sue-button>
   </sue-flex>
-  <sue-watermark content="Antdv Next">
+  <sue-watermark content="Sue Design">
     <sue-modal
       v-model:open="showModal"
       destroy-on-hidden
@@ -58,7 +58,7 @@ const placeholderStyle = {
       </div>
     </sue-drawer>
   </sue-watermark>
-  <sue-watermark content="Antdv Next" :inherit="false">
+  <sue-watermark content="Sue Design" :inherit="false">
     <sue-drawer
       v-model:open="showDrawer2"
       destroy-on-hidden

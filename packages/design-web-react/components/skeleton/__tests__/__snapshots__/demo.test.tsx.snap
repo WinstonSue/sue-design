@@ -2,17 +2,17 @@
 
 exports[`renders components/skeleton/demo/active.tsx correctly 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-active css-var-test-id"
+  class="sue-skeleton sue-skeleton-active css-var-test-id"
 >
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width:38%"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -26,17 +26,17 @@ exports[`renders components/skeleton/demo/active.tsx correctly 1`] = `
 
 exports[`renders components/skeleton/demo/basic.tsx correctly 1`] = `
 <div
-  class="ant-skeleton css-var-test-id"
+  class="sue-skeleton css-var-test-id"
 >
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width:38%"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -50,11 +50,11 @@ exports[`renders components/skeleton/demo/basic.tsx correctly 1`] = `
 
 exports[`renders components/skeleton/demo/children.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical css-var-test-id"
+  class="sue-space sue-space-vertical css-var-test-id"
   style="column-gap:16px;row-gap:16px;width:100%"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <h4
       style="margin-bottom:16px"
@@ -66,10 +66,10 @@ exports[`renders components/skeleton/demo/children.tsx correctly 1`] = `
     </p>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       type="button"
     >
       <span>
@@ -82,24 +82,24 @@ exports[`renders components/skeleton/demo/children.tsx correctly 1`] = `
 
 exports[`renders components/skeleton/demo/complex.tsx correctly 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-with-avatar css-var-test-id"
+  class="sue-skeleton sue-skeleton-with-avatar css-var-test-id"
 >
   <div
-    class="ant-skeleton-header"
+    class="sue-skeleton-header"
   >
     <span
-      class="ant-skeleton-avatar ant-skeleton-avatar-lg ant-skeleton-avatar-circle"
+      class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-circle"
     />
   </div>
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width:50%"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -112,17 +112,17 @@ exports[`renders components/skeleton/demo/complex.tsx correctly 1`] = `
 
 exports[`renders components/skeleton/demo/componentToken.tsx correctly 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-active css-var-test-id"
+  class="sue-skeleton sue-skeleton-active css-var-test-id"
 >
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width:38%"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -136,73 +136,73 @@ exports[`renders components/skeleton/demo/componentToken.tsx correctly 1`] = `
 
 exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-skeleton ant-skeleton-element css-var-test-id"
+        class="sue-skeleton sue-skeleton-element css-var-test-id"
       >
         <span
-          class="ant-skeleton-button"
+          class="sue-skeleton-button"
         />
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-skeleton ant-skeleton-element css-var-test-id"
+        class="sue-skeleton sue-skeleton-element css-var-test-id"
       >
         <span
-          class="ant-skeleton-avatar ant-skeleton-avatar-circle"
+          class="sue-skeleton-avatar sue-skeleton-avatar-circle"
         />
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-skeleton ant-skeleton-element css-var-test-id"
+        class="sue-skeleton sue-skeleton-element css-var-test-id"
       >
         <span
-          class="ant-skeleton-input"
+          class="sue-skeleton-input"
         />
       </div>
     </div>
   </div>
   <div
-    class="ant-skeleton ant-skeleton-element css-var-test-id"
+    class="sue-skeleton sue-skeleton-element css-var-test-id"
   >
     <span
-      class="ant-skeleton-button"
+      class="sue-skeleton-button"
     />
   </div>
   <div
-    class="ant-skeleton ant-skeleton-element css-var-test-id"
+    class="sue-skeleton sue-skeleton-element css-var-test-id"
   >
     <span
-      class="ant-skeleton-input"
+      class="sue-skeleton-input"
     />
   </div>
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-skeleton ant-skeleton-element css-var-test-id"
+        class="sue-skeleton sue-skeleton-element css-var-test-id"
       >
         <div
-          class="ant-skeleton-image"
+          class="sue-skeleton-image"
         >
           <svg
-            class="ant-skeleton-image-svg"
+            class="sue-skeleton-image-svg"
             viewBox="0 0 1098 1024"
             xmlns="http://www.w3.org/2000/svg"
           >
@@ -210,7 +210,7 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
               Image placeholder
             </title>
             <path
-              class="ant-skeleton-image-path"
+              class="sue-skeleton-image-path"
               d="M365.7 329.1q0 45.8-32 77.7t-77.7 32-77.7-32-32-77.7 32-77.6 77.7-32 77.7 32 32 77.6M951 548.6v256H146.3V694.9L329 512l91.5 91.4L713 311zm54.8-402.3H91.4q-7.4 0-12.8 5.4T73 164.6v694.8q0 7.5 5.5 12.9t12.8 5.4h914.3q7.5 0 12.9-5.4t5.4-12.9V164.6q0-7.5-5.4-12.9t-12.9-5.4m91.4 18.3v694.8q0 37.8-26.8 64.6t-64.6 26.9H91.4q-37.7 0-64.6-26.9T0 859.4V164.6q0-37.8 26.8-64.6T91.4 73h914.3q37.8 0 64.6 26.9t26.8 64.6"
             />
           </svg>
@@ -218,29 +218,29 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-skeleton ant-skeleton-element css-var-test-id"
+        class="sue-skeleton sue-skeleton-element css-var-test-id"
       >
         <div
-          class="ant-skeleton-node"
+          class="sue-skeleton-node"
           style="width:160px"
         />
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-skeleton ant-skeleton-element css-var-test-id"
+        class="sue-skeleton sue-skeleton-element css-var-test-id"
       >
         <div
-          class="ant-skeleton-node"
+          class="sue-skeleton-node"
         >
           <span
             aria-label="dot-chart"
-            class="anticon anticon-dot-chart"
+            class="sue-icon sue-icon-dot-chart"
             role="img"
             style="font-size:40px;color:#bfbfbf"
           >
@@ -263,28 +263,28 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />
   <form
-    class="ant-form ant-form-inline css-var-test-id ant-form-css-var"
+    class="sue-form sue-form-inline css-var-test-id sue-form-css-var"
     style="margin:16px 0"
   >
     <div
-      class="ant-space ant-space-horizontal ant-space-align-center css-var-test-id"
+      class="sue-space sue-space-horizontal sue-space-align-center css-var-test-id"
       style="flex-wrap:wrap;column-gap:16px;row-gap:16px"
     >
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <div
-          class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-inline"
+          class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-inline"
         >
           <div
-            class="ant-row ant-form-item-row css-var-test-id"
+            class="sue-row sue-form-item-row css-var-test-id"
           >
             <div
-              class="ant-col ant-form-item-label css-var-test-id"
+              class="sue-col sue-form-item-label css-var-test-id"
             >
               <label
                 class=""
@@ -294,31 +294,31 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
               </label>
             </div>
             <div
-              class="ant-col ant-form-item-control css-var-test-id"
+              class="sue-col sue-form-item-control css-var-test-id"
             >
               <div
-                class="ant-form-item-control-input"
+                class="sue-form-item-control-input"
               >
                 <div
-                  class="ant-form-item-control-input-content"
+                  class="sue-form-item-control-input-content"
                 >
                   <button
                     aria-checked="false"
-                    class="ant-switch css-var-test-id"
+                    class="sue-switch css-var-test-id"
                     role="switch"
                     type="button"
                   >
                     <div
-                      class="ant-switch-handle"
+                      class="sue-switch-handle"
                     />
                     <span
-                      class="ant-switch-inner"
+                      class="sue-switch-inner"
                     >
                       <span
-                        class="ant-switch-inner-checked"
+                        class="sue-switch-inner-checked"
                       />
                       <span
-                        class="ant-switch-inner-unchecked"
+                        class="sue-switch-inner-unchecked"
                       />
                     </span>
                   </button>
@@ -329,16 +329,16 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <div
-          class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-inline"
+          class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-inline"
         >
           <div
-            class="ant-row ant-form-item-row css-var-test-id"
+            class="sue-row sue-form-item-row css-var-test-id"
           >
             <div
-              class="ant-col ant-form-item-label css-var-test-id"
+              class="sue-col sue-form-item-label css-var-test-id"
             >
               <label
                 class=""
@@ -348,31 +348,31 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
               </label>
             </div>
             <div
-              class="ant-col ant-form-item-control css-var-test-id"
+              class="sue-col sue-form-item-control css-var-test-id"
             >
               <div
-                class="ant-form-item-control-input"
+                class="sue-form-item-control-input"
               >
                 <div
-                  class="ant-form-item-control-input-content"
+                  class="sue-form-item-control-input-content"
                 >
                   <button
                     aria-checked="false"
-                    class="ant-switch css-var-test-id"
+                    class="sue-switch css-var-test-id"
                     role="switch"
                     type="button"
                   >
                     <div
-                      class="ant-switch-handle"
+                      class="sue-switch-handle"
                     />
                     <span
-                      class="ant-switch-inner"
+                      class="sue-switch-inner"
                     >
                       <span
-                        class="ant-switch-inner-checked"
+                        class="sue-switch-inner-checked"
                       />
                       <span
-                        class="ant-switch-inner-unchecked"
+                        class="sue-switch-inner-unchecked"
                       />
                     </span>
                   </button>
@@ -383,16 +383,16 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <div
-          class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-inline"
+          class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-inline"
         >
           <div
-            class="ant-row ant-form-item-row css-var-test-id"
+            class="sue-row sue-form-item-row css-var-test-id"
           >
             <div
-              class="ant-col ant-form-item-label css-var-test-id"
+              class="sue-col sue-form-item-label css-var-test-id"
             >
               <label
                 class=""
@@ -402,72 +402,72 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
               </label>
             </div>
             <div
-              class="ant-col ant-form-item-control css-var-test-id"
+              class="sue-col sue-form-item-control css-var-test-id"
             >
               <div
-                class="ant-form-item-control-input"
+                class="sue-form-item-control-input"
               >
                 <div
-                  class="ant-form-item-control-input-content"
+                  class="sue-form-item-control-input-content"
                 >
                   <div
-                    class="ant-radio-group ant-radio-group-outline css-var-test-id ant-radio-css-var"
+                    class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
                     role="radiogroup"
                   >
                     <label
-                      class="ant-radio-button-wrapper ant-radio-button-wrapper-in-form-item css-var-test-id ant-radio-css-var"
+                      class="sue-radio-button-wrapper sue-radio-button-wrapper-in-form-item css-var-test-id sue-radio-css-var"
                     >
                       <span
-                        class="ant-radio-button"
+                        class="sue-radio-button"
                       >
                         <input
-                          class="ant-radio-button-input"
+                          class="sue-radio-button-input"
                           name="test-id"
                           type="radio"
                           value="large"
                         />
                       </span>
                       <span
-                        class="ant-radio-button-label"
+                        class="sue-radio-button-label"
                       >
                         Large
                       </span>
                     </label>
                     <label
-                      class="ant-radio-button-wrapper ant-radio-button-wrapper-checked ant-radio-button-wrapper-in-form-item css-var-test-id ant-radio-css-var"
+                      class="sue-radio-button-wrapper sue-radio-button-wrapper-checked sue-radio-button-wrapper-in-form-item css-var-test-id sue-radio-css-var"
                     >
                       <span
-                        class="ant-radio-button ant-radio-button-checked"
+                        class="sue-radio-button sue-radio-button-checked"
                       >
                         <input
                           checked=""
-                          class="ant-radio-button-input"
+                          class="sue-radio-button-input"
                           name="test-id"
                           type="radio"
                           value="medium"
                         />
                       </span>
                       <span
-                        class="ant-radio-button-label"
+                        class="sue-radio-button-label"
                       >
                         Medium
                       </span>
                     </label>
                     <label
-                      class="ant-radio-button-wrapper ant-radio-button-wrapper-in-form-item css-var-test-id ant-radio-css-var"
+                      class="sue-radio-button-wrapper sue-radio-button-wrapper-in-form-item css-var-test-id sue-radio-css-var"
                     >
                       <span
-                        class="ant-radio-button"
+                        class="sue-radio-button"
                       >
                         <input
-                          class="ant-radio-button-input"
+                          class="sue-radio-button-input"
                           name="test-id"
                           type="radio"
                           value="small"
                         />
                       </span>
                       <span
-                        class="ant-radio-button-label"
+                        class="sue-radio-button-label"
                       >
                         Small
                       </span>
@@ -480,16 +480,16 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <div
-          class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-inline"
+          class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-inline"
         >
           <div
-            class="ant-row ant-form-item-row css-var-test-id"
+            class="sue-row sue-form-item-row css-var-test-id"
           >
             <div
-              class="ant-col ant-form-item-label css-var-test-id"
+              class="sue-col sue-form-item-label css-var-test-id"
             >
               <label
                 class=""
@@ -499,91 +499,91 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
               </label>
             </div>
             <div
-              class="ant-col ant-form-item-control css-var-test-id"
+              class="sue-col sue-form-item-control css-var-test-id"
             >
               <div
-                class="ant-form-item-control-input"
+                class="sue-form-item-control-input"
               >
                 <div
-                  class="ant-form-item-control-input-content"
+                  class="sue-form-item-control-input-content"
                 >
                   <div
-                    class="ant-radio-group ant-radio-group-outline css-var-test-id ant-radio-css-var"
+                    class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
                     role="radiogroup"
                   >
                     <label
-                      class="ant-radio-button-wrapper ant-radio-button-wrapper-checked ant-radio-button-wrapper-in-form-item css-var-test-id ant-radio-css-var"
+                      class="sue-radio-button-wrapper sue-radio-button-wrapper-checked sue-radio-button-wrapper-in-form-item css-var-test-id sue-radio-css-var"
                     >
                       <span
-                        class="ant-radio-button ant-radio-button-checked"
+                        class="sue-radio-button sue-radio-button-checked"
                       >
                         <input
                           checked=""
-                          class="ant-radio-button-input"
+                          class="sue-radio-button-input"
                           name="test-id"
                           type="radio"
                           value="default"
                         />
                       </span>
                       <span
-                        class="ant-radio-button-label"
+                        class="sue-radio-button-label"
                       >
                         Default
                       </span>
                     </label>
                     <label
-                      class="ant-radio-button-wrapper ant-radio-button-wrapper-in-form-item css-var-test-id ant-radio-css-var"
+                      class="sue-radio-button-wrapper sue-radio-button-wrapper-in-form-item css-var-test-id sue-radio-css-var"
                     >
                       <span
-                        class="ant-radio-button"
+                        class="sue-radio-button"
                       >
                         <input
-                          class="ant-radio-button-input"
+                          class="sue-radio-button-input"
                           name="test-id"
                           type="radio"
                           value="square"
                         />
                       </span>
                       <span
-                        class="ant-radio-button-label"
+                        class="sue-radio-button-label"
                       >
                         Square
                       </span>
                     </label>
                     <label
-                      class="ant-radio-button-wrapper ant-radio-button-wrapper-in-form-item css-var-test-id ant-radio-css-var"
+                      class="sue-radio-button-wrapper sue-radio-button-wrapper-in-form-item css-var-test-id sue-radio-css-var"
                     >
                       <span
-                        class="ant-radio-button"
+                        class="sue-radio-button"
                       >
                         <input
-                          class="ant-radio-button-input"
+                          class="sue-radio-button-input"
                           name="test-id"
                           type="radio"
                           value="round"
                         />
                       </span>
                       <span
-                        class="ant-radio-button-label"
+                        class="sue-radio-button-label"
                       >
                         Round
                       </span>
                     </label>
                     <label
-                      class="ant-radio-button-wrapper ant-radio-button-wrapper-in-form-item css-var-test-id ant-radio-css-var"
+                      class="sue-radio-button-wrapper sue-radio-button-wrapper-in-form-item css-var-test-id sue-radio-css-var"
                     >
                       <span
-                        class="ant-radio-button"
+                        class="sue-radio-button"
                       >
                         <input
-                          class="ant-radio-button-input"
+                          class="sue-radio-button-input"
                           name="test-id"
                           type="radio"
                           value="circle"
                         />
                       </span>
                       <span
-                        class="ant-radio-button-label"
+                        class="sue-radio-button-label"
                       >
                         Circle
                       </span>
@@ -596,16 +596,16 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <div
-          class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-inline"
+          class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-inline"
         >
           <div
-            class="ant-row ant-form-item-row css-var-test-id"
+            class="sue-row sue-form-item-row css-var-test-id"
           >
             <div
-              class="ant-col ant-form-item-label css-var-test-id"
+              class="sue-col sue-form-item-label css-var-test-id"
             >
               <label
                 class=""
@@ -615,53 +615,53 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
               </label>
             </div>
             <div
-              class="ant-col ant-form-item-control css-var-test-id"
+              class="sue-col sue-form-item-control css-var-test-id"
             >
               <div
-                class="ant-form-item-control-input"
+                class="sue-form-item-control-input"
               >
                 <div
-                  class="ant-form-item-control-input-content"
+                  class="sue-form-item-control-input-content"
                 >
                   <div
-                    class="ant-radio-group ant-radio-group-outline css-var-test-id ant-radio-css-var"
+                    class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
                     role="radiogroup"
                   >
                     <label
-                      class="ant-radio-button-wrapper ant-radio-button-wrapper-in-form-item css-var-test-id ant-radio-css-var"
+                      class="sue-radio-button-wrapper sue-radio-button-wrapper-in-form-item css-var-test-id sue-radio-css-var"
                     >
                       <span
-                        class="ant-radio-button"
+                        class="sue-radio-button"
                       >
                         <input
-                          class="ant-radio-button-input"
+                          class="sue-radio-button-input"
                           name="test-id"
                           type="radio"
                           value="square"
                         />
                       </span>
                       <span
-                        class="ant-radio-button-label"
+                        class="sue-radio-button-label"
                       >
                         Square
                       </span>
                     </label>
                     <label
-                      class="ant-radio-button-wrapper ant-radio-button-wrapper-checked ant-radio-button-wrapper-in-form-item css-var-test-id ant-radio-css-var"
+                      class="sue-radio-button-wrapper sue-radio-button-wrapper-checked sue-radio-button-wrapper-in-form-item css-var-test-id sue-radio-css-var"
                     >
                       <span
-                        class="ant-radio-button ant-radio-button-checked"
+                        class="sue-radio-button sue-radio-button-checked"
                       >
                         <input
                           checked=""
-                          class="ant-radio-button-input"
+                          class="sue-radio-button-input"
                           name="test-id"
                           type="radio"
                           value="circle"
                         />
                       </span>
                       <span
-                        class="ant-radio-button-label"
+                        class="sue-radio-button-label"
                       >
                         Circle
                       </span>
@@ -682,61 +682,61 @@ exports[`renders components/skeleton/demo/list.tsx correctly 1`] = `
 Array [
   <button
     aria-checked="false"
-    class="ant-switch css-var-test-id"
+    class="sue-switch css-var-test-id"
     role="switch"
     style="margin-bottom:16px"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       />
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       />
     </span>
   </button>,
   <div
-    class="ant-list ant-list-vertical ant-list-lg ant-list-split css-var-test-id"
+    class="sue-list sue-list-vertical sue-list-lg sue-list-split css-var-test-id"
   >
     <div
       aria-busy="false"
       aria-live="polite"
-      class="ant-spin css-var-test-id"
+      class="sue-spin css-var-test-id"
     >
       <div
-        class="ant-spin-container"
+        class="sue-spin-container"
       >
         <ul
-          class="ant-list-items ant-list-container css-var-test-id"
+          class="sue-list-items sue-list-container css-var-test-id"
         >
           <li
-            class="ant-list-item ant-list-item-no-flex"
+            class="sue-list-item sue-list-item-no-flex"
           >
             <div
-              class="ant-skeleton ant-skeleton-with-avatar ant-skeleton-active css-var-test-id"
+              class="sue-skeleton sue-skeleton-with-avatar sue-skeleton-active css-var-test-id"
             >
               <div
-                class="ant-skeleton-header"
+                class="sue-skeleton-header"
               >
                 <span
-                  class="ant-skeleton-avatar ant-skeleton-avatar-lg ant-skeleton-avatar-circle"
+                  class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-circle"
                 />
               </div>
               <div
-                class="ant-skeleton-section"
+                class="sue-skeleton-section"
               >
                 <h3
-                  class="ant-skeleton-title"
+                  class="sue-skeleton-title"
                   style="width:50%"
                 />
                 <ul
-                  class="ant-skeleton-paragraph"
+                  class="sue-skeleton-paragraph"
                 >
                   <li />
                   <li />
@@ -745,27 +745,27 @@ Array [
             </div>
           </li>
           <li
-            class="ant-list-item ant-list-item-no-flex"
+            class="sue-list-item sue-list-item-no-flex"
           >
             <div
-              class="ant-skeleton ant-skeleton-with-avatar ant-skeleton-active css-var-test-id"
+              class="sue-skeleton sue-skeleton-with-avatar sue-skeleton-active css-var-test-id"
             >
               <div
-                class="ant-skeleton-header"
+                class="sue-skeleton-header"
               >
                 <span
-                  class="ant-skeleton-avatar ant-skeleton-avatar-lg ant-skeleton-avatar-circle"
+                  class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-circle"
                 />
               </div>
               <div
-                class="ant-skeleton-section"
+                class="sue-skeleton-section"
               >
                 <h3
-                  class="ant-skeleton-title"
+                  class="sue-skeleton-title"
                   style="width:50%"
                 />
                 <ul
-                  class="ant-skeleton-paragraph"
+                  class="sue-skeleton-paragraph"
                 >
                   <li />
                   <li />
@@ -774,27 +774,27 @@ Array [
             </div>
           </li>
           <li
-            class="ant-list-item ant-list-item-no-flex"
+            class="sue-list-item sue-list-item-no-flex"
           >
             <div
-              class="ant-skeleton ant-skeleton-with-avatar ant-skeleton-active css-var-test-id"
+              class="sue-skeleton sue-skeleton-with-avatar sue-skeleton-active css-var-test-id"
             >
               <div
-                class="ant-skeleton-header"
+                class="sue-skeleton-header"
               >
                 <span
-                  class="ant-skeleton-avatar ant-skeleton-avatar-lg ant-skeleton-avatar-circle"
+                  class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-circle"
                 />
               </div>
               <div
-                class="ant-skeleton-section"
+                class="sue-skeleton-section"
               >
                 <h3
-                  class="ant-skeleton-title"
+                  class="sue-skeleton-title"
                   style="width:50%"
                 />
                 <ul
-                  class="ant-skeleton-paragraph"
+                  class="sue-skeleton-paragraph"
                 >
                   <li />
                   <li />
@@ -811,41 +811,41 @@ Array [
 
 exports[`renders components/skeleton/demo/style-class.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-gap-medium"
+  class="sue-flex css-var-test-id sue-flex-gap-medium"
 >
   <div
-    class="ant-skeleton ant-skeleton-with-avatar acss-1nr40md css-var-test-id"
+    class="sue-skeleton sue-skeleton-with-avatar acss-1nr40md css-var-test-id"
   >
     <div
-      class="acss-wwk8k0 ant-skeleton-header"
+      class="acss-wwk8k0 sue-skeleton-header"
     >
       <span
-        class="ant-skeleton-avatar ant-skeleton-avatar-lg ant-skeleton-avatar-square"
+        class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-square"
         style="border:1px solid #aaa"
       />
     </div>
     <div
-      class="ant-skeleton-section"
+      class="sue-skeleton-section"
     >
       <h3
-        class="ant-skeleton-title"
+        class="sue-skeleton-title"
         style="border:1px solid #aaa"
       />
     </div>
   </div>
   <div
-    class="ant-skeleton ant-skeleton-active acss-1nr40md css-var-test-id"
+    class="sue-skeleton sue-skeleton-active acss-1nr40md css-var-test-id"
     style="border:1px solid rgba(229, 243, 254, 0.3)"
   >
     <div
-      class="ant-skeleton-section"
+      class="sue-skeleton-section"
     >
       <h3
-        class="ant-skeleton-title"
+        class="sue-skeleton-title"
         style="width:38%;background-color:rgba(229, 243, 254, 0.5);height:20px;border-radius:20px"
       />
       <ul
-        class="ant-skeleton-paragraph acss-7yt14g"
+        class="sue-skeleton-paragraph acss-7yt14g"
       >
         <li />
         <li />

@@ -137,7 +137,7 @@ export const genBaseStyle: GenerateStyle<CollapseToken, CSSObject> = (token) => 
         },
 
         [`> ${componentCls}-header`]: {
-          position: 'relative', // Compatible with old version of antd, should remove in next version
+          position: 'relative', // Compatible with old version of Sue Design, should remove in next version
           display: 'flex',
           flexWrap: 'nowrap',
           alignItems: 'flex-start',

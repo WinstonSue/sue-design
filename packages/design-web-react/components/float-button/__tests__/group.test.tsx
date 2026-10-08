@@ -26,7 +26,7 @@ describe('FloatButtonGroup', () => {
         <FloatButton />
       </FloatButton.Group>,
     );
-    expect(container.querySelectorAll(`.ant-float-btn-${defaultShape}`)).toHaveLength(3);
+    expect(container.querySelectorAll(`.sue-float-btn-${defaultShape}`)).toHaveLength(3);
     rerender(
       <FloatButton.Group shape={squareShape}>
         <FloatButton />
@@ -34,7 +34,7 @@ describe('FloatButtonGroup', () => {
         <FloatButton />
       </FloatButton.Group>,
     );
-    expect(container.querySelectorAll(`.ant-float-btn-${squareShape}`)).toHaveLength(3);
+    expect(container.querySelectorAll(`.sue-float-btn-${squareShape}`)).toHaveLength(3);
   });
   it('support onOpenChange for click', () => {
     const onOpenChange = jest.fn();
@@ -45,7 +45,7 @@ describe('FloatButtonGroup', () => {
         <FloatButton />
       </FloatButton.Group>,
     );
-    fireEvent.click(container.querySelector('.ant-float-btn')!);
+    fireEvent.click(container.querySelector('.sue-float-btn')!);
     expect(onOpenChange).toHaveBeenCalled();
   });
   it('support onOpenChange for hover', () => {
@@ -57,8 +57,8 @@ describe('FloatButtonGroup', () => {
         <FloatButton />
       </FloatButton.Group>,
     );
-    fireEvent.mouseEnter(container.querySelector('.ant-float-btn-group')!);
-    fireEvent.mouseLeave(container.querySelector('.ant-float-btn-group')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-float-btn-group')!);
+    fireEvent.mouseLeave(container.querySelector('.sue-float-btn-group')!);
     expect(onOpenChange).toHaveBeenCalled();
   });
   it('should not trigger open when hover menu is disabled', () => {
@@ -69,7 +69,7 @@ describe('FloatButtonGroup', () => {
         <FloatButton />
       </FloatButton.Group>,
     );
-    const group = container.querySelector('.ant-float-btn-group')!;
+    const group = container.querySelector('.sue-float-btn-group')!;
 
     fireEvent.mouseEnter(group);
     fireEvent.mouseLeave(group);
@@ -83,8 +83,8 @@ describe('FloatButtonGroup', () => {
         </FloatButton.Group>
       </ConfigProvider>,
     );
-    fireEvent.mouseEnter(container.querySelector('.ant-float-btn-group')!);
-    fireEvent.mouseLeave(container.querySelector('.ant-float-btn-group')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-float-btn-group')!);
+    fireEvent.mouseLeave(container.querySelector('.sue-float-btn-group')!);
     expect(onOpenChange).not.toHaveBeenCalled();
   });
   it('support click floatButtonGroup not close', () => {
@@ -96,8 +96,8 @@ describe('FloatButtonGroup', () => {
         <FloatButton />
       </FloatButton.Group>,
     );
-    fireEvent.click(container.querySelector('.ant-float-btn')!);
-    fireEvent.click(container.querySelector('.ant-float-btn-group')!);
+    fireEvent.click(container.querySelector('.sue-float-btn')!);
+    fireEvent.click(container.querySelector('.sue-float-btn-group')!);
     expect(onOpenChange).toHaveBeenCalledTimes(1);
   });
   it('support click out auto close', () => {
@@ -109,7 +109,7 @@ describe('FloatButtonGroup', () => {
         <FloatButton />
       </FloatButton.Group>,
     );
-    fireEvent.click(container.querySelector('.ant-float-btn')!);
+    fireEvent.click(container.querySelector('.sue-float-btn')!);
     fireEvent.click(container);
     expect(onOpenChange).toHaveBeenCalledTimes(2);
   });
@@ -125,8 +125,8 @@ describe('FloatButtonGroup', () => {
       </FloatButton.Group>,
     );
     const floatButton = container
-      .querySelector('.ant-float-btn-group')!
-      .querySelector('.ant-float-btn');
+      .querySelector('.sue-float-btn-group')!
+      .querySelector('.sue-float-btn');
     fireEvent.click(floatButton!);
     expect(onClick).toHaveBeenCalled();
   });
@@ -140,8 +140,8 @@ describe('FloatButtonGroup', () => {
         <FloatButton onClick={onClick2} />
       </FloatButton.Group>,
     );
-    fireEvent.click(container.querySelector('.ant-float-btn')!);
-    fireEvent.click(container.querySelector('.ant-float-btn-group')!);
+    fireEvent.click(container.querySelector('.sue-float-btn')!);
+    fireEvent.click(container.querySelector('.sue-float-btn-group')!);
     expect(onClick).toHaveBeenCalled();
     expect(onClick2).not.toHaveBeenCalled();
   });
@@ -165,7 +165,7 @@ describe('FloatButtonGroup', () => {
       </FloatButton.Group>,
     );
     expect(warnSpy).toHaveBeenCalledWith(
-      'Warning: [antd: FloatButton.Group] `open` need to be used together with `trigger`',
+      'Warning: [sue: FloatButton.Group] `open` need to be used together with `trigger`',
     );
     warnSpy.mockRestore();
   });
@@ -178,7 +178,7 @@ describe('FloatButtonGroup', () => {
       </FloatButton.Group>,
     );
 
-    expect(container.querySelector('.ant-badge')).toBeTruthy();
+    expect(container.querySelector('.sue-badge')).toBeTruthy();
   });
 
   it('FloatButton.Group should support placement', () => {
@@ -188,8 +188,8 @@ describe('FloatButtonGroup', () => {
           <FloatButton />
         </FloatButton.Group>,
       );
-      const element = container.querySelector<HTMLDivElement>('.ant-float-btn-group');
-      expect(element).toHaveClass(`ant-float-btn-group-${placement}`);
+      const element = container.querySelector<HTMLDivElement>('.sue-float-btn-group');
+      expect(element).toHaveClass(`sue-float-btn-group-${placement}`);
     });
   });
 

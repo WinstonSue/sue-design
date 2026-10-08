@@ -60,4 +60,4 @@ See `token.md` for component token definitions.</ComponentTokenTable>
 
 ### How to add custom arrows? {#faq-add-custom-arrows}
 
-See [#12479](https://github.com/sue-design/sue-design/issues/12479).
+See #12479.

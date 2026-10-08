@@ -45,7 +45,7 @@ const App: React.FC = () => {
         showCount
         prefix={<User  />}
         suffix={<Pencil  />}
-        defaultValue="Hello, Ant Design"
+        defaultValue="Hello, Sue Design"
       />
     </SemanticPreview>
   );

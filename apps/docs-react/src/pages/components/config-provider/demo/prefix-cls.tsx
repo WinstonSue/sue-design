@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 ;
 import { Button, Checkbox, ConfigProvider, Radio, Select } from '@sue/design-web-react';
 
-// Ant Design site use `es` module for view
+// Sue Design site use `es` module for view
 // but do not replace related lib `lib` with `es`
 // which do not show correct in site.
 // We may need do convert in site also.

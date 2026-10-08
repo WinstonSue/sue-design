@@ -65,7 +65,6 @@ const ErrorList: React.FC<ErrorListProps> = ({
   );
 
   // We have to debounce here again since somewhere use ErrorList directly still need no shaking
-  // ref: https://github.com/ant-design/ant-design/issues/36336
   const debounceErrors = useDebounce(errors);
   const debounceWarnings = useDebounce(warnings);
   const hasHelp = isNonNullable(help);

@@ -17,28 +17,28 @@ const ellipsis = ref(true)
   <sue-switch v-model:checked="ellipsis" />
 
   <sue-editable-paragraph :ellipsis="ellipsis">
-    Antdv Next, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-paragraph>
 
   <sue-editable-paragraph :ellipsis="ellipsis ? { rows: 2, expandable: true, symbol: 'more' } : false">
-    Antdv Next, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-paragraph>
 
   <sue-editable-text
     :style="ellipsis ? { width: '200px' } : undefined"
     :ellipsis="ellipsis ? { tooltip: 'I am ellipsis now!' } : false"
   >
-    Antdv Next, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-text>
 
   <sue-editable-text
@@ -46,7 +46,7 @@ const ellipsis = ref(true)
     :style="ellipsis ? { width: '200px' } : undefined"
     :ellipsis="ellipsis ? { tooltip: 'I am ellipsis now!' } : false"
   >
-    Antdv Next, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-text>
 </template>
 ```

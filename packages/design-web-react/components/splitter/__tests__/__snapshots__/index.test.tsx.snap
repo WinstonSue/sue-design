@@ -2,6 +2,6 @@
 
 exports[`Splitter rtl render component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-splitter ant-splitter-horizontal ant-splitter-rtl css-var-root ant-splitter-css-var"
+  class="sue-splitter sue-splitter-horizontal sue-splitter-rtl css-var-root sue-splitter-css-var"
 />
 `;

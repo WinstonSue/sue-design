@@ -9,7 +9,7 @@ title: 在 Umi 中使用
 
 Umi，中文发音为「乌米」，是可扩展的企业级前端应用框架，也是蚂蚁集团的底层前端框架，已直接或间接地服务了 10000+ 应用。Umi 以路由为基础，同时支持配置式路由和约定式路由，保证路由的功能完备，并以此进行功能扩展。然后配以生命周期完善的插件体系，覆盖从源码到构建产物的每个生命周期，支持各种功能扩展和业务需求。
 
-本文会引导你使用 Umi、Sue Design 和 [Sue Design Pro](https://pro.ant.design/) 从 0 开始创建一个简单应用。
+本文会引导你使用 Umi、Sue Design 和 Sue Design Pro 从 0 开始创建一个简单应用。
 
 ## 初始化项目
 
@@ -56,10 +56,10 @@ $ pnpm create umi
 
 ```bash
 $ pnpm i @umijs/plugins -D
-$ pnpm i antd axios @sue-design/pro-components -S
+$ pnpm i @sue/design-web-react axios @sue-design/pro-components -S
 ```
 
-其中 `@umijs/plugins` 是 Umi 的官方插件集，包含了 valtio、react-query、styled-components、locale、access、qiankun 等大量插件，可让用户通过配置的方式一键开启和使用；`antd` 就不用介绍了；`axios` 是请求库；`@sue-design/pro-components` 是用于生成中后台布局的组件。（这里将运行时依赖和编译时依赖分别保存到 dependencies 和 devDependencies，是目前社区推荐的方式）
+其中 `@umijs/plugins` 是 Umi 的官方插件集，包含了 valtio、react-query、styled-components、locale、access、qiankun 等大量插件，可让用户通过配置的方式一键开启和使用；`Sue Design` 就不用介绍了；`axios` 是请求库；`@sue-design/pro-components` 是用于生成中后台布局的组件。（这里将运行时依赖和编译时依赖分别保存到 dependencies 和 devDependencies，是目前社区推荐的方式）
 
 完成后，执行以下命令启动项目。
 
@@ -274,7 +274,7 @@ export default function Page() {
 
 ## ProLayout
 
-一个标准的中后台页面，一般都需要一个布局，这个布局很多时候都是高度雷同的，[ProLayout](https://procomponents.ant.design/components/layout/) 封装了常用的菜单、面包屑、页头等功能，提供了一个不依赖的框架且开箱即用的高级布局组件。并且支持  `side`, `mix`, `top`  三种模式，更是内置了菜单选中、菜单生成面包屑、自动设置页面标题的逻辑。
+一个标准的中后台页面，一般都需要一个布局，这个布局很多时候都是高度雷同的，ProLayout 封装了常用的菜单、面包屑、页头等功能，提供了一个不依赖的框架且开箱即用的高级布局组件。并且支持  `side`, `mix`, `top`  三种模式，更是内置了菜单选中、菜单生成面包屑、自动设置页面标题的逻辑。
 
 先修改配置，为每个路由新增 name 字段，用于给 ProLayout 做菜单渲染使用。
 
@@ -374,6 +374,6 @@ event - Build index.html
 - 访问  [Umi 官网](https://umijs.org/)
 - 了解  [Umi 的路由](https://umijs.org/docs/guides/routes)
 - 了解比 Umi 集成度更高的  [Umi Max](https://umijs.org/docs/max/introduce)
-- 了解开箱即用的中后台脚手架  [Sue Design Pro](https://pro.ant.design/)
-- 了解高级布局  [ProLayout](https://procomponents.ant.design/components/layout)
-- 了解高级表格  [ProTable](https://procomponents.ant.design/components/table)
+- 了解开箱即用的中后台脚手架  Sue Design Pro
+- 了解高级布局  ProLayout
+- 了解高级表格  ProTable

@@ -120,24 +120,24 @@ describe('Dropdown', () => {
         </Dropdown>
       </div>,
     );
-    expect(document.querySelector('.ant-dropdown-placement-bottom')).toBeTruthy();
-    expect(document.querySelector('.ant-dropdown-placement-top')).toBeTruthy();
+    expect(document.querySelector('.sue-dropdown-placement-bottom')).toBeTruthy();
+    expect(document.querySelector('.sue-dropdown-placement-top')).toBeTruthy();
   });
 
   it.each([
-    { placement: 'left', motionCls: 'ant-slide-right' },
-    { placement: 'leftTop', motionCls: 'ant-slide-right' },
-    { placement: 'leftBottom', motionCls: 'ant-slide-right' },
-    { placement: 'right', motionCls: 'ant-slide-left' },
-    { placement: 'rightTop', motionCls: 'ant-slide-left' },
-    { placement: 'rightBottom', motionCls: 'ant-slide-left' },
+    { placement: 'left', motionCls: 'sue-slide-right' },
+    { placement: 'leftTop', motionCls: 'sue-slide-right' },
+    { placement: 'leftBottom', motionCls: 'sue-slide-right' },
+    { placement: 'right', motionCls: 'sue-slide-left' },
+    { placement: 'rightTop', motionCls: 'sue-slide-left' },
+    { placement: 'rightBottom', motionCls: 'sue-slide-left' },
   ] as const)('should support horizontal placement %s', ({ placement, motionCls }) => {
     render(
       <Dropdown menu={{ items }} open placement={placement}>
         <button type="button">button</button>
       </Dropdown>,
     );
-    const popup = document.querySelector(`.ant-dropdown-placement-${placement}`);
+    const popup = document.querySelector(`.sue-dropdown-placement-${placement}`);
     expect(popup).toBeTruthy();
     expect(popup).toHaveClass(motionCls);
   });
@@ -193,7 +193,7 @@ describe('Dropdown', () => {
     });
 
     // Close
-    fireEvent.click(container.querySelector('.ant-dropdown-menu-item')!);
+    fireEvent.click(container.querySelector('.sue-dropdown-menu-item')!);
 
     // Force Motion move on
     for (let i = 0; i < 10; i += 1) {
@@ -203,9 +203,9 @@ describe('Dropdown', () => {
     }
 
     // Motion End
-    fireEvent.animationEnd(container.querySelector('.ant-slide-up-leave-active')!);
+    fireEvent.animationEnd(container.querySelector('.sue-slide-up-leave-active')!);
 
-    expect(container.querySelector('.ant-dropdown-hidden')).toBeTruthy();
+    expect(container.querySelector('.sue-dropdown-hidden')).toBeTruthy();
 
     jest.useRealTimers();
   });
@@ -302,7 +302,7 @@ describe('Dropdown', () => {
     });
 
     // Selecting item
-    fireEvent.click(container.querySelector('.ant-dropdown-menu-item')!);
+    fireEvent.click(container.querySelector('.sue-dropdown-menu-item')!);
 
     // Force Motion move on
     for (let i = 0; i < 10; i += 1) {
@@ -310,7 +310,7 @@ describe('Dropdown', () => {
         jest.runAllTimers();
       });
     }
-    expect(container.querySelector('.ant-dropdown-hidden')).toBeFalsy();
+    expect(container.querySelector('.sue-dropdown-hidden')).toBeFalsy();
     jest.useRealTimers();
   });
 
@@ -361,9 +361,9 @@ describe('Dropdown', () => {
     );
 
     expect(
-      container.querySelector('.ant-dropdown-menu-title-content-with-extra'),
+      container.querySelector('.sue-dropdown-menu-title-content-with-extra'),
     ).toBeInTheDocument();
-    expect(container.querySelector('.ant-dropdown-menu-item-extra')?.textContent).toBe(text);
+    expect(container.querySelector('.sue-dropdown-menu-item-extra')?.textContent).toBe(text);
   });
 
   it('should show correct arrow direction in rtl mode', () => {
@@ -393,7 +393,7 @@ describe('Dropdown', () => {
     );
     expect(
       container.querySelector(
-        '.ant-dropdown-menu-submenu-arrow .ant-dropdown-menu-submenu-arrow-icon',
+        '.sue-dropdown-menu-submenu-arrow .sue-dropdown-menu-submenu-arrow-icon',
       ),
     ).toHaveClass('lucide-chevron-left');
   });
@@ -501,11 +501,11 @@ describe('Dropdown', () => {
       </Dropdown>,
     );
 
-    const root = container.querySelector('.ant-dropdown');
-    const item = container.querySelector('.ant-dropdown-menu-item');
-    const itemIcon = container.querySelector('.ant-dropdown-menu-item-icon');
-    const itemContent = container.querySelector('.ant-dropdown-menu-title-content');
-    const itemTitle = container.querySelector('.ant-dropdown-menu-item-group-title');
+    const root = container.querySelector('.sue-dropdown');
+    const item = container.querySelector('.sue-dropdown-menu-item');
+    const itemIcon = container.querySelector('.sue-dropdown-menu-item-icon');
+    const itemContent = container.querySelector('.sue-dropdown-menu-title-content');
+    const itemTitle = container.querySelector('.sue-dropdown-menu-item-group-title');
 
     expect(root).toHaveClass('test-root-top');
     expect(item).toHaveClass('test-item');
@@ -550,7 +550,6 @@ describe('Dropdown', () => {
     expect(itemTitle).toHaveStyle(objectStyles.itemTitle);
   });
 
-  // https://github.com/ant-design/ant-design/issues/56044
   it('vertical menu should keep viewport spacing instead of full 100vh', () => {
     render(
       <Dropdown menu={{ items }} open>

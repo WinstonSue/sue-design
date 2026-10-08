@@ -4,84 +4,84 @@ exports[`renders components/segmented/demo/basic.tsx extend context correctly 1`
 <div
   aria-label="segmented control"
   aria-orientation="horizontal"
-  class="ant-segmented css-var-test-id"
+  class="sue-segmented css-var-test-id"
   role="radiogroup"
   tabindex="0"
 >
   <div
-    class="ant-segmented-group"
+    class="sue-segmented-group"
   >
     <label
-      class="ant-segmented-item ant-segmented-item-selected"
+      class="sue-segmented-item sue-segmented-item-selected"
     >
       <input
         checked=""
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Daily"
       >
         Daily
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Weekly"
       >
         Weekly
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Monthly"
       >
         Monthly
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Quarterly"
       >
         Quarterly
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Yearly"
       >
         Yearly
@@ -97,54 +97,54 @@ exports[`renders components/segmented/demo/block.tsx extend context correctly 1`
 <div
   aria-label="segmented control"
   aria-orientation="horizontal"
-  class="ant-segmented ant-segmented-block css-var-test-id"
+  class="sue-segmented sue-segmented-block css-var-test-id"
   role="radiogroup"
   tabindex="0"
 >
   <div
-    class="ant-segmented-group"
+    class="sue-segmented-group"
   >
     <label
-      class="ant-segmented-item ant-segmented-item-selected"
+      class="sue-segmented-item sue-segmented-item-selected"
     >
       <input
         checked=""
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="123"
       >
         123
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="456"
       >
         456
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="longtext-longtext-longtext-longtext"
       >
         longtext-longtext-longtext-longtext
@@ -161,84 +161,84 @@ Array [
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented css-var-test-id"
+    class="sue-segmented css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Daily"
         >
           Daily
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Weekly"
         >
           Weekly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Monthly"
         >
           Monthly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Quarterly"
         >
           Quarterly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Yearly"
         >
           Yearly
@@ -250,84 +250,84 @@ Array [
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented css-var-test-id"
+    class="sue-segmented css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Daily"
         >
           Daily
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Weekly"
         >
           Weekly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Monthly"
         >
           Monthly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Quarterly"
         >
           Quarterly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Yearly"
         >
           Yearly
@@ -344,54 +344,54 @@ exports[`renders components/segmented/demo/controlled.tsx extend context correct
 <div
   aria-label="segmented control"
   aria-orientation="horizontal"
-  class="ant-segmented css-var-test-id"
+  class="sue-segmented css-var-test-id"
   role="radiogroup"
   tabindex="0"
 >
   <div
-    class="ant-segmented-group"
+    class="sue-segmented-group"
   >
     <label
-      class="ant-segmented-item ant-segmented-item-selected"
+      class="sue-segmented-item sue-segmented-item-selected"
     >
       <input
         checked=""
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Map"
       >
         Map
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Transit"
       >
         Transit
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Satellite"
       >
         Satellite
@@ -408,54 +408,54 @@ Array [
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented css-var-test-id"
+    class="sue-segmented css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="AND"
         >
           AND
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="OR"
         >
           OR
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="NOT"
         >
           NOT
@@ -467,54 +467,54 @@ Array [
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented css-var-test-id"
+    class="sue-segmented css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="AND"
         >
           AND
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="OR"
         >
           OR
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="NOT"
         >
           NOT
@@ -529,36 +529,36 @@ exports[`renders components/segmented/demo/controlled-two.tsx extend context cor
 
 exports[`renders components/segmented/demo/custom.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-flex-start ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-flex-start sue-flex-gap-small sue-flex-vertical"
 >
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented css-var-test-id"
+    class="sue-segmented css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
         aria-describedby="test-id"
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <div
             style="padding: 4px;"
           >
             <span
-              class="ant-avatar ant-avatar-circle ant-avatar-image css-var-test-id ant-avatar-css-var"
+              class="sue-avatar sue-avatar-circle sue-avatar-image css-var-test-id sue-avatar-css-var"
             >
               <img
                 alt="User 1"
@@ -572,19 +572,19 @@ exports[`renders components/segmented/demo/custom.tsx extend context correctly 1
         </div>
       </label>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-gold ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-gold sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -593,25 +593,25 @@ exports[`renders components/segmented/demo/custom.tsx extend context correctly 1
       </div>
       <label
         aria-describedby="test-id"
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <div
             style="padding: 4px;"
           >
             <span
-              class="ant-avatar ant-avatar-circle css-var-test-id ant-avatar-css-var"
+              class="sue-avatar sue-avatar-circle css-var-test-id sue-avatar-css-var"
               style="background-color: rgb(245, 106, 0);"
             >
               <span
-                class="ant-avatar-string"
+                class="sue-avatar-string"
                 style="-webkit-transform: scale(1); transform: scale(1);"
               >
                 K
@@ -624,19 +624,19 @@ exports[`renders components/segmented/demo/custom.tsx extend context correctly 1
         </div>
       </label>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-pink ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-pink sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -645,26 +645,26 @@ exports[`renders components/segmented/demo/custom.tsx extend context correctly 1
       </div>
       <label
         aria-describedby="test-id"
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <div
             style="padding: 4px;"
           >
             <span
-              class="ant-avatar ant-avatar-circle ant-avatar-icon css-var-test-id ant-avatar-css-var"
+              class="sue-avatar sue-avatar-circle sue-avatar-icon css-var-test-id sue-avatar-css-var"
               style="background-color: rgb(135, 208, 104);"
             >
               <span
                 aria-label="user"
-                class="anticon anticon-user"
+                class="sue-icon sue-icon-user"
                 role="img"
               >
                 <svg
@@ -689,19 +689,19 @@ exports[`renders components/segmented/demo/custom.tsx extend context correctly 1
         </div>
       </label>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-geekblue ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-geekblue sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
@@ -713,24 +713,24 @@ exports[`renders components/segmented/demo/custom.tsx extend context correctly 1
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented css-var-test-id"
+    class="sue-segmented css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <div
             style="padding: 4px;"
@@ -745,15 +745,15 @@ exports[`renders components/segmented/demo/custom.tsx extend context correctly 1
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <div
             style="padding: 4px;"
@@ -768,15 +768,15 @@ exports[`renders components/segmented/demo/custom.tsx extend context correctly 1
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <div
             style="padding: 4px;"
@@ -791,15 +791,15 @@ exports[`renders components/segmented/demo/custom.tsx extend context correctly 1
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <div
             style="padding: 4px;"
@@ -822,61 +822,61 @@ exports[`renders components/segmented/demo/custom.tsx extend context correctly 2
 
 exports[`renders components/segmented/demo/disabled.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-flex-start ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-flex-start sue-flex-gap-small sue-flex-vertical"
 >
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented ant-segmented-disabled css-var-test-id"
+    class="sue-segmented sue-segmented-disabled css-var-test-id"
     role="radiogroup"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected ant-segmented-item-disabled"
+        class="sue-segmented-item sue-segmented-item-selected sue-segmented-item-disabled"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           disabled=""
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Map"
         >
           Map
         </div>
       </label>
       <label
-        class="ant-segmented-item ant-segmented-item-disabled"
+        class="sue-segmented-item sue-segmented-item-disabled"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           disabled=""
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Transit"
         >
           Transit
         </div>
       </label>
       <label
-        class="ant-segmented-item ant-segmented-item-disabled"
+        class="sue-segmented-item sue-segmented-item-disabled"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           disabled=""
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Satellite"
         >
           Satellite
@@ -887,86 +887,86 @@ exports[`renders components/segmented/demo/disabled.tsx extend context correctly
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented css-var-test-id"
+    class="sue-segmented css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Daily"
         >
           Daily
         </div>
       </label>
       <label
-        class="ant-segmented-item ant-segmented-item-disabled"
+        class="sue-segmented-item sue-segmented-item-disabled"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           disabled=""
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Weekly"
         >
           Weekly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Monthly"
         >
           Monthly
         </div>
       </label>
       <label
-        class="ant-segmented-item ant-segmented-item-disabled"
+        class="sue-segmented-item sue-segmented-item-disabled"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           disabled=""
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Quarterly"
         >
           Quarterly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Yearly"
         >
           Yearly
@@ -981,59 +981,59 @@ exports[`renders components/segmented/demo/disabled.tsx extend context correctly
 
 exports[`renders components/segmented/demo/dynamic.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-flex-start ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-flex-start sue-flex-gap-small sue-flex-vertical"
 >
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented css-var-test-id"
+    class="sue-segmented css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Daily"
         >
           Daily
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Weekly"
         >
           Weekly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Monthly"
         >
           Monthly
@@ -1042,7 +1042,7 @@ exports[`renders components/segmented/demo/dynamic.tsx extend context correctly 
     </div>
   </div>
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -1058,31 +1058,31 @@ exports[`renders components/segmented/demo/icon-only.tsx extend context correctl
 <div
   aria-label="segmented control"
   aria-orientation="horizontal"
-  class="ant-segmented css-var-test-id"
+  class="sue-segmented css-var-test-id"
   role="radiogroup"
   tabindex="0"
 >
   <div
-    class="ant-segmented-group"
+    class="sue-segmented-group"
   >
     <label
-      class="ant-segmented-item ant-segmented-item-selected"
+      class="sue-segmented-item sue-segmented-item-selected"
     >
       <input
         checked=""
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
       >
         <span
-          class="ant-segmented-item-icon"
+          class="sue-segmented-item-icon"
         >
           <span
             aria-label="bars"
-            class="anticon anticon-bars"
+            class="sue-icon sue-icon-bars"
             role="img"
           >
             <svg
@@ -1103,22 +1103,22 @@ exports[`renders components/segmented/demo/icon-only.tsx extend context correctl
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
       >
         <span
-          class="ant-segmented-item-icon"
+          class="sue-segmented-item-icon"
         >
           <span
             aria-label="appstore"
-            class="anticon anticon-appstore"
+            class="sue-icon sue-icon-appstore"
             role="img"
           >
             <svg
@@ -1146,59 +1146,59 @@ exports[`renders components/segmented/demo/icon-only.tsx extend context correctl
 
 exports[`renders components/segmented/demo/shape.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-flex-start ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-flex-start sue-flex-gap-small sue-flex-vertical"
 >
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented css-var-test-id"
+    class="sue-segmented css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="small"
         >
           small
         </div>
       </label>
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="medium"
         >
           medium
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="large"
         >
           large
@@ -1209,31 +1209,31 @@ exports[`renders components/segmented/demo/shape.tsx extend context correctly 1`
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented ant-segmented-shape-round css-var-test-id"
+    class="sue-segmented sue-segmented-shape-round css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <span
-            class="ant-segmented-item-icon"
+            class="sue-segmented-item-icon"
           >
             <span
               aria-label="sun"
-              class="anticon anticon-sun"
+              class="sue-icon sue-icon-sun"
               role="img"
             >
               <svg
@@ -1255,22 +1255,22 @@ exports[`renders components/segmented/demo/shape.tsx extend context correctly 1`
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <span
-            class="ant-segmented-item-icon"
+            class="sue-segmented-item-icon"
           >
             <span
               aria-label="moon"
-              class="anticon anticon-moon"
+              class="sue-icon sue-icon-moon"
               role="img"
             >
               <svg
@@ -1300,89 +1300,89 @@ exports[`renders components/segmented/demo/shape.tsx extend context correctly 2`
 
 exports[`renders components/segmented/demo/size.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-flex-start ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-flex-start sue-flex-gap-small sue-flex-vertical"
 >
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented ant-segmented-lg css-var-test-id"
+    class="sue-segmented sue-segmented-lg css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Daily"
         >
           Daily
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Weekly"
         >
           Weekly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Monthly"
         >
           Monthly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Quarterly"
         >
           Quarterly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Yearly"
         >
           Yearly
@@ -1393,84 +1393,84 @@ exports[`renders components/segmented/demo/size.tsx extend context correctly 1`]
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented css-var-test-id"
+    class="sue-segmented css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Daily"
         >
           Daily
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Weekly"
         >
           Weekly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Monthly"
         >
           Monthly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Quarterly"
         >
           Quarterly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Yearly"
         >
           Yearly
@@ -1481,84 +1481,84 @@ exports[`renders components/segmented/demo/size.tsx extend context correctly 1`]
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented ant-segmented-sm css-var-test-id"
+    class="sue-segmented sue-segmented-sm css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Daily"
         >
           Daily
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Weekly"
         >
           Weekly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Monthly"
         >
           Monthly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Quarterly"
         >
           Quarterly
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Yearly"
         >
           Yearly
@@ -1573,61 +1573,61 @@ exports[`renders components/segmented/demo/size.tsx extend context correctly 2`]
 
 exports[`renders components/segmented/demo/size-consistent.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
 >
   <div>
     <div
       aria-label="segmented control"
       aria-orientation="horizontal"
-      class="ant-segmented ant-segmented-lg css-var-test-id"
+      class="sue-segmented sue-segmented-lg css-var-test-id"
       role="radiogroup"
       style="margin-inline-end: 6px;"
       tabindex="0"
     >
       <div
-        class="ant-segmented-group"
+        class="sue-segmented-group"
       >
         <label
-          class="ant-segmented-item ant-segmented-item-selected"
+          class="sue-segmented-item sue-segmented-item-selected"
         >
           <input
             checked=""
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="Daily"
           >
             Daily
           </div>
         </label>
         <label
-          class="ant-segmented-item"
+          class="sue-segmented-item"
         >
           <input
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="Weekly"
           >
             Weekly
           </div>
         </label>
         <label
-          class="ant-segmented-item"
+          class="sue-segmented-item"
         >
           <input
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="Monthly"
           >
             Monthly
@@ -1636,7 +1636,7 @@ exports[`renders components/segmented/demo/size-consistent.tsx extend context co
       </div>
     </div>
     <button
-      class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-lg"
+      class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-lg"
       type="button"
     >
       <span>
@@ -1648,55 +1648,55 @@ exports[`renders components/segmented/demo/size-consistent.tsx extend context co
     <div
       aria-label="segmented control"
       aria-orientation="horizontal"
-      class="ant-segmented css-var-test-id"
+      class="sue-segmented css-var-test-id"
       role="radiogroup"
       style="margin-inline-end: 6px;"
       tabindex="0"
     >
       <div
-        class="ant-segmented-group"
+        class="sue-segmented-group"
       >
         <label
-          class="ant-segmented-item ant-segmented-item-selected"
+          class="sue-segmented-item sue-segmented-item-selected"
         >
           <input
             checked=""
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="Daily"
           >
             Daily
           </div>
         </label>
         <label
-          class="ant-segmented-item"
+          class="sue-segmented-item"
         >
           <input
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="Weekly"
           >
             Weekly
           </div>
         </label>
         <label
-          class="ant-segmented-item"
+          class="sue-segmented-item"
         >
           <input
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="Monthly"
           >
             Monthly
@@ -1705,7 +1705,7 @@ exports[`renders components/segmented/demo/size-consistent.tsx extend context co
       </div>
     </div>
     <input
-      class="ant-input ant-input-outlined css-var-test-id ant-input-css-var"
+      class="sue-input sue-input-outlined css-var-test-id sue-input-css-var"
       placeholder="default size"
       style="width: 150px;"
       type="text"
@@ -1716,55 +1716,55 @@ exports[`renders components/segmented/demo/size-consistent.tsx extend context co
     <div
       aria-label="segmented control"
       aria-orientation="horizontal"
-      class="ant-segmented ant-segmented-sm css-var-test-id"
+      class="sue-segmented sue-segmented-sm css-var-test-id"
       role="radiogroup"
       style="margin-inline-end: 6px;"
       tabindex="0"
     >
       <div
-        class="ant-segmented-group"
+        class="sue-segmented-group"
       >
         <label
-          class="ant-segmented-item ant-segmented-item-selected"
+          class="sue-segmented-item sue-segmented-item-selected"
         >
           <input
             checked=""
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="Daily"
           >
             Daily
           </div>
         </label>
         <label
-          class="ant-segmented-item"
+          class="sue-segmented-item"
         >
           <input
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="Weekly"
           >
             Weekly
           </div>
         </label>
         <label
-          class="ant-segmented-item"
+          class="sue-segmented-item"
         >
           <input
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="Monthly"
           >
             Monthly
@@ -1773,11 +1773,11 @@ exports[`renders components/segmented/demo/size-consistent.tsx extend context co
       </div>
     </div>
     <div
-      class="ant-select ant-select-sm ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-sm sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="width: 150px;"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Lucy"
       >
         Lucy
@@ -1787,7 +1787,7 @@ exports[`renders components/segmented/demo/size-consistent.tsx extend context co
           aria-haspopup="listbox"
           aria-label="select"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -1796,11 +1796,11 @@ exports[`renders components/segmented/demo/size-consistent.tsx extend context co
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -1820,7 +1820,7 @@ exports[`renders components/segmented/demo/size-consistent.tsx extend context co
       </div>
     </div>
     <div
-      class="ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-select-css-var ant-select-dropdown-placement-bottomLeft"
+      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div>
@@ -1853,17 +1853,17 @@ exports[`renders components/segmented/demo/size-consistent.tsx extend context co
               >
                 <div
                   aria-disabled="false"
-                  class="ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+                  class="sue-select-item sue-select-item-option sue-select-item-option-active sue-select-item-option-selected"
                   title="Lucy"
                 >
                   <div
-                    class="ant-select-item-option-content"
+                    class="sue-select-item-option-content"
                   >
                     Lucy
                   </div>
                   <span
                     aria-hidden="true"
-                    class="ant-select-item-option-state"
+                    class="sue-select-item-option-state"
                     style="user-select: none;"
                     unselectable="on"
                   />
@@ -1882,37 +1882,37 @@ exports[`renders components/segmented/demo/size-consistent.tsx extend context co
 
 exports[`renders components/segmented/demo/style-class.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented acss-1oxwpj8 css-var-test-id"
+    class="sue-segmented acss-1oxwpj8 css-var-test-id"
     role="radiogroup"
     style="padding: 4px; width: 260px;"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <span
-            class="ant-segmented-item-icon"
+            class="sue-segmented-item-icon"
           >
             <span
               aria-label="rocket"
-              class="anticon anticon-rocket"
+              class="sue-icon sue-icon-rocket"
               role="img"
             >
               <svg
@@ -1936,22 +1936,22 @@ exports[`renders components/segmented/demo/style-class.tsx extend context correc
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <span
-            class="ant-segmented-item-icon"
+            class="sue-segmented-item-icon"
           >
             <span
               aria-label="thunderbolt"
-              class="anticon anticon-thunderbolt"
+              class="sue-icon sue-icon-thunderbolt"
               role="img"
             >
               <svg
@@ -1975,22 +1975,22 @@ exports[`renders components/segmented/demo/style-class.tsx extend context correc
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <span
-            class="ant-segmented-item-icon"
+            class="sue-segmented-item-icon"
           >
             <span
               aria-label="cloud"
-              class="anticon anticon-cloud"
+              class="sue-icon sue-icon-cloud"
               role="img"
             >
               <svg
@@ -2018,34 +2018,34 @@ exports[`renders components/segmented/demo/style-class.tsx extend context correc
   <div
     aria-label="segmented control"
     aria-orientation="vertical"
-    class="ant-segmented ant-segmented-vertical acss-1oxwpj8 ant-segmented-vertical css-var-test-id"
+    class="sue-segmented sue-segmented-vertical acss-1oxwpj8 sue-segmented-vertical css-var-test-id"
     role="radiogroup"
     style="border: 1px solid rgb(119, 190, 240); padding: 4px; width: 100px;"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
         style="text-align: start;"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <span
-            class="ant-segmented-item-icon"
+            class="sue-segmented-item-icon"
             style="color: rgb(119, 190, 240);"
           >
             <span
               aria-label="rocket"
-              class="anticon anticon-rocket"
+              class="sue-icon sue-icon-rocket"
               role="img"
             >
               <svg
@@ -2069,24 +2069,24 @@ exports[`renders components/segmented/demo/style-class.tsx extend context correc
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
         style="text-align: start;"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <span
-            class="ant-segmented-item-icon"
+            class="sue-segmented-item-icon"
             style="color: rgb(119, 190, 240);"
           >
             <span
               aria-label="thunderbolt"
-              class="anticon anticon-thunderbolt"
+              class="sue-icon sue-icon-thunderbolt"
               role="img"
             >
               <svg
@@ -2110,24 +2110,24 @@ exports[`renders components/segmented/demo/style-class.tsx extend context correc
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
         style="text-align: start;"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
         >
           <span
-            class="ant-segmented-item-icon"
+            class="sue-segmented-item-icon"
             style="color: rgb(119, 190, 240);"
           >
             <span
               aria-label="cloud"
-              class="anticon anticon-cloud"
+              class="sue-icon sue-icon-cloud"
               role="img"
             >
               <svg
@@ -2161,31 +2161,31 @@ exports[`renders components/segmented/demo/vertical.tsx extend context correctly
 <div
   aria-label="segmented control"
   aria-orientation="vertical"
-  class="ant-segmented ant-segmented-vertical ant-segmented-vertical css-var-test-id"
+  class="sue-segmented sue-segmented-vertical sue-segmented-vertical css-var-test-id"
   role="radiogroup"
   tabindex="0"
 >
   <div
-    class="ant-segmented-group"
+    class="sue-segmented-group"
   >
     <label
-      class="ant-segmented-item ant-segmented-item-selected"
+      class="sue-segmented-item sue-segmented-item-selected"
     >
       <input
         checked=""
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
       >
         <span
-          class="ant-segmented-item-icon"
+          class="sue-segmented-item-icon"
         >
           <span
             aria-label="bars"
-            class="anticon anticon-bars"
+            class="sue-icon sue-icon-bars"
             role="img"
           >
             <svg
@@ -2206,22 +2206,22 @@ exports[`renders components/segmented/demo/vertical.tsx extend context correctly
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
       >
         <span
-          class="ant-segmented-item-icon"
+          class="sue-segmented-item-icon"
         >
           <span
             aria-label="appstore"
-            class="anticon anticon-appstore"
+            class="sue-icon sue-icon-appstore"
             role="img"
           >
             <svg
@@ -2251,31 +2251,31 @@ exports[`renders components/segmented/demo/with-icon.tsx extend context correctl
 <div
   aria-label="segmented control"
   aria-orientation="horizontal"
-  class="ant-segmented css-var-test-id"
+  class="sue-segmented css-var-test-id"
   role="radiogroup"
   tabindex="0"
 >
   <div
-    class="ant-segmented-group"
+    class="sue-segmented-group"
   >
     <label
-      class="ant-segmented-item ant-segmented-item-selected"
+      class="sue-segmented-item sue-segmented-item-selected"
     >
       <input
         checked=""
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
       >
         <span
-          class="ant-segmented-item-icon"
+          class="sue-segmented-item-icon"
         >
           <span
             aria-label="bars"
-            class="anticon anticon-bars"
+            class="sue-icon sue-icon-bars"
             role="img"
           >
             <svg
@@ -2299,22 +2299,22 @@ exports[`renders components/segmented/demo/with-icon.tsx extend context correctl
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="test-id"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
       >
         <span
-          class="ant-segmented-item-icon"
+          class="sue-segmented-item-icon"
         >
           <span
             aria-label="appstore"
-            class="anticon anticon-appstore"
+            class="sue-icon sue-icon-appstore"
             role="img"
           >
             <svg
@@ -2347,84 +2347,84 @@ exports[`renders components/segmented/demo/with-name.tsx extend context correctl
 <div
   aria-label="segmented control"
   aria-orientation="horizontal"
-  class="ant-segmented css-var-test-id"
+  class="sue-segmented css-var-test-id"
   role="radiogroup"
   tabindex="0"
 >
   <div
-    class="ant-segmented-group"
+    class="sue-segmented-group"
   >
     <label
-      class="ant-segmented-item ant-segmented-item-selected"
+      class="sue-segmented-item sue-segmented-item-selected"
     >
       <input
         checked=""
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="group"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Daily"
       >
         Daily
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="group"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Weekly"
       >
         Weekly
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="group"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Monthly"
       >
         Monthly
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="group"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Quarterly"
       >
         Quarterly
       </div>
     </label>
     <label
-      class="ant-segmented-item"
+      class="sue-segmented-item"
     >
       <input
-        class="ant-segmented-item-input"
+        class="sue-segmented-item-input"
         name="group"
         type="radio"
       />
       <div
-        class="ant-segmented-item-label"
+        class="sue-segmented-item-label"
         title="Yearly"
       >
         Yearly

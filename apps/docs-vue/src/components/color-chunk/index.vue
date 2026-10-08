@@ -49,7 +49,7 @@ const styles = computed(() => ({
         borderRadius: token.borderRadiusLG,
       },
       root: {
-        '--antd-arrow-background-color': dotColor,
+        '--sue-popover-arrow-background-color': dotColor,
         'backgroundColor': 'transparent',
       },
 

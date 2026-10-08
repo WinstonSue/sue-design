@@ -5,7 +5,7 @@ exports[`Modal Both ways should be rendered normally on the page 1`] = `
   class="first-origin"
 >
   <button
-    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+    class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -13,7 +13,7 @@ exports[`Modal Both ways should be rendered normally on the page 1`] = `
     </span>
   </button>
   <button
-    class="ant-btn css-var-root ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-root sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -28,7 +28,7 @@ exports[`Modal Both ways should be rendered normally on the page 2`] = `
   class="second-props-origin"
 >
   <button
-    class="ant-btn css-var-root ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-root sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -36,7 +36,7 @@ exports[`Modal Both ways should be rendered normally on the page 2`] = `
     </span>
   </button>
   <button
-    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+    class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
     type="button"
   >
     <span>
@@ -50,36 +50,36 @@ exports[`Modal render correctly 1`] = `
 <div>
   <div>
     <div
-      class="ant-modal-root css-var-root ant-modal-css-var"
+      class="sue-modal-root css-var-root sue-modal-css-var"
     >
       <div
-        class="ant-modal-mask ant-fade-appear ant-fade-appear-start ant-fade"
+        class="sue-modal-mask sue-fade-appear sue-fade-appear-start sue-fade"
       />
       <div
-        class="ant-modal-wrap"
+        class="sue-modal-wrap"
       >
         <div
           aria-modal="true"
-          class="ant-modal ant-zoom-appear ant-zoom-appear-prepare ant-zoom"
+          class="sue-modal sue-zoom-appear sue-zoom-appear-prepare sue-zoom"
           role="dialog"
           style="width: 520px;"
           tabindex="-1"
         >
           <div
-            class="ant-modal-container"
+            class="sue-modal-container"
           >
             <button
               aria-label="Close"
-              class="ant-modal-close"
+              class="sue-modal-close"
               type="button"
             >
               <span
                 aria-label="Close"
-                class="ant-modal-close-x"
+                class="sue-modal-close-x"
               >
                 <span
                   aria-label="close"
-                  class="anticon anticon-close ant-modal-close-icon"
+                  class="sue-icon sue-icon-close sue-modal-close-icon"
                   role="img"
                 >
                   <svg
@@ -100,15 +100,15 @@ exports[`Modal render correctly 1`] = `
               </span>
             </button>
             <div
-              class="ant-modal-body"
+              class="sue-modal-body"
             >
               Here is content of Modal
             </div>
             <div
-              class="ant-modal-footer"
+              class="sue-modal-footer"
             >
               <button
-                class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+                class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
                 type="button"
               >
                 <span>
@@ -116,7 +116,7 @@ exports[`Modal render correctly 1`] = `
                 </span>
               </button>
               <button
-                class="ant-btn css-var-root ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+                class="sue-btn css-var-root sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
                 type="button"
               >
                 <span>
@@ -136,36 +136,36 @@ exports[`Modal render without footer 1`] = `
 <div>
   <div>
     <div
-      class="ant-modal-root css-var-root ant-modal-css-var"
+      class="sue-modal-root css-var-root sue-modal-css-var"
     >
       <div
-        class="ant-modal-mask ant-fade-appear ant-fade-appear-start ant-fade"
+        class="sue-modal-mask sue-fade-appear sue-fade-appear-start sue-fade"
       />
       <div
-        class="ant-modal-wrap"
+        class="sue-modal-wrap"
       >
         <div
           aria-modal="true"
-          class="ant-modal ant-zoom-appear ant-zoom-appear-prepare ant-zoom"
+          class="sue-modal sue-zoom-appear sue-zoom-appear-prepare sue-zoom"
           role="dialog"
           style="width: 520px;"
           tabindex="-1"
         >
           <div
-            class="ant-modal-container"
+            class="sue-modal-container"
           >
             <button
               aria-label="Close"
-              class="ant-modal-close"
+              class="sue-modal-close"
               type="button"
             >
               <span
                 aria-label="Close"
-                class="ant-modal-close-x"
+                class="sue-modal-close-x"
               >
                 <span
                   aria-label="close"
-                  class="anticon anticon-close ant-modal-close-icon"
+                  class="sue-icon sue-icon-close sue-modal-close-icon"
                   role="img"
                 >
                   <svg
@@ -186,7 +186,7 @@ exports[`Modal render without footer 1`] = `
               </span>
             </button>
             <div
-              class="ant-modal-body"
+              class="sue-modal-body"
             >
               Here is content of Modal
             </div>
@@ -202,32 +202,32 @@ exports[`Modal rtl render component should be rendered correctly in RTL directio
 
 exports[`Modal support closeIcon 1`] = `
 <div
-  class="ant-modal-root css-var-root ant-modal-css-var"
+  class="sue-modal-root css-var-root sue-modal-css-var"
 >
   <div
-    class="ant-modal-mask ant-fade-appear ant-fade-appear-start ant-fade"
+    class="sue-modal-mask sue-fade-appear sue-fade-appear-start sue-fade"
   />
   <div
-    class="ant-modal-wrap"
+    class="sue-modal-wrap"
   >
     <div
       aria-modal="true"
-      class="ant-modal ant-zoom-appear ant-zoom-appear-prepare ant-zoom"
+      class="sue-modal sue-zoom-appear sue-zoom-appear-prepare sue-zoom"
       role="dialog"
       style="width: 520px;"
       tabindex="-1"
     >
       <div
-        class="ant-modal-container"
+        class="sue-modal-container"
       >
         <button
           aria-label="Close"
-          class="ant-modal-close"
+          class="sue-modal-close"
           type="button"
         >
           <span
             aria-label="Close"
-            class="ant-modal-close-x"
+            class="sue-modal-close-x"
           >
             <a>
               closeIcon
@@ -235,13 +235,13 @@ exports[`Modal support closeIcon 1`] = `
           </span>
         </button>
         <div
-          class="ant-modal-body"
+          class="sue-modal-body"
         />
         <div
-          class="ant-modal-footer"
+          class="sue-modal-footer"
         >
           <button
-            class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+            class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
             type="button"
           >
             <span>
@@ -249,7 +249,7 @@ exports[`Modal support closeIcon 1`] = `
             </span>
           </button>
           <button
-            class="ant-btn css-var-root ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+            class="sue-btn css-var-root sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
             type="button"
           >
             <span>

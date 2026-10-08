@@ -99,7 +99,6 @@ describe('Upload List', () => {
     open.mockRestore();
   });
 
-  // https://github.com/ant-design/ant-design/issues/4653
   it('should use file.thumbUrl for <img /> in priority', () => {
     const { container: wrapper, unmount } = render(
       <Upload defaultFileList={fileList} listType="picture">
@@ -107,8 +106,8 @@ describe('Upload List', () => {
       </Upload>,
     );
     fileList.forEach((file, i) => {
-      const linkNode = wrapper.querySelectorAll('.ant-upload-list-item-thumbnail')[i];
-      const imgNode = wrapper.querySelectorAll('.ant-upload-list-item-thumbnail img')[i];
+      const linkNode = wrapper.querySelectorAll('.sue-upload-list-item-thumbnail')[i];
+      const imgNode = wrapper.querySelectorAll('.sue-upload-list-item-thumbnail img')[i];
       expect(linkNode.getAttribute('href')).toBe(file.url);
       expect(imgNode.getAttribute('src')).toBe(file.thumbUrl);
     });
@@ -132,9 +131,9 @@ describe('Upload List', () => {
       </Upload>,
     );
 
-    const root = container.querySelector('.ant-upload-wrapper');
-    const list = container.querySelector('.ant-upload-list');
-    const item = container.querySelector('.ant-upload-list-item');
+    const root = container.querySelector('.sue-upload-wrapper');
+    const list = container.querySelector('.sue-upload-list');
+    const item = container.querySelector('.sue-upload-list-item');
     expect(root).toHaveClass(customClassNames.root);
     expect(list).toHaveClass(customClassNames.list);
     expect(item).toHaveClass(customClassNames.item);
@@ -143,7 +142,6 @@ describe('Upload List', () => {
     expect(item).toHaveStyle(customStyles.item);
   });
 
-  // https://github.com/ant-design/ant-design/issues/7269
   it('should remove correct item when uid is 0', async () => {
     const list = [
       {
@@ -166,9 +164,9 @@ describe('Upload List', () => {
         <button type="button">upload</button>
       </Upload>,
     );
-    expect(container.querySelectorAll('.ant-upload-list-item').length).toBe(2);
+    expect(container.querySelectorAll('.sue-upload-list-item').length).toBe(2);
     fireEvent.click(
-      container.querySelectorAll('.ant-upload-list-item')[0].querySelector('.lucide-trash-2')!,
+      container.querySelectorAll('.sue-upload-list-item')[0].querySelector('.lucide-trash-2')!,
     );
 
     // Upload use Promise to wait remove action. Let's wait this also.
@@ -176,13 +174,13 @@ describe('Upload List', () => {
 
     // Progress motion to done
     // React 17 will reach deadline, so we need check if already done
-    if (container.querySelector('.ant-upload-animate-leave-active')) {
-      fireEvent.animationEnd(container.querySelector('.ant-upload-animate-leave-active')!);
+    if (container.querySelector('.sue-upload-animate-leave-active')) {
+      fireEvent.animationEnd(container.querySelector('.sue-upload-animate-leave-active')!);
     }
 
     await waitFakeTimer();
 
-    expect(container.querySelectorAll('.ant-upload-list-item-container')).toHaveLength(1);
+    expect(container.querySelectorAll('.sue-upload-list-item-container')).toHaveLength(1);
 
     unmount();
   });
@@ -251,18 +249,18 @@ describe('Upload List', () => {
         file: expect.objectContaining({ status: 'error' }),
       }),
     );
-    if (wrapper.querySelector('.ant-upload-animate-appear-active')) {
-      fireEvent.animationEnd(wrapper.querySelector('.ant-upload-animate-appear-active')!);
+    if (wrapper.querySelector('.sue-upload-animate-appear-active')) {
+      fireEvent.animationEnd(wrapper.querySelector('.sue-upload-animate-appear-active')!);
     }
 
     await waitFakeTimer();
     expect(wrapper.firstChild).toMatchSnapshot();
 
     // Error message
-    fireEvent.mouseEnter(wrapper.querySelector('.ant-upload-list-item')!);
+    fireEvent.mouseEnter(wrapper.querySelector('.sue-upload-list-item')!);
 
     await waitFakeTimer();
-    expect(baseElement.querySelector('.ant-tooltip')).not.toHaveClass('.ant-tooltip-hidden');
+    expect(baseElement.querySelector('.sue-tooltip')).not.toHaveClass('.sue-tooltip-hidden');
 
     unmount();
   });
@@ -308,9 +306,9 @@ describe('Upload List', () => {
     );
 
     // Has error item className
-    fireEvent.mouseEnter(wrapper.querySelector('.ant-upload-list-item-error')!);
+    fireEvent.mouseEnter(wrapper.querySelector('.sue-upload-list-item-error')!);
 
-    expect(wrapper.querySelectorAll('div.ant-upload-list-item .lucide-download').length).toBe(0);
+    expect(wrapper.querySelectorAll('div.sue-upload-list-item .lucide-download').length).toBe(0);
 
     unmount();
   });
@@ -328,7 +326,7 @@ describe('Upload List', () => {
         <button type="button">upload</button>
       </Upload>,
     );
-    expect(wrapper.querySelectorAll('div.ant-upload-list-item .lucide-download').length).toBe(0);
+    expect(wrapper.querySelectorAll('div.sue-upload-list-item .lucide-download').length).toBe(0);
 
     unmount();
   });
@@ -344,7 +342,7 @@ describe('Upload List', () => {
         <button type="button">upload</button>
       </Upload>,
     );
-    expect(wrapper.querySelectorAll('div.ant-upload-list-item .lucide-download').length).toBe(0);
+    expect(wrapper.querySelectorAll('div.sue-upload-list-item .lucide-download').length).toBe(0);
 
     unmount();
   });
@@ -607,8 +605,6 @@ describe('Upload List', () => {
     unmount();
   });
 
-  // https://github.com/ant-design/ant-design/issues/27519
-  // https://github.com/ant-design/ant-design/issues/45735
   it('should show remove icon when showRemoveIcon is true', () => {
     const list = [
       {
@@ -646,7 +642,7 @@ describe('Upload List', () => {
     ];
 
     const check = (wrapper: HTMLElement) => {
-      const actionEls = wrapper.querySelectorAll('.ant-upload-list-item-actions > *');
+      const actionEls = wrapper.querySelectorAll('.sue-upload-list-item-actions > *');
       expect(actionEls).toHaveLength(3);
       // preview icon
       expect(actionEls[0]).not.toBeDisabled();
@@ -671,13 +667,11 @@ describe('Upload List', () => {
       </Upload>
     );
 
-    // https://github.com/ant-design/ant-design/issues/46171
     it('normal', () => {
       const { container: wrapper } = render(<InnerUploadList disabled />);
       check(wrapper);
     });
 
-    // https://github.com/ant-design/ant-design/issues/53503
     it('in Form', () => {
       const { container: wrapper } = render(
         <Form disabled>
@@ -826,7 +820,6 @@ describe('Upload List', () => {
     unmount2();
   });
 
-  // https://github.com/ant-design/ant-design/issues/7762
   it('work with form validation', async () => {
     let formRef: FormInstance;
 
@@ -920,7 +913,7 @@ describe('Upload List', () => {
 
     await waitFakeTimer();
 
-    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail')?.getAttribute('href')).toBe(
+    expect(wrapper.querySelector('.sue-upload-list-item-thumbnail')?.getAttribute('href')).toBe(
       null,
     );
 
@@ -941,7 +934,7 @@ describe('Upload List', () => {
     );
 
     // Not throw
-    const btn = wrapper.querySelector('.ant-btn');
+    const btn = wrapper.querySelector('.sue-btn');
     expect(btn?.getAttribute('title')).toBe('Download file');
     fireEvent.click(btn!);
     expect(downloadFunc).toHaveBeenCalled();
@@ -958,7 +951,7 @@ describe('Upload List', () => {
         locale={{ previewFile: '' }}
       />,
     );
-    expect(wrapper.querySelectorAll('.ant-upload-list-item-thumbnail').length).toBe(1);
+    expect(wrapper.querySelectorAll('.sue-upload-list-item-thumbnail').length).toBe(1);
     unmount();
   });
 
@@ -977,7 +970,7 @@ describe('Upload List', () => {
         showDownloadIcon
       />,
     );
-    fireEvent.click(wrapper.querySelector('div.ant-upload-list-item .lucide-download')!);
+    fireEvent.click(wrapper.querySelector('div.sue-upload-list-item .lucide-download')!);
   });
 
   it('when picture-card is loading, icon should render correctly', () => {
@@ -989,8 +982,8 @@ describe('Upload List', () => {
         locale={{ uploading: 'uploading' }}
       />,
     );
-    expect(wrapper.querySelectorAll('.ant-upload-list-item-thumbnail')?.length).toBe(1);
-    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail')?.textContent).toBe('uploading');
+    expect(wrapper.querySelectorAll('.sue-upload-list-item-thumbnail')?.length).toBe(1);
+    expect(wrapper.querySelector('.sue-upload-list-item-thumbnail')?.textContent).toBe('uploading');
 
     unmount();
   });
@@ -1005,11 +998,11 @@ describe('Upload List', () => {
       />,
     );
 
-    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail .lucide-file')).toBeTruthy();
+    expect(wrapper.querySelector('.sue-upload-list-item-thumbnail .lucide-file')).toBeTruthy();
     expect(
-      wrapper.querySelector('.ant-upload-list-item-thumbnail .lucide-file svg.lucide-file'),
+      wrapper.querySelector('.sue-upload-list-item-thumbnail .lucide-file svg.lucide-file'),
     ).toBeTruthy();
-    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail .lucide-image')).toBeFalsy();
+    expect(wrapper.querySelector('.sue-upload-list-item-thumbnail .lucide-image')).toBeFalsy();
 
     unmount();
   });
@@ -1024,13 +1017,13 @@ describe('Upload List', () => {
       />,
     );
 
-    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail .lucide-image')).toBeTruthy();
+    expect(wrapper.querySelector('.sue-upload-list-item-thumbnail .lucide-image')).toBeTruthy();
     expect(
       wrapper.querySelector(
-        '.ant-upload-list-item-thumbnail .lucide-image svg.lucide-image',
+        '.sue-upload-list-item-thumbnail .lucide-image svg.lucide-image',
       ),
     ).toBeTruthy();
-    expect(wrapper.querySelector('.ant-upload-list-item-thumbnail .lucide-file')).toBeFalsy();
+    expect(wrapper.querySelector('.sue-upload-list-item-thumbnail .lucide-file')).toBeFalsy();
 
     unmount();
   });
@@ -1050,9 +1043,9 @@ describe('Upload List', () => {
         onPreview={onPreview}
       />,
     );
-    fireEvent.click(wrapper.querySelector('.ant-upload-list-item-thumbnail')!);
+    fireEvent.click(wrapper.querySelector('.sue-upload-list-item-thumbnail')!);
     expect(onPreview).toHaveBeenCalled();
-    fireEvent.click(wrapper.querySelector('.ant-upload-list-item-name')!);
+    fireEvent.click(wrapper.querySelector('.sue-upload-list-item-name')!);
     expect(onPreview).toHaveBeenCalled();
     rerender(
       <UploadList
@@ -1062,13 +1055,13 @@ describe('Upload List', () => {
         onPreview={onPreview}
       />,
     );
-    fireEvent.click(wrapper.querySelector('.ant-upload-list-item-name')!);
-    expect(wrapper.querySelector('.ant-upload-list-item-name')?.getAttribute('role')).toBe(
+    fireEvent.click(wrapper.querySelector('.sue-upload-list-item-name')!);
+    expect(wrapper.querySelector('.sue-upload-list-item-name')?.getAttribute('role')).toBe(
       'button',
     );
     expect(onPreview).toHaveBeenCalled();
-    fireEvent.keyDown(wrapper.querySelector('.ant-upload-list-item-name')!, { key: 'Enter' });
-    fireEvent.keyDown(wrapper.querySelector('.ant-upload-list-item-name')!, { key: ' ' });
+    fireEvent.keyDown(wrapper.querySelector('.sue-upload-list-item-name')!, { key: 'Enter' });
+    fireEvent.keyDown(wrapper.querySelector('.sue-upload-list-item-name')!, { key: ' ' });
     expect(onPreview).toHaveBeenCalledTimes(5);
 
     unmount();
@@ -1203,7 +1196,7 @@ describe('Upload List', () => {
         await waitFakeTimer();
 
         expect(
-          wrapper.querySelector('.ant-upload-list-item-thumbnail img')?.getAttribute('src'),
+          wrapper.querySelector('.sue-upload-list-item-thumbnail img')?.getAttribute('src'),
         ).toBe(mockThumbnail);
 
         unmount();
@@ -1213,7 +1206,6 @@ describe('Upload List', () => {
     test('Blob', () => new Blob());
   });
 
-  // https://github.com/ant-design/ant-design/issues/22958
   describe('customize isImageUrl support', () => {
     const list = [
       ...fileList,
@@ -1232,7 +1224,7 @@ describe('Upload List', () => {
           <button type="button">button</button>
         </Upload>,
       );
-      const imgNode = wrapper.querySelectorAll('.ant-upload-list-item-thumbnail img');
+      const imgNode = wrapper.querySelectorAll('.sue-upload-list-item-thumbnail img');
       expect(imgNode.length).toBe(2);
       unmount();
     });
@@ -1247,7 +1239,7 @@ describe('Upload List', () => {
           <button type="button">button</button>
         </Upload>,
       );
-      const imgNode = wrapper.querySelectorAll('.ant-upload-list-item-thumbnail img');
+      const imgNode = wrapper.querySelectorAll('.sue-upload-list-item-thumbnail img');
       expect(isImageUrl).toHaveBeenCalled();
       expect(imgNode.length).toBe(3);
       unmount();
@@ -1263,7 +1255,7 @@ describe('Upload List', () => {
           <button type="button">button</button>
         </Upload>,
       );
-      const imgNode = wrapper.querySelectorAll('.ant-upload-list-item-thumbnail img');
+      const imgNode = wrapper.querySelectorAll('.sue-upload-list-item-thumbnail img');
       expect(isImageUrl).toHaveBeenCalled();
       expect(imgNode.length).toBe(0);
       unmount();
@@ -1304,7 +1296,7 @@ describe('Upload List', () => {
           <button type="button">upload</button>
         </Upload>,
       );
-      const imgNode = wrapper.container.querySelectorAll('.ant-upload-list-item-thumbnail img');
+      const imgNode = wrapper.container.querySelectorAll('.sue-upload-list-item-thumbnail img');
       expect(imgNode.length).toBe(0);
 
       // Simulate change is a timeout change
@@ -1320,7 +1312,7 @@ describe('Upload List', () => {
       // Check for images
       await waitFakeTimer();
       const afterImgNode = wrapper.container.querySelectorAll(
-        '.ant-upload-list-item-thumbnail img',
+        '.sue-upload-list-item-thumbnail img',
       );
       expect(afterImgNode.length).toBeTruthy();
 
@@ -1357,7 +1349,7 @@ describe('Upload List', () => {
           <button type="button">upload</button>
         </Upload>,
       );
-      const imgNode = wrapper.container.querySelectorAll('.ant-upload-list-item-thumbnail img');
+      const imgNode = wrapper.container.querySelectorAll('.sue-upload-list-item-thumbnail img');
       expect(imgNode.length).toBe(0);
       fireEvent.change(wrapper.container.querySelector('input')!, {
         target: { files: [nonImageFile] },
@@ -1365,7 +1357,7 @@ describe('Upload List', () => {
 
       await waitFakeTimer();
       expect(onChange).toHaveBeenCalled();
-      expect(wrapper.container.querySelectorAll('.ant-upload-list-item-thumbnail img').length).toBe(
+      expect(wrapper.container.querySelectorAll('.sue-upload-list-item-thumbnail img').length).toBe(
         0,
       );
     });
@@ -1393,7 +1385,7 @@ describe('Upload List', () => {
         </button>
       </Upload>,
     );
-    expect(wrapper.querySelectorAll('.ant-upload-list button.trigger').length).toBeGreaterThan(0);
+    expect(wrapper.querySelectorAll('.sue-upload-list button.trigger').length).toBeGreaterThan(0);
     rerender(
       <Upload
         action="http://jsonplaceholder.typicode.com/posts/"
@@ -1411,12 +1403,11 @@ describe('Upload List', () => {
         </button>
       </Upload>,
     );
-    expect(wrapper.querySelectorAll('.ant-upload-list button.trigger').length).toBe(0);
+    expect(wrapper.querySelectorAll('.sue-upload-list button.trigger').length).toBe(0);
 
     unmount();
   });
 
-  // https://github.com/ant-design/ant-design/issues/26536
   it('multiple file upload should keep the internal fileList async', async () => {
     const uploadRef = React.createRef<any>();
 
@@ -1522,7 +1513,7 @@ describe('Upload List', () => {
     await waitFakeTimer();
 
     expect(beforeUpload).toHaveBeenCalled();
-    expect(wrapper.querySelectorAll('.ant-upload-list-text-container')).toHaveLength(0);
+    expect(wrapper.querySelectorAll('.sue-upload-list-text-container')).toHaveLength(0);
 
     unmount();
   });
@@ -1554,7 +1545,7 @@ describe('Upload List', () => {
       </Upload>,
     );
     list.forEach((_, i) => {
-      const imgNode = wrapper.querySelectorAll('.ant-upload-list-item-thumbnail img')[i];
+      const imgNode = wrapper.querySelectorAll('.sue-upload-list-item-thumbnail img')[i];
       expect(imgNode.getAttribute('crossOrigin')).toBe(null);
     });
     unmount();
@@ -1594,7 +1585,7 @@ describe('Upload List', () => {
       </Upload>,
     );
     list.forEach((file, i) => {
-      const imgNode = wrapper.querySelectorAll('.ant-upload-list-item-thumbnail img')[i];
+      const imgNode = wrapper.querySelectorAll('.sue-upload-list-item-thumbnail img')[i];
       expect(imgNode.getAttribute('crossOrigin')).not.toBe(undefined);
       expect(imgNode.getAttribute('crossOrigin')).toBe(file.crossOrigin);
     });
@@ -1618,7 +1609,7 @@ describe('Upload List', () => {
       </Upload>,
     );
     list.forEach((_, i) => {
-      const imgNode = wrapper.querySelectorAll('.ant-upload-list-item-thumbnail img')[i];
+      const imgNode = wrapper.querySelectorAll('.sue-upload-list-item-thumbnail img')[i];
       expect(imgNode.getAttribute('crossOrigin')).toBe(null);
     });
     unmount();
@@ -1658,7 +1649,7 @@ describe('Upload List', () => {
       </Upload>,
     );
     list.forEach((file, i) => {
-      const imgNode = wrapper.querySelectorAll('.ant-upload-list-item-thumbnail img')[i];
+      const imgNode = wrapper.querySelectorAll('.sue-upload-list-item-thumbnail img')[i];
       expect(imgNode.getAttribute('crossOrigin')).not.toBe(undefined);
       expect(imgNode.getAttribute('crossOrigin')).toBe(file.crossOrigin);
     });
@@ -1679,14 +1670,13 @@ describe('Upload List', () => {
       const { container: wrapper, unmount } = render(
         <Upload fileList={list as UploadProps['defaultFileList']} listType="picture-card" />,
       );
-      expect(wrapper.querySelectorAll('.ant-upload-select').length).toBe(1);
-      expect(wrapper.querySelector<HTMLDivElement>('.ant-upload-select')).toHaveClass(
-        'ant-upload-hidden',
+      expect(wrapper.querySelectorAll('.sue-upload-select').length).toBe(1);
+      expect(wrapper.querySelector<HTMLDivElement>('.sue-upload-select')).toHaveClass(
+        'sue-upload-hidden',
       );
       unmount();
     });
 
-    // https://github.com/ant-design/ant-design/issues/36183
     it('when showUploadList is false', () => {
       const list = [
         {
@@ -1704,15 +1694,14 @@ describe('Upload List', () => {
           listType="picture-card"
         />,
       );
-      expect(wrapper.querySelectorAll('.ant-upload-select').length).toBe(1);
-      expect(wrapper.querySelector<HTMLDivElement>('.ant-upload-select')).toHaveClass(
-        'ant-upload-hidden',
+      expect(wrapper.querySelectorAll('.sue-upload-select').length).toBe(1);
+      expect(wrapper.querySelector<HTMLDivElement>('.sue-upload-select')).toHaveClass(
+        'sue-upload-hidden',
       );
       unmount();
     });
   });
 
-  // https://github.com/ant-design/ant-design/issues/36286
   it('remove should keep origin className', async () => {
     const onChange = jest.fn();
     const list = [
@@ -1740,10 +1729,9 @@ describe('Upload List', () => {
       }),
     );
 
-    expect(container.querySelector('.ant-upload-list-item-error')).toBeTruthy();
+    expect(container.querySelector('.sue-upload-list-item-error')).toBeTruthy();
   });
 
-  // https://github.com/ant-design/ant-design/issues/42056
   describe('when form is disabled but upload is not', () => {
     it('should not disable remove button', () => {
       const { container } = render(
@@ -1764,7 +1752,7 @@ describe('Upload List', () => {
         </Form>,
       );
 
-      const removeButton = container.querySelector('.ant-upload-list-item-actions > button');
+      const removeButton = container.querySelector('.sue-upload-list-item-actions > button');
       expect(removeButton).toBeTruthy();
       expect(removeButton).not.toBeDisabled();
     });
@@ -1792,9 +1780,9 @@ describe('Upload List', () => {
         </ConfigProvider>,
       );
 
-      expect(container.querySelector('.ant-upload-list-item-container')).toHaveStyle({
-        width: 'var(--ant-upload-picture-card-size)',
-        height: 'var(--ant-upload-picture-card-size)',
+      expect(container.querySelector('.sue-upload-list-item-container')).toHaveStyle({
+        width: 'var(--sue-upload-picture-card-size)',
+        height: 'var(--sue-upload-picture-card-size)',
       });
     });
   });

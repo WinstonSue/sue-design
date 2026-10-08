@@ -2,14 +2,14 @@
 
 exports[`react router react router legacy 1`] = `
 <nav
-  class="ant-breadcrumb css-var-root"
+  class="sue-breadcrumb css-var-root"
 >
   <ol>
     <li
-      class="ant-breadcrumb-item"
+      class="sue-breadcrumb-item"
     >
       <a
-        class="ant-breadcrumb-link"
+        class="sue-breadcrumb-link"
         href="#/"
       >
         Home
@@ -17,15 +17,15 @@ exports[`react router react router legacy 1`] = `
     </li>
     <li
       aria-hidden="true"
-      class="ant-breadcrumb-separator"
+      class="sue-breadcrumb-separator"
     >
       /
     </li>
     <li
-      class="ant-breadcrumb-item"
+      class="sue-breadcrumb-item"
     >
       <a
-        class="ant-breadcrumb-link"
+        class="sue-breadcrumb-link"
         href="#//apps"
       >
         Application List
@@ -33,15 +33,15 @@ exports[`react router react router legacy 1`] = `
     </li>
     <li
       aria-hidden="true"
-      class="ant-breadcrumb-separator"
+      class="sue-breadcrumb-separator"
     >
       /
     </li>
     <li
-      class="ant-breadcrumb-item"
+      class="sue-breadcrumb-item"
     >
       <a
-        class="ant-breadcrumb-link"
+        class="sue-breadcrumb-link"
         href="#//apps/1"
       >
         Application1
@@ -49,15 +49,15 @@ exports[`react router react router legacy 1`] = `
     </li>
     <li
       aria-hidden="true"
-      class="ant-breadcrumb-separator"
+      class="sue-breadcrumb-separator"
     >
       /
     </li>
     <li
-      class="ant-breadcrumb-item"
+      class="sue-breadcrumb-item"
     >
       <a
-        class="ant-breadcrumb-link"
+        class="sue-breadcrumb-link"
         href="#//apps/1/detail"
       >
         Detail

@@ -38,16 +38,16 @@ Some layout APIs use `small`, `middle`, and `large` as spacing presets. These pr
 | `colorTextBase` | `string` | Seed | Used to derive the base variable of the text color gradient. In v5, we added a layer of text color derivation algorithm to produce gradient variables of text color gradient. But please do not use this Seed Token directly in the code! |
 | `colorBgBase` | `string` | Seed | Used to derive the base variable of the background color gradient. In v5, we added a layer of background color derivation algorithm to produce map token of background color. But PLEASE DO NOT USE this Seed Token directly in the code! |
 | `colorLink` | `string` | Seed | Control the color of hyperlink. |
-| `fontFamily` | `string` | Seed | The font family of Ant Design prioritizes the default interface font of the system, and provides a set of alternative font libraries that are suitable for screen display to maintain the readability and readability of the font under different platforms and browsers, reflecting the friendly, stable and professional characteristics. |
+| `fontFamily` | `string` | Seed | The font family of Sue Design prioritizes the default interface font of the system, and provides a set of alternative font libraries that are suitable for screen display to maintain the readability and readability of the font under different platforms and browsers, reflecting the friendly, stable and professional characteristics. |
 | `fontFamilyCode` | `string` | Seed | Code font, used for code, pre and kbd elements in EditableText |
 | `fontSize` | `number` | Seed | The most widely used font size in the design system, from which the text gradient will be derived. |
 | `lineWidth` | `number` | Seed | Border width of base components |
 | `lineType` | `string` | Seed | Border style of base components |
 | `borderRadius` | `number` | Seed | Border radius of base components |
-| `sizeUnit` | `number` | Seed | The unit of size change, in Ant Design, our base unit is 4, which is more fine-grained control of the size step |
+| `sizeUnit` | `number` | Seed | The unit of size change, in Sue Design, our base unit is 4, which is more fine-grained control of the size step |
 | `sizeStep` | `number` | Seed | The base step of size change, the size step combined with the size change unit, can derive various size steps. By adjusting the step, you can get different layout modes, such as the size step of the compact mode of V5 is 2 |
 | `sizePopupArrow` | `number` | Seed | The size of the component arrow |
-| `controlHeight` | `number` | Seed | The height of the basic controls such as buttons and input boxes in Ant Design |
+| `controlHeight` | `number` | Seed | The height of the basic controls such as buttons and input boxes in Sue Design |
 | `zIndexBase` | `number` | Seed | The base Z axis value of all components, which can be used to control the level of some floating components based on the Z axis value, such as BackTop, Affix, etc. |
 | `zIndexPopupBase` | `number` | Seed | Base zIndex of component like FloatButton, Affix which can be cover by large popup |
 | `opacityImage` | `number` | Seed | Control image opacity |
@@ -106,7 +106,7 @@ Some layout APIs use `small`, `middle`, and `large` as spacing presets. These pr
 | `colorPrimaryText` | `string` | Map | Text color under the main color gradient. |
 | `colorPrimaryTextActive` | `string` | Map | Active state of text color under the main color gradient. |
 | `colorSuccessBg` | `string` | Map | Light background color of success color, used for Tag and Alert success state background color |
-| `colorSuccessBgHover` | `string` | Map | Light background color of success color, but antd does not use this token currently |
+| `colorSuccessBgHover` | `string` | Map | Light background color of success color, but Sue Design does not use this token currently |
 | `colorSuccessBorder` | `string` | Map | Border color of success color, used for Tag and Alert success state border color |
 | `colorSuccessBorderHover` | `string` | Map | Hover state color of success color border |
 | `colorSuccessHover` | `string` | Map | Hover state color of dark success color |

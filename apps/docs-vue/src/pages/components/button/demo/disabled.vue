@@ -47,10 +47,10 @@ To mark a button as disabled, add the `disabled` property to the `Button`.
       </sue-button>
     </sue-flex>
     <sue-flex gap="small">
-      <sue-button type="primary" href="https://antdv-next.com/index-cn">
+      <sue-button type="primary" href="#">
         Href Primary
       </sue-button>
-      <sue-button type="primary" href="https://antdv-next.com/index-cn" disabled>
+      <sue-button type="primary" href="#" disabled>
         Href Primary(disabled)
       </sue-button>
     </sue-flex>

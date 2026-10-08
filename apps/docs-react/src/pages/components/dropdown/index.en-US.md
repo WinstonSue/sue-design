@@ -67,4 +67,4 @@ Please ensure that the child node of `Dropdown` accepts `onMouseEnter`, `onMouse
 
 ### How to prevent Dropdown from being squeezed when it exceeds the screen horizontally? {#faq-dropdown-squeezed}
 
-You can use `width: max-content` style to handle this. ref [#43025](https://github.com/sue-design/sue-design/issues/43025#issuecomment-1594394135).
+You can use `width: max-content` style to handle this. ref #43025.

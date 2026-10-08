@@ -4,7 +4,7 @@ import { Card } from '@sue/design-web-react';
 const App: React.FC = () => (
   <Card
     style={{ width: 300 }}
-    cover={<img alt="example" src="https://api.dicebear.com/10.x/lorelei/svg?seed=8" />}
+    cover={<img alt="example" src="/demo/avatar.svg" />}
     actions={[<span key="setting">setting</span>, <span key="edit">edit</span>]}
   />
 );

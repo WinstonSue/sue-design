@@ -18,11 +18,11 @@ export async function triggerMotionEnd(runAllTimers = true) {
     }
   }
 
-  // document.querySelectorAll('.ant-notification-fade-leave').forEach(ele => {
+  // document.querySelectorAll('.sue-notification-fade-leave').forEach(ele => {
   //   fireEvent.animationEnd(ele);
   // });
   document.querySelectorAll('[role="alert"]').forEach((ele) => {
-    fireEvent.animationEnd(ele.closest('.ant-notification-notice') || ele);
+    fireEvent.animationEnd(ele.closest('.sue-notification-notice') || ele);
   });
 
   await awaitPromise();

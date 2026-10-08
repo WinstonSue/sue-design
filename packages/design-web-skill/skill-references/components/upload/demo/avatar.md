@@ -4,7 +4,7 @@
 
 Click to upload user's avatar, and validate size and format of picture with `beforeUpload`.
 
-> The return value of function `beforeUpload` can be a Promise to check asynchronously. [demo](https://upload-react-component.vercel.app/demo/before-upload#beforeupload)
+> The return value of function `beforeUpload` can be a Promise to check asynchronously. [demo](#)
 
 ## Source
 
@@ -69,7 +69,7 @@ const handleChange: UploadEmits['change'] = async (info) => {
       list-type="picture-card"
       class="avatar-uploader"
       :show-upload-list="false"
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :before-upload="beforeUpload"
       @change="handleChange"
     >
@@ -94,7 +94,7 @@ const handleChange: UploadEmits['change'] = async (info) => {
       list-type="picture-circle"
       class="avatar-uploader"
       :show-upload-list="false"
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :before-upload="beforeUpload"
       @change="handleChange"
     >

@@ -212,7 +212,6 @@ const genFormItemStyle: GenerateStyle<FormToken, CSSObject> = (token) => {
 
       [`&-hidden,
         &-hidden${antCls}-row`]: {
-        // https://github.com/ant-design/ant-design/issues/26141
         display: 'none',
       },
 
@@ -328,7 +327,6 @@ const genFormItemStyle: GenerateStyle<FormToken, CSSObject> = (token) => {
             flex: 'auto',
             maxWidth: '100%',
 
-            // Fix https://github.com/ant-design/ant-design/issues/54042
             // Remove impact of whitespaces
             [`&:has(> ${antCls}-switch:only-child, > ${antCls}-rate:only-child)`]: {
               display: 'flex',
@@ -421,7 +419,6 @@ const makeVerticalLayoutLabel: GenerateStyle<FormToken, CSSObject> = (token) => 
     margin: 0,
 
     '&::after': {
-      // https://github.com/ant-design/ant-design/issues/43538
       visibility: 'hidden',
     },
   },
@@ -438,15 +435,10 @@ const genHorizontalStyle: GenerateStyle<FormToken, CSSObject> = (token) => {
 
       [`${formItemCls}-control`]: {
         flex: '1 1 0',
-        // https://github.com/ant-design/ant-design/issues/32777
-        // https://github.com/ant-design/ant-design/issues/33773
         minWidth: 0,
       },
 
       // Do not change this to `ant-col-24`! `-24` match all the responsive rules
-      // https://github.com/ant-design/ant-design/issues/32980
-      // https://github.com/ant-design/ant-design/issues/34903
-      // https://github.com/ant-design/ant-design/issues/44538
       [`${formItemCls}-label[class$='-24'], ${formItemCls}-label[class*='-24 ']`]: {
         [`& + ${formItemCls}-control`]: {
           minWidth: 'unset',
@@ -502,7 +494,6 @@ const makeVerticalLayout: GenerateStyle<FormToken, CSSObject> = (token) => {
 
   return {
     [`${formItemCls} ${formItemCls}-label`]: makeVerticalLayoutLabel(token),
-    // ref: https://github.com/ant-design/ant-design/issues/45122
     [`${componentCls}:not(${componentCls}-inline)`]: {
       [formItemCls]: {
         flexWrap: 'wrap',
@@ -510,7 +501,6 @@ const makeVerticalLayout: GenerateStyle<FormToken, CSSObject> = (token) => {
         [`${formItemCls}-label, ${formItemCls}-control`]: {
           // When developer pass `xs: { span }`,
           // It should follow the `xs` screen config
-          // ref: https://github.com/ant-design/ant-design/issues/44386
           [`&:not([class*=" ${rootPrefixCls}-col-xs"])`]: {
             flex: '0 0 100%',
             maxWidth: '100%',
@@ -622,7 +612,6 @@ export default genStyleHooks(
   prepareComponentToken,
   {
     // Let From style before the Grid
-    // ref https://github.com/ant-design/ant-design/issues/44386
     order: -1000,
   },
 );

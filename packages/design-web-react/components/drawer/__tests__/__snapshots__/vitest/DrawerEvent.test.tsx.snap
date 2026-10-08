@@ -2,35 +2,35 @@
 
 exports[`Drawer > render correctly 1`] = `
 <div
-  class="ant-drawer ant-drawer-right css-var-root ant-drawer-inline"
+  class="sue-drawer sue-drawer-right css-var-root sue-drawer-inline"
   tabindex="-1"
 >
   <div
-    class="ant-drawer-mask ant-drawer-mask-motion-leave ant-drawer-mask-motion-leave-start ant-drawer-mask-motion"
+    class="sue-drawer-mask sue-drawer-mask-motion-leave sue-drawer-mask-motion-leave-start sue-drawer-mask-motion"
   />
   <div
-    class="ant-drawer-content-wrapper ant-drawer-panel-motion-right-leave ant-drawer-panel-motion-right-leave-start ant-drawer-panel-motion-right"
+    class="sue-drawer-content-wrapper sue-drawer-panel-motion-right-leave sue-drawer-panel-motion-right-leave-start sue-drawer-panel-motion-right"
     style="width: 378px;"
   >
     <div
       aria-modal="true"
-      class="ant-drawer-section"
+      class="sue-drawer-section"
       role="dialog"
     >
       <div
-        class="ant-drawer-header ant-drawer-header-close-only"
+        class="sue-drawer-header sue-drawer-header-close-only"
       >
         <div
-          class="ant-drawer-header-title"
+          class="sue-drawer-header-title"
         >
           <button
             aria-label="Close"
-            class="ant-drawer-close"
+            class="sue-drawer-close"
             type="button"
           >
             <span
               aria-label="close"
-              class="anticon anticon-close"
+              class="sue-icon sue-icon-close"
               role="img"
             >
               <svg
@@ -52,7 +52,7 @@ exports[`Drawer > render correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-drawer-body"
+        class="sue-drawer-body"
       >
         Here is content of Drawer
       </div>

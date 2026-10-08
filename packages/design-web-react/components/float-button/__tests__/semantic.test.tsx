@@ -24,9 +24,9 @@ describe('FloatButton.Semantic', () => {
       content: { color: 'rgb(0, 255, 0)' },
     };
     const classNamesTargets: Required<GetProp<ButtonProps, 'classNames', 'Return'>> = {
-      root: 'ant-float-btn',
-      icon: 'ant-float-btn-icon',
-      content: 'ant-float-btn-content',
+      root: 'sue-float-btn',
+      icon: 'sue-float-btn-icon',
+      content: 'sue-float-btn-content',
     };
     const { container, rerender } = render(
       <FloatButton icon="little" content="bamboo" classNames={initialClassNames} styles={styles} />,
@@ -92,14 +92,14 @@ describe('FloatButton.Semantic', () => {
       triggerContent: { color: 'rgb(0, 255, 255)' },
     };
     const classNamesTargets = {
-      root: '.ant-float-btn-group',
-      list: '.ant-float-btn-group-list',
-      item: '.ant-float-btn-group-list .ant-float-btn',
-      itemIcon: '.ant-float-btn-group-list .ant-float-btn-icon',
-      itemContent: '.ant-float-btn-group-list .ant-float-btn-content',
-      trigger: '.ant-float-btn-group-trigger',
-      triggerIcon: '.ant-float-btn-group-trigger .ant-float-btn-icon',
-      triggerContent: '.ant-float-btn-group-trigger .ant-float-btn-content',
+      root: '.sue-float-btn-group',
+      list: '.sue-float-btn-group-list',
+      item: '.sue-float-btn-group-list .sue-float-btn',
+      itemIcon: '.sue-float-btn-group-list .sue-float-btn-icon',
+      itemContent: '.sue-float-btn-group-list .sue-float-btn-content',
+      trigger: '.sue-float-btn-group-trigger',
+      triggerIcon: '.sue-float-btn-group-trigger .sue-float-btn-icon',
+      triggerContent: '.sue-float-btn-group-trigger .sue-float-btn-content',
     };
     const { container, rerender } = render(
       <FloatButton.Group

@@ -21,14 +21,14 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-xxx',
     percent: 50,
     name: 'image.png',
     status: 'uploading',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-5',
@@ -73,7 +73,7 @@ function handleAfterOpenChange(visible: boolean) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-circle"
     @preview="handlePreview"
     @change="handleChange"

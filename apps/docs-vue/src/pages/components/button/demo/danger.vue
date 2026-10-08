@@ -3,7 +3,7 @@
 </docs>
 
 <docs lang="en-US">
-The `danger` is a property of buttons after antd 4.0.
+The `danger` is a property of buttons after Sue Design 4.0.
 </docs>
 
 <template>

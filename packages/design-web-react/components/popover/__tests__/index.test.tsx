@@ -33,7 +33,7 @@ describe('Popover', () => {
         <span>show me your code</span>
       </Popover>,
     );
-    expect(container.querySelector('.ant-popover')).toBeTruthy();
+    expect(container.querySelector('.sue-popover')).toBeTruthy();
   });
 
   it('shows content for render functions', () => {
@@ -46,7 +46,7 @@ describe('Popover', () => {
       </Popover>,
     );
     fireEvent.click(container.querySelector('span')!);
-    const popup = document.querySelector('.ant-popover')!;
+    const popup = document.querySelector('.sue-popover')!;
     expect(popup).not.toBe(null);
     expect(popup.innerHTML).toContain('some-title');
     expect(popup.innerHTML).toContain('some-content');
@@ -61,7 +61,7 @@ describe('Popover', () => {
     );
     fireEvent.click(container.querySelector('span')!);
 
-    const popup = document.querySelector('.ant-popover');
+    const popup = document.querySelector('.sue-popover');
     expect(popup).toBe(null);
   });
 
@@ -73,7 +73,7 @@ describe('Popover', () => {
     );
     fireEvent.click(container.querySelector('span')!);
 
-    const popup = document.querySelector('.ant-popover');
+    const popup = document.querySelector('.sue-popover');
     expect(popup).toBe(null);
   });
 
@@ -132,7 +132,7 @@ describe('Popover', () => {
         </Popover>,
       );
       fireEvent.click(container.querySelector<HTMLSpanElement>('span')!);
-      const popup = document.querySelector('.ant-popover');
+      const popup = document.querySelector('.sue-popover');
       expect(popup).toBe(null);
     });
   });
@@ -144,7 +144,7 @@ describe('Popover', () => {
       </Popover>,
     );
     fireEvent.click(container.querySelector<HTMLSpanElement>('span')!);
-    const popup = document.querySelector('.ant-popover');
+    const popup = document.querySelector('.sue-popover');
     expect(popup).not.toBe(null);
     expect(popup?.textContent).toContain('0');
   });
@@ -169,7 +169,7 @@ describe('Popover', () => {
       );
     };
     const { container } = render(<TooltipTestComponent />);
-    const getTooltipArrow = () => container.querySelector('.ant-popover-arrow');
+    const getTooltipArrow = () => container.querySelector('.sue-popover-arrow');
     const configbtn = container.querySelector('.configArrow');
 
     expect(getTooltipArrow()).not.toBeNull();
@@ -198,7 +198,7 @@ describe('Popover', () => {
 
     const { container } = render(<TooltipTestComponent />);
 
-    const getTooltipArrow = () => container.querySelector('.ant-popover-arrow');
+    const getTooltipArrow = () => container.querySelector('.sue-popover-arrow');
 
     const toggleArrowBtn = container.querySelector('.toggleArrow');
 
@@ -226,7 +226,7 @@ describe('Popover', () => {
     );
 
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Popover] The second `onOpenChange` parameter is internal and unsupported. Please lock to a previous version if needed.',
+      'Warning: [sue: Popover] The second `onOpenChange` parameter is internal and unsupported. Please lock to a previous version if needed.',
     );
 
     errorSpy.mockRestore();
@@ -250,10 +250,10 @@ describe('Popover', () => {
       </ConfigProvider>,
     );
 
-    const popover = container.querySelector('.ant-popover');
+    const popover = container.querySelector('.sue-popover');
     expect(popover).not.toHaveClass('custom-tooltip-root');
 
-    const arrow = container.querySelector('.ant-popover-arrow');
+    const arrow = container.querySelector('.sue-popover-arrow');
     expect(arrow).not.toHaveStyle({ background: 'red' });
   });
 });

@@ -603,7 +603,7 @@ URL: https://www.ylib.design/docs/vue/compatible-style.md
 
 ## Default Style Compatibility
 
-Antdv Next supports the [last 2 versions of modern browsers](https://browsersl.ist/#q=defaults). By default, we use some modern CSS features to improve style maintainability and extensibility. These features may not be supported in older browsers, but we can solve this through some compatibility solutions.
+Sue Design supports the [last 2 versions of modern browsers](https://browsersl.ist/#q=defaults). By default, we use some modern CSS features to improve style maintainability and extensibility. These features may not be supported in older browsers, but we can solve this through some compatibility solutions.
 
 | Feature | @sue/design-web-vue version | Compatibility | Minimum Chrome Version | Compatibility workaround |
 | --- |-------------------| --- | --- | --- |
@@ -620,7 +620,7 @@ If you need to support older browsers, please use `@sue/cssinjs` [StyleProvider]
 - Minimum Chrome Version Supported: 88
 - Default Enabled: Yes
 
-The CSS-in-JS feature of Antdv Next uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@sue/cssinjs` to disable the default lowering of specificity (please ensure version consistency with antd).
+The CSS-in-JS feature of Sue Design uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@sue/cssinjs` to disable the default lowering of specificity (please ensure version consistency with Sue Design).
 
 ```vue
 <template>
@@ -664,7 +664,7 @@ Raise priority through plugin:
 - Minimum Chrome Version Supported: 89
 - Default Enabled: Yes
 
-To unify LTR and RTL styles, Antdv Next uses CSS logical properties. For example, the original `margin-left` is replaced by `margin-inline-start`, so that it is the starting position spacing under both LTR and RTL. If you need to be compatible with older browsers (such as 360 Browser, QQ Browser, etc.), you can configure `transformers` through the `StyleProvider` of `@sue/cssinjs`:
+To unify LTR and RTL styles, Sue Design uses CSS logical properties. For example, the original `margin-left` is replaced by `margin-inline-start`, so that it is the starting position spacing under both LTR and RTL. If you need to be compatible with older browsers (such as 360 Browser, QQ Browser, etc.), you can configure `transformers` through the `StyleProvider` of `@sue/cssinjs`:
 
 ```vue
 <script lang="ts" setup>
@@ -699,7 +699,7 @@ When toggled, styles will downgrade CSS logical properties:
 - Minimum Chrome Version Supported: 99
 - Default Enabled: No
 
-Antdv Next supports configuring `@layer` for unified specificity lowering since `1.0.0`. After the downgrade, the style of antd will always be lower than the default CSS selector priority, so that users can override the style (please be sure to check the browser compatibility of `@layer`). When enable `layer`, the child element **must** wrap ConfigProvider to update the icon-related styles:
+Sue Design supports configuring `@layer` for unified specificity lowering since `1.0.0`. After the downgrade, the style of Sue Design will always be lower than the default CSS selector priority, so that users can override the style (please be sure to check the browser compatibility of `@layer`). When enable `layer`, the child element **must** wrap ConfigProvider to update the icon-related styles:
 
 ```vue
 <template>
@@ -711,7 +711,7 @@ Antdv Next supports configuring `@layer` for unified specificity lowering since 
 </template>
 ```
 
-antd styles will be encapsulated in `@layer` to lower the priority:
+Sue Design styles will be encapsulated in `@layer` to lower the priority:
 
 ```diff
 ++  @layer antd {
@@ -723,7 +723,7 @@ antd styles will be encapsulated in `@layer` to lower the priority:
 
 ⚠️ zeroRuntime Scenario Notes
 
-When `zeroRuntime` is enabled, Antdv Next’s styles are precompiled into a standalone `sue.css` file. If you also enable the `@layer` specificity–lowering mechanism, you must ensure that `sue.css` is placed inside the same layer (e.g., `layer(sue)`). Otherwise, its specificity will be higher than the styles injected by StyleProvider, causing the lowering mechanism to fail or resulting in unexpected override behavior.
+When `zeroRuntime` is enabled, Sue Design’s styles are precompiled into a standalone `sue.css` file. If you also enable the `@layer` specificity–lowering mechanism, you must ensure that `sue.css` is placed inside the same layer (e.g., `layer(sue)`). Otherwise, its specificity will be higher than the styles injected by StyleProvider, causing the lowering mechanism to fail or resulting in unexpected override behavior.
 
 ```css
 /* global.css / app.css */
@@ -847,9 +847,9 @@ render(
 
 ## Compatible with Third-party Style Libraries
 
-In some cases, you may need antd to coexist with other style libraries, such as `Tailwind CSS`, `Emotion`, `styled-components`, etc. Unlike traditional CSS solutions, these third-party libraries are often not easy to override antd styles by increasing CSS selector priority. You can configure `@layer` for antd to lower its CSS selector weight, and arrange `@layer` order to solve style override problems:
+In some cases, you may need Sue Design to coexist with other style libraries, such as `Tailwind CSS`, `Emotion`, `styled-components`, etc. Unlike traditional CSS solutions, these third-party libraries are often not easy to override Sue Design styles by increasing CSS selector priority. You can configure `@layer` for Sue Design to lower its CSS selector weight, and arrange `@layer` order to solve style override problems:
 
-### antd config `@layer`
+### Sue Design config `@layer`
 
 As mentioned earlier, when using StyleProvider, you must wrap ConfigProvider to update icon-related styles:
 
@@ -869,7 +869,7 @@ Before starting the following configuration, you need to enable [`@layer`](#laye
 
 #### TailwindCSS v3
 
-In global.css, adjust `@layer` to control the order of style override. Place `tailwind-base` before `antd`:
+In global.css, adjust `@layer` to control the order of style override. Place `tailwind-base` before `Sue Design`:
 
 ```less
 @layer tailwind-base, antd;
@@ -883,7 +883,7 @@ In global.css, adjust `@layer` to control the order of style override. Place `ta
 
 #### TailwindCSS v4
 
-In global.css, adjust `@layer` to control the order of style override. Place `antd` in the right position:
+In global.css, adjust `@layer` to control the order of style override. Place `Sue Design` in the right position:
 
 ```less
 @layer theme, base, antd, components, utilities;
@@ -893,7 +893,7 @@ In global.css, adjust `@layer` to control the order of style override. Place `an
 
 ### reset.css and sue.css
 
-If you are using Antdv Next’s `reset.css`, you need to assign it to a specific `@layer` to prevent it from overriding the lowered-specificity antd styles. Similarly, in the `zeroRuntime` scenario, if you import `sue.css` separately, you must also place it inside `layer(sue)` to keep the layer hierarchy consistent:
+If you are using Sue Design’s `reset.css`, you need to assign it to a specific `@layer` to prevent it from overriding the lowered-specificity Sue Design styles. Similarly, in the `zeroRuntime` scenario, if you import `sue.css` separately, you must also place it inside `layer(sue)` to keep the layer hierarchy consistent:
 
 ```css
 /* Both reset.css and sue.css must specify a layer */
@@ -902,19 +902,19 @@ If you are using Antdv Next’s `reset.css`, you need to assign it to a specific
 /* reset styles */
 @import url(@sue/design-spec/reset.css) layer(reset);
 
-/* antd styles */
+/* Sue Design styles */
 @import url(sue.css) layer(sue);
 ```
 
 This ensures that:
 
-- reset.css will not override Antdv Next styles that have been lowered via @layer
+- reset.css will not override Sue Design styles that have been lowered via @layer
 - sue.css (in zeroRuntime mode) stays aligned with the layer injected by StyleProvider
 - Layer order still works correctly with third-party styling systems such as Tailwind, Emotion, or other CSS-in-JS libraries
 
 ### With other CSS-in-JS libraries
 
-After configuring `@layer` for antd, you don't need to do any additional configuration for other CSS-in-JS libraries. Your CSS-in-JS can completely override antd styles.
+After configuring `@layer` for Sue Design, you don't need to do any additional configuration for other CSS-in-JS libraries. Your CSS-in-JS can completely override Sue Design styles.
 
 ### SSR Scene
 
@@ -961,138 +961,6 @@ When using SSR, styles are often rendered inline in HTML through `<style />`. At
 ```
 
 ---
-Title: Ant Design of Vue
-URL: https://www.ylib.design/docs/vue/introduce.md
----
-
-Following the Ant Design specification, we developed a Vue UI library `@sue/design-web-vue` that contains a set of high quality components for building rich, interactive user interfaces.
-
-<div class="pic-plus">
-  <img width="150" draggable="false" src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"/>
-  <span>+</span>
-  <img width="150" draggable="false" src="../../../assets/vue.svg"/>
-  <span>=</span>
-  <img width="190" draggable="false" src="../../../assets/antdv-next.svg"/>
-</div>
-
----
-
-## ✨ Features
-
-- 🌈 Enterprise-class UI designed for web applications.
-- 📦 A set of high-quality Vue3 components out of the box.
-- 🛡 Written in TypeScript with predictable static types.
-- ⚙️ Share the <a href="https://ant.design/docs/resources-cn" target="_blank" rel="noopener noreferrer">Ant Design of React</a> design resource system.
-- 🌍 Internationalization support for dozens of languages.
-- 🎨 Powerful theme customization in every detail.
-
-## Environment Support
-
-- Modern browsers
-- Server-side Rendering
-- [Electron](https://www.electronjs.org/)
-
-| [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/edge/edge_48x48.png" alt="Edge" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Edge | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" alt="Firefox" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Firefox | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" alt="Chrome" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Chrome | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/safari/safari_48x48.png" alt="Safari" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Safari | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/opera/opera_48x48.png" alt="Opera" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Opera | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/electron/electron_48x48.png" alt="Electron" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Electron |
-| --- | --- | --- | --- | --- | --- |
-| Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
-
-> Dropped support of IE8 after `vue3`. `@sue/design-web-vue` does not support IE by default. We recommend starting from `vue@3.5.x` version.
-
-## Version
-
-- Stable: [![npm package](https://img.shields.io/npm/v/antdv-next.svg?style=flat-square)](https://www.npmjs.org/package/antdv-next)
-
-## Installation
-
-### Using npm or yarn or pnpm or bun
-
-**We recommend using [npm](https://www.npmjs.com/) or [yarn] or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/) to install**, it not only makes development easier, but also allow you to take advantage of the rich ecosystem of Javascript packages and tooling.
-
-<InstallDependencies npm='$ npm install @sue/design-web-vue --save' yarn='$ yarn add @sue/design-web-vue' pnpm='$ pnpm install @sue/design-web-vue --save' bun='$ bun add @sue/design-web-vue'></InstallDependencies>
-
-If you are in a bad network environment, you can try other registries and tools like [cnpm].
-
-### Import in Browser
-
-Add `script` and `link` tags in your browser and use the global variable `SueDesignWebVue`.
-
-Prefer package imports (SSOT: `@sue/design-spec` + this package’s `sue.css`):
-
-```ts
-import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/sue.css'
-```
-
-> **We strongly discourage loading the entire files** this will add bloat to your application and make it more difficult to receive bugfixes and updates.
-
-> Note: You should import `vue`, `dayjs` before using `design-web-vue.js`.
-
-```html
-<!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Import in browser demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/@sue/design-spec@latest/spec-assets/reset.css" rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/sue.css" rel="stylesheet" />
-  </head>
-
-  <body>
-    <div id="app">
-      {{msg}}
-      <sue-button type="primary">click</sue-button>
-    </div>
-
-    <script>window.process = { env: { NODE_ENV: 'production' } }</script>
-    <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.global.js"></script>
-    <!-- dayjs + all dependent plugins must be loaded before @sue/design-web-vue -->
-    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/dayjs.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/advancedFormat.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/customParseFormat.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/localeData.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekday.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekOfYear.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekYear.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/design-web-vue.js"></script>
-    <script>
-      const { createApp } = Vue;
-      const app = createApp({
-        setup {
-          return {
-            msg: "hello @sue/design-web-vue",
-          };
-        },
-      });
-      app.use(SueDesignWebVue.default);
-      app.mount("#app");
-    </script>
-  </body>
-</html>
-```
-
-## Usage
-
-```vue
-<template>
-  <sue-date-picker />
-</template>
-```
-
-### Use modularized @sue/design-web-vue
-
-`@sue/design-web-vue` is a Pure ESM project and supports ES modules tree shaking by default.
-
-### TypeScript
-
-`@sue/design-web-vue` is written in TypeScript with complete definitions.
-
-## Links
-
-- [Home page](/index-cn)
-- [Components](/components/overview-cn)
-
----
 Title: Common Props
 URL: https://www.ylib.design/docs/vue/common-props.md
 ---
@@ -1111,7 +979,7 @@ Title: Customize Theme
 URL: https://www.ylib.design/docs/vue/customize-theme.md
 ---
 
-Antdv Next allows you to customize our design tokens to satisfy UI diversity from business or brand requirements, including primary color, border radius, border color, etc.
+Sue Design allows you to customize our design tokens to satisfy UI diversity from business or brand requirements, including primary color, border radius, border color, etc.
 
 We provide a new way to customize themes. With CSS-in-JS, the ability of theming has also been enhanced, including but not limited to:
 
@@ -1300,7 +1168,7 @@ onBeforeUnmount(() => {
 
 ### Zero Runtime {#zero-runtime}
 
-We provide `zeroRuntime` mode to further improve application performance. When enabled, Antdv Next will no longer generate component styles at runtime, so you need to manually import the style files.
+We provide `zeroRuntime` mode to further improve application performance. When enabled, Sue Design will no longer generate component styles at runtime, so you need to manually import the style files.
 
 :::warning Notice
 This configuration is static and cannot be dynamically configured through `ConfigProvider`!
@@ -1407,7 +1275,7 @@ If you want to consume the Design Token under the current theme, we provide `use
 </template>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue' // or ant-design-vue
+import { theme } from '@sue/design-web-vue' // or @sue/design-web-vue
 
 const { useToken } = theme
 const { token } = useToken()
@@ -1470,7 +1338,7 @@ In Design Token, we provide a three-layer structure that is more suitable for th
 
 ### Seed Token
 
-Seed Token means the origin of all design intent. For example, we can change the theme color by changing `colorPrimary`, and the algorithm inside antd will automatically calculate and apply a series of corresponding colors according to the Seed Token:
+Seed Token means the origin of all design intent. For example, we can change the theme color by changing `colorPrimary`, and the algorithm inside Sue Design will automatically calculate and apply a series of corresponding colors according to the Seed Token:
 
 ```tsx
 const theme = {
@@ -1536,7 +1404,7 @@ const theme = {
 
 | Property | Description | Type | Default |
 | --- | --- | --- | --- |
-| `Component` (Can be any antd Component name like `Button`) | Modify Component Token or override Component used Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
+| `Component` (Can be any Sue Design Component name like `Button`) | Modify Component Token or override Component used Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
 
 > `algorithm` of component is `false` by default, which means tokens of component will only override global token. When it is set with `true`, the algorithm will be the same as global. You can also pass algorithm or Array of algorithm, and it will override algorithm of global.
 
@@ -1576,7 +1444,7 @@ URL: https://www.ylib.design/docs/vue/faq.md
 
 ## Components are not vertically aligned when placed in single row.
 
-Try [Space](https://ant.design/components/space/) component to make them aligned.
+Try Space component to make them aligned.
 
 ## Date-related components locale is not working?
 
@@ -1603,7 +1471,7 @@ Title: Getting Started
 URL: https://www.ylib.design/docs/vue/getting-started.md
 ---
 
-Antdv Next is dedicated to providing a **good development experience** for programmers.
+Sue Design is dedicated to providing a **good development experience** for programmers.
 
 > Before starting, it is recommended to learn [Vue](https://vuejs.dev) first, and correctly install and configure [Node.js](https://nodejs.org/) v20 or above. The official guide assumes that you have intermediate knowledge about HTML, CSS, and JavaScript, and have fully mastered the correct development approach with the Vue ecosystem. If you are just starting to learn front-end or Vue, it may not be the best idea to use the UI framework as your first step.
 
@@ -1611,13 +1479,13 @@ Antdv Next is dedicated to providing a **good development experience** for progr
 
 ## Your First Example
 
-Here is a simple online stackblitz demo of an Antdv Next component to show the usage of Antdv Next.
+Here is a simple online stackblitz demo of an Sue Design component to show the usage of Sue Design.
 
 <iframe src="https://stackblitz.com/edit/vitejs-vite-stk21cho?embed=1&file=src%2FApp.vue&hideExplorer=1&hideNavigation=1" width="100%" height="500px" frameborder="0"></iframe>
 
 ### 1. Create a stackblitz
 
-Visit [Antdv Next Start Template](https://stackblitz.com/edit/vitejs-vite-stk21cho?file=src%2FApp.vue) to create an online stackblitz example -- don't forget to save to create a new instance.
+Visit [Sue Design Start Template](https://stackblitz.com/edit/vitejs-vite-stk21cho?file=src%2FApp.vue) to create an online stackblitz example -- don't forget to save to create a new instance.
 
 ### 2. Use a Component
 
@@ -1667,14 +1535,14 @@ We provide a library adapter `@sue/design-web-vue/auto-import-resolver`.
 > This section only introduces usage with Vite. For more details, please refer to [@sue/design-web-vue/auto-import-resolver](https://www.npmjs.com/package/@sue/design-web-vue/auto-import-resolver).
 
 ```ts
-import { AntdvNextResolver } from '@sue/design-web-vue/auto-import-resolver'
+import { SueDesignResolver } from '@sue/design-web-vue/auto-import-resolver'
 // vite.config.ts
 import Components from 'unplugin-vue-components/vite'
 
 export default defineConfig({
   plugins: [
     Components({
-      resolvers: [AntdvNextResolver],
+      resolvers: [SueDesignResolver],
     }),
   ],
 })
@@ -1689,7 +1557,7 @@ The default language of `@sue/design-web-vue` is currently English. If you wish 
 
 ## ConfigProvider
 
-`@sue/design-web-vue` provides a Vue Component [ConfigProvider](/components/config-provider) for configuring antd locale text globally.
+`@sue/design-web-vue` provides a Vue Component [ConfigProvider](/components/config-provider) for configuring Sue Design locale text globally.
 
 ```vue
 <script lang="ts" setup>
@@ -1791,36 +1659,36 @@ Title: LLMs.txt
 URL: https://www.ylib.design/docs/vue/llms.md
 ---
 
-This guide explains how to enable AI tools like Cursor, Windsurf, and Claude to better understand Antdv Next.
+This guide explains how to enable AI tools like Cursor, Windsurf, and Claude to better understand Sue Design.
 
 ## What is LLMs.txt?
 
-We support [LLMs.txt](https://llmstxt.org/) files for making the Antdv Next documentation available to large language models (LLMs). This feature helps AI tools better understand our component library, its APIs, and usage patterns.
+We support [LLMs.txt](https://llmstxt.org/) files for making the Sue Design documentation available to large language models (LLMs). This feature helps AI tools better understand our component library, its APIs, and usage patterns.
 
 ## Available Routes
 
 We provide several LLMs.txt routes to help AI tools access our documentation:
 
-- [llms.txt](https://antdv-next.com/llms.txt) - Contains a structured overview of all components and their documentation links
-- [llms-full.txt](https://antdv-next.com/llms-full.txt) - Provides comprehensive documentation including implementation details and examples
+- [llms.txt](https://design.example/llms.txt) - Contains a structured overview of all components and their documentation links
+- [llms-full.txt](https://design.example/llms-full.txt) - Provides comprehensive documentation including implementation details and examples
 
 ## Usage with AI Tools
 
 ### Cursor
 
-Use the `@Docs` feature in Cursor to include the LLMs.txt files in your project. This helps Cursor provide more accurate code suggestions and documentation for Antdv Next components.
+Use the `@Docs` feature in Cursor to include the LLMs.txt files in your project. This helps Cursor provide more accurate code suggestions and documentation for Sue Design components.
 
 [Read more about @Docs in Cursor](https://docs.cursor.com/context/@-symbols/@-docs)
 
 ### Windsurf
 
-Reference the LLMs.txt files using `@` or in your `.windsurf/rules` files to enhance Windsurf's understanding of Antdv Next components.
+Reference the LLMs.txt files using `@` or in your `.windsurf/rules` files to enhance Windsurf's understanding of Sue Design components.
 
 [Read more about Windsurf Memories](https://docs.windsurf.com/windsurf/cascade/memories)
 
 ### Claude Code
 
-In Claude Code, add `LLMs.txt` to the workspace Knowledge Base (Docs / Context Files) configuration. This allows the file to be referenced during code completion and explanation, improving understanding of Antdv Next components.
+In Claude Code, add `LLMs.txt` to the workspace Knowledge Base (Docs / Context Files) configuration. This allows the file to be referenced during code completion and explanation, improving understanding of Sue Design components.
 
 [Learn more about Claude Code document context configuration](https://code.claude.com/docs)
 
@@ -1832,19 +1700,19 @@ In Gemini CLI, you can specify the `LLMs.txt` file path with the `--context` par
 
 ### Trae
 
-In Trae, place the `LLMs.txt` file into the project’s knowledge sources and enable referencing in the settings. This allows Trae to better support Antdv Next components when generating or analyzing code.
+In Trae, place the `LLMs.txt` file into the project’s knowledge sources and enable referencing in the settings. This allows Trae to better support Sue Design components when generating or analyzing code.
 
 [Learn more about Trae knowledge sources](https://trae.ai/docs)
 
 ### Qoder
 
-In Qoder, you can add `LLMs.txt` as an external knowledge file in `.qoder/config.yml`, or temporarily reference it in a conversation with `@docs LLMs.txt`, enhancing support for Antdv Next components.
+In Qoder, you can add `LLMs.txt` as an external knowledge file in `.qoder/config.yml`, or temporarily reference it in a conversation with `@docs LLMs.txt`, enhancing support for Sue Design components.
 
 [Learn more about Qoder configuration](https://docs.qoder.com/)
 
 ### Other AI Tools
 
-Any AI tool that supports LLMs.txt can use these routes to better understand Antdv Next. Simply point your tool to any of the routes above.
+Any AI tool that supports LLMs.txt can use these routes to better understand Sue Design. Simply point your tool to any of the routes above.
 
 ---
 Title: Nuxt
@@ -1883,7 +1751,7 @@ export default defineNuxtConfig({
 })
 ```
 
-The module config key is `antd`.
+The module config key is `Sue Design`.
 
 ## Usage
 
@@ -1949,7 +1817,7 @@ Notes:
 export default defineNuxtConfig({
   modules: ['@sue/design-web-vue/nuxt'],
   css: ['~/assets/entry.css'],
-  antd: {
+  Sue Design: {
     prefix: 'A',
     include: ['Button', 'Table', 'QRCode'],
   },
@@ -1961,16 +1829,16 @@ Title: Skills
 URL: https://www.ylib.design/docs/vue/skills.md
 ---
 
-Agent Skills are modular capabilities that extend AI functionality. Antdv Next Skills provide AI Agents with specialized knowledge of the Antdv Next component library, enabling AI to accurately understand and use components.
+Agent Skills are modular capabilities that extend AI functionality. Sue Design Skills provide AI Agents with specialized knowledge of the Sue Design component library, enabling AI to accurately understand and use components.
 
 ## What are Agent Skills?
 
 Agent Skills are reusable, file-system based resources that provide AI Agents with domain-specific expertise: workflows, context, and best practices, transforming a general-purpose agent into an expert. Unlike prompts (which are conversation-level, one-time task instructions), **Skills are loaded on-demand without needing to repeat the same guidance across multiple conversations**.
 
-### Why Use Antdv Next Skills?
+### Why Use Sue Design Skills?
 
 **Key Benefits**:
-- **Specialize AI**: Customize functionality for Antdv Next component development, making AI a component library expert
+- **Specialize AI**: Customize functionality for Sue Design component development, making AI a component library expert
 - **Reduce Repetition**: Create once, use automatically. No need to tell AI how to use components every time
 - **Compose Capabilities**: Combine Skills to build complex component development workflows
 - **Reduce Hallucinations**: Avoid AI generating non-existent Props or incorrect usage by providing real documentation and examples
@@ -1993,7 +1861,7 @@ Skills can contain three types of content, each loaded at different times:
 | **Level 3: Resources** | On-demand | Virtually unlimited | Bundled files executed via bash, not loaded into context |
 
 **What does this mean?**
-- AI Agent only knows at startup that "there's an Antdv Next Skill available to help with components"
+- AI Agent only knows at startup that "there's an Sue Design Skill available to help with components"
 - When you request "create a Button component", the AI loads the complete Button documentation
 - If documentation references example code, AI reads those files on-demand
 - Unused component documentation doesn't consume any context
@@ -2003,10 +1871,10 @@ Skills can contain three types of content, each loaded at different times:
 ## Installation
 
 :::success Important Note
-We recommend using Antdv Next Skill together with [Antfu's Skills Collection] for better results. If you use `vue`, consider importing the `vue` skill and related skills to reduce AI hallucinations and ensure more standardized output!
+We recommend using Sue Design Skill together with [Antfu's Skills Collection] for better results. If you use `vue`, consider importing the `vue` skill and related skills to reduce AI hallucinations and ensure more standardized output!
 :::
 
-Install the Antdv Next skill set via Skills CLI:
+Install the Sue Design skill set via Skills CLI:
 
 ```bash
 npx skills add @sue/design-web-vue/skills
@@ -2014,7 +1882,7 @@ npx skills add @sue/design-web-vue/skills
 
 ## Usage
 
-Once installed, AI Agents will **automatically use** Skills when you make requests related to Antdv Next components. For the most stable results, it's recommended to explicitly declare:
+Once installed, AI Agents will **automatically use** Skills when you make requests related to Sue Design components. For the most stable results, it's recommended to explicitly declare:
 
 ```
 use @sue/design-web-vue skill, <your requirement>
@@ -2048,15 +1916,15 @@ use @sue/design-web-vue skill, why isn't my Form component validation working?
 
 ### Skill Structure
 
-Antdv Next Skills follows the standard Skill structure:
+Sue Design Skills follows the standard Skill structure:
 
 ```yaml
 ---
 name: @sue/design-web-vue
-description: Antdv Next component library development expert...
+description: Sue Design component library development expert...
 ---
 
-# Antdv Next Component Development
+# Sue Design Component Development
 
 ## Quick Start
 [Component development workflow]
@@ -2085,7 +1953,7 @@ pnpm run generate:zh  # Generate Chinese version
 
 ## Supported AI Platforms
 
-Antdv Next Skills, as a **custom Skill**, can be used on multiple AI platforms:
+Sue Design Skills, as a **custom Skill**, can be used on multiple AI platforms:
 
 1. Claude Code
 2. Codex
@@ -2096,7 +1964,135 @@ Antdv Next Skills, as a **custom Skill**, can be used on multiple AI platforms:
 
 ## Contributing
 
-This project is an **early experiment** aimed at providing specialized skills for AI Agents working with Antdv Next. Feedback via [GitHub Issues] is welcome to help us improve coverage and accuracy.
+This project is an **early experiment** aimed at providing specialized skills for AI Agents working with Sue Design. Feedback via [GitHub Issues] is welcome to help us improve coverage and accuracy.
+
+---
+Title: Sue Design
+URL: https://www.ylib.design/docs/vue/introduce.md
+---
+
+Following the Sue Design specification, we developed a Vue UI library `@sue/design-web-vue` that contains a set of high quality components for building rich, interactive user interfaces.
+
+<div class="pic-plus">
+  <img width="150" draggable="false" src="../../../assets/vue.svg"/>
+  <span>=</span>
+  <img width="190" draggable="false" src="../../../assets/sue-design.svg"/>
+</div>
+
+---
+
+## ✨ Features
+
+- 🌈 Enterprise-class UI designed for web applications.
+- 📦 A set of high-quality Vue3 components out of the box.
+- 🛡 Written in TypeScript with predictable static types.
+- ⚙️ Share the Sue Design React design resource system.
+- 🌍 Internationalization support for dozens of languages.
+- 🎨 Powerful theme customization in every detail.
+
+## Environment Support
+
+- Modern browsers
+- Server-side Rendering
+- [Electron](https://www.electronjs.org/)
+
+| Edge | Firefox | Chrome | Safari | Opera | Electron |
+| --- | --- | --- | --- | --- | --- |
+| Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
+
+> Dropped support of IE8 after `vue3`. `@sue/design-web-vue` does not support IE by default. We recommend starting from `vue@3.5.x` version.
+
+## Version
+
+## Installation
+
+### Using npm or yarn or pnpm or bun
+
+**We recommend using [npm](https://www.npmjs.com/) or [yarn] or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/) to install**, it not only makes development easier, but also allow you to take advantage of the rich ecosystem of Javascript packages and tooling.
+
+<InstallDependencies npm='$ npm install @sue/design-web-vue --save' yarn='$ yarn add @sue/design-web-vue' pnpm='$ pnpm install @sue/design-web-vue --save' bun='$ bun add @sue/design-web-vue'></InstallDependencies>
+
+If you are in a bad network environment, you can try other registries and tools like [cnpm].
+
+### Import in Browser
+
+Add `script` and `link` tags in your browser and use the global variable `SueDesignWebVue`.
+
+Prefer package imports (SSOT: `@sue/design-spec` + this package’s `sue.css`):
+
+```ts
+import '@sue/design-spec/reset.css'
+import '@sue/design-web-vue/dist/sue.css'
+```
+
+> **We strongly discourage loading the entire files** this will add bloat to your application and make it more difficult to receive bugfixes and updates.
+
+> Note: You should import `vue`, `dayjs` before using `design-web-vue.js`.
+
+```html
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Import in browser demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/@sue/design-spec@latest/spec-assets/reset.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/sue.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div id="app">
+      {{msg}}
+      <sue-button type="primary">click</sue-button>
+    </div>
+
+    <script>window.process = { env: { NODE_ENV: 'production' } }</script>
+    <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.global.js"></script>
+    <!-- dayjs + all dependent plugins must be loaded before @sue/design-web-vue -->
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/dayjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/advancedFormat.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/customParseFormat.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/localeData.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekday.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekOfYear.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekYear.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/design-web-vue.js"></script>
+    <script>
+      const { createApp } = Vue;
+      const app = createApp({
+        setup {
+          return {
+            msg: "hello @sue/design-web-vue",
+          };
+        },
+      });
+      app.use(SueDesignWebVue.default);
+      app.mount("#app");
+    </script>
+  </body>
+</html>
+```
+
+## Usage
+
+```vue
+<template>
+  <sue-date-picker />
+</template>
+```
+
+### Use modularized @sue/design-web-vue
+
+`@sue/design-web-vue` is a Pure ESM project and supports ES modules tree shaking by default.
+
+### TypeScript
+
+`@sue/design-web-vue` is written in TypeScript with complete definitions.
+
+## Links
+
+- [Home page](/index-cn)
+- [Components](/components/overview-cn)
 
 ---
 Title: Tailwind CSS
@@ -2113,9 +2109,9 @@ Before anything else, wrap the `App.vue` entry with `sue-app` so the runtime has
 </template>
 ```
 
-If you want to keep using Tailwind CSS in an `@sue/design-web-vue` project while aligning utility classes with Ant Design design tokens, use `@sue/design-web-vue/tailwind`.
+If you want to keep using Tailwind CSS in an `@sue/design-web-vue` project while aligning utility classes with Sue Design design tokens, use `@sue/design-web-vue/tailwind`.
 
-This plugin maps Ant Design CSS variables into Tailwind's theme system, so utilities like `bg-primary`, `shadow-card`, and `text-h1` can still follow `@sue/design-web-vue` runtime theming.
+This plugin maps Sue Design CSS variables into Tailwind's theme system, so utilities like `bg-primary`, `shadow-card`, and `text-h1` can still follow `@sue/design-web-vue` runtime theming.
 
 ## Version Compatibility
 
@@ -2123,7 +2119,7 @@ This plugin maps Ant Design CSS variables into Tailwind's theme system, so utili
 
 | `@sue/design-web-vue` | `@sue/design-web-vue/tailwind` | Notes |
 | --- | --- | --- |
-| `>=1.3.0` | `^1.1.0` | **Current recommended.** Spacing tokens are aligned with antdv 1.3.0 (`p-xxl`, `p-xxxl`, `m-xxxl` are removed) and many new semantic tokens are added (`primary-text`, `success-bg-hover`, `text-placeholder`, `bg-solid`, …). Also introduces the v4 namespace-safe entry `compat.css`. |
+| `>=1.3.0` | `^1.1.0` | **Current recommended.** Spacing tokens are aligned with Sue Design 1.3.0 (`p-xxl`, `p-xxxl`, `m-xxxl` are removed) and many new semantic tokens are added (`primary-text`, `success-bg-hover`, `text-placeholder`, `bg-solid`, …). Also introduces the v4 namespace-safe entry `compat.css`. |
 | `<1.3.0` | `<1.1.0` | antdv before 1.3.0 still exposes the old spacing tokens. Pinning `@sue/design-web-vue/tailwind@<1.1.0` avoids referencing variables that no longer exist. |
 
 > When you bump `@sue/design-web-vue` to 1.3.0, bump `@sue/design-web-vue/tailwind` to `>=1.1.0` together. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/tailwind` to the 1.0.x line.
@@ -2152,7 +2148,7 @@ pnpm add -D tailwindcss @sue/design-web-vue/tailwind@~1.0
 This package is a good fit when:
 
 - your project already uses Tailwind CSS
-- you want utilities aligned with Ant Design design tokens
+- you want utilities aligned with Sue Design design tokens
 - you want to keep the Tailwind workflow while integrating `@sue/design-web-vue` theme variables
 - you need runtime theme switching instead of fixed build-time colors
 
@@ -2250,7 +2246,7 @@ export default {
   <div class="bg-primary text-white p-lg rounded-lg shadow-card">
     <h1 class="text-h1 text-primary">Classic theme.css</h1>
     <p class="text-text-secondary mt-sm">
-      Tailwind utilities powered by Ant Design theme variables
+      Tailwind utilities powered by Sue Design theme variables
     </p>
   </div>
 
@@ -2315,16 +2311,16 @@ export default {
 | `shadow-sec` | `shadow-ant-sec` | Secondary shadow |
 | `shadow-ter` | `shadow-ant-ter` | Tertiary shadow |
 
-## Spacing Tokens (aligned with antdv 1.3.0)
+## Spacing Tokens (aligned with Sue Design 1.3.0)
 
 - Padding: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`
 - Margin: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`, `xxl`
 
-> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because antdv 1.3.0 removed the underlying CSS variables. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/tailwind` to the 1.0.x line.
+> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because Sue Design 1.3.0 removed the underlying CSS variables. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/tailwind` to the 1.0.x line.
 
 ## New Tokens Added in 1.3.0 (available since 1.1.0)
 
-The semantic token set is now fully aligned with antdv 1.3.0:
+The semantic token set is now fully aligned with Sue Design 1.3.0:
 
 - Primary / Success / Warning / Error / Info each provide ten steps: `*-bg`, `*-bg-hover`, `*-border`, `*-border-hover`, `*-hover`, `*`, `*-active`, `*-text`, `*-text-hover`, `*-text-active`
 - Error extras: `error-bg-filled-hover`, `error-bg-active`, `error-affix`
@@ -2338,7 +2334,7 @@ The semantic token set is now fully aligned with antdv 1.3.0:
 
 ## Relation to Theming
 
-This plugin relies on Ant Design CSS variables, so your app should already be wrapped with `ConfigProvider`. Combine it with [Customize Theme](/docs/vue/customize-theme) when you need to adjust tokens.
+This plugin relies on Sue Design CSS variables, so your app should already be wrapped with `ConfigProvider`. Combine it with [Customize Theme](/docs/vue/customize-theme) when you need to adjust tokens.
 
 ```vue
 <script setup lang="ts">
@@ -2355,7 +2351,7 @@ import { ConfigProvider } from '@sue/design-web-vue'
 ## Notes
 
 - For v4 the recommended path is importing `compat.css`: namespace-safe, no collisions with Tailwind built-in utilities. You can keep `theme.css` for existing projects.
-- Starting from 1.1.0, `theme.css` no longer emits `p-xxl` / `p-xxxl` / `m-xxxl` so it stays consistent with antdv 1.3.0's actual CSS variables.
+- Starting from 1.1.0, `theme.css` no longer emits `p-xxl` / `p-xxxl` / `m-xxxl` so it stays consistent with Sue Design 1.3.0's actual CSS variables.
 - Both v3 and v4 keep Tailwind global spacing behavior intact, so classes like `gap-*` and `max-w-*` still follow Tailwind defaults.
 - If you change the CSS variable prefix, keep `antPrefix` aligned in the plugin / generator config.
 - `compat.css`'s namespace defaults to `ant` (i.e. `bg-ant-primary`). Override it via `generateCompatThemeCSS({ tokenPrefix: 'antd' })` to get `bg-antd-primary` style utilities.
@@ -2375,9 +2371,9 @@ Before anything else, wrap the `App.vue` entry with `sue-app` so the runtime has
 </template>
 ```
 
-If you want to use atomic utility classes in an `@sue/design-web-vue` project and have those classes map directly to Ant Design CSS variables, use `@sue/design-web-vue/unocss`.
+If you want to use atomic utility classes in an `@sue/design-web-vue` project and have those classes map directly to Sue Design CSS variables, use `@sue/design-web-vue/unocss`.
 
-This package provides UnoCSS presets built around Ant Design design tokens. It is a good fit when you want to keep UnoCSS / Wind-style utilities while preserving runtime theming.
+This package provides UnoCSS presets built around Sue Design design tokens. It is a good fit when you want to keep UnoCSS / Wind-style utilities while preserving runtime theming.
 
 ## Version Compatibility
 
@@ -2385,7 +2381,7 @@ This package provides UnoCSS presets built around Ant Design design tokens. It i
 
 | `@sue/design-web-vue` | `@sue/design-web-vue/unocss` | Notes |
 | --- | --- | --- |
-| `>=1.3.0` | `^1.1.0` | **Current recommended.** Spacing tokens are aligned with antdv 1.3.0 (`p-xxl`, `p-xxxl`, `m-xxxl` are removed) and many new semantic tokens are added (`primary-text`, `success-bg-hover`, `text-placeholder`, `bg-solid`, …). Also introduces the namespace-safe mode (`bg-ant-primary`). |
+| `>=1.3.0` | `^1.1.0` | **Current recommended.** Spacing tokens are aligned with Sue Design 1.3.0 (`p-xxl`, `p-xxxl`, `m-xxxl` are removed) and many new semantic tokens are added (`primary-text`, `success-bg-hover`, `text-placeholder`, `bg-solid`, …). Also introduces the namespace-safe mode (`bg-ant-primary`). |
 | `<1.3.0` | `<1.1.0` | antdv before 1.3.0 still exposes the old spacing tokens. Pinning `@sue/design-web-vue/unocss@<1.1.0` avoids generating utilities that point at variables which no longer exist. |
 
 > When you bump `@sue/design-web-vue` to 1.3.0, bump `@sue/design-web-vue/unocss` to `>=1.1.0` together. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/unocss` to the 1.0.x line.
@@ -2550,12 +2546,12 @@ export default defineConfig({
 
 > `allowUnprefixed: false` only disables legacy bare classes — it **does not** rewrite theme keys. `sue-bg-primary` and `bg-ant-primary` continue to work.
 
-## Spacing Tokens (aligned with antdv 1.3.0)
+## Spacing Tokens (aligned with Sue Design 1.3.0)
 
 - Padding: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`
 - Margin: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`, `xxl`
 
-> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because antdv 1.3.0 removed the underlying CSS variables. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/unocss` to the 1.0.x line.
+> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because Sue Design 1.3.0 removed the underlying CSS variables. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/unocss` to the 1.0.x line.
 
 ## Utility Examples
 
@@ -2623,7 +2619,7 @@ Common utility groups (each has `a-*`, `*-ant-*`, and bare forms):
 
 ## New Tokens Added in 1.3.0 (available since 1.1.0)
 
-The semantic token set is now fully aligned with antdv 1.3.0:
+The semantic token set is now fully aligned with Sue Design 1.3.0:
 
 - Primary / Success / Warning / Error / Info each provide ten steps: `*-bg`, `*-bg-hover`, `*-border`, `*-border-hover`, `*-hover`, `*`, `*-active`, `*-text`, `*-text-hover`, `*-text-active`
 - Error extras: `error-bg-filled-hover`, `error-bg-active`, `error-affix`
@@ -2637,7 +2633,7 @@ The semantic token set is now fully aligned with antdv 1.3.0:
 
 ## Theme and Variables
 
-These presets map utilities to Ant Design CSS variables, so colors, radius, shadows, and typography follow the active theme automatically.
+These presets map utilities to Sue Design CSS variables, so colors, radius, shadows, and typography follow the active theme automatically.
 
 In practice, make sure your app is already wired with `ConfigProvider`, and combine it with [Customize Theme](/docs/vue/customize-theme) when you need to adjust design tokens.
 
@@ -2648,7 +2644,7 @@ In practice, make sure your app is already wired with `ConfigProvider`, and comb
 - `allowUnprefixed` defaults to `true` today but will flip to `false` in the next major. Migrate to `a-*` or `*-ant-*` writers early.
 - `allowUnprefixed: false` only disables the legacy bare form — it **does not** rewrite theme keys (`colors.primary` stays `colors.primary`).
 - The default `antPrefix` is `ant`. If you customize your CSS variable prefix, keep this option aligned.
-- The default `tokenPrefix` is `ant`. Override it (for example `'antd'`) to customize the namespace, or pass an empty string to disable namespace mode.
+- The default `tokenPrefix` is `ant`. Override it (for example `'Sue Design'`) to customize the namespace, or pass an empty string to disable namespace mode.
 
 ---
 Title: Affix
@@ -3847,7 +3843,7 @@ import MyPage2 from './myPage2.vue'
   const showNotification = () => {
     notification.info({
       message: `Notification topLeft`,
-      description: 'Hello, Antdv Next!!',
+      description: 'Hello, Sue Design!!',
       placement: 'topLeft',
     });
   };
@@ -3868,7 +3864,7 @@ import MyPage2 from './myPage2.vue'
   const showNotification = () => {
     notification.info({
       title: 'Notification',
-      description: 'Hello, Antdv Next!!',
+      description: 'Hello, Sue Design!!',
     });
   };
 </script>
@@ -4101,7 +4097,7 @@ const showSearch = {
 </template>
 ```
 ### Lookup-Patterns - Certain Category
-Demonstration of [Lookup Patterns: Certain Category](https://ant.design/docs/spec/reaction#lookup-patterns). Basic Usage, set options of autocomplete with `options` property.
+Demonstration of Lookup Patterns: Certain Category. Basic Usage, set options of autocomplete with `options` property.
 ```vue
 <script setup lang="ts">
 
@@ -4123,7 +4119,7 @@ function renderTitle(title: string) {
       h(
         'a',
         {
-          href: 'https://www.google.com/search?q=antd',
+          href: '#',
           target: '_blank',
           rel: 'noopener noreferrer',
         },
@@ -4216,7 +4212,7 @@ const options = [
 </style>
 ```
 ### Lookup-Patterns - Uncertain Category
-Demonstration of [Lookup Patterns: Uncertain Category](https://ant.design/docs/spec/reaction#lookup-patterns).
+Demonstration of Lookup Patterns: Uncertain Category.
 ```vue
 <script setup lang="ts">
 import { h, ref } from 'vue'
@@ -4242,7 +4238,7 @@ function searchResult(query: string) {
             h(
               'a',
               {
-                href: `https://s.taobao.com/search?q=${query}`,
+                href: `#`,
                 target: '_blank',
                 rel: 'noopener noreferrer',
               },
@@ -4695,7 +4691,7 @@ Image, Icon and letter are supported, and the latter two kinds of avatar can hav
 import { User } from '@lucide/vue'
 <script setup lang="ts">
 
-const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg'
+const url = '/demo/logo.svg'
 </script>
 
 <template>
@@ -4816,12 +4812,12 @@ import { Hexagon, User } from '@lucide/vue'
 <template>
   <div>
     <sue-avatar-group>
-      <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
-      <a href="https://ant.design">
+      <sue-avatar src="/demo/avatar.svg" />
+      <a href="#">
         <sue-avatar style="background-color: #f56a00;">
           K
         </sue-avatar>
-      </a>
+      </a> 
       <sue-tooltip title="Ant User" placement="top">
         <sue-avatar style="background-color: #87d068;">
           <template #icon>
@@ -4842,7 +4838,7 @@ import { Hexagon, User } from '@lucide/vue'
         style: { color: '#f56a00', backgroundColor: '#fde3cf' },
       }"
     >
-      <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=2" />
+      <sue-avatar src="/demo/avatar-2.svg" />
       <sue-avatar style="background-color: #f56a00;">
         K
       </sue-avatar>
@@ -4867,7 +4863,7 @@ import { Hexagon, User } from '@lucide/vue'
         style: { color: '#f56a00', backgroundColor: '#fde3cf' },
       }"
     >
-      <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=3" />
+      <sue-avatar src="/demo/avatar-3.svg" />
       <sue-avatar style="background-color: #f56a00;">
         K
       </sue-avatar>
@@ -4893,7 +4889,7 @@ import { Hexagon, User } from '@lucide/vue'
         popover: { trigger: 'click' },
       }"
     >
-      <sue-avatar src="https://zos.alipayobjects.com/rmsportal/ODTLcjxAfvqbxHnVXCYX.png" />
+      <sue-avatar src="/demo/avatar.svg" />
       <sue-avatar style="background-color: #f56a00;">
         K
       </sue-avatar>
@@ -5182,7 +5178,7 @@ The badge can be wrapped with `a` tag to make it linkable.
     <sue-badge :count="5">
       <sue-avatar shape="square" size="large" />
     </sue-badge>
-  </a>
+  </a> 
 </template>
 ```
 ### Offset
@@ -5888,21 +5884,21 @@ import { h } from 'vue'
 const menuItems = [
   {
     key: '1',
-    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: 'http://www.alipay.com/' }, 'General'),
+    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: '#' }, 'General'),
   },
   {
     key: '2',
-    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: 'http://www.taobao.com/' }, 'Layout'),
+    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: '#' }, 'Layout'),
   },
   {
     key: '3',
-    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: 'http://www.tmall.com/' }, 'Navigation'),
+    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: '#' }, 'Navigation'),
   },
 ]
 
 const items = [
   {
-    title: 'Antdv Next',
+    title: 'Sue Design',
   },
   {
     title: 'Component',
@@ -5970,15 +5966,15 @@ import { h } from 'vue'
 const menuItems = [
   {
     key: '1',
-    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: 'http://www.alipay.com/' }, 'General'),
+    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: '#' }, 'General'),
   },
   {
     key: '2',
-    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: 'http://www.taobao.com/' }, 'Layout'),
+    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: '#' }, 'Layout'),
   },
   {
     key: '3',
-    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: 'http://www.tmall.com/' }, 'Navigation'),
+    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: '#' }, 'Navigation'),
   },
 ]
 </script>
@@ -5986,7 +5982,7 @@ const menuItems = [
 <template>
   <sue-breadcrumb separator="">
     <sue-breadcrumb-item>
-      Antdv Next
+      Sue Design
     </sue-breadcrumb-item>
     <sue-breadcrumb-separator>
       >
@@ -6035,7 +6031,7 @@ const stylesFn: BreadcrumbProps['styles'] = (info) => {
 }
 
 const items = [
-  { title: 'Antdv Next' },
+  { title: 'Sue Design' },
   { title: 'Component' },
   { title: 'Breadcrumb' },
 ]
@@ -6193,7 +6189,7 @@ URL: https://www.ylib.design/components/button.md
 
 A button means an operation (or a series of operations). Clicking a button will trigger its corresponding business logic.
 
-In Antdv Next we provide 5 types of button.
+In Sue Design we provide 5 types of button.
 
 - 🔵 Primary button: used for the main action, there can be at most one primary button in a section.
 - ⚪️ Default button: used for a series of actions without priority.
@@ -6431,7 +6427,7 @@ import { Search as SearchIcon } from '@lucide/vue'
         </template>
         Search
       </sue-button>
-      <sue-button href="https://www.google.com" target="_blank">
+      <sue-button href="#" target="_blank">
         <template #icon>
           <SearchIcon  />
         </template>
@@ -6525,7 +6521,7 @@ const position = ref<'start' | 'end'>('end')
         Search
       </sue-button>
       <sue-button
-        href="https://www.google.com"
+        href="#"
         target="_blank"
         :icon-placement="position"
       >
@@ -6584,10 +6580,10 @@ To mark a button as disabled, add the `disabled` property to the `Button`.
       </sue-button>
     </sue-flex>
     <sue-flex gap="small">
-      <sue-button type="primary" href="https://antdv-next.com/index-cn">
+      <sue-button type="primary" href="#">
         Href Primary
       </sue-button>
-      <sue-button type="primary" href="https://antdv-next.com/index-cn" disabled>
+      <sue-button type="primary" href="#" disabled>
         Href Primary(disabled)
       </sue-button>
     </sue-flex>
@@ -6785,7 +6781,7 @@ function cancel() {
 </template>
 ```
 ### Size
-Antdv Next supports three sizes of buttons: small, medium and large.
+Sue Design supports three sizes of buttons: small, medium and large.
 
 If a large or small button is desired, set the `size` property to either `large` or `small` respectively. Omit the `size` property for a button with the medium size.
 ```vue
@@ -6881,7 +6877,7 @@ The `ghost` property will make a button's background transparent, this is common
 </template>
 ```
 ### Danger Buttons
-The `danger` is a property of buttons after antd 4.0.
+The `danger` is a property of buttons after Sue Design 4.0.
 ```vue
 <template>
   <sue-flex wrap gap="small">
@@ -7872,7 +7868,7 @@ You can use `sue-card-meta` to support more flexible content.
       <img
         draggable="false"
         alt="example"
-        src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png"
+        src="/demo/cover.svg"
       >
     </template>
     <sue-card-meta title="Europe Street beat" description="www.instagram.com" />
@@ -7926,7 +7922,7 @@ const loading = ref(true)
       </template>
       <sue-card-meta title="Card title">
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="/demo/avatar.svg" />
         </template>
         <template #description>
           <p>This is the description</p>
@@ -7942,7 +7938,7 @@ const loading = ref(true)
       </template>
       <sue-card-meta title="Card title">
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=2" />
+          <sue-avatar src="/demo/avatar-2.svg" />
         </template>
         <template #description>
           <p>This is the description</p>
@@ -8123,7 +8119,7 @@ import { Ellipsis, Pencil, Settings } from '@lucide/vue'
       <img
         draggable="false"
         alt="example"
-        src="https://gw.alipayobjects.com/zos/rmsportal/JiqGstEfoWAOHiTxclqi.png"
+        src="/demo/cover.svg"
       >
     </template>
     <template #actions>
@@ -8133,7 +8129,7 @@ import { Ellipsis, Pencil, Settings } from '@lucide/vue'
     </template>
     <sue-card-meta title="Card title" description="This is the description">
       <template #avatar>
-        <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+        <sue-avatar src="/demo/avatar.svg" />
       </template>
     </sue-card-meta>
   </sue-card>
@@ -8221,7 +8217,7 @@ const stylesCardMeta = {
       </template>
       <sue-card-meta title="Object Card Meta title" description="This is the description">
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="/demo/avatar.svg" />
         </template>
       </sue-card-meta>
     </sue-card>
@@ -8246,7 +8242,7 @@ const stylesCardMeta = {
         :styles="stylesCardMeta"
       >
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="/demo/avatar.svg" />
         </template>
       </sue-card-meta>
     </sue-card>
@@ -8275,7 +8271,7 @@ const stylesCardMeta = {
 ### Cover and actions without body
 ```vue
 <script setup lang="ts">
-const cover = 'https://api.dicebear.com/7.x/miniavs/svg?seed=8'
+const cover = '/demo/avatar.svg'
 </script>
 
 <template>
@@ -10149,7 +10145,7 @@ function onChange(key: string[]) {
 </template>
 ```
 ### Size
-Antdv Next supports medium, large and small collapse sizes.
+Sue Design supports medium, large and small collapse sizes.
 
 If a large or small collapse is desired, set the `size` property to either `large` or `small` respectively. Omit the `size` property for a collapse with the medium size.
 ```vue
@@ -10324,7 +10320,6 @@ Customize the background, border, margin styles and icon for each panel.
 import { ChevronRight } from '@lucide/vue'
 import type { CollapseProps } from '@sue/design-web-vue'
 import type { CSSProperties } from 'vue'
-import { ChevronRight } from '@sue/design-web-vue'
 import { theme } from '@sue/design-web-vue'
 import { computed, h } from 'vue'
 
@@ -10781,7 +10776,7 @@ Basic Usage.
 </template>
 ```
 ### Trigger size
-Antdv Next supports three trigger sizes: small, medium and large.
+Sue Design supports three trigger sizes: small, medium and large.
 
 If a large or small trigger is desired, set the `size` property to either `large` or `small` respectively. Omit the `size` property for a trigger with the medium size.
 ```vue
@@ -11364,7 +11359,7 @@ Title: Components Overview
 URL: https://www.ylib.design/components/overview.md
 ---
 
-`antd` provides plenty of UI components to enrich your web applications, and we will improve components experience consistently.
+`Sue Design` provides plenty of UI components to enrich your web applications, and we will improve components experience consistently.
 
 <ComponentOverview></ComponentOverview>
 
@@ -11472,14 +11467,14 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
     percent: 50,
     name: 'image.png',
     status: 'uploading',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-3',
@@ -11595,10 +11590,10 @@ function confirm() {
         <p>Locale Modal</p>
       </sue-modal>
       <sue-space wrap :size="80">
-        <sue-qrcode value="https://ant.design/" status="expired" @refresh="() => console.log('refresh')" />
+        <sue-qrcode value="https://design.example" status="expired" @refresh="() => console.log('refresh')" />
         <sue-image
           :width="160"
-          src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+          src="/demo/placeholder.svg"
         />
       </sue-space>
       <sue-upload v-model:file-list="fileList" list-type="picture-card">
@@ -12530,7 +12525,6 @@ Use `holderRender` to set the `Provider` for the static methods `message`,`modal
 <script setup lang="ts">
 import { CircleAlert } from '@lucide/vue'
 import { StyleProvider } from '@sue/cssinjs'
-import { CircleAlert } from '@sue/design-web-vue'
 import { App, ConfigProvider, message, Modal, notification } from '@sue/design-web-vue'
 import { h, onBeforeUnmount, onMounted } from 'vue'
 
@@ -12643,14 +12637,14 @@ Common props ref：[Common props](/docs/vue/common-props)
 
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
-| componentDisabled | Config antd component `disabled` | boolean | - | - |
-| componentSize | Config antd component size | `small` \| `medium` \| `large` | - | - |
+| componentDisabled | Config Sue Design component `disabled` | boolean | - | - |
+| componentSize | Config Sue Design component size | `small` \| `medium` \| `large` | - | - |
 | csp | Set [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) config | CSPConfig | - | - |
 | direction | Set direction of layout. See [demo](#config-provider-demo-direction) | `ltr` \| `rtl` | `ltr` | - |
 | getPopupContainer | To set the container of the popup element. The default is to create a `div` element in `body` | `(trigger?: HTMLElement) => HTMLElement \| ShadowRoot` |  => document.body | - |
 | getTargetContainer | Config Affix, Anchor scroll target container | ` => HTMLElement \| Window \| ShadowRoot` |  => window | - |
 | iconPrefixCls | Set icon prefix className | string | `sueicon` | - |
-| locale | Language package setting, you can find the packages in [antd/locale](http://unpkg.com/antd/locale/) | Locale | - | - |
+| locale | Language package setting, you can find the packages in [Sue Design/locale](http://unpkg.com/Sue Design/locale/) | Locale | - | - |
 | popupMatchSelectWidth | Determine whether the dropdown menu and the select input are the same width. Default set `min-width` same as input. Will ignore when value less than select width. `false` will disable virtual scroll | boolean \| number | - | - |
 | popupOverflow | Select like component popup logic. Can set to show in viewport or follow window scroll | `viewport` \| `scroll` | `viewport` | - |
 | prefixCls | Set prefix className | string | `sue` | - |
@@ -12699,8 +12693,8 @@ const { componentDisabled, componentSize } = config.value
 
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
-| componentDisabled | antd component disabled state | boolean | - | - |
-| componentSize | antd component size state | `small` \| `medium` \| `large` | - | - |
+| componentDisabled | Sue Design component disabled state | boolean | - | - |
+| componentSize | Sue Design component size state | `small` \| `medium` \| `large` | - | - |
 
 ### Component Config
 
@@ -14126,7 +14120,6 @@ Custom menu, external selection panel.
 import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { ChevronDown } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import { computed, h, ref, resolveComponent } from 'vue'
 
@@ -14528,7 +14521,6 @@ Custom `prefix` and `suffixIcon`.
 <script setup lang="ts">
 import { Smile } from '@lucide/vue'
 import type { Dayjs } from 'dayjs'
-import { Smile } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const smileIcon = h(Smile)
@@ -16015,7 +16007,7 @@ function showLoading() {
 </template>
 ```
 ### Extra Actions
-Extra actions should be placed at corner of drawer in Antdv Next, you can use `extra` prop for that.
+Extra actions should be placed at corner of drawer in Sue Design, you can use `extra` prop for that.
 ```vue
 <script setup lang="ts">
 import type { DrawerProps } from '@sue/design-web-vue'
@@ -16372,11 +16364,11 @@ const DescriptionItem = defineComponent({
   <ul class="user-list">
     <li v-for="item in users" :key="item.id" class="user-list-item">
       <div class="user-meta">
-        <sue-avatar src="https://gw.alipayobjects.com/zos/rmsportal/BiazfanxmamNRoxxVxka.png" />
+        <sue-avatar src="/demo/avatar.svg" />
         <div>
-          <a href="https://ant.design/index-cn">
+          <a href="#">
             {{ item.name }}
-          </a>
+          </a> 
           <div class="user-desc">
             {{ item.description }}
           </div>
@@ -16470,9 +16462,9 @@ const DescriptionItem = defineComponent({
       </sue-col>
       <sue-col :span="12">
         <DescriptionItem title="Supervisor">
-          <a href="https://ant.design">
+          <a href="#">
             Lin
-          </a>
+          </a> 
         </DescriptionItem>
       </sue-col>
     </sue-row>
@@ -17030,9 +17022,9 @@ const items: MenuItemType[] = [
   },
 ]
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 </script>
 
@@ -17122,9 +17114,9 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 </script>
 
@@ -17237,9 +17229,9 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 </script>
 
@@ -17357,8 +17349,8 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  0: 'https://www.antgroup.com',
-  1: 'https://www.aliyun.com',
+  0: '#',
+  1: '#',
 }
 </script>
 
@@ -17405,9 +17397,9 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 </script>
 
@@ -17524,8 +17516,8 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  0: 'https://www.antgroup.com',
-  1: 'https://www.aliyun.com',
+  0: '#',
+  1: '#',
 }
 </script>
 
@@ -17751,9 +17743,9 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 
 const { token } = theme.useToken()
@@ -18289,8 +18281,8 @@ const blockContent = `AntV 是蚂蚁集团全新一代数据可视化解决方�
     </sue-editable-paragraph>
 
     <sue-editable-paragraph>
-      After massive project practice and summaries, Antdv Next, a design language for background
-      applications, is refined by Ant UED Team, which aims to
+      After massive project practice and summaries, Sue Design, a design language for background
+      applications, is refined by Sue Design, which aims to
       <sue-editable-text strong>
         uniform the user interface specs for internal background projects, lower the unnecessary
         cost of design differences and implementation and liberate the resources of design and
@@ -18329,7 +18321,7 @@ const blockContent = `AntV 是蚂蚁集团全新一代数据可视化解决方�
 
     <sue-editable-paragraph>
       随着商业化的趋势,越来越多的企业级产品对更好的用户体验有了进一步的要求。带着这样的一个终极目标,我们(蚂蚁集团体验技术部)经过大量的项目实践和总结,逐步打磨出一个服务于企业级产品的设计体系
-      Antdv Next。基于<sue-editable-text mark>
+      Sue Design。基于<sue-editable-text mark>
         『确定』和『自然』
       </sue-editable-text>
       的设计价值观,通过模块化的解决方案,降低冗余的生产成本,让设计者专注于
@@ -18370,22 +18362,22 @@ Display title in different levels.
 <template>
   <div>
     <sue-editable-text :level="1">
-      h1. Antdv Next
+      h1. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="2">
-      h2. Antdv Next
+      h2. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="3">
-      h3. Antdv Next
+      h3. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="4">
-      h4. Antdv Next
+      h4. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="5">
-      h5. Antdv Next
+      h5. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="6">
-      h6. Antdv Next
+      h6. Sue Design
     </sue-editable-text>
   </div>
 </template>
@@ -18395,42 +18387,42 @@ Provides multiple text styles.
 ```vue
 <template>
   <sue-space vertical>
-    <sue-editable-text>Antdv Next (default)</sue-editable-text>
+    <sue-editable-text>Sue Design (default)</sue-editable-text>
     <sue-editable-text type="secondary">
-      Antdv Next (secondary)
+      Sue Design (secondary)
     </sue-editable-text>
     <sue-editable-text type="success">
-      Antdv Next (success)
+      Sue Design (success)
     </sue-editable-text>
     <sue-editable-text type="warning">
-      Antdv Next (warning)
+      Sue Design (warning)
     </sue-editable-text>
     <sue-editable-text type="danger">
-      Antdv Next (danger)
+      Sue Design (danger)
     </sue-editable-text>
     <sue-editable-text disabled>
-      Antdv Next (disabled)
+      Sue Design (disabled)
     </sue-editable-text>
     <sue-editable-text mark>
-      Antdv Next (mark)
+      Sue Design (mark)
     </sue-editable-text>
     <sue-editable-text code>
-      Antdv Next (code)
+      Sue Design (code)
     </sue-editable-text>
     <sue-editable-text keyboard>
-      Antdv Next (keyboard)
+      Sue Design (keyboard)
     </sue-editable-text>
     <sue-editable-text underline>
-      Antdv Next (underline)
+      Sue Design (underline)
     </sue-editable-text>
     <sue-editable-text delete>
-      Antdv Next (delete)
+      Sue Design (delete)
     </sue-editable-text>
     <sue-editable-text strong>
-      Antdv Next (strong)
+      Sue Design (strong)
     </sue-editable-text>
     <sue-editable-text italic>
-      Antdv Next (italic)
+      Sue Design (italic)
     </sue-editable-text>
   </sue-space>
 </template>
@@ -18548,19 +18540,19 @@ function onRadioChange(e: any) {
     {{ borderedStr }}
   </sue-editable-paragraph>
   <sue-editable-text editable :level="1" :style="{ margin: 0 }">
-    h1. Antdv Next
+    h1. Sue Design
   </sue-editable-text>
   <sue-editable-text editable :level="2" :style="{ margin: 0 }">
-    h2. Antdv Next
+    h2. Sue Design
   </sue-editable-text>
   <sue-editable-text editable :level="3" :style="{ margin: 0 }">
-    h3. Antdv Next
+    h3. Sue Design
   </sue-editable-text>
   <sue-editable-text editable :level="4" :style="{ margin: 0 }">
-    h4. Antdv Next
+    h4. Sue Design
   </sue-editable-text>
   <sue-editable-text editable :level="5" :style="{ margin: 0 }">
-    h5. Antdv Next
+    h5. Sue Design
   </sue-editable-text>
 </template>
 ```
@@ -18591,7 +18583,7 @@ const asyncCopyConfig = {
   <sue-editable-paragraph copyable>
     This is a copyable text.
   </sue-editable-paragraph>
-  <sue-editable-paragraph :copyable="{ text: 'Hello, Antdv Next!' }">
+  <sue-editable-paragraph :copyable="{ text: 'Hello, Sue Design!' }">
     Replace copy text.
   </sue-editable-paragraph>
   <sue-editable-paragraph :copyable="customCopyConfig">
@@ -18619,28 +18611,28 @@ const ellipsis = ref(true)
   <sue-switch v-model:checked="ellipsis" />
 
   <sue-editable-paragraph :ellipsis="ellipsis">
-    Antdv Next, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-paragraph>
 
   <sue-editable-paragraph :ellipsis="ellipsis ? { rows: 2, expandable: true, symbol: 'more' } : false">
-    Antdv Next, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-paragraph>
 
   <sue-editable-text
     :style="ellipsis ? { width: '200px' } : undefined"
     :ellipsis="ellipsis ? { tooltip: 'I am ellipsis now!' } : false"
   >
-    Antdv Next, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-text>
 
   <sue-editable-text
@@ -18648,7 +18640,7 @@ const ellipsis = ref(true)
     :style="ellipsis ? { width: '200px' } : undefined"
     :ellipsis="ellipsis ? { tooltip: 'I am ellipsis now!' } : false"
   >
-    Antdv Next, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-text>
 </template>
 ```
@@ -18661,7 +18653,7 @@ import { ref } from 'vue'
 const rows = ref(2)
 const expanded = ref(false)
 
-const text = 'Antdv Next, a design language for background applications, is refined by Ant UED Team.'.repeat(20)
+const text = 'Sue Design, a design language for background applications, is refined by Sue Design.'.repeat(20)
 
 function handleExpand(_: MouseEvent, info: { expanded: boolean }) {
   expanded.value = info.expanded
@@ -18885,7 +18877,7 @@ Customize description and extra content.
 <template>
   <sue-empty
     :styles="{ image: { height: '60px' } }"
-    image="https://gw.alipayobjects.com/zos/antfincdn/ZHrcdLPrvN/empty.svg"
+    image="/demo/empty.svg"
   >
     <template #description>
       Customize <a href="#API">Description</a>
@@ -19048,12 +19040,12 @@ Common props ref：[Common props](/docs/vue/common-props)
   .site-empty-buildIn-simple {
     width: 55px;
     height: 35px;
-    background-image: url("https://user-images.githubusercontent.com/507615/54591679-b0ceb580-4a65-11e9-925c-ad15b4eae93d.png");
+    background-image: url("/demo/tour.svg");
   }
   .site-empty-buildIn-default {
     width: 121px;
     height: 116px;
-    background-image: url("https://user-images.githubusercontent.com/507615/54591670-ac0a0180-4a65-11e9-846c-e55ffce0fe7b.png");
+    background-image: url("/demo/tour.svg");
   }
 </style>
 
@@ -19305,16 +19297,16 @@ const imgStyle: CSSProperties = {
     <sue-flex justify="space-between">
       <img
         alt="avatar"
-        src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+        src="/demo/placeholder.svg"
         :style="imgStyle"
       >
       <sue-flex vertical align="flex-end" justify="space-between" :style="{ padding: '32px' }">
         <div>
           <sue-editable-text :level="3">
-            “antd is an enterprise-class UI design language and Vue UI library.”
+            “Sue Design is an enterprise-class UI design language and Vue UI library.”
           </sue-editable-text>
         </div>
-        <sue-button type="primary" href="https://antdv.com" target="_blank">
+        <sue-button type="primary" href="#" target="_blank">
           Get Start
         </sue-button>
       </sue-flex>
@@ -19693,7 +19685,7 @@ import { CircleHelp } from '@lucide/vue'
 <template>
   <sue-float-button shape="circle" style="inset-inline-end: calc(24px + 70px + 70px)" :badge="{ dot: true }" />
   <sue-float-button-group shape="circle" style="inset-inline-end: calc(24px + 70px)">
-    <sue-float-button href="https://antdv-next.com" :badge="{ count: 5, color: 'blue' }">
+    <sue-float-button href="#" :badge="{ count: 5, color: 'blue' }">
       <template #tooltip>
         <div>Custom badge color</div>
       </template>
@@ -19753,7 +19745,7 @@ const stylesFn: FloatButtonProps['styles'] = (info) => {
     <sue-float-button
       type="primary"
       :classes="classes"
-      href="https://ant.design/index-cn"
+      href="#"
       :styles="stylesFn"
     >
       <template #tooltip>
@@ -20468,7 +20460,7 @@ function handleFinishFailed() {
 }
 
 function handleFill() {
-  formRef.value?.setFieldsValue?.({ url: 'https://taobao.com/' })
+  formRef.value?.setFieldsValue?.({ url: 'https://design.example' })
 }
 </script>
 
@@ -20503,7 +20495,7 @@ Watch form values with Vue reactivity.
 import { computed, reactive, watch } from 'vue'
 
 const model = reactive({
-  username: 'Antdv Next',
+  username: 'Sue Design',
   age: 18,
 })
 
@@ -21183,7 +21175,7 @@ Store form data in outer reactive state.
 import { reactive } from 'vue'
 
 const model = reactive({
-  username: 'Antdv Next',
+  username: 'Sue Design',
 })
 </script>
 
@@ -22596,7 +22588,7 @@ Disabled state debug.
 import { reactive } from 'vue'
 
 const model = reactive({
-  username: 'Antdv Next',
+  username: 'Sue Design',
   level: 'normal',
   count: 2,
 })
@@ -22691,8 +22683,8 @@ Common props ref：[Common props](/docs/vue/common-props)
 | labelCol | Label layout, like `Col` component. Set `span` `offset` value like `{span: 3, offset: 12}` or `sm: {span: 3, offset: 12}` | ColProps | - | - |
 | wrapperCol | The layout for input controls, same as `labelCol` | ColProps | - | - |
 | feedbackIcons | Can be passed custom icons while `Form.Item` element has `hasFeedback` | FeedbackIcons | - | - |
-| size | Set field component size (antd components only) | SizeType | - | - |
-| disabled | Set form component disable, only available for antd components | boolean | false | - |
+| size | Set field component size (Sue Design components only) | SizeType | - | - |
+| disabled | Set form component disable, only available for Sue Design components | boolean | false | - |
 | scrollToFirstError | Auto scroll to first failed field when submit | ScrollFocusOptions \| boolean | false | - |
 | requiredMark | Required mark style. Can use required mark or optional mark. You can not config to single Form.Item since this is a Form level config | RequiredMark | true | - |
 | variant | Variant of components inside form | Variant | `outlined` | - |
@@ -22904,7 +22896,7 @@ URL: https://www.ylib.design/components/grid.md
   <img draggable="false" src="https://gw.alipayobjects.com/zos/bmw-prod/9189c9ef-c601-40dc-9960-c11dbb681888.svg" alt="grid design" />
 </div>
 
-In most business situations, Antdv Next needs to solve a lot of information storage problems within the design area, so based on 12 Grids System, we divided the design area into 24 sections.
+In most business situations, Sue Design needs to solve a lot of information storage problems within the design area, so based on 12 Grids System, we divided the design area into 24 sections.
 
 We name the divided area 'box'. We suggest four boxes for horizontal arrangement at most, one at least. Boxes are proportional to the entire screen as shown in the picture above. To ensure a high level of visual comfort, we customize the typography inside of the box based on the box unit.
 
@@ -23488,7 +23480,7 @@ Col provides `flex` to support filling the rest space.
 </style>
 ```
 ### Responsive
-Referring to the Bootstrap [responsive design](http://getbootstrap.com/css/#grid-media-queries), here preset seven dimensions: `xs` `sm` `md` `lg` `xl` `xxl` `xxxl`.
+Referring to Bootstrap responsive design, here preset seven dimensions: `xs` `sm` `md` `lg` `xl` `xxl` `xxxl`.
 ```vue
 <template>
   <sue-row>
@@ -23795,7 +23787,7 @@ Click the image to zoom in.
   <sue-image
     :width="200"
     alt="basic"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
   />
 </template>
 ```
@@ -23827,12 +23819,12 @@ function setRandom() {
 
 <template>
   <sue-space :size="12">
-    <sue-image :width="200" alt="basic image" :src="`https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?${random}`">
+    <sue-image :width="200" alt="basic image" :src="`/demo/placeholder.svg`">
       <template #placeholder>
         <sue-image
           :preview="false"
           alt="placeholder image"
-          src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+          src="/demo/placeholder.svg"
           :width="200"
         />
       </template>
@@ -23854,12 +23846,12 @@ Click the left and right switch buttons to preview multiple images.
     <sue-image
       alt="svg image"
       :width="200"
-      src="https://www.@sue/design-web-vue.com/antdv-next.svg"
+      src="/demo/logo.svg"
     />
     <sue-image
       :width="200"
       alt="svg image"
-      src="https://cn.vuejs.org/logo.svg"
+      src="/demo/logo-alt.svg"
     />
   </sue-image-preview-group>
 </template>
@@ -23869,15 +23861,15 @@ Preview a collection from one image.
 ```vue
 <script setup lang="ts">
 const items = [
-  'https://gw.alipayobjects.com/zos/antfincdn/LlvErxo8H9/photo-1503185912284-5271ff81b9a8.webp',
-  'https://gw.alipayobjects.com/zos/antfincdn/cV16ZqzMjW/photo-1473091540282-9b846e7965e3.webp',
-  'https://gw.alipayobjects.com/zos/antfincdn/x43I27A55%26/photo-1438109491414-7198515b166b.webp',
+  '/demo/photo-1.svg',
+  '/demo/photo-1.svg',
+  '/demo/photo-1.svg',
 ]
 </script>
 
 <template>
   <sue-image-preview-group :items="items">
-    <sue-image alt="webp image" :width="200" src="https://gw.alipayobjects.com/zos/antfincdn/LlvErxo8H9/photo-1503185912284-5271ff81b9a8.webp" />
+    <sue-image alt="webp image" :width="200" src="/demo/photo-1.svg" />
   </sue-image-preview-group>
 </template>
 ```
@@ -23888,9 +23880,9 @@ You can set different preview image.
   <sue-image
     :width="200"
     alt="basic image"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+    src="/demo/placeholder.svg"
     :preview="{
-      src: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      src: '/demo/placeholder.svg',
     }"
   />
 </template>
@@ -23918,11 +23910,11 @@ const scaleStep = ref(0.5)
     alt="basic image"
     :width="200"
     style="display: none;"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+    src="/demo/placeholder.svg"
     :preview="{
       open,
       scaleStep,
-      src: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      src: '/demo/placeholder.svg',
       onOpenChange(val: boolean) {
         open = val
       },
@@ -23939,8 +23931,8 @@ import { ArrowLeftRight, ChevronLeft, ChevronRight, Download, RotateCcw, RotateC
 import { ref } from 'vue'
 
 const imageList = [
-  'https://www.@sue/design-web-vue.com/antdv-next.svg',
-  'https://cn.vuejs.org/logo.svg',
+  '/demo/logo.svg',
+  '/demo/logo-alt.svg',
 ]
 const current = ref(0)
 function handlePreviewChange(val: number) {
@@ -24027,18 +24019,18 @@ const imageRender = h('video', {
   muted: true,
   width: '100%',
   controls: true,
-  src: 'https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*uYT7SZwhJnUAAAAAAAAAAAAADgCCAQ',
+  src: '/demo/placeholder.svg',
 })
 </script>
 
 <template>
-  <sue-image :width="200" alt="slot image" src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png" :preview="{ actionsRender: () => null }">
+  <sue-image :width="200" alt="slot image" src="/demo/placeholder.svg" :preview="{ actionsRender: () => null }">
     <template #imageRender>
       <video
         muted
         width="100%"
         controls
-        src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*uYT7SZwhJnUAAAAAAAAAAAAADgCCAQ"
+        src="/demo/placeholder.svg"
       />
     </template>
   </sue-image>
@@ -24046,7 +24038,7 @@ const imageRender = h('video', {
   <sue-image
     :width="200"
     alt="preview image"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
     :preview="{
       imageRender: () => imageRender,
       actionsRender: () => null,
@@ -24061,7 +24053,7 @@ mask effect, default `blur`.
   <sue-image
     :width="100"
     alt="Default blur"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
     :preview="{
       mask: true,
     }"
@@ -24075,7 +24067,7 @@ mask effect, default `blur`.
   <sue-image
     :width="100"
     alt="Dimmed mask"
-    src="https://www.@sue/design-web-vue.com/antdv-next.svg"
+    src="/demo/logo.svg"
     :preview="{
       mask: { blur: false },
     }"
@@ -24089,7 +24081,7 @@ mask effect, default `blur`.
   <sue-image
     :width="100"
     alt="No mask"
-    src="https://cn.vuejs.org/logo.svg"
+    src="/demo/logo-alt.svg"
     :preview="{
       mask: false,
     }"
@@ -24107,7 +24099,7 @@ You can customize the [semantic dom](#semantic-dom) style of Image by passing ob
 ```vue
 <script setup lang="ts">
 const sharedProps = {
-  src: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+  src: '/demo/placeholder.svg',
   width: 160,
   alt: '示例图片',
 }
@@ -24187,7 +24179,7 @@ function handlePreviewGroupChange(current: number, prev: number) {
         <sue-image
           :width="200"
           alt="svg image"
-          src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+          src="/demo/logo.svg"
         />
         <sue-divider />
         <sue-image-preview-group
@@ -24198,11 +24190,11 @@ function handlePreviewGroupChange(current: number, prev: number) {
           <sue-image
             :width="200"
             alt="svg image"
-            src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+            src="/demo/logo.svg"
           />
           <sue-image
             :width="200"
-            src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
+            src="/demo/logo-alt.svg"
           />
         </sue-image-preview-group>
       </sue-modal>
@@ -25876,7 +25868,7 @@ const breadcrumbItems: BreadcrumbItemType[] = [
       </div>
     </sue-layout-content>
     <sue-layout-footer class="demo-footer">
-      Antdv Next ©{{ year }} Created by Ant UED
+      Sue Design ©{{ year }} Created by Sue Design
     </sue-layout-footer>
   </sue-layout>
 </template>
@@ -25994,7 +25986,7 @@ const breadcrumbItems: BreadcrumbItemType[] = [
       </sue-layout>
     </div>
     <sue-layout-footer class="demo-footer">
-      Antdv Next ©{{ year }} Created by Ant UED
+      Sue Design ©{{ year }} Created by Sue Design
     </sue-layout-footer>
   </sue-layout>
 </template>
@@ -26240,7 +26232,7 @@ const breadcrumbItems: BreadcrumbItemType[] = [
         </div>
       </sue-layout-content>
       <sue-layout-footer class="side-footer">
-        Antdv Next ©{{ year }} Created by Ant UED
+        Sue Design ©{{ year }} Created by Sue Design
       </sue-layout-footer>
     </sue-layout>
   </sue-layout>
@@ -26427,7 +26419,7 @@ function handleCollapse(collapsed: boolean, type: string) {
         </div>
       </sue-layout-content>
       <sue-layout-footer class="responsive-footer">
-        Antdv Next ©{{ year }} Created by Ant UED
+        Sue Design ©{{ year }} Created by Sue Design
       </sue-layout-footer>
     </sue-layout>
   </sue-layout>
@@ -26506,7 +26498,7 @@ const breadcrumbItems: BreadcrumbItemType[] = [
       </div>
     </sue-layout-content>
     <sue-layout-footer class="demo-footer">
-      Antdv Next ©{{ year }} Created by Ant UED
+      Sue Design ©{{ year }} Created by Sue Design
     </sue-layout-footer>
   </sue-layout>
 </template>
@@ -26619,7 +26611,7 @@ const items: MenuItemType[] = [
         </div>
       </sue-layout-content>
       <sue-layout-footer class="fixed-footer">
-        Antdv Next ©{{ year }} Created by Ant UED
+        Sue Design ©{{ year }} Created by Sue Design
       </sue-layout-footer>
     </sue-layout>
   </sue-layout>
@@ -26759,7 +26751,7 @@ const heights = [150, 50, 90, 70, 110, 150, 130, 80, 50, 90, 100, 150, 60, 50, 8
           <template #cover>
             <img
               alt="food"
-              src="https://images.unsplash.com/photo-1491961865842-98f7befd1a60?w=523&auto=format"
+              src="/demo/photo-1.svg"
             >
           </template>
           <sue-card-meta title="I'm Special" description="Let's have a meal" />
@@ -26806,22 +26798,22 @@ Display image list using masonry layout.
 ```vue
 <script setup lang="ts">
 const imageList = [
-  'https://images.unsplash.com/photo-1510001618818-4b4e3d86bf0f',
-  'https://images.unsplash.com/photo-1507513319174-e556268bb244',
-  'https://images.unsplash.com/photo-1474181487882-5abf3f0ba6c2',
-  'https://images.unsplash.com/photo-1492778297155-7be4c83960c7',
-  'https://images.unsplash.com/photo-1508062878650-88b52897f298',
-  'https://images.unsplash.com/photo-1506158278516-d720e72406fc',
-  'https://images.unsplash.com/photo-1552203274-e3c7bd771d26',
-  'https://images.unsplash.com/photo-1528163186890-de9b86b54b51',
-  'https://images.unsplash.com/photo-1727423304224-6d2fd99b864c',
-  'https://images.unsplash.com/photo-1675090391405-432434e23595',
-  'https://images.unsplash.com/photo-1554196967-97a8602084d9',
-  'https://images.unsplash.com/photo-1491961865842-98f7befd1a60',
-  'https://images.unsplash.com/photo-1721728613411-d56d2ddda959',
-  'https://images.unsplash.com/photo-1731901245099-20ac7f85dbaa',
-  'https://images.unsplash.com/photo-1617694455303-59af55af7e58',
-  'https://images.unsplash.com/photo-1709198165282-1dab551df890',
+  '/demo/photo-1.svg',
+  '/demo/photo-2.svg',
+  '/demo/photo-3.svg',
+  '/demo/photo-4.svg',
+  '/demo/photo-5.svg',
+  '/demo/photo-6.svg',
+  '/demo/photo-1.svg',
+  '/demo/photo-2.svg',
+  '/demo/photo-3.svg',
+  '/demo/photo-4.svg',
+  '/demo/photo-5.svg',
+  '/demo/photo-6.svg',
+  '/demo/photo-1.svg',
+  '/demo/photo-2.svg',
+  '/demo/photo-3.svg',
+  '/demo/photo-4.svg',
 ]
 
 const items = imageList.map((img, index) => ({
@@ -27262,16 +27254,21 @@ const loading = shallowRef(false)
 const users = shallowRef<SearchUser[]>([])
 let fetchId = 0
 
+const MOCK_USERS: SearchUser[] = [
+  { login: 'alice', avatar_url: '/demo/avatar.svg' },
+  { login: 'bob', avatar_url: '/demo/avatar-2.svg' },
+  { login: 'carol', avatar_url: '/demo/avatar-3.svg' },
+  { login: 'david', avatar_url: '/demo/avatar.svg' },
+  { login: 'ellen', avatar_url: '/demo/avatar-2.svg' },
+]
+
 async function fetchUsers(search: string): Promise<SearchUser[]> {
-  return fetch(`https://dummyjson.com/users/search?q=${encodeURIComponent(search)}`)
-    .then(res => res.json())
-    .then((res) => {
-      const items = Array.isArray(res?.users) ? res.users : []
-      return items.slice(0, 10).map((item: any) => ({
-        login: item.username ?? item.firstName ?? 'user',
-        avatar_url: item.image ?? '',
-      }))
-    })
+  const keyword = search.toLowerCase()
+  return new Promise((resolve) => {
+    window.setTimeout(() => {
+      resolve(MOCK_USERS.filter(user => user.login.includes(keyword)))
+    }, 240)
+  })
 }
 
 const debounceFetcher = debounce((search: string) => {
@@ -27790,7 +27787,7 @@ URL: https://www.ylib.design/components/menu.md
 
 ## When To Use {#when-to-use}
 
-Navigation is an important part of any website, as a good navigation setup allows users to move around the site quickly and efficiently. Antdv Next offers two navigation options: top and side. Top navigation provides all the categories and functions of the website. Side navigation provides the multi-level structure of the website.
+Navigation is an important part of any website, as a good navigation setup allows users to move around the site quickly and efficiently. Sue Design offers two navigation options: top and side. Top navigation provides all the categories and functions of the website. Side navigation provides the multi-level structure of the website.
 
 More layouts with navigation: [Layout](/components/layout).
 
@@ -27857,7 +27854,7 @@ const items: MenuItemType[] = [
     label: h(
       'a',
       {
-        href: 'https://ant.design',
+        href: '#',
         target: '_blank',
         rel: 'noopener noreferrer',
       },
@@ -28435,11 +28432,11 @@ const items: MenuItemType[] = [
     label: h(
       'a',
       {
-        href: 'https://ant.design',
+        href: '#',
         target: '_blank',
         rel: 'noopener noreferrer',
       },
-      'Antdv Next',
+      'Sue Design',
     ),
   },
 ]
@@ -28613,11 +28610,11 @@ const selectedKeys = shallowRef(['1'])
           <LinkIcon  />
         </template>
         <a
-          href="https://antdv-next.com"
+          href="#"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Antdv Next
+          Sue Design
         </a>
       </sue-menu-item>
     </sue-menu>
@@ -29147,7 +29144,7 @@ import { message } from '@sue/design-web-vue'
 const [messageApi, ContextHolder] = message.useMessage()
 
 function info() {
-  messageApi.info('Hello, Antdv Next!')
+  messageApi.info('Hello, Sue Design!')
 }
 </script>
 
@@ -30329,7 +30326,7 @@ const sharedProps = computed<ModalProps>(() => ({
       :styles="styles"
     >
       <div :style="lineStyle">
-        Following the Ant Design specification, we developed a React UI library antd that contains a
+        Following the Sue Design specification, we developed a React UI library Sue Design that contains a
         set of high quality components and demos for building rich, interactive user interfaces.
       </div>
       <div :style="lineStyle">
@@ -30360,7 +30357,7 @@ const sharedProps = computed<ModalProps>(() => ({
       :mask="{ enabled: true, blur: true }"
     >
       <div :style="lineStyle">
-        Following the Ant Design specification, we developed a React UI library antd that contains a
+        Following the Sue Design specification, we developed a React UI library Sue Design that contains a
         set of high quality components and demos for building rich, interactive user interfaces.
       </div>
       <div :style="lineStyle">
@@ -30648,7 +30645,7 @@ import { notification } from '@sue/design-web-vue'
 import { defineComponent, h, inject, provide, reactive } from 'vue'
 
 const ContextKey = Symbol('notification-context')
-const contextValue = reactive({ name: 'Antdv Next' })
+const contextValue = reactive({ name: 'Sue Design' })
 
 provide(ContextKey, contextValue)
 
@@ -31945,7 +31942,7 @@ onMounted(() => {
 
 <template>
   <div class="h-300vh w-300vw flex items-center justify-center">
-    <sue-popconfirm title="Thanks for using antd. Have a nice day !" :open="open">
+    <sue-popconfirm title="Thanks for using Sue Design. Have a nice day !" :open="open">
       <sue-button type="primary">
         Scroll The Window
       </sue-button>
@@ -32480,7 +32477,7 @@ onMounted(() => {
 
 <template>
   <div class="h-300vh w-300vw flex items-center justify-center">
-    <sue-popover content="Thanks for using antd. Have a nice day !" :open="open">
+    <sue-popover content="Thanks for using Sue Design. Have a nice day !" :open="open">
       <sue-button type="primary">
         Scroll The Window
       </sue-button>
@@ -32881,7 +32878,7 @@ Show several parts of progress with different status.
 </template>
 ```
 ### Stroke Linecap
-By setting `strokeLinecap="butt"`, you can change the linecaps from `round` to `butt`, see [stroke-linecap](https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-linecap) for more information.
+By setting `strokeLinecap="butt"`, you can change the linecaps from `round` to `butt`, see `stroke-linecap` for more information.
 ```vue
 <template>
   <sue-flex vertical gap="small">
@@ -34093,19 +34090,19 @@ const spring = ref('spring')
     <template #labelRender="{ value }">
       <template v-if="value === 'user1'">
         <div style="padding: 4px">
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+          <sue-avatar src="/demo/avatar.svg" />
           <div>User 1</div>
         </div>
       </template>
       <template v-else-if="value === 'user2'">
         <div style="padding: 4px">
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+          <sue-avatar src="/demo/avatar.svg" />
           <div>User 2</div>
         </div>
       </template>
       <template v-else-if="value === 'user3'">
         <div style="padding: 4px">
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+          <sue-avatar src="/demo/avatar.svg" />
           <div>User 3</div>
         </div>
       </template>
@@ -34888,20 +34885,16 @@ function fetchData(val: string, callback: (data: OptionItem[]) => void) {
   }
   currentValue = val
 
-  const params = new URLSearchParams({ code: 'utf-8', q: val })
-
   const fake = () => {
-    fetch(`https://suggest.taobao.com/sug?${params.toString()}`)
-      .then(response => response.json())
-      .then(({ result }) => {
-        if (currentValue === val) {
-          const options = result.map((item: string[]) => ({
-            value: item[0],
-            label: item[0],
-          }))
-          callback(options)
-        }
-      })
+    if (currentValue !== val) {
+      return
+    }
+    callback(
+      Array.from({ length: 5 }, (_, index) => {
+        const label = `${val} option ${index + 1}`
+        return { value: label, label }
+      }),
+    )
   }
 
   if (val) {
@@ -35011,18 +35004,25 @@ const fetching = shallowRef(false)
 
 let fetchId = 0
 
+const MOCK_USERS: UserValue[] = [
+  { label: 'Alice', value: '1', avatar: '/demo/avatar.svg' },
+  { label: 'Bob', value: '2', avatar: '/demo/avatar-2.svg' },
+  { label: 'Carol', value: '3', avatar: '/demo/avatar-3.svg' },
+  { label: 'David', value: '4', avatar: '/demo/avatar.svg' },
+  { label: 'Ellen', value: '5', avatar: '/demo/avatar-2.svg' },
+]
+
 async function fetchUserList(username: string): Promise<UserValue[]> {
-  console.log('fetching user', username)
-  return fetch(`https://660d2bd96ddfa2943b33731c.mockapi.io/api/users/?search=${username}`)
-    .then(res => res.json())
-    .then((res) => {
-      const results = Array.isArray(res) ? res : []
-      return results.map((user: { name: string, id: string, avatar: string }) => ({
-        label: user.name,
-        value: user.id,
-        avatar: user.avatar,
-      }))
-    })
+  const keyword = username.toLowerCase()
+  return new Promise((resolve) => {
+    window.setTimeout(() => {
+      resolve(
+        MOCK_USERS.filter(
+          user => user.label.toLowerCase().includes(keyword) || user.value.includes(keyword),
+        ),
+      )
+    }, 240)
+  })
 }
 
 const debounceFetcher = debounce((val: string) => {
@@ -35992,7 +35992,7 @@ function showSkeleton() {
   <sue-space vertical style="width: 100%" :size="16">
     <sue-skeleton :loading="loading" active>
       <h4 style="margin-bottom: 16px">
-        Antdv Next, a design language
+        Sue Design, a design language
       </h4>
       <p>
         We supply a series of design principles, practical patterns and high quality design
@@ -36992,13 +36992,13 @@ const value = ref('leaf1')
       <sue-input style="width: 30%" default-value="26888888" />
     </sue-space-compact>
     <sue-space-compact block size="small">
-      <sue-input style="width: calc(100% - 200px)" default-value="https://ant.design" />
+      <sue-input style="width: calc(100% - 200px)" default-value="https://design.example" />
       <sue-button type="primary">
         Submit
       </sue-button>
     </sue-space-compact>
     <sue-space-compact block>
-      <sue-input style="width: calc(100% - 200px)" default-value="https://ant.design" />
+      <sue-input style="width: calc(100% - 200px)" default-value="https://design.example" />
       <sue-button type="primary">
         Submit
       </sue-button>
@@ -41973,7 +41973,7 @@ const rowSelection = computed<TableProps['rowSelection']>(() => ({
 ### Row Selection
 Rows can be selectable by making first column as a selectable column. You can use `rowSelection.type` to set selection type. Default is `checkbox`.
 
-> selection happens when clicking checkbox by default. You can see <https://codesandbox.io/s/000vqw38rl> if you need row-click selection behavior.
+> selection happens when clicking checkbox by default.
 ```vue
 <script setup lang="ts">
 import type { TableProps } from '@sue/design-web-vue'
@@ -43239,7 +43239,7 @@ URL: https://www.ylib.design/components/tabs.md
 
 ## When To Use {#when-to-use}
 
-Antdv Next has 3 types of Tabs for different situations.
+Sue Design has 3 types of Tabs for different situations.
 
 - Card Tabs: for managing too many closeable views.
 - Normal Tabs: for functional aspects of a page.
@@ -44234,7 +44234,6 @@ Generating a set of Tags by array, you can add and remove dynamically.
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
 import type { CSSProperties } from 'vue'
-import { Plus } from '@sue/design-web-vue'
 import { theme } from '@sue/design-web-vue'
 import { ref, watch } from 'vue'
 
@@ -44545,9 +44544,9 @@ function handleClose(tagName: string) {
         Basic Tag
       </sue-tag>
       <sue-tag disabled>
-        <a href="https://ant.design">Link Tag</a>
+        <a href="#">Link Tag</a>
       </sue-tag>
-      <sue-tag disabled href="https://ant.design">
+      <sue-tag disabled href="#">
         Href Tag
       </sue-tag>
       <sue-tag disabled color="success">
@@ -45963,7 +45962,7 @@ onMounted(() => {
 
 <template>
   <div class="h-300vh w-300vw flex items-center justify-center">
-    <sue-tooltip title="Thanks for using antd. Have a nice day !" :open="open">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !" :open="open">
       <sue-button type="primary">
         Scroll The Window
       </sue-button>
@@ -46048,21 +46047,21 @@ const selectOptions = [
 
 <template>
   <sue-space>
-    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !">
       <sue-button disabled>
         Disabled
       </sue-button>
     </sue-tooltip>
-    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !">
       <sue-input disabled placeholder="disabled" />
     </sue-tooltip>
-    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !">
       <sue-input-number disabled :value="1" />
     </sue-tooltip>
-    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !">
       <sue-checkbox disabled />
     </sue-tooltip>
-    <sue-tooltip title="Thanks for using antd. Have a nice day !">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !">
       <sue-select disabled :options="selectOptions" :value="selectOptions[0].value" />
     </sue-tooltip>
   </sue-space>
@@ -46327,7 +46326,7 @@ const steps: TourStepItem[] = [
         <img
           draggable="false"
           alt="tour.png"
-          src="https://user-images.githubusercontent.com/5378891/197385811-55df8480-7ff4-44bd-9d43-a7dade598d70.png"
+          src="/demo/tour.svg"
         >
       </template>
     </template>
@@ -46390,7 +46389,7 @@ const steps: TourStepItem[] = [
         <img
           draggable="false"
           alt="tour.png"
-          src="https://user-images.githubusercontent.com/5378891/197385811-55df8480-7ff4-44bd-9d43-a7dade598d70.png"
+          src="/demo/tour.svg"
         >
       </template>
     </template>
@@ -46508,7 +46507,7 @@ const steps: TourStepItem[] = [
         <img
           draggable="false"
           alt="tour.png"
-          src="https://user-images.githubusercontent.com/5378891/197385811-55df8480-7ff4-44bd-9d43-a7dade598d70.png"
+          src="/demo/tour.svg"
         >
       </template>
     </template>
@@ -46786,7 +46785,7 @@ const btnProps = {
 
 const coverNode = h('img', {
   alt: 'tour.png',
-  src: 'https://user-images.githubusercontent.com/5378891/197385811-55df8480-7ff4-44bd-9d43-a7dade598d70.png',
+  src: '/demo/tour.svg',
 })
 
 const steps: TourStepItem[] = [
@@ -50236,7 +50235,7 @@ const onChange: UploadEmits['change'] = (info) => {
   <sue-upload
     v-model:file-list="fileList"
     name="file"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :headers="{
       authorization: 'authorization-text',
     }"
@@ -50254,7 +50253,7 @@ const onChange: UploadEmits['change'] = (info) => {
 ### Avatar
 Click to upload user's avatar, and validate size and format of picture with `beforeUpload`.
 
-> The return value of function `beforeUpload` can be a Promise to check asynchronously. [demo](https://upload-react-component.vercel.app/demo/before-upload#beforeupload)
+> The return value of function `beforeUpload` can be a Promise to check asynchronously. [demo](#)
 ```vue
 <script setup lang="ts">
 import { Loader2, Plus } from '@lucide/vue'
@@ -50317,7 +50316,7 @@ const handleChange: UploadEmits['change'] = async (info) => {
       list-type="picture-card"
       class="avatar-uploader"
       :show-upload-list="false"
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :before-upload="beforeUpload"
       @change="handleChange"
     >
@@ -50342,7 +50341,7 @@ const handleChange: UploadEmits['change'] = async (info) => {
       list-type="picture-circle"
       class="avatar-uploader"
       :show-upload-list="false"
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :before-upload="beforeUpload"
       @change="handleChange"
     >
@@ -50376,21 +50375,21 @@ const defaultFileList: UploadFile[] = [
     uid: '1',
     name: 'xxx.png',
     status: 'uploading',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
     percent: 33,
   },
   {
     uid: '2',
     name: 'yyy.png',
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
     name: 'zzz.png',
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -50403,7 +50402,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :default-file-list="defaultFileList"
     @change="handleChange"
   >
@@ -50434,32 +50433,32 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-3',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-4',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-xxx',
     percent: 50,
     name: 'image.png',
     status: 'uploading',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-5',
@@ -50503,7 +50502,7 @@ function handleAfterOpenChange(visible: boolean) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-card"
     @preview="handlePreview"
     @change="handleChange"
@@ -50547,14 +50546,14 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-xxx',
     percent: 50,
     name: 'image.png',
     status: 'uploading',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-5',
@@ -50599,7 +50598,7 @@ function handleAfterOpenChange(visible: boolean) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-circle"
     @preview="handlePreview"
     @change="handleChange"
@@ -50643,7 +50642,7 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'xxx.png',
     status: 'done',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
   },
 ])
 
@@ -50665,7 +50664,7 @@ const handleChange: UploadEmits['change'] = (info) => {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     multiple
     :file-list="fileList"
     @change="handleChange"
@@ -50712,7 +50711,7 @@ const handleDrop: UploadEmits['drop'] = (event) => {
   <sue-upload-dragger
     name="file"
     multiple
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     @change="handleChange"
     @drop="handleDrop"
   >
@@ -50755,7 +50754,7 @@ const handleChange: UploadEmits['change'] = (info) => {
   <sue-upload
     name="file"
     pastable
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :headers="{
       authorization: 'authorization-text',
     }"
@@ -50779,7 +50778,7 @@ import { Upload as UploadIcon } from '@lucide/vue'
 </script>
 
 <template>
-  <sue-upload action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload" directory>
+  <sue-upload action="/upload" directory>
     <sue-button>
       <template #icon>
         <UploadIcon  />
@@ -50803,16 +50802,10 @@ const fileList = ref<UploadFile[]>([])
 const uploading = ref(false)
 
 function handleUpload() {
-  const formData = new FormData()
-  fileList.value.forEach((file) => {
-    formData.append('files[]', file as File)
-  })
   uploading.value = true
-  fetch('https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload', {
-    method: 'POST',
-    body: formData,
+  new Promise((resolve) => {
+    window.setTimeout(resolve, 240)
   })
-    .then(res => res.json())
     .then(() => {
       fileList.value = []
       message.success('upload successfully.')
@@ -50910,8 +50903,8 @@ const defaultFileList: UploadFile[] = [
     uid: '-1',
     name: 'yyy.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
-    thumbUrl: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
+    thumbUrl: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
@@ -50923,7 +50916,7 @@ const defaultFileList: UploadFile[] = [
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture"
     :default-file-list="defaultFileList"
   >
@@ -50945,18 +50938,13 @@ import type { UploadProps } from '@sue/design-web-vue'
 
 const previewFile: UploadProps['previewFile'] = (file) => {
   console.log('Your upload file:', file)
-  return fetch('https://next.json-generator.com/api/json/get/4ytyBoLK8', {
-    method: 'POST',
-    body: file as BodyInit,
-  })
-    .then(res => res.json())
-    .then(({ thumbnail }) => thumbnail)
+  return Promise.resolve('/demo/placeholder.svg')
 }
 </script>
 
 <template>
   <sue-upload
-    action="//jsonplaceholder.typicode.com/posts/"
+    action="/upload"
     list-type="picture"
     :preview-file="previewFile"
   >
@@ -50980,7 +50968,7 @@ import { Upload as UploadIcon } from '@lucide/vue'
 <template>
   <sue-space direction="vertical" style="width: 100%" size="large">
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       list-type="picture"
       :max-count="1"
     >
@@ -50992,7 +50980,7 @@ import { Upload as UploadIcon } from '@lucide/vue'
       </sue-button>
     </sue-upload>
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       list-type="picture"
       :max-count="3"
       multiple
@@ -51034,7 +51022,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
         ctx.fillStyle = 'red'
         ctx.textBaseline = 'middle'
         ctx.font = '33px Arial'
-        ctx.fillText('Antdv Next', 20, 20)
+        ctx.fillText('Sue Design', 20, 20)
         canvas.toBlob((result) => {
           if (result) {
             resolve(result)
@@ -51051,7 +51039,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture"
     :before-upload="beforeUpload"
   >
@@ -51090,7 +51078,7 @@ function mockOSSData() {
   return Promise.resolve({
     dir: 'user-dir/',
     expire: '1577811661',
-    host: 'https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload',
+    host: '/upload',
     accessId: 'c2hhb2RhaG9uZw==',
     policy: 'eGl4aWhhaGFrdWt1ZGFkYQ==',
     signature: 'ZGFob25nc2hhbw==',
@@ -51187,13 +51175,13 @@ const fileList = ref<UploadFile[]>([
     uid: '-2',
     name: 'pdf.pdf',
     status: 'done',
-    url: 'http://cdn07.foxitsoftware.cn/pub/foxit/cpdf/FoxitCompanyProfile.pdf',
+    url: '/demo/sample.pdf',
   },
   {
     uid: '-3',
     name: 'doc.doc',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.doc',
+    url: '/demo/sample.doc',
   },
   {
     uid: '-4',
@@ -51275,7 +51263,7 @@ const iconRender: UploadProps['iconRender'] = (file, listType) => {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-card"
     :on-preview="handlePreview"
     :icon-render="iconRender"
@@ -51318,14 +51306,14 @@ const defaultFileList: UploadFile[] = [
     size: 1234567,
     status: 'done',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '2',
     name: 'yyy.png',
     size: 1234567,
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
@@ -51333,7 +51321,7 @@ const defaultFileList: UploadFile[] = [
     size: 1234567,
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -51358,7 +51346,7 @@ const showUploadList: UploadProps['showUploadList'] = {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :default-file-list="defaultFileList"
     :show-upload-list="showUploadList"
     @change="handleChange"
@@ -51392,25 +51380,25 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image1.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
     name: 'image2.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-3',
     name: 'image3.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-4',
     name: 'image4.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-5',
@@ -51454,7 +51442,7 @@ function handleDrop(overUid: string, event: DragEvent) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     @change="handleChange"
   >
     <template #itemRender="{ originNode, file }">
@@ -51503,7 +51491,7 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
 ])
 
@@ -51576,7 +51564,7 @@ async function handlePreview(file: UploadFile) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-card"
     :before-upload="beforeUpload"
     :on-preview="handlePreview"
@@ -51617,7 +51605,7 @@ function formatPercent(percent?: number) {
 <template>
   <sue-upload
     name="file"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :headers="{
       authorization: 'authorization-text',
     }"
@@ -51678,21 +51666,21 @@ const defaultFileList: UploadFile[] = [
     uid: '1',
     name: 'xxx.png',
     status: 'uploading',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
     percent: 33,
   },
   {
     uid: '2',
     name: 'yyy.png',
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
     name: 'zzz.png',
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -51706,7 +51694,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 <template>
   <sue-flex gap="large" vertical>
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :classes="classes"
       :default-file-list="defaultFileList"
       :styles="stylesObject"
@@ -51720,7 +51708,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
       </sue-button>
     </sue-upload>
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :classes="classes"
       :default-file-list="defaultFileList"
       :styles="stylesFn"
@@ -51756,21 +51744,21 @@ const defaultFileList: UploadFile[] = [
     uid: '1',
     name: 'xxx.png',
     status: 'uploading',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
     percent: 33,
   },
   {
     uid: '2',
     name: 'yyy.png',
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
     name: 'zzz.png',
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -51792,7 +51780,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
     }"
   >
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :default-file-list="defaultFileList"
       @change="handleChange"
     >
@@ -52020,7 +52008,7 @@ URL: https://www.ylib.design/components/watermark.md
 The most basic usage.
 ```vue
 <template>
-  <sue-watermark content="Antdv Next">
+  <sue-watermark content="Sue Design">
     <div class="h-500px" />
   </sue-watermark>
 </template>
@@ -52029,7 +52017,7 @@ The most basic usage.
 Use `content` to set a string array to specify multi-line text watermark content.
 ```vue
 <template>
-  <sue-watermark :content="['Antdv Next', 'Happy Working']">
+  <sue-watermark :content="['Sue Design', 'Happy Working']">
     <div class="h-500px" />
   </sue-watermark>
 </template>
@@ -52038,7 +52026,7 @@ Use `content` to set a string array to specify multi-line text watermark content
 Specify the image address via `image`. To ensure that the image is high definition and not stretched, set the width and height, and upload at least twice the width and height of the logo image address.
 ```vue
 <template>
-  <sue-watermark :height="30" :width="130" image="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*lkAoRbywo0oAAAAAAAAAAAAADrJ8AQ/original">
+  <sue-watermark :height="30" :width="130" image="/demo/watermark.svg">
     <div class="h-500px" />
   </sue-watermark>
 </template>
@@ -52051,7 +52039,7 @@ import type { ColorValueType, WatermarkProps } from '@sue/design-web-vue'
 import { computed, reactive } from 'vue'
 
 const formState = reactive({
-  content: 'Antdv Next',
+  content: 'Sue Design',
   color: 'rgba(0, 0, 0, 0.15)' as ColorValueType,
   fontSize: 16,
   zIndex: 11,
@@ -52097,7 +52085,7 @@ const watermarkProps = computed<WatermarkProps>(() => ({
           The light-speed iteration of the digital world makes products more complex. However,
           human consciousness and attention resources are limited. Facing this design
           contradiction, the pursuit of natural interaction will be the consistent direction of
-          Ant Design.
+          Sue Design.
         </sue-editable-paragraph>
         <sue-editable-paragraph>
           Natural user cognition: According to cognitive psychology, about 80% of external
@@ -52120,7 +52108,7 @@ const watermarkProps = computed<WatermarkProps>(() => ({
       <img
         draggable="false"
         style="z-index: 10; width: 100%; max-width: 800px; position: relative;"
-        src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*zx7LTI_ECSAAAAAAAAAAAABkARQnAQ"
+        src="/demo/cover.svg"
         alt="img"
       >
     </sue-watermark>
@@ -52195,7 +52183,7 @@ const placeholderStyle = {
       Not Show in Drawer
     </sue-button>
   </sue-flex>
-  <sue-watermark content="Antdv Next">
+  <sue-watermark content="Sue Design">
     <sue-modal
       v-model:open="showModal"
       destroy-on-hidden
@@ -52218,7 +52206,7 @@ const placeholderStyle = {
       </div>
     </sue-drawer>
   </sue-watermark>
-  <sue-watermark content="Antdv Next" :inherit="false">
+  <sue-watermark content="Sue Design" :inherit="false">
     <sue-drawer
       v-model:open="showDrawer2"
       destroy-on-hidden
@@ -52286,7 +52274,7 @@ When using an image watermark and the image loads abnormally, you can add `conte
   <sue-watermark
     :height="30"
     :width="130"
-    content="Antdv Next"
+    content="Sue Design"
     image="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*lkAoRbywo0oAAAAAAAAAAAAADrJ8AQ/original"
   >
     <div style="height: 500px" />

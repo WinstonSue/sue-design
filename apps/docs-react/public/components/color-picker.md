@@ -25,7 +25,7 @@ Used when the user needs to make a customized color selection.
 
 Common props ref：[Common props](/docs/react/common-props)
 
-> This component is available since `antd@5.5.0`.
+> This component is available since `Sue Design@5.5.0`.
 
 | Property | Description | Type | Default | Version | [Global Config](/components/config-provider#component-config) |
 | :-- | :-- | :-- | :-- | :-- | --- |

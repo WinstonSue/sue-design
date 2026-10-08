@@ -115,7 +115,7 @@ export default () => {
 
 Common props ref：[Common props](/docs/react/common-props)
 
-> This component is available since `antd@5.1.0`.
+> This component is available since `Sue Design@5.1.0`.
 
 ### App
 

@@ -1,31 +1,31 @@
 # Basic Usage
 
-[Next.js](https://nextjs.org/) is currently the most popular React server-side isomorphic framework in the world. This article will try to use `antd` components in projects created by Next.js.
+[Next.js](https://nextjs.org/) is currently the most popular React server-side isomorphic framework in the world. This article will try to use `Sue Design` components in projects created by Next.js.
 
 ## Install and Initialization
 
 Before all start, you may need install [yarn](https://github.com/yarnpkg/yarn/) or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/).
 
-<InstallDependencies npm='$ npx create-next-app antd-demo' yarn='$ yarn create next-app antd-demo' pnpm='$ pnpm create next-app antd-demo' bun='$ bun create next-app antd-demo'></InstallDependencies>
+<InstallDependencies npm='$ npx create-next-app sue-design-demo' yarn='$ yarn create next-app sue-design-demo' pnpm='$ pnpm create next-app sue-design-demo' bun='$ bun create next-app sue-design-demo'></InstallDependencies>
 
 The tool will create and initialize environment and dependencies automatically, please try config your proxy setting, or use another npm registry if any network errors happen during it.
 
 After the initialization is complete, we enter the project and start.
 
 ```bash
-$ cd antd-demo
+$ cd sue-design-demo
 $ npm run dev
 ```
 
 Open the browser at http://localhost:3000/. if you see the NEXT logo, it is considered a success.
 
-## Import antd
+## Import Sue Design
 
-Now we install `antd` from yarn or npm or pnpm or bun.
+Now we install `Sue Design` from yarn or npm or pnpm or bun.
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
-Modify `src/app/page.tsx`, import Button component from `antd`.
+Modify `src/app/page.tsx`, import Button component from `Sue Design`.
 
 ```tsx
 import React from 'react';
@@ -40,13 +40,13 @@ const Home = () => (
 export default Home;
 ```
 
-OK, you should now see a blue primary button displayed on the page. Next you can choose any components of `antd` to develop your application. Visit other workflows of `Next.js` at its [User Guide](https://nextjs.org/).
+OK, you should now see a blue primary button displayed on the page. Next you can choose any components of `Sue Design` to develop your application. Visit other workflows of `Next.js` at its [User Guide](https://nextjs.org/).
 
-You could find that components of antd do not have styles in the first screen. Next, you need to choose different SSR style processing methods according to the mode of Next.js.
+You could find that components of Sue Design do not have styles in the first screen. Next, you need to choose different SSR style processing methods according to the mode of Next.js.
 
 ## Using App Router <Badge>Updated</Badge>
 
-If you are using the App Router in Next.js and using antd as your component library, to make the antd component library work better in your Next.js application and provide a better user experience, you can try using the following method to extract and inject antd's first-screen styles into HTML to avoid page flicker.
+If you are using the App Router in Next.js and using Sue Design as your component library, to make the Sue Design component library work better in your Next.js application and provide a better user experience, you can try using the following method to extract and inject Sue Design's first-screen styles into HTML to avoid page flicker.
 
 1. Install `@sue-design/nextjs-registry`
 
@@ -74,19 +74,19 @@ export default RootLayout;
 Next.js App Router currently not support using sub-components via `.` like `<Select.Option />` and `<Typography.Text />`. Importing them from path would solve this problem.
 :::
 
-For more detailed information, please refer to [with-nextjs-app-router-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-app-router-inline-style).
+For more detailed information, please refer to with-nextjs-app-router-inline-style.
 
 ## Using Pages Router
 
-If you are using the Pages Router in Next.js and using antd as your component library, to make the antd component library work better in your Next.js application and provide a better user experience, you can try using the following method to extract and inject antd's first-screen styles into HTML to avoid page flicker.
+If you are using the Pages Router in Next.js and using Sue Design as your component library, to make the Sue Design component library work better in your Next.js application and provide a better user experience, you can try using the following method to extract and inject Sue Design's first-screen styles into HTML to avoid page flicker.
 
 1. Install `@sue-design/cssinjs@2.x`
 
 > Notes for developers
 >
-> Please note that when you install `@sue-design/cssinjs`, you must ensure that the version is consistent with the version of `@sue-design/cssinjs` in local `node_modules` of `antd`, otherwise, multiple React instances will appear, resulting in ctx being unable to be read correctly. (Tips: you can use `npm ls @sue-design/cssinjs` command to view the local version)
+> Please note that when you install `@sue-design/cssinjs`, you must ensure that the version is consistent with the version of `@sue-design/cssinjs` in local `node_modules` of `Sue Design`, otherwise, multiple React instances will appear, resulting in ctx being unable to be read correctly. (Tips: you can use `npm ls @sue-design/cssinjs` command to view the local version)
 >
-> <img width="514" alt="image" src="https://github.com/sue-design/sue-design/assets/49217418/aad6e9e2-62cc-4c89-a0b6-38c592e3c648">
+> <img width="514" alt="image" src="">
 
 <InstallDependencies npm='$ npm install @sue-design/cssinjs --save' yarn='$ yarn add @sue-design/cssinjs' pnpm='$ pnpm install @sue-design/cssinjs --save' bun='$ bun add @sue-design/cssinjs'></InstallDependencies>
 
@@ -170,7 +170,7 @@ const App = ({ Component, pageProps }: AppProps) => (
 export default App;
 ```
 
-5. Use antd in page component
+5. Use Sue Design in page component
 
 ```tsx
 import React from 'react';
@@ -185,4 +185,4 @@ const Home = () => (
 export default Home;
 ```
 
-For more detailed information, please refer to [with-nextjs-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style).
+For more detailed information, please refer to with-nextjs-inline-style.

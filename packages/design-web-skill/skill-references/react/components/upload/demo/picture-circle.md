@@ -27,14 +27,14 @@ const App: React.FC = () => {
       uid: '-1',
       name: 'image.png',
       status: 'done',
-      url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      url: '/demo/placeholder.svg',
     },
     {
       uid: '-xxx',
       percent: 50,
       name: 'image.png',
       status: 'uploading',
-      url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      url: '/demo/placeholder.svg',
     },
     {
       uid: '-5',
@@ -64,7 +64,7 @@ const App: React.FC = () => {
   return (
     <>
       <Upload
-        action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+        action="/upload"
         listType="picture-circle"
         fileList={fileList}
         onPreview={handlePreview}

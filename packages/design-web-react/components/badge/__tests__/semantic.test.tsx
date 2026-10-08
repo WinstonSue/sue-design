@@ -21,7 +21,7 @@ describe('Badge.Semantic', () => {
       </Badge>,
     );
 
-    const element = container.querySelector<HTMLSpanElement>('.ant-badge');
+    const element = container.querySelector<HTMLSpanElement>('.sue-badge');
 
     // classNames
     expect(element).toHaveClass('test-root');
@@ -52,7 +52,7 @@ describe('Badge.Semantic', () => {
       </Badge>,
     );
 
-    const element = container.querySelector<HTMLSpanElement>('.ant-badge');
+    const element = container.querySelector<HTMLSpanElement>('.sue-badge');
 
     // function-based classNames
     expect(element).toHaveClass('badge-small');

@@ -11,7 +11,7 @@ mask effect, default `blur`.
   <sue-image
     :width="100"
     alt="Default blur"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
     :preview="{
       mask: true,
     }"
@@ -25,7 +25,7 @@ mask effect, default `blur`.
   <sue-image
     :width="100"
     alt="Dimmed mask"
-    src="https://www.@sue/design-web-vue.com/@sue/design-web-vue.svg"
+    src="https://design.example/@sue/design-web-vue.svg"
     :preview="{
       mask: { blur: false },
     }"
@@ -39,7 +39,7 @@ mask effect, default `blur`.
   <sue-image
     :width="100"
     alt="No mask"
-    src="https://cn.vuejs.org/logo.svg"
+    src="/demo/logo-alt.svg"
     :preview="{
       mask: false,
     }"

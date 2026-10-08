@@ -43,7 +43,7 @@ const stylesFn: FloatButtonProps['styles'] = (info) => {
     <sue-float-button
       type="primary"
       :classes="classes"
-      href="https://ant.design/index-cn"
+      href="#"
       :styles="stylesFn"
     >
       <template #tooltip>

@@ -21,7 +21,7 @@ describe('Select', () => {
   rtlTest(Select);
 
   function toggleOpen(container: ReturnType<typeof render>['container']): void {
-    fireEvent.mouseDown(container.querySelector('.ant-select')!);
+    fireEvent.mouseDown(container.querySelector('.sue-select')!);
     act(() => {
       jest.runAllTimers();
     });
@@ -38,14 +38,14 @@ describe('Select', () => {
   it('should have default notFoundContent', () => {
     const { container } = render(<Select mode="multiple" />);
     toggleOpen(container);
-    expect(container.querySelectorAll('.ant-select-item-option').length).toBe(0);
-    expect(container.querySelectorAll('.ant-empty').length).toBeTruthy();
+    expect(container.querySelectorAll('.sue-select-item-option').length).toBe(0);
+    expect(container.querySelectorAll('.sue-empty').length).toBeTruthy();
   });
 
   it('should support set notFoundContent to null', () => {
     const { container } = render(<Select mode="multiple" notFoundContent={null} />);
     toggleOpen(container);
-    expect(container.querySelectorAll('.ant-empty').length).toBe(0);
+    expect(container.querySelectorAll('.sue-empty').length).toBe(0);
   });
 
   it('should not have default notFoundContent when mode is combobox', () => {
@@ -53,7 +53,7 @@ describe('Select', () => {
       <Select mode={Select.SECRET_COMBOBOX_MODE_DO_NOT_USE as SelectProps['mode']} />,
     );
     toggleOpen(container);
-    expect(container.querySelector('.ant-empty')).toBeFalsy();
+    expect(container.querySelector('.sue-empty')).toBeFalsy();
   });
 
   it('should not have notFoundContent when mode is combobox and notFoundContent is set', () => {
@@ -64,8 +64,8 @@ describe('Select', () => {
       />,
     );
     toggleOpen(container);
-    expect(container.querySelector('.ant-select-item-option')).toBeFalsy();
-    expect(container.querySelector('.ant-select-item-empty')).toHaveTextContent('not at all');
+    expect(container.querySelector('.sue-select-item-option')).toBeFalsy();
+    expect(container.querySelector('.sue-select-item-empty')).toHaveTextContent('not at all');
   });
 
   it('should be controlled by open prop', () => {
@@ -81,9 +81,9 @@ describe('Select', () => {
       );
     };
     const { container } = render(<TestComponent />);
-    expect(container.querySelector('.ant-select-dropdown')).toBeFalsy();
+    expect(container.querySelector('.sue-select-dropdown')).toBeFalsy();
     toggleOpen(container);
-    expect(container.querySelectorAll('.ant-select-dropdown').length).toBe(1);
+    expect(container.querySelectorAll('.sue-select-dropdown').length).toBe(1);
     expect(onOpenChange).toHaveBeenLastCalledWith(true);
   });
 
@@ -132,7 +132,7 @@ describe('Select', () => {
           <SelectWithValue />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-clear')).toBeTruthy();
+      expect(container.querySelector('.sue-select-clear')).toBeTruthy();
     });
 
     it('should override ConfigProvider allowClear when prop is false', () => {
@@ -141,7 +141,7 @@ describe('Select', () => {
           <SelectWithValue allowClear={false} />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-clear')).toBeFalsy();
+      expect(container.querySelector('.sue-select-clear')).toBeFalsy();
     });
 
     it('should override ConfigProvider allowClear when prop is true (context is false)', () => {
@@ -150,7 +150,7 @@ describe('Select', () => {
           <SelectWithValue allowClear />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-clear')).toBeTruthy();
+      expect(container.querySelector('.sue-select-clear')).toBeTruthy();
     });
 
     it('should inherit custom clearIcon from ConfigProvider', () => {
@@ -161,7 +161,7 @@ describe('Select', () => {
         </ConfigProvider>,
       );
       expect(container.querySelector('.custom-clear-icon')).toBeTruthy();
-      expect(container.querySelector('.ant-select-clear')).toBeTruthy();
+      expect(container.querySelector('.sue-select-clear')).toBeTruthy();
     });
 
     it('props custom icon should override ConfigProvider custom icon', () => {
@@ -182,10 +182,10 @@ describe('Select', () => {
       const { container } = render(
         <Select allowClear options={[{ value: '1', label: '1' }]} value="1" />,
       );
-      const ele = container.querySelector<HTMLElement>('.ant-select-clear');
+      const ele = container.querySelector<HTMLElement>('.sue-select-clear');
       if (ele) {
         expect(getComputedStyle(ele).insetInlineEnd).toBe(
-          'calc(var(--ant-padding-sm) - var(--ant-line-width))',
+          'calc(var(--sue-padding-sm) - var(--sue-line-width))',
         );
       }
     });
@@ -198,10 +198,10 @@ describe('Select', () => {
           </Form.Item>
         </Form>,
       );
-      const ele = container.querySelector<HTMLElement>('.ant-select-clear');
+      const ele = container.querySelector<HTMLElement>('.sue-select-clear');
       if (ele) {
         expect(getComputedStyle(ele).insetInlineEnd).toBe(
-          'calc(calc(var(--ant-padding-sm) - var(--ant-line-width)) + var(--ant-font-size) + var(--ant-padding-xs))',
+          'calc(calc(var(--sue-padding-sm) - var(--sue-line-width)) + var(--sue-font-size) + var(--sue-padding-xs))',
         );
       }
     });
@@ -214,10 +214,10 @@ describe('Select', () => {
           </Form.Item>
         </Form>,
       );
-      const ele = container.querySelector<HTMLElement>('.ant-select-clear');
+      const ele = container.querySelector<HTMLElement>('.sue-select-clear');
       if (ele) {
         expect(getComputedStyle(ele).insetInlineEnd).toBe(
-          'calc(var(--ant-padding-sm) - var(--ant-line-width))',
+          'calc(var(--sue-padding-sm) - var(--sue-line-width))',
         );
       }
     });
@@ -236,7 +236,7 @@ describe('Select', () => {
       const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
       render(<Select maxCount={10} />);
       expect(errSpy).toHaveBeenCalledWith(
-        'Warning: [antd: Select] `maxCount` only works with mode `multiple` or `tags`',
+        'Warning: [sue: Select] `maxCount` only works with mode `multiple` or `tags`',
       );
       errSpy.mockRestore();
     });
@@ -268,7 +268,7 @@ describe('Select', () => {
     );
 
     const compactButton = container.querySelector('.test-button');
-    const popupElement = document.querySelector('.ant-select-dropdown');
+    const popupElement = document.querySelector('.sue-select-dropdown');
     // selector should have compact
     expect(compactButton).toBeInTheDocument();
     expect(compactButton!.className.includes('compact')).toBeTruthy();
@@ -291,7 +291,7 @@ describe('Select', () => {
 
     it('should support clearIcon in allowClear', () => {
       const { container } = render(<Select {...props} allowClear={{ clearIcon: 'clear' }} />);
-      expect(container.querySelector('.ant-select-clear')!.textContent).toBe('clear');
+      expect(container.querySelector('.sue-select-clear')!.textContent).toBe('clear');
     });
 
     it('should support clearIcon in config provider allowClear', () => {
@@ -300,7 +300,7 @@ describe('Select', () => {
           <Select {...props} />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-clear')!.textContent).toBe('clear');
+      expect(container.querySelector('.sue-select-clear')!.textContent).toBe('clear');
     });
 
     it('should prefer clearIcon from component allowClear over config provider', () => {
@@ -309,7 +309,7 @@ describe('Select', () => {
           <Select {...props} allowClear={{ clearIcon: 'allow' }} />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-clear')!.textContent).toBe('allow');
+      expect(container.querySelector('.sue-select-clear')!.textContent).toBe('allow');
     });
   });
 
@@ -318,7 +318,7 @@ describe('Select', () => {
 
     it('should support loadingIcon prop', () => {
       const { container } = render(<Select {...props} loadingIcon="foobar" />);
-      expect(container.querySelector('.ant-select-suffix')!.textContent).toBe('foobar');
+      expect(container.querySelector('.sue-select-suffix')!.textContent).toBe('foobar');
     });
 
     it('should support loadingIcon prop in config provider', () => {
@@ -327,7 +327,7 @@ describe('Select', () => {
           <Select {...props} />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-suffix')!.textContent).toBe('foobar');
+      expect(container.querySelector('.sue-select-suffix')!.textContent).toBe('foobar');
     });
 
     it('should prefer loadingIcon prop over config provider', () => {
@@ -336,7 +336,7 @@ describe('Select', () => {
           <Select {...props} loadingIcon="bamboo" />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-suffix')!.textContent).toBe('bamboo');
+      expect(container.querySelector('.sue-select-suffix')!.textContent).toBe('bamboo');
     });
   });
 
@@ -353,7 +353,7 @@ describe('Select', () => {
 
     it('should support menuItemSelectedIcon prop', () => {
       const { container } = render(<Select {...props} menuItemSelectedIcon="foobar" />);
-      expect(container.querySelector('.ant-select-item-option-state')!.textContent).toBe('foobar');
+      expect(container.querySelector('.sue-select-item-option-state')!.textContent).toBe('foobar');
     });
 
     it('should support menuItemSelectedIcon prop in config provider', () => {
@@ -362,7 +362,7 @@ describe('Select', () => {
           <Select {...props} />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-item-option-state')!.textContent).toBe('foobar');
+      expect(container.querySelector('.sue-select-item-option-state')!.textContent).toBe('foobar');
     });
 
     it('should prefer menuItemSelectedIcon prop over config provider', () => {
@@ -371,7 +371,7 @@ describe('Select', () => {
           <Select {...props} menuItemSelectedIcon="bamboo" />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-item-option-state')!.textContent).toBe('bamboo');
+      expect(container.querySelector('.sue-select-item-option-state')!.textContent).toBe('bamboo');
     });
   });
 
@@ -387,7 +387,7 @@ describe('Select', () => {
 
     it('should support removeIcon prop', () => {
       const { container } = render(<Select {...props} removeIcon="foobar" />);
-      expect(container.querySelector('.ant-select-selection-item-remove')!.textContent).toBe(
+      expect(container.querySelector('.sue-select-selection-item-remove')!.textContent).toBe(
         'foobar',
       );
     });
@@ -398,7 +398,7 @@ describe('Select', () => {
           <Select {...props} />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-selection-item-remove')!.textContent).toBe(
+      expect(container.querySelector('.sue-select-selection-item-remove')!.textContent).toBe(
         'foobar',
       );
     });
@@ -409,7 +409,7 @@ describe('Select', () => {
           <Select {...props} removeIcon="bamboo" />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-selection-item-remove')!.textContent).toBe(
+      expect(container.querySelector('.sue-select-selection-item-remove')!.textContent).toBe(
         'bamboo',
       );
     });
@@ -423,7 +423,7 @@ describe('Select', () => {
 
     it('should support searchIcon prop in showSearch', () => {
       const { container } = render(<Select {...props} showSearch={{ searchIcon: 'foobar' }} />);
-      expect(container.querySelector('.ant-select-suffix')!.textContent).toBe('foobar');
+      expect(container.querySelector('.sue-select-suffix')!.textContent).toBe('foobar');
     });
 
     it('should support searchIcon prop in showSearch in config provider', () => {
@@ -432,7 +432,7 @@ describe('Select', () => {
           <Select {...props} />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-suffix')!.textContent).toBe('foobar');
+      expect(container.querySelector('.sue-select-suffix')!.textContent).toBe('foobar');
     });
 
     it('should prefer searchIcon from showSearch in config provider over config provider', () => {
@@ -441,14 +441,14 @@ describe('Select', () => {
           <Select {...props} showSearch={{ searchIcon: 'bamboo' }} />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-suffix')!.textContent).toBe('bamboo');
+      expect(container.querySelector('.sue-select-suffix')!.textContent).toBe('bamboo');
     });
   });
 
   describe('suffixIcon', () => {
     it('should support suffixIcon prop', () => {
       const { container } = render(<Select suffixIcon="foobar" />);
-      expect(container.querySelector('.ant-select-suffix')!.textContent).toBe('foobar');
+      expect(container.querySelector('.sue-select-suffix')!.textContent).toBe('foobar');
     });
 
     it('should support suffixIcon prop in config provider', () => {
@@ -457,7 +457,7 @@ describe('Select', () => {
           <Select />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-suffix')!.textContent).toBe('foobar');
+      expect(container.querySelector('.sue-select-suffix')!.textContent).toBe('foobar');
     });
 
     it('should prefer suffixIcon prop over config provider', () => {
@@ -466,7 +466,7 @@ describe('Select', () => {
           <Select suffixIcon="bamboo" />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-select-suffix')!.textContent).toBe('bamboo');
+      expect(container.querySelector('.sue-select-suffix')!.textContent).toBe('bamboo');
     });
   });
 });

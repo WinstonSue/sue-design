@@ -21,7 +21,7 @@ We call the smallest element that affects the theme **Design Token**. By modifyi
 
 
 :::warning
-`ConfigProvider` will not take effect on static methods such as `message.xxx`, `Modal.xxx`, `notification.xxx`, because in these methods, antd will dynamically create new ones through `ReactDOM.render` React entities. Its context is not the same as the context of the current code, so context information cannot be obtained.
+`ConfigProvider` will not take effect on static methods such as `message.xxx`, `Modal.xxx`, `notification.xxx`, because in these methods, Sue Design will dynamically create new ones through `ReactDOM.render` React entities. Its context is not the same as the context of the current code, so context information cannot be obtained.
 
 
 When you need context information (such as the content configured by ConfigProvider), you can use the `Modal.useModal` method to return the modal entity and the contextHolder node. Just insert it where you need to get the context, or you can use [App Component](/components/app) to simplify the problem of usingModal and other methods that need to manually implant the contextHolder.
@@ -64,7 +64,7 @@ In version `>= 5.8.0`, component tokens support the `algorithm` property, which 
 
 ### Disable Motion
 
-antd has built-in interaction animations to make enterprise-level pages more detailed. In some extreme scenarios, it may affect the performance of page interaction. If you need to turn off the animation, try setting `motion` of `token` to `false`:
+Sue Design has built-in interaction animations to make enterprise-level pages more detailed. In some extreme scenarios, it may affect the performance of page interaction. If you need to turn off the animation, try setting `motion` of `token` to `false`:
 
 
 <demo src="./demo/disable-motion.tsx">Disable Motion</demo>
@@ -85,7 +85,13 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` contains all antd component styles, but does not include hashed className. If you want to import fewer styles, or cannot use the default styles due to configuration changes like `prefix`, we recommend using [@sue-design/static-style-extract](https://github.com/sue-design/static-style-extract) to generate static styles.
+`@sue/design-web-react/dist/sue.css` is published already wrapped in `@layer sue`. It does not include hashed class names, and it does not include DatePicker, TimePicker, or Calendar. Runtime CSS-in-JS is what covers every component.
+
+- Runtime only: do not import `sue.css`.
+- `zeroRuntime: true` plus `sue.css`: those three components have no styles.
+- Loading both, which is what True North does today, is not zeroRuntime. Date, time, and calendar styles come only from runtime. Every other component is styled twice. Without `StyleProvider layer`, unlayered runtime rules beat `@layer sue`. With `layer`, both live in `sue`, and non-picker components are still duplicate CSS.
+
+Do not put `sue.css` in `layer(sue)` again. Tailwind v4 layer order is documented in [CSS Compatible](/guide/react/compatible-style). If you want fewer styles, or the default file does not match a custom `prefix`, use @sue-design/static-style-extract.
 
 ```tsx
 import fs from 'fs';
@@ -192,7 +198,7 @@ In Design Token, we provide a three-layer structure that is more suitable for th
 
 ### Seed Token
 
-Seed Token means the origin of all design intent. For example, we can change the theme color by changing `colorPrimary`, and the algorithm inside antd will automatically calculate and apply a series of corresponding colors according to the Seed Token:
+Seed Token means the origin of all design intent. For example, we can change the theme color by changing `colorPrimary`, and the algorithm inside Sue Design will automatically calculate and apply a series of corresponding colors according to the Seed Token:
 
 ```tsx
 const theme = {
@@ -258,7 +264,7 @@ const theme = {
 
 | Property | Description | Type | Default |
 | --- | --- | --- | --- |
-| `Component` (Can be any antd Component name like `Button`) | Modify Component Token or override Component used Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
+| `Component` (Can be any Sue Design Component name like `Button`) | Modify Component Token or override Component used Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
 
 > `algorithm` of component is `false` by default, which means tokens of component will only override global token. When it is set with `true`, the algorithm will be the same as global. You can also pass algorithm or Array of algorithm, and it will override algorithm of global.
 

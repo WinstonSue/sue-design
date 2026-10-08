@@ -63,7 +63,7 @@ import { Search } from '@lucide/vue'
         </template>
         Search
       </sue-button>
-      <sue-button href="https://www.google.com" target="_blank">
+      <sue-button href="#" target="_blank">
         <template #icon>
           <Search />
         </template>

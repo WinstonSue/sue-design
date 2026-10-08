@@ -1,6 +1,6 @@
 # 如何使用
 
-[Farm](https://www.farmfe.org/) 是一个基于 Rust 实现的极速构建引擎，帮助您更快地构建 Web 程序 和 JavaScript 库，本文会尝试使用 `Farm` 创建一个项目，并引入 antd。
+[Farm](https://www.farmfe.org/) 是一个基于 Rust 实现的极速构建引擎，帮助您更快地构建 Web 程序 和 JavaScript 库，本文会尝试使用 `Farm` 创建一个项目，并引入 Sue Design。
 
 ## 安装和初始化
 
@@ -22,13 +22,13 @@ $ npm start
 
 此时访问浏览器 http://localhost:9000, 看到 `Farm with React` 的界面就算成功了。
 
-## 引入 antd
+## 引入 Sue Design
 
-现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 antd。
+现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 Sue Design。
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
-修改 `src/main.tsx`，引入 antd 的 Button 组件。
+修改 `src/main.tsx`，引入 Sue Design 的 Button 组件。
 
 ```tsx
 import React from 'react';
@@ -43,7 +43,7 @@ export function Main() {
 }
 ```
 
-好了，现在你应该能看到页面上已经有了 antd 的蓝色按钮组件，接下来就可以继续选用其他组件开发应用了。其它开发流程你可以参考 Farm 的[官方文档](https://www.farmfe.org/zh/)。
+好了，现在你应该能看到页面上已经有了 Sue Design 的蓝色按钮组件，接下来就可以继续选用其他组件开发应用了。其它开发流程你可以参考 Farm 的[官方文档](https://www.farmfe.org/zh/)。
 
 ### 自定义主题
 
@@ -62,4 +62,4 @@ export function Main() {
 }
 ```
 
-我们现在已经把 antd 组件成功使用 Farm 运行起来了，开始开发你的应用吧！
+我们现在已经把 Sue Design 组件成功使用 Farm 运行起来了，开始开发你的应用吧！

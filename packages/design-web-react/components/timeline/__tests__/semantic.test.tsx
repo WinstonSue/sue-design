@@ -20,15 +20,15 @@ describe('Timeline.Semantic', () => {
     };
 
     const classNamesTargets: Required<GetProp<TimelineProps, 'classNames', 'Return'>> = {
-      root: 'ant-steps',
-      item: 'ant-steps-item',
-      itemWrapper: 'ant-steps-item-wrapper',
-      itemIcon: 'ant-steps-item-icon',
-      itemSection: 'ant-steps-item-section',
-      itemHeader: 'ant-steps-item-header',
-      itemTitle: 'ant-steps-item-title',
-      itemContent: 'ant-steps-item-content',
-      itemRail: 'ant-steps-item-rail',
+      root: 'sue-steps',
+      item: 'sue-steps-item',
+      itemWrapper: 'sue-steps-item-wrapper',
+      itemIcon: 'sue-steps-item-icon',
+      itemSection: 'sue-steps-item-section',
+      itemHeader: 'sue-steps-item-header',
+      itemTitle: 'sue-steps-item-title',
+      itemContent: 'sue-steps-item-content',
+      itemRail: 'sue-steps-item-rail',
     };
 
     const styles: Required<GetProp<TimelineProps, 'styles', 'Return'>> = {
@@ -117,12 +117,12 @@ describe('Timeline.Semantic', () => {
       />,
     );
 
-    const timelineElement = container.querySelector('.ant-timeline');
-    const itemElements = container.querySelectorAll('.ant-timeline-item');
-    const iconElements = container.querySelectorAll('.ant-timeline-item-icon');
-    const titleElements = container.querySelectorAll('.ant-timeline-item-title');
-    const contentElements = container.querySelectorAll('.ant-timeline-item-content');
-    const railElements = container.querySelectorAll('.ant-timeline-item-rail');
+    const timelineElement = container.querySelector('.sue-timeline');
+    const itemElements = container.querySelectorAll('.sue-timeline-item');
+    const iconElements = container.querySelectorAll('.sue-timeline-item-icon');
+    const titleElements = container.querySelectorAll('.sue-timeline-item-title');
+    const contentElements = container.querySelectorAll('.sue-timeline-item-content');
+    const railElements = container.querySelectorAll('.sue-timeline-item-rail');
 
     expect(timelineElement).toHaveClass('filled-timeline');
     expect(timelineElement).toHaveAttribute('style');

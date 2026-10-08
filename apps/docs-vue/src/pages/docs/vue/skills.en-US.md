@@ -3,16 +3,16 @@ title: Skills
 tag: New
 ---
 
-Agent Skills are modular capabilities that extend AI functionality. Antdv Next Skills provide AI Agents with specialized knowledge of the Antdv Next component library, enabling AI to accurately understand and use components.
+Agent Skills are modular capabilities that extend AI functionality. Sue Design Skills provide AI Agents with specialized knowledge of the Sue Design component library, enabling AI to accurately understand and use components.
 
 ## What are Agent Skills?
 
 Agent Skills are reusable, file-system based resources that provide AI Agents with domain-specific expertise: workflows, context, and best practices, transforming a general-purpose agent into an expert. Unlike prompts (which are conversation-level, one-time task instructions), **Skills are loaded on-demand without needing to repeat the same guidance across multiple conversations**.
 
-### Why Use Antdv Next Skills?
+### Why Use Sue Design Skills?
 
 **Key Benefits**:
-- **Specialize AI**: Customize functionality for Antdv Next component development, making AI a component library expert
+- **Specialize AI**: Customize functionality for Sue Design component development, making AI a component library expert
 - **Reduce Repetition**: Create once, use automatically. No need to tell AI how to use components every time
 - **Compose Capabilities**: Combine Skills to build complex component development workflows
 - **Reduce Hallucinations**: Avoid AI generating non-existent Props or incorrect usage by providing real documentation and examples
@@ -35,7 +35,7 @@ Skills can contain three types of content, each loaded at different times:
 | **Level 3: Resources** | On-demand | Virtually unlimited | Bundled files executed via bash, not loaded into context |
 
 **What does this mean?**
-- AI Agent only knows at startup that "there's an Antdv Next Skill available to help with components"
+- AI Agent only knows at startup that "there's an Sue Design Skill available to help with components"
 - When you request "create a Button component", the AI loads the complete Button documentation
 - If documentation references example code, AI reads those files on-demand
 - Unused component documentation doesn't consume any context
@@ -45,10 +45,10 @@ Skills can contain three types of content, each loaded at different times:
 ## Installation
 
 :::success Important Note
-We recommend using Antdv Next Skill together with [Antfu's Skills Collection] for better results. If you use `vue`, consider importing the `vue` skill and related skills to reduce AI hallucinations and ensure more standardized output!
+We recommend using Sue Design Skill together with [Antfu's Skills Collection] for better results. If you use `vue`, consider importing the `vue` skill and related skills to reduce AI hallucinations and ensure more standardized output!
 :::
 
-Install the Antdv Next skill set via Skills CLI:
+Install the Sue Design skill set via Skills CLI:
 
 ```bash
 npx skills add @sue/design-web-vue/skills
@@ -56,7 +56,7 @@ npx skills add @sue/design-web-vue/skills
 
 ## Usage
 
-Once installed, AI Agents will **automatically use** Skills when you make requests related to Antdv Next components. For the most stable results, it's recommended to explicitly declare:
+Once installed, AI Agents will **automatically use** Skills when you make requests related to Sue Design components. For the most stable results, it's recommended to explicitly declare:
 
 ```
 use @sue/design-web-vue skill, <your requirement>
@@ -90,15 +90,15 @@ use @sue/design-web-vue skill, why isn't my Form component validation working?
 
 ### Skill Structure
 
-Antdv Next Skills follows the standard Skill structure:
+Sue Design Skills follows the standard Skill structure:
 
 ```yaml
 ---
 name: @sue/design-web-vue
-description: Antdv Next component library development expert...
+description: Sue Design component library development expert...
 ---
 
-# Antdv Next Component Development
+# Sue Design Component Development
 
 ## Quick Start
 [Component development workflow]
@@ -127,7 +127,7 @@ pnpm run generate:zh  # Generate Chinese version
 
 ## Supported AI Platforms
 
-Antdv Next Skills, as a **custom Skill**, can be used on multiple AI platforms:
+Sue Design Skills, as a **custom Skill**, can be used on multiple AI platforms:
 
 1. Claude Code
 2. Codex
@@ -138,4 +138,4 @@ Antdv Next Skills, as a **custom Skill**, can be used on multiple AI platforms:
 
 ## Contributing
 
-This project is an **early experiment** aimed at providing specialized skills for AI Agents working with Antdv Next. Feedback via [GitHub Issues] is welcome to help us improve coverage and accuracy.
+This project is an **early experiment** aimed at providing specialized skills for AI Agents working with Sue Design. Feedback via [GitHub Issues] is welcome to help us improve coverage and accuracy.

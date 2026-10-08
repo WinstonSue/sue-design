@@ -28,7 +28,7 @@ describe('Input.Password', () => {
 
   it('should support size', () => {
     const { asFragment, container } = render(<Password size="large" />);
-    expect(container.querySelector('.ant-input-affix-wrapper-lg')).toBeTruthy();
+    expect(container.querySelector('.sue-input-affix-wrapper-lg')).toBeTruthy();
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
@@ -37,10 +37,10 @@ describe('Input.Password', () => {
     fireEvent.change(container.querySelector('input')!, { target: { value: '111' } });
     expect(asFragment().firstChild).toMatchSnapshot();
 
-    fireEvent.click(container.querySelector('.ant-input-password-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-password-icon')!);
     expect(asFragment().firstChild).toMatchSnapshot();
 
-    fireEvent.click(container.querySelector('.ant-input-password-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-password-icon')!);
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
@@ -53,13 +53,13 @@ describe('Input.Password', () => {
 
   it('should support tabIndex in visibilityToggle', () => {
     const { container, rerender } = render(<Input.Password />);
-    expect(container.querySelector('.ant-input-password-icon')).toHaveAttribute('tabindex', '0');
+    expect(container.querySelector('.sue-input-password-icon')).toHaveAttribute('tabindex', '0');
 
     rerender(<Input.Password visibilityToggle={{ tabIndex: -1 }} />);
-    expect(container.querySelector('.ant-input-password-icon')).toHaveAttribute('tabindex', '-1');
+    expect(container.querySelector('.sue-input-password-icon')).toHaveAttribute('tabindex', '-1');
 
     rerender(<Input.Password disabled visibilityToggle={{ tabIndex: 0 }} />);
-    expect(container.querySelector('.ant-input-password-icon')).toHaveAttribute('tabindex', '-1');
+    expect(container.querySelector('.sue-input-password-icon')).toHaveAttribute('tabindex', '-1');
   });
 
   it('should not toggle visibility when disabled prop is true', () => {
@@ -73,7 +73,7 @@ describe('Input.Password', () => {
     const { container, getByDisplayValue } = render(<Input.Password />);
     expect(container.querySelectorAll('.lucide-eye-off').length).toBe(1);
     fireEvent.change(container.querySelector('input')!, { target: { value: '111' } });
-    fireEvent.keyDown(container.querySelector('.ant-input-password-icon')!, {
+    fireEvent.keyDown(container.querySelector('.sue-input-password-icon')!, {
       key: 'Enter',
       keyCode: 13,
     });
@@ -89,15 +89,14 @@ describe('Input.Password', () => {
     expect(document.activeElement).toBe(input);
     input.setSelectionRange(2, 2);
     expect(input.selectionStart).toBe(2);
-    fireEvent.mouseDown(container.querySelector('.ant-input-password-icon')!);
-    fireEvent.mouseUp(container.querySelector('.ant-input-password-icon')!);
-    fireEvent.click(container.querySelector('.ant-input-password-icon')!);
+    fireEvent.mouseDown(container.querySelector('.sue-input-password-icon')!);
+    fireEvent.mouseUp(container.querySelector('.sue-input-password-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-password-icon')!);
     expect(document.activeElement).toBe(input);
     expect(input.selectionStart).toBe(2);
     unmount();
   });
 
-  // https://github.com/ant-design/ant-design/issues/20541
   it('should not show value attribute in input element', async () => {
     jest.useFakeTimers();
     const { container } = render(<Input.Password />);
@@ -107,7 +106,6 @@ describe('Input.Password', () => {
     jest.useRealTimers();
   });
 
-  // https://github.com/ant-design/ant-design/issues/24526
   it('should not show value attribute in input element after blur it', async () => {
     jest.useFakeTimers();
     const { container } = render(<Input.Password />);
@@ -124,7 +122,6 @@ describe('Input.Password', () => {
     jest.useRealTimers();
   });
 
-  // https://github.com/ant-design/ant-design/issues/20541
   it('could be unmount without errors', () => {
     expect(() => {
       const { container, unmount } = render(<Input.Password />);
@@ -133,7 +130,6 @@ describe('Input.Password', () => {
     }).not.toThrow();
   });
 
-  // https://github.com/ant-design/ant-design/pull/20544#issuecomment-569861679
   it('should not contain value attribute in input element with defaultValue', async () => {
     jest.useFakeTimers();
     const { container } = render(<Input.Password defaultValue="value" />);
@@ -149,10 +145,10 @@ describe('Input.Password', () => {
     fireEvent.change(container.querySelector('input')!, { target: { value: 'value' } });
     await waitFakeTimer();
     expect(container.querySelector('input')?.getAttribute('value')).toBeFalsy();
-    fireEvent.click(container.querySelector('.ant-input-password-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-password-icon')!);
     await waitFakeTimer();
     expect(container.querySelector('input')?.getAttribute('value')).toBeTruthy();
-    fireEvent.click(container.querySelector('.ant-input-password-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-password-icon')!);
     await waitFakeTimer();
     expect(container.querySelector('input')?.getAttribute('value')).toBeFalsy();
     jest.clearAllTimers();
@@ -171,13 +167,13 @@ describe('Input.Password', () => {
     const { container, rerender } = render(
       <Input.Password visibilityToggle={{ onVisibleChange: handlePasswordVisibleChange }} />,
     );
-    fireEvent.click(container.querySelector('.ant-input-password-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-password-icon')!);
     expect(handlePasswordVisibleChange).toHaveBeenCalledTimes(1);
     rerender(
       <Input.Password visibilityToggle={{ onVisibleChange: handlePasswordVisibleChange }} />,
     );
     expect(handlePasswordVisibleChange).toHaveBeenCalledTimes(1);
-    fireEvent.click(container.querySelector('.ant-input-password-icon')!);
+    fireEvent.click(container.querySelector('.sue-input-password-icon')!);
     expect(handlePasswordVisibleChange).toHaveBeenCalledTimes(2);
   });
 

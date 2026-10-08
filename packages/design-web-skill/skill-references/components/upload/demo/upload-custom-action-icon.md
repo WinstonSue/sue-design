@@ -19,14 +19,14 @@ const defaultFileList: UploadFile[] = [
     size: 1234567,
     status: 'done',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '2',
     name: 'yyy.png',
     size: 1234567,
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
@@ -34,7 +34,7 @@ const defaultFileList: UploadFile[] = [
     size: 1234567,
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -59,7 +59,7 @@ const showUploadList: UploadProps['showUploadList'] = {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :default-file-list="defaultFileList"
     :show-upload-list="showUploadList"
     @change="handleChange"

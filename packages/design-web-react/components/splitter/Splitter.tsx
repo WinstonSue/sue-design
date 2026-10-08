@@ -86,7 +86,7 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
     const { offsetWidth, offsetHeight } = size;
     const containerSize = isVertical ? offsetHeight : offsetWidth;
     // Skip when container has no size, Such as nested in a hidden tab panel
-    // to fix: https://github.com/ant-design/ant-design/issues/51106
+ // to fix:
     if (containerSize === 0) {
       return;
     }

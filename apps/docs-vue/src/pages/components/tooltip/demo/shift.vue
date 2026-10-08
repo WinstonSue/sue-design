@@ -25,7 +25,7 @@ onMounted(() => {
 
 <template>
   <div class="h-300vh w-300vw flex items-center justify-center">
-    <sue-tooltip title="Thanks for using antd. Have a nice day !" :open="open">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !" :open="open">
       <sue-button type="primary">
         Scroll The Window
       </sue-button>

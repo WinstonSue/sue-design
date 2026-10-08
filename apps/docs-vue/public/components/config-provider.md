@@ -99,14 +99,14 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
     percent: 50,
     name: 'image.png',
     status: 'uploading',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-3',
@@ -222,10 +222,10 @@ function confirm() {
         <p>Locale Modal</p>
       </sue-modal>
       <sue-space wrap :size="80">
-        <sue-qrcode value="https://ant.design/" status="expired" @refresh="() => console.log('refresh')" />
+        <sue-qrcode value="https://design.example" status="expired" @refresh="() => console.log('refresh')" />
         <sue-image
           :width="160"
-          src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+          src="/demo/placeholder.svg"
         />
       </sue-space>
       <sue-upload v-model:file-list="fileList" list-type="picture-card">
@@ -1157,7 +1157,6 @@ Use `holderRender` to set the `Provider` for the static methods `message`,`modal
 <script setup lang="ts">
 import { CircleAlert } from '@lucide/vue'
 import { StyleProvider } from '@sue/cssinjs'
-import { CircleAlert } from '@sue/design-web-vue'
 import { App, ConfigProvider, message, Modal, notification } from '@sue/design-web-vue'
 import { h, onBeforeUnmount, onMounted } from 'vue'
 
@@ -1270,14 +1269,14 @@ Common props ref：[Common props](/docs/vue/common-props)
 
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
-| componentDisabled | Config antd component `disabled` | boolean | - | - |
-| componentSize | Config antd component size | `small` \| `medium` \| `large` | - | - |
+| componentDisabled | Config Sue Design component `disabled` | boolean | - | - |
+| componentSize | Config Sue Design component size | `small` \| `medium` \| `large` | - | - |
 | csp | Set [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) config | CSPConfig | - | - |
 | direction | Set direction of layout. See [demo](#config-provider-demo-direction) | `ltr` \| `rtl` | `ltr` | - |
 | getPopupContainer | To set the container of the popup element. The default is to create a `div` element in `body` | `(trigger?: HTMLElement) => HTMLElement \| ShadowRoot` |  => document.body | - |
 | getTargetContainer | Config Affix, Anchor scroll target container | ` => HTMLElement \| Window \| ShadowRoot` |  => window | - |
 | iconPrefixCls | Set icon prefix className | string | `sueicon` | - |
-| locale | Language package setting, you can find the packages in [antd/locale](http://unpkg.com/antd/locale/) | Locale | - | - |
+| locale | Language package setting, you can find the packages in [Sue Design/locale](http://unpkg.com/Sue Design/locale/) | Locale | - | - |
 | popupMatchSelectWidth | Determine whether the dropdown menu and the select input are the same width. Default set `min-width` same as input. Will ignore when value less than select width. `false` will disable virtual scroll | boolean \| number | - | - |
 | popupOverflow | Select like component popup logic. Can set to show in viewport or follow window scroll | `viewport` \| `scroll` | `viewport` | - |
 | prefixCls | Set prefix className | string | `sue` | - |
@@ -1326,8 +1325,8 @@ const { componentDisabled, componentSize } = config.value
 
 | Property | Description | Type | Default | Version |
 | --- | --- | --- | --- | --- |
-| componentDisabled | antd component disabled state | boolean | - | - |
-| componentSize | antd component size state | `small` \| `medium` \| `large` | - | - |
+| componentDisabled | Sue Design component disabled state | boolean | - | - |
+| componentSize | Sue Design component size state | `small` \| `medium` \| `large` | - | - |
 
 ### Component Config
 

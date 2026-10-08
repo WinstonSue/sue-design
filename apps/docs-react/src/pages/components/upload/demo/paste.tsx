@@ -10,7 +10,7 @@ const App: React.FC = () => {
   const props: UploadProps = {
     name: 'file',
     pastable: true,
-    action: 'https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload',
+    action: '/upload',
     headers: {
       authorization: 'authorization-text',
     },

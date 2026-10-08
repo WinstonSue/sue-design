@@ -72,14 +72,14 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
     percent: 50,
     name: 'image.png',
     status: 'uploading',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-3',
@@ -195,10 +195,10 @@ function confirm() {
         <p>Locale Modal</p>
       </sue-modal>
       <sue-space wrap :size="80">
-        <sue-qrcode value="https://ant.design/" status="expired" @refresh="() => console.log('refresh')" />
+        <sue-qrcode value="https://design.example" status="expired" @refresh="() => console.log('refresh')" />
         <sue-image
           :width="160"
-          src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+          src="/demo/placeholder.svg"
         />
       </sue-space>
       <sue-upload v-model:file-list="fileList" list-type="picture-card">

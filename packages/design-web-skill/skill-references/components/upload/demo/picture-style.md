@@ -22,8 +22,8 @@ const defaultFileList: UploadFile[] = [
     uid: '-1',
     name: 'yyy.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
-    thumbUrl: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
+    thumbUrl: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
@@ -35,7 +35,7 @@ const defaultFileList: UploadFile[] = [
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture"
     :default-file-list="defaultFileList"
   >

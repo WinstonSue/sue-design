@@ -16,7 +16,7 @@ const useResetIconStyle = (iconPrefixCls: string, csp?: CSPConfig) => {
       path: ['ant-design-icons', iconPrefixCls],
       nonce: () => csp?.nonce!,
       layer: {
-        name: 'antd',
+        name: 'sue',
       },
     },
     () => genIconStyle(iconPrefixCls),

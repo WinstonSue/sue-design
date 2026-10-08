@@ -37,7 +37,7 @@ describe('Table.sorter', () => {
   function renderedNames(container: ReturnType<typeof render>['container']) {
     const namesList: (Node['textContent'] | undefined)[] = [];
     container
-      ?.querySelector('.ant-table-tbody')
+      ?.querySelector('.sue-table-tbody')
       ?.querySelectorAll('tr')
       ?.forEach((tr) => {
         namesList.push(tr.querySelector('td')?.textContent);
@@ -63,7 +63,6 @@ describe('Table.sorter', () => {
     expect(container.querySelector('th')?.getAttribute('aria-sort')).toBe('descending');
   });
 
-  // https://github.com/ant-design/ant-design/issues/32847
   it('defaultSortOrder still applies when column is hidden by responsive', () => {
     // jsdom matchMedia mock only matches `max-width` queries (i.e. `xs`),
     // so a column with `responsive: ['md']` is filtered out of `mergedColumns`.
@@ -138,7 +137,7 @@ describe('Table.sorter', () => {
       />
     );
     const { container } = render(<TableSorter />);
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     expect(renderedNames(container)).toEqual(['200 left', '100 left', '50 left']);
   });
   it('should change aria-sort when default sort order is set to descend', () => {
@@ -152,10 +151,10 @@ describe('Table.sorter', () => {
     expect(renderedNames(container)).toEqual(['Tom', 'Lucy', 'Jack', 'Jerry']);
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('descending');
 
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('ascending');
 
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe(null);
   });
 
@@ -177,11 +176,11 @@ describe('Table.sorter', () => {
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('descending');
     expect(getNameColumn()?.getAttribute('aria-label')).toBe('Name');
 
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('ascending');
     expect(getNameColumn()?.getAttribute('aria-label')).toBe('Name');
 
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe(null);
     expect(getNameColumn()?.getAttribute('aria-label')).toBe('Name');
   });
@@ -195,12 +194,12 @@ describe('Table.sorter', () => {
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe(null);
 
     // ascend
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     expect(renderedNames(container)).toEqual(['Jack', 'Jerry', 'Lucy', 'Tom']);
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('ascending');
 
     // descend
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     expect(renderedNames(container)).toEqual(['Tom', 'Lucy', 'Jack', 'Jerry']);
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('descending');
   });
@@ -209,15 +208,14 @@ describe('Table.sorter', () => {
     const { container } = render(createTable());
 
     // ascend
-    fireEvent.keyDown(container.querySelector('.ant-table-column-sorters')!, { keyCode: 13 });
+    fireEvent.keyDown(container.querySelector('.sue-table-column-sorters')!, { keyCode: 13 });
     expect(renderedNames(container)).toEqual(['Jack', 'Jerry', 'Lucy', 'Tom']);
 
     // descend
-    fireEvent.keyDown(container.querySelector('.ant-table-column-sorters')!, { keyCode: 13 });
+    fireEvent.keyDown(container.querySelector('.sue-table-column-sorters')!, { keyCode: 13 });
     expect(renderedNames(container)).toEqual(['Tom', 'Lucy', 'Jack', 'Jerry']);
   });
 
-  // https://github.com/ant-design/ant-design/issues/38579
   it('should not sort records when press enter in filter dropdown', () => {
     const { container } = render(
       createTable({
@@ -233,11 +231,11 @@ describe('Table.sorter', () => {
     );
 
     // don't trigger ascend
-    fireEvent.keyDown(container.querySelector('.ant-table-filter-dropdown')!, { keyCode: 13 });
+    fireEvent.keyDown(container.querySelector('.sue-table-filter-dropdown')!, { keyCode: 13 });
     expect(renderedNames(container)).toEqual(['Jack', 'Lucy', 'Tom', 'Jerry']);
 
     // don't trigger descend
-    fireEvent.keyDown(container.querySelector('.ant-table-filter-dropdown')!, { keyCode: 13 });
+    fireEvent.keyDown(container.querySelector('.sue-table-filter-dropdown')!, { keyCode: 13 });
     expect(renderedNames(container)).toEqual(['Jack', 'Lucy', 'Tom', 'Jerry']);
   });
 
@@ -314,21 +312,21 @@ describe('Table.sorter', () => {
     const { container } = render(createTable({ onChange: handleChange }));
 
     // ascent
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     const sorter1 = handleChange.mock.calls[0][2];
     expect(sorter1.column.dataIndex).toBe('name');
     expect(sorter1.order).toBe('ascend');
     expect(sorter1.field).toBe('name');
     expect(sorter1.columnKey).toBe('name');
 
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     const sorter2 = handleChange.mock.calls[1][2];
     expect(sorter2.column.dataIndex).toBe('name');
     expect(sorter2.order).toBe('descend');
     expect(sorter2.field).toBe('name');
     expect(sorter2.columnKey).toBe('name');
 
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     const sorter3 = handleChange.mock.calls[2][2];
     expect(sorter3.column).toBe(undefined);
     expect(sorter3.order).toBe(undefined);
@@ -346,7 +344,7 @@ describe('Table.sorter', () => {
     );
 
     // ascending sort
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     expect(handleChange).toHaveBeenCalledTimes(1);
     let sorter = handleChange.mock.calls[0][2];
     expect(sorter.column.dataIndex).toBe('name');
@@ -355,7 +353,7 @@ describe('Table.sorter', () => {
     expect(sorter.columnKey).toBe('name');
 
     // descending sort
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     expect(handleChange).toHaveBeenCalledTimes(2);
     sorter = handleChange.mock.calls[1][2];
     expect(sorter.column.dataIndex).toBe('name');
@@ -364,7 +362,7 @@ describe('Table.sorter', () => {
     expect(sorter.columnKey).toBe('name');
 
     // cancel sort
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     expect(handleChange).toHaveBeenCalledTimes(3);
     sorter = handleChange.mock.calls[2][2];
     expect(sorter.column).toBe(undefined);
@@ -373,7 +371,7 @@ describe('Table.sorter', () => {
     expect(sorter.columnKey).toBe(undefined);
 
     // change page
-    fireEvent.click(container.querySelector('.ant-pagination-item-2')!);
+    fireEvent.click(container.querySelector('.sue-pagination-item-2')!);
     expect(handleChange).toHaveBeenCalledTimes(4);
     sorter = handleChange.mock.calls[3][2];
 
@@ -389,33 +387,33 @@ describe('Table.sorter', () => {
     const { container, rerender } = render(createTable());
 
     // default show sorter tooltip
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-sorters')!);
     act(() => {
       jest.runAllTimers();
     });
 
-    expect(container.querySelector('.ant-tooltip-open')).toBeTruthy();
-    fireEvent.mouseOut(container.querySelector('.ant-table-column-sorters')!);
+    expect(container.querySelector('.sue-tooltip-open')).toBeTruthy();
+    fireEvent.mouseOut(container.querySelector('.sue-table-column-sorters')!);
 
     // set table props showSorterTooltip is false
     rerender(createTable({ showSorterTooltip: false }));
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-sorters')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeFalsy();
-    fireEvent.mouseOut(container.querySelector('.ant-table-column-sorters')!);
+    expect(container.querySelector('.sue-tooltip-open')).toBeFalsy();
+    fireEvent.mouseOut(container.querySelector('.sue-table-column-sorters')!);
 
     // set table props showSorterTooltip is false, column showSorterTooltip is true
     rerender(
       createTable({ showSorterTooltip: false, columns: [{ ...column, showSorterTooltip: true }] }),
     );
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-sorters')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeTruthy();
-    fireEvent.mouseOut(container.querySelector('.ant-table-column-sorters')!);
+    expect(container.querySelector('.sue-tooltip-open')).toBeTruthy();
+    fireEvent.mouseOut(container.querySelector('.sue-table-column-sorters')!);
 
     // set table props showSorterTooltip is true, column showSorterTooltip is false
     rerender(
@@ -424,12 +422,12 @@ describe('Table.sorter', () => {
         columns: [{ ...column, showSorterTooltip: false }],
       }),
     );
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-sorters')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeFalsy();
-    fireEvent.mouseOut(container.querySelector('.ant-table-column-sorters')!);
+    expect(container.querySelector('.sue-tooltip-open')).toBeFalsy();
+    fireEvent.mouseOut(container.querySelector('.sue-table-column-sorters')!);
 
     // table props showSorterTooltip is 'full-header' by default
     rerender(
@@ -438,15 +436,15 @@ describe('Table.sorter', () => {
         columns: [{ ...column }],
       }),
     );
-    expect(container.querySelector('.ant-table-column-sorters')).not.toHaveClass(
-      'ant-table-column-sorters-tooltip-target-sorter',
+    expect(container.querySelector('.sue-table-column-sorters')).not.toHaveClass(
+      'sue-table-column-sorters-tooltip-target-sorter',
     );
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-sorters')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeTruthy();
-    fireEvent.mouseOut(container.querySelector('.ant-table-column-sorters')!);
+    expect(container.querySelector('.sue-tooltip-open')).toBeTruthy();
+    fireEvent.mouseOut(container.querySelector('.sue-table-column-sorters')!);
 
     // set table props showSorterTooltip target is 'sorter-icon'
     rerender(
@@ -455,23 +453,23 @@ describe('Table.sorter', () => {
         columns: [{ ...column }],
       }),
     );
-    expect(container.querySelector('.ant-table-column-sorters')).toHaveClass(
-      'ant-table-column-sorters-tooltip-target-sorter',
+    expect(container.querySelector('.sue-table-column-sorters')).toHaveClass(
+      'sue-table-column-sorters-tooltip-target-sorter',
     );
     // hovering over the sorters element does NOT open tooltip
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-sorters')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeFalsy();
-    fireEvent.mouseOut(container.querySelector('.ant-table-column-sorters')!);
+    expect(container.querySelector('.sue-tooltip-open')).toBeFalsy();
+    fireEvent.mouseOut(container.querySelector('.sue-table-column-sorters')!);
     // hovering over the sorter element DOES open tooltip
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-sorter')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-sorter')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeTruthy();
-    fireEvent.mouseOut(container.querySelector('.ant-table-column-sorter')!);
+    expect(container.querySelector('.sue-tooltip-open')).toBeTruthy();
+    fireEvent.mouseOut(container.querySelector('.sue-table-column-sorter')!);
 
     // set table props showSorterTooltip target is 'sorter-icon', column showSorterTooltip target is 'full-header'
     rerender(
@@ -480,15 +478,15 @@ describe('Table.sorter', () => {
         columns: [{ ...column, showSorterTooltip: { target: 'full-header' } }],
       }),
     );
-    expect(container.querySelector('.ant-table-column-sorters')).not.toHaveClass(
-      'ant-table-column-sorters-tooltip-target-sorter',
+    expect(container.querySelector('.sue-table-column-sorters')).not.toHaveClass(
+      'sue-table-column-sorters-tooltip-target-sorter',
     );
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-sorters')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeTruthy();
-    fireEvent.mouseOut(container.querySelector('.ant-table-column-sorters')!);
+    expect(container.querySelector('.sue-tooltip-open')).toBeTruthy();
+    fireEvent.mouseOut(container.querySelector('.sue-table-column-sorters')!);
 
     // set table props showSorterTooltip target is 'full-header', column showSorterTooltip target is 'sorter-icon'
     rerender(
@@ -497,29 +495,29 @@ describe('Table.sorter', () => {
         columns: [{ ...column, showSorterTooltip: { target: 'sorter-icon' } }],
       }),
     );
-    expect(container.querySelector('.ant-table-column-sorters')).toHaveClass(
-      'ant-table-column-sorters-tooltip-target-sorter',
+    expect(container.querySelector('.sue-table-column-sorters')).toHaveClass(
+      'sue-table-column-sorters-tooltip-target-sorter',
     );
     // hovering over the sorters element does NOT open tooltip
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-sorters')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeFalsy();
-    fireEvent.mouseOut(container.querySelector('.ant-table-column-sorters')!);
+    expect(container.querySelector('.sue-tooltip-open')).toBeFalsy();
+    fireEvent.mouseOut(container.querySelector('.sue-table-column-sorters')!);
     // hovering over the title element does NOT open tooltip
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-title')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-title')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeFalsy();
+    expect(container.querySelector('.sue-tooltip-open')).toBeFalsy();
     // hovering over the sorter element DOES open tooltip
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-sorter')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-sorter')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeTruthy();
-    fireEvent.mouseOut(container.querySelector('.ant-table-column-sorter')!);
+    expect(container.querySelector('.sue-tooltip-open')).toBeTruthy();
+    fireEvent.mouseOut(container.querySelector('.sue-table-column-sorter')!);
   });
 
   it('should show correct tooltip when showSorterTooltip is an object', () => {
@@ -529,12 +527,12 @@ describe('Table.sorter', () => {
       createTable({ showSorterTooltip: { placement: 'bottom', title: 'static title' } }),
     );
 
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-sorters')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeTruthy();
-    fireEvent.mouseOut(container.querySelector('.ant-table-column-sorters')!);
+    expect(container.querySelector('.sue-tooltip-open')).toBeTruthy();
+    fireEvent.mouseOut(container.querySelector('.sue-table-column-sorters')!);
 
     // should merge original title into showSorterTooltip object
     rerender(
@@ -544,19 +542,19 @@ describe('Table.sorter', () => {
         },
       }),
     );
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-sorters')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeTruthy();
-    fireEvent.mouseOut(container.querySelector('.ant-table-column-sorters')!);
+    expect(container.querySelector('.sue-tooltip-open')).toBeTruthy();
+    fireEvent.mouseOut(container.querySelector('.sue-table-column-sorters')!);
 
     // Root to false
     rerender(createTable({ showSorterTooltip: false }));
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeFalsy();
+    expect(container.querySelector('.sue-tooltip-open')).toBeFalsy();
 
     // Column to true
     rerender(
@@ -565,12 +563,12 @@ describe('Table.sorter', () => {
         columns: [{ ...column, showSorterTooltip: true }],
       }),
     );
-    fireEvent.mouseEnter(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-table-column-sorters')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeTruthy();
-    fireEvent.mouseOut(container.querySelector('.ant-table-column-sorters')!);
+    expect(container.querySelector('.sue-tooltip-open')).toBeTruthy();
+    fireEvent.mouseOut(container.querySelector('.sue-table-column-sorters')!);
 
     // Column to false
     rerender(
@@ -582,7 +580,7 @@ describe('Table.sorter', () => {
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-tooltip-open')).toBeFalsy();
+    expect(container.querySelector('.sue-tooltip-open')).toBeFalsy();
   });
 
   it('renders custom sort icon correctly', () => {
@@ -650,7 +648,6 @@ describe('Table.sorter', () => {
     expect(renderedNames(container)).toEqual(['Tom', 'Lucy', 'Jack', 'Jerry']);
   });
 
-  // https://github.com/ant-design/ant-design/issues/11246#issuecomment-405009167
   it('Allow column title as render props with sortOrder argument', () => {
     const title: NonNullable<TableProps['columns']>[number]['title'] = ({ sortColumns }) => (
       <div className="custom-title">{sortColumns?.[0]?.order}</div>
@@ -664,13 +661,12 @@ describe('Table.sorter', () => {
     ];
     const { container } = render(<Table columns={columns} dataSource={testData} />);
     expect(container.querySelector('.custom-title')?.textContent).toBe('');
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     expect(container.querySelector('.custom-title')?.textContent).toBe('ascend');
-    fireEvent.click(container.querySelector('.ant-table-column-sorters')!);
+    fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     expect(container.querySelector('.custom-title')?.textContent).toBe('descend');
   });
 
-  // https://github.com/ant-design/ant-design/pull/12264#discussion_r218053034
   it('should sort from beginning state when toggle from different columns', () => {
     const columns: TableProps['columns'] = [
       { title: 'name', dataIndex: 'name', sorter: true },
@@ -685,13 +681,13 @@ describe('Table.sorter', () => {
     const { container } = render(<Table columns={columns} dataSource={testData} />);
 
     const getNameColumn = () =>
-      container.querySelectorAll<HTMLElement>('.ant-table-column-has-sorters')[0];
+      container.querySelectorAll<HTMLElement>('.sue-table-column-has-sorters')[0];
     const getAgeColumn = () =>
-      container.querySelectorAll<HTMLElement>('.ant-table-column-has-sorters')[1];
+      container.querySelectorAll<HTMLElement>('.sue-table-column-has-sorters')[1];
     const getNameIcon = (name: string) =>
-      getNameColumn()?.querySelector(`.ant-table-column-sorter-${name}`);
+      getNameColumn()?.querySelector(`.sue-table-column-sorter-${name}`);
     const getAgeIcon = (name: string) =>
-      getAgeColumn().querySelector(`.ant-table-column-sorter-${name}`);
+      getAgeColumn().querySelector(`.sue-table-column-sorter-${name}`);
 
     // sort name
     fireEvent.click(getNameColumn()!);
@@ -708,7 +704,6 @@ describe('Table.sorter', () => {
     expect(getAgeColumn().getAttribute('aria-sort')).toBe('ascending');
   });
 
-  // https://github.com/ant-design/ant-design/issues/12571
   it('should toggle sort state when columns are put in render', () => {
     const testData = [
       { key: 0, name: 'Jack', age: 11 },
@@ -736,7 +731,7 @@ describe('Table.sorter', () => {
 
     const getNameColumn = () => container.querySelector('th');
     const getIcon = (name: string) =>
-      getNameColumn()?.querySelector(`.ant-table-column-sorter-${name}`);
+      getNameColumn()?.querySelector(`.sue-table-column-sorter-${name}`);
 
     expect(getIcon('up')?.className.includes('active')).toBeFalsy();
     expect(getIcon('down')?.className.includes('active')).toBeFalsy();
@@ -760,8 +755,6 @@ describe('Table.sorter', () => {
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe(null);
   });
 
-  // https://github.com/ant-design/ant-design/issues/12737
-  // https://github.com/ant-design/ant-design/issues/19398
   it('should toggle sort state when columns with non primitive properties are put in render', () => {
     const testData = [
       { key: 0, name: 'Jack', age: 11 },
@@ -798,7 +791,7 @@ describe('Table.sorter', () => {
 
     const getNameColumn = () => container.querySelector('th');
     const getIcon = (name: string) =>
-      getNameColumn()?.querySelector(`.ant-table-column-sorter-${name}`);
+      getNameColumn()?.querySelector(`.sue-table-column-sorter-${name}`);
 
     expect(getIcon('up')?.className.includes('active')).toBeFalsy();
     expect(getIcon('down')?.className.includes('active')).toBeFalsy();
@@ -822,7 +815,6 @@ describe('Table.sorter', () => {
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe(null);
   });
 
-  // https://github.com/ant-design/ant-design/issues/12870
   it('should toggle sort state when columns with key are put in render', () => {
     const testData = [
       { key: 0, name: 'Jack', age: 11 },
@@ -858,40 +850,40 @@ describe('Table.sorter', () => {
     const { container } = render(<TableTest />);
     const getNameColumn = () => container.querySelector('th');
     expect(
-      getNameColumn()?.querySelector('.ant-table-column-sorter-up')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.className.includes('active'),
     ).toBeFalsy();
     expect(
-      getNameColumn()?.querySelector('.ant-table-column-sorter-down')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.className.includes('active'),
     ).toBeFalsy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe(null);
 
     // sort name
     fireEvent.click(getNameColumn()!);
     expect(
-      getNameColumn()?.querySelector('.ant-table-column-sorter-up')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.className.includes('active'),
     ).toBeTruthy();
     expect(
-      getNameColumn()?.querySelector('.ant-table-column-sorter-down')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.className.includes('active'),
     ).toBeFalsy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('ascending');
 
     // sort name
     fireEvent.click(getNameColumn()!);
     expect(
-      getNameColumn()?.querySelector('.ant-table-column-sorter-up')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.className.includes('active'),
     ).toBeFalsy();
     expect(
-      getNameColumn()?.querySelector('.ant-table-column-sorter-down')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.className.includes('active'),
     ).toBeTruthy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('descending');
 
     // sort name
     fireEvent.click(getNameColumn()!);
     expect(
-      getNameColumn()?.querySelector('.ant-table-column-sorter-up')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.className.includes('active'),
     ).toBeFalsy();
     expect(
-      getNameColumn()?.querySelector('.ant-table-column-sorter-down')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.className.includes('active'),
     ).toBeFalsy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe(null);
   });
@@ -1042,7 +1034,6 @@ describe('Table.sorter', () => {
     expect(renderedNames(container)).toEqual(['Brown', 'Green', 'Mike', 'Alex', 'Petter', 'Zoe']);
   });
 
-  // https://github.com/ant-design/ant-design/issues/19443
   it('should not being infinite loop when using Table.Column with sortOrder', () => {
     const Demo: React.FC = () => (
       <Table dataSource={[]}>
@@ -1063,7 +1054,6 @@ describe('Table.sorter', () => {
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
-  // https://github.com/ant-design/ant-design/issues/20096
   it('invalidate sorter should not display sorter button', () => {
     const { container } = render(
       <Table
@@ -1090,10 +1080,9 @@ describe('Table.sorter', () => {
       />,
     );
 
-    expect(container.querySelectorAll('.ant-table-column-sorter-inner')).toHaveLength(0);
+    expect(container.querySelectorAll('.sue-table-column-sorter-inner')).toHaveLength(0);
   });
 
-  // https://github.com/ant-design/ant-design/issues/21193
   it('table with sugar column', () => {
     const { container } = render(
       <Table>
@@ -1118,7 +1107,7 @@ describe('Table.sorter', () => {
 
     fireEvent.click(container.querySelector('th')!);
 
-    expect(container.querySelectorAll('th.ant-table-column-sort')).toHaveLength(1);
+    expect(container.querySelectorAll('th.sue-table-column-sort')).toHaveLength(1);
   });
 
   it('surger should support sortOrder', () => {
@@ -1129,10 +1118,10 @@ describe('Table.sorter', () => {
     );
 
     expect(
-      container.querySelector('.ant-table-column-sorter-up')?.className.includes('active'),
+      container.querySelector('.sue-table-column-sorter-up')?.className.includes('active'),
     ).toBeTruthy();
     expect(
-      container.querySelector('.ant-table-column-sorter-down')?.className.includes('active'),
+      container.querySelector('.sue-table-column-sorter-down')?.className.includes('active'),
     ).toBeFalsy();
   });
 
@@ -1172,14 +1161,14 @@ describe('Table.sorter', () => {
 
     expect(
       container
-        ?.querySelectorAll('.ant-table-column-sorter-full')?.[0]
-        ?.querySelector('.ant-table-column-sorter-up')
+        ?.querySelectorAll('.sue-table-column-sorter-full')?.[0]
+        ?.querySelector('.sue-table-column-sorter-up')
         ?.className.includes('active'),
     ).toBeTruthy();
     expect(
       container
-        ?.querySelectorAll('.ant-table-column-sorter-full')?.[1]
-        ?.querySelector('.ant-table-column-sorter-down')
+        ?.querySelectorAll('.sue-table-column-sorter-full')?.[1]
+        ?.querySelector('.sue-table-column-sorter-down')
         ?.className.includes('active'),
     ).toBeTruthy();
   });
@@ -1218,7 +1207,7 @@ describe('Table.sorter', () => {
       index: number,
       sorter: { field: string | undefined; order: SortOrder },
     ) {
-      fireEvent.click(container.querySelectorAll('.ant-table-column-sorters')[index]);
+      fireEvent.click(container.querySelectorAll('.sue-table-column-sorters')[index]);
 
       expect(onChange).toHaveBeenCalledWith(
         expect.anything(),
@@ -1241,7 +1230,6 @@ describe('Table.sorter', () => {
     clickToMatchExpect(1, { field: undefined, order: undefined as unknown as SortOrder });
   });
 
-  // https://github.com/ant-design/ant-design/issues/37024
   it('multiple sort should pass array sorter as onChange param', () => {
     const columns: TableProps<any>['columns'] = [
       {
@@ -1309,7 +1297,7 @@ describe('Table.sorter', () => {
     const { container } = render(
       <Table columns={columns} dataSource={tableData} onChange={onChange} />,
     );
-    const sorterColumns = Array.from(container.querySelectorAll('.ant-table-column-has-sorters'));
+    const sorterColumns = Array.from(container.querySelectorAll('.sue-table-column-has-sorters'));
     expect(sorterColumns.length).toBe(3);
     fireEvent.click(sorterColumns[0]);
     expect(onChange).toHaveBeenLastCalledWith(

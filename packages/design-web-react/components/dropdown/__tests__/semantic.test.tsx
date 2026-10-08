@@ -59,11 +59,11 @@ describe('Dropdown.Semantic', () => {
         <button type="button">button</button>
       </Dropdown>,
     );
-    const root = container.querySelector('.ant-dropdown');
-    const item = container.querySelector('.ant-dropdown-menu-item');
-    const itemIcon = container.querySelector('.ant-dropdown-menu-item-icon');
-    const itemContent = container.querySelector('.ant-dropdown-menu-title-content');
-    const itemTitle = container.querySelector('.ant-dropdown-menu-item-group-title');
+    const root = container.querySelector('.sue-dropdown');
+    const item = container.querySelector('.sue-dropdown-menu-item');
+    const itemIcon = container.querySelector('.sue-dropdown-menu-item-icon');
+    const itemContent = container.querySelector('.sue-dropdown-menu-title-content');
+    const itemTitle = container.querySelector('.sue-dropdown-menu-item-group-title');
 
     expect(root).toHaveClass(testClassNames.root);
     expect(root).toHaveStyle(testStyles.root);

@@ -12,7 +12,7 @@ describe('QRCode test', () => {
 
   it('should correct render', () => {
     const { container } = render(<QRCode value="test" />);
-    expect(container?.querySelector<HTMLCanvasElement>('.ant-qrcode canvas')).toBeTruthy();
+    expect(container?.querySelector<HTMLCanvasElement>('.sue-qrcode canvas')).toBeTruthy();
     expect(container).toMatchSnapshot();
   });
 
@@ -21,18 +21,18 @@ describe('QRCode test', () => {
     const { container } = render(<QRCode value={undefined as unknown as string} />);
     expect(container.firstChild).toBe(null);
     expect(container.firstChild).toMatchSnapshot();
-    expect(errSpy).toHaveBeenCalledWith('Warning: [antd: QRCode] need to receive `value` props');
+    expect(errSpy).toHaveBeenCalledWith('Warning: [sue: QRCode] need to receive `value` props');
     errSpy.mockRestore();
   });
 
   it('support custom icon', () => {
     const { container } = render(<QRCode value="test" icon="test" />);
-    expect(container?.querySelector<HTMLImageElement>('.ant-qrcode img')).toBeTruthy();
+    expect(container?.querySelector<HTMLImageElement>('.sue-qrcode img')).toBeTruthy();
   });
 
   it('support custom size', () => {
     const { container } = render(<QRCode value="test" size={100} />);
-    const canvas = container.querySelector<HTMLCanvasElement>('.ant-qrcode > canvas')!;
+    const canvas = container.querySelector<HTMLCanvasElement>('.sue-qrcode > canvas')!;
     expect(canvas.width).toBe(100);
     expect(canvas.height).toBe(100);
   });
@@ -41,7 +41,7 @@ describe('QRCode test', () => {
     const refresh = jest.fn();
     const { container } = render(<QRCode value="test" status="expired" onRefresh={refresh} />);
     fireEvent.click(
-      container?.querySelector<HTMLButtonElement>('.ant-qrcode button.ant-btn-link')!,
+      container?.querySelector<HTMLButtonElement>('.sue-qrcode button.sue-btn-link')!,
     );
     expect(refresh).toHaveBeenCalled();
   });
@@ -49,7 +49,7 @@ describe('QRCode test', () => {
   it('support click', () => {
     const handleClick = jest.fn();
     const { container } = render(<QRCode value="test" onClick={handleClick} />);
-    fireEvent.click(container?.querySelector<HTMLDivElement>('.ant-qrcode')!);
+    fireEvent.click(container?.querySelector<HTMLDivElement>('.sue-qrcode')!);
     expect(handleClick).toHaveBeenCalled();
   });
 
@@ -66,15 +66,15 @@ describe('QRCode test', () => {
       );
     };
     const { container } = render(<Demo />);
-    expect(container.querySelector<HTMLDivElement>('.ant-spin-spinning')).toBeFalsy();
+    expect(container.querySelector<HTMLDivElement>('.sue-spin-spinning')).toBeFalsy();
     fireEvent.click(container?.querySelector<HTMLButtonElement>('button')!);
-    expect(container.querySelector<HTMLDivElement>('.ant-spin-spinning')).toBeTruthy();
+    expect(container.querySelector<HTMLDivElement>('.sue-spin-spinning')).toBeTruthy();
   });
 
   it('support bordered', () => {
     const { container } = render(<QRCode value="test" bordered={false} />);
-    expect(container?.querySelector<HTMLDivElement>('.ant-qrcode')).toHaveClass(
-      'ant-qrcode-borderless',
+    expect(container?.querySelector<HTMLDivElement>('.sue-qrcode')).toHaveClass(
+      'sue-qrcode-borderless',
     );
   });
 
@@ -82,7 +82,7 @@ describe('QRCode test', () => {
     const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
     render(<QRCode value="test" icon="test" errorLevel="L" />);
     expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: QRCode] ErrorLevel `L` is not recommended to be used with `icon`, for scanning result would be affected by low level.',
+      'Warning: [sue: QRCode] ErrorLevel `L` is not recommended to be used with `icon`, for scanning result would be affected by low level.',
     );
     errSpy.mockRestore();
   });
@@ -91,10 +91,10 @@ describe('QRCode test', () => {
     const { container } = render(
       <QRCode value="test" size={60} style={{ width: '100%', height: '80%' }} />,
     );
-    expect(container.querySelector<HTMLElement>('.ant-qrcode')).toHaveStyle(
+    expect(container.querySelector<HTMLElement>('.sue-qrcode')).toHaveStyle(
       'width: 100%; height: 80%;',
     );
-    expect(container.querySelector<HTMLElement>('.ant-qrcode canvas')).toHaveStyle(
+    expect(container.querySelector<HTMLElement>('.sue-qrcode canvas')).toHaveStyle(
       'width: 100%; height: 80%;',
     );
   });
@@ -158,7 +158,7 @@ describe('QRCode test', () => {
 
   it('should pass aria and data props to qrcode element', () => {
     const { container } = render(<QRCode value="test" aria-label="Test QR Code" />);
-    const qrcodeElement = container.querySelector('.ant-qrcode canvas');
+    const qrcodeElement = container.querySelector('.sue-qrcode canvas');
     expect(qrcodeElement).toHaveAttribute('aria-label', 'Test QR Code');
   });
 
@@ -171,7 +171,7 @@ describe('QRCode test', () => {
       />,
     );
 
-    const qrcodeElement = container.querySelector('.ant-qrcode canvas');
+    const qrcodeElement = container.querySelector('.sue-qrcode canvas');
     expect(qrcodeElement).toHaveAttribute('aria-label', 'Test QR Code');
     expect(qrcodeElement).not.toHaveAttribute('title', 'qr-title');
   });
@@ -191,12 +191,12 @@ describe('QRCode test', () => {
   });
 
   it('should respect custom marginSize for SVG', () => {
-    const { container: base } = render(<QRCode value="ant-design" type="svg" />);
+    const { container: base } = render(<QRCode value="sue-design" type="svg" />);
     const vbBase = base.querySelector('svg')?.getAttribute('viewBox');
 
     const margin = 10;
     const { container: custom } = render(
-      <QRCode value="ant-design" type="svg" marginSize={margin} />,
+      <QRCode value="sue-design" type="svg" marginSize={margin} />,
     );
     const vbCustom = custom.querySelector('svg')?.getAttribute('viewBox');
     expect(vbCustom).toBeDefined();

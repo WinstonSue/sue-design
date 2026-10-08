@@ -158,7 +158,7 @@ const showSearch = {
 </template>
 ```
 ### Lookup-Patterns - Certain Category
-Demonstration of [Lookup Patterns: Certain Category](https://ant.design/docs/spec/reaction#lookup-patterns). Basic Usage, set options of autocomplete with `options` property.
+Demonstration of Lookup Patterns: Certain Category. Basic Usage, set options of autocomplete with `options` property.
 ```vue
 <script setup lang="ts">
 
@@ -180,7 +180,7 @@ function renderTitle(title: string) {
       h(
         'a',
         {
-          href: 'https://www.google.com/search?q=antd',
+          href: '#',
           target: '_blank',
           rel: 'noopener noreferrer',
         },
@@ -273,7 +273,7 @@ const options = [
 </style>
 ```
 ### Lookup-Patterns - Uncertain Category
-Demonstration of [Lookup Patterns: Uncertain Category](https://ant.design/docs/spec/reaction#lookup-patterns).
+Demonstration of Lookup Patterns: Uncertain Category.
 ```vue
 <script setup lang="ts">
 import { h, ref } from 'vue'
@@ -299,7 +299,7 @@ function searchResult(query: string) {
             h(
               'a',
               {
-                href: `https://s.taobao.com/search?q=${query}`,
+                href: `#`,
                 target: '_blank',
                 rel: 'noopener noreferrer',
               },

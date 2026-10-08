@@ -11,7 +11,7 @@ Click the image to zoom in.
   <sue-image
     :width="200"
     alt="basic"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
   />
 </template>
 ```

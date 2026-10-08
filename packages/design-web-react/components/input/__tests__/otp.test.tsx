@@ -173,7 +173,7 @@ describe('Input.OTP', () => {
     const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
     render(<OTP mask="abc" />);
     expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Input.OTP] `mask` prop should be a single character.',
+      'Warning: [sue: Input.OTP] `mask` prop should be a single character.',
     );
     errSpy.mockRestore();
   });
@@ -247,7 +247,7 @@ describe('Input.OTP', () => {
 
   it('renders separator when separator is a string', () => {
     const { container } = render(<OTP length={4} separator="-" />);
-    const separators = container.querySelectorAll(`.ant-otp-separator`);
+    const separators = container.querySelectorAll(`.sue-otp-separator`);
     expect(separators.length).toBe(3);
     separators.forEach((separator) => {
       expect(separator.textContent).toBe('-');
@@ -292,9 +292,9 @@ describe('Input.OTP', () => {
         disabled
       />,
     );
-    const root = container.querySelector('.ant-otp');
-    const input = container.querySelector('.ant-input');
-    const separator = container.querySelector('.ant-otp-separator');
+    const root = container.querySelector('.sue-otp');
+    const input = container.querySelector('.sue-input');
+    const separator = container.querySelector('.sue-otp-separator');
 
     expect(root).toHaveClass('dynamic-root');
     expect(input).toHaveClass('dynamic-input-disabled');

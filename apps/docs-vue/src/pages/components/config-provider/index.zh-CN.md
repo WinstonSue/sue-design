@@ -56,14 +56,14 @@ ConfigProvider 使用 Vue 的 provide/inject 特性，只需在应用外围包�
 
 | 属性 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
-| componentDisabled | 设置 antd 组件禁用状态 | boolean | - | - |
-| componentSize | 设置 antd 组件大小 | `small` \| `medium` \| `large` | - | - |
+| componentDisabled | 设置 Sue Design 组件禁用状态 | boolean | - | - |
+| componentSize | 设置 Sue Design 组件大小 | `small` \| `medium` \| `large` | - | - |
 | csp | 设置 [Content Security Policy](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/CSP) 配置 | CSPConfig | - | - |
 | direction | 设置文本展示方向。 [示例](#config-provider-demo-direction) | `ltr` \| `rtl` | `ltr` | - |
 | getPopupContainer | 弹出框（Select, Tooltip, Menu 等等）渲染父节点，默认渲染到 body 上。 | `(trigger?: HTMLElement) => HTMLElement \| ShadowRoot` |  => document.body | - |
 | getTargetContainer | 配置 Affix、Anchor 滚动监听容器。 | ` => HTMLElement \| Window \| ShadowRoot` |  => window | - |
 | iconPrefixCls | 设置图标统一样式前缀 | string | `sueicon` | - |
-| locale | 语言包配置，语言包可到 [antd/locale](http://unpkg.com/antd/locale/) 目录下寻找 | Locale | - | - |
+| locale | 语言包配置，语言包可到 [Sue Design/locale](http://unpkg.com/Sue Design/locale/) 目录下寻找 | Locale | - | - |
 | popupMatchSelectWidth | 下拉菜单和选择器同宽。默认将设置 `min-width`，当值小于选择框宽度时会被忽略。`false` 时会关闭虚拟滚动 | boolean \| number | - | - |
 | popupOverflow | Select 类组件弹层展示逻辑，默认为可视区域滚动，可配置成滚动区域滚动 | `viewport` \| `scroll` | `viewport` | - |
 | prefixCls | 设置统一样式前缀 | string | `sue` | - |
@@ -112,8 +112,8 @@ const { componentDisabled, componentSize } = config.value
 
 | 返回值 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
-| componentDisabled | antd 组件禁用状态 | boolean | - | - |
-| componentSize | antd 组件大小状态 | `small` \| `medium` \| `large` | - | - |
+| componentDisabled | Sue Design 组件禁用状态 | boolean | - | - |
+| componentSize | Sue Design 组件大小状态 | `small` \| `medium` \| `large` | - | - |
 
 ### 组件配置 {#component-config}
 

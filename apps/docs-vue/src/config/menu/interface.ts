@@ -1,6 +1,6 @@
 import type { MenuItemType } from '@sue/design-web-vue'
 
-export type AntdvMenuItem = MenuItemType & {
+export type DocsMenuItem = MenuItemType & {
   tag?: string
-  children?: AntdvMenuItem[]
+  children?: DocsMenuItem[]
 }

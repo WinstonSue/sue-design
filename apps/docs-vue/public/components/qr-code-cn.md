@@ -12,7 +12,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 
-const text = ref('https://www.@sue/design-web-vue.com')
+const text = ref('https://design.example')
 </script>
 
 <template>
@@ -28,8 +28,8 @@ const text = ref('https://www.@sue/design-web-vue.com')
 <template>
   <sue-qrcode
     error-level="H"
-    value="'https://www.@sue/design-web-vue.com"
-    icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+    value="https://design.example"
+    icon="/demo/logo.svg"
   />
 </template>
 ```
@@ -37,7 +37,7 @@ const text = ref('https://www.@sue/design-web-vue.com')
 可以通过 `status` 的值控制二维码的状态，提供了 `active`、`expired`、`loading`、`scanned` 四个值。
 ```vue
 <script setup lang="ts">
-const value = 'https://www.@sue/design-web-vue.com'
+const value = 'https://design.example'
 </script>
 
 <template>
@@ -54,7 +54,7 @@ const value = 'https://www.@sue/design-web-vue.com'
 import { CircleCheck, CircleX, RotateCw } from '@lucide/vue'
 <script setup lang="ts">
 
-const value = 'https://antdv-next.com'
+const value = '#'
 </script>
 
 <template>
@@ -101,8 +101,8 @@ const value = 'https://antdv-next.com'
 ```vue
 <template>
   <sue-space>
-    <sue-qrcode type="canvas" value="https://www.@sue/design-web-vue.com" />
-    <sue-qrcode type="svg" value="https://www.@sue/design-web-vue.com" />
+    <sue-qrcode type="canvas" value="https://design.example" />
+    <sue-qrcode type="svg" value="https://design.example" />
   </sue-space>
 </template>
 ```
@@ -159,8 +159,8 @@ function decline() {
     error-level="H"
     :size="size"
     :icon-size="size / 4"
-    value="https://antdv-next.com/"
-    icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+    value="https://design.example"
+    icon="/demo/logo.svg"
   />
 </template>
 ```
@@ -176,8 +176,8 @@ const { token } = useToken()
 
 <template>
   <sue-space>
-    <sue-qrcode value="https://www.@sue/design-web-vue.com" :color="token.colorSuccessText" />
-    <sue-qrcode value="https://www.@sue/design-web-vue.com" :color="token.colorInfoText" :bg-color="token.colorBgLayout" />
+    <sue-qrcode value="https://design.example" :color="token.colorSuccessText" />
+    <sue-qrcode value="https://design.example" :color="token.colorInfoText" :bg-color="token.colorBgLayout" />
   </sue-space>
 </template>
 ```
@@ -220,7 +220,7 @@ function downloadSvgQRCode() {
   <sue-space vertical>
     <sue-segmented v-model:value="renderType" :options="['canvas', 'svg']" />
     <div>
-      <sue-qrcode ref="qrcode" :type="renderType" value="https://ant.design" bg-color="rgba(255,255,255,0.5)" style="margin-bottom: 16px;" icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg" />
+      <sue-qrcode ref="qrcode" :type="renderType" value="https://design.example" bg-color="rgba(255,255,255,0.5)" style="margin-bottom: 16px;" icon="/demo/logo.svg" />
       <sue-button type="primary" @click="renderType === 'canvas' ? downloadCanvasQRCode() : downloadSvgQRCode()">
         download
       </sue-button>
@@ -239,7 +239,7 @@ const level = ref<QRCodeProps['errorLevel']>('M')
 </script>
 
 <template>
-  <sue-qrcode style="margin-bottom: 16px;" :error-level="level" value="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg" />
+  <sue-qrcode style="margin-bottom: 16px;" :error-level="level" value="/demo/logo.svg" />
   <sue-segmented v-model:value="level" :options="['L', 'M', 'Q', 'H']" />
 </template>
 ```
@@ -253,7 +253,7 @@ defineOptions({ name: 'Popover' })
 <template>
   <sue-popover>
     <template #content>
-      <sue-qrcode value="https://ant.design" :bordered="false" />
+      <sue-qrcode value="https://design.example" :bordered="false" />
     </template>
     <sue-button type="primary">
       Hover me

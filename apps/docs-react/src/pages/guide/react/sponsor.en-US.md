@@ -13,17 +13,15 @@ Sue Design is MIT licensed and free to use. The effort required to maintain and 
 
 We'd like to thank the following companies and individuals for their generous sponsorship and support!
 
-## Sponsors [![](https://opencollective.com/sue-design/tiers/sponsors/badge.svg?label=Sponsors&color=brightgreen)](https://opencollective.com/sue-design/contribute/sponsors-218)
+## Sponsors
 
 <a href="https://youmind.com?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*SXcuQYBZ6oQAAAAAQJAAAAgAeh6VAQ/original" width="128" height="128" alt="YouMind"></a><a href="https://tractian.com?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*Z4-4Q67SG5UAAAAAQLAAAAgAeh6VAQ/original" width="128" height="128" alt="TRACTIAN"></a><a href="https://lobehub.com?utm_source=sue-design"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.79.0/icons/lobehub-color.svg" width="128" height="128" alt="LobeHub"></a><a href="https://coderabbit.ai?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*yHnhRL4x1DEAAAAAQBAAAAgAeh6VAQ/original" width="128" height="128" alt="CodeRabbit"></a>
 
-[View all Sponsors ❤️](https://opencollective.com/sue-design/contribute/sponsors-218)
+View all Sponsors ❤️
 
-## Backers [![](https://opencollective.com/sue-design/tiers/backers/badge.svg?label=Backers&color=brightgreen)](https://opencollective.com/sue-design/contribute/backers-217)
+## Backers
 
-[![](https://opencollective.com/sue-design/tiers/backers.svg?avatarHeight=72)](https://opencollective.com/sue-design/contribute/backers-217)
-
-[View all Backers ❤️](https://opencollective.com/sue-design/contribute/backers-217)
+View all Backers ❤️
 
 ## How to sponsor
 
@@ -31,17 +29,17 @@ We accept sponsorship via the following platforms:
 
 | Platform | Homepage | Sponsor Page |
 | --- | --- | --- |
-| **OpenCollective** | [Homepage](https://opencollective.com/sue-design) | [All ways to contribute](https://opencollective.com/sue-design/contribute) |
-| **GitHub Sponsors** | [Homepage](https://github.com/sponsors/sue-design) | [Sponsor now](https://github.com/sponsors/sue-design) |
+| **OpenCollective** | Homepage | All ways to contribute |
+| **GitHub Sponsors** | Homepage | Sponsor now |
 
 ### OpenCollective options
 
 | Option | Homepage | Checkout |
 | --- | --- | --- |
-| **Sponsors** | [Plan home](https://opencollective.com/sue-design/contribute/sponsors-218) | [Sponsor now](https://opencollective.com/sue-design/contribute/sponsors-218/checkout) |
-| **Backers** | [Plan home](https://opencollective.com/sue-design/contribute/backers-217) | [Sponsor now](https://opencollective.com/sue-design/contribute/backers-217/checkout) |
-| **Donation** | - | [One-time or recurring](https://opencollective.com/sue-design/donate) |
+| **Sponsors** | Plan home | Sponsor now |
+| **Backers** | Plan home | Sponsor now |
+| **Donation** | - | One-time or recurring |
 
 > If you need invoices or reimbursement details, please follow the respective platform's flow and billing instructions.
 
-If you want to sponsor specific features or fixes, you can also check our [IssueHunt board](https://issuehunt.io/repos/34526884).
+If you want to sponsor specific features or fixes, you can also check our IssueHunt board.

@@ -1,15 +1,15 @@
 # 技能
 
-Agent Skills 是扩展 AI 功能的模块化能力。Antdv Next Skills 为 AI Agent 提供 Antdv Next 组件库的专业知识，让 AI 能够准确理解和使用组件。
+Agent Skills 是扩展 AI 功能的模块化能力。Sue Design Skills 为 AI Agent 提供 Sue Design 组件库的专业知识，让 AI 能够准确理解和使用组件。
 
 ## 什么是 Agent Skills？
 
 Agent Skills 是可重用的、基于文件系统的资源，为 AI Agent 提供特定领域的专业知识：工作流、上下文和最佳实践，将通用代理转变为专家。与提示不同（提示是对话级别的一次性任务指令），**Skills 按需加载，无需在多个对话中重复提供相同的指导**。
 
-### 为什么使用 Antdv Next Skills？
+### 为什么使用 Sue Design Skills？
 
 **主要优势**：
-- **专业化 AI**：为 Antdv Next 组件开发定制功能，让 AI 成为组件库专家
+- **专业化 AI**：为 Sue Design 组件开发定制功能，让 AI 成为组件库专家
 - **减少重复**：创建一次，自动使用。无需每次都告诉 AI 如何使用组件
 - **组合功能**：结合 Skills 构建复杂的组件开发工作流
 - **减少幻觉**：通过提供真实的文档和示例，避免 AI 生成不存在的 Props 或错误的用法
@@ -32,7 +32,7 @@ Skills 可以包含三种类型的内容，每种在不同时间加载：
 | **第 3 级：资源** | 按需 | 实际上无限制 | 通过 bash 执行的捆绑文件，不将内容加载到上下文中 |
 
 **这意味着什么？**
-- AI Agent 启动时只知道「有一个 Antdv Next Skill 可以帮助处理组件」
+- AI Agent 启动时只知道「有一个 Sue Design Skill 可以帮助处理组件」
 - 当你请求「使用 Button 组件」时，AI 才加载 Button 的完整文档
 - 如果文档引用了示例代码，AI 会按需读取这些文件
 - 未使用的组件文档不会消耗任何上下文
@@ -43,11 +43,11 @@ Skills 可以包含三种类型的内容，每种在不同时间加载：
 
 ::: tip 需要注意的是
 
-我们建议不要单独食用 Antdv Next Skill 配合 [Antfu Skills 集合] 来使用更佳，如果你使用 `vue` 可以将 `vue` 的skill以及相关的 `skills` 全都导入以减少 `AI` 幻觉，让他的输出更为标准！
+我们建议不要单独食用 Sue Design Skill 配合 [Antfu Skills 集合] 来使用更佳，如果你使用 `vue` 可以将 `vue` 的skill以及相关的 `skills` 全都导入以减少 `AI` 幻觉，让他的输出更为标准！
 
 :::
 
-通过 Skills CLI 安装 Antdv Next 技能集：
+通过 Skills CLI 安装 Sue Design 技能集：
 
 ```bash
 npx skills add @sue/design-web-vue/skills
@@ -55,7 +55,7 @@ npx skills add @sue/design-web-vue/skills
 
 ## 使用方法
 
-安装后，AI Agent 会在与 Antdv Next 组件相关的请求中**自动使用** Skills。为了获得最稳定的效果，建议在提示词前显式声明：
+安装后，AI Agent 会在与 Sue Design 组件相关的请求中**自动使用** Skills。为了获得最稳定的效果，建议在提示词前显式声明：
 
 ```
 use @sue/design-web-vue skill, <你的需求>
@@ -89,15 +89,15 @@ use @sue/design-web-vue skill, 为什么我的 Form 组件验证不生效？
 
 ### Skill 结构
 
-Antdv Next Skills 遵循标准 Skill 结构：
+Sue Design Skills 遵循标准 Skill 结构：
 
 ```yaml
 ---
 name: @sue/design-web-vue
-description: Antdv Next 组件库开发专家...
+description: Sue Design 组件库开发专家...
 ---
 
-# Antdv Next 组件开发
+# Sue Design 组件开发
 
 ## 快速开始
 [组件开发工作流]
@@ -126,7 +126,7 @@ pnpm run generate:zh  # 生成中文版本
 
 ## 支持的AI平台
 
-Antdv Next Skills 作为**自定义 Skills** 可在多个 AI 平台使用：
+Sue Design Skills 作为**自定义 Skills** 可在多个 AI 平台使用：
 
 1. Claude Code
 2. Codex
@@ -137,4 +137,4 @@ Antdv Next Skills 作为**自定义 Skills** 可在多个 AI 平台使用：
 
 ## 贡献
 
-该项目是一个**早期实验**，旨在为 AI Agent 提供面向 Antdv Next 的专用技能。欢迎通过 [GitHub Issues] 提供反馈，帮助我们提升覆盖范围与准确性。
+该项目是一个**早期实验**，旨在为 AI Agent 提供面向 Sue Design 的专用技能。欢迎通过 [GitHub Issues] 提供反馈，帮助我们提升覆盖范围与准确性。

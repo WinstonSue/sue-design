@@ -66,7 +66,6 @@ export default function open(config: DrawerOpenProps): DrawerInstance {
     clearTimeout(timeoutId);
 
     /**
-     * https://github.com/ant-design/ant-design/issues/23623
      *
      * Sync render blocks React event. Let's make this async.
      */

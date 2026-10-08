@@ -9,7 +9,6 @@ const genRadiusStyle: GenerateStyle<TableToken, CSSObject> = (token) => {
   return {
     [`${componentCls}-wrapper`]: {
       [componentCls]: {
-        // https://github.com/ant-design/ant-design/issues/39115#issuecomment-1362314574
         [`${componentCls}-title, ${componentCls}-header`]: {
           borderRadius: `${unit(tableRadius)} ${unit(tableRadius)} 0 0`,
         },
@@ -18,7 +17,6 @@ const genRadiusStyle: GenerateStyle<TableToken, CSSObject> = (token) => {
           borderStartStartRadius: 0,
           borderStartEndRadius: 0,
 
-          // https://github.com/ant-design/ant-design/issues/41975
           [`${componentCls}-header, table`]: {
             borderRadius: 0,
           },

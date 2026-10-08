@@ -1,5 +1,5 @@
 import type { RouteRecordRaw } from 'vue-router'
-import type { AntdvMenuItem } from '@/config/menu/interface'
+import type { DocsMenuItem } from '@/config/menu/interface'
 import { docsMenus } from '@/config/menu/docs'
 
 const cnDocs = import.meta.glob('/src/pages/components/*/index.zh-CN.md')
@@ -65,7 +65,7 @@ function generateCustomDocRoutes() {
   return routes
 }
 
-function flattenMenuKeys(items: AntdvMenuItem[]) {
+function flattenMenuKeys(items: DocsMenuItem[]) {
   const result: string[] = []
   items.forEach((item) => {
     if (!item)

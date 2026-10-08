@@ -12,7 +12,7 @@ const App: React.FC = () => (
       <img
         draggable={false}
         alt="example"
-        src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png"
+        src="/demo/cover.svg"
       />
     }
   >

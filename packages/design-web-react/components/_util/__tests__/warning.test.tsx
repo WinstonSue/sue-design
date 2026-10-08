@@ -55,9 +55,9 @@ describe('Test warning', () => {
       };
       render(<App />);
 
-      expect(spy).toHaveBeenCalledWith('Warning: [antd: Test] test message');
+      expect(spy).toHaveBeenCalledWith('Warning: [sue: Test] test message');
       expect(spy).toHaveBeenCalledWith(
-        'Warning: [antd: Test] `old prop` is deprecated. Please use `new prop` instead.',
+        'Warning: [sue: Test] `old prop` is deprecated. Please use `new prop` instead.',
       );
       expect(spy).toHaveBeenCalledTimes(2);
     });

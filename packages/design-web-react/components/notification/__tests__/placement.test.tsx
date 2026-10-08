@@ -70,7 +70,7 @@ describe('Notification.placement', () => {
       });
       await awaitPromise();
 
-      expect(document.querySelector('.ant-notification-topLeft')).toHaveStyle({
+      expect(document.querySelector('.sue-notification-topLeft')).toHaveStyle({
         top: getPlacementInset('top'),
         left: '0px',
         bottom: 'auto',
@@ -85,7 +85,7 @@ describe('Notification.placement', () => {
         bottom: 50,
       });
 
-      expect(document.querySelector('.ant-notification-topRight')).toHaveStyle({
+      expect(document.querySelector('.sue-notification-topRight')).toHaveStyle({
         top: getPlacementInset('top'),
         right: '0px',
         bottom: 'auto',
@@ -100,7 +100,7 @@ describe('Notification.placement', () => {
         bottom: 100,
       });
 
-      expect(document.querySelector('.ant-notification-bottomRight')).toHaveStyle({
+      expect(document.querySelector('.sue-notification-bottomRight')).toHaveStyle({
         top: 'auto',
         right: '0px',
         bottom: getPlacementInset('bottom'),
@@ -115,7 +115,7 @@ describe('Notification.placement', () => {
         bottom: 50,
       });
 
-      expect(document.querySelector('.ant-notification-bottomLeft')).toHaveStyle({
+      expect(document.querySelector('.sue-notification-bottomLeft')).toHaveStyle({
         top: 'auto',
         left: '0px',
         bottom: getPlacementInset('bottom'),
@@ -131,7 +131,7 @@ describe('Notification.placement', () => {
       });
       await awaitPromise();
 
-      expect(document.querySelector('.ant-notification-top')).toHaveStyle({
+      expect(document.querySelector('.sue-notification-top')).toHaveStyle({
         top: getPlacementInset('top'),
         left: '50%',
         bottom: 'auto',
@@ -147,7 +147,7 @@ describe('Notification.placement', () => {
       });
       await awaitPromise();
 
-      expect(document.querySelector('.ant-notification-bottom')).toHaveStyle({
+      expect(document.querySelector('.sue-notification-bottom')).toHaveStyle({
         top: 'auto',
         left: '50%',
         bottom: getPlacementInset('bottom'),
@@ -172,23 +172,23 @@ describe('Notification.placement', () => {
       });
       await awaitPromise();
 
-      expect($container.querySelector('.ant-notification')).toBeTruthy();
+      expect($container.querySelector('.sue-notification')).toBeTruthy();
       notification.destroy();
 
       // Leave motion
       act(() => {
         jest.runAllTimers();
       });
-      document.querySelectorAll('.ant-notification-notice').forEach((ele) => {
+      document.querySelectorAll('.sue-notification-notice').forEach((ele) => {
         fireEvent.animationEnd(ele);
       });
-      expect($container.querySelector('.ant-notification')).toBeFalsy();
+      expect($container.querySelector('.sue-notification')).toBeFalsy();
 
       // Upcoming notifications are mounted in $container
       act(() => {
         open();
       });
-      expect($container.querySelector('.ant-notification')).toBeTruthy();
+      expect($container.querySelector('.sue-notification')).toBeTruthy();
     });
   });
 });

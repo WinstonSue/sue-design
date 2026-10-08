@@ -3,7 +3,7 @@ import type { GenerateStyle } from '../../theme/internal'
 
 import type { ComponentToken, InputToken } from './token'
 import { unit } from '@sue/cssinjs'
-import { clearFix, genFocusOutline, resetComponent } from '../../style'
+import { clearFix, genFocusOutline, resetComponent, resetLucideSvg } from '../../style'
 import { genCompactItemStyle } from '../../style/compact-item'
 import { genStyleHooks, mergeToken } from '../../theme/internal'
 import { initComponentToken, initInputToken } from './token'
@@ -403,6 +403,7 @@ const genAllowClearStyle: GenerateStyle<InputToken, CSSObject> = (token) => {
       border: 'none',
       outline: 'none',
       backgroundColor: 'transparent',
+      svg: resetLucideSvg(),
       '&:hover': {
         color: token.colorIcon,
       },
@@ -484,6 +485,7 @@ export const genAffixStyle: GenerateStyle<InputToken, CSSObject> = (token) => {
           display: 'flex',
           flex: 'none',
           alignItems: 'center',
+          svg: resetLucideSvg(),
 
           '> *:not(:last-child)': {
             marginInlineEnd: token.paddingXS,

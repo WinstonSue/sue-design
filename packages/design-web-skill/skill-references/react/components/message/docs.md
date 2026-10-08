@@ -119,7 +119,7 @@ See `token.md` for component token definitions.</ComponentTokenTable>
 
 ### Why I can not access context, redux, ConfigProvider `locale/prefixCls/theme` in message? {#faq-context-redux}
 
-antd will dynamic create React instance by `ReactDOM.render` when call message methods. Whose context is different with origin code located context.
+Sue Design will dynamic create React instance by `ReactDOM.render` when call message methods. Whose context is different with origin code located context.
 
 When you need context info (like ConfigProvider context), you can use `message.useMessage` to get `api` instance and `contextHolder` node. And put it in your children:
 

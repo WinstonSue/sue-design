@@ -26,8 +26,8 @@ const blockContent = `AntV 是蚂蚁集团全新一代数据可视化解决方�
     </sue-editable-paragraph>
 
     <sue-editable-paragraph>
-      After massive project practice and summaries, Antdv Next, a design language for background
-      applications, is refined by Ant UED Team, which aims to
+      After massive project practice and summaries, Sue Design, a design language for background
+      applications, is refined by Sue Design, which aims to
       <sue-editable-text strong>
         uniform the user interface specs for internal background projects, lower the unnecessary
         cost of design differences and implementation and liberate the resources of design and
@@ -66,7 +66,7 @@ const blockContent = `AntV 是蚂蚁集团全新一代数据可视化解决方�
 
     <sue-editable-paragraph>
       随着商业化的趋势,越来越多的企业级产品对更好的用户体验有了进一步的要求。带着这样的一个终极目标,我们(蚂蚁集团体验技术部)经过大量的项目实践和总结,逐步打磨出一个服务于企业级产品的设计体系
-      Antdv Next。基于<sue-editable-text mark>
+      Sue Design。基于<sue-editable-text mark>
         『确定』和『自然』
       </sue-editable-text>
       的设计价值观,通过模块化的解决方案,降低冗余的生产成本,让设计者专注于
@@ -107,22 +107,22 @@ Display title in different levels.
 <template>
   <div>
     <sue-editable-text :level="1">
-      h1. Antdv Next
+      h1. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="2">
-      h2. Antdv Next
+      h2. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="3">
-      h3. Antdv Next
+      h3. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="4">
-      h4. Antdv Next
+      h4. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="5">
-      h5. Antdv Next
+      h5. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="6">
-      h6. Antdv Next
+      h6. Sue Design
     </sue-editable-text>
   </div>
 </template>
@@ -132,42 +132,42 @@ Provides multiple text styles.
 ```vue
 <template>
   <sue-space vertical>
-    <sue-editable-text>Antdv Next (default)</sue-editable-text>
+    <sue-editable-text>Sue Design (default)</sue-editable-text>
     <sue-editable-text type="secondary">
-      Antdv Next (secondary)
+      Sue Design (secondary)
     </sue-editable-text>
     <sue-editable-text type="success">
-      Antdv Next (success)
+      Sue Design (success)
     </sue-editable-text>
     <sue-editable-text type="warning">
-      Antdv Next (warning)
+      Sue Design (warning)
     </sue-editable-text>
     <sue-editable-text type="danger">
-      Antdv Next (danger)
+      Sue Design (danger)
     </sue-editable-text>
     <sue-editable-text disabled>
-      Antdv Next (disabled)
+      Sue Design (disabled)
     </sue-editable-text>
     <sue-editable-text mark>
-      Antdv Next (mark)
+      Sue Design (mark)
     </sue-editable-text>
     <sue-editable-text code>
-      Antdv Next (code)
+      Sue Design (code)
     </sue-editable-text>
     <sue-editable-text keyboard>
-      Antdv Next (keyboard)
+      Sue Design (keyboard)
     </sue-editable-text>
     <sue-editable-text underline>
-      Antdv Next (underline)
+      Sue Design (underline)
     </sue-editable-text>
     <sue-editable-text delete>
-      Antdv Next (delete)
+      Sue Design (delete)
     </sue-editable-text>
     <sue-editable-text strong>
-      Antdv Next (strong)
+      Sue Design (strong)
     </sue-editable-text>
     <sue-editable-text italic>
-      Antdv Next (italic)
+      Sue Design (italic)
     </sue-editable-text>
   </sue-space>
 </template>
@@ -285,19 +285,19 @@ function onRadioChange(e: any) {
     {{ borderedStr }}
   </sue-editable-paragraph>
   <sue-editable-text editable :level="1" :style="{ margin: 0 }">
-    h1. Antdv Next
+    h1. Sue Design
   </sue-editable-text>
   <sue-editable-text editable :level="2" :style="{ margin: 0 }">
-    h2. Antdv Next
+    h2. Sue Design
   </sue-editable-text>
   <sue-editable-text editable :level="3" :style="{ margin: 0 }">
-    h3. Antdv Next
+    h3. Sue Design
   </sue-editable-text>
   <sue-editable-text editable :level="4" :style="{ margin: 0 }">
-    h4. Antdv Next
+    h4. Sue Design
   </sue-editable-text>
   <sue-editable-text editable :level="5" :style="{ margin: 0 }">
-    h5. Antdv Next
+    h5. Sue Design
   </sue-editable-text>
 </template>
 ```
@@ -328,7 +328,7 @@ const asyncCopyConfig = {
   <sue-editable-paragraph copyable>
     This is a copyable text.
   </sue-editable-paragraph>
-  <sue-editable-paragraph :copyable="{ text: 'Hello, Antdv Next!' }">
+  <sue-editable-paragraph :copyable="{ text: 'Hello, Sue Design!' }">
     Replace copy text.
   </sue-editable-paragraph>
   <sue-editable-paragraph :copyable="customCopyConfig">
@@ -356,28 +356,28 @@ const ellipsis = ref(true)
   <sue-switch v-model:checked="ellipsis" />
 
   <sue-editable-paragraph :ellipsis="ellipsis">
-    Antdv Next, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-paragraph>
 
   <sue-editable-paragraph :ellipsis="ellipsis ? { rows: 2, expandable: true, symbol: 'more' } : false">
-    Antdv Next, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-paragraph>
 
   <sue-editable-text
     :style="ellipsis ? { width: '200px' } : undefined"
     :ellipsis="ellipsis ? { tooltip: 'I am ellipsis now!' } : false"
   >
-    Antdv Next, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-text>
 
   <sue-editable-text
@@ -385,7 +385,7 @@ const ellipsis = ref(true)
     :style="ellipsis ? { width: '200px' } : undefined"
     :ellipsis="ellipsis ? { tooltip: 'I am ellipsis now!' } : false"
   >
-    Antdv Next, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-text>
 </template>
 ```
@@ -398,7 +398,7 @@ import { ref } from 'vue'
 const rows = ref(2)
 const expanded = ref(false)
 
-const text = 'Antdv Next, a design language for background applications, is refined by Ant UED Team.'.repeat(20)
+const text = 'Sue Design, a design language for background applications, is refined by Sue Design.'.repeat(20)
 
 function handleExpand(_: MouseEvent, info: { expanded: boolean }) {
   expanded.value = info.expanded

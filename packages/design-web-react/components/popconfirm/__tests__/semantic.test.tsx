@@ -36,9 +36,9 @@ describe('Popconfirm.semantic', () => {
       </Popconfirm>,
     );
 
-    const popconfirmElement = container.querySelector('.ant-popover');
-    const contentElement = container.querySelector('.ant-popover-container');
-    const iconElement = container.querySelector('.ant-popconfirm-message-icon');
+    const popconfirmElement = container.querySelector('.sue-popover');
+    const contentElement = container.querySelector('.sue-popover-container');
+    const iconElement = container.querySelector('.sue-popconfirm-message-icon');
 
     expect(popconfirmElement).toHaveClass('custom-root');
     expect(contentElement).toHaveClass('custom-container');
@@ -70,9 +70,9 @@ describe('Popconfirm.semantic', () => {
       </Popconfirm>,
     );
 
-    const popconfirmElement = container.querySelector('.ant-popover');
-    const contentElement = container.querySelector('.ant-popover-container');
-    const iconElement = container.querySelector('.ant-popconfirm-message-icon');
+    const popconfirmElement = container.querySelector('.sue-popover');
+    const contentElement = container.querySelector('.sue-popover-container');
+    const iconElement = container.querySelector('.sue-popconfirm-message-icon');
 
     expect(popconfirmElement).toHaveClass('top-root');
     expect(contentElement).toHaveClass('custom-container');

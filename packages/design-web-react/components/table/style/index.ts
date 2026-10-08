@@ -264,7 +264,6 @@ const genTableStyle: GenerateStyle<TableToken, CSSObject> = (token) => {
     [`${componentCls}-wrapper`]: {
       clear: 'both',
       maxWidth: '100%',
-      // fix https://github.com/ant-design/ant-design/issues/46177
       ['--rc-virtual-list-scrollbar-bg' as const]: token.tableScrollBg,
       ...clearFix(),
 
@@ -273,10 +272,8 @@ const genTableStyle: GenerateStyle<TableToken, CSSObject> = (token) => {
         fontSize: tableFontSize,
         background: tableBg,
         borderRadius: `${unit(tableRadius)} ${unit(tableRadius)} 0 0`,
-        // https://github.com/ant-design/ant-design/issues/47486
         scrollbarColor: `${token.tableScrollThumbBg} ${token.tableScrollBg}`,
       },
-      // https://github.com/ant-design/ant-design/issues/17611
       table: {
         width: '100%',
         textAlign: 'start',

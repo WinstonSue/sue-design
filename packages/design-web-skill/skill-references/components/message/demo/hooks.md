@@ -13,7 +13,7 @@ import { message } from '@sue/design-web-vue'
 const [messageApi, ContextHolder] = message.useMessage()
 
 function info() {
-  messageApi.info('Hello, Antdv Next!')
+  messageApi.info('Hello, Sue Design!')
 }
 </script>
 

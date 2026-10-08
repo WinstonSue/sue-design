@@ -43,7 +43,7 @@ const App: React.FC = () => {
           Content
         </div>
       </Content>
-      <Footer style={{ textAlign: 'center' }}>Ant Design ©{currentYear} Created by Ant UED</Footer>
+      <Footer style={{ textAlign: 'center' }}>Sue Design ©{currentYear} Created by Sue Design</Footer>
     </Layout>
   );
 };

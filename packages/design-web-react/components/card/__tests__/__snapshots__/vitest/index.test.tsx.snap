@@ -2,37 +2,37 @@
 
 exports[`Card > correct pass tabList props 1`] = `
 <div
-  class="ant-card ant-card-bordered ant-card-contain-tabs css-var-root"
+  class="sue-card sue-card-bordered sue-card-contain-tabs css-var-root"
 >
   <div
-    class="ant-card-head"
+    class="sue-card-head"
   >
     <div
-      class="ant-card-head-wrapper"
+      class="sue-card-head-wrapper"
     />
     <div
-      class="ant-tabs ant-tabs-top ant-tabs-editable ant-tabs-large ant-tabs-card ant-tabs-editable-card ant-card-head-tabs css-var-root ant-tabs-css-var"
+      class="sue-tabs sue-tabs-top sue-tabs-editable sue-tabs-large sue-tabs-card sue-tabs-editable-card sue-card-head-tabs css-var-root sue-tabs-css-var"
     >
       <div
         aria-orientation="horizontal"
-        class="ant-tabs-nav"
+        class="sue-tabs-nav"
         role="tablist"
       >
         <div
-          class="ant-tabs-nav-wrap"
+          class="sue-tabs-nav-wrap"
         >
           <div
-            class="ant-tabs-nav-list"
+            class="sue-tabs-nav-list"
             style="transform: translate(0px, 0px);"
           >
             <div
-              class="ant-tabs-tab ant-tabs-tab-with-remove ant-tabs-tab-active"
+              class="sue-tabs-tab sue-tabs-tab-with-remove sue-tabs-tab-active"
               data-node-key="basic"
             >
               <div
                 aria-controls="rc-tabs-test-panel-basic"
                 aria-selected="true"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 id="rc-tabs-test-tab-basic"
                 role="tab"
                 tabindex="0"
@@ -41,13 +41,13 @@ exports[`Card > correct pass tabList props 1`] = `
               </div>
               <button
                 aria-label="remove"
-                class="ant-tabs-tab-remove"
+                class="sue-tabs-tab-remove"
                 tabindex="0"
                 type="button"
               >
                 <span
                   aria-label="close"
-                  class="anticon anticon-close"
+                  class="sue-icon sue-icon-close"
                   role="img"
                 >
                   <svg
@@ -68,13 +68,13 @@ exports[`Card > correct pass tabList props 1`] = `
               </button>
             </div>
             <div
-              class="ant-tabs-tab ant-tabs-tab-with-remove"
+              class="sue-tabs-tab sue-tabs-tab-with-remove"
               data-node-key="deprecated"
             >
               <div
                 aria-controls="rc-tabs-test-panel-deprecated"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 id="rc-tabs-test-tab-deprecated"
                 role="tab"
                 tabindex="-1"
@@ -83,13 +83,13 @@ exports[`Card > correct pass tabList props 1`] = `
               </div>
               <button
                 aria-label="remove"
-                class="ant-tabs-tab-remove"
+                class="sue-tabs-tab-remove"
                 tabindex="-1"
                 type="button"
               >
                 <span
                   aria-label="close"
-                  class="anticon anticon-close"
+                  class="sue-icon sue-icon-close"
                   role="img"
                 >
                   <svg
@@ -110,14 +110,14 @@ exports[`Card > correct pass tabList props 1`] = `
               </button>
             </div>
             <div
-              class="ant-tabs-tab ant-tabs-tab-disabled"
+              class="sue-tabs-tab sue-tabs-tab-disabled"
               data-node-key="disabled"
             >
               <div
                 aria-controls="rc-tabs-test-panel-disabled"
                 aria-disabled="true"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 id="rc-tabs-test-tab-disabled"
                 role="tab"
               >
@@ -125,13 +125,13 @@ exports[`Card > correct pass tabList props 1`] = `
               </div>
             </div>
             <div
-              class="ant-tabs-tab"
+              class="sue-tabs-tab"
               data-node-key="notClosable"
             >
               <div
                 aria-controls="rc-tabs-test-panel-notClosable"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 id="rc-tabs-test-tab-notClosable"
                 role="tab"
                 tabindex="-1"
@@ -141,12 +141,12 @@ exports[`Card > correct pass tabList props 1`] = `
             </div>
             <button
               aria-label="Add tab"
-              class="ant-tabs-nav-add"
+              class="sue-tabs-nav-add"
               type="button"
             >
               <span
                 aria-label="plus"
-                class="anticon anticon-plus"
+                class="sue-icon sue-icon-plus"
                 role="img"
               >
                 <svg
@@ -168,25 +168,25 @@ exports[`Card > correct pass tabList props 1`] = `
               </span>
             </button>
             <div
-              class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
             />
           </div>
         </div>
         <div
-          class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
         >
           <button
             aria-controls="rc-tabs-test-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            class="ant-tabs-nav-more"
+            class="sue-tabs-nav-more"
             id="rc-tabs-test-more"
             style="visibility: hidden; order: 1;"
             type="button"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -206,12 +206,12 @@ exports[`Card > correct pass tabList props 1`] = `
           </button>
           <button
             aria-label="Add tab"
-            class="ant-tabs-nav-add"
+            class="sue-tabs-nav-add"
             type="button"
           >
             <span
               aria-label="plus"
-              class="anticon anticon-plus"
+              class="sue-icon sue-icon-plus"
               role="img"
             >
               <svg
@@ -235,15 +235,15 @@ exports[`Card > correct pass tabList props 1`] = `
         </div>
       </div>
       <div
-        class="ant-tabs-body-holder"
+        class="sue-tabs-body-holder"
       >
         <div
-          class="ant-tabs-body ant-tabs-body-top"
+          class="sue-tabs-body sue-tabs-body-top"
         >
           <div
             aria-hidden="false"
             aria-labelledby="rc-tabs-test-tab-basic"
-            class="ant-tabs-content ant-tabs-content-active"
+            class="sue-tabs-content sue-tabs-content-active"
             id="rc-tabs-test-panel-basic"
             role="tabpanel"
             tabindex="-1"
@@ -257,26 +257,26 @@ exports[`Card > correct pass tabList props 1`] = `
 
 exports[`Card > rtl render > component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-card ant-card-bordered ant-card-rtl css-var-root"
+  class="sue-card sue-card-bordered sue-card-rtl css-var-root"
 />
 `;
 
 exports[`Card > should still have padding when card which set padding to 0 is loading 1`] = `
 <div
-  class="ant-card ant-card-loading ant-card-bordered css-var-root"
+  class="sue-card sue-card-loading sue-card-bordered css-var-root"
 >
   <div
-    class="ant-card-body"
+    class="sue-card-body"
     style="padding: 0px;"
   >
     <div
-      class="ant-skeleton ant-skeleton-active css-var-root"
+      class="sue-skeleton sue-skeleton-active css-var-root"
     >
       <div
-        class="ant-skeleton-section"
+        class="sue-skeleton-section"
       >
         <ul
-          class="ant-skeleton-paragraph"
+          class="sue-skeleton-paragraph"
         >
           <li />
           <li />
@@ -294,23 +294,23 @@ exports[`Card > should still have padding when card which set padding to 0 is lo
 exports[`Card > should support left and right properties for tabBarExtraContent props 1`] = `
 <div>
   <div
-    class="ant-card ant-card-bordered css-var-root"
+    class="sue-card sue-card-bordered css-var-root"
   >
     <div
-      class="ant-card-head"
+      class="sue-card-head"
     >
       <div
-        class="ant-card-head-wrapper"
+        class="sue-card-head-wrapper"
       >
         <div
-          class="ant-card-head-title"
+          class="sue-card-head-title"
         >
           Card title
         </div>
       </div>
     </div>
     <div
-      class="ant-card-body"
+      class="sue-card-body"
     >
       <p>
         Card content
@@ -322,25 +322,25 @@ exports[`Card > should support left and right properties for tabBarExtraContent 
 
 exports[`Card > title should be vertically aligned 1`] = `
 <div
-  class="ant-card ant-card-bordered css-var-root"
+  class="sue-card sue-card-bordered css-var-root"
   style="width: 300px;"
 >
   <div
-    class="ant-card-head"
+    class="sue-card-head"
   >
     <div
-      class="ant-card-head-wrapper"
+      class="sue-card-head-wrapper"
     >
       <div
-        class="ant-card-head-title"
+        class="sue-card-head-title"
       >
         Card title
       </div>
       <div
-        class="ant-card-extra"
+        class="sue-card-extra"
       >
         <button
-          class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           type="button"
         >
           <span>
@@ -351,7 +351,7 @@ exports[`Card > title should be vertically aligned 1`] = `
     </div>
   </div>
   <div
-    class="ant-card-body"
+    class="sue-card-body"
   >
     <p>
       Card content

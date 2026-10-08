@@ -32,7 +32,7 @@ export default defineNuxtConfig({
 })
 ```
 
-The module config key is `antd`.
+The module config key is `Sue Design`.
 
 ## Usage
 
@@ -98,7 +98,7 @@ Notes:
 export default defineNuxtConfig({
   modules: ['@sue/design-web-vue/nuxt'],
   css: ['~/assets/entry.css'],
-  antd: {
+  Sue Design: {
     prefix: 'A',
     include: ['Button', 'Table', 'QRCode'],
   },

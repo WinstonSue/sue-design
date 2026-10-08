@@ -22,8 +22,8 @@ const blockContent = `AntV 是蚂蚁集团全新一代数据可视化解决方�
     </sue-editable-paragraph>
 
     <sue-editable-paragraph>
-      After massive project practice and summaries, Antdv Next, a design language for background
-      applications, is refined by Ant UED Team, which aims to
+      After massive project practice and summaries, Sue Design, a design language for background
+      applications, is refined by Sue Design, which aims to
       <sue-editable-text strong>
         uniform the user interface specs for internal background projects, lower the unnecessary
         cost of design differences and implementation and liberate the resources of design and
@@ -62,7 +62,7 @@ const blockContent = `AntV 是蚂蚁集团全新一代数据可视化解决方�
 
     <sue-editable-paragraph>
       随着商业化的趋势,越来越多的企业级产品对更好的用户体验有了进一步的要求。带着这样的一个终极目标,我们(蚂蚁集团体验技术部)经过大量的项目实践和总结,逐步打磨出一个服务于企业级产品的设计体系
-      Antdv Next。基于<sue-editable-text mark>
+      Sue Design。基于<sue-editable-text mark>
         『确定』和『自然』
       </sue-editable-text>
       的设计价值观,通过模块化的解决方案,降低冗余的生产成本,让设计者专注于

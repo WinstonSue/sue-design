@@ -5,23 +5,23 @@ exports[`renders components/border-beam/demo/basic.tsx correctly 1`] = `
   style="width:360px"
 >
   <div
-    class="ant-card ant-card-bordered css-var-test-id"
+    class="sue-card sue-card-bordered css-var-test-id"
   >
     <div
-      class="ant-card-head"
+      class="sue-card-head"
     >
       <div
-        class="ant-card-head-wrapper"
+        class="sue-card-head-wrapper"
       >
         <div
-          class="ant-card-head-title"
+          class="sue-card-head-title"
         >
           Workspace overview
         </div>
       </div>
     </div>
     <div
-      class="ant-card-body"
+      class="sue-card-body"
     >
       Review task status, deployment health, and recent automation activity in one panel.
     </div>
@@ -31,33 +31,33 @@ exports[`renders components/border-beam/demo/basic.tsx correctly 1`] = `
 
 exports[`renders components/border-beam/demo/component-token.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap"
   style="gap:24px"
 >
   <div
     style="width:320px"
   >
     <div
-      class="ant-card ant-card-bordered css-var-test-id"
+      class="sue-card sue-card-bordered css-var-test-id"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Default line width
           </div>
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
       >
         <span
-          class="ant-typography ant-typography-secondary css-var-test-id"
+          class="sue-typography sue-typography-secondary css-var-test-id"
         >
           Uses the default global lineWidth token from the current theme.
         </span>
@@ -68,26 +68,26 @@ exports[`renders components/border-beam/demo/component-token.tsx correctly 1`] =
     style="width:320px"
   >
     <div
-      class="ant-card ant-card-bordered css-var-test-id"
+      class="sue-card sue-card-bordered css-var-test-id"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Custom line width
           </div>
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
       >
         <span
-          class="ant-typography ant-typography-secondary css-var-test-id"
+          class="sue-typography sue-typography-secondary css-var-test-id"
         >
           Override lineWidth from theme.token.
         </span>
@@ -111,105 +111,105 @@ exports[`renders components/border-beam/demo/custom-container.tsx correctly 1`] 
 
 exports[`renders components/border-beam/demo/customized-color.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
   style="max-width:480px;gap:16px"
 >
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented ant-segmented-block css-var-test-id"
+    class="sue-segmented sue-segmented-block css-var-test-id"
     role="radiogroup"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Ocean"
         >
           Ocean
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Sunset"
         >
           Sunset
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Aurora"
         >
           Aurora
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Forest"
         >
           Forest
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Ember"
         >
           Ember
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="Nebula"
         >
           Nebula
@@ -218,24 +218,24 @@ exports[`renders components/border-beam/demo/customized-color.tsx correctly 1`] 
     </div>
   </div>
   <div
-    class="ant-card ant-card-bordered css-var-test-id"
+    class="sue-card sue-card-bordered css-var-test-id"
   >
     <div
-      class="ant-card-head"
+      class="sue-card-head"
     >
       <div
-        class="ant-card-head-wrapper"
+        class="sue-card-head-wrapper"
       >
         <div
-          class="ant-card-head-title"
+          class="sue-card-head-title"
         >
           Ocean
         </div>
         <div
-          class="ant-card-extra"
+          class="sue-card-extra"
         >
           <span
-            class="ant-tag ant-tag-filled css-var-test-id"
+            class="sue-tag sue-tag-filled css-var-test-id"
           >
             Dashboard
           </span>
@@ -243,20 +243,20 @@ exports[`renders components/border-beam/demo/customized-color.tsx correctly 1`] 
       </div>
     </div>
     <div
-      class="ant-card-body"
+      class="sue-card-body"
       style="display:flex;flex-direction:column;gap:16px"
     >
       <span
-        class="ant-typography ant-typography-secondary css-var-test-id"
+        class="sue-typography sue-typography-secondary css-var-test-id"
       >
         A calm blue-green accent that works well for data views and cloud tooling.
       </span>
       <div
-        class="ant-flex css-var-test-id ant-flex-wrap-wrap"
+        class="sue-flex css-var-test-id sue-flex-wrap-wrap"
         style="gap:8px"
       >
         <span
-          class="ant-tag ant-tag-filled css-var-test-id"
+          class="sue-tag sue-tag-filled css-var-test-id"
           style="background-color:#e5f0ff;color:#1677ff"
         >
           #1677ff
@@ -268,7 +268,7 @@ exports[`renders components/border-beam/demo/customized-color.tsx correctly 1`] 
           %
         </span>
         <span
-          class="ant-tag ant-tag-filled css-var-test-id"
+          class="sue-tag sue-tag-filled css-var-test-id"
           style="background-color:#eafafa;color:#36cfc9"
         >
           #36cfc9
@@ -280,7 +280,7 @@ exports[`renders components/border-beam/demo/customized-color.tsx correctly 1`] 
           %
         </span>
         <span
-          class="ant-tag ant-tag-filled css-var-test-id"
+          class="sue-tag sue-tag-filled css-var-test-id"
           style="background-color:#f1fbea;color:#95de64"
         >
           #95de64
@@ -293,7 +293,7 @@ exports[`renders components/border-beam/demo/customized-color.tsx correctly 1`] 
         </span>
       </div>
       <span
-        class="ant-typography ant-typography-secondary css-var-test-id"
+        class="sue-typography sue-typography-secondary css-var-test-id"
       >
         Stop positions use the public 0-100 input range.
       </span>
@@ -304,31 +304,31 @@ exports[`renders components/border-beam/demo/customized-color.tsx correctly 1`] 
 
 exports[`renders components/border-beam/demo/duration.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap"
   style="gap:16px"
 >
   <div
     style="width:220px"
   >
     <div
-      class="ant-card ant-card-bordered css-var-test-id"
+      class="sue-card sue-card-bordered css-var-test-id"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Fast
           </div>
           <div
-            class="ant-card-extra"
+            class="sue-card-extra"
           >
             <span
-              class="ant-tag ant-tag-filled css-var-test-id"
+              class="sue-tag sue-tag-filled css-var-test-id"
             >
               3
               <!-- -->
@@ -338,10 +338,10 @@ exports[`renders components/border-beam/demo/duration.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
       >
         <span
-          class="ant-typography ant-typography-secondary css-var-test-id"
+          class="sue-typography sue-typography-secondary css-var-test-id"
         >
           A quick loop for temporary highlights and active modules.
         </span>
@@ -352,24 +352,24 @@ exports[`renders components/border-beam/demo/duration.tsx correctly 1`] = `
     style="width:220px"
   >
     <div
-      class="ant-card ant-card-bordered css-var-test-id"
+      class="sue-card sue-card-bordered css-var-test-id"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Default
           </div>
           <div
-            class="ant-card-extra"
+            class="sue-card-extra"
           >
             <span
-              class="ant-tag ant-tag-filled css-var-test-id"
+              class="sue-tag sue-tag-filled css-var-test-id"
             >
               6
               <!-- -->
@@ -379,10 +379,10 @@ exports[`renders components/border-beam/demo/duration.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
       >
         <span
-          class="ant-typography ant-typography-secondary css-var-test-id"
+          class="sue-typography sue-typography-secondary css-var-test-id"
         >
           The original pacing for most emphasized containers.
         </span>
@@ -393,24 +393,24 @@ exports[`renders components/border-beam/demo/duration.tsx correctly 1`] = `
     style="width:220px"
   >
     <div
-      class="ant-card ant-card-bordered css-var-test-id"
+      class="sue-card sue-card-bordered css-var-test-id"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Slow
           </div>
           <div
-            class="ant-card-extra"
+            class="sue-card-extra"
           >
             <span
-              class="ant-tag ant-tag-filled css-var-test-id"
+              class="sue-tag sue-tag-filled css-var-test-id"
             >
               12
               <!-- -->
@@ -420,10 +420,10 @@ exports[`renders components/border-beam/demo/duration.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
       >
         <span
-          class="ant-typography ant-typography-secondary css-var-test-id"
+          class="sue-typography sue-typography-secondary css-var-test-id"
         >
           A calmer loop for persistent panels and ambient surfaces.
         </span>
@@ -435,23 +435,23 @@ exports[`renders components/border-beam/demo/duration.tsx correctly 1`] = `
 
 exports[`renders components/border-beam/demo/hover.tsx correctly 1`] = `
 <div
-  class="ant-card ant-card-bordered acss-511ys3 css-var-test-id"
+  class="sue-card sue-card-bordered acss-511ys3 css-var-test-id"
 >
   <div
-    class="ant-card-head"
+    class="sue-card-head"
   >
     <div
-      class="ant-card-head-wrapper"
+      class="sue-card-head-wrapper"
     >
       <div
-        class="ant-card-head-title"
+        class="sue-card-head-title"
       >
         Hover over the card
       </div>
     </div>
   </div>
   <div
-    class="ant-card-body"
+    class="sue-card-body"
   >
     The border beam appears when the pointer moves over this card.
   </div>
@@ -463,24 +463,24 @@ exports[`renders components/border-beam/demo/line-width.tsx correctly 1`] = `
   style="width:360px"
 >
   <div
-    class="ant-card ant-card-bordered css-var-test-id"
+    class="sue-card sue-card-bordered css-var-test-id"
     style="border-width:2px"
   >
     <div
-      class="ant-card-head"
+      class="sue-card-head"
     >
       <div
-        class="ant-card-head-wrapper"
+        class="sue-card-head-wrapper"
       >
         <div
-          class="ant-card-head-title"
+          class="sue-card-head-title"
         >
           Custom line width
         </div>
       </div>
     </div>
     <div
-      class="ant-card-body"
+      class="sue-card-body"
     >
       Set lineWidth to match the border width of this container.
     </div>
@@ -493,43 +493,43 @@ exports[`renders components/border-beam/demo/non-uniform-radius.tsx correctly 1`
   style="width:360px"
 >
   <div
-    class="ant-card ant-card-bordered css-var-test-id"
+    class="sue-card sue-card-bordered css-var-test-id"
     style="border-radius:20px 20px 0 0;overflow:hidden"
   >
     <div
-      class="ant-card-head"
+      class="sue-card-head"
     >
       <div
-        class="ant-card-head-wrapper"
+        class="sue-card-head-wrapper"
       >
         <div
-          class="ant-card-head-title"
+          class="sue-card-head-title"
         >
           Activity stream
         </div>
       </div>
     </div>
     <div
-      class="ant-card-body"
+      class="sue-card-body"
       style="display:flex;flex-direction:column;gap:16px"
     >
       <span
-        class="ant-typography ant-typography-secondary css-var-test-id"
+        class="sue-typography sue-typography-secondary css-var-test-id"
       >
         Use a multi-value \`borderRadius\` like \`20px 20px 0 0\` to keep the beam aligned with non-uniform corners.
       </span>
       <div
-        class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-between"
+        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
       >
         <span
-          class="ant-typography css-var-test-id"
+          class="sue-typography css-var-test-id"
         >
           <strong>
             12 running jobs
           </strong>
         </span>
         <button
-          class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+          class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
           type="button"
         >
           <span>
@@ -548,24 +548,24 @@ exports[`renders components/border-beam/demo/size.tsx correctly 1`] = `
 >
   <div>
     <div
-      class="ant-card ant-card-bordered css-var-test-id"
+      class="sue-card sue-card-bordered css-var-test-id"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Default
           </div>
           <div
-            class="ant-card-extra"
+            class="sue-card-extra"
           >
             <span
-              class="ant-tag ant-tag-filled css-var-test-id"
+              class="sue-tag sue-tag-filled css-var-test-id"
             >
               100
               <!-- -->
@@ -575,11 +575,11 @@ exports[`renders components/border-beam/demo/size.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
         style="min-height:112px;display:flex;align-items:center"
       >
         <span
-          class="ant-typography ant-typography-secondary css-var-test-id"
+          class="sue-typography sue-typography-secondary css-var-test-id"
         >
           Uses the default 100px visible beam segment.
         </span>
@@ -588,24 +588,24 @@ exports[`renders components/border-beam/demo/size.tsx correctly 1`] = `
   </div>
   <div>
     <div
-      class="ant-card ant-card-bordered css-var-test-id"
+      class="sue-card sue-card-bordered css-var-test-id"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Compact
           </div>
           <div
-            class="ant-card-extra"
+            class="sue-card-extra"
           >
             <span
-              class="ant-tag ant-tag-filled css-var-test-id"
+              class="sue-tag sue-tag-filled css-var-test-id"
             >
               56
               <!-- -->
@@ -615,11 +615,11 @@ exports[`renders components/border-beam/demo/size.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
         style="min-height:112px;display:flex;align-items:center"
       >
         <span
-          class="ant-typography ant-typography-secondary css-var-test-id"
+          class="sue-typography sue-typography-secondary css-var-test-id"
         >
           Keeps the highlight shorter for dense card groups.
         </span>
@@ -630,24 +630,24 @@ exports[`renders components/border-beam/demo/size.tsx correctly 1`] = `
     style="grid-column:1 / -1"
   >
     <div
-      class="ant-card ant-card-bordered css-var-test-id"
+      class="sue-card sue-card-bordered css-var-test-id"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Extended
           </div>
           <div
-            class="ant-card-extra"
+            class="sue-card-extra"
           >
             <span
-              class="ant-tag ant-tag-filled css-var-test-id"
+              class="sue-tag sue-tag-filled css-var-test-id"
             >
               160
               <!-- -->
@@ -657,11 +657,11 @@ exports[`renders components/border-beam/demo/size.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
         style="min-height:192px;display:flex;align-items:center"
       >
         <span
-          class="ant-typography ant-typography-secondary css-var-test-id"
+          class="sue-typography sue-typography-secondary css-var-test-id"
         >
           Creates a longer highlight for wider feature panels.
         </span>

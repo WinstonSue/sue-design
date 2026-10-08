@@ -16,7 +16,7 @@ const App: React.FC = () => {
   }, []);
   return (
     <div style={style}>
-      <Popover content="Thanks for using antd. Have a nice day !" open>
+      <Popover content="Thanks for using Sue Design. Have a nice day !" open>
         <Button type="primary">Scroll The Window</Button>
       </Popover>
     </div>

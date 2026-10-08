@@ -11,7 +11,7 @@ tag: New
 
 ## 什么是 design.md？ {#what-is-design-md}
 
-[`design.md`](https://ant.design/design.md) 是面向 AI 设计工具的设计语言描述文件，遵循 [google-labs-code/design.md](https://github.com/google-labs-code/design.md) 规范。
+`design.md` 是面向 AI 设计工具的设计语言描述文件，遵循 google-labs-code/design.md 规范。
 
 它描述 Sue Design 默认 Light 主题的视觉语言、组件范式和主题 Token，帮助 Figma Make、Stitch 等 AI 设计工具生成更符合 Sue Design 设计体系的界面。
 
@@ -20,13 +20,13 @@ tag: New
 AI 工具可以直接读取：
 
 ```text
-https://ant.design/design.md
+/design.md
 ```
 
 你可以在 AI 设计工具中使用这段提示词：
 
 ```text
-阅读 https://ant.design/design.md，并按 Sue Design 的视觉语言生成界面。
+阅读 /design.md，并按 Sue Design 的视觉语言生成界面。
 ```
 
 ## 通过 CLI 获取 {#cli}

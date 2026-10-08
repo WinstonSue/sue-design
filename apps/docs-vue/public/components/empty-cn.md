@@ -31,7 +31,7 @@ import { Empty } from '@sue/design-web-vue'
 <template>
   <sue-empty
     :styles="{ image: { height: '60px' } }"
-    image="https://gw.alipayobjects.com/zos/antfincdn/ZHrcdLPrvN/empty.svg"
+    image="/demo/empty.svg"
   >
     <template #description>
       Customize <a href="#API">Description</a>
@@ -194,12 +194,12 @@ const styles = {
   .site-empty-buildIn-simple {
     width: 55px;
     height: 35px;
-    background-image: url("https://user-images.githubusercontent.com/507615/54591679-b0ceb580-4a65-11e9-925c-ad15b4eae93d.png");
+    background-image: url("/demo/tour.svg");
   }
   .site-empty-buildIn-default {
     width: 121px;
     height: 116px;
-    background-image: url("https://user-images.githubusercontent.com/507615/54591670-ac0a0180-4a65-11e9-846c-e55ffce0fe7b.png");
+    background-image: url("/demo/tour.svg");
   }
 </style>
 

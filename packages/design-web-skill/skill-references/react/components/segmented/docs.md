@@ -30,7 +30,7 @@ description: "Display multiple options and allow users to select a single option
 
 Common props ref：[Common props](../../docs/react/common-props.md)
 
-> This component is available since `antd@4.20.0`
+> This component is available since `Sue Design@4.20.0`
 
 ### Segmented
 

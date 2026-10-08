@@ -9,7 +9,7 @@ const App: React.FC = () => {
       <QRCode
         style={{ marginBottom: 16 }}
         errorLevel={level}
-        value="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+        value="/demo/logo.svg"
       />
       <Segmented options={['L', 'M', 'Q', 'H']} value={level} onChange={setLevel} />
     </>

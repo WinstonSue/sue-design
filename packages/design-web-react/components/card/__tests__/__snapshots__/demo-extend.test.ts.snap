@@ -2,29 +2,29 @@
 
 exports[`renders components/card/demo/basic.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical css-var-test-id"
+  class="sue-space sue-space-vertical css-var-test-id"
   style="column-gap: 16px; row-gap: 16px;"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-card ant-card-bordered css-var-test-id"
+      class="sue-card sue-card-bordered css-var-test-id"
       style="width: 300px;"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Default size card
           </div>
           <div
-            class="ant-card-extra"
+            class="sue-card-extra"
           >
             <a
               href="#"
@@ -35,7 +35,7 @@ exports[`renders components/card/demo/basic.tsx extend context correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
       >
         <p>
           Card content
@@ -50,25 +50,25 @@ exports[`renders components/card/demo/basic.tsx extend context correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-card ant-card-bordered ant-card-small css-var-test-id"
+      class="sue-card sue-card-bordered sue-card-small css-var-test-id"
       style="width: 300px;"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Small size card
           </div>
           <div
-            class="ant-card-extra"
+            class="sue-card-extra"
           >
             <a
               href="#"
@@ -79,7 +79,7 @@ exports[`renders components/card/demo/basic.tsx extend context correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
       >
         <p>
           Card content
@@ -100,24 +100,24 @@ exports[`renders components/card/demo/basic.tsx extend context correctly 2`] = `
 
 exports[`renders components/card/demo/border-less.tsx extend context correctly 1`] = `
 <div
-  class="ant-card css-var-test-id"
+  class="sue-card css-var-test-id"
   style="width: 300px;"
 >
   <div
-    class="ant-card-head"
+    class="sue-card-head"
   >
     <div
-      class="ant-card-head-wrapper"
+      class="sue-card-head-wrapper"
     >
       <div
-        class="ant-card-head-title"
+        class="sue-card-head-title"
       >
         Card title
       </div>
     </div>
   </div>
   <div
-    class="ant-card-body"
+    class="sue-card-body"
   >
     <p>
       Card content
@@ -136,35 +136,35 @@ exports[`renders components/card/demo/border-less.tsx extend context correctly 2
 
 exports[`renders components/card/demo/button-alignment-debug.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-middle ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-middle sue-flex-vertical"
 >
   <div
-    class="ant-card ant-card-bordered line-card css-var-test-id"
+    class="sue-card sue-card-bordered line-card css-var-test-id"
   >
     <div
-      class="ant-card-head"
+      class="sue-card-head"
     >
       <div
-        class="ant-card-head-wrapper"
+        class="sue-card-head-wrapper"
       >
         <div
-          class="ant-card-head-title"
+          class="sue-card-head-title"
         >
           #57727 Card extra
         </div>
         <div
-          class="ant-card-extra"
+          class="sue-card-extra"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
             type="button"
           >
             <span
-              class="ant-btn-icon acss-igvgoe"
+              class="sue-btn-icon acss-igvgoe"
             >
               <span
                 aria-label="smile"
-                class="anticon anticon-smile"
+                class="sue-icon sue-icon-smile"
                 role="img"
               >
                 <svg
@@ -192,29 +192,29 @@ exports[`renders components/card/demo/button-alignment-debug.tsx extend context 
       </div>
     </div>
     <div
-      class="ant-card-body"
+      class="sue-card-body"
     >
       Button in Card extra should be vertically centered with the title.
     </div>
   </div>
   <div
-    class="ant-card ant-card-bordered css-var-test-id"
+    class="sue-card sue-card-bordered css-var-test-id"
   >
     <div
-      class="ant-card-head"
+      class="sue-card-head"
     >
       <div
-        class="ant-card-head-wrapper"
+        class="sue-card-head-wrapper"
       >
         <div
-          class="ant-card-head-title"
+          class="sue-card-head-title"
         >
           #57896 regression minimum case
         </div>
       </div>
     </div>
     <div
-      class="ant-card-body"
+      class="sue-card-body"
     >
       <div
         class="simulate-57896"
@@ -223,7 +223,7 @@ exports[`renders components/card/demo/button-alignment-debug.tsx extend context 
           class="inline-buttons"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
             type="button"
           >
             <span
@@ -233,15 +233,15 @@ exports[`renders components/card/demo/button-alignment-debug.tsx extend context 
             </span>
           </button>
           <button
-            class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+            class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
             type="button"
           >
             <span
-              class="ant-btn-icon acss-igvgoe"
+              class="sue-btn-icon acss-igvgoe"
             >
               <span
                 aria-label="smile"
-                class="anticon anticon-smile"
+                class="sue-icon sue-icon-smile"
                 role="img"
               >
                 <svg
@@ -270,30 +270,30 @@ exports[`renders components/card/demo/button-alignment-debug.tsx extend context 
     </div>
   </div>
   <div
-    class="ant-popover ant-popover-pure ant-popover-placement-top ant-popconfirm css-var-test-id"
+    class="sue-popover sue-popover-pure sue-popover-placement-top sue-popconfirm css-var-test-id"
   >
     <div
-      class="ant-popover-arrow"
+      class="sue-popover-arrow"
     />
     <div
-      class="ant-popover-container"
+      class="sue-popover-container"
       role="tooltip"
     >
       <div
-        class="ant-popover-content"
+        class="sue-popover-content"
       >
         <div
-          class="ant-popconfirm-inner-content"
+          class="sue-popconfirm-inner-content"
         >
           <div
-            class="ant-popconfirm-message"
+            class="sue-popconfirm-message"
           >
             <span
-              class="ant-popconfirm-message-icon"
+              class="sue-popconfirm-message-icon"
             >
               <span
                 aria-label="exclamation-circle"
-                class="anticon anticon-exclamation-circle"
+                class="sue-icon sue-icon-exclamation-circle"
                 role="img"
               >
                 <svg
@@ -312,20 +312,20 @@ exports[`renders components/card/demo/button-alignment-debug.tsx extend context 
               </span>
             </span>
             <div
-              class="ant-popconfirm-message-text"
+              class="sue-popconfirm-message-text"
             >
               <div
-                class="ant-popconfirm-title"
+                class="sue-popconfirm-title"
               >
                 Are you OK?
               </div>
             </div>
           </div>
           <div
-            class="ant-popconfirm-buttons"
+            class="sue-popconfirm-buttons"
           >
             <button
-              class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-sm"
+              class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-sm"
               type="button"
             >
               <span
@@ -335,15 +335,15 @@ exports[`renders components/card/demo/button-alignment-debug.tsx extend context 
               </span>
             </button>
             <button
-              class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-sm"
+              class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm"
               type="button"
             >
               <span
-                class="ant-btn-icon acss-igvgoe"
+                class="sue-btn-icon acss-igvgoe"
               >
                 <span
                   aria-label="smile"
-                  class="anticon anticon-smile"
+                  class="sue-icon sue-icon-smile"
                   role="img"
                 >
                   <svg
@@ -380,48 +380,48 @@ exports[`renders components/card/demo/button-alignment-debug.tsx extend context 
 exports[`renders components/card/demo/component-token.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-card ant-card-bordered ant-card-contain-tabs css-var-test-id"
+    class="sue-card sue-card-bordered sue-card-contain-tabs css-var-test-id"
   >
     <div
-      class="ant-card-head"
+      class="sue-card-head"
     >
       <div
-        class="ant-card-head-wrapper"
+        class="sue-card-head-wrapper"
       >
         <div
-          class="ant-card-head-title"
+          class="sue-card-head-title"
         >
           Card title
         </div>
         <div
-          class="ant-card-extra"
+          class="sue-card-extra"
         >
           More
         </div>
       </div>
       <div
-        class="ant-tabs ant-tabs-top ant-tabs-large ant-card-head-tabs css-var-test-id ant-tabs-css-var"
+        class="sue-tabs sue-tabs-top sue-tabs-large sue-card-head-tabs css-var-test-id sue-tabs-css-var"
       >
         <div
           aria-orientation="horizontal"
-          class="ant-tabs-nav"
+          class="sue-tabs-nav"
           role="tablist"
         >
           <div
-            class="ant-tabs-nav-wrap"
+            class="sue-tabs-nav-wrap"
           >
             <div
-              class="ant-tabs-nav-list"
+              class="sue-tabs-nav-list"
               style="transform: translate(0px, 0px);"
             >
               <div
-                class="ant-tabs-tab ant-tabs-tab-active"
+                class="sue-tabs-tab sue-tabs-tab-active"
                 data-node-key="tab1"
               >
                 <div
                   aria-controls="rc-tabs-test-panel-tab1"
                   aria-selected="true"
-                  class="ant-tabs-tab-btn"
+                  class="sue-tabs-tab-btn"
                   id="rc-tabs-test-tab-tab1"
                   role="tab"
                   tabindex="0"
@@ -430,13 +430,13 @@ Array [
                 </div>
               </div>
               <div
-                class="ant-tabs-tab"
+                class="sue-tabs-tab"
                 data-node-key="tab2"
               >
                 <div
                   aria-controls="rc-tabs-test-panel-tab2"
                   aria-selected="false"
-                  class="ant-tabs-tab-btn"
+                  class="sue-tabs-tab-btn"
                   id="rc-tabs-test-tab-tab2"
                   role="tab"
                   tabindex="-1"
@@ -445,25 +445,25 @@ Array [
                 </div>
               </div>
               <div
-                class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+                class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
               />
             </div>
           </div>
           <div
-            class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+            class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
           >
             <button
               aria-controls="rc-tabs-test-more-popup"
               aria-expanded="false"
               aria-haspopup="listbox"
-              class="ant-tabs-nav-more"
+              class="sue-tabs-nav-more"
               id="rc-tabs-test-more"
               style="visibility: hidden; order: 1;"
               type="button"
             >
               <span
                 aria-label="ellipsis"
-                class="anticon anticon-ellipsis"
+                class="sue-icon sue-icon-ellipsis"
                 role="img"
               >
                 <svg
@@ -482,12 +482,12 @@ Array [
               </span>
             </button>
             <div
-              class="ant-tabs-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-tabs-css-var ant-tabs-dropdown-placement-bottomLeft"
+              class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
               style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
             >
               <ul
                 aria-label="expanded dropdown"
-                class="ant-tabs-dropdown-menu ant-tabs-dropdown-menu-root ant-tabs-dropdown-menu-vertical"
+                class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
                 data-menu-list="true"
                 id="rc-tabs-test-more-popup"
                 role="listbox"
@@ -501,15 +501,15 @@ Array [
           </div>
         </div>
         <div
-          class="ant-tabs-body-holder"
+          class="sue-tabs-body-holder"
         >
           <div
-            class="ant-tabs-body ant-tabs-body-top"
+            class="sue-tabs-body sue-tabs-body-top"
           >
             <div
               aria-hidden="false"
               aria-labelledby="rc-tabs-test-tab-tab1"
-              class="ant-tabs-content ant-tabs-content-active"
+              class="sue-tabs-content sue-tabs-content-active"
               id="rc-tabs-test-panel-tab1"
               role="tabpanel"
               tabindex="-1"
@@ -519,7 +519,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-card-body"
+      class="sue-card-body"
     >
       <p>
         Card content
@@ -532,7 +532,7 @@ Array [
       </p>
     </div>
     <ul
-      class="ant-card-actions"
+      class="sue-card-actions"
     >
       <li
         style="width: 33.333333333333336%;"
@@ -540,7 +540,7 @@ Array [
         <span>
           <span
             aria-label="setting"
-            class="anticon anticon-setting"
+            class="sue-icon sue-icon-setting"
             role="img"
           >
             <svg
@@ -565,7 +565,7 @@ Array [
         <span>
           <span
             aria-label="edit"
-            class="anticon anticon-edit"
+            class="sue-icon sue-icon-edit"
             role="img"
           >
             <svg
@@ -590,7 +590,7 @@ Array [
         <span>
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -612,22 +612,22 @@ Array [
     </ul>
   </div>,
   <div
-    class="ant-card ant-card-bordered ant-card-small css-var-test-id"
+    class="sue-card sue-card-bordered sue-card-small css-var-test-id"
     style="width: 300px;"
   >
     <div
-      class="ant-card-head"
+      class="sue-card-head"
     >
       <div
-        class="ant-card-head-wrapper"
+        class="sue-card-head-wrapper"
       >
         <div
-          class="ant-card-head-title"
+          class="sue-card-head-title"
         >
           Small size card
         </div>
         <div
-          class="ant-card-extra"
+          class="sue-card-extra"
         >
           <a
             href="#"
@@ -638,7 +638,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-card-body"
+      class="sue-card-body"
     >
       <p>
         Card content
@@ -658,11 +658,11 @@ exports[`renders components/card/demo/component-token.tsx extend context correct
 
 exports[`renders components/card/demo/flexible-content.tsx extend context correctly 1`] = `
 <div
-  class="ant-card ant-card-hoverable css-var-test-id"
+  class="sue-card sue-card-hoverable css-var-test-id"
   style="width: 240px;"
 >
   <div
-    class="ant-card-cover"
+    class="sue-card-cover"
   >
     <img
       alt="example"
@@ -671,21 +671,21 @@ exports[`renders components/card/demo/flexible-content.tsx extend context correc
     />
   </div>
   <div
-    class="ant-card-body"
+    class="sue-card-body"
   >
     <div
-      class="ant-card-meta"
+      class="sue-card-meta"
     >
       <div
-        class="ant-card-meta-section"
+        class="sue-card-meta-section"
       >
         <div
-          class="ant-card-meta-title"
+          class="sue-card-meta-title"
         >
           Europe Street beat
         </div>
         <div
-          class="ant-card-meta-description"
+          class="sue-card-meta-description"
         >
           www.instagram.com
         </div>
@@ -699,62 +699,62 @@ exports[`renders components/card/demo/flexible-content.tsx extend context correc
 
 exports[`renders components/card/demo/grid-card.tsx extend context correctly 1`] = `
 <div
-  class="ant-card ant-card-bordered ant-card-contain-grid css-var-test-id"
+  class="sue-card sue-card-bordered sue-card-contain-grid css-var-test-id"
 >
   <div
-    class="ant-card-head"
+    class="sue-card-head"
   >
     <div
-      class="ant-card-head-wrapper"
+      class="sue-card-head-wrapper"
     >
       <div
-        class="ant-card-head-title"
+        class="sue-card-head-title"
       >
         Card Title
       </div>
     </div>
   </div>
   <div
-    class="ant-card-body"
+    class="sue-card-body"
   >
     <div
-      class="ant-card-grid ant-card-grid-hoverable"
+      class="sue-card-grid sue-card-grid-hoverable"
       style="width: 25%; text-align: center;"
     >
       Content
     </div>
     <div
-      class="ant-card-grid"
+      class="sue-card-grid"
       style="width: 25%; text-align: center;"
     >
       Content
     </div>
     <div
-      class="ant-card-grid ant-card-grid-hoverable"
+      class="sue-card-grid sue-card-grid-hoverable"
       style="width: 25%; text-align: center;"
     >
       Content
     </div>
     <div
-      class="ant-card-grid ant-card-grid-hoverable"
+      class="sue-card-grid sue-card-grid-hoverable"
       style="width: 25%; text-align: center;"
     >
       Content
     </div>
     <div
-      class="ant-card-grid ant-card-grid-hoverable"
+      class="sue-card-grid sue-card-grid-hoverable"
       style="width: 25%; text-align: center;"
     >
       Content
     </div>
     <div
-      class="ant-card-grid ant-card-grid-hoverable"
+      class="sue-card-grid sue-card-grid-hoverable"
       style="width: 25%; text-align: center;"
     >
       Content
     </div>
     <div
-      class="ant-card-grid ant-card-grid-hoverable"
+      class="sue-card-grid sue-card-grid-hoverable"
       style="width: 25%; text-align: center;"
     >
       Content
@@ -767,85 +767,85 @@ exports[`renders components/card/demo/grid-card.tsx extend context correctly 2`]
 
 exports[`renders components/card/demo/in-column.tsx extend context correctly 1`] = `
 <div
-  class="ant-row css-var-test-id"
+  class="sue-row css-var-test-id"
   style="margin-inline: -8px;"
 >
   <div
-    class="ant-col ant-col-8 css-var-test-id"
+    class="sue-col sue-col-8 css-var-test-id"
     style="padding-inline: 8px;"
   >
     <div
-      class="ant-card css-var-test-id"
+      class="sue-card css-var-test-id"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Card title
           </div>
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
       >
         Card content
       </div>
     </div>
   </div>
   <div
-    class="ant-col ant-col-8 css-var-test-id"
+    class="sue-col sue-col-8 css-var-test-id"
     style="padding-inline: 8px;"
   >
     <div
-      class="ant-card css-var-test-id"
+      class="sue-card css-var-test-id"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Card title
           </div>
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
       >
         Card content
       </div>
     </div>
   </div>
   <div
-    class="ant-col ant-col-8 css-var-test-id"
+    class="sue-col sue-col-8 css-var-test-id"
     style="padding-inline: 8px;"
   >
     <div
-      class="ant-card css-var-test-id"
+      class="sue-card css-var-test-id"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Card title
           </div>
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
       >
         Card content
       </div>
@@ -858,40 +858,40 @@ exports[`renders components/card/demo/in-column.tsx extend context correctly 2`]
 
 exports[`renders components/card/demo/inner.tsx extend context correctly 1`] = `
 <div
-  class="ant-card ant-card-bordered css-var-test-id"
+  class="sue-card sue-card-bordered css-var-test-id"
 >
   <div
-    class="ant-card-head"
+    class="sue-card-head"
   >
     <div
-      class="ant-card-head-wrapper"
+      class="sue-card-head-wrapper"
     >
       <div
-        class="ant-card-head-title"
+        class="sue-card-head-title"
       >
         Card title
       </div>
     </div>
   </div>
   <div
-    class="ant-card-body"
+    class="sue-card-body"
   >
     <div
-      class="ant-card ant-card-bordered ant-card-type-inner css-var-test-id"
+      class="sue-card sue-card-bordered sue-card-type-inner css-var-test-id"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Inner Card title
           </div>
           <div
-            class="ant-card-extra"
+            class="sue-card-extra"
           >
             <a
               href="#"
@@ -902,28 +902,28 @@ exports[`renders components/card/demo/inner.tsx extend context correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
       >
         Inner Card content
       </div>
     </div>
     <div
-      class="ant-card ant-card-bordered ant-card-type-inner css-var-test-id"
+      class="sue-card sue-card-bordered sue-card-type-inner css-var-test-id"
       style="margin-top: 16px;"
     >
       <div
-        class="ant-card-head"
+        class="sue-card-head"
       >
         <div
-          class="ant-card-head-wrapper"
+          class="sue-card-head-wrapper"
         >
           <div
-            class="ant-card-head-title"
+            class="sue-card-head-title"
           >
             Inner Card title
           </div>
           <div
-            class="ant-card-extra"
+            class="sue-card-extra"
           >
             <a
               href="#"
@@ -934,7 +934,7 @@ exports[`renders components/card/demo/inner.tsx extend context correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-card-body"
+        class="sue-card-body"
       >
         Inner Card content
       </div>
@@ -947,43 +947,43 @@ exports[`renders components/card/demo/inner.tsx extend context correctly 2`] = `
 
 exports[`renders components/card/demo/loading.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-start ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-start sue-flex-gap-medium sue-flex-vertical"
 >
   <button
     aria-checked="false"
-    class="ant-switch css-var-test-id"
+    class="sue-switch css-var-test-id"
     role="switch"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       />
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       />
     </span>
   </button>
   <div
-    class="ant-card ant-card-loading ant-card-bordered css-var-test-id"
+    class="sue-card sue-card-loading sue-card-bordered css-var-test-id"
     style="min-width: 300px;"
   >
     <div
-      class="ant-card-body"
+      class="sue-card-body"
     >
       <div
-        class="ant-skeleton ant-skeleton-active css-var-test-id"
+        class="sue-skeleton sue-skeleton-active css-var-test-id"
       >
         <div
-          class="ant-skeleton-section"
+          class="sue-skeleton-section"
         >
           <ul
-            class="ant-skeleton-paragraph"
+            class="sue-skeleton-paragraph"
           >
             <li />
             <li />
@@ -996,7 +996,7 @@ exports[`renders components/card/demo/loading.tsx extend context correctly 1`] =
       </div>
     </div>
     <ul
-      class="ant-card-actions"
+      class="sue-card-actions"
     >
       <li
         style="width: 33.333333333333336%;"
@@ -1004,7 +1004,7 @@ exports[`renders components/card/demo/loading.tsx extend context correctly 1`] =
         <span>
           <span
             aria-label="edit"
-            class="anticon anticon-edit"
+            class="sue-icon sue-icon-edit"
             role="img"
           >
             <svg
@@ -1029,7 +1029,7 @@ exports[`renders components/card/demo/loading.tsx extend context correctly 1`] =
         <span>
           <span
             aria-label="setting"
-            class="anticon anticon-setting"
+            class="sue-icon sue-icon-setting"
             role="img"
           >
             <svg
@@ -1054,7 +1054,7 @@ exports[`renders components/card/demo/loading.tsx extend context correctly 1`] =
         <span>
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -1076,20 +1076,20 @@ exports[`renders components/card/demo/loading.tsx extend context correctly 1`] =
     </ul>
   </div>
   <div
-    class="ant-card ant-card-loading ant-card-bordered css-var-test-id"
+    class="sue-card sue-card-loading sue-card-bordered css-var-test-id"
     style="min-width: 300px;"
   >
     <div
-      class="ant-card-body"
+      class="sue-card-body"
     >
       <div
-        class="ant-skeleton ant-skeleton-active css-var-test-id"
+        class="sue-skeleton sue-skeleton-active css-var-test-id"
       >
         <div
-          class="ant-skeleton-section"
+          class="sue-skeleton-section"
         >
           <ul
-            class="ant-skeleton-paragraph"
+            class="sue-skeleton-paragraph"
           >
             <li />
             <li />
@@ -1102,7 +1102,7 @@ exports[`renders components/card/demo/loading.tsx extend context correctly 1`] =
       </div>
     </div>
     <ul
-      class="ant-card-actions"
+      class="sue-card-actions"
     >
       <li
         style="width: 33.333333333333336%;"
@@ -1110,7 +1110,7 @@ exports[`renders components/card/demo/loading.tsx extend context correctly 1`] =
         <span>
           <span
             aria-label="edit"
-            class="anticon anticon-edit"
+            class="sue-icon sue-icon-edit"
             role="img"
           >
             <svg
@@ -1135,7 +1135,7 @@ exports[`renders components/card/demo/loading.tsx extend context correctly 1`] =
         <span>
           <span
             aria-label="setting"
-            class="anticon anticon-setting"
+            class="sue-icon sue-icon-setting"
             role="img"
           >
             <svg
@@ -1160,7 +1160,7 @@ exports[`renders components/card/demo/loading.tsx extend context correctly 1`] =
         <span>
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -1188,11 +1188,11 @@ exports[`renders components/card/demo/loading.tsx extend context correctly 2`] =
 
 exports[`renders components/card/demo/meta.tsx extend context correctly 1`] = `
 <div
-  class="ant-card ant-card-bordered css-var-test-id"
+  class="sue-card sue-card-bordered css-var-test-id"
   style="width: 300px;"
 >
   <div
-    class="ant-card-cover"
+    class="sue-card-cover"
   >
     <img
       alt="example"
@@ -1201,16 +1201,16 @@ exports[`renders components/card/demo/meta.tsx extend context correctly 1`] = `
     />
   </div>
   <div
-    class="ant-card-body"
+    class="sue-card-body"
   >
     <div
-      class="ant-card-meta"
+      class="sue-card-meta"
     >
       <div
-        class="ant-card-meta-avatar"
+        class="sue-card-meta-avatar"
       >
         <span
-          class="ant-avatar ant-avatar-circle ant-avatar-image css-var-test-id ant-avatar-css-var"
+          class="sue-avatar sue-avatar-circle sue-avatar-image css-var-test-id sue-avatar-css-var"
         >
           <img
             src="https://api.dicebear.com/10.x/lorelei/svg?seed=8"
@@ -1218,15 +1218,15 @@ exports[`renders components/card/demo/meta.tsx extend context correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-card-meta-section"
+        class="sue-card-meta-section"
       >
         <div
-          class="ant-card-meta-title"
+          class="sue-card-meta-title"
         >
           Card title
         </div>
         <div
-          class="ant-card-meta-description"
+          class="sue-card-meta-description"
         >
           This is the description
         </div>
@@ -1234,7 +1234,7 @@ exports[`renders components/card/demo/meta.tsx extend context correctly 1`] = `
     </div>
   </div>
   <ul
-    class="ant-card-actions"
+    class="sue-card-actions"
   >
     <li
       style="width: 33.333333333333336%;"
@@ -1242,7 +1242,7 @@ exports[`renders components/card/demo/meta.tsx extend context correctly 1`] = `
       <span>
         <span
           aria-label="setting"
-          class="anticon anticon-setting"
+          class="sue-icon sue-icon-setting"
           role="img"
         >
           <svg
@@ -1267,7 +1267,7 @@ exports[`renders components/card/demo/meta.tsx extend context correctly 1`] = `
       <span>
         <span
           aria-label="edit"
-          class="anticon anticon-edit"
+          class="sue-icon sue-icon-edit"
           role="img"
         >
           <svg
@@ -1292,7 +1292,7 @@ exports[`renders components/card/demo/meta.tsx extend context correctly 1`] = `
       <span>
         <span
           aria-label="ellipsis"
-          class="anticon anticon-ellipsis"
+          class="sue-icon sue-icon-ellipsis"
           role="img"
         >
           <svg
@@ -1319,11 +1319,11 @@ exports[`renders components/card/demo/meta.tsx extend context correctly 2`] = `[
 
 exports[`renders components/card/demo/no-body-debug.tsx extend context correctly 1`] = `
 <div
-  class="ant-card ant-card-bordered css-var-test-id"
+  class="sue-card sue-card-bordered css-var-test-id"
   style="width: 300px;"
 >
   <div
-    class="ant-card-cover"
+    class="sue-card-cover"
   >
     <img
       alt="example"
@@ -1331,7 +1331,7 @@ exports[`renders components/card/demo/no-body-debug.tsx extend context correctly
     />
   </div>
   <ul
-    class="ant-card-actions"
+    class="sue-card-actions"
   >
     <li
       style="width: 50%;"
@@ -1359,11 +1359,11 @@ exports[`renders components/card/demo/no-body-debug.tsx extend context correctly
 
 exports[`renders components/card/demo/simple.tsx extend context correctly 1`] = `
 <div
-  class="ant-card ant-card-bordered css-var-test-id"
+  class="sue-card sue-card-bordered css-var-test-id"
   style="width: 300px;"
 >
   <div
-    class="ant-card-body"
+    class="sue-card-body"
   >
     <p>
       Card content
@@ -1382,29 +1382,29 @@ exports[`renders components/card/demo/simple.tsx extend context correctly 2`] = 
 
 exports[`renders components/card/demo/style-class.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-gap-medium"
+  class="sue-flex css-var-test-id sue-flex-gap-medium"
 >
   <div
-    class="ant-card css-var-test-id acss-1ri7sgv"
+    class="sue-card css-var-test-id acss-1ri7sgv"
     style="box-shadow: 0 2px 8px rgba(0,0,0,0.06); border-radius: 8px;"
   >
     <div
-      class="ant-card-head acss-xxf1ab"
+      class="sue-card-head acss-xxf1ab"
     >
       <div
-        class="ant-card-head-wrapper"
+        class="sue-card-head-wrapper"
       >
         <div
-          class="ant-card-head-title"
+          class="sue-card-head-title"
           style="font-size: 16px; font-weight: 500;"
         >
           Object Card
         </div>
         <div
-          class="ant-card-extra"
+          class="sue-card-extra"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-link ant-btn-color-link ant-btn-variant-link"
+            class="sue-btn css-var-test-id sue-btn-link sue-btn-color-link sue-btn-variant-link"
             type="button"
           >
             <span>
@@ -1415,16 +1415,16 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 1
       </div>
     </div>
     <div
-      class="ant-card-body acss-1dacand"
+      class="sue-card-body acss-1dacand"
     >
       <div
-        class="ant-card-meta"
+        class="sue-card-meta"
       >
         <div
-          class="ant-card-meta-avatar"
+          class="sue-card-meta-avatar"
         >
           <span
-            class="ant-avatar ant-avatar-circle ant-avatar-image css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-circle sue-avatar-image css-var-test-id sue-avatar-css-var"
           >
             <img
               src="https://api.dicebear.com/10.x/lorelei/svg?seed=1"
@@ -1432,15 +1432,15 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 1
           </span>
         </div>
         <div
-          class="ant-card-meta-section"
+          class="sue-card-meta-section"
         >
           <div
-            class="ant-card-meta-title"
+            class="sue-card-meta-title"
           >
             Object Card Meta title
           </div>
           <div
-            class="ant-card-meta-description"
+            class="sue-card-meta-description"
           >
             This is the description
           </div>
@@ -1448,7 +1448,7 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 1
       </div>
     </div>
     <ul
-      class="ant-card-actions"
+      class="sue-card-actions"
     >
       <li
         style="width: 33.333333333333336%;"
@@ -1456,7 +1456,7 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 1
         <span>
           <span
             aria-label="heart"
-            class="anticon anticon-heart"
+            class="sue-icon sue-icon-heart"
             role="img"
             style="color: rgb(255, 107, 107);"
           >
@@ -1482,7 +1482,7 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 1
         <span>
           <span
             aria-label="share-alt"
-            class="anticon anticon-share-alt"
+            class="sue-icon sue-icon-share-alt"
             role="img"
             style="color: rgb(78, 205, 196);"
           >
@@ -1508,7 +1508,7 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 1
         <span>
           <span
             aria-label="edit"
-            class="anticon anticon-edit"
+            class="sue-icon sue-icon-edit"
             role="img"
             style="color: rgb(69, 183, 209);"
           >
@@ -1531,27 +1531,27 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 1
     </ul>
   </div>
   <div
-    class="ant-card ant-card-bordered css-var-test-id acss-1ri7sgv"
+    class="sue-card sue-card-bordered css-var-test-id acss-1ri7sgv"
     style="border-color: rgb(105, 111, 199); box-shadow: 0 2px 8px #A7AAE1; border-radius: 8px;"
   >
     <div
-      class="ant-card-head acss-xxf1ab"
+      class="sue-card-head acss-xxf1ab"
     >
       <div
-        class="ant-card-head-wrapper"
+        class="sue-card-head-wrapper"
       >
         <div
-          class="ant-card-head-title"
+          class="sue-card-head-title"
           style="font-size: 16px; font-weight: 500; color: rgb(167, 170, 225);"
         >
           Function Card
         </div>
         <div
-          class="ant-card-extra"
+          class="sue-card-extra"
           style="color: rgb(105, 111, 199);"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-link ant-btn-color-link ant-btn-variant-link"
+            class="sue-btn css-var-test-id sue-btn-link sue-btn-color-link sue-btn-variant-link"
             style="color: rgb(167, 170, 225);"
             type="button"
           >
@@ -1563,16 +1563,16 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 1
       </div>
     </div>
     <div
-      class="ant-card-body acss-1dacand"
+      class="sue-card-body acss-1dacand"
     >
       <div
-        class="ant-card-meta"
+        class="sue-card-meta"
       >
         <div
-          class="ant-card-meta-avatar"
+          class="sue-card-meta-avatar"
         >
           <span
-            class="ant-avatar ant-avatar-circle ant-avatar-image css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-circle sue-avatar-image css-var-test-id sue-avatar-css-var"
           >
             <img
               src="https://api.dicebear.com/10.x/lorelei/svg?seed=1"
@@ -1580,16 +1580,16 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 1
           </span>
         </div>
         <div
-          class="ant-card-meta-section"
+          class="sue-card-meta-section"
         >
           <div
-            class="ant-card-meta-title"
+            class="sue-card-meta-title"
             style="color: rgb(167, 170, 225);"
           >
             Function Card Meta title
           </div>
           <div
-            class="ant-card-meta-description"
+            class="sue-card-meta-description"
             style="color: rgb(167, 170, 225);"
           >
             This is the description
@@ -1598,7 +1598,7 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 1
       </div>
     </div>
     <ul
-      class="ant-card-actions"
+      class="sue-card-actions"
     >
       <li
         style="width: 33.333333333333336%;"
@@ -1606,7 +1606,7 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 1
         <span>
           <span
             aria-label="heart"
-            class="anticon anticon-heart"
+            class="sue-icon sue-icon-heart"
             role="img"
             style="color: rgb(255, 107, 107);"
           >
@@ -1632,7 +1632,7 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 1
         <span>
           <span
             aria-label="share-alt"
-            class="anticon anticon-share-alt"
+            class="sue-icon sue-icon-share-alt"
             role="img"
             style="color: rgb(78, 205, 196);"
           >
@@ -1658,7 +1658,7 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 1
         <span>
           <span
             aria-label="edit"
-            class="anticon anticon-edit"
+            class="sue-icon sue-icon-edit"
             role="img"
             style="color: rgb(69, 183, 209);"
           >
@@ -1688,22 +1688,22 @@ exports[`renders components/card/demo/style-class.tsx extend context correctly 2
 exports[`renders components/card/demo/tabs.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-card ant-card-bordered ant-card-contain-tabs css-var-test-id"
+    class="sue-card sue-card-bordered sue-card-contain-tabs css-var-test-id"
     style="width: 100%;"
   >
     <div
-      class="ant-card-head"
+      class="sue-card-head"
     >
       <div
-        class="ant-card-head-wrapper"
+        class="sue-card-head-wrapper"
       >
         <div
-          class="ant-card-head-title"
+          class="sue-card-head-title"
         >
           Card title
         </div>
         <div
-          class="ant-card-extra"
+          class="sue-card-extra"
         >
           <a
             href="#"
@@ -1713,28 +1713,28 @@ Array [
         </div>
       </div>
       <div
-        class="ant-tabs ant-tabs-top ant-tabs-large ant-card-head-tabs css-var-test-id ant-tabs-css-var"
+        class="sue-tabs sue-tabs-top sue-tabs-large sue-card-head-tabs css-var-test-id sue-tabs-css-var"
       >
         <div
           aria-orientation="horizontal"
-          class="ant-tabs-nav"
+          class="sue-tabs-nav"
           role="tablist"
         >
           <div
-            class="ant-tabs-nav-wrap"
+            class="sue-tabs-nav-wrap"
           >
             <div
-              class="ant-tabs-nav-list"
+              class="sue-tabs-nav-list"
               style="transform: translate(0px, 0px);"
             >
               <div
-                class="ant-tabs-tab ant-tabs-tab-active"
+                class="sue-tabs-tab sue-tabs-tab-active"
                 data-node-key="tab1"
               >
                 <div
                   aria-controls="rc-tabs-test-panel-tab1"
                   aria-selected="true"
-                  class="ant-tabs-tab-btn"
+                  class="sue-tabs-tab-btn"
                   id="rc-tabs-test-tab-tab1"
                   role="tab"
                   tabindex="0"
@@ -1743,13 +1743,13 @@ Array [
                 </div>
               </div>
               <div
-                class="ant-tabs-tab"
+                class="sue-tabs-tab"
                 data-node-key="tab2"
               >
                 <div
                   aria-controls="rc-tabs-test-panel-tab2"
                   aria-selected="false"
-                  class="ant-tabs-tab-btn"
+                  class="sue-tabs-tab-btn"
                   id="rc-tabs-test-tab-tab2"
                   role="tab"
                   tabindex="-1"
@@ -1758,25 +1758,25 @@ Array [
                 </div>
               </div>
               <div
-                class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+                class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
               />
             </div>
           </div>
           <div
-            class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+            class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
           >
             <button
               aria-controls="rc-tabs-test-more-popup"
               aria-expanded="false"
               aria-haspopup="listbox"
-              class="ant-tabs-nav-more"
+              class="sue-tabs-nav-more"
               id="rc-tabs-test-more"
               style="visibility: hidden; order: 1;"
               type="button"
             >
               <span
                 aria-label="ellipsis"
-                class="anticon anticon-ellipsis"
+                class="sue-icon sue-icon-ellipsis"
                 role="img"
               >
                 <svg
@@ -1795,12 +1795,12 @@ Array [
               </span>
             </button>
             <div
-              class="ant-tabs-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-tabs-css-var ant-tabs-dropdown-placement-bottomLeft"
+              class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
               style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
             >
               <ul
                 aria-label="expanded dropdown"
-                class="ant-tabs-dropdown-menu ant-tabs-dropdown-menu-root ant-tabs-dropdown-menu-vertical"
+                class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
                 data-menu-list="true"
                 id="rc-tabs-test-more-popup"
                 role="listbox"
@@ -1814,15 +1814,15 @@ Array [
           </div>
         </div>
         <div
-          class="ant-tabs-body-holder"
+          class="sue-tabs-body-holder"
         >
           <div
-            class="ant-tabs-body ant-tabs-body-top"
+            class="sue-tabs-body sue-tabs-body-top"
           >
             <div
               aria-hidden="false"
               aria-labelledby="rc-tabs-test-tab-tab1"
-              class="ant-tabs-content ant-tabs-content-active"
+              class="sue-tabs-content sue-tabs-content-active"
               id="rc-tabs-test-panel-tab1"
               role="tabpanel"
               tabindex="-1"
@@ -1832,7 +1832,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-card-body"
+      class="sue-card-body"
     >
       <p>
         content1
@@ -1842,38 +1842,38 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-card ant-card-bordered ant-card-contain-tabs css-var-test-id"
+    class="sue-card sue-card-bordered sue-card-contain-tabs css-var-test-id"
     style="width: 100%;"
   >
     <div
-      class="ant-card-head"
+      class="sue-card-head"
     >
       <div
-        class="ant-card-head-wrapper"
+        class="sue-card-head-wrapper"
       />
       <div
-        class="ant-tabs ant-tabs-top ant-card-head-tabs css-var-test-id ant-tabs-css-var"
+        class="sue-tabs sue-tabs-top sue-card-head-tabs css-var-test-id sue-tabs-css-var"
       >
         <div
           aria-orientation="horizontal"
-          class="ant-tabs-nav"
+          class="sue-tabs-nav"
           role="tablist"
         >
           <div
-            class="ant-tabs-nav-wrap"
+            class="sue-tabs-nav-wrap"
           >
             <div
-              class="ant-tabs-nav-list"
+              class="sue-tabs-nav-list"
               style="transform: translate(0px, 0px);"
             >
               <div
-                class="ant-tabs-tab"
+                class="sue-tabs-tab"
                 data-node-key="article"
               >
                 <div
                   aria-controls="rc-tabs-test-panel-article"
                   aria-selected="false"
-                  class="ant-tabs-tab-btn"
+                  class="sue-tabs-tab-btn"
                   id="rc-tabs-test-tab-article"
                   role="tab"
                   tabindex="-1"
@@ -1882,13 +1882,13 @@ Array [
                 </div>
               </div>
               <div
-                class="ant-tabs-tab ant-tabs-tab-active"
+                class="sue-tabs-tab sue-tabs-tab-active"
                 data-node-key="app"
               >
                 <div
                   aria-controls="rc-tabs-test-panel-app"
                   aria-selected="true"
-                  class="ant-tabs-tab-btn"
+                  class="sue-tabs-tab-btn"
                   id="rc-tabs-test-tab-app"
                   role="tab"
                   tabindex="0"
@@ -1897,13 +1897,13 @@ Array [
                 </div>
               </div>
               <div
-                class="ant-tabs-tab"
+                class="sue-tabs-tab"
                 data-node-key="project"
               >
                 <div
                   aria-controls="rc-tabs-test-panel-project"
                   aria-selected="false"
-                  class="ant-tabs-tab-btn"
+                  class="sue-tabs-tab-btn"
                   id="rc-tabs-test-tab-project"
                   role="tab"
                   tabindex="-1"
@@ -1912,25 +1912,25 @@ Array [
                 </div>
               </div>
               <div
-                class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+                class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
               />
             </div>
           </div>
           <div
-            class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+            class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
           >
             <button
               aria-controls="rc-tabs-test-more-popup"
               aria-expanded="false"
               aria-haspopup="listbox"
-              class="ant-tabs-nav-more"
+              class="sue-tabs-nav-more"
               id="rc-tabs-test-more"
               style="visibility: hidden; order: 1;"
               type="button"
             >
               <span
                 aria-label="ellipsis"
-                class="anticon anticon-ellipsis"
+                class="sue-icon sue-icon-ellipsis"
                 role="img"
               >
                 <svg
@@ -1949,12 +1949,12 @@ Array [
               </span>
             </button>
             <div
-              class="ant-tabs-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-test-id ant-tabs-css-var ant-tabs-dropdown-placement-bottomLeft"
+              class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
               style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
             >
               <ul
                 aria-label="expanded dropdown"
-                class="ant-tabs-dropdown-menu ant-tabs-dropdown-menu-root ant-tabs-dropdown-menu-vertical"
+                class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
                 data-menu-list="true"
                 id="rc-tabs-test-more-popup"
                 role="listbox"
@@ -1967,7 +1967,7 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-extra-content"
+            class="sue-tabs-extra-content"
           >
             <a
               href="#"
@@ -1977,15 +1977,15 @@ Array [
           </div>
         </div>
         <div
-          class="ant-tabs-body-holder"
+          class="sue-tabs-body-holder"
         >
           <div
-            class="ant-tabs-body ant-tabs-body-top"
+            class="sue-tabs-body sue-tabs-body-top"
           >
             <div
               aria-hidden="false"
               aria-labelledby="rc-tabs-test-tab-app"
-              class="ant-tabs-content ant-tabs-content-active"
+              class="sue-tabs-content sue-tabs-content-active"
               id="rc-tabs-test-panel-app"
               role="tabpanel"
               tabindex="-1"
@@ -1995,7 +1995,7 @@ Array [
       </div>
     </div>
     <div
-      class="ant-card-body"
+      class="sue-card-body"
     >
       <p>
         app content

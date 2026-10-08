@@ -11,7 +11,7 @@ tag: New
 
 ## 什么是 Sue Design CLI？ {#what-is-sue-design-cli}
 
-[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) 是官方命令行工具，将 Sue Design 知识带到你的终端。所有元数据随包安装 — 当前版本及历史 Changelog 的每个 Prop、Token、Demo 条目 — 毫秒级查询，完全离线。
+`@sue-design/cli` 是官方命令行工具，将 Sue Design 知识带到你的终端。所有元数据随包安装 — 当前版本及历史 Changelog 的每个 Prop、Token、Demo 条目 — 毫秒级查询，完全离线。
 
 ## 亮点 {#highlights}
 
@@ -43,7 +43,7 @@ antd semantic Table                 # classNames / styles 结构
 antd changelog 4.24.0 5.0.0 Select  # 跨版本 API 差异对比
 antd doctor                         # 诊断项目配置问题
 antd env                            # 收集环境信息用于 Bug 报告
-antd usage ./src                    # 分析项目中的 antd 导入
+antd usage ./src                    # 分析项目中的 Sue Design 导入
 antd lint ./src                     # 检查废弃 API 和最佳实践
 antd mcp                            # 启动 MCP 服务，供 IDE 集成
 antd setup --client claude          # 为 AI Agent 接入 MCP/Skill
@@ -67,7 +67,7 @@ antd upgrade                        # 升级 CLI 到最新版本
 
 #### antd design.md {#design-md}
 
-`antd design.md` 输出 Sue Design 的设计语言描述文件，遵循 [google-labs-code/design.md](https://github.com/google-labs-code/design.md) 规范。该文件面向 AI 设计工具（如 Figma Make、Google Stitch 等），让它们在生成 UI 时能够遵循 Sue Design 的视觉语言。
+`antd design.md` 输出 Sue Design 的设计语言描述文件，遵循 google-labs-code/design.md 规范。该文件面向 AI 设计工具（如 Figma Make、Google Stitch 等），让它们在生成 UI 时能够遵循 Sue Design 的视觉语言。
 
 ```bash
 antd design.md                # 输出完整的 design.md 内容
@@ -87,14 +87,14 @@ antd design.md --lang zh      # 中文描述
 - **组件** — 核心组件原型和状态的样式描述
 - **设计建议** — Do's and Don'ts 规则
 
-该文件也已发布在 [ant.design/design.md](https://ant.design/design.md)，AI 工具可直接通过 URL 读取。
+该文件也已发布在 the local design.md document，AI 工具可直接通过 URL 读取。
 
 ### 项目分析 {#project-analysis}
 
 | 命令                       | 说明                                                              |
 | -------------------------- | ----------------------------------------------------------------- |
 | `antd doctor`              | 10 项诊断检查：React 兼容性、重复安装、peer 依赖、SSR、babel 插件 |
-| `antd env [dir]`           | 一键收集 antd 相关环境信息，用于 Bug 报告或 AI 辅助诊断           |
+| `antd env [dir]`           | 一键收集 Sue Design 相关环境信息，用于 Bug 报告或 AI 辅助诊断           |
 | `antd usage [dir]`         | 导入统计、子组件分布（`Form.Item`）、非组件导出                   |
 | `antd lint [target]`       | 废弃 API、无障碍缺陷、性能问题、最佳实践                          |
 
@@ -102,8 +102,8 @@ antd design.md --lang zh      # 中文描述
 
 | 命令           | 说明                            |
 | -------------- | ------------------------------- |
-| `antd bug`     | 提交 Bug 到 sue-design 仓库     |
-| `antd bug-cli` | 提交 Bug 到 sue-design-cli 仓库 |
+| `Sue Design bug`     | 提交 Bug 到 sue-design 仓库     |
+| `Sue Design bug-cli` | 提交 Bug 到 sue-design-cli 仓库 |
 
 ### CLI 管理 {#cli-management}
 
@@ -131,12 +131,12 @@ antd setup --client claude --check
 | 参数                            | 说明                          | 默认值   |
 | ------------------------------- | ----------------------------- | -------- |
 | `--format json\|text\|markdown` | 输出格式                      | `text`   |
-| `--version <v>`                 | 目标 antd 版本（如 `5.20.0`） | 自动检测 |
+| `--version <v>`                 | 目标 Sue Design 版本（如 `5.20.0`） | 自动检测 |
 | `--lang en\|zh`                 | 输出语言                      | `en`     |
 | `--detail`                      | 包含扩展信息                  | `false`  |
 | `-V, --cli-version`             | 打印 CLI 版本号               | -        |
 
-版本自动检测顺序：`--version` 参数、`node_modules/antd`、`package.json` 依赖声明，然后使用默认回退版本。
+版本自动检测顺序：`--version` 参数、`node_modules/Sue Design`、`package.json` 依赖声明，然后使用默认回退版本。
 
 ### 环境变量 {#environment-variables}
 
@@ -148,7 +148,7 @@ antd setup --client claude --check
 
 ## 在 AI 工具中的使用 {#usage-with-ai-tools}
 
-CLI 内置 [Skill 文件](https://github.com/sue-design/sue-design-cli/blob/main/skills/antd/SKILL.md)，指导 Code Agent 在正确的时机调用正确的命令：
+CLI 内置 Skill 文件，指导 Code Agent 在正确的时机调用正确的命令：
 
 ```bash
 npx skills add sue-design/sue-design-cli
@@ -156,16 +156,16 @@ npx skills add sue-design/sue-design-cli
 
 | 工具 | 说明 |
 | --- | --- |
-| **Claude Code** | 安装为 Agent Skill 或直接在终端使用 `antd` 命令。[文档](https://docs.anthropic.com/en/docs/claude-code) |
+| **Claude Code** | 安装为 Agent Skill 或直接在终端使用 `Sue Design` 命令。[文档](https://docs.anthropic.com/en/docs/claude-code) |
 | **Cursor** | 安装 Skill 后，Agent 会自动调用 CLI 命令。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) |
-| **Codex** | 安装 Skill 以启用 Agent 访问。[文档](https://github.com/openai/codex) |
-| **Gemini CLI** | 安装 Skill 以启用自动命令调用。[文档](https://github.com/google-gemini/gemini-cli) |
+| **Codex** | 安装 Skill 以启用 Agent 访问。文档 |
+| **Gemini CLI** | 安装 Skill 以启用自动命令调用。文档 |
 
-支持所有兼容 [skills](https://github.com/nicepkg/agent-skills) 协议的 Agent。
+支持所有兼容 skills 协议的 Agent。
 
 ## 了解更多 {#learn-more}
 
-- [@sue-design/cli GitHub 仓库](https://github.com/sue-design/sue-design-cli)
+- @sue-design/cli GitHub 仓库
 - [@sue-design/cli npm 地址](https://www.npmjs.com/package/@sue-design/cli)
 - [Sue Design LLMs.txt 指南](/docs/react/llms-cn)
 - [Sue Design MCP Server](/docs/react/mcp-cn)

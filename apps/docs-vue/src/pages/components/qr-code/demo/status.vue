@@ -7,7 +7,7 @@ The `status` can be controlled by the value status, four values ​​of `active
 </docs>
 
 <script setup lang="ts">
-const value = 'https://www.@sue/design-web-vue.com'
+const value = 'https://design.example'
 </script>
 
 <template>

@@ -2,7 +2,7 @@
 
 ## Description (en-US)
 
-Extra actions should be placed at corner of drawer in Antdv Next, you can use `extra` prop for that.
+Extra actions should be placed at corner of drawer in Sue Design, you can use `extra` prop for that.
 
 ## Source
 

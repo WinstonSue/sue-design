@@ -17,7 +17,7 @@ const zeroWidthEle = h('div')
     <span />
     <sue-tooltip
       open
-      title="Thanks for using antd. Have a nice day !"
+      title="Thanks for using Sue Design. Have a nice day !"
       :arrow="{ pointAtCenter: true }"
       placement="topLeft"
     >

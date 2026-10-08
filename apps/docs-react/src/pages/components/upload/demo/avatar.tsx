@@ -59,7 +59,7 @@ const App: React.FC = () => {
           listType="picture-card"
           className="avatar-uploader"
           showUploadList={false}
-          action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+          action="/upload"
           beforeUpload={beforeUpload}
           onChange={handleChange}
         >
@@ -74,7 +74,7 @@ const App: React.FC = () => {
           listType="picture-circle"
           className="avatar-uploader"
           showUploadList={false}
-          action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+          action="/upload"
           beforeUpload={beforeUpload}
           onChange={handleChange}
         >

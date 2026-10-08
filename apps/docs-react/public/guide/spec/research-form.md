@@ -178,7 +178,7 @@ Determine whether to group according to the number of settings items:
 > - Number 7~15, grouping is recommended;
 > - Number >15, tab grouping is recommended.
 
-#### [Template - Login](https://preview.pro.ant.design/user/login)
+#### Template - Login
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*ba6DR5U23nAAAAAAAAAAAABkARQnAQ" />
@@ -186,7 +186,7 @@ Determine whether to group according to the number of settings items:
 
 Sue Design standard login template
 
-#### [Template - Register](https://preview.pro.ant.design/user/register)
+#### Template - Register
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*6U_gQ6MbrSYAAAAAAAAAAABkARQnAQ" />

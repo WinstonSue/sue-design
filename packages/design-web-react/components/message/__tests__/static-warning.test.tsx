@@ -65,7 +65,7 @@ describe('message static warning', () => {
     expect(document.querySelector('.light')).toBeTruthy();
 
     expect(errSpy).toHaveBeenCalledWith(
-      "Warning: [antd: message] Static function can not consume context like dynamic theme. Please use 'App' component instead.",
+      "Warning: [sue: message] Static function can not consume context like dynamic theme. Please use 'App' component instead.",
     );
     errSpy.mockRestore();
   });

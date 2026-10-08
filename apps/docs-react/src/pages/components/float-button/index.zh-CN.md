@@ -30,7 +30,7 @@ description: 悬浮于页面上方的按钮。
 
 通用属性参考：[通用属性](/docs/react/common-props)
 
-> 自 `antd@5.0.0` 版本开始提供该组件。
+> 自 `Sue Design@5.0.0` 版本开始提供该组件。
 
 ### 共同的 API
 

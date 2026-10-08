@@ -38,9 +38,9 @@ const DescriptionItem = defineComponent({
   <ul class="user-list">
     <li v-for="item in users" :key="item.id" class="user-list-item">
       <div class="user-meta">
-        <sue-avatar src="https://gw.alipayobjects.com/zos/rmsportal/BiazfanxmamNRoxxVxka.png" />
+        <sue-avatar src="/demo/avatar.svg" />
         <div>
-          <a href="https://ant.design/index-cn">
+          <a href="#">
             {{ item.name }}
           </a>
           <div class="user-desc">
@@ -136,7 +136,7 @@ const DescriptionItem = defineComponent({
       </sue-col>
       <sue-col :span="12">
         <DescriptionItem title="Supervisor">
-          <a href="https://ant.design">
+          <a href="#">
             Lin
           </a>
         </DescriptionItem>

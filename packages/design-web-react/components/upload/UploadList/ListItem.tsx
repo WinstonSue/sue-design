@@ -154,7 +154,6 @@ const ListItem = React.forwardRef<HTMLDivElement, ListItemProps>(
           prefixCls,
           locale.removeFile,
           // acceptUploadDisabled is true, only remove icon will follow Upload disabled prop
-          // https://github.com/ant-design/ant-design/issues/46171
           true,
         )
       : null;

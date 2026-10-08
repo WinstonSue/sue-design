@@ -19,7 +19,7 @@ describe('Upload.Dragger', () => {
       </Upload.Dragger>,
     );
 
-    fireEvent.dragOver(wrapper.querySelector('.ant-upload-drag-container')!, {
+    fireEvent.dragOver(wrapper.querySelector('.sue-upload-drag-container')!, {
       target: {
         files: [{ file: 'foo.png' }],
       },
@@ -30,7 +30,7 @@ describe('Upload.Dragger', () => {
     });
 
     await waitFor(() => {
-      expect(wrapper.querySelector('.ant-upload-drag')).toHaveClass('ant-upload-drag-hover');
+      expect(wrapper.querySelector('.sue-upload-drag')).toHaveClass('sue-upload-drag-hover');
     });
 
     jest.useRealTimers();
@@ -44,7 +44,7 @@ describe('Upload.Dragger', () => {
       </Upload.Dragger>,
     );
 
-    fireEvent.drop(wrapper.querySelector('.ant-upload-drag-container')!, {
+    fireEvent.drop(wrapper.querySelector('.sue-upload-drag-container')!, {
       dataTransfer: {
         files: [new File(['foo'], 'foo.png', { type: 'image/png' })],
       },

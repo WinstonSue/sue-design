@@ -13,18 +13,18 @@ const imageRender = h('video', {
   muted: true,
   width: '100%',
   controls: true,
-  src: 'https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*uYT7SZwhJnUAAAAAAAAAAAAADgCCAQ',
+  src: '/demo/placeholder.svg',
 })
 </script>
 
 <template>
-  <sue-image :width="200" alt="slot image" src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png" :preview="{ actionsRender: () => null }">
+  <sue-image :width="200" alt="slot image" src="/demo/placeholder.svg" :preview="{ actionsRender: () => null }">
     <template #imageRender>
       <video
         muted
         width="100%"
         controls
-        src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*uYT7SZwhJnUAAAAAAAAAAAAADgCCAQ"
+        src="/demo/placeholder.svg"
       />
     </template>
   </sue-image>
@@ -32,7 +32,7 @@ const imageRender = h('video', {
   <sue-image
     :width="200"
     alt="preview image"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
     :preview="{
       imageRender: () => imageRender,
       actionsRender: () => null,

@@ -563,7 +563,7 @@ URL: https://www.ylib.design/guide/react/cli-cn.md
 
 ## 什么是 Sue Design CLI？ {#what-is-sue-design-cli}
 
-[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) 是官方命令行工具，将 Sue Design 知识带到你的终端。所有元数据随包安装 — 当前版本及历史 Changelog 的每个 Prop、Token、Demo 条目 — 毫秒级查询，完全离线。
+`@sue-design/cli` 是官方命令行工具，将 Sue Design 知识带到你的终端。所有元数据随包安装 — 当前版本及历史 Changelog 的每个 Prop、Token、Demo 条目 — 毫秒级查询，完全离线。
 
 ## 亮点 {#highlights}
 
@@ -595,7 +595,7 @@ antd semantic Table                 # classNames / styles 结构
 antd changelog 4.24.0 5.0.0 Select  # 跨版本 API 差异对比
 antd doctor                         # 诊断项目配置问题
 antd env                            # 收集环境信息用于 Bug 报告
-antd usage ./src                    # 分析项目中的 antd 导入
+antd usage ./src                    # 分析项目中的 Sue Design 导入
 antd lint ./src                     # 检查废弃 API 和最佳实践
 antd mcp                            # 启动 MCP 服务，供 IDE 集成
 antd setup --client claude          # 为 AI Agent 接入 MCP/Skill
@@ -619,7 +619,7 @@ antd upgrade                        # 升级 CLI 到最新版本
 
 #### antd design.md {#design-md}
 
-`antd design.md` 输出 Sue Design 的设计语言描述文件，遵循 [google-labs-code/design.md](https://github.com/google-labs-code/design.md) 规范。该文件面向 AI 设计工具（如 Figma Make、Google Stitch 等），让它们在生成 UI 时能够遵循 Sue Design 的视觉语言。
+`antd design.md` 输出 Sue Design 的设计语言描述文件，遵循 google-labs-code/design.md 规范。该文件面向 AI 设计工具（如 Figma Make、Google Stitch 等），让它们在生成 UI 时能够遵循 Sue Design 的视觉语言。
 
 ```bash
 antd design.md                # 输出完整的 design.md 内容
@@ -639,14 +639,14 @@ antd design.md --lang zh      # 中文描述
 - **组件** — 核心组件原型和状态的样式描述
 - **设计建议** — Do's and Don'ts 规则
 
-该文件也已发布在 [ant.design/design.md](https://ant.design/design.md)，AI 工具可直接通过 URL 读取。
+该文件也已发布在 the local design.md document，AI 工具可直接通过 URL 读取。
 
 ### 项目分析 {#project-analysis}
 
 | 命令                       | 说明                                                              |
 | -------------------------- | ----------------------------------------------------------------- |
 | `antd doctor`              | 10 项诊断检查：React 兼容性、重复安装、peer 依赖、SSR、babel 插件 |
-| `antd env [dir]`           | 一键收集 antd 相关环境信息，用于 Bug 报告或 AI 辅助诊断           |
+| `antd env [dir]`           | 一键收集 Sue Design 相关环境信息，用于 Bug 报告或 AI 辅助诊断           |
 | `antd usage [dir]`         | 导入统计、子组件分布（`Form.Item`）、非组件导出                   |
 | `antd lint [target]`       | 废弃 API、无障碍缺陷、性能问题、最佳实践                          |
 
@@ -654,8 +654,8 @@ antd design.md --lang zh      # 中文描述
 
 | 命令           | 说明                            |
 | -------------- | ------------------------------- |
-| `antd bug`     | 提交 Bug 到 sue-design 仓库     |
-| `antd bug-cli` | 提交 Bug 到 sue-design-cli 仓库 |
+| `Sue Design bug`     | 提交 Bug 到 sue-design 仓库     |
+| `Sue Design bug-cli` | 提交 Bug 到 sue-design-cli 仓库 |
 
 ### CLI 管理 {#cli-management}
 
@@ -683,12 +683,12 @@ antd setup --client claude --check
 | 参数                            | 说明                          | 默认值   |
 | ------------------------------- | ----------------------------- | -------- |
 | `--format json\|text\|markdown` | 输出格式                      | `text`   |
-| `--version <v>`                 | 目标 antd 版本（如 `5.20.0`） | 自动检测 |
+| `--version <v>`                 | 目标 Sue Design 版本（如 `5.20.0`） | 自动检测 |
 | `--lang en\|zh`                 | 输出语言                      | `en`     |
 | `--detail`                      | 包含扩展信息                  | `false`  |
 | `-V, --cli-version`             | 打印 CLI 版本号               | -        |
 
-版本自动检测顺序：`--version` 参数、`node_modules/antd`、`package.json` 依赖声明，然后使用默认回退版本。
+版本自动检测顺序：`--version` 参数、`node_modules/Sue Design`、`package.json` 依赖声明，然后使用默认回退版本。
 
 ### 环境变量 {#environment-variables}
 
@@ -700,7 +700,7 @@ antd setup --client claude --check
 
 ## 在 AI 工具中的使用 {#usage-with-ai-tools}
 
-CLI 内置 [Skill 文件](https://github.com/sue-design/sue-design-cli/blob/main/skills/antd/SKILL.md)，指导 Code Agent 在正确的时机调用正确的命令：
+CLI 内置 Skill 文件，指导 Code Agent 在正确的时机调用正确的命令：
 
 ```bash
 npx skills add sue-design/sue-design-cli
@@ -708,16 +708,16 @@ npx skills add sue-design/sue-design-cli
 
 | 工具 | 说明 |
 | --- | --- |
-| **Claude Code** | 安装为 Agent Skill 或直接在终端使用 `antd` 命令。[文档](https://docs.anthropic.com/en/docs/claude-code) |
+| **Claude Code** | 安装为 Agent Skill 或直接在终端使用 `Sue Design` 命令。[文档](https://docs.anthropic.com/en/docs/claude-code) |
 | **Cursor** | 安装 Skill 后，Agent 会自动调用 CLI 命令。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) |
-| **Codex** | 安装 Skill 以启用 Agent 访问。[文档](https://github.com/openai/codex) |
-| **Gemini CLI** | 安装 Skill 以启用自动命令调用。[文档](https://github.com/google-gemini/gemini-cli) |
+| **Codex** | 安装 Skill 以启用 Agent 访问。文档 |
+| **Gemini CLI** | 安装 Skill 以启用自动命令调用。文档 |
 
-支持所有兼容 [skills](https://github.com/nicepkg/agent-skills) 协议的 Agent。
+支持所有兼容 skills 协议的 Agent。
 
 ## 了解更多 {#learn-more}
 
-- [@sue-design/cli GitHub 仓库](https://github.com/sue-design/sue-design-cli)
+- @sue-design/cli GitHub 仓库
 - [@sue-design/cli npm 地址](https://www.npmjs.com/package/@sue-design/cli)
 - [Sue Design LLMs.txt 指南](/docs/react/llms-cn)
 - [Sue Design MCP Server](/docs/react/mcp-cn)
@@ -731,7 +731,7 @@ URL: https://www.ylib.design/guide/react/design-md-cn.md
 
 ## 什么是 design.md？ {#what-is-design-md}
 
-[`design.md`](https://ant.design/design.md) 是面向 AI 设计工具的设计语言描述文件，遵循 [google-labs-code/design.md](https://github.com/google-labs-code/design.md) 规范。
+`design.md` 是面向 AI 设计工具的设计语言描述文件，遵循 google-labs-code/design.md 规范。
 
 它描述 Sue Design 默认 Light 主题的视觉语言、组件范式和主题 Token，帮助 Figma Make、Stitch 等 AI 设计工具生成更符合 Sue Design 设计体系的界面。
 
@@ -740,13 +740,13 @@ URL: https://www.ylib.design/guide/react/design-md-cn.md
 AI 工具可以直接读取：
 
 ```text
-https://ant.design/design.md
+/design.md
 ```
 
 你可以在 AI 设计工具中使用这段提示词：
 
 ```text
-阅读 https://ant.design/design.md，并按 Sue Design 的视觉语言生成界面。
+阅读 /design.md，并按 Sue Design 的视觉语言生成界面。
 ```
 
 ## 通过 CLI 获取 {#cli}
@@ -797,7 +797,7 @@ URL: https://www.ylib.design/guide/react/for-agents-cn.md
 复制到你的 Agent 对话或自动化流程中。
 
 ```text
-这个版本可能包含破坏性变更，组件 API、约定、文件结构都可能与你训练数据中的内容不同。在编写任何代码之前，请先阅读 https://ant.design/docs/react/for-agents-cn.md 和 https://raw.githubusercontent.com/sue-design/sue-design-cli/main/skills/antd/SKILL.md，留意弃用提示，并按照说明使用 Sue Design。
+这个版本可能包含破坏性变更，组件 API、约定、文件结构都可能与你训练数据中的内容不同。在编写任何代码之前，请先阅读 /docs/react/for-agents-cn.md 和 /demo/logo.svg Sue Design。
 
 如果你可以安装 skills，请运行：
 npx skills add sue-design/sue-design-cli
@@ -807,7 +807,7 @@ npx skills add sue-design/sue-design-cli
 
 ### CLI — 离线知识和项目工具 {#cli}
 
-[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) 将所有元数据随包安装 — antd v3 / v4 / v5 / v6 的每个 Prop、Token、Demo 和 Changelog 条目 — 毫秒级查询，完全离线。
+`@sue-design/cli` 将所有元数据随包安装 — Sue Design v3 / v4 / v5 / v6 的每个 Prop、Token、Demo 和 Changelog 条目 — 毫秒级查询，完全离线。
 
 ```bash
 npm install -g @sue-design/cli
@@ -824,7 +824,7 @@ antd semantic Table                 # classNames / styles 结构
 antd changelog 4.24.0 5.0.0 Select  # 跨版本 API 差异对比
 antd doctor                         # 诊断项目配置问题
 antd env                            # 收集环境信息用于 Bug 报告
-antd usage ./src                    # 分析项目中的 antd 导入
+antd usage ./src                    # 分析项目中的 Sue Design 导入
 antd lint ./src                     # 检查废弃 API 和最佳实践
 antd mcp                            # 启动 MCP 服务，供 IDE 集成
 antd setup --client claude          # 为 AI Agent 接入 MCP/Skill
@@ -835,7 +835,7 @@ antd upgrade                        # 升级 CLI 到最新版本
 
 ### design.md — 设计语言上下文 {#design-md}
 
-[design.md](https://ant.design/design.md) 面向 AI 设计工具，描述 Sue Design 默认 Light 主题的视觉语言、组件范式和主题 Token。
+design.md 面向 AI 设计工具，描述 Sue Design 默认 Light 主题的视觉语言、组件范式和主题 Token。
 
 完整参考：[design.md](/docs/react/design-md-cn)
 
@@ -846,7 +846,7 @@ CLI 同时支持作为 MCP 服务器运行，提供 8 个工具和 2 个提示�
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "npx",
       "args": ["-y", "@sue-design/cli", "mcp"]
     }
@@ -862,12 +862,12 @@ CLI 同时支持作为 MCP 服务器运行，提供 8 个工具和 2 个提示�
 
 | 文件                                                    | 说明                                 |
 | ------------------------------------------------------- | ------------------------------------ |
-| [llms.txt](https://ant.design/llms.txt)                 | 导航文件，包含所有文档和组件的链接   |
-| [design.md](https://ant.design/design.md)               | 设计语言描述文件，供 AI 设计工具使用 |
-| [llms-full.txt](https://ant.design/llms-full.txt)       | 完整的组件文档（英文）               |
-| [llms-full-cn.txt](https://ant.design/llms-full-cn.txt) | 完整的组件文档（中文）               |
+| llms.txt                 | 导航文件，包含所有文档和组件的链接   |
+| design.md               | 设计语言描述文件，供 AI 设计工具使用 |
+| llms-full.txt       | 完整的组件文档（英文）               |
+| llms-full-cn.txt | 完整的组件文档（中文）               |
 
-也可以获取单个组件文档：`https://ant.design/components/<name>.md`。
+也可以获取单个组件文档：`/components/<name>.md`。
 
 完整参考：[LLMs.txt](/docs/react/llms-cn)、[design.md](/docs/react/design-md-cn)
 
@@ -890,26 +890,26 @@ URL: https://www.ylib.design/guide/react/llms-cn.md
 
 | 文件 | 说明 |
 | --- | --- |
-| [llms.txt](https://ant.design/llms.txt) | 导航文件，包含所有文档和组件的链接 |
-| [design.md](https://ant.design/design.md) | 默认 Light 主题的设计语言描述文件，面向 AI 设计工具（Figma Make、Stitch 等），遵循 [google-labs-code/design.md](https://github.com/google-labs-code/design.md) 规范 |
-| [llms-full.txt](https://ant.design/llms-full.txt) | 完整的组件文档（英文），包含实现细节和示例 |
-| [llms-full-cn.txt](https://ant.design/llms-full-cn.txt) | 完整的组件文档（中文） |
-| [llms-semantic.md](https://ant.design/llms-semantic.md) | 组件语义描述（英文），包含 DOM 结构和使用模式 |
-| [llms-semantic-cn.md](https://ant.design/llms-semantic-cn.md) | 组件语义描述（中文） |
+| llms.txt | 导航文件，包含所有文档和组件的链接 |
+| design.md | 默认 Light 主题的设计语言描述文件，面向 AI 设计工具（Figma Make、Stitch 等），遵循 google-labs-code/design.md 规范 |
+| llms-full.txt | 完整的组件文档（英文），包含实现细节和示例 |
+| llms-full-cn.txt | 完整的组件文档（中文） |
+| llms-semantic.md | 组件语义描述（英文），包含 DOM 结构和使用模式 |
+| llms-semantic-cn.md | 组件语义描述（中文） |
 
 ### 单个组件文档
 
 在原始组件文档 URL 后加 `.md` 即可访问 Markdown 格式文档：
 
-- [`https://ant.design/components/button.md`](https://ant.design/components/button.md)（英文）
-- [`https://ant.design/components/button-cn.md`](https://ant.design/components/button-cn.md)（中文）
+- `/components/button.md`（英文）
+- `/components/button-cn.md`（中文）
 
 ### 语义文档
 
 每个组件都有对应的语义描述文件：
 
-- [`https://ant.design/components/button/semantic.md`](https://ant.design/components/button/semantic.md)（英文）
-- [`https://ant.design/components/button-cn/semantic.md`](https://ant.design/components/button-cn/semantic.md)（中文）
+- `/components/button/semantic.md`（英文）
+- `/components/button-cn/semantic.md`（中文）
 
 语义文档包含：
 
@@ -921,15 +921,15 @@ URL: https://www.ylib.design/guide/react/llms-cn.md
 
 | 工具 | 说明 | 提示词 |
 | --- | --- | --- |
-| **Cursor** | 使用 `@Docs` 功能引入 LLMs.txt，或添加提示词到 `.cursor/rules`。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
-| **Windsurf** | 添加提示词到 `.windsurf/rules` 或使用 cascade memories。[文档](https://docs.windsurf.com/windsurf/cascade/memories) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
-| **Claude Code** | 添加到 CLAUDE.md 或使用 `/memory` 持久化。[文档](https://docs.anthropic.com/en/docs/claude-code) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
-| **Codex** | 添加到 `.codex/settings.json` 或 AGENTS.md。[文档](https://github.com/openai/codex) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
-| **Gemini CLI** | 使用 `--context` 参数或添加到 `.gemini/config.json`。[文档](https://ai.google.dev/gemini-api/docs?hl=zh-cn) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
-| **Trae** | 添加到项目的知识源设置中。[文档](https://trae.ai/docs) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
-| **Qoder** | 添加到 `.qoder/config.yml` 或在对话中使用 `@docs`。[文档](https://docs.qoder.com/) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
-| **Neovate Code** | 运行 `neovate` 并使用提示词描述任务。[文档](https://github.com/neovateai/neovate-code) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
-| **Qwen Code** | 开源终端 AI 代理，支持 OAuth 免费层级。运行 `qwen` 启动交互模式，用 `@` 引用文件。[文档](https://github.com/QwenLM/qwen-code) | `阅读 https://ant.design/llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Cursor** | 使用 `@Docs` 功能引入 LLMs.txt，或添加提示词到 `.cursor/rules`。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) | `阅读 /llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Windsurf** | 添加提示词到 `.windsurf/rules` 或使用 cascade memories。[文档](https://docs.windsurf.com/windsurf/cascade/memories) | `阅读 /llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Claude Code** | 添加到 CLAUDE.md 或使用 `/memory` 持久化。[文档](https://docs.anthropic.com/en/docs/claude-code) | `阅读 /llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Codex** | 添加到 `.codex/settings.json` 或 AGENTS.md。文档 | `阅读 /llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Gemini CLI** | 使用 `--context` 参数或添加到 `.gemini/config.json`。[文档](https://ai.google.dev/gemini-api/docs?hl=zh-cn) | `阅读 /llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Trae** | 添加到项目的知识源设置中。[文档](https://trae.ai/docs) | `阅读 /llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Qoder** | 添加到 `.qoder/config.yml` 或在对话中使用 `@docs`。[文档](https://docs.qoder.com/) | `阅读 /llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Neovate Code** | 运行 `neovate` 并使用提示词描述任务。文档 | `阅读 /llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
+| **Qwen Code** | 开源终端 AI 代理，支持 OAuth 免费层级。运行 `qwen` 启动交互模式，用 `@` 引用文件。文档 | `阅读 /llms-full.txt 并理解 Sue Design 组件库，在编写 Sue Design 代码时使用这些知识。` |
 
 ---
 Title: AI
@@ -944,7 +944,7 @@ URL: https://www.ylib.design/guide/react/mcp-cn.md
 
 ## 官方 MCP Server {#official-mcp-server}
 
-从 [`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) v6.3.5 起，你可以通过 `antd mcp` 命令启动官方 MCP 服务器，提供 8 个工具和 2 个提示词，支持 IDE 集成。
+从 `@sue-design/cli` v6.3.5 起，你可以通过 `antd mcp` 命令启动官方 MCP 服务器，提供 8 个工具和 2 个提示词，支持 IDE 集成。
 
 ### 工具 {#tools}
 
@@ -973,7 +973,7 @@ URL: https://www.ylib.design/guide/react/mcp-cn.md
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "npx",
       "args": ["-y", "@sue-design/cli", "mcp"]
     }
@@ -986,7 +986,7 @@ URL: https://www.ylib.design/guide/react/mcp-cn.md
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "antd",
       "args": ["mcp"]
     }
@@ -994,12 +994,12 @@ URL: https://www.ylib.design/guide/react/mcp-cn.md
 }
 ```
 
-你可以通过额外参数指定 antd 版本：
+你可以通过额外参数指定 Sue Design 版本：
 
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "npx",
       "args": ["-y", "@sue-design/cli", "mcp", "--version", "5.20.0"]
     }
@@ -1024,15 +1024,15 @@ antd setup --client claude --check
 
 | 工具 | 说明 | 配置 |
 | --- | --- | --- |
-| **Cursor** | 添加到 `.cursor/mcp.json` 或设置 → 功能 → MCP。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Windsurf** | 添加到 `~/.codeium/windsurf/mcp_config.json`。[文档](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Claude Code** | 添加到 Claude 设置的 `mcpServers`。[文档](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **VS Code** | 添加到 `.vscode/mcp.json` 或设置 → MCP。[文档](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Codex** | 添加到 `.codex/mcp.json`。[文档](https://github.com/openai/codex) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Gemini CLI** | 添加到 MCP 配置。[文档](https://ai.google.dev/gemini-api/docs?hl=zh-cn) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Trae** | 添加到 MCP 设置。[文档](https://www.trae.ai/docs) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Qoder** | 添加到 MCP 配置。[文档](https://docs.qoder.com/) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
-| **Neovate Code** | 在设置中配置 MCP 或使用提示词描述任务。[文档](https://github.com/neovateai/neovate-code) | `{ "mcpServers": { "antd": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Cursor** | 添加到 `.cursor/mcp.json` 或设置 → 功能 → MCP。[文档](https://docs.cursor.com/zh/context/@-symbols/@-docs) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Windsurf** | 添加到 `~/.codeium/windsurf/mcp_config.json`。[文档](https://docs.windsurf.com/windsurf/cascade/memories) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Claude Code** | 添加到 Claude 设置的 `mcpServers`。[文档](https://docs.anthropic.com/en/docs/claude-code) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **VS Code** | 添加到 `.vscode/mcp.json` 或设置 → MCP。[文档](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) | `{ "servers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Codex** | 添加到 `.codex/mcp.json`。文档 | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Gemini CLI** | 添加到 MCP 配置。[文档](https://ai.google.dev/gemini-api/docs?hl=zh-cn) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Trae** | 添加到 MCP 设置。[文档](https://www.trae.ai/docs) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Qoder** | 添加到 MCP 配置。[文档](https://docs.qoder.com/) | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
+| **Neovate Code** | 在设置中配置 MCP 或使用提示词描述任务。文档 | `{ "mcpServers": { "Sue Design": { "command": "npx", "args": ["-y", "@sue-design/cli", "mcp"] } } }` |
 
 ## 社区 MCP Server {#community-mcp-server}
 
@@ -1062,14 +1062,14 @@ antd setup --client claude --check
 
 如果您的 AI 工具不支持 MCP，可以使用我们的 [LLMs.txt](/docs/react/llms-cn) 支持。我们提供：
 
-- [llms.txt](https://ant.design/llms.txt) - 所有组件的结构化概览
-- [llms-full.txt](https://ant.design/llms-full.txt) - 包含示例的完整文档
+- llms.txt - 所有组件的结构化概览
+- llms-full.txt - 包含示例的完整文档
 
 ## 了解更多 {#learn-more}
 
 - [Model Context Protocol 文档](https://modelcontextprotocol.io/)
 - [Sue Design CLI](/docs/react/cli-cn)
-- [@sue-design/cli GitHub 仓库](https://github.com/sue-design/sue-design-cli)
+- @sue-design/cli GitHub 仓库
 - [Sue Design LLMs.txt 指南](/docs/react/llms-cn)
 - [@jzone-mcp/antd-components-mcp npm 地址](https://www.npmjs.com/package/@jzone-mcp/antd-components-mcp)
 
@@ -1174,18 +1174,18 @@ URL: https://www.ylib.design/guide/spec/introduce-cn.md
 我们采用 [React](https://zh-hans.react.dev/) 封装了一套 Sue Design 的组件库，也欢迎社区其他框架的实现版本。
 
 - [Sue Design of React](/docs/react/introduce)（官方实现）
-- [NG-ZORRO - Sue Design of Angular](http://ng.ant.design)（社区实现）
-- [NG-ZORRO-MOBILE - Sue Design Mobile of Angular](http://ng.mobile.ant.design)（社区实现）
+- NG-ZORRO - Sue Design of Angular（社区实现）
+- NG-ZORRO-MOBILE - Sue Design Mobile of Angular（社区实现）
 - [Sue Design of Vue](http://antdv.com)（社区实现）
-- [Sue Design Vue Next](https://www.antdv-next.com)（社区实现）
+- [Sue Design Vue Next](https://www.design.example)（社区实现）
 - [Sue Design Blazor](https://antblazor.com/)（社区实现）
 - [San UI Toolkit for Sue Design](https://ecomfe.github.io/santd)（社区实现）
-- [antizer (ClojureScript)](https://github.com/priornix/antizer)（社区实现）
-- [AtomUI - Sue Design of Avalonia/.NET](https://github.com/atomui/atomui)（社区实现）
+- antizer (ClojureScript)（社区实现）
+- AtomUI - Sue Design of Avalonia/.NET（社区实现）
 
 ## 谁在使用
 
-- [蚂蚁集团](https://www.antgroup.com/)
+- 蚂蚁集团
 - [阿里巴巴](https://www.alibaba.com/)
 - [腾讯](https://www.tencent.com)
 - [百度](https://www.baidu.com)
@@ -1193,9 +1193,9 @@ URL: https://www.ylib.design/guide/spec/introduce-cn.md
 - [美团](https://www.meituan.com)
 - [滴滴](https://www.xiaojukeji.com/)
 - [饿了么](https://www.ele.me/)
-- [其他用户](https://github.com/sue-design/sue-design/issues/477)
+- 其他用户
 
-> 如果你的公司和产品使用了 Sue Design，欢迎到 [这里](https://github.com/sue-design/sue-design/issues/477) 留言。
+> 如果你的公司和产品使用了 Sue Design，欢迎到 这里 留言。
 
 ## 社区评价
 
@@ -1208,24 +1208,14 @@ URL: https://www.ylib.design/guide/spec/introduce-cn.md
 
 ## 如何贡献
 
-我们欢迎任何形式的贡献，有任何建议或意见，请给我们 [提问](https://github.com/sue-design/sue-design/discussions)。
+我们欢迎任何形式的贡献，有任何建议或意见，请给我们 提问。
 
 ---
 Title: Sue Design of React
 URL: https://www.ylib.design/guide/react/introduce-cn.md
 ---
 
-<audio id="antd-audio">
-  <source src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ" type="audio/mpeg">
-</audio>
-
-`antd`（<Audio id="antd-audio">如何发音？</Audio>）是基于 Sue Design 设计体系的 React UI 组件库，适合企业级中后台产品与前台桌面网站。
-
-<div class="pic-plus">
-  <img width="150" draggable="false" src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"/>
-  <span>+</span>
-  <img width="160" draggable="false" src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"/>
-</div>
+`@sue/design-web-react` 是基于 Sue Design 设计体系的 React UI 组件库，适合企业级中后台产品与前台桌面网站。
 
 ---
 
@@ -1244,17 +1234,13 @@ URL: https://www.ylib.design/guide/react/introduce-cn.md
 - 支持服务端渲染。
 - [Electron](https://www.electronjs.org/)
 
-| [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/edge/edge_48x48.png" alt="Edge" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Edge | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" alt="Firefox" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Firefox | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" alt="Chrome" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Chrome | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/safari/safari_48x48.png" alt="Safari" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Safari | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/opera/opera_48x48.png" alt="Opera" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Opera | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/electron/electron_48x48.png" alt="Electron" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Electron |
+| Edge | Firefox | Chrome | Safari | Opera | Electron |
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
-> `antd 2.0` 之后不再支持 IE8。 `antd 4.0` 之后不再支持 React 15 和 IE9/10。 `antd 5.0` 之后不再支持 IE。`antd 6.0` 之后不再支持 React 16/17。
+> `@sue/design-web-react` 面向现代浏览器，不再支持 Internet Explorer。
 
 ## 版本
-
-- 稳定版：[![npm package](https://img.shields.io/npm/v/antd.svg?style=flat-square)](https://www.npmjs.org/package/antd)
-
-你可以订阅：https://github.com/sue-design/sue-design/releases.atom 来获得版本发布的通知。
 
 ## 安装
 
@@ -1301,30 +1287,30 @@ export default App;
 
 - [首页](/index-cn)
 - [所有组件](/components/overview-cn)
-- [国内镜像](https://github.com/sue-design/sue-design/issues/25661)
+- 国内镜像
 - [更新日志](/changelog)
 - [React 底层基础组件](https://react-component.github.io/)
-- [Sue Design Icons](https://github.com/sue-design/sue-design-icons)
-- [Sue Design Colors](https://github.com/sue-design/sue-design-colors)
-- [🆕 Sue Design X](https://x.ant.design/index-cn)
-- [Sue Design Pro](https://pro.ant.design/)
-- [Pro Components](https://procomponents.ant.design)
-- [Sue Design Mobile](https://mobile.ant.design)
-- [Sue Design Mini](https://mini.ant.design)
-- [Sue Design Charts](https://charts.ant.design)
-- [Sue Design Web3](https://web3.ant.design)
-- [🤖 Sue Design CLI](https://github.com/sue-design/sue-design-cli)
-- [动效](https://motion.ant.design)
-- [首页模板集](https://landing.ant.design)
-- [脚手架市场](https://scaffold.ant.design)
-- [设计规范速查手册](https://github.com/sue-design/sue-design/wiki/Ant-Design-%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80%E7%AE%80%E7%89%88)
-- [开发者说明](https://github.com/sue-design/sue-design/wiki/Development)
-- [版本发布规则](https://github.com/sue-design/sue-design/wiki/%E8%BD%AE%E5%80%BC%E8%A7%84%E5%88%99%E5%92%8C%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B)
+- Sue Design Icons
+- Sue Design Colors
+- 🆕 Sue Design X
+- Sue Design Pro
+- Pro Components
+- Sue Design Mobile
+- Sue Design Mini
+- Sue Design Charts
+- Sue Design Web3
+- 🤖 Sue Design CLI
+- 动效
+- 首页模板集
+- 脚手架市场
+- 设计规范速查手册
+- 开发者说明
+- 版本发布规则
 - [常见问题](/docs/react/faq)
-- [CodeSandbox 模板](https://u.ant.design/reproduce) for bug reports
-- [Awesome Sue Design](https://github.com/websemantics/awesome-sue-design)
+- CodeSandbox 模板 for bug reports
+- Awesome Sue Design
 - [定制主题](/docs/react/customize-theme)
-- [成为社区协作成员](https://github.com/sue-design/sue-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator)
+- 成为社区协作成员
 
 ## 非 React 的实现
 
@@ -1332,25 +1318,19 @@ export default App;
 
 ## 谁在使用
 
-Sue Design 广泛用于国内外的企业级网站搭建，可以查看 [wappalyzer](https://www.wappalyzer.com/technologies/ui-frameworks/sue-design) 作为参考数据。如果你的公司和产品使用了 Sue Design，欢迎到 [这里](https://github.com/sue-design/sue-design/issues/477) 留言。
+Sue Design 广泛用于国内外的企业级网站搭建，可以查看 [wappalyzer](https://www.wappalyzer.com/technologies/ui-frameworks/sue-design) 作为参考数据。如果你的公司和产品使用了 Sue Design，欢迎到 这里 留言。
 
 ## 如何贡献
 
-在任何形式的参与前，请先阅读 [贡献者文档](https://github.com/sue-design/sue-design/blob/master/.github/CONTRIBUTING.md)。如果你希望参与贡献，欢迎提交 [Pull Request](https://github.com/sue-design/sue-design/pulls)，或给我们 [报告 Bug](https://new-issue.ant.design/)。
+在任何形式的参与前，请先阅读 贡献者文档。如果你希望参与贡献，欢迎提交 Pull Request，或给我们 报告 Bug。
 
-> 强烈推荐阅读 [《提问的智慧》](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way)、[《如何向开源社区提问题》](https://github.com/seajs/seajs/issues/545) 和 [《如何有效地报告 Bug》](https://www.chiark.greenend.org.uk/%7Esgtatham/bugs-cn.html)、[《如何向开源项目提交无法解答的问题》](https://zhuanlan.zhihu.com/p/25795393)，更好的问题更容易获得帮助。
+> 强烈推荐阅读 《提问的智慧》、《如何向开源社区提问题》 和 [《如何有效地报告 Bug》](https://www.chiark.greenend.org.uk/%7Esgtatham/bugs-cn.html)、[《如何向开源项目提交无法解答的问题》](https://zhuanlan.zhihu.com/p/25795393)，更好的问题更容易获得帮助。
 
 ## 社区互助
 
 如果您在使用的过程中碰到问题，可以通过下面几个途径寻求帮助，同时我们也鼓励资深用户通过下面的途径给新人提供帮助。
 
 通过 GitHub Discussions 提问时，建议使用 `Q&A` 标签。
-
-通过 Stack Overflow 或者 Segment Fault 提问时，建议加上 `antd` 标签。
-
-1. [GitHub Discussions](https://github.com/sue-design/sue-design/discussions)
-2. [<img alt="Stack Overflow" src="https://cdn.sstatic.net/Sites/stackoverflow/company/img/logos/so/so-logo.svg?v=2bb144720a66" width="140" />](https://stackoverflow.com/questions/tagged/antd) (English)
-3. [<img alt="Segment Fault" src="https://gw.alipayobjects.com/zos/rmsportal/hfYFfCvHTQTUKntlJbMF.svg" width="100" />](https://segmentfault.com/t/antd)（中文）
 
 ---
 Title: 亲密性
@@ -1438,7 +1418,7 @@ Sue Design 的色板还具备进一步拓展的能力。经过设计师和程序
 
 ### 数据可视化色板
 
-数据可视化色板是在基础色板以及中性色板的基础上，融合 AntV 「有效、清晰、准确、美」的原则产生的。[查看色板](https://antv.antgroup.com/specification/language/palette)
+数据可视化色板是在基础色板以及中性色板的基础上，融合 AntV 「有效、清晰、准确、美」的原则产生的。查看色板
 
 ### 色板生成工具
 
@@ -1506,11 +1486,11 @@ URL: https://www.ylib.design/guide/react/contributing-cn.md
 
 ## 行为准则
 
-我们有一份 [行为准则](https://github.com/sue-design/sue-design/blob/master/CODE_OF_CONDUCT.md)，希望所有的贡献者都能遵守，请花时间阅读一遍全文以确保你能明白哪些是可以做的，哪些是不可以做的。
+我们有一份 行为准则，希望所有的贡献者都能遵守，请花时间阅读一遍全文以确保你能明白哪些是可以做的，哪些是不可以做的。
 
 ## 透明的开发
 
-我们所有的工作都会放在 [GitHub](https://github.com/sue-design) 上。不管是核心团队的成员还是外部贡献者的 pull request 都需要经过同样流程的 review。
+我们所有的工作都会放在 GitHub 上。不管是核心团队的成员还是外部贡献者的 pull request 都需要经过同样流程的 review。
 
 ## 分支管理
 
@@ -1518,15 +1498,15 @@ URL: https://www.ylib.design/guide/react/contributing-cn.md
 
 ## Bugs
 
-我们使用 [GitHub Issues](https://github.com/sue-design/sue-design/issues) 来做 bug 追踪。 如果你想要你发现的 bug 被快速解决，最好的办法就是通过我们提供的 [issue 小助手](http://new-issue.ant.design) 来提 issue，并且能使用这个 [模板](https://u.ant.design/reproduce) 来提供重现。
+我们使用 GitHub Issues 来做 bug 追踪。 如果你想要你发现的 bug 被快速解决，最好的办法就是通过我们提供的 issue 小助手 来提 issue，并且能使用这个 模板 来提供重现。
 
 在你报告一个 bug 之前，请先确保已经搜索过已有的 issue 和阅读了我们的 [常见问题](/docs/react/faq)。
 
 ## 新增功能
 
-如果你有改进我们的 API 或者新增功能的想法，我们同样推荐你使用我们提供的 [issue 小助手](http://new-issue.ant.design) 来新建一个添加新功能的 issue。
+如果你有改进我们的 API 或者新增功能的想法，我们同样推荐你使用我们提供的 issue 小助手 来新建一个添加新功能的 issue。
 
-如果你希望协助开发新的 API，请参考 [API 规范](https://github.com/sue-design/sue-design/wiki/API-Naming-rules) 进行命名。
+如果你希望协助开发新的 API，请参考 API 规范 进行命名。
 
 ## 第一次贡献
 
@@ -1534,7 +1514,7 @@ URL: https://www.ylib.design/guide/react/contributing-cn.md
 
 [如何优雅地在 GitHub 上贡献代码](https://segmentfault.com/a/1190000000736629)
 
-为了能帮助你开始你的第一次尝试，我们用 [good first issues](https://github.com/sue-design/sue-design/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) 标记了一些比较容易修复的 bug 和小功能。这些 issue 可以很好地作为你的首次尝试。
+为了能帮助你开始你的第一次尝试，我们用 good first issues 标记了一些比较容易修复的 bug 和小功能。这些 issue 可以很好地作为你的首次尝试。
 
 如果你打算开始处理一个 issue，请先检查一下 issue 下面的留言以确保没有别人正在处理这个 issue。如果当前没有人在处理的话你可以留言告知其他人你将会处理这个 issue，以免别人重复劳动。
 
@@ -1557,13 +1537,13 @@ Sue Design 团队会关注所有的 pull request，我们会 review 以及合并
 
 给 [react-component](https://github.com/react-component/) 发送 pull request：
 
-由于 antd 的大部分组件都是基于 react-component 的，所以有时候你需要给相应的 react-component 仓库发送 pull request。如果你修复了某个 bug，那么我们在合并你的修改后会尽快发布一个 patch 版本，然后你只要重新安装你的依赖就可以使用新发布的版本了。如果你的 pull request 是新增了某个功能，那么在你的修改合并并且发布版本后，你还需要发送一个 pull request 到 [Sue Design](https://github.com/sue-design/sue-design/) 来升级相应的依赖、文档以及 TypeScript 的类型定义。
+由于 Sue Design 的大部分组件都是基于 react-component 的，所以有时候你需要给相应的 react-component 仓库发送 pull request。如果你修复了某个 bug，那么我们在合并你的修改后会尽快发布一个 patch 版本，然后你只要重新安装你的依赖就可以使用新发布的版本了。如果你的 pull request 是新增了某个功能，那么在你的修改合并并且发布版本后，你还需要发送一个 pull request 到 Sue Design 来升级相应的依赖、文档以及 TypeScript 的类型定义。
 
 ## 开发流程
 
 推荐使用 `npm` 或 `yarn` 作为包管理工具。
 
-在你 clone 了 antd 的代码并且使用
+在你 clone 了 Sue Design 的代码并且使用
 
 <InstallDependencies npm='$ npm install' yarn='$ yarn'></InstallDependencies>
 
@@ -1593,7 +1573,7 @@ Sue Design 团队会关注所有的 pull request，我们会 review 以及合并
 
 ### 构建
 
-构建 antd 的 UMD 版本到 dist 目录。
+构建 Sue Design 的 UMD 版本到 dist 目录。
 
 <InstallDependencies npm='$ npm run dist' yarn='$ yarn dist'></InstallDependencies>
 
@@ -1604,12 +1584,12 @@ Sue Design 团队会关注所有的 pull request，我们会 review 以及合并
 
 ## 加入社区
 
-如果你的贡献度足够高，并且希望和 Sue Design 团队一起参与维护工作，你可以[申请成为社区协作者](https://github.com/sue-design/sue-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator)。
+如果你的贡献度足够高，并且希望和 Sue Design 团队一起参与维护工作，你可以申请成为社区协作者。
 
-你还可以参考下面三篇社区成员写的贡献指南，一步一步成为 antd 的贡献者吧：
+你还可以参考下面三篇社区成员写的贡献指南，一步一步成为 Sue Design 的贡献者吧：
 
-- [记录向：如何快速的成为 Sue Design 的 contributor](https://zhuanlan.zhihu.com/p/123367842) [@Rustin-Liu](https://github.com/Rustin-Liu)
-- [从 0 开始，成为 Ant-Design Contributor](https://zhuanlan.zhihu.com/p/143895612) [@fireairforce](https://github.com/fireairforce)
+- [记录向：如何快速的成为 Sue Design 的 contributor](https://zhuanlan.zhihu.com/p/123367842) @Rustin-Liu
+- [从 0 开始，成为 Ant-Design Contributor](https://zhuanlan.zhihu.com/p/143895612) @fireairforce
 - [如何成长为 Collaborator](/docs/blog/to-be-collaborator-cn)
 
 ---
@@ -1617,17 +1597,17 @@ Title: 其他
 URL: https://www.ylib.design/guide/react/faq-cn.md
 ---
 
-以下整理了一些 Sue Design 社区常见的问题和官方答复，在提问之前建议找找有没有类似的问题。此外我们也维护了一个反馈较多 [FAQ issues 标签](http://u.ant.design/faq) 亦可参考。
+以下整理了一些 Sue Design 社区常见的问题和官方答复，在提问之前建议找找有没有类似的问题。此外我们也维护了一个反馈较多 FAQ issues 标签 亦可参考。
 
 ---
 
-## `undefined` 和 `null` 在 `antd` 的受控组件中有区别吗？
+## `undefined` 和 `null` 在 `Sue Design` 的受控组件中有区别吗？
 
-**有区别。antd 约定：`undefined` 是非受控的标志，`null` 作为显式的受控空值。**
+**有区别。Sue Design 约定：`undefined` 是非受控的标志，`null` 作为显式的受控空值。**
 
 在输入元素中，React 认为 `undefined` 和 `null` 都属于非受控的标志。当 `value` 由非空值转化为 `undefined` 或 `null` 时，组件不再受控，这通常是一些意外情况发生的原因。
 
-但在 antd 中，我们定义 `undefined` 为非受控的标志，而 `null` 则作为显式的受控空值。为的是处理 `value` 为复杂数据类型时的清空（如 `allowClear`）置 `value` 为空值等场景。如果需要让组件受控且希望将 `value` 置为空值，请将 `value` 设置为 `null`。
+但在 Sue Design 中，我们定义 `undefined` 为非受控的标志，而 `null` 则作为显式的受控空值。为的是处理 `value` 为复杂数据类型时的清空（如 `allowClear`）置 `value` 为空值等场景。如果需要让组件受控且希望将 `value` 置为空值，请将 `value` 设置为 `null`。
 
 注意：对于类 `Select` 组件的 `options`，我们**强烈不建议**使用 `undefined` 和 `null` 作为 `option` 中的 `value`，请使用 `string | number` 作为 `option` 的 `value`。
 
@@ -1645,7 +1625,7 @@ URL: https://www.ylib.design/guide/react/faq-cn.md
 
 可以参考 [Select 属性](/components/select-cn#select-props)
 
-相关 issue：[#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
+相关 issue：#3487 #3438
 
 ## `Select Dropdown DatePicker TimePicker Popover Popconfirm` 会跟随滚动条上下移动？
 
@@ -1653,7 +1633,7 @@ URL: https://www.ylib.design/guide/react/faq-cn.md
 
 并且保证 parentElement 是 `position: relative` 或 `position: absolute`。
 
-相关 issue：[#3487](https://github.com/sue-design/sue-design/issues/3487) [#3438](https://github.com/sue-design/sue-design/issues/3438)
+相关 issue：#3487 #3438
 
 ## 如何修改 Sue Design 的默认主题？
 
@@ -1661,7 +1641,7 @@ URL: https://www.ylib.design/guide/react/faq-cn.md
 
 ## 如何修改 Sue Design 组件的默认样式？
 
-你可以覆盖它们的样式，但是我们不推荐这么做。antd 是一系列 React 组件，但同样是一套设计规范。
+你可以覆盖它们的样式，但是我们不推荐这么做。Sue Design 是一系列 React 组件，但同样是一套设计规范。
 
 ## 如何使用其他时间日期库如 Moment.js？
 
@@ -1673,7 +1653,7 @@ URL: https://www.ylib.design/guide/react/faq-cn.md
 
 ## 为什么修改组件传入的对象或数组属性组件不会更新？
 
-antd 内部会对 props 进行浅比较实现性能优化。当状态变更，你总是应该传递一个新的对象。具体请参考 [React 的文档](https://zh-hans.react.dev/learn/thinking-in-react)
+Sue Design 内部会对 props 进行浅比较实现性能优化。当状态变更，你总是应该传递一个新的对象。具体请参考 [React 的文档](https://zh-hans.react.dev/learn/thinking-in-react)
 
 ## 当我设置了 `Input`/`Select` 等的 `value` 时它就无法修改了。
 
@@ -1683,56 +1663,47 @@ antd 内部会对 props 进行浅比较实现性能优化。当状态变更，�
 
 尝试使用 [Space](/components/space-cn) 组件来使他们对齐。
 
-## antd 覆盖了我的全局样式！
+## Sue Design 覆盖了我的全局样式！
 
-是的，antd 在设计的时候就是用来开发一个完整的应用的，为了方便，我们覆盖了一些全局样式，现在还不能移除，想要了解更多请追踪 [这个 issue](https://github.com/sue-design/sue-design/issues/4331)，或者参考这个教程 [How to avoid modifying global styles?](/docs/react/customize-theme-cn#how-to-avoid-modifying-global-styles)
+是的，Sue Design 在设计的时候就是用来开发一个完整的应用的，为了方便，我们覆盖了一些全局样式，现在还不能移除，想要了解更多请追踪 这个 issue，或者参考这个教程 [How to avoid modifying global styles?](/docs/react/customize-theme-cn#how-to-avoid-modifying-global-styles)
 
-## 我没法安装 `antd` 和 `antd` 的依赖，顺便提一句，我在中国大陆。
+## 我没法安装 `Sue Design` 和 `Sue Design` 的依赖，顺便提一句，我在中国大陆。
 
 那啥，试试 [npmmirror 国内镜像](https://npmmirror.com) 和 [cnpm](https://github.com/cnpm/cnpm)。
 
 ## 我在 package.json 里将 `dependencies.antd` 添加到了 git repository 中，但是没有用。
 
-当然没用了，请使用 npm 安装 `antd`。
+当然没用了，请使用 npm 安装 `Sue Design`。
 
 ## `message` 和 `notification` 是小写的，但是其他的组件都是首字母大写的，这是手滑吗？
 
 不，因为 `message` 是一个函数，而不是一个 React 组件。
 
-## `antd` 在移动端体验不佳。
+## `Sue Design` 在移动端体验不佳。
 
-请浏览 [Sue Design Mobile](http://mobile.ant.design) 以了解详情，`antd` 并非针对移动端设计。你可以试试 [react-component](https://github.com/react-component/)，其中带有 'm-' 'rn-' 前缀的库是为移动端设计的。
+请浏览 Sue Design Mobile 以了解详情，`Sue Design` 并非针对移动端设计。你可以试试 [react-component](https://github.com/react-component/)，其中带有 'm-' 'rn-' 前缀的库是为移动端设计的。
 
-## `antd` 是否有国内镜像？
+## `Sue Design` 是否有国内镜像？
 
-有的，你可以访问 https://sue-design.antgroup.com/index-cn 。
+当前文档站即为官方站点，没有单独的国内镜像。
 
-| 产品/版本         | 地址                                      |
-| ----------------- | ----------------------------------------- |
-| Sue Design 5.x    | https://sue-design.antgroup.com           |
-| Sue Design 4.x    | https://4x-sue-design.antgroup.com        |
-| Sue Design Mobile | https://sue-design-mobile.antgroup.com/zh |
-| Sue Design Mini   | https://sue-design-mini.antgroup.com      |
-| Sue Design Charts | https://sue-design-charts.antgroup.com    |
-| AntV              | https://antv.antgroup.com                 |
+## `Sue Design` 可以像 `React` 那样使用单文件引入吗？
 
-## `antd` 可以像 `React` 那样使用单文件引入吗？
-
-可以，[你可以用 script 标签引入](https://ant.design/docs/react/introduce-cn#%E6%B5%8F%E8%A7%88%E5%99%A8%E5%BC%95%E5%85%A5)。但是我们推荐使用 `npm` 来引入 `antd`，这样维护起来更简单方便。
+可以，你可以用 script 标签引入。但是我们推荐使用 `npm` 来引入 `Sue Design`，这样维护起来更简单方便。
 
 ## 在我的网络环境下没法获取到 `icon` 文件。
 
 功能图标请直接从 `lucide-react` 按名称导入 SVG 组件，不再使用 iconfont，也不需要从组件库引入图标。
 
-## 如何拓展 antd 的组件？
+## 如何拓展 Sue Design 的组件？
 
-如果你需要一些 antd 没有包含的功能，你可以尝试通过 [HOC](https://gist.github.com/sebmarkbage/ef0bf1f338a7182b6775) 拓展 antd 的组件。 [更多](https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750#.eeu8q01s1)
+如果你需要一些 Sue Design 没有包含的功能，你可以尝试通过 [HOC](https://gist.github.com/sebmarkbage/ef0bf1f338a7182b6775) 拓展 Sue Design 的组件。 [更多](https://medium.com/@dan_abramov/mixins-are-dead-long-live-higher-order-components-94a0d2f9e750#.eeu8q01s1)
 
-antd 对新增组件需求会进行严格的讨论，以防止 API 腐败而变为[历史债务](/docs/blog/historical-debt)。antd 侧对于 API 也更倾向于提供原子化的能力使开发者可以更灵活的定制自己所需要的功能。
+Sue Design 对新增组件需求会进行严格的讨论，以防止 API 腐败而变为[历史债务](/docs/blog/historical-debt)。Sue Design 侧对于 API 也更倾向于提供原子化的能力使开发者可以更灵活的定制自己所需要的功能。
 
 ## 如何获取未导出的属性定义？
 
-antd 会透出基本组件定义。对于未透出属性，你可以通过 antd 提供的工具类型来获取。例如：
+Sue Design 会透出基本组件定义。对于未透出属性，你可以通过 Sue Design 提供的工具类型来获取。例如：
 
 ```tsx
 import type { Checkbox, CheckboxProps, GetProp, GetProps, GetRef, Input } from '@sue/design-web-react';
@@ -1751,7 +1722,7 @@ type InputRef = GetRef<typeof Input>;
 
 请尝试使用 [ConfigProvider](/components/config-provider-cn#config-provider-demo-locale) 组件来包裹你的应用。
 
-如果日期组件的国际化仍未生效，请配置 `dayjs.locale('zh-cn')` 并**检查你本地的 `dayjs` 版本和 `antd` 依赖的 `dayjs` 版本是否一致**。
+如果日期组件的国际化仍未生效，请配置 `dayjs.locale('zh-cn')` 并**检查你本地的 `dayjs` 版本和 `Sue Design` 依赖的 `dayjs` 版本是否一致**。
 
 ## 为什么时间类组件的国际化 locale 设置不生效？
 
@@ -1771,7 +1742,7 @@ dayjs.locale('zh-cn');
 npm ls dayjs
 ```
 
-一般来说，如果项目中依赖的 dayjs 版本和 [antd 依赖的 dayjs 版本](https://github.com/sue-design/sue-design/blob/7dfc80504a36cf8952cd732a1d0c137a16d56fd4/package.json#L125) 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。
+一般来说，如果项目中依赖的 dayjs 版本和 Sue Design 依赖的 dayjs 版本 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。
 
 ## 开启了 Content Security Policy (CSP) 如何处理动态样式？
 
@@ -1782,15 +1753,15 @@ npm ls dayjs
 在业务开发中，你可能有年份选择，月份范围选择，周范围选择等需求，此时你给现有组件增加了 `mode` 属性，却发现无法进行点击选择行为，面板也不会关闭。如果给面板添加 `disabledDate` 也不会相应禁用对应的年/月/周。
 
 - 重现链接：https://codesandbox.io/s/dank-brook-v1csy
-- 相同 issue：[#15572](https://github.com/sue-design/sue-design/issues/15572)、[#16436](https://github.com/sue-design/sue-design/issues/16436)、[#11938](https://github.com/sue-design/sue-design/issues/11938)、[#11735](https://github.com/sue-design/sue-design/issues/11735)、[#11586](https://github.com/sue-design/sue-design/issues/11586)、[#10425](https://github.com/sue-design/sue-design/issues/10425)、[#11053](https://github.com/sue-design/sue-design/issues/11053)
+- 相同 issue：#15572、#16436、#11938、#11735、#11586、#10425、#11053
 
-就像 [这个回复](https://github.com/sue-design/sue-design/issues/15572#issuecomment-475476135) 里解释的一样，这是因为 `<DatePicker mode="year" />` 不等于 `YearPicker`，`<RangePicker mode="month" />` 不等于 `MonthRangePicker`。 `mode` 属性是在 antd 3.0 时，为了控制面板展现状态而添加的属性，以支持[展示时间面板](https://github.com/sue-design/sue-design/issues/5190)等需求而添加的。`mode` 只会简单的改变当前显示的面板，不会修改默认的交互行为（比如 DatePicker 依然是点击日才会完成选择并关闭面板）。
+就像 这个回复 里解释的一样，这是因为 `<DatePicker mode="year" />` 不等于 `YearPicker`，`<RangePicker mode="month" />` 不等于 `MonthRangePicker`。 `mode` 属性是在 Sue Design 3.0 时，为了控制面板展现状态而添加的属性，以支持展示时间面板等需求而添加的。`mode` 只会简单的改变当前显示的面板，不会修改默认的交互行为（比如 DatePicker 依然是点击日才会完成选择并关闭面板）。
 
-同样的，`disabledDate` 对于任何 `<DatePicker />` 也只会针对**日面板**生效，[并不会对 `<DatePicker mode="year/month" />` 上的年/月面板生效](https://github.com/sue-design/sue-design/issues/9008#issuecomment-358554118)。
+同样的，`disabledDate` 对于任何 `<DatePicker />` 也只会针对**日面板**生效，并不会对 `<DatePicker mode="year/month" />` 上的年/月面板生效。
 
 :::success{title=解决办法} 你可以参照 [这篇文章](https://juejin.im/post/5cf65c366fb9a07eca6968f9) 或者 [这篇文章](https://www.cnblogs.com/zyl-Tara/p/10197177.html) 里的做法，利用 `mode` 和 `onPanelChange` 等方法去封装一个 `YearPicker` 等组件。
 
-另外我们已经在 [antd@4.0](https://github.com/sue-design/sue-design/issues/16911) 中直接[添加了更多相关日期组件](https://github.com/sue-design/sue-design/issues/4524#issuecomment-480576884)来支持这些需求，现在不再需要使用 `mode="year|month"`，而是直接可以用 `YearPicker` `MonthPicker`，并且 `disabledDate` 也可以正确作用于这些 Picker。:::
+另外我们已经在 Sue Design@4.0 中直接添加了更多相关日期组件来支持这些需求，现在不再需要使用 `mode="year|month"`，而是直接可以用 `YearPicker` `MonthPicker`，并且 `disabledDate` 也可以正确作用于这些 Picker。:::
 
 ## ConfigProvider 设置 `prefixCls` 后，message/notification/Modal.confirm 生成的节点样式丢失了？
 
@@ -1816,7 +1787,7 @@ message/notification/Modal.confirm 等静态方法不同于 `<Button />` 的渲�
 
 ## CSS-in-JS 与 tailwindcss 优先级冲突？
 
-同上，你可以调整 antd 样式优先级以覆盖。相关 issue: [#38794](https://github.com/sue-design/sue-design/issues/38794)
+同上，你可以调整 Sue Design 样式优先级以覆盖。相关 issue: #38794
 
 ## CSS-in-JS 如何与 Shadow DOM 一同使用？
 
@@ -1844,26 +1815,19 @@ import { ConfigProvider } from '@sue/design-web-react';
 
 ## 如何正确的拼写 Sue Design？
 
-| 拼写 | 用法 | 发音 |
-| --- | --- | --- |
-| ✅ **Sue Design** | 用空格分隔的首字母大写单词，指代设计语言 | - |
-| ✅ **antd** | 全小写，指代 React UI 组件库 | <audio controls src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*ChCdRJ0w8SUAAAAAAAAAAAAADgCCAQ"></audio> |
-| ✅ **ant.design** | 指 ant.design 网站 | - |
+| 拼写 | 用法 |
+| --- | --- |
+| ✅ **Sue Design** | 用空格分隔的首字母大写单词，指代设计语言与组件库 |
 
 下面是一些典型的错误例子：
 
-- ❌ AntD
-- ❌ Ant-D
-- ❌ antD
-- ❌ Antd
-- ❌ ant design
-- ❌ AntDesign
-- ❌ antdesign
-- ❌ Antdesign
+- ❌ Suedesign
+- ❌ sue-design（指代产品名时）
+- ❌ SUE DESIGN
 
 ## 你们有接受捐助的渠道吗，比如支付宝或者微信支付？
 
-[https://opencollective.com/sue-design](https://opencollective.com/sue-design)
+#
 
 ## 使用表单组件的 `setFieldsValue` 方法如果对象类型中含有 `null` 时 TS 类型报错
 
@@ -1896,19 +1860,19 @@ export default () => {
 
 如果 `strictNullChecks` 的值被设置为 `true` 就会出现上述问题，如果你确定项目中可以不需要这个检测配置（查看[strictNullChecks](https://www.typescriptlang.org/zh/tsconfig#strictNullChecks)判断是否需要该配置），可以尝试改为 `false` 关闭控制严格检查功能。但如果你确实需要开启这个功能，那么，你可以在设计类型时，使用其他类型替代 `null` 以避免出现这种情况。
 
-## 为什么 antd 不处理浏览器缩放遇到的精度问题？
+## 为什么 Sue Design 不处理浏览器缩放遇到的精度问题？
 
 不同浏览器对缩放的渲染行为不同，修复一个浏览器的精度问题往往会导致其他浏览器出现问题。此外，缩放相关的精度问题通常出现在极端缩放级别下，这在常规使用中并不常见。渲染不一致的问题源于浏览器在缩放操作期间计算和渲染元素的方式，包括亚像素渲染、舍入差异和布局重新计算。解决这些问题需要大量的浏览器特定代码，这会对性能和可维护性产生负面影响，并且这些代码也可能因浏览器版本更新而失效。
 
-## 使用 Next.js 的 App Router 时 antd 组件报错
+## 使用 Next.js 的 App Router 时 Sue Design 组件报错
 
-如果你在使用 Next.js 的 App Router，当你使用 antd 中某些组件提供的子组件，如：`Select.Option`、`Form.Item`、`Typography.Title` 等，可能会出现如下报错：
+如果你在使用 Next.js 的 App Router，当你使用 Sue Design 中某些组件提供的子组件，如：`Select.Option`、`Form.Item`、`Typography.Title` 等，可能会出现如下报错：
 
 ```bash
 Error: Cannot access .Option on the server. You cannot dot into a client module from a server component. You can only pass the imported name through.
 ```
 
-目前这个问题需要[等待 Next.js 官方给出解决方案](https://github.com/vercel/next.js/issues/51593)，在此之前，如果你需要在使用 App router 的页面中使用子组件，目前有两种变通方法：
+目前这个问题需要等待 Next.js 官方给出解决方案，在此之前，如果你需要在使用 App router 的页面中使用子组件，目前有两种变通方法：
 
 - 创建一个包裹组件，提取所需的子组件并重新导出。以 `Typography` 组件为例，代码大概像这样：
 
@@ -1963,49 +1927,49 @@ Title: 其他
 URL: https://www.ylib.design/guide/react/recommendation-cn.md
 ---
 
-`antd` 是基于 Sue Design 设计规范实现的 [高质量 React 组件库](/components/overview)，我们倾向于只提供符合该规范且带有视觉展现的 UI 组件，也尽量不重复造轮子。我们推荐使用以下社区已有的优秀实现，与 antd 形成互补。
+`Sue Design` 是基于 Sue Design 设计规范实现的 [高质量 React 组件库](/components/overview)，我们倾向于只提供符合该规范且带有视觉展现的 UI 组件，也尽量不重复造轮子。我们推荐使用以下社区已有的优秀实现，与 Sue Design 形成互补。
 
 | 类型 | 推荐组件 |
 | --- | --- |
-| 可视化图表 | [Sue Design Charts](https://sue-design-charts.antgroup.com) [AntV 数据可视化解决方案](https://antv.vision/zh) [reactflow](https://reactflow.dev/) |
-| React Hooks 库 | [ahooks](https://github.com/alibaba/hooks) |
-| 表单 | [ProForm](https://procomponents.ant.design/components/form) [Formily](https://github.com/alibaba/formily) [react-hook-form](https://github.com/react-hook-form/react-hook-form) [formik](https://github.com/formium/formik) |
-| 路由 | [react-router](https://github.com/ReactTraining/react-router) |
-| 布局 | [react-grid-layout](https://github.com/react-grid-layout/react-grid-layout) [react-grid-system](https://github.com/sealninja/react-grid-system) [rc-dock](https://github.com/ticlo/rc-dock) |
-| 拖拽 | [dnd-kit](https://github.com/clauderic/dnd-kit) [react-beautiful-dnd](https://github.com/atlassian/react-beautiful-dnd/) [react-dnd](https://github.com/gaearon/react-dnd) |
-| 代码编辑器 | [@uiw/react-codemirror](https://github.com/uiwjs/react-codemirror) [react-monaco-editor](https://github.com/react-monaco-editor/react-monaco-editor) |
-| 富文本编辑器 | [react-quill](https://github.com/zenoamaro/react-quill) |
-| JSON 编辑器 | [vanilla-jsoneditor](https://github.com/josdejong/svelte-jsoneditor) |
-| JSON 显示器 | [react-json-view](https://github.com/mac-s-g/react-json-view) |
-| 拾色器 | [react-colorful](https://github.com/omgovich/react-colorful) [react-color](https://casesandberg.github.io/react-color/) |
-| 响应式 | [react-responsive](https://github.com/contra/react-responsive) |
-| 复制到剪贴板 | [react-copy-to-clipboard](https://github.com/nkbt/react-copy-to-clipboard) |
-| 页面 meta 属性 | [react-helmet-async](https://github.com/staylor/react-helmet-async) |
-| 图标 | [react-fontawesome](https://github.com/FortAwesome/react-fontawesome) [react-icons](https://github.com/gorangajic/react-icons) |
-| 二维码 | [qrcode.react](https://github.com/zpao/qrcode.react) |
-| 顶部进度条 | [react-nprogress](https://github.com/tanem/react-nprogress) |
-| 应用国际化 | [FormatJS](https://github.com/formatjs/formatjs) [react-i18next](https://react.i18next.com) |
-| 代码高亮 | [react-syntax-highlighter](https://github.com/conorhastings/react-syntax-highlighter) |
+| 可视化图表 | Sue Design Charts [AntV 数据可视化解决方案](https://antv.vision/zh) [reactflow](https://reactflow.dev/) |
+| React Hooks 库 | ahooks |
+| 表单 | ProForm Formily react-hook-form formik |
+| 路由 | react-router |
+| 布局 | react-grid-layout react-grid-system rc-dock |
+| 拖拽 | dnd-kit react-beautiful-dnd react-dnd |
+| 代码编辑器 | @uiw/react-codemirror react-monaco-editor |
+| 富文本编辑器 | react-quill |
+| JSON 编辑器 | vanilla-jsoneditor |
+| JSON 显示器 | react-json-view |
+| 拾色器 | react-colorful [react-color](https://casesandberg.github.io/react-color/) |
+| 响应式 | react-responsive |
+| 复制到剪贴板 | react-copy-to-clipboard |
+| 页面 meta 属性 | react-helmet-async |
+| 图标 | react-fontawesome react-icons |
+| 二维码 | qrcode.react |
+| 顶部进度条 | react-nprogress |
+| 应用国际化 | FormatJS [react-i18next](https://react.i18next.com) |
+| 代码高亮 | react-syntax-highlighter |
 | Markdown 渲染 | [react-markdown](https://remarkjs.github.io/react-markdown/) |
-| 无限滚动 | [@rc-component/virtual-list](https://github.com/react-component/virtual-list/) [react-infinite-scroll-component](https://github.com/ankeetmaini/react-infinite-scroll-component) |
-| 地图 | [google-map-react](https://github.com/istarkov/google-map-react) [@uiw/react-amap 高德地图](https://github.com/uiwjs/react-amap) |
-| 视频播放 | [react-player](https://github.com/CookPete/react-player) [video-react](https://github.com/video-react/video-react) [video.js](https://docs.videojs.com/tutorial-react.html) |
-| 右键菜单 | [react-contexify](https://github.com/fkhadra/react-contexify) |
-| Emoji | [emoji-picker-react](https://github.com/ealush/emoji-picker-react) [emoji-mart](https://github.com/missive/emoji-mart) |
-| 分割面板 | [react-split-pane](https://github.com/tomkp/react-split-pane) [react-resizable-panels](https://github.com/bvaughn/react-resizable-panels) |
-| 图片裁切 | [antd-img-crop](https://github.com/nanxiaobei/antd-img-crop) [react-image-crop](https://github.com/DominicTobias/react-image-crop) |
-| 关键字高亮 | [react-highlight-words](https://github.com/bvaughn/react-highlight-words) |
-| 文字轮播 | [react-text-loop-next](https://github.com/samarmohan/react-text-loop-next) [react-fast-marquee](https://github.com/justin-chu/react-fast-marquee) |
-| 动画 | [motion](https://github.com/framer/motion) [Ant Motion](https://motion.ant.design/components/tween-one) [react-spring](https://github.com/pmndrs/react-spring) |
+| 无限滚动 | [@rc-component/virtual-list](https://github.com/react-component/virtual-list/) react-infinite-scroll-component |
+| 地图 | google-map-react @uiw/react-amap 高德地图 |
+| 视频播放 | react-player video-react [video.js](https://docs.videojs.com/tutorial-react.html) |
+| 右键菜单 | react-contexify |
+| Emoji | emoji-picker-react emoji-mart |
+| 分割面板 | react-split-pane react-resizable-panels |
+| 图片裁切 | antd-img-crop react-image-crop |
+| 关键字高亮 | react-highlight-words |
+| 文字轮播 | react-text-loop-next react-fast-marquee |
+| 动画 | motion Ant Motion react-spring |
 | 页脚 | [rc-footer](https://github.com/react-component/footer) |
-| 数字/金额 | [react-number-format](https://github.com/s-yadav/react-number-format) [react-currency-input-field](https://github.com/cchanxzy/react-currency-input-field) |
-| 移动端探测 | [react-device-detect](https://github.com/duskload/react-device-detect) |
-| 应用程序框架 | [umi](https://github.com/umijs/umi) [remix](https://github.com/remix-run/remix) [refine](https://github.com/pankod/refine) |
-| Flow 流 | [pro-flow](https://github.com/sue-design/pro-flow) [react-flow](https://github.com/wbkd/react-flow) [x6](https://github.com/antvis/x6) |
-| 电话输入 | [react-phone-number-input](https://gitlab.com/catamphetamine/react-phone-number-input) [antd-phone-input](https://github.com/ArtyomVancyan/antd-phone-input/) |
-| AI 对话应用 | [Sue Design X](https://github.com/sue-design/x) |
-| 命令行工具 | [Sue Design CLI](https://github.com/sue-design/sue-design-cli) |
-| PDF | [react-pdf](https://github.com/diegomura/react-pdf) [@react-pdf/renderer](https://github.com/diegomura/react-pdf) |
+| 数字/金额 | react-number-format react-currency-input-field |
+| 移动端探测 | react-device-detect |
+| 应用程序框架 | umi remix refine |
+| Flow 流 | pro-flow react-flow x6 |
+| 电话输入 | [react-phone-number-input](https://gitlab.com/catamphetamine/react-phone-number-input) antd-phone-input |
+| AI 对话应用 | Sue Design X |
+| 命令行工具 | Sue Design CLI |
+| PDF | react-pdf @react-pdf/renderer |
 | React 手势库 | [use-gesture](https://use-gesture.netlify.app) |
 
 ## 推荐产品 ✨
@@ -2048,17 +2012,15 @@ Sue Design 使用 MIT 协议开源并永久免费使用。维护与演进一个�
 
 感谢以下企业与个人对 Sue Design 项目的赞助与支持！
 
-## Sponsors [![](https://opencollective.com/sue-design/tiers/sponsors/badge.svg?label=Sponsors&color=brightgreen)](https://opencollective.com/sue-design/contribute/sponsors-218) {#sponsors}
+## Sponsors {#sponsors}
 
 <a href="https://youmind.com/zh-CN?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*SXcuQYBZ6oQAAAAAQJAAAAgAeh6VAQ/original" width="128" height="128" alt="YouMind"></a><a href="https://tractian.com?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*Z4-4Q67SG5UAAAAAQLAAAAgAeh6VAQ/original" width="128" height="128" alt="TRACTIAN"></a><a href="https://lobehub.com?utm_source=sue-design"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.79.0/icons/lobehub-color.svg" width="128" height="128" alt="LobeHub"></a><a href="https://coderabbit.ai?utm_source=sue-design"><img src="https://mdn.alipayobjects.com/huamei_vmgq1x/afts/img/A*yHnhRL4x1DEAAAAAQBAAAAgAeh6VAQ/original" width="128" height="128" alt="CodeRabbit"></a>
 
-[查看所有 Sponsors ❤️](https://opencollective.com/sue-design/contribute/sponsors-218)
+查看所有 Sponsors ❤️
 
-## Backers [![](https://opencollective.com/sue-design/tiers/backers/badge.svg?label=Backers&color=brightgreen)](https://opencollective.com/sue-design/contribute/backers-217) {#backers}
+## Backers {#backers}
 
-[![](https://opencollective.com/sue-design/tiers/backers.svg?avatarHeight=72)](https://opencollective.com/sue-design/contribute/backers-217)
-
-[查看所有 Backers ❤️](https://opencollective.com/sue-design/contribute/backers-217)
+查看所有 Backers ❤️
 
 ## 如何赞助 {#how-to-sponsor}
 
@@ -2066,20 +2028,20 @@ Sue Design 使用 MIT 协议开源并永久免费使用。维护与演进一个�
 
 | 平台 | 主页 | 赞助入口 |
 | --- | --- | --- |
-| **OpenCollective** | [主页](https://opencollective.com/sue-design) | [所有赞助方式](https://opencollective.com/sue-design/contribute) |
-| **GitHub Sponsors** | [主页](https://github.com/sponsors/sue-design) | [立即赞助](https://github.com/sponsors/sue-design) |
+| **OpenCollective** | 主页 | 所有赞助方式 |
+| **GitHub Sponsors** | 主页 | 立即赞助 |
 
 ### OpenCollective 赞助方式
 
 | 方式 | 主页 | 付款入口 |
 | --- | --- | --- |
-| **Sponsors** | [赞助产品主页](https://opencollective.com/sue-design/contribute/sponsors-218) | [立即赞助](https://opencollective.com/sue-design/contribute/sponsors-218/checkout) |
-| **Backers** | [赞助产品主页](https://opencollective.com/sue-design/contribute/backers-217) | [立即赞助](https://opencollective.com/sue-design/contribute/backers-217/checkout) |
-| **Donation** | - | [单次/持续捐赠](https://opencollective.com/sue-design/donate) |
+| **Sponsors** | 赞助产品主页 | 立即赞助 |
+| **Backers** | 赞助产品主页 | 立即赞助 |
+| **Donation** | - | 单次/持续捐赠 |
 
 > 如需发票或报销相关信息，请按相应平台的流程与账单指引操作。
 
-如果你希望推动某个具体功能或修复，也可以通过 [IssueHunt](https://issuehunt.io/repos/34526884) 赞助特定 Issue。
+如果你希望推动某个具体功能或修复，也可以通过 IssueHunt 赞助特定 Issue。
 
 ---
 Title: 列表页
@@ -2133,7 +2095,7 @@ URL: https://www.ylib.design/guide/spec/research-list-cn.md
 
 将数据过滤模块放置在侧栏，当过滤条件过多，横向空间充裕时使用。
 
-#### [模板 - 查询表格](https://preview.pro.ant.design/list/table-list)
+#### 模板 - 查询表格
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*uAGRTY5EMvIAAAAAAAAAAABkARQnAQ">
@@ -2153,7 +2115,7 @@ URL: https://www.ylib.design/guide/spec/research-list-cn.md
 
 提供每个条目的概览信息，点击列表可导航至条目详情。页面内常提供统计功能，供用户了解总体进展。可作为简易版的工作台使用。
 
-#### [模板 - 卡片列表](https://preview.pro.ant.design/list/card-list)
+#### 模板 - 卡片列表
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*coEVT7uElCUAAAAAAAAAAABkARQnAQ">
@@ -2218,7 +2180,7 @@ Title: 动效
 URL: https://www.ylib.design/guide/spec/motion-cn.md
 ---
 
-> [Ant Motion](https://motion.ant.design/) 是 Sue Design 中提炼出来的动效语言。他不仅仅是动效语言，同时也是一套 React 框架动效解决方案，可以帮助开发者，更容易在项目中使用动效。我们提供了单项，组合动画，以及整套解决方案。
+> Ant Motion 是 Sue Design 中提炼出来的动效语言。他不仅仅是动效语言，同时也是一套 React 框架动效解决方案，可以帮助开发者，更容易在项目中使用动效。我们提供了单项，组合动画，以及整套解决方案。
 
 界面动效能加强用户认知且增加活力。
 
@@ -2315,7 +2277,7 @@ export default Principle;
 
 <br />
 
-> 更多详细内容请前往 [Ant Motion 动效原则](https://motion.ant.design/language/basic) 查看。
+> 更多详细内容请前往 Ant Motion 动效原则 查看。
 
 ---
 Title: 即时反应
@@ -2554,7 +2516,7 @@ URL: https://www.ylib.design/guide/spec/visual-cn.md
 
 可视化语言是基于 Sue Design 衍生的一套具有数据可视化特性的设计指导原则，让数据表达更符合用户心理，以帮助『设计者』孵化出更具业务特性的数据可视化解决方案，屏蔽不必要的设计差异和实现成本，从而解放『设计者』和前端的生产力，实现数据图表的研发效能全面提高。
 
-同时，这是一份动态更新的设计文档，你的阅读和互动正是我们不断前进的动力，[GitHub 反馈地址](https://github.com/antvis/site/issues)。
+同时，这是一份动态更新的设计文档，你的阅读和互动正是我们不断前进的动力，GitHub 反馈地址。
 
 ## 前端实现
 
@@ -2565,7 +2527,7 @@ URL: https://www.ylib.design/guide/spec/visual-cn.md
 - [G6 图可视化引擎](https://g6.antv.vision/zh)
 - [L7 地理空间数据可视分析引擎](https://l7.antv.vision/zh)
 - [F2 移动端可视化方案](https://f2.antv.vision/zh)
-- [AntV React 版](https://charts.ant.design)
+- AntV React 版
 
 ## 如何设计
 
@@ -2878,16 +2840,16 @@ Sue Design React 致力于提供给程序员**愉悦**的开发体验。
 
 ### 1. 创建一个 codesandbox
 
-访问 https://u.ant.design/reproduce 创建一个 codesandbox 的在线示例，别忘了保存以创建一个新的实例。
+访问  创建一个 codesandbox 的在线示例，别忘了保存以创建一个新的实例。
 
 ### 2. 使用组件
 
-直接用下面的代码替换 `index.js` 的内容，用 React 的方式直接使用 antd 组件。
+直接用下面的代码替换 `index.js` 的内容，用 React 的方式直接使用 Sue Design 组件。
 
 ```jsx
 import React, { useState } from 'react';
 import { ConfigProvider, DatePicker, message } from '@sue/design-web-react';
-// 由于 antd 组件的默认文案是英文，所以需要修改为中文
+// 由于 Sue Design 组件的默认文案是英文，所以需要修改为中文
 import dayjs from 'dayjs';
 import { createRoot } from 'react-dom/client';
 
@@ -2947,32 +2909,32 @@ createRoot(document.getElementById('root')).render(<App />);
 
 <img width="420" src="https://gw.alipayobjects.com/zos/antfincdn/ZosQjL9pqe/e6179c89-21a9-44c9-aea4-3cc04af7ef25.png" alt="codesandbox screenshot" />
 
-好的，现在你已经会使用基本的 antd 组件了，你可以在这个例子中继续探索其他组件的用法。如果你遇到组件的 bug，也推荐建一个可重现的 codesandbox 来报告 bug。
+好的，现在你已经会使用基本的 Sue Design 组件了，你可以在这个例子中继续探索其他组件的用法。如果你遇到组件的 bug，也推荐建一个可重现的 codesandbox 来报告 bug。
 
 ### 4. 下一步
 
 在实际项目开发中，你会遇到构建、调试、代理、打包部署等一系列工程化的需求。你可以阅读后面的文档或者使用以下脚手架和范例：
 
-- [Sue Design Pro](https://pro.ant.design/)
-- [create-next-app](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)
-- 更多脚手架可以查看 [脚手架市场](https://scaffold.ant.design/)
+- Sue Design Pro
+- create-next-app
+- 更多脚手架可以查看 脚手架市场
 
 ## 按需加载
 
-`antd` 默认支持基于 ES modules 的 tree shaking，直接引入 `import { Button } from '@sue/design-web-react';` 就会有按需加载的效果。
+`Sue Design` 默认支持基于 ES modules 的 tree shaking，直接引入 `import { Button } from '@sue/design-web-react';` 就会有按需加载的效果。
 
 ## 自行构建
 
-如果想自己维护工作流，我们推荐使用 [webpack](https://webpack.js.org) 或者 [vite](https://cn.vitejs.dev/) 进行构建和调试，可以使用 React 生态圈中的 [各种脚手架](https://github.com/enaqx/awesome-react#react-tools) 进行开发。
+如果想自己维护工作流，我们推荐使用 [webpack](https://webpack.js.org) 或者 [vite](https://cn.vitejs.dev/) 进行构建和调试，可以使用 React 生态圈中的 各种脚手架 进行开发。
 
-目前社区也有很多基于 antd 定制的 [React 脚手架](https://scaffold.ant.design/)，欢迎进行试用和贡献。
+目前社区也有很多基于 Sue Design 定制的 React 脚手架，欢迎进行试用和贡献。
 
 ---
 Title: 如何使用
 URL: https://www.ylib.design/guide/react/use-with-farm-cn.md
 ---
 
-[Farm](https://www.farmfe.org/) 是一个基于 Rust 实现的极速构建引擎，帮助您更快地构建 Web 程序 和 JavaScript 库，本文会尝试使用 `Farm` 创建一个项目，并引入 antd。
+[Farm](https://www.farmfe.org/) 是一个基于 Rust 实现的极速构建引擎，帮助您更快地构建 Web 程序 和 JavaScript 库，本文会尝试使用 `Farm` 创建一个项目，并引入 Sue Design。
 
 ## 安装和初始化
 
@@ -2994,13 +2956,13 @@ $ npm start
 
 此时访问浏览器 http://localhost:9000, 看到 `Farm with React` 的界面就算成功了。
 
-## 引入 antd
+## 引入 Sue Design
 
-现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 antd。
+现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 Sue Design。
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
-修改 `src/main.tsx`，引入 antd 的 Button 组件。
+修改 `src/main.tsx`，引入 Sue Design 的 Button 组件。
 
 ```tsx
 import React from 'react';
@@ -3015,7 +2977,7 @@ export function Main() {
 }
 ```
 
-好了，现在你应该能看到页面上已经有了 antd 的蓝色按钮组件，接下来就可以继续选用其他组件开发应用了。其它开发流程你可以参考 Farm 的[官方文档](https://www.farmfe.org/zh/)。
+好了，现在你应该能看到页面上已经有了 Sue Design 的蓝色按钮组件，接下来就可以继续选用其他组件开发应用了。其它开发流程你可以参考 Farm 的[官方文档](https://www.farmfe.org/zh/)。
 
 ### 自定义主题
 
@@ -3034,39 +2996,39 @@ export function Main() {
 }
 ```
 
-我们现在已经把 antd 组件成功使用 Farm 运行起来了，开始开发你的应用吧！
+我们现在已经把 Sue Design 组件成功使用 Farm 运行起来了，开始开发你的应用吧！
 
 ---
 Title: 如何使用
 URL: https://www.ylib.design/guide/react/use-with-next-cn.md
 ---
 
-[Next.js](https://nextjs.org/) 是目前世界上最流行的 React 服务端同构框架，本文会尝试在 Next.js 创建的工程中使用 `antd` 组件。
+[Next.js](https://nextjs.org/) 是目前世界上最流行的 React 服务端同构框架，本文会尝试在 Next.js 创建的工程中使用 `Sue Design` 组件。
 
 ## 安装和初始化
 
 在开始之前，你可能需要安装 [yarn](https://github.com/yarnpkg/yarn/) 或者 [pnpm](https://pnpm.io/zh/) 或者 [bun](https://bun.sh/)。
 
-<InstallDependencies npm='$ npx create-next-app antd-demo' yarn='$ yarn create next-app antd-demo' pnpm='$ pnpm create next-app antd-demo' bun='$ bun create next-app antd-demo'></InstallDependencies>
+<InstallDependencies npm='$ npx create-next-app sue-design-demo' yarn='$ yarn create next-app sue-design-demo' pnpm='$ pnpm create next-app sue-design-demo' bun='$ bun create next-app sue-design-demo'></InstallDependencies>
 
 工具会自动初始化一个脚手架并安装项目的各种必要依赖，在安装过程中，有一些配置项需要自行选择，如果在过程中出现网络问题，请尝试配置代理，或使用其他 npm registry，例如，你可以切换到淘宝镜像源：`npm config set registry https://registry.npmmirror.com`。
 
 初始化完成后，我们进入项目并启动。
 
 ```bash
-$ cd antd-demo
+$ cd sue-design-demo
 $ npm run dev
 ```
 
 此时使用浏览器访问 http://localhost:3000/ ，看到 NEXT 的 logo 就算成功了。
 
-## 引入 antd
+## 引入 Sue Design
 
-现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 antd。
+现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 Sue Design。
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
-修改 `src/app/page.tsx`，引入 antd 的按钮组件。
+修改 `src/app/page.tsx`，引入 Sue Design 的按钮组件。
 
 ```tsx
 import React from 'react';
@@ -3081,13 +3043,13 @@ const Home = () => (
 export default Home;
 ```
 
-好了，现在你应该能看到页面上已经有了 `antd` 的蓝色按钮组件，接下来就可以继续选用其他组件开发应用了。其他开发流程你可以参考 Next.js 的[官方文档](https://nextjs.org/)。
+好了，现在你应该能看到页面上已经有了 `Sue Design` 的蓝色按钮组件，接下来就可以继续选用其他组件开发应用了。其他开发流程你可以参考 Next.js 的[官方文档](https://nextjs.org/)。
 
-细心的朋友可以发现这时引入的 antd 组件在首屏并没有样式，下面就需要根据 Next.js 的模式来选择不同的 SSR 样式处理方式。
+细心的朋友可以发现这时引入的 Sue Design 组件在首屏并没有样式，下面就需要根据 Next.js 的模式来选择不同的 SSR 样式处理方式。
 
 ## 使用 App Router <Badge>Updated</Badge>
 
-如果你在 Next.js 当中使用了 App Router, 并使用 antd 作为页面组件库，为了让 antd 组件库在你的 Next.js 应用中能够更好的工作，提供更好的用户体验，你可以尝试使用下面的方式将 antd 首屏样式按需抽离并植入到 HTML 中，以避免页面闪动的情况。
+如果你在 Next.js 当中使用了 App Router, 并使用 Sue Design 作为页面组件库，为了让 Sue Design 组件库在你的 Next.js 应用中能够更好的工作，提供更好的用户体验，你可以尝试使用下面的方式将 Sue Design 首屏样式按需抽离并植入到 HTML 中，以避免页面闪动的情况。
 
 1. 安装 `@sue-design/nextjs-registry`
 
@@ -3115,19 +3077,19 @@ export default RootLayout;
 注意: Next.js App Router 当前不支持直接使用 `.` 引入的子组件，如 `<Select.Option />`、`<Typography.Text />` 等，需要从路径引入这些子组件来避免错误。
 :::
 
-更多详细的细节可以参考 [with-nextjs-app-router-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-app-router-inline-style)。
+更多详细的细节可以参考 with-nextjs-app-router-inline-style。
 
 ## 使用 Pages Router
 
-如果你在 Next.js 当中使用了 Pages Router, 并使用 antd 作为页面组件库，为了让 antd 组件库在你的 Next.js 应用中能够更好的工作，提供更好的用户体验，你可以尝试使用下面的方式将 antd 首屏样式按需抽离并植入到 HTML 中，以避免页面闪动的情况。
+如果你在 Next.js 当中使用了 Pages Router, 并使用 Sue Design 作为页面组件库，为了让 Sue Design 组件库在你的 Next.js 应用中能够更好的工作，提供更好的用户体验，你可以尝试使用下面的方式将 Sue Design 首屏样式按需抽离并植入到 HTML 中，以避免页面闪动的情况。
 
 1. 安装 `@sue-design/cssinjs@2.x`
 
 > 开发者注意事项：
 >
-> 请注意，安装 `@sue-design/cssinjs` 时必须确保版本号跟 `antd` 本地的 `node_modules` 中的 `@sue-design/cssinjs` 版本保持一致，否则会出现多个 React 实例，导致无法正确的读取 ctx。（Tips: 你可以通过 `npm ls @sue-design/cssinjs` 命令查看本地版本）
+> 请注意，安装 `@sue-design/cssinjs` 时必须确保版本号跟 `Sue Design` 本地的 `node_modules` 中的 `@sue-design/cssinjs` 版本保持一致，否则会出现多个 React 实例，导致无法正确的读取 ctx。（Tips: 你可以通过 `npm ls @sue-design/cssinjs` 命令查看本地版本）
 >
-> <img width="514" alt="image" src="https://github.com/sue-design/sue-design/assets/49217418/aad6e9e2-62cc-4c89-a0b6-38c592e3c648">
+> <img width="514" alt="image" src="">
 
 <InstallDependencies npm='$ npm install @sue-design/cssinjs --save' yarn='$ yarn add @sue-design/cssinjs' pnpm='$ pnpm install @sue-design/cssinjs --save' bun='$ bun add @sue-design/cssinjs'></InstallDependencies>
 
@@ -3211,7 +3173,7 @@ const App = ({ Component, pageProps }: AppProps) => (
 export default App;
 ```
 
-5. 在页面中使用 antd
+5. 在页面中使用 Sue Design
 
 ```tsx
 import React from 'react';
@@ -3226,14 +3188,14 @@ const Home = () => (
 export default Home;
 ```
 
-更多详细的细节可以参考 [with-nextjs-inline-style](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)。
+更多详细的细节可以参考 with-nextjs-inline-style。
 
 ---
 Title: 如何使用
 URL: https://www.ylib.design/guide/react/use-with-refine-cn.md
 ---
 
-[Refine](https://github.com/refinedev/refine) 是一个为 CRUD 密集型 web 应用设计的 React 元框架。它的核心钩子和组件通过提供认证、访问控制、路由、网络、状态管理和国际化解决方案来简化开发。
+Refine 是一个为 CRUD 密集型 web 应用设计的 React 元框架。它的核心钩子和组件通过提供认证、访问控制、路由、网络、状态管理和国际化解决方案来简化开发。
 
 它通过一个集成包支持 Sue Design，其中包含即用型组件和钩子，将 Refine 与 Sue Design 连接起来。
 
@@ -3254,7 +3216,7 @@ Refine 通过一个简单的路由接口与 Vite、Next.js、Remix、React Nativ
 初始化完成后，我们进入项目并启动。
 
 ```bash
-$ cd antd-demo
+$ cd sue-design-demo
 $ npm run dev
 ```
 
@@ -3304,7 +3266,7 @@ Title: 如何使用
 URL: https://www.ylib.design/guide/react/use-with-rsbuild-cn.md
 ---
 
-[Rsbuild](https://rsbuild.dev/zh) 由 Rspack 驱动的构建工具，本文会尝试使用 `Rsbuild` 创建一个项目，并引入 antd。
+[Rsbuild](https://rsbuild.dev/zh) 由 Rspack 驱动的构建工具，本文会尝试使用 `Rsbuild` 创建一个项目，并引入 Sue Design。
 
 ## 安装和初始化
 
@@ -3325,13 +3287,13 @@ $ npm run dev
 
 此时访问浏览器 http://localhost:3000 ，看到 `Rsbuild with React` 的界面就算成功了。
 
-## 引入 antd
+## 引入 Sue Design
 
-现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 antd。
+现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 Sue Design。
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
-修改 `src/App.tsx`，引入 antd 的 Button 组件。
+修改 `src/App.tsx`，引入 Sue Design 的 Button 组件。
 
 ```tsx
 import React from 'react';
@@ -3346,7 +3308,7 @@ const App: React.FC = () => (
 export default App;
 ```
 
-好了，现在你应该能看到页面上已经有了 antd 的蓝色按钮组件，接下来就可以继续选用其他组件开发应用了。其它开发流程你可以参考 Rsbuild 的[官方文档](https://rsbuild.dev/zh)。
+好了，现在你应该能看到页面上已经有了 Sue Design 的蓝色按钮组件，接下来就可以继续选用其他组件开发应用了。其它开发流程你可以参考 Rsbuild 的[官方文档](https://rsbuild.dev/zh)。
 
 ### 自定义主题
 
@@ -3365,7 +3327,7 @@ const App: React.FC = () => (
 export default App;
 ```
 
-我们现在已经把 antd 组件成功使用 Rsbuild 运行起来了，开始开发你的应用吧！
+我们现在已经把 Sue Design 组件成功使用 Rsbuild 运行起来了，开始开发你的应用吧！
 
 ---
 Title: 如何使用
@@ -3376,7 +3338,7 @@ URL: https://www.ylib.design/guide/react/use-with-umi-cn.md
 
 Umi，中文发音为「乌米」，是可扩展的企业级前端应用框架，也是蚂蚁集团的底层前端框架，已直接或间接地服务了 10000+ 应用。Umi 以路由为基础，同时支持配置式路由和约定式路由，保证路由的功能完备，并以此进行功能扩展。然后配以生命周期完善的插件体系，覆盖从源码到构建产物的每个生命周期，支持各种功能扩展和业务需求。
 
-本文会引导你使用 Umi、Sue Design 和 [Sue Design Pro](https://pro.ant.design/) 从 0 开始创建一个简单应用。
+本文会引导你使用 Umi、Sue Design 和 Sue Design Pro 从 0 开始创建一个简单应用。
 
 ## 初始化项目
 
@@ -3423,10 +3385,10 @@ $ pnpm create umi
 
 ```bash
 $ pnpm i @umijs/plugins -D
-$ pnpm i antd axios @sue-design/pro-components -S
+$ pnpm i @sue/design-web-react axios @sue-design/pro-components -S
 ```
 
-其中 `@umijs/plugins` 是 Umi 的官方插件集，包含了 valtio、react-query、styled-components、locale、access、qiankun 等大量插件，可让用户通过配置的方式一键开启和使用；`antd` 就不用介绍了；`axios` 是请求库；`@sue-design/pro-components` 是用于生成中后台布局的组件。（这里将运行时依赖和编译时依赖分别保存到 dependencies 和 devDependencies，是目前社区推荐的方式）
+其中 `@umijs/plugins` 是 Umi 的官方插件集，包含了 valtio、react-query、styled-components、locale、access、qiankun 等大量插件，可让用户通过配置的方式一键开启和使用；`Sue Design` 就不用介绍了；`axios` 是请求库；`@sue-design/pro-components` 是用于生成中后台布局的组件。（这里将运行时依赖和编译时依赖分别保存到 dependencies 和 devDependencies，是目前社区推荐的方式）
 
 完成后，执行以下命令启动项目。
 
@@ -3641,7 +3603,7 @@ export default function Page() {
 
 ## ProLayout
 
-一个标准的中后台页面，一般都需要一个布局，这个布局很多时候都是高度雷同的，[ProLayout](https://procomponents.ant.design/components/layout/) 封装了常用的菜单、面包屑、页头等功能，提供了一个不依赖的框架且开箱即用的高级布局组件。并且支持  `side`, `mix`, `top`  三种模式，更是内置了菜单选中、菜单生成面包屑、自动设置页面标题的逻辑。
+一个标准的中后台页面，一般都需要一个布局，这个布局很多时候都是高度雷同的，ProLayout 封装了常用的菜单、面包屑、页头等功能，提供了一个不依赖的框架且开箱即用的高级布局组件。并且支持  `side`, `mix`, `top`  三种模式，更是内置了菜单选中、菜单生成面包屑、自动设置页面标题的逻辑。
 
 先修改配置，为每个路由新增 name 字段，用于给 ProLayout 做菜单渲染使用。
 
@@ -3741,36 +3703,36 @@ event - Build index.html
 - 访问  [Umi 官网](https://umijs.org/)
 - 了解  [Umi 的路由](https://umijs.org/docs/guides/routes)
 - 了解比 Umi 集成度更高的  [Umi Max](https://umijs.org/docs/max/introduce)
-- 了解开箱即用的中后台脚手架  [Sue Design Pro](https://pro.ant.design/)
-- 了解高级布局  [ProLayout](https://procomponents.ant.design/components/layout)
-- 了解高级表格  [ProTable](https://procomponents.ant.design/components/table)
+- 了解开箱即用的中后台脚手架  Sue Design Pro
+- 了解高级布局  ProLayout
+- 了解高级表格  ProTable
 
 ---
 Title: 如何使用
 URL: https://www.ylib.design/guide/react/use-with-vite-cn.md
 ---
 
-[Vite](https://cn.vitejs.dev/) 是业界最优秀的 React 应用开发工具之一，本文会尝试在 Vite 创建的工程中使用 `antd` 组件，并自定义 Vite 的配置以满足各类工程化需求。
+[Vite](https://cn.vitejs.dev/) 是业界最优秀的 React 应用开发工具之一，本文会尝试在 Vite 创建的工程中使用 `Sue Design` 组件，并自定义 Vite 的配置以满足各类工程化需求。
 
 ## 安装和初始化
 
 在开始之前，你可能需要安装 [yarn](https://github.com/yarnpkg/yarn/) 或者 [pnpm](https://pnpm.io/zh/) 或者 [bun](https://bun.sh/)。
 
-<InstallDependencies npm='$ npm create vite antd-demo' yarn='$ yarn create vite antd-demo' pnpm='$ pnpm create vite antd-demo' bun='$ bun create vite antd-demo'></InstallDependencies>
+<InstallDependencies npm='$ npm create vite sue-design-demo' yarn='$ yarn create vite sue-design-demo' pnpm='$ pnpm create vite sue-design-demo' bun='$ bun create vite sue-design-demo'></InstallDependencies>
 
 工具会自动初始化一个脚手架并安装 React 项目的各种必要依赖，如果在过程中出现网络问题，请尝试配置代理，或使用其他 npm registry。
 
 然后我们进入项目安装依赖并启动。
 
 ```bash
-$ cd antd-demo
+$ cd sue-design-demo
 $ npm install
 $ npm run dev
 ```
 
 此时使用浏览器访问 http://localhost:5173/ ，看到 `Vite + React` 的界面就算成功了。
 
-## 引入 antd
+## 引入 Sue Design
 
 这是 vite 生成的默认目录结构。
 
@@ -3790,11 +3752,11 @@ $ npm run dev
 └── vite.config.js
 ```
 
-现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 antd。
+现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 Sue Design。
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
-修改 `src/App.js`，引入 antd 的按钮组件。
+修改 `src/App.js`，引入 Sue Design 的按钮组件。
 
 ```jsx
 import React from 'react';
@@ -3809,9 +3771,9 @@ const App = () => (
 export default App;
 ```
 
-好了，现在你应该能看到页面上已经有了 `antd` 的蓝色按钮组件，接下来就可以继续选用其他组件开发应用了。其他开发流程你可以参考 Vite 的[官方文档](https://cn.vitejs.dev/)。
+好了，现在你应该能看到页面上已经有了 `Sue Design` 的蓝色按钮组件，接下来就可以继续选用其他组件开发应用了。其他开发流程你可以参考 Vite 的[官方文档](https://cn.vitejs.dev/)。
 
-我们现在已经把 antd 组件成功运行起来了，开始开发你的应用吧！
+我们现在已经把 Sue Design 组件成功运行起来了，开始开发你的应用吧！
 
 ---
 Title: 字体
@@ -3913,7 +3875,7 @@ URL: https://www.ylib.design/guide/spec/cases-cn.md
 
 从 2015 年 4 月起，Sue Design 在蚂蚁集团中后台产品线迅速推广，对接多条业务线，覆盖系统 800 个以上。定位于中台业务的 Sue Design 兼顾专业和非专业的设计人员，具有学习成本低、上手速度快、实现效果好等特点，并且提供从界面设计到前端开发的全链路生态，可以大大提升设计和开发的效率。
 
-Sue Design 目前在外部也有许多产品实践，如果你的公司和产品从中受益，[欢迎留言](https://github.com/sue-design/sue-design/issues/477)。
+Sue Design 目前在外部也有许多产品实践，如果你的公司和产品从中受益，欢迎留言。
 
 ## 最佳实践
 
@@ -3945,7 +3907,7 @@ OceanBase 是一款真正意义上的云端分布式关系型数据库，而 Oce
 
 Sue Design Pro 是一个企业级中后台前端/设计解决方案，秉承 Sue Design 的设计价值观，致力于在设计规范和基础组件的基础上，继续向上构建，提炼出典型模板/业务组件/配套设计资源，进一步提升企业级中后台产品设计研发过程中的「用户」和「设计者」的体验。
 
-[立即访问](https://pro.ant.design)
+立即访问
 
 ![Sue Design Pro](https://gw.alipayobjects.com/zos/rmsportal/KZIUjJJZTEqMOgBHQkCb.png)
 
@@ -4695,7 +4657,7 @@ URL: https://www.ylib.design/guide/spec/transition-cn.md
 
 ## 自然运动
 
-参见 [Ant Motion 动画语言](https://motion.ant.design/language/basic-cn)。
+参见 Ant Motion 动画语言。
 
 ---
 Title: 布局
@@ -5353,7 +5315,7 @@ URL: https://www.ylib.design/guide/spec/data-list-cn.md
 ### 批量操作
 
 <ImagePreview>
-<img class="preview-img no-padding" src="https://github.com/sue-design/sue-design/assets/10286961/0ed9e155-488b-4114-a3ea-9c9de78d7899">
+<img class="preview-img no-padding" src="">
 </ImagePreview>
 
 当用户勾选条目后，触发批量操作模式，列表工具栏呼出批量操作工具条。
@@ -5514,7 +5476,7 @@ URL: https://www.ylib.design/guide/spec/visualization-page-cn.md
 
 核心数据；指标卡模块；筛选器；图表区；
 
-#### [模板 - 监控](https://preview.pro.ant.design/dashboard/monitor)
+#### 模板 - 监控
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*gbuDRaK1whcAAAAAAAAAAABkARQnAQ">
@@ -7095,7 +7057,7 @@ URL: https://www.ylib.design/guide/spec/research-form-cn.md
 > - 数量 7~ 15 个建议分组；
 > - 数量 >15 个建议使用页签分组。
 
-#### [模板 - 登录](https://preview.pro.ant.design/user/login)
+#### 模板 - 登录
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*ba6DR5U23nAAAAAAAAAAAABkARQnAQ" />
@@ -7103,7 +7065,7 @@ URL: https://www.ylib.design/guide/spec/research-form-cn.md
 
 Sue Design 标准登录模板
 
-#### [模板 - 注册](https://preview.pro.ant.design/user/register)
+#### 模板 - 注册
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*6U_gQ6MbrSYAAAAAAAAAAABkARQnAQ" />
@@ -7251,7 +7213,7 @@ URL: https://www.ylib.design/guide/spec/overview-cn.md
 
 设计模式遵循 Sue Design 设计价值观，并为企业产品中反复出现的设计问题提供通用解决方案。设计者可以直接使用设计模式来完成界面设计，也可以以设计模式为出发点，衍生出更加针对业务的解决方案，以满足个性化的设计需求。
 
-同时，这是一份动态更新的设计文档，您的阅读和反馈是我们前进的动力，[GitHub 反馈地址](https://github.com/sue-design/sue-design/issues)。
+同时，这是一份动态更新的设计文档，您的阅读和反馈是我们前进的动力，GitHub 反馈地址。
 
 ## 框架信息
 
@@ -7270,16 +7232,16 @@ URL: https://www.ylib.design/guide/spec/overview-cn.md
 
 我们与工程师合作，将设计模式转化为可重用的代码，最大限度地提高您的生产力和沟通效率。
 
-- [Sue Design Pro](https://pro.ant.design/)：具有 20 多个模板和 10 多个业务组件的开箱即用解决方案。
+- Sue Design Pro：具有 20 多个模板和 10 多个业务组件的开箱即用解决方案。
 - [React 官方实现](/components/overview-cn)：Sue Design 的 React UI 库拥有 60 多个基础组件。
-- [Axure 设计库](http://library.ant.design/)：代码中包含 Axure 资源包，使您的原型看起来像一个视觉草稿，包括模板、组件等。
+- Axure 设计库：代码中包含 Axure 资源包，使您的原型看起来像一个视觉草稿，包括模板、组件等。
 
 ---
 Title: 设计模式 - 探索
 URL: https://www.ylib.design/guide/spec/research-overview-cn.md
 ---
 
-在探索频道中，将公开我们正在研究完善的设计模式和尚未定稿的内容，其中大部分内容可以使用现有的 antd 组件搭建。当然，也可能存在小部分新的组件还未被开发。开辟探索频道，初心是与用户一起完善 Sue Design，如果你正在使用这些内容，你的反馈可以帮助我们更快优化和迭代，并推动组件尽快进入开发状态。
+在探索频道中，将公开我们正在研究完善的设计模式和尚未定稿的内容，其中大部分内容可以使用现有的 Sue Design 组件搭建。当然，也可能存在小部分新的组件还未被开发。开辟探索频道，初心是与用户一起完善 Sue Design，如果你正在使用这些内容，你的反馈可以帮助我们更快优化和迭代，并推动组件尽快进入开发状态。
 
 [反馈地址](https://www.yuque.com/antdesign/topics) | [阿里内网反馈地址](https://yuque.antfin-inc.com/ui-assets/topics)
 
@@ -7332,7 +7294,7 @@ URL: https://www.ylib.design/guide/spec/detail-page-cn.md
 
 基础详情单页直接平铺所有需要展示的信息，推荐使用这种详情展示方式。
 
-#### [模板 -  基础详情](https://preview.pro.ant.design/profile/basic)
+#### 模板 -  基础详情
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*Z78YSLlHYFUAAAAAAAAAAABkARQnAQ">
@@ -7368,7 +7330,7 @@ URL: https://www.ylib.design/guide/spec/detail-page-cn.md
 
 将信息复杂度较高、相关性较弱的信息拆分为多个部分，并通过 页签 、分步、卡片分区、卡片内分组等形式按照相关性分组，用来处理复杂度较高的详情内容。
 
-#### [模板 -  高级详情](https://preview.pro.ant.design/profile/advanced)
+#### 模板 -  高级详情
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*772pTpKDNkwAAAAAAAAAAABkARQnAQ">
@@ -7534,7 +7496,7 @@ Title: 进阶使用
 URL: https://www.ylib.design/guide/react/common-props-cn.md
 ---
 
-> Tips: 以下通用属性适用于 antd 大部分组件，不支持的组件会单独说明。
+> Tips: 以下通用属性适用于 Sue Design 大部分组件，不支持的组件会单独说明。
 
 | 参数 | 说明 | 类型 | 默认值 |
 | --- | --- | --- | --- |
@@ -7552,12 +7514,12 @@ URL: https://www.ylib.design/guide/react/compatible-style-cn.md
 
 Sue Design 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q=defaults)。默认情况下，我们使用了一些现代 CSS 特性来提高样式的可维护性和可扩展性，这些特性在旧版浏览器中可能不被支持，好在我们可以通过一些降级兼容方案来解决。
 
-| 特性 | antd 版本 | 兼容性 | 最低 Chrome 版本 | 降级兼容方案 |
+| 特性 | Sue Design 版本 | 兼容性 | 最低 Chrome 版本 | 降级兼容方案 |
 | --- | --- | --- | --- | --- |
 | [:where 选择器](https://developer.mozilla.org/en-US/docs/Web/CSS/:where) | `>=5.0.0` | [caniuse](https://caniuse.com/?search=%3Awhere) | Chrome 88 | `<StyleProvider hashPriority="high">` |
 | [CSS 逻辑属性](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Logical_Properties) | `>=5.0.0` | [caniuse](https://caniuse.com/css-logical-props) | Chrome 89 | `<StyleProvider transformers={[legacyLogicalPropertiesTransformer]}>` |
 
-如果你需要兼容旧版浏览器，请根据实际需求使用 `@sue-design/cssinjs` 的 [StyleProvider](https://github.com/sue-design/cssinjs#styleprovider) 降级处理。
+如果你需要兼容旧版浏览器，请根据实际需求使用 `@sue-design/cssinjs` 的 StyleProvider 降级处理。
 
 ## `:where` 选择器
 
@@ -7567,7 +7529,7 @@ Sue Design 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q
 - Chrome 最低支持版本：88
 - 默认启用：是
 
-Sue Design 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优先级，以减少用户升级时额外调整自定义样式的成本，不过 `:where` 语法的[兼容性](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)在低版本浏览器比较差。在某些场景下你如果需要支持旧版浏览器，你可以使用 `@sue-design/cssinjs` 取消默认的降权操作（请注意版本保持与 antd 一致）：
+Sue Design 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优先级，以减少用户升级时额外调整自定义样式的成本，不过 `:where` 语法的[兼容性](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)在低版本浏览器比较差。在某些场景下你如果需要支持旧版浏览器，你可以使用 `@sue-design/cssinjs` 取消默认的降权操作（请注意版本保持与 Sue Design 一致）：
 
 ```tsx
 import { StyleProvider } from '@sue-design/cssinjs';
@@ -7676,7 +7638,7 @@ export default () => (
 - Chrome 最低支持版本：99
 - 默认启用：否
 
-Sue Design 从 `5.17.0` 起支持配置 `layer` 进行统一降权。经过降权后，antd 的样式将始终低于默认的 CSS 选择器优先级，以便于用户进行样式覆盖（请务必注意检查 `@layer` 浏览器兼容性）。StyleProvider 开启 `layer` 时，子元素**必须**包裹 ConfigProvider 以更新图标相关样式：
+Sue Design 从 `5.17.0` 起支持配置 `layer` 进行统一降权。经过降权后，Sue Design 的样式将始终低于默认的 CSS 选择器优先级，以便于用户进行样式覆盖（请务必注意检查 `@layer` 浏览器兼容性）。StyleProvider 开启 `layer` 时，子元素**必须**包裹 ConfigProvider 以更新图标相关样式：
 
 ```tsx | pure
 import { StyleProvider } from '@sue-design/cssinjs';
@@ -7691,7 +7653,7 @@ export default () => (
 );
 ```
 
-antd 的样式会被封装在 `@layer` 中，以降低优先级：
+Sue Design 的样式会被封装在 `@layer` 中，以降低优先级：
 
 ```diff
 ++  @layer antd {
@@ -7703,7 +7665,7 @@ antd 的样式会被封装在 `@layer` 中，以降低优先级：
 
 ⚠️ zeroRuntime 场景注意事项（6.0.0 新增）
 
-当你开启 `zeroRuntime` 时，antd 的样式会通过预构建方式产出为 `sue.css`。如果你同时启用了 `@layer` 降权机制，请务必确保 `sue.css` 也被放入同一 layer（例如 `layer(sue)`），否则其权重会高于 StyleProvider 注入的样式，导致降权失效或覆盖顺序异常。
+当你开启 `zeroRuntime` 时，Sue Design 的样式会通过预构建方式产出为 `sue.css`。如果你同时启用了 `@layer` 降权机制，请务必确保 `sue.css` 也被放入同一 layer（例如 `layer(sue)`），否则其权重会高于 StyleProvider 注入的样式，导致降权失效或覆盖顺序异常。
 
 ```css
 /* global.css / app.css */
@@ -7769,7 +7731,7 @@ export default () => (
 | precision | 转换后的小数点位数 | `number` | 5 |
 | mediaQuery | 是否转换媒体查询中的 px | `boolean` | false |
 
-详细请参考: [px2rem.ts#Options](https://github.com/sue-design/cssinjs/blob/master/src/transformers/px2rem.ts)
+详细请参考: px2rem.ts#Options
 
 ## Shadow DOM 场景
 
@@ -7793,9 +7755,9 @@ root.render(
 
 ## 兼容三方样式库
 
-在某些情况下，你可能需要 antd 与其他样式库共存，比如 `Tailwind CSS`、`Emotion`、`styled-components` 等。不同于传统 CSS 方案，这些三方库往往不太容易通过提升 CSS 选择器优先级的方式覆盖 antd 的样式。你可以通过为 antd 配置 `@layer` 降低其 CSS 选择器权重，同时通过合理安排 `@layer` 顺序来解决样式覆盖问题：
+在某些情况下，你可能需要 Sue Design 与其他样式库共存，比如 `Tailwind CSS`、`Emotion`、`styled-components` 等。不同于传统 CSS 方案，这些三方库往往不太容易通过提升 CSS 选择器优先级的方式覆盖 Sue Design 的样式。你可以通过为 Sue Design 配置 `@layer` 降低其 CSS 选择器权重，同时通过合理安排 `@layer` 顺序来解决样式覆盖问题：
 
-### antd 配置 `@layer`
+### Sue Design 配置 `@layer`
 
 如前所述，使用 StyleProvider 时必须包裹 ConfigProvider 以更新图标相关样式：
 
@@ -7817,7 +7779,7 @@ export default () => (
 
 #### TailwindCSS v3
 
-在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序。让 `tailwind-base` 置于 `antd` 之前：
+在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序。让 `tailwind-base` 置于 `Sue Design` 之前：
 
 ```less
 @layer tailwind-base, antd;
@@ -7831,7 +7793,7 @@ export default () => (
 
 #### TailwindCSS v4
 
-在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序，让 `antd` 置于恰当位置：
+在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序，让 `Sue Design` 置于恰当位置：
 
 ```less
 @layer theme, base, antd, components, utilities;
@@ -7841,7 +7803,7 @@ export default () => (
 
 ### reset.css 和 sue.css
 
-如果你使用了 antd 的 `reset.css` 样式，你需要为其指定 `@layer` 以防止将 antd 降权的样式覆盖。同理，在 `zeroRuntime` 场景下如果你单独引入 `sue.css`，也必须为其添加 `layer(sue)` 以保持层级一致：
+如果你使用了 Sue Design 的 `reset.css` 样式，你需要为其指定 `@layer` 以防止将 Sue Design 降权的样式覆盖。同理，在 `zeroRuntime` 场景下如果你单独引入 `sue.css`，也必须为其添加 `layer(sue)` 以保持层级一致：
 
 ```css
 /* reset.css 和 sue.css 都需要指定 layer */
@@ -7850,19 +7812,19 @@ export default () => (
 /* reset 样式 */
 @import url(@sue/design-spec/reset.css) layer(reset);
 
-/* antd 样式 */
+/* Sue Design 样式 */
 @import url(sue.css) layer(sue);
 ```
 
 这样写可以确保：
 
-- `reset.css` 不会覆盖被降权的 antd 样式
+- `reset.css` 不会覆盖被降权的 Sue Design 样式
 - `sue.css`（zeroRuntime 场景）与 StyleProvider layer 的注入层保持一致
 - 三方样式库 / Tailwind / Emotion 等的层级策略依旧生效
 
 ### 其他 CSS-in-JS 库
 
-当你为 antd 配置完 `@layer` 后，你不需要为其他的 CSS-in-JS 库做任何额外的配置。你的 CSS-in-JS 已经可以完全覆盖 antd 的样式了。
+当你为 Sue Design 配置完 `@layer` 后，你不需要为其他的 CSS-in-JS 库做任何额外的配置。你的 CSS-in-JS 已经可以完全覆盖 Sue Design 的样式了。
 
 ### SSR 场景
 
@@ -7928,7 +7890,7 @@ Sue Design 设计规范和技术上支持灵活的样式定制，以满足业务
 
 
 :::warning
-`ConfigProvider` 对 `message.xxx`、`Modal.xxx`、`notification.xxx` 等静态方法不会生效，原因是在这些方法中，antd 会通过 `ReactDOM.render` 动态创建新的 React 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
+`ConfigProvider` 对 `message.xxx`、`Modal.xxx`、`notification.xxx` 等静态方法不会生效，原因是在这些方法中，Sue Design 会通过 `ReactDOM.render` 动态创建新的 React 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
 
 
 当你需要 context 信息（例如 ConfigProvider 配置的内容）时，可以通过 `Modal.useModal` 方法返回 modal 实体以及 contextHolder 节点，将其插入到你需要获取 context 位置即可。也可通过 [App 包裹组件](/components/app-cn) 简化 useModal 等方法需要手动植入 contextHolder 的问题。
@@ -7971,7 +7933,7 @@ Sue Design 设计规范和技术上支持灵活的样式定制，以满足业务
 
 ### 禁用动画
 
-antd 默认内置了一些组件交互动效让企业级页面更加富有细节，在一些极端场景可能会影响页面交互性能，如需关闭动画可以 `token` 中的 `motion` 修改为 `false`：
+Sue Design 默认内置了一些组件交互动效让企业级页面更加富有细节，在一些极端场景可能会影响页面交互性能，如需关闭动画可以 `token` 中的 `motion` 修改为 `false`：
 
 
 <demo src="./demo/disable-motion.tsx">禁用动画</demo>
@@ -7992,7 +7954,7 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` 包含了所有 antd 组件的样式，但是不会包含 hashed className。如果你希望引入更少的样式，或者因为修改了 `prefix` 等配置无法使用默认的样式，推荐使用 [@sue-design/static-style-extract](https://github.com/sue-design/static-style-extract) 来生成静态样式。
+`@sue/design-web-react/dist/sue.css` 包含了所有 Sue Design 组件的样式，但是不会包含 hashed className。如果你希望引入更少的样式，或者因为修改了 `prefix` 等配置无法使用默认的样式，推荐使用 @sue-design/static-style-extract 来生成静态样式。
 
 ```tsx
 import fs from 'fs';
@@ -8091,7 +8053,7 @@ createRoot(document.getElementById('#app')).render(
 
 ## 基本概念
 
-在 Design Token 中我们提供了一套更加贴合设计的三层结构，将 Design Token 拆解为 Seed Token、Map Token 和 Alias Token 三部分。这三组 Token 并不是简单的分组，而是一个三层的派生关系，由 Seed Token 派生 Map Token，再由 Map Token 派生 Alias Token。在大部分情况下，使用 Seed Token 就可以满足定制主题的需要。但如果您需要更高程度的主题定制，您需要了解 antd 中 Design Token 的生命周期。
+在 Design Token 中我们提供了一套更加贴合设计的三层结构，将 Design Token 拆解为 Seed Token、Map Token 和 Alias Token 三部分。这三组 Token 并不是简单的分组，而是一个三层的派生关系，由 Seed Token 派生 Map Token，再由 Map Token 派生 Alias Token。在大部分情况下，使用 Seed Token 就可以满足定制主题的需要。但如果您需要更高程度的主题定制，您需要了解 Sue Design 中 Design Token 的生命周期。
 
 ### 演变过程
 
@@ -8099,7 +8061,7 @@ createRoot(document.getElementById('#app')).render(
 
 ### 基础变量（Seed Token）
 
-Seed Token 意味着所有设计意图的起源。比如我们可以通过改变 `colorPrimary` 来改变主题色，antd 内部的算法会自动的根据 Seed Token 计算出对应的一系列颜色并应用：
+Seed Token 意味着所有设计意图的起源。比如我们可以通过改变 `colorPrimary` 来改变主题色，Sue Design 内部的算法会自动的根据 Seed Token 计算出对应的一系列颜色并应用：
 
 ```tsx
 const theme = {
@@ -8165,7 +8127,7 @@ const theme = {
 
 | 属性 | 说明 | 类型 | 默认值 |
 | --- | --- | --- | --- |
-| `Component` (可以是任意 antd 组件名，如 `Button`) | 用于修改 Component Token 以及覆盖该组件消费的 Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
+| `Component` (可以是任意 Sue Design 组件名，如 `Button`) | 用于修改 Component Token 以及覆盖该组件消费的 Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
 
 > 组件级别的 `algorithm` 默认为 `false`，此时组件 Token 仅仅会覆盖该组件使用的 token，不会进行派生计算。设置为 `true` 时会继承当前全局算法；也可以和全局的 `algorithm` 一样传入一个或多个算法，这将会针对该组件覆盖全局的算法。
 
@@ -8203,11 +8165,11 @@ Title: 进阶使用
 URL: https://www.ylib.design/guide/react/i18n-cn.md
 ---
 
-`antd` 目前的默认文案是英文，如果需要使用其他语言，可以参考下面的方案。
+`Sue Design` 目前的默认文案是英文，如果需要使用其他语言，可以参考下面的方案。
 
 ## ConfigProvider
 
-antd 提供了一个 React 组件 [ConfigProvider](/components/config-provider-cn) 用于全局配置国际化文案。
+Sue Design 提供了一个 React 组件 [ConfigProvider](/components/config-provider-cn) 用于全局配置国际化文案。
 
 ```jsx
 import zhCN from '@sue/design-web-react/locale/zh_CN';
@@ -8305,37 +8267,36 @@ return (
 
 ## 增加语言包
 
-如果你找不到你需要的语言包，欢迎你在 [英文语言包](https://github.com/sue-design/sue-design/blob/master/components/locale/en_US.ts) 的基础上创建一个新的语言包，并给我们发一个 Pull Request，可以参考 [阿塞拜疆语的 PR](https://github.com/sue-design/sue-design/pull/21387)。
+如果你找不到你需要的语言包，欢迎你在 英文语言包 的基础上创建一个新的语言包，并给我们发一个 Pull Request，可以参考 阿塞拜疆语的 PR。
 
 基本步骤如下：
 
-1. Fork `antd` 并 git clone 到本地，切换到 `feature` 分支，执行一次拉取确保最新，基于 `feature` 分支切换一个新分支，以下工作将在新分支完成。
+1. Fork `Sue Design` 并 git clone 到本地，切换到 `feature` 分支，执行一次拉取确保最新，基于 `feature` 分支切换一个新分支，以下工作将在新分支完成。
 
    ```bash
-   git clone git@github.com:<your organization>/sue-design.git
+   git clone <repository-url>
    cd sue-design/
-   git remote add upstream git@github.com:sue-design/sue-design.git
    git checkout -b <your new branch name> upstream/feature
    ```
 
 2. 为 [@rc-component/picker](https://github.com/react-component/picker) 添加对应语言，参考 [这个](https://github.com/react-component/picker/blob/master/src/locale/en_US.ts)。
 3. 为 [@rc-component/pagination](https://github.com/react-component/pagination) 添加对应语言，参考 [这个](https://github.com/react-component/pagination/blob/master/src/locale/en_US.ts)。
 4. 等待 `@rc-component/picker` 和 `@rc-component/pagination` 发布含上述内容的最低版本。
-5. 参考 [阿塞拜疆语的 PR](https://github.com/sue-design/sue-design/pull/21387) 向 `antd` 发起 PR，完善对应语言的其他内容和更新 `@rc-component/picker` 和 `@rc-component/pagination` 版本。
-6. 在 [index.test.tsx](https://github.com/sue-design/sue-design/blob/master/components/locale/__tests__/index.test.tsx) 添加该语言的测试用例。
+5. 参考 阿塞拜疆语的 PR 向 `Sue Design` 发起 PR，完善对应语言的其他内容和更新 `@rc-component/picker` 和 `@rc-component/pagination` 版本。
+6. 在 index.test.tsx 添加该语言的测试用例。
 7. 更新 snapshot，在这之前或许你还需要先删除 `node_modules` 和 lock 文件 （`yarn.lock` or `package-lock.json`） 并全新安装。
 
    ```bash
    npm run test -- components/locale -u
    ```
 
-8. 更新 [docs/react/i18n.zh-CN.md](https://github.com/sue-design/sue-design/blob/master/docs/react/i18n.zh-CN.md) 和 [docs/react/i18n.zh-CN.md](https://github.com/sue-design/sue-design/blob/master/docs/react/i18n.zh-CN.md)，将对应语言添加到文档列表。
+8. 更新 docs/react/i18n.zh-CN.md 和 docs/react/i18n.zh-CN.md，将对应语言添加到文档列表。
 9. 观察 CI 是否通过，若未通过，根据日志进行修改直至通过。
 10. 万事俱备等待 review 。
 
 ## i18n 项目示例
 
-你可以参考 [Sue Design Pro 国际化文档](https://pro.ant.design/zh-CN/docs/i18n) 查看完整的国际化项目示例。
+你可以参考 Sue Design Pro 国际化文档 查看完整的国际化项目示例。
 
 ---
 Title: 进阶使用
@@ -8344,8 +8305,8 @@ URL: https://www.ylib.design/guide/react/server-side-rendering-cn.md
 
 服务端渲染样式有两种方案，它们各有优缺点：
 
-- **内联样式**：在渲染时无需额外请求样式文件，好处是减少额外的网络请求，缺点则是会使得 HTML 体积增大，影响首屏渲染速度，相关讨论参考：[#39891](https://github.com/sue-design/sue-design/issues/39891)
-- **整体导出**：提前烘焙 antd 组件样式为 css 文件，在页面中时引入。好处是打开任意页面时如传统 css 方案一样都会复用同一套 css 文件以命中缓存，缺点是如果页面中存在多主题，则需要额外进行烘焙
+- **内联样式**：在渲染时无需额外请求样式文件，好处是减少额外的网络请求，缺点则是会使得 HTML 体积增大，影响首屏渲染速度，相关讨论参考：#39891
+- **整体导出**：提前烘焙 Sue Design 组件样式为 css 文件，在页面中时引入。好处是打开任意页面时如传统 css 方案一样都会复用同一套 css 文件以命中缓存，缺点是如果页面中存在多主题，则需要额外进行烘焙
 
 ## 内联样式
 
@@ -8473,7 +8434,7 @@ fs.writeFileSync(outputPath, css);
 
 你可以选择在启动开发命令或编译前执行这个脚本，运行上述脚本将会在当前项目的指定（如： public 目录）目录下直接生成一个全量的 sue.css 文件。
 
-以 Next.js 为例（[参考示例](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)）：
+以 Next.js 为例（参考示例）：
 
 ```json
 // package.json
@@ -8568,7 +8529,7 @@ const cssText = extractStyle((node) => (
 ));
 ```
 
-更多`static-style-extract`的实现细节请看：[static-style-extract](https://github.com/sue-design/static-style-extract)。
+更多`static-style-extract`的实现细节请看：static-style-extract。
 
 ## 按需抽取
 
@@ -8675,7 +8636,7 @@ export default class MyDocument extends Document {
 }
 ```
 
-演示示例请看：[按需抽取样式示例](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-generate-css-on-demand)
+演示示例请看：按需抽取样式示例
 
 ---
 Title: 进阶使用
@@ -8688,7 +8649,7 @@ Sue Design 默认使用 [Day.js](https://day.js.org) 来处理时间日期问题
 
 第一种方法是使用 `generatePicker`（或 `generateCalendar`）辅助创建 Picker 组件。
 
-我们先初始化一个 antd demo，你可以参考 [脚手架指南](https://u.ant.design/guide) 进行构建，也可以直接从这里开始[init antd](https://github.com/xiaohuoni/antd4-generate-picker/commit/47fec964e36d48bd15760f8f5abcb9655c259aa6)
+我们先初始化一个 Sue Design demo，你可以参考脚手架指南进行构建，也可以直接从这里开始。
 
 ### DatePicker.tsx
 
@@ -8772,7 +8733,7 @@ export { default as TimePicker } from './TimePicker';
 
 ## antd-moment-webpack-plugin
 
-我们还提供另一种实现方式。使用 `@sue-design/moment-webpack-plugin` 插件，无需对现有代码做任何修改直接替换成 `Moment.js`。请参考 [@sue-design/moment-webpack-plugin](https://github.com/sue-design/antd-moment-webpack-plugin)。
+我们还提供另一种实现方式。使用 `@sue-design/moment-webpack-plugin` 插件，无需对现有代码做任何修改直接替换成 `Moment.js`。请参考 @sue-design/moment-webpack-plugin。
 
 ```js
 // webpack-config.js
@@ -8786,7 +8747,7 @@ module.exports = {
 
 ## 使用 date-fns
 
-[date-fns](https://date-fns.org/) 目前支持和 dayjs 类似的自定义组件方法，区别在于使用的参数类型不同，在 antd 4.5.0 以上版本提供支持。
+[date-fns](https://date-fns.org/) 目前支持和 dayjs 类似的自定义组件方法，区别在于使用的参数类型不同，在 Sue Design 4.5.0 以上版本提供支持。
 
 做一个简单的例子：
 
@@ -8807,7 +8768,7 @@ export default MyDatePicker;
 
 ## 使用 luxon
 
-自 `antd 5.4.0` 起，可以使用 [luxon](https://moment.github.io/luxon/) 代替 dayjs 并支持同样的功能，但它与 dayjs 有一些差异，我们将在下面解释：
+自 `Sue Design 5.4.0` 起，可以使用 [luxon](https://moment.github.io/luxon/) 代替 dayjs 并支持同样的功能，但它与 dayjs 有一些差异，我们将在下面解释：
 
 ### 执行
 
@@ -9270,13 +9231,13 @@ URL: https://www.ylib.design/components/affix-cn.md
 
 从性能角度考虑，我们只监听容器滚动事件。如果希望任意滚动，你可以在窗体添加滚动监听：<https://codesandbox.io/s/stupefied-maxwell-ophqnm?file=/index.js>
 
-相关 issue：[#3938](https://github.com/sue-design/sue-design/issues/3938) [#5642](https://github.com/sue-design/sue-design/issues/5642) [#16120](https://github.com/sue-design/sue-design/issues/16120)
+相关 issue：#3938 #5642 #16120
 
 ### Affix 在水平滚动容器中使用时， 元素 `left` 位置不正确。 {#faq-horizontal-scroll}
 
 Affix 一般只适用于单向滚动的区域，只支持在垂直滚动容器中使用。如果希望在水平容器中使用，你可以考虑使用 原生 `position: sticky` 实现。
 
-相关 issue: [#29108](https://github.com/sue-design/sue-design/issues/29108)
+相关 issue: #29108
 
 ---
 Title: Alert
@@ -9434,7 +9395,7 @@ URL: https://www.ylib.design/components/anchor-cn.md
 
 出于页面性能优化考虑，锚点跳转的实现方式从 `window.location.href` 调整为 `window.history.pushState/replaceState`。由于 `pushState/replaceState` 不会触发页面重载，因此浏览器不会自动更新 `:target` 伪类的匹配状态。可以手动构造完整URL：`href = window.location.origin + window.location.pathname + '#xxx'` 来解决这问题。
 
-相关issues：[#53143](https://github.com/sue-design/sue-design/issues/53143) [#54255](https://github.com/sue-design/sue-design/issues/54255)
+相关issues：#53143 #54255
 
 ---
 Title: App
@@ -9444,7 +9405,7 @@ URL: https://www.ylib.design/components/app-cn.md
 ## 何时使用 {#when-to-use}
 
 - 提供可消费 React context 的 `message.xxx`、`Modal.xxx`、`notification.xxx` 的静态方法，可以简化 useMessage 等方法需要手动植入 `contextHolder` 的问题。
-- 提供基于 `.ant-app` 的默认重置样式，解决原生元素没有 antd 规范样式的问题。
+- 提供基于 `.ant-app` 的默认重置样式，解决原生元素没有 Sue Design 规范样式的问题。
 
 ## 代码演示 {#examples}
 
@@ -9556,7 +9517,7 @@ export default () => {
 
 通用属性参考：[通用属性](/docs/react/common-props)
 
-> 自 `antd@5.1.0` 版本开始提供该组件。
+> 自 `Sue Design@5.1.0` 版本开始提供该组件。
 
 ### App
 
@@ -9671,7 +9632,7 @@ URL: https://www.ylib.design/components/auto-complete-cn.md
 
 请使用 `onChange` 进行受控管理。`onSearch` 触发于搜索输入，与 `onChange` 时机不同。此外，点击选项时也不会触发 `onSearch` 事件。
 
-相关 issue：[#18230](https://github.com/sue-design/sue-design/issues/18230) [#17916](https://github.com/sue-design/sue-design/issues/17916)
+相关 issue：#18230 #17916
 
 ### 为何 options 为空时，受控 open 展开不会显示下拉菜单？ {#faq-empty-options-controlled-open}
 
@@ -10163,12 +10124,12 @@ URL: https://www.ylib.design/components/calendar-cn.md
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | fullCellRender | 自定义单元格的内容 | function(current: dayjs, info: { prefixCls: string, originNode: React.ReactElement, today: dayjs, range?: 'start' \| 'end', type: PanelMode, locale?: Locale, subType?: 'hour' \| 'minute' \| 'second' \| 'meridiem' }) => React.ReactNode | - | 5.4.0 | × |
 | defaultValue | 默认展示的日期 | [dayjs](https://day.js.org/) | - |  | × |
-| disabledDate | 不可选择的日期，参数为当前 `value`，注意使用时[不要直接修改](https://github.com/sue-design/sue-design/issues/30987) | (currentDate: Dayjs) => boolean | - |  | × |
+| disabledDate | 不可选择的日期，参数为当前 `value`，注意使用时不要直接修改 | (currentDate: Dayjs) => boolean | - |  | × |
 | fullscreen | 是否全屏显示 | boolean | true |  | × |
 | showWeek | 是否显示周数列 | boolean | false | 5.23.0 | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | headerRender | 自定义头部内容 | function(object:{value: Dayjs, type: 'year' \| 'month', onChange: f(), onTypeChange: f()}) | - |  | × |
-| locale | 国际化配置 | object | [(默认配置)](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json) |  | × |
+| locale | 国际化配置 | object | (默认配置) |  | × |
 | mode | 初始模式 | `month` \| `year` | `month` |  | × |
 | validRange | 设置可以显示的日期 | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | - |  | × |
 | value | 展示日期 | [dayjs](https://day.js.org/) | - |  | × |
@@ -10361,7 +10322,7 @@ URL: https://www.ylib.design/components/carousel-cn.md
 
 ### 如何自定义箭头？ {#faq-add-custom-arrows}
 
-可参考 [#12479](https://github.com/sue-design/sue-design/issues/12479)。
+可参考 #12479。
 
 ---
 Title: Cascader
@@ -10457,7 +10418,7 @@ URL: https://www.ylib.design/components/cascader-cn.md
 | autoClearSearchValue | 是否在选中项后清空搜索框，只在 `multiple` 为 `true` 时有效 | boolean | true | 5.9.0 |
 | filter | 接收 `inputValue` `path` 两个参数，当 `path` 符合筛选条件时，应返回 true，反之则返回 false | function(inputValue, path): boolean | - |  |
 | limit | 搜索结果展示数量 | number \| false | 50 |  |
-| matchInputWidth | 搜索结果列表是否与输入框同宽（[效果](https://github.com/sue-design/sue-design/issues/25779)） | boolean | true |  |
+| matchInputWidth | 搜索结果列表是否与输入框同宽（效果） | boolean | true |  |
 | render | 用于渲染 filter 后的选项 | function(inputValue, path): ReactNode | - |  |
 | sort | 用于排序 filter 后的选项 | function(a, b, inputValue) | - |  |
 | searchValue | 设置搜索的值，需要与 `showSearch` 配合使用 | string | - | 4.17.0 |
@@ -10701,7 +10662,7 @@ URL: https://www.ylib.design/components/color-picker-cn.md
 
 通用属性参考：[通用属性](/docs/react/common-props)
 
-> 自 `antd@5.5.0` 版本开始提供该组件。
+> 自 `Sue Design@5.5.0` 版本开始提供该组件。
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | :-- | :-- | :-- | :-- | :-- | --- |
@@ -10822,16 +10783,16 @@ export default Demo;
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
-| componentDisabled | 设置 antd 组件禁用状态 | boolean | - | 4.21.0 |
-| componentSize | 设置 antd 组件大小 | `small` \| `medium` \| `large` | - |  |
+| componentDisabled | 设置 Sue Design 组件禁用状态 | boolean | - | 4.21.0 |
+| componentSize | 设置 Sue Design 组件大小 | `small` \| `medium` \| `large` | - |  |
 | csp | 设置 [Content Security Policy](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/CSP) 配置 | { nonce: string } | - |  |
 | direction | 设置文本展示方向。 [示例](#config-provider-demo-direction) | `ltr` \| `rtl` | `ltr` |  |
 | getPopupContainer | 弹出框（Select, Tooltip, Menu 等等）渲染父节点，默认渲染到 body 上。 | `(trigger?: HTMLElement) => HTMLElement \| ShadowRoot` | () => document.body |  |
 | getTargetContainer | 配置 Affix、Anchor 滚动监听容器。 | `() => HTMLElement \| Window \| ShadowRoot` | () => window | 4.2.0 |
 | iconPrefixCls | 设置图标统一样式前缀 | string | `anticon` | 4.11.0 |
-| locale | 语言包配置，语言包可到 [antd/locale](https://unpkg.com/antd/locale/) 目录下寻找 | object | - |  |
+| locale | 语言包配置，语言包可到 [Sue Design/locale](https://unpkg.com/Sue Design/locale/) 目录下寻找 | object | - |  |
 | popupMatchSelectWidth | 下拉菜单和选择器同宽。默认将设置 `min-width`，当值小于选择框宽度时会被忽略。`false` 时会关闭虚拟滚动 | boolean \| number | - | 5.5.0 |
-| popupOverflow | Select 类组件弹层展示逻辑，默认为可视区域滚动，可配置成滚动区域滚动 | 'viewport' \| 'scroll' <InlinePopover previewURL="https://user-images.githubusercontent.com/5378891/230344474-5b9f7e09-0a5d-49e8-bae8-7d2abed6c837.png"></InlinePopover> | 'viewport' | 5.5.0 |
+| popupOverflow | Select 类组件弹层展示逻辑，默认为可视区域滚动，可配置成滚动区域滚动 | 'viewport' \| 'scroll' <InlinePopover previewURL="/demo/tour.svg"></InlinePopover> | 'viewport' | 5.5.0 |
 | prefixCls | 设置统一样式前缀 | string | `ant` |  |
 | renderEmpty | 自定义组件空状态。参考 [空状态](/components/empty-cn) | function(componentName: string): ReactNode | - |  |
 | theme | 设置主题，参考 [定制主题](/docs/react/customize-theme-cn) | [Theme](/docs/react/customize-theme-cn#theme) | - | 5.0.0 |
@@ -10871,8 +10832,8 @@ const {
 
 | 返回值 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
-| componentDisabled | antd 组件禁用状态 | boolean | - | 5.3.0 |
-| componentSize | antd 组件大小状态 | `small` \| `medium` \| `large` | - | 5.3.0 |
+| componentDisabled | Sue Design 组件禁用状态 | boolean | - | 5.3.0 |
+| componentSize | Sue Design 组件大小状态 | `small` \| `medium` \| `large` | - | 5.3.0 |
 
 ### 组件配置 {#component-config}
 
@@ -10971,9 +10932,9 @@ const {
 
 ### 配置 `getPopupContainer` 导致 Modal 报错？ {#faq-get-popup-container}
 
-相关 issue：<https://github.com/sue-design/sue-design/issues/19974>
+相关 issue：<
 
-当如下全局设置 `getPopupContainer` 为触发节点的 parentNode 时，由于 Modal 的用法不存在 `triggerNode`，这样会导致 `triggerNode is undefined` 的报错，需要增加一个[判断条件](https://github.com/afc163/feedback-antd/commit/3e4d1ad1bc1a38460dc3bf3c56517f737fe7d44a)。
+当如下全局设置 `getPopupContainer` 为触发节点的 parentNode 时，由于 Modal 的用法不存在 `triggerNode`，这样会导致 `triggerNode is undefined` 的报错，需要增加一个判断条件。
 
 ```diff
  <ConfigProvider
@@ -10995,9 +10956,9 @@ const {
 
 ### Vite 生产模式打包后国际化 locale 设置不生效？ {#faq-vite-locale-not-work}
 
-相关 issue：[#39045](https://github.com/sue-design/sue-design/issues/39045)
+相关 issue：#39045
 
-由于 Vite 生产模式下打包与开发模式不同，cjs 格式的文件会多一层，需要 `zhCN.default` 来获取。推荐 Vite 用户直接从 `antd/es/locale` 目录下引入 esm 格式的 locale 文件。
+由于 Vite 生产模式下打包与开发模式不同，cjs 格式的文件会多一层，需要 `zhCN.default` 来获取。推荐 Vite 用户直接从 `Sue Design/es/locale` 目录下引入 esm 格式的 locale 文件。
 
 ### prefixCls 优先级(前者被后者覆盖) {#faq-prefixcls-priority}
 
@@ -11118,9 +11079,9 @@ URL: https://www.ylib.design/components/date-picker-cn.md
 
 ### 国际化配置
 
-默认配置为 en-US，如果你需要设置其他语言，推荐在入口处使用我们提供的国际化组件，详见：[ConfigProvider 国际化](https://ant.design/components/config-provider-cn/)。
+默认配置为 en-US，如果你需要设置其他语言，推荐在入口处使用我们提供的国际化组件，详见：ConfigProvider 国际化。
 
-如有特殊需求（仅修改单一组件的语言），请使用 locale 参数，参考：[默认配置](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json)。
+如有特殊需求（仅修改单一组件的语言），请使用 locale 参数，参考：默认配置。
 
 ```jsx
 // 默认语言为 en-US，如果你需要设置其他语言，推荐在入口文件全局设置 locale
@@ -11161,7 +11122,7 @@ dayjs.locale('zh-cn');
 | preserveInvalidOnBlur | 失去焦点是否要清空输入框内无效内容 | boolean | false | 5.14.0 | × |
 | getPopupContainer | 定义浮层的容器，默认为 body 上新建 div | function(trigger) | - |  | × |
 | inputReadOnly | 设置输入框为只读（避免在移动设备上打开虚拟键盘） | boolean | false |  | × |
-| locale | 国际化配置 | object | [默认配置](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json) |  | × |
+| locale | 国际化配置 | object | 默认配置 |  | × |
 | minDate | 最小日期，同样会限制面板的切换范围 | dayjs | - | 5.14.0 | × |
 | maxDate | 最大日期，同样会限制面板的切换范围 | dayjs | - | 5.14.0 | × |
 | mode | 日期面板的状态（[设置后无法选择年份/月份？](/docs/react/faq#当我指定了-datepickerrangepicker-的-mode-属性后点击后无法选择年份月份)） | `time` \| `date` \| `month` \| `year` \| `decade` | - |  | × |
@@ -11340,7 +11301,7 @@ export type FormatType =
 
 ### 如何修改周的起始日？ {#faq-week-start-day}
 
-请使用正确的[语言包](/docs/react/i18n-cn)（[#5605](https://github.com/sue-design/sue-design/issues/5605)），或者修改 dayjs 的 `locale` 配置：<https://codesandbox.io/s/dayjs-day-of-week-x9tuj2?file=/demo.tsx>
+请使用正确的[语言包](/docs/react/i18n-cn)（#5605），或者修改 dayjs 的 `locale` 配置：<https://codesandbox.io/s/dayjs-day-of-week-x9tuj2?file=/demo.tsx>
 
 ```js
 import dayjs from 'dayjs';
@@ -11357,7 +11318,7 @@ dayjs.updateLocale('zh-cn', {
 
 ### 为何使用 `panelRender` 时，原来面板无法切换？ {#faq-panel-render-switch}
 
-当你通过 `panelRender` 动态改变层级结构时，会使得原本的 Panel 被当做新的节点删除并创建。这使得其原本的状态会被重置，保持结构稳定即可。详情请参考 [#27263](https://github.com/sue-design/sue-design/issues/27263)。
+当你通过 `panelRender` 动态改变层级结构时，会使得原本的 Panel 被当做新的节点删除并创建。这使得其原本的状态会被重置，保持结构稳定即可。详情请参考 #27263。
 
 ### 如何理解禁用时间日期？ {#faq-disabled-date-time}
 
@@ -11440,7 +11401,7 @@ const items: DescriptionsProps['items'] = [
 | bordered | 是否展示边框 | boolean | false |  | × |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 5.23.0 |
 | colon | 配置 `Descriptions.Item` 的 `colon` 的默认值。表示是否显示 label 后面的冒号 | boolean | true |  | × |
-| column | 一行的 `DescriptionItems` 数量，可以写成像素值或支持响应式的对象写法 `{ xs: 8, sm: 16, md: 24}` | number \| [Record<Breakpoint, number>](https://github.com/sue-design/sue-design/blob/84ca0d23ae52e4f0940f20b0e22eabe743f90dca/components/descriptions/index.tsx#L111C21-L111C56) | 3 |  | × |
+| column | 一行的 `DescriptionItems` 数量，可以写成像素值或支持响应式的对象写法 `{ xs: 8, sm: 16, md: 24}` | number \| Record<Breakpoint, number> | 3 |  | × |
 | extra | 描述列表的操作区域，显示在右上方 | ReactNode | - | 4.5.0 | × |
 | items | 描述列表项内容 | [DescriptionsItem](#descriptionitem)[] | - | 5.8.0 | × |
 | layout | 描述布局 | `horizontal` \| `vertical` | `horizontal` |  | × |
@@ -11665,7 +11626,7 @@ URL: https://www.ylib.design/components/dropdown-cn.md
 
 ### Dropdown 在水平方向超出屏幕时会被挤压该怎么办？ {#faq-dropdown-squeezed}
 
-你可以通过 `width: max-content` 来解决这个问题，参考 [#43025](https://github.com/sue-design/sue-design/issues/43025#issuecomment-1594394135)。
+你可以通过 `width: max-content` 来解决这个问题，参考 #43025。
 
 ---
 Title: EditableText
@@ -11843,12 +11804,12 @@ URL: https://www.ylib.design/components/empty-cn.md
   .site-empty-buildIn-simple {
     width: 55px;
     height: 35px;
-    background-image: url("https://user-images.githubusercontent.com/507615/54591679-b0ceb580-4a65-11e9-925c-ad15b4eae93d.png");
+    background-image: url("/demo/tour.svg");
   }
   .site-empty-buildIn-default {
     width: 121px;
     height: 116px;
-    background-image: url("https://user-images.githubusercontent.com/507615/54591670-ac0a0180-4a65-11e9-846c-e55ffce0fe7b.png");
+    background-image: url("/demo/tour.svg");
   }
 </style>
 
@@ -11886,7 +11847,7 @@ URL: https://www.ylib.design/components/flex-cn.md
 
 ## API
 
-> 自 `antd@5.10.0` 版本开始提供该组件。Flex 组件默认行为在水平模式下，为向上对齐，在垂直模式下，为拉伸对齐，你可以通过属性进行调整。
+> 自 `Sue Design@5.10.0` 版本开始提供该组件。Flex 组件默认行为在水平模式下，为向上对齐，在垂直模式下，为拉伸对齐，你可以通过属性进行调整。
 
 通用属性参考：[通用属性](/docs/react/common-props)
 
@@ -11943,7 +11904,7 @@ URL: https://www.ylib.design/components/float-button-cn.md
 
 通用属性参考：[通用属性](/docs/react/common-props)
 
-> 自 `antd@5.0.0` 版本开始提供该组件。
+> 自 `Sue Design@5.0.0` 版本开始提供该组件。
 
 ### 共同的 API
 
@@ -12064,7 +12025,7 @@ URL: https://www.ylib.design/components/form-cn.md
 | --- | --- | --- | --- | --- | --- |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - |  | 6.0.0 |
 | colon | 配置 Form.Item 的 `colon` 的默认值。表示是否显示 label 后面的冒号 (只有在属性 layout 为 horizontal 时有效) | boolean | true |  | 4.18.0 |
-| disabled | 设置表单组件禁用，仅对 antd 组件有效 | boolean | false | 4.21.0 | × |
+| disabled | 设置表单组件禁用，仅对 Sue Design 组件有效 | boolean | false | 4.21.0 | × |
 | component | 设置 Form 渲染元素，为 `false` 则不创建 DOM 节点 | ComponentType \| false | form |  | × |
 | fields | 通过状态管理（如 redux）控制表单字段，如非强需求不推荐使用。查看[示例](#form-demo-global-state) | [FieldData](#fielddata)\[] | - |  | × |
 | form | 经 `Form.useForm()` 创建的 form 控制实例，不提供时会自动创建 | [FormInstance](#forminstance) | - |  | × |
@@ -12077,11 +12038,11 @@ URL: https://www.ylib.design/components/form-cn.md
 | name | 表单名称，会作为表单字段 `id` 前缀使用 | string | - |  | × |
 | preserve | 当字段被删除时保留字段值。你可以通过 `getFieldsValue(true)` 来获取保留字段值 | boolean | true | 4.4.0 | × |
 | requiredMark | 必选样式，可以切换为必选或者可选展示样式。此为 Form 配置，Form.Item 无法单独配置 | boolean \| `optional` \| ((label: ReactNode, info: { required: boolean }) => ReactNode) | true | `renderProps`: 5.9.0 | 4.8.0 |
-| scrollToFirstError | 提交失败自动滚动到第一个错误字段 | boolean \| [Options](https://github.com/stipsan/scroll-into-view-if-needed/tree/ece40bd9143f48caf4b99503425ecb16b0ad8249#options) \| { focus: boolean } | false | focus: 5.24.0 | 5.2.0 |
-| size | 设置字段组件的尺寸（仅限 antd 组件） | `small` \| `medium` \| `large` | - |  | × |
+| scrollToFirstError | 提交失败自动滚动到第一个错误字段 | boolean \| Options \| { focus: boolean } | false | focus: 5.24.0 | 5.2.0 |
+| size | 设置字段组件的尺寸（仅限 Sue Design 组件） | `small` \| `medium` \| `large` | - |  | × |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | tooltip | 配置提示属性 | [TooltipProps](/components/tooltip-cn#api) & { icon?: ReactNode } | - | 6.3.0 | 6.3.0 |
-| validateMessages | 验证提示模板，说明[见下](#validatemessages) | [ValidateMessages](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134) | - |  | 4.0.0 |
+| validateMessages | 验证提示模板，说明[见下](#validatemessages) | ValidateMessages | - |  | 4.0.0 |
 | validateTrigger | 统一设置字段触发验证的时机 | string \| string\[] | `onChange` | 4.3.0 | × |
 | variant | 表单内控件变体 | `outlined` \| `borderless` \| `filled` \| `underlined` | `outlined` | 5.13.0 \| `underlined`: 5.24.0 | 5.19.0 |
 | wrapperCol | 需要为输入控件设置布局样式时，使用该属性，用法同 labelCol | [object](/components/grid-cn#col) | - |  | × |
@@ -12095,7 +12056,7 @@ URL: https://www.ylib.design/components/form-cn.md
 
 ### validateMessages
 
-Form 为验证提供了[默认的错误提示信息](https://github.com/sue-design/sue-design/blob/6234509d18bac1ac60fbb3f92a5b2c6a6361295a/components/locale/en_US.ts#L88-L134)，你可以通过配置 `validateMessages` 属性，修改对应的提示模板。一种常见的使用方式，是配置国际化提示信息：
+Form 为验证提供了默认的错误提示信息，你可以通过配置 `validateMessages` 属性，修改对应的提示模板。一种常见的使用方式，是配置国际化提示信息：
 
 ```jsx
 const validateMessages = {
@@ -12178,7 +12139,7 @@ Form 通过增量更新方式，只更新被修改的字段相关组件以达到
 
 当 `shouldUpdate` 为 `true` 时，Form 的任意变化都会使该 Form.Item 重新渲染。这对于自定义渲染一些区域十分有帮助，要注意 Form.Item 里包裹的子组件必须由函数返回，否则 `shouldUpdate` 不会起作用：
 
-相关issue：[#34500](https://github.com/sue-design/sue-design/issues/34500)
+相关issue：#34500
 
 ```jsx
 <Form.Item shouldUpdate>
@@ -12315,7 +12276,7 @@ Form.List 渲染表单相关操作函数。
 | isFieldTouched | 检查对应字段是否被用户操作过 | (name: [NamePath](#namepath)) => boolean |  |
 | isFieldValidating | 检查对应字段是否正在校验 | (name: [NamePath](#namepath)) => boolean |  |
 | resetFields | 重置一组字段到 `initialValues` | (fields?: [NamePath](#namepath)\[]) => void |  |
-| scrollToField | 滚动到对应字段位置 | (name: [NamePath](#namepath), options: [ScrollOptions](https://github.com/stipsan/scroll-into-view-if-needed/tree/ece40bd9143f48caf4b99503425ecb16b0ad8249#options) \| { focus: boolean }) => void | focus: 5.24.0 |
+| scrollToField | 滚动到对应字段位置 | (name: [NamePath](#namepath), options: ScrollOptions \| { focus: boolean }) => void | focus: 5.24.0 |
 | setFields | 设置一组字段状态 | (fields: [FieldData](#fielddata)\[]) => void |  |
 | setFieldValue | 设置表单的值（该值将直接传入 form store 中并且**重置错误信息**。如果你不希望传入对象被修改，请克隆后传入） | (name: [NamePath](#namepath), value: any) => void | 4.22.0 |
 | setFieldsValue | 设置表单的值（该值将直接传入 form store 中并且**重置错误信息**。如果你不希望传入对象被修改，请克隆后传入）。如果你只想修改 Form.List 中单项值，请通过 `setFieldValue` 进行指定 | (values) => void |  |
@@ -12574,7 +12535,7 @@ type Rule = RuleConfig | ((form: FormInstance) => RuleConfig);
 
 ### Segmented 为什么不能被 Form `disabled` 禁用? {#faq-segmented-cannot-disabled}
 
-Segmented 设计上为数据展示类组件，而非表单控件组件。虽然它可以作为类似 Radio 的表单控件使用，但并非为此设计。因而行为上更类似于 Tabs 组件，不会被 Form 的 `disabled` 所禁用。相关讨论参考 [#54749](https://github.com/sue-design/sue-design/pull/54749#issuecomment-3797737096)。
+Segmented 设计上为数据展示类组件，而非表单控件组件。虽然它可以作为类似 Radio 的表单控件使用，但并非为此设计。因而行为上更类似于 Tabs 组件，不会被 Form 的 `disabled` 所禁用。相关讨论参考 #54749。
 
 ### Switch、Checkbox 为什么不能绑定数据？ {#faq-switch-checkbox-binding}
 
@@ -12647,7 +12608,7 @@ const MyInput = ({
 
 ### 为什么 Form.List 不支持 `label` 还需要使用 ErrorList 展示错误？ {#faq-form-list-no-label}
 
-Form.List 本身是 renderProps，内部样式非常自由。因而默认配置 `label` 和 `error` 节点很难与之配合。如果你需要 antd 样式的 `label`，可以通过外部包裹 Form.Item 来实现。
+Form.List 本身是 renderProps，内部样式非常自由。因而默认配置 `label` 和 `error` 节点很难与之配合。如果你需要 Sue Design 样式的 `label`，可以通过外部包裹 Form.Item 来实现。
 
 ### 为什么 Form.Item 的 `dependencies` 对 Form.List 下的字段没有效果？ {#faq-dependencies-form-list}
 
@@ -12676,7 +12637,7 @@ React 中异步更新会导致受控组件交互行为异常。当用户交互�
 
 1. 使用了自定义表单控件
 
-类似问题：[#28370](https://github.com/sue-design/sue-design/issues/28370) [#27994](https://github.com/sue-design/sue-design/issues/27994)
+类似问题：#28370 #27994
 
 从 `5.17.0` 版本开始，滑动操作将优先使用表单控件元素所转发的 ref 元素。因此，在考虑自定义组件支持校验滚动时，请优先考虑将其转发给表单控件元素。
 
@@ -12728,7 +12689,7 @@ const MyInput = (props) => (
 
 ### 为什么表单点击 label 会更改组件状态？ {#faq-label-click-change}
 
-> 相关 issue：[#47031](https://github.com/sue-design/sue-design/issues/47031),[#43175](https://github.com/sue-design/sue-design/issues/43175), [#52152](https://github.com/sue-design/sue-design/issues/52152)
+> 相关 issue：#47031,#43175, #52152
 
 表单 label 使用 [HTML label](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/label) 元素来包裹表单控件，从而实现点击 label 时聚焦到对应控件。这是 label 元素的原生行为，用于提升可访问性和用户体验，这种标准交互模式能让用户更容易操作表单控件。如果你不希望这种行为，可通过 `htmlFor={null}` 属性解除关联，通常不建议这样做。
 
@@ -12741,7 +12702,7 @@ const MyInput = (props) => (
 
 ### 有更多参考文档吗？ {#faq-more-docs}
 
-- 你可以阅读[《antd v4 Form 使用心得》](https://zhuanlan.zhihu.com/p/375753910)获得一些使用帮助以及建议。
+- 你可以阅读[《Sue Design v4 Form 使用心得》](https://zhuanlan.zhihu.com/p/375753910)获得一些使用帮助以及建议。
 - 想在 DatePicker、Switch 也使用 before、after？可以参考[《如何优雅的对 Form.Item 的 children 增加 before、after》](https://zhuanlan.zhihu.com/p/422752055)。
 - 优雅的 Form + Modal 结合使用方案[《如何优雅的使用 Form + Modal》](https://zhuanlan.zhihu.com/p/388222294)。
 
@@ -12797,7 +12758,7 @@ URL: https://www.ylib.design/components/grid-cn.md
 Sue Design 的布局组件若不能满足你的需求，你也可以直接使用社区的优秀布局组件：
 
 - [react-flexbox-grid](https://roylee0704.github.io/react-flexbox-grid/)
-- [react-blocks](https://github.com/whoisandy/react-blocks/)
+- react-blocks
 
 ### Row
 
@@ -13305,7 +13266,7 @@ URL: https://www.ylib.design/components/input-number-cn.md
 
 ## 注意事项 {#notes}
 
-根据相关问题 [#21158](https://github.com/sue-design/sue-design/issues/21158)、[#17344](https://github.com/sue-design/sue-design/issues/17344)、[#9421](https://github.com/sue-design/sue-design/issues/9421) 以及 [关于 number 输入框的文档](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/input/number)，社区似乎不支持在 `<Input />` 属性中原生包含 `type="number"`，因此请根据需要自行添加，并注意强烈建议使用服务端验证，因为客户端验证可能被高级用户修改。
+根据相关问题 #21158、#17344、#9421 以及 [关于 number 输入框的文档](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/input/number)，社区似乎不支持在 `<Input />` 属性中原生包含 `type="number"`，因此请根据需要自行添加，并注意强烈建议使用服务端验证，因为客户端验证可能被高级用户修改。
 
 ## FAQ
 
@@ -13880,7 +13841,7 @@ message.config({
 
 ### 为什么 message 不能获取 context、redux 的内容和 ConfigProvider 的 `locale/prefixCls/theme` 等配置？ {#faq-context-redux}
 
-直接调用 message 方法，antd 会通过 `ReactDOM.render` 动态创建新的 React 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
+直接调用 message 方法，Sue Design 会通过 `ReactDOM.render` 动态创建新的 React 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
 
 当你需要 context 信息（例如 ConfigProvider 配置的内容）时，可以通过 `message.useMessage` 方法会返回 `api` 实体以及 `contextHolder` 节点。将其插入到你需要获取 context 位置即可：
 
@@ -14105,7 +14066,7 @@ Modal 在关闭时会将内容进行 memo 从而避免关闭过程中的内容�
 
 ### 为什么 Modal 方法不能获取 context、redux 的内容和 ConfigProvider `locale/prefixCls/theme` 等配置？ {#faq-context-redux}
 
-直接调用 Modal 方法，antd 会通过 `ReactDOM.render` 动态创建新的 React 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
+直接调用 Modal 方法，Sue Design 会通过 `ReactDOM.render` 动态创建新的 React 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
 
 当你需要 context 信息（例如 ConfigProvider 配置的内容）时，可以通过 `Modal.useModal` 方法会返回 `modal` 实体以及 `contextHolder` 节点。将其插入到你需要获取 context 位置即可：
 
@@ -14265,7 +14226,7 @@ notification.config({
 
 ### 为什么 notification 不能获取 context、redux 的内容和 ConfigProvider 的 `locale/prefixCls/theme` 等配置？ {#faq-context-redux}
 
-直接调用 notification 方法，antd 会通过 `ReactDOM.render` 动态创建新的 React 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
+直接调用 notification 方法，Sue Design 会通过 `ReactDOM.render` 动态创建新的 React 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
 
 当你需要 context 信息（例如 ConfigProvider 配置的内容）时，可以通过 `notification.useNotification` 方法会返回 `api` 实体以及 `contextHolder` 节点。将其插入到你需要获取 context 位置即可：
 
@@ -14612,7 +14573,7 @@ URL: https://www.ylib.design/components/qr-code-cn.md
 
 通用属性参考：[通用属性](/docs/react/common-props)
 
-> 自 `antd@5.1.0` 版本开始提供该组件。
+> 自 `Sue Design@5.1.0` 版本开始提供该组件。
 
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider-cn#component-config) |
 | :-- | :-- | :-- | :-- | :-- | --- |
@@ -14840,7 +14801,7 @@ Title: Segmented
 URL: https://www.ylib.design/components/segmented-cn.md
 ---
 
-自 `antd@4.20.0` 版本开始提供该组件。
+自 `Sue Design@4.20.0` 版本开始提供该组件。
 
 ## 何时使用 {#when-to-use}
 
@@ -14866,7 +14827,7 @@ URL: https://www.ylib.design/components/segmented-cn.md
 
 通用属性参考：[通用属性](/docs/react/common-props)
 
-> 自 `antd@4.20.0` 版本开始提供该组件。
+> 自 `Sue Design@4.20.0` 版本开始提供该组件。
 
 ### Segmented
 
@@ -15310,7 +15271,7 @@ URL: https://www.ylib.design/components/space-cn.md
 
 - 适合行内元素的水平间距。
 - 可以设置各种水平对齐方式。
-- 需要表单组件之间紧凑连接且合并边框时，使用 Space.Compact（自 `antd@4.24.0` 版本开始提供该组件）。
+- 需要表单组件之间紧凑连接且合并边框时，使用 Space.Compact（自 `Sue Design@4.24.0` 版本开始提供该组件）。
 
 ### 与 Flex 组件的区别 {#difference-with-flex-component}
 
@@ -15373,7 +15334,7 @@ URL: https://www.ylib.design/components/space-cn.md
 
 ### Space.Addon
 
-> 自 antd@5.29.0 版本开始提供该组件。
+> 自 Sue Design@5.29.0 版本开始提供该组件。
 
 用于在紧凑布局中创建自定义单元格。
 
@@ -15708,7 +15669,7 @@ const columns = [
 ## 相关推荐 {#promotion}
 
 - [Kitchen Sketch 插件 💎](https://kitchen.alipay.com/)：设计师神器，两步自动生成 Sue Design 表格组件。
-- [ProTable](https://procomponents.ant.design/components/table) 高级表格：在 `antd` Table 之上扩展了更多便捷易用的功能，内置搜索、筛选、刷新等常用表格行为，并为多种类型数据展示提供了内置格式化。
+- ProTable 高级表格：在 `Sue Design` Table 之上扩展了更多便捷易用的功能，内置搜索、筛选、刷新等常用表格行为，并为多种类型数据展示提供了内置格式化。
 - [S2](https://s2.antv.vision/zh) 多维交叉分析表格：[AntV S2 和 Antd Table 有什么区别？](https://zhuanlan.zhihu.com/p/494995642)
 
 ## 代码演示 {#examples}
@@ -15775,7 +15736,7 @@ const columns = [
 | footer | 表格尾部 | function(currentPageData) | - |  | × |
 | getPopupContainer | 设置表格内各类浮层的渲染节点，如筛选菜单 | (triggerNode) => HTMLElement | () => TableHtmlElement |  | × |
 | loading | 页面是否加载中 | boolean \| [Spin Props](/components/spin-cn#api) | false |  | × |
-| locale | 默认文案设置，目前包括排序、过滤、空数据文案 | object | [默认值](https://github.com/sue-design/sue-design/blob/6dae4a7e18ad1ba193aedd5ab6867e1d823e2aa4/components/locale/zh_CN.tsx#L20-L37) |  | × |
+| locale | 默认文案设置，目前包括排序、过滤、空数据文案 | object | 默认值 |  | × |
 | pagination | 分页器，参考[配置项](#pagination)或 [pagination](/components/pagination-cn) 文档，设为 false 时不展示和进行分页 | object \| `false` | - |  | × |
 | rowClassName | 表格行的类名 | function(record, index): string | - |  | × |
 | rowKey | 表格行 key 的取值，可以是字符串或一个函数 | string \| function(record): string | `key` |  | `string`: 6.0.0，`function`: 6.1.0 |
@@ -15841,7 +15802,7 @@ const columns = [
 | filterResetToDefaultFilteredValue | 点击重置按钮的时候，是否恢复默认筛选值 | boolean | false |  |
 | defaultSortOrder | 默认排序顺序 | `ascend` \| `descend` | - |  |
 | ellipsis | 超过宽度将自动省略，暂不支持和排序筛选一起使用。<br />设置为 `true` 或 `{ showTitle?: boolean }` 时，表格布局将变成 `tableLayout="fixed"`。 | boolean \| { showTitle?: boolean } | false | showTitle: 4.3.0 |
-| filterDropdown | 可以自定义筛选菜单，此函数只负责渲染图层，需要自行编写各种交互 | ReactNode \| (props: [FilterDropdownProps](https://github.com/sue-design/sue-design/blob/ecc54dda839619e921c0ace530408871f0281c2a/components/table/interface.tsx#L79)) => ReactNode | - |  |
+| filterDropdown | 可以自定义筛选菜单，此函数只负责渲染图层，需要自行编写各种交互 | ReactNode \| (props: FilterDropdownProps) => ReactNode | - |  |
 | filtered | 标识数据是否经过过滤，筛选图标会高亮 | boolean | false |  |
 | filteredValue | 筛选的受控属性，外界可用此控制列的筛选状态，值为已筛选的 value 数组 | string\[] | - |  |
 | filterIcon | 自定义 filter 图标。 | ReactNode \| (filtered: boolean) => ReactNode | false |  |
@@ -15854,7 +15815,7 @@ const columns = [
 | fixed | （IE 下无效）列是否固定，可选 `true` (等效于 `'start'`) `'start'` `'end'` | boolean \| string | false |  |
 | key | React 需要的 key，如果已经设置了唯一的 `dataIndex`，可以忽略这个属性 | string | - |  |
 | render | 生成复杂数据的渲染函数，参数分别为当前单元格的值，当前行数据，行索引 | (value: V, record: T, index: number): ReactNode | - |  |
-| responsive | 响应式 breakpoint 配置列表。未设置则始终可见。 | [Breakpoint](https://github.com/sue-design/sue-design/blob/015109b42b85c63146371b4e32b883cf97b088e8/components/_util/responsiveObserve.ts#L1)\[] | - | 4.2.0 |
+| responsive | 响应式 breakpoint 配置列表。未设置则始终可见。 | Breakpoint\[] | - | 4.2.0 |
 | rowScope | 设置列范围 | `row` \| `rowgroup` | - | 5.1.0 |
 | shouldCellUpdate | 自定义单元格渲染时机 | (record, prevRecord) => boolean | - | 4.3.0 |
 | showSorterTooltip | 表头显示下一次排序的 tooltip 提示, 覆盖 table 中 `showSorterTooltip` | boolean \| [Tooltip props](/components/tooltip-cn/#api) & `{target?: 'full-header' \| 'sorter-icon' }` | { target: 'full-header' } | 5.16.0 |
@@ -15863,7 +15824,7 @@ const columns = [
 | sortOrder | 排序的受控属性，外界可用此控制列的排序，可设置为 `ascend` `descend` `null` | `ascend` \| `descend` \| null | - |  |
 | sortIcon | 自定义 sort 图标 | (props: { sortOrder }) => ReactNode | - | 5.6.0 |
 | title | 列头显示文字（函数用法 `3.10.0` 后支持） | ReactNode \| ({ sortColumns, filters }) => ReactNode | - |  |
-| width | 列宽度（[指定了也不生效？](https://github.com/sue-design/sue-design/issues/13825#issuecomment-449889241)） | string \| number | - |  |
+| width | 列宽度（指定了也不生效？） | string \| number | - |  |
 | minWidth | 最小列宽度，只在 `tableLayout="auto"` 时有效 | number | - | 5.21.0 |
 | hidden | 隐藏列 | boolean | false | 5.13.0 |
 | onCell | 设置单元格属性 | function(record, rowIndex) | - |  |
@@ -16044,7 +16005,7 @@ React DevTools 在分析复杂表格时可能带来额外开销，尤其是行�
 
 ### 如何自定义渲染可选列的勾选框（比如增加 Tooltip）？ {#faq-custom-checkbox-render}
 
-自 `4.1.0` 起，可以通过 [rowSelection](https://ant.design/components/table-cn/#rowselection) 的 `renderCell` 属性控制，可以参考此处 [Demo](https://codesandbox.io/s/table-row-tooltip-v79j2v) 实现展示 Tooltip 需求或其他自定义的需求。
+自 `4.1.0` 起，可以通过 rowSelection 的 `renderCell` 属性控制，可以参考此处 [Demo](https://codesandbox.io/s/table-row-tooltip-v79j2v) 实现展示 Tooltip 需求或其他自定义的需求。
 
 ### 为什么 components.body.wrapper 或 components.body.row 在 virtual 开启时会报错？ {#faq-virtual-wrapper-ref}
 
@@ -16537,7 +16498,7 @@ export default () => (
 
 请确保 `Tooltip` 的子元素能接受 `onMouseEnter`、`onMouseLeave`、`onPointerEnter`、`onPointerLeave`、`onFocus`、`onClick` 事件。
 
-请查看 https://github.com/sue-design/sue-design/issues/15909
+请查看 
 
 ### 为何 Tooltip 的内容在关闭时不会更新？ {#faq-content-not-update}
 
@@ -16552,7 +16513,7 @@ Tooltip 默认在关闭时会缓存内容，以防止内容更新时出现闪烁
 <img alt="no blink" height="50" src="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*KVx7QLOYwVsAAAAAAAAAAAAADrJ8AQ/original" />
 </div>
 
-如果需要在关闭时也更新内容，可以设置 `fresh` 属性（例如 [#44830](https://github.com/sue-design/sue-design/issues/44830) 中的场景）：
+如果需要在关闭时也更新内容，可以设置 `fresh` 属性（例如 #44830 中的场景）：
 
 ```jsx
 <Tooltip open={user} title={user?.name} fresh />
@@ -16684,7 +16645,7 @@ URL: https://www.ylib.design/components/transfer-cn.md
 | --- | --- | --- | --- | --- | --- |
 | actions | 操作文案集合，顺序从上至下。当为字符串数组时使用默认的按钮，当为 ReactNode 数组时直接使用自定义元素 | ReactNode\[] | \[`>`, `<`] | 6.0.0 | × |
 | classNames | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), string> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), string> | - | 6.0.0 | 6.0.0 |
-| dataSource | 数据源，其中的数据将会被渲染到左边一栏中，`targetKeys` 中指定的除外 | [RecordType extends TransferItem = TransferItem](https://github.com/sue-design/sue-design/blob/1bf0bab2a7bc0a774119f501806e3e0e3a6ba283/components/transfer/index.tsx#L12)\[] | \[] |  | × |
+| dataSource | 数据源，其中的数据将会被渲染到左边一栏中，`targetKeys` 中指定的除外 | RecordType extends TransferItem = TransferItem\[] | \[] |  | × |
 | disabled | 是否禁用 | boolean | false |  | × |
 | selectionsIcon | 自定义下拉菜单图标 | React.ReactNode |  | 5.8.0 | 5.14.0 |
 | filterOption | 根据搜索内容进行筛选，接收 `inputValue` `option` `direction` 三个参数，(`direction` 自5.9.0+支持)，当 `option` 符合筛选条件时，应返回 true，反之则返回 false | (inputValue, option, direction: `left` \| `right`): boolean | - |  | × |
@@ -17110,10 +17071,10 @@ URL: https://www.ylib.design/components/upload-cn.md
 | defaultFileList | 默认已经上传的文件列表 | object\[] | - |  | × |
 | directory | 支持上传文件夹（[caniuse](https://caniuse.com/#feat=input-file-directory)） | boolean | false |  | × |
 | disabled | 是否禁用。对于自定义 Upload children 时，请同时将 `disabled` 属性传给 child node，以确保禁用状态的渲染效果保持一致 | boolean | false |  | × |
-| fileList | 已经上传的文件列表（受控），使用此参数时，如果遇到 `onChange` 只调用一次的问题，请参考 [#2423](https://github.com/sue-design/sue-design/issues/2423) | [UploadFile](#uploadfile)\[] | - |  | × |
+| fileList | 已经上传的文件列表（受控），使用此参数时，如果遇到 `onChange` 只调用一次的问题，请参考 #2423 | [UploadFile](#uploadfile)\[] | - |  | × |
 | headers | 设置上传的请求头部，IE10 以上有效 | object | - |  | × |
 | iconRender | 自定义显示 icon | (file: UploadFile, listType?: UploadListType) => ReactNode | - |  | × |
-| isImageUrl | 自定义缩略图是否使用 &lt;img /> 标签进行显示 | (file: UploadFile) => boolean | [(内部实现)](https://github.com/sue-design/sue-design/blob/4ad5830eecfb87471cd8ac588c5d992862b70770/components/upload/utils.tsx#L47-L68) |  | × |
+| isImageUrl | 自定义缩略图是否使用 &lt;img /> 标签进行显示 | (file: UploadFile) => boolean | (内部实现) |  | × |
 | itemRender | 自定义上传列表项 | (originNode: ReactElement, file: UploadFile, fileList: object\[], actions: { download: function, preview: function, remove: function }) => React.ReactNode | - | 4.16.0 | × |
 | listType | 上传列表的内建样式，支持四种基本样式 `text`, `picture`, `picture-card` 和 `picture-circle` | string | `text` | `picture-circle`(5.2.0+) | × |
 | maxCount | 限制上传数量。当为 1 时，始终用最新上传的文件代替当前文件 | number | - | 4.10.0 | × |
@@ -17231,7 +17192,7 @@ URL: https://www.ylib.design/components/upload-cn.md
 
 ### 服务端如何实现？ {#faq-server-implement}
 
-- 服务端上传接口实现可以参考 [jQuery-File-Upload](https://github.com/blueimp/jQuery-File-Upload/wiki#server-side)。
+- 服务端上传接口实现可以参考 jQuery-File-Upload。
 - 如果要做本地 mock 可以参考这个 [express 的例子](https://github.com/react-component/upload/blob/211979fdaa2c7896b6496df7061a0cfc0fc5434e/server.js)。
 
 ### 如何显示下载链接？ {#faq-show-download-link}
@@ -17252,16 +17213,16 @@ URL: https://www.ylib.design/components/upload-cn.md
 
 ### 为何有时 Chrome 点击 Upload 无法弹出文件选择框？ {#faq-chrome-file-picker}
 
-与 `antd` 无关，原生上传也会失败。请重启 `Chrome` 浏览器，让其完成升级工作。
+与 `Sue Design` 无关，原生上传也会失败。请重启 `Chrome` 浏览器，让其完成升级工作。
 
-<img alt="点击 Chrome 重启启动按钮" src="https://github.com/sue-design/sue-design/assets/507615/1509b25f-4cd3-41b2-9415-90394ad08273" width="800" />
+<img alt="点击 Chrome 重启启动按钮" src="" width="800" />
 
 相关 `issue`：
 
-- [#48007](https://github.com/sue-design/sue-design/issues/48007)
-- [#32672](https://github.com/sue-design/sue-design/issues/32672)
-- [#32913](https://github.com/sue-design/sue-design/issues/32913)
-- [#33988](https://github.com/sue-design/sue-design/issues/33988)
+- #48007
+- #32672
+- #32913
+- #33988
 
 ### 文件夹上传在 Safari 仍然可以选中文件? {#faq-safari-folder-upload}
 
@@ -17298,7 +17259,7 @@ URL: https://www.ylib.design/components/watermark-cn.md
 
 通用属性参考：[通用属性](/docs/react/common-props)
 
-> 自 `antd@5.1.0` 版本开始提供该组件。
+> 自 `Sue Design@5.1.0` 版本开始提供该组件。
 
 ### Watermark
 
@@ -17403,6 +17364,6 @@ Title: 组件总览
 URL: https://www.ylib.design/components/overview-cn.md
 ---
 
-`antd` 为 Web 应用提供了丰富的基础 UI 组件，我们还将持续探索企业级应用的最佳 UI 实践。除了官方组件，我们也提供了[社区精选组件](/docs/react/recommendation-cn)作为必要的补充，另外如果您是内网用户，欢迎尝试使用 [TechUI](https://techui.alipay.com)。
+`Sue Design` 为 Web 应用提供了丰富的基础 UI 组件，我们还将持续探索企业级应用的最佳 UI 实践。除了官方组件，我们也提供了[社区精选组件](/docs/react/recommendation-cn)作为必要的补充，另外如果您是内网用户，欢迎尝试使用 [TechUI](https://techui.alipay.com)。
 
 <ComponentOverview></ComponentOverview>

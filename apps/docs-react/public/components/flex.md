@@ -21,7 +21,7 @@
 
 ## API
 
-> This component is available since `antd@5.10.0`. The default behavior of Flex in horizontal mode is to align upward, In vertical mode, aligns the stretch, You can adjust this via properties.
+> This component is available since `Sue Design@5.10.0`. The default behavior of Flex in horizontal mode is to align upward, In vertical mode, aligns the stretch, You can adjust this via properties.
 
 Common props ref：[Common props](/docs/react/common-props)
 

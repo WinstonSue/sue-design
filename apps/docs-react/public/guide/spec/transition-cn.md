@@ -66,4 +66,4 @@
 
 ## 自然运动
 
-参见 [Ant Motion 动画语言](https://motion.ant.design/language/basic-cn)。
+参见 Ant Motion 动画语言。

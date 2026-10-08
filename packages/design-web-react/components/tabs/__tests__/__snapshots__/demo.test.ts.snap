@@ -3,30 +3,30 @@
 exports[`renders components/tabs/demo/animated.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-checked="true"
-        class="ant-switch css-var-test-id ant-switch-checked"
+        class="sue-switch css-var-test-id sue-switch-checked"
         role="switch"
         type="button"
       >
         <div
-          class="ant-switch-handle"
+          class="sue-switch-handle"
         />
         <span
-          class="ant-switch-inner"
+          class="sue-switch-inner"
         >
           <span
-            class="ant-switch-inner-checked"
+            class="sue-switch-inner-checked"
           >
             inkBar
           </span>
           <span
-            class="ant-switch-inner-unchecked"
+            class="sue-switch-inner-unchecked"
           >
             inkBar
           </span>
@@ -34,27 +34,27 @@ Array [
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-checked="true"
-        class="ant-switch css-var-test-id ant-switch-checked"
+        class="sue-switch css-var-test-id sue-switch-checked"
         role="switch"
         type="button"
       >
         <div
-          class="ant-switch-handle"
+          class="sue-switch-handle"
         />
         <span
-          class="ant-switch-inner"
+          class="sue-switch-inner"
         >
           <span
-            class="ant-switch-inner-checked"
+            class="sue-switch-inner-checked"
           >
             tabPane
           </span>
           <span
-            class="ant-switch-inner-unchecked"
+            class="sue-switch-inner-unchecked"
           >
             tabPane
           </span>
@@ -63,27 +63,27 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-tabs ant-tabs-top css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -91,12 +91,12 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="2"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -104,12 +104,12 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="3"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -117,25 +117,25 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -156,14 +156,14 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-top ant-tabs-body-animated"
+        class="sue-tabs-body sue-tabs-body-top sue-tabs-body-animated"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           style="height:200px;box-shadow:0 0 3px rgba(255, 0, 0, 0.5)"
           tabindex="0"
@@ -178,27 +178,27 @@ Array [
 
 exports[`renders components/tabs/demo/basic.tsx correctly 1`] = `
 <div
-  class="ant-tabs ant-tabs-top css-var-test-id ant-tabs-css-var"
+  class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
 >
   <div
     aria-orientation="horizontal"
-    class="ant-tabs-nav"
+    class="sue-tabs-nav"
     role="tablist"
   >
     <div
-      class="ant-tabs-nav-wrap"
+      class="sue-tabs-nav-wrap"
     >
       <div
-        class="ant-tabs-nav-list"
+        class="sue-tabs-nav-list"
         style="transform:translate(0px, 0px)"
       >
         <div
-          class="ant-tabs-tab ant-tabs-tab-active"
+          class="sue-tabs-tab sue-tabs-tab-active"
           data-node-key="1"
         >
           <div
             aria-selected="true"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="0"
           >
@@ -206,12 +206,12 @@ exports[`renders components/tabs/demo/basic.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-tab"
+          class="sue-tabs-tab"
           data-node-key="2"
         >
           <div
             aria-selected="false"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="-1"
           >
@@ -219,12 +219,12 @@ exports[`renders components/tabs/demo/basic.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-tab"
+          class="sue-tabs-tab"
           data-node-key="3"
         >
           <div
             aria-selected="false"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="-1"
           >
@@ -232,25 +232,25 @@ exports[`renders components/tabs/demo/basic.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+          class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
         />
       </div>
     </div>
     <div
-      class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+      class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
     >
       <button
         aria-controls="null-more-popup"
         aria-expanded="false"
         aria-haspopup="listbox"
-        class="ant-tabs-nav-more"
+        class="sue-tabs-nav-more"
         id="null-more"
         style="visibility:hidden;order:1"
         type="button"
       >
         <span
           aria-label="ellipsis"
-          class="anticon anticon-ellipsis"
+          class="sue-icon sue-icon-ellipsis"
           role="img"
         >
           <svg
@@ -271,14 +271,14 @@ exports[`renders components/tabs/demo/basic.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-tabs-body-holder"
+    class="sue-tabs-body-holder"
   >
     <div
-      class="ant-tabs-body ant-tabs-body-top"
+      class="sue-tabs-body sue-tabs-body-top"
     >
       <div
         aria-hidden="false"
-        class="ant-tabs-content ant-tabs-content-active"
+        class="sue-tabs-content sue-tabs-content-active"
         role="tabpanel"
         tabindex="0"
       >
@@ -291,27 +291,27 @@ exports[`renders components/tabs/demo/basic.tsx correctly 1`] = `
 
 exports[`renders components/tabs/demo/card.tsx correctly 1`] = `
 <div
-  class="ant-tabs ant-tabs-top ant-tabs-card css-var-test-id ant-tabs-css-var"
+  class="sue-tabs sue-tabs-top sue-tabs-card css-var-test-id sue-tabs-css-var"
 >
   <div
     aria-orientation="horizontal"
-    class="ant-tabs-nav"
+    class="sue-tabs-nav"
     role="tablist"
   >
     <div
-      class="ant-tabs-nav-wrap"
+      class="sue-tabs-nav-wrap"
     >
       <div
-        class="ant-tabs-nav-list"
+        class="sue-tabs-nav-list"
         style="transform:translate(0px, 0px)"
       >
         <div
-          class="ant-tabs-tab ant-tabs-tab-active"
+          class="sue-tabs-tab sue-tabs-tab-active"
           data-node-key="1"
         >
           <div
             aria-selected="true"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="0"
           >
@@ -319,12 +319,12 @@ exports[`renders components/tabs/demo/card.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-tab"
+          class="sue-tabs-tab"
           data-node-key="2"
         >
           <div
             aria-selected="false"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="-1"
           >
@@ -332,12 +332,12 @@ exports[`renders components/tabs/demo/card.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-tab"
+          class="sue-tabs-tab"
           data-node-key="3"
         >
           <div
             aria-selected="false"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="-1"
           >
@@ -345,25 +345,25 @@ exports[`renders components/tabs/demo/card.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+          class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
         />
       </div>
     </div>
     <div
-      class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+      class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
     >
       <button
         aria-controls="null-more-popup"
         aria-expanded="false"
         aria-haspopup="listbox"
-        class="ant-tabs-nav-more"
+        class="sue-tabs-nav-more"
         id="null-more"
         style="visibility:hidden;order:1"
         type="button"
       >
         <span
           aria-label="ellipsis"
-          class="anticon anticon-ellipsis"
+          class="sue-icon sue-icon-ellipsis"
           role="img"
         >
           <svg
@@ -384,14 +384,14 @@ exports[`renders components/tabs/demo/card.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-tabs-body-holder"
+    class="sue-tabs-body-holder"
   >
     <div
-      class="ant-tabs-body ant-tabs-body-top"
+      class="sue-tabs-body sue-tabs-body-top"
     >
       <div
         aria-hidden="false"
-        class="ant-tabs-content ant-tabs-content-active"
+        class="sue-tabs-content sue-tabs-content-active"
         role="tabpanel"
         tabindex="0"
       >
@@ -407,27 +407,27 @@ exports[`renders components/tabs/demo/card-top.tsx correctly 1`] = `
   class="acss-1pyw6lr"
 >
   <div
-    class="ant-tabs ant-tabs-top ant-tabs-card css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-top sue-tabs-card css-var-test-id sue-tabs-css-var"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -435,12 +435,12 @@ exports[`renders components/tabs/demo/card-top.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="2"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -448,12 +448,12 @@ exports[`renders components/tabs/demo/card-top.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="3"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -461,25 +461,25 @@ exports[`renders components/tabs/demo/card-top.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -500,14 +500,14 @@ exports[`renders components/tabs/demo/card-top.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-top"
+        class="sue-tabs-body sue-tabs-body-top"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           tabindex="0"
         >
@@ -535,27 +535,27 @@ exports[`renders components/tabs/demo/card-top.tsx correctly 1`] = `
 
 exports[`renders components/tabs/demo/centered.tsx correctly 1`] = `
 <div
-  class="ant-tabs ant-tabs-top ant-tabs-centered css-var-test-id ant-tabs-css-var"
+  class="sue-tabs sue-tabs-top sue-tabs-centered css-var-test-id sue-tabs-css-var"
 >
   <div
     aria-orientation="horizontal"
-    class="ant-tabs-nav"
+    class="sue-tabs-nav"
     role="tablist"
   >
     <div
-      class="ant-tabs-nav-wrap"
+      class="sue-tabs-nav-wrap"
     >
       <div
-        class="ant-tabs-nav-list"
+        class="sue-tabs-nav-list"
         style="transform:translate(0px, 0px)"
       >
         <div
-          class="ant-tabs-tab ant-tabs-tab-active"
+          class="sue-tabs-tab sue-tabs-tab-active"
           data-node-key="1"
         >
           <div
             aria-selected="true"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="0"
           >
@@ -563,12 +563,12 @@ exports[`renders components/tabs/demo/centered.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-tab"
+          class="sue-tabs-tab"
           data-node-key="2"
         >
           <div
             aria-selected="false"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="-1"
           >
@@ -576,12 +576,12 @@ exports[`renders components/tabs/demo/centered.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-tab"
+          class="sue-tabs-tab"
           data-node-key="3"
         >
           <div
             aria-selected="false"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="-1"
           >
@@ -589,25 +589,25 @@ exports[`renders components/tabs/demo/centered.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+          class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
         />
       </div>
     </div>
     <div
-      class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+      class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
     >
       <button
         aria-controls="null-more-popup"
         aria-expanded="false"
         aria-haspopup="listbox"
-        class="ant-tabs-nav-more"
+        class="sue-tabs-nav-more"
         id="null-more"
         style="visibility:hidden;order:1"
         type="button"
       >
         <span
           aria-label="ellipsis"
-          class="anticon anticon-ellipsis"
+          class="sue-icon sue-icon-ellipsis"
           role="img"
         >
           <svg
@@ -628,14 +628,14 @@ exports[`renders components/tabs/demo/centered.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-tabs-body-holder"
+    class="sue-tabs-body-holder"
   >
     <div
-      class="ant-tabs-body ant-tabs-body-top"
+      class="sue-tabs-body sue-tabs-body-top"
     >
       <div
         aria-hidden="false"
-        class="ant-tabs-content ant-tabs-content-active"
+        class="sue-tabs-content sue-tabs-content-active"
         role="tabpanel"
         tabindex="0"
       >
@@ -650,29 +650,29 @@ exports[`renders components/tabs/demo/component-token.tsx correctly 1`] = `
 Array [
   <div>
     <div
-      class="ant-tabs ant-tabs-top css-var-test-id ant-tabs-css-var"
+      class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
       style="margin-bottom:32px"
     >
       <div
         aria-orientation="horizontal"
-        class="ant-tabs-nav"
+        class="sue-tabs-nav"
         role="tablist"
       >
         <div
-          class="ant-tabs-nav-wrap"
+          class="sue-tabs-nav-wrap"
         >
           <div
-            class="ant-tabs-nav-list"
+            class="sue-tabs-nav-list"
             style="transform:translate(0px, 0px)"
           >
             <div
-              class="ant-tabs-tab ant-tabs-tab-active"
+              class="sue-tabs-tab sue-tabs-tab-active"
               data-node-key="1"
             >
               <div
                 aria-disabled="false"
                 aria-selected="true"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="0"
               >
@@ -680,13 +680,13 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab"
+              class="sue-tabs-tab"
               data-node-key="2"
             >
               <div
                 aria-disabled="false"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="-1"
               >
@@ -694,38 +694,38 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab ant-tabs-tab-disabled"
+              class="sue-tabs-tab sue-tabs-tab-disabled"
               data-node-key="3"
             >
               <div
                 aria-disabled="true"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
               >
                 Tab 3
               </div>
             </div>
             <div
-              class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
             />
           </div>
         </div>
         <div
-          class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
         >
           <button
             aria-controls="null-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            class="ant-tabs-nav-more"
+            class="sue-tabs-nav-more"
             id="null-more"
             style="visibility:hidden;order:1"
             type="button"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -745,10 +745,10 @@ Array [
           </button>
         </div>
         <div
-          class="ant-tabs-extra-content"
+          class="sue-tabs-extra-content"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
             type="button"
           >
             <span>
@@ -758,14 +758,14 @@ Array [
         </div>
       </div>
       <div
-        class="ant-tabs-body-holder"
+        class="sue-tabs-body-holder"
       >
         <div
-          class="ant-tabs-body ant-tabs-body-top"
+          class="sue-tabs-body sue-tabs-body-top"
         >
           <div
             aria-hidden="false"
-            class="ant-tabs-content ant-tabs-content-active"
+            class="sue-tabs-content sue-tabs-content-active"
             role="tabpanel"
             tabindex="0"
           >
@@ -775,29 +775,29 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs ant-tabs-left css-var-test-id ant-tabs-css-var"
+      class="sue-tabs sue-tabs-left css-var-test-id sue-tabs-css-var"
       style="margin-bottom:32px"
     >
       <div
         aria-orientation="vertical"
-        class="ant-tabs-nav"
+        class="sue-tabs-nav"
         role="tablist"
       >
         <div
-          class="ant-tabs-nav-wrap"
+          class="sue-tabs-nav-wrap"
         >
           <div
-            class="ant-tabs-nav-list"
+            class="sue-tabs-nav-list"
             style="transform:translate(0px, 0px)"
           >
             <div
-              class="ant-tabs-tab ant-tabs-tab-active"
+              class="sue-tabs-tab sue-tabs-tab-active"
               data-node-key="1"
             >
               <div
                 aria-disabled="false"
                 aria-selected="true"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="0"
               >
@@ -805,13 +805,13 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab"
+              class="sue-tabs-tab"
               data-node-key="2"
             >
               <div
                 aria-disabled="false"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="-1"
               >
@@ -819,38 +819,38 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab ant-tabs-tab-disabled"
+              class="sue-tabs-tab sue-tabs-tab-disabled"
               data-node-key="3"
             >
               <div
                 aria-disabled="true"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
               >
                 Tab 3
               </div>
             </div>
             <div
-              class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
             />
           </div>
         </div>
         <div
-          class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
         >
           <button
             aria-controls="null-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            class="ant-tabs-nav-more"
+            class="sue-tabs-nav-more"
             id="null-more"
             style="visibility:hidden;order:1"
             type="button"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -870,10 +870,10 @@ Array [
           </button>
         </div>
         <div
-          class="ant-tabs-extra-content"
+          class="sue-tabs-extra-content"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
             type="button"
           >
             <span>
@@ -883,14 +883,14 @@ Array [
         </div>
       </div>
       <div
-        class="ant-tabs-body-holder"
+        class="sue-tabs-body-holder"
       >
         <div
-          class="ant-tabs-body ant-tabs-body-left"
+          class="sue-tabs-body sue-tabs-body-left"
         >
           <div
             aria-hidden="false"
-            class="ant-tabs-content ant-tabs-content-active"
+            class="sue-tabs-content sue-tabs-content-active"
             role="tabpanel"
             tabindex="0"
           >
@@ -900,29 +900,29 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs ant-tabs-top ant-tabs-small css-var-test-id ant-tabs-css-var"
+      class="sue-tabs sue-tabs-top sue-tabs-small css-var-test-id sue-tabs-css-var"
       style="margin-bottom:32px"
     >
       <div
         aria-orientation="horizontal"
-        class="ant-tabs-nav"
+        class="sue-tabs-nav"
         role="tablist"
       >
         <div
-          class="ant-tabs-nav-wrap"
+          class="sue-tabs-nav-wrap"
         >
           <div
-            class="ant-tabs-nav-list"
+            class="sue-tabs-nav-list"
             style="transform:translate(0px, 0px)"
           >
             <div
-              class="ant-tabs-tab ant-tabs-tab-active"
+              class="sue-tabs-tab sue-tabs-tab-active"
               data-node-key="1"
             >
               <div
                 aria-disabled="false"
                 aria-selected="true"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="0"
               >
@@ -930,13 +930,13 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab"
+              class="sue-tabs-tab"
               data-node-key="2"
             >
               <div
                 aria-disabled="false"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="-1"
               >
@@ -944,38 +944,38 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab ant-tabs-tab-disabled"
+              class="sue-tabs-tab sue-tabs-tab-disabled"
               data-node-key="3"
             >
               <div
                 aria-disabled="true"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
               >
                 Tab 3
               </div>
             </div>
             <div
-              class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
             />
           </div>
         </div>
         <div
-          class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
         >
           <button
             aria-controls="null-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            class="ant-tabs-nav-more"
+            class="sue-tabs-nav-more"
             id="null-more"
             style="visibility:hidden;order:1"
             type="button"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -995,10 +995,10 @@ Array [
           </button>
         </div>
         <div
-          class="ant-tabs-extra-content"
+          class="sue-tabs-extra-content"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
             type="button"
           >
             <span>
@@ -1008,14 +1008,14 @@ Array [
         </div>
       </div>
       <div
-        class="ant-tabs-body-holder"
+        class="sue-tabs-body-holder"
       >
         <div
-          class="ant-tabs-body ant-tabs-body-top"
+          class="sue-tabs-body sue-tabs-body-top"
         >
           <div
             aria-hidden="false"
-            class="ant-tabs-content ant-tabs-content-active"
+            class="sue-tabs-content sue-tabs-content-active"
             role="tabpanel"
             tabindex="0"
           >
@@ -1025,29 +1025,29 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs ant-tabs-top ant-tabs-large css-var-test-id ant-tabs-css-var"
+      class="sue-tabs sue-tabs-top sue-tabs-large css-var-test-id sue-tabs-css-var"
       style="margin-bottom:32px"
     >
       <div
         aria-orientation="horizontal"
-        class="ant-tabs-nav"
+        class="sue-tabs-nav"
         role="tablist"
       >
         <div
-          class="ant-tabs-nav-wrap"
+          class="sue-tabs-nav-wrap"
         >
           <div
-            class="ant-tabs-nav-list"
+            class="sue-tabs-nav-list"
             style="transform:translate(0px, 0px)"
           >
             <div
-              class="ant-tabs-tab ant-tabs-tab-active"
+              class="sue-tabs-tab sue-tabs-tab-active"
               data-node-key="1"
             >
               <div
                 aria-disabled="false"
                 aria-selected="true"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="0"
               >
@@ -1055,13 +1055,13 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab"
+              class="sue-tabs-tab"
               data-node-key="2"
             >
               <div
                 aria-disabled="false"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="-1"
               >
@@ -1069,38 +1069,38 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab ant-tabs-tab-disabled"
+              class="sue-tabs-tab sue-tabs-tab-disabled"
               data-node-key="3"
             >
               <div
                 aria-disabled="true"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
               >
                 Tab 3
               </div>
             </div>
             <div
-              class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
             />
           </div>
         </div>
         <div
-          class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
         >
           <button
             aria-controls="null-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            class="ant-tabs-nav-more"
+            class="sue-tabs-nav-more"
             id="null-more"
             style="visibility:hidden;order:1"
             type="button"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -1120,10 +1120,10 @@ Array [
           </button>
         </div>
         <div
-          class="ant-tabs-extra-content"
+          class="sue-tabs-extra-content"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
             type="button"
           >
             <span>
@@ -1133,14 +1133,14 @@ Array [
         </div>
       </div>
       <div
-        class="ant-tabs-body-holder"
+        class="sue-tabs-body-holder"
       >
         <div
-          class="ant-tabs-body ant-tabs-body-top"
+          class="sue-tabs-body sue-tabs-body-top"
         >
           <div
             aria-hidden="false"
-            class="ant-tabs-content ant-tabs-content-active"
+            class="sue-tabs-content sue-tabs-content-active"
             role="tabpanel"
             tabindex="0"
           >
@@ -1150,28 +1150,28 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs ant-tabs-top ant-tabs-card ant-tabs-centered css-var-test-id ant-tabs-css-var"
+      class="sue-tabs sue-tabs-top sue-tabs-card sue-tabs-centered css-var-test-id sue-tabs-css-var"
     >
       <div
         aria-orientation="horizontal"
-        class="ant-tabs-nav"
+        class="sue-tabs-nav"
         role="tablist"
       >
         <div
-          class="ant-tabs-nav-wrap"
+          class="sue-tabs-nav-wrap"
         >
           <div
-            class="ant-tabs-nav-list"
+            class="sue-tabs-nav-list"
             style="transform:translate(0px, 0px)"
           >
             <div
-              class="ant-tabs-tab ant-tabs-tab-active"
+              class="sue-tabs-tab sue-tabs-tab-active"
               data-node-key="1"
             >
               <div
                 aria-disabled="false"
                 aria-selected="true"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="0"
               >
@@ -1179,13 +1179,13 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab"
+              class="sue-tabs-tab"
               data-node-key="2"
             >
               <div
                 aria-disabled="false"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="-1"
               >
@@ -1193,38 +1193,38 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab ant-tabs-tab-disabled"
+              class="sue-tabs-tab sue-tabs-tab-disabled"
               data-node-key="3"
             >
               <div
                 aria-disabled="true"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
               >
                 Tab 3
               </div>
             </div>
             <div
-              class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
             />
           </div>
         </div>
         <div
-          class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
         >
           <button
             aria-controls="null-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            class="ant-tabs-nav-more"
+            class="sue-tabs-nav-more"
             id="null-more"
             style="visibility:hidden;order:1"
             type="button"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -1245,14 +1245,14 @@ Array [
         </div>
       </div>
       <div
-        class="ant-tabs-body-holder"
+        class="sue-tabs-body-holder"
       >
         <div
-          class="ant-tabs-body ant-tabs-body-top"
+          class="sue-tabs-body sue-tabs-body-top"
         >
           <div
             aria-hidden="false"
-            class="ant-tabs-content ant-tabs-content-active"
+            class="sue-tabs-content sue-tabs-content-active"
             role="tabpanel"
             tabindex="0"
           >
@@ -1262,28 +1262,28 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs ant-tabs-top ant-tabs-small ant-tabs-card ant-tabs-centered css-var-test-id ant-tabs-css-var"
+      class="sue-tabs sue-tabs-top sue-tabs-small sue-tabs-card sue-tabs-centered css-var-test-id sue-tabs-css-var"
     >
       <div
         aria-orientation="horizontal"
-        class="ant-tabs-nav"
+        class="sue-tabs-nav"
         role="tablist"
       >
         <div
-          class="ant-tabs-nav-wrap"
+          class="sue-tabs-nav-wrap"
         >
           <div
-            class="ant-tabs-nav-list"
+            class="sue-tabs-nav-list"
             style="transform:translate(0px, 0px)"
           >
             <div
-              class="ant-tabs-tab ant-tabs-tab-active"
+              class="sue-tabs-tab sue-tabs-tab-active"
               data-node-key="1"
             >
               <div
                 aria-disabled="false"
                 aria-selected="true"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="0"
               >
@@ -1291,13 +1291,13 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab"
+              class="sue-tabs-tab"
               data-node-key="2"
             >
               <div
                 aria-disabled="false"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="-1"
               >
@@ -1305,38 +1305,38 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab ant-tabs-tab-disabled"
+              class="sue-tabs-tab sue-tabs-tab-disabled"
               data-node-key="3"
             >
               <div
                 aria-disabled="true"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
               >
                 Tab 3
               </div>
             </div>
             <div
-              class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
             />
           </div>
         </div>
         <div
-          class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
         >
           <button
             aria-controls="null-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            class="ant-tabs-nav-more"
+            class="sue-tabs-nav-more"
             id="null-more"
             style="visibility:hidden;order:1"
             type="button"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -1357,14 +1357,14 @@ Array [
         </div>
       </div>
       <div
-        class="ant-tabs-body-holder"
+        class="sue-tabs-body-holder"
       >
         <div
-          class="ant-tabs-body ant-tabs-body-top"
+          class="sue-tabs-body sue-tabs-body-top"
         >
           <div
             aria-hidden="false"
-            class="ant-tabs-content ant-tabs-content-active"
+            class="sue-tabs-content sue-tabs-content-active"
             role="tabpanel"
             tabindex="0"
           >
@@ -1374,28 +1374,28 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs ant-tabs-top ant-tabs-large ant-tabs-card ant-tabs-centered css-var-test-id ant-tabs-css-var"
+      class="sue-tabs sue-tabs-top sue-tabs-large sue-tabs-card sue-tabs-centered css-var-test-id sue-tabs-css-var"
     >
       <div
         aria-orientation="horizontal"
-        class="ant-tabs-nav"
+        class="sue-tabs-nav"
         role="tablist"
       >
         <div
-          class="ant-tabs-nav-wrap"
+          class="sue-tabs-nav-wrap"
         >
           <div
-            class="ant-tabs-nav-list"
+            class="sue-tabs-nav-list"
             style="transform:translate(0px, 0px)"
           >
             <div
-              class="ant-tabs-tab ant-tabs-tab-active"
+              class="sue-tabs-tab sue-tabs-tab-active"
               data-node-key="1"
             >
               <div
                 aria-disabled="false"
                 aria-selected="true"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="0"
               >
@@ -1403,13 +1403,13 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab"
+              class="sue-tabs-tab"
               data-node-key="2"
             >
               <div
                 aria-disabled="false"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="-1"
               >
@@ -1417,38 +1417,38 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab ant-tabs-tab-disabled"
+              class="sue-tabs-tab sue-tabs-tab-disabled"
               data-node-key="3"
             >
               <div
                 aria-disabled="true"
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
               >
                 Tab 3
               </div>
             </div>
             <div
-              class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
             />
           </div>
         </div>
         <div
-          class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
         >
           <button
             aria-controls="null-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            class="ant-tabs-nav-more"
+            class="sue-tabs-nav-more"
             id="null-more"
             style="visibility:hidden;order:1"
             type="button"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -1469,14 +1469,14 @@ Array [
         </div>
       </div>
       <div
-        class="ant-tabs-body-holder"
+        class="sue-tabs-body-holder"
       >
         <div
-          class="ant-tabs-body ant-tabs-body-top"
+          class="sue-tabs-body sue-tabs-body-top"
         >
           <div
             aria-hidden="false"
-            class="ant-tabs-content ant-tabs-content-active"
+            class="sue-tabs-content sue-tabs-content-active"
             role="tabpanel"
             tabindex="0"
           >
@@ -1487,28 +1487,28 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-tabs ant-tabs-top ant-tabs-editable ant-tabs-small ant-tabs-card ant-tabs-editable-card css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-top sue-tabs-editable sue-tabs-small sue-tabs-card sue-tabs-editable-card css-var-test-id sue-tabs-css-var"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-with-remove ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-with-remove sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-disabled="false"
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -1516,13 +1516,13 @@ Array [
             </div>
             <button
               aria-label="remove"
-              class="ant-tabs-tab-remove"
+              class="sue-tabs-tab-remove"
               tabindex="0"
               type="button"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -1543,13 +1543,13 @@ Array [
             </button>
           </div>
           <div
-            class="ant-tabs-tab ant-tabs-tab-with-remove"
+            class="sue-tabs-tab sue-tabs-tab-with-remove"
             data-node-key="2"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -1557,13 +1557,13 @@ Array [
             </div>
             <button
               aria-label="remove"
-              class="ant-tabs-tab-remove"
+              class="sue-tabs-tab-remove"
               tabindex="-1"
               type="button"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -1584,13 +1584,13 @@ Array [
             </button>
           </div>
           <div
-            class="ant-tabs-tab ant-tabs-tab-disabled"
+            class="sue-tabs-tab sue-tabs-tab-disabled"
             data-node-key="3"
           >
             <div
               aria-disabled="true"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
             >
               Tab 3
@@ -1598,12 +1598,12 @@ Array [
           </div>
           <button
             aria-label="Add tab"
-            class="ant-tabs-nav-add"
+            class="sue-tabs-nav-add"
             type="button"
           >
             <span
               aria-label="plus"
-              class="anticon anticon-plus"
+              class="sue-icon sue-icon-plus"
               role="img"
             >
               <svg
@@ -1625,25 +1625,25 @@ Array [
             </span>
           </button>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -1663,12 +1663,12 @@ Array [
         </button>
         <button
           aria-label="Add tab"
-          class="ant-tabs-nav-add"
+          class="sue-tabs-nav-add"
           type="button"
         >
           <span
             aria-label="plus"
-            class="anticon anticon-plus"
+            class="sue-icon sue-icon-plus"
             role="img"
           >
             <svg
@@ -1692,14 +1692,14 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-top"
+        class="sue-tabs-body sue-tabs-body-top"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           tabindex="0"
         >
@@ -1709,31 +1709,31 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-flex css-var-test-id ant-flex-align-flex-end"
+    class="sue-flex css-var-test-id sue-flex-align-flex-end"
   >
     <div
-      class="ant-tabs ant-tabs-top ant-tabs-large ant-tabs-card css-var-test-id ant-tabs-css-var"
+      class="sue-tabs sue-tabs-top sue-tabs-large sue-tabs-card css-var-test-id sue-tabs-css-var"
     >
       <div
         aria-orientation="horizontal"
-        class="ant-tabs-nav"
+        class="sue-tabs-nav"
         role="tablist"
         style="background:red"
       >
         <div
-          class="ant-tabs-nav-wrap"
+          class="sue-tabs-nav-wrap"
         >
           <div
-            class="ant-tabs-nav-list"
+            class="sue-tabs-nav-list"
             style="transform:translate(0px, 0px)"
           >
             <div
-              class="ant-tabs-tab ant-tabs-tab-active"
+              class="sue-tabs-tab sue-tabs-tab-active"
               data-node-key="1"
             >
               <div
                 aria-selected="true"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="0"
               >
@@ -1741,12 +1741,12 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab"
+              class="sue-tabs-tab"
               data-node-key="2"
             >
               <div
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="-1"
               >
@@ -1754,26 +1754,26 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
             />
           </div>
         </div>
         <div
-          class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
           style="background:red"
         >
           <button
             aria-controls="null-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            class="ant-tabs-nav-more"
+            class="sue-tabs-nav-more"
             id="null-more"
             style="visibility:hidden;order:1"
             type="button"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -1794,14 +1794,14 @@ Array [
         </div>
       </div>
       <div
-        class="ant-tabs-body-holder"
+        class="sue-tabs-body-holder"
       >
         <div
-          class="ant-tabs-body ant-tabs-body-top"
+          class="sue-tabs-body sue-tabs-body-top"
         >
           <div
             aria-hidden="false"
-            class="ant-tabs-content ant-tabs-content-active"
+            class="sue-tabs-content sue-tabs-content-active"
             role="tabpanel"
             tabindex="-1"
           />
@@ -1809,28 +1809,28 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs ant-tabs-top ant-tabs-card css-var-test-id ant-tabs-css-var"
+      class="sue-tabs sue-tabs-top sue-tabs-card css-var-test-id sue-tabs-css-var"
     >
       <div
         aria-orientation="horizontal"
-        class="ant-tabs-nav"
+        class="sue-tabs-nav"
         role="tablist"
         style="background:red"
       >
         <div
-          class="ant-tabs-nav-wrap"
+          class="sue-tabs-nav-wrap"
         >
           <div
-            class="ant-tabs-nav-list"
+            class="sue-tabs-nav-list"
             style="transform:translate(0px, 0px)"
           >
             <div
-              class="ant-tabs-tab ant-tabs-tab-active"
+              class="sue-tabs-tab sue-tabs-tab-active"
               data-node-key="1"
             >
               <div
                 aria-selected="true"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="0"
               >
@@ -1838,12 +1838,12 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab"
+              class="sue-tabs-tab"
               data-node-key="2"
             >
               <div
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="-1"
               >
@@ -1851,26 +1851,26 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
             />
           </div>
         </div>
         <div
-          class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
           style="background:red"
         >
           <button
             aria-controls="null-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            class="ant-tabs-nav-more"
+            class="sue-tabs-nav-more"
             id="null-more"
             style="visibility:hidden;order:1"
             type="button"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -1891,14 +1891,14 @@ Array [
         </div>
       </div>
       <div
-        class="ant-tabs-body-holder"
+        class="sue-tabs-body-holder"
       >
         <div
-          class="ant-tabs-body ant-tabs-body-top"
+          class="sue-tabs-body sue-tabs-body-top"
         >
           <div
             aria-hidden="false"
-            class="ant-tabs-content ant-tabs-content-active"
+            class="sue-tabs-content sue-tabs-content-active"
             role="tabpanel"
             tabindex="-1"
           />
@@ -1906,28 +1906,28 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs ant-tabs-top ant-tabs-editable ant-tabs-small ant-tabs-card ant-tabs-editable-card css-var-test-id ant-tabs-css-var"
+      class="sue-tabs sue-tabs-top sue-tabs-editable sue-tabs-small sue-tabs-card sue-tabs-editable-card css-var-test-id sue-tabs-css-var"
     >
       <div
         aria-orientation="horizontal"
-        class="ant-tabs-nav"
+        class="sue-tabs-nav"
         role="tablist"
         style="background:red"
       >
         <div
-          class="ant-tabs-nav-wrap"
+          class="sue-tabs-nav-wrap"
         >
           <div
-            class="ant-tabs-nav-list"
+            class="sue-tabs-nav-list"
             style="transform:translate(0px, 0px)"
           >
             <div
-              class="ant-tabs-tab ant-tabs-tab-with-remove ant-tabs-tab-active"
+              class="sue-tabs-tab sue-tabs-tab-with-remove sue-tabs-tab-active"
               data-node-key="1"
             >
               <div
                 aria-selected="true"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="0"
               >
@@ -1935,13 +1935,13 @@ Array [
               </div>
               <button
                 aria-label="remove"
-                class="ant-tabs-tab-remove"
+                class="sue-tabs-tab-remove"
                 tabindex="0"
                 type="button"
               >
                 <span
                   aria-label="close"
-                  class="anticon anticon-close"
+                  class="sue-icon sue-icon-close"
                   role="img"
                 >
                   <svg
@@ -1962,12 +1962,12 @@ Array [
               </button>
             </div>
             <div
-              class="ant-tabs-tab ant-tabs-tab-with-remove"
+              class="sue-tabs-tab sue-tabs-tab-with-remove"
               data-node-key="2"
             >
               <div
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="-1"
               >
@@ -1975,13 +1975,13 @@ Array [
               </div>
               <button
                 aria-label="remove"
-                class="ant-tabs-tab-remove"
+                class="sue-tabs-tab-remove"
                 tabindex="-1"
                 type="button"
               >
                 <span
                   aria-label="close"
-                  class="anticon anticon-close"
+                  class="sue-icon sue-icon-close"
                   role="img"
                 >
                   <svg
@@ -2003,12 +2003,12 @@ Array [
             </div>
             <button
               aria-label="Add tab"
-              class="ant-tabs-nav-add"
+              class="sue-tabs-nav-add"
               type="button"
             >
               <span
                 aria-label="plus"
-                class="anticon anticon-plus"
+                class="sue-icon sue-icon-plus"
                 role="img"
               >
                 <svg
@@ -2030,26 +2030,26 @@ Array [
               </span>
             </button>
             <div
-              class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
             />
           </div>
         </div>
         <div
-          class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
           style="background:red"
         >
           <button
             aria-controls="null-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            class="ant-tabs-nav-more"
+            class="sue-tabs-nav-more"
             id="null-more"
             style="visibility:hidden;order:1"
             type="button"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -2069,12 +2069,12 @@ Array [
           </button>
           <button
             aria-label="Add tab"
-            class="ant-tabs-nav-add"
+            class="sue-tabs-nav-add"
             type="button"
           >
             <span
               aria-label="plus"
-              class="anticon anticon-plus"
+              class="sue-icon sue-icon-plus"
               role="img"
             >
               <svg
@@ -2098,14 +2098,14 @@ Array [
         </div>
       </div>
       <div
-        class="ant-tabs-body-holder"
+        class="sue-tabs-body-holder"
       >
         <div
-          class="ant-tabs-body ant-tabs-body-top"
+          class="sue-tabs-body sue-tabs-body-top"
         >
           <div
             aria-hidden="false"
-            class="ant-tabs-content ant-tabs-content-active"
+            class="sue-tabs-content sue-tabs-content-active"
             role="tabpanel"
             tabindex="-1"
           />
@@ -2113,28 +2113,28 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs ant-tabs-top ant-tabs-small ant-tabs-card css-var-test-id ant-tabs-css-var"
+      class="sue-tabs sue-tabs-top sue-tabs-small sue-tabs-card css-var-test-id sue-tabs-css-var"
     >
       <div
         aria-orientation="horizontal"
-        class="ant-tabs-nav"
+        class="sue-tabs-nav"
         role="tablist"
         style="background:red"
       >
         <div
-          class="ant-tabs-nav-wrap"
+          class="sue-tabs-nav-wrap"
         >
           <div
-            class="ant-tabs-nav-list"
+            class="sue-tabs-nav-list"
             style="transform:translate(0px, 0px)"
           >
             <div
-              class="ant-tabs-tab ant-tabs-tab-active"
+              class="sue-tabs-tab sue-tabs-tab-active"
               data-node-key="1"
             >
               <div
                 aria-selected="true"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="0"
               >
@@ -2142,12 +2142,12 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-tab"
+              class="sue-tabs-tab"
               data-node-key="2"
             >
               <div
                 aria-selected="false"
-                class="ant-tabs-tab-btn"
+                class="sue-tabs-tab-btn"
                 role="tab"
                 tabindex="-1"
               >
@@ -2155,26 +2155,26 @@ Array [
               </div>
             </div>
             <div
-              class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
             />
           </div>
         </div>
         <div
-          class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
           style="background:red"
         >
           <button
             aria-controls="null-more-popup"
             aria-expanded="false"
             aria-haspopup="listbox"
-            class="ant-tabs-nav-more"
+            class="sue-tabs-nav-more"
             id="null-more"
             style="visibility:hidden;order:1"
             type="button"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -2195,14 +2195,14 @@ Array [
         </div>
       </div>
       <div
-        class="ant-tabs-body-holder"
+        class="sue-tabs-body-holder"
       >
         <div
-          class="ant-tabs-body ant-tabs-body-top"
+          class="sue-tabs-body sue-tabs-body-top"
         >
           <div
             aria-hidden="false"
-            class="ant-tabs-content ant-tabs-content-active"
+            class="sue-tabs-content sue-tabs-content-active"
             role="tabpanel"
             tabindex="-1"
           />
@@ -2219,7 +2219,7 @@ exports[`renders components/tabs/demo/custom-add-trigger.tsx correctly 1`] = `
     style="margin-bottom:16px"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
       type="button"
     >
       <span>
@@ -2228,27 +2228,27 @@ exports[`renders components/tabs/demo/custom-add-trigger.tsx correctly 1`] = `
     </button>
   </div>
   <div
-    class="ant-tabs ant-tabs-top ant-tabs-editable ant-tabs-card ant-tabs-editable-card css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-top sue-tabs-editable sue-tabs-card sue-tabs-editable-card css-var-test-id sue-tabs-css-var"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-with-remove ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-with-remove sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -2256,13 +2256,13 @@ exports[`renders components/tabs/demo/custom-add-trigger.tsx correctly 1`] = `
             </div>
             <button
               aria-label="remove"
-              class="ant-tabs-tab-remove"
+              class="sue-tabs-tab-remove"
               tabindex="0"
               type="button"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -2283,12 +2283,12 @@ exports[`renders components/tabs/demo/custom-add-trigger.tsx correctly 1`] = `
             </button>
           </div>
           <div
-            class="ant-tabs-tab ant-tabs-tab-with-remove"
+            class="sue-tabs-tab sue-tabs-tab-with-remove"
             data-node-key="2"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -2296,13 +2296,13 @@ exports[`renders components/tabs/demo/custom-add-trigger.tsx correctly 1`] = `
             </div>
             <button
               aria-label="remove"
-              class="ant-tabs-tab-remove"
+              class="sue-tabs-tab-remove"
               tabindex="-1"
               type="button"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -2323,25 +2323,25 @@ exports[`renders components/tabs/demo/custom-add-trigger.tsx correctly 1`] = `
             </button>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -2362,14 +2362,14 @@ exports[`renders components/tabs/demo/custom-add-trigger.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-top"
+        class="sue-tabs-body sue-tabs-body-top"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           tabindex="0"
         >
@@ -2386,55 +2386,55 @@ Array [
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
-    class="ant-segmented css-var-test-id"
+    class="sue-segmented css-var-test-id"
     role="radiogroup"
     style="margin-bottom:8px"
     tabindex="0"
   >
     <div
-      class="ant-segmented-group"
+      class="sue-segmented-group"
     >
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="start"
         >
           start
         </div>
       </label>
       <label
-        class="ant-segmented-item ant-segmented-item-selected"
+        class="sue-segmented-item sue-segmented-item-selected"
       >
         <input
           checked=""
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="center"
         >
           center
         </div>
       </label>
       <label
-        class="ant-segmented-item"
+        class="sue-segmented-item"
       >
         <input
-          class="ant-segmented-item-input"
+          class="sue-segmented-item-input"
           name="test-id"
           type="radio"
         />
         <div
-          class="ant-segmented-item-label"
+          class="sue-segmented-item-label"
           title="end"
         >
           end
@@ -2443,27 +2443,27 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-tabs ant-tabs-top css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -2471,12 +2471,12 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="2"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -2484,12 +2484,12 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="3"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -2497,25 +2497,25 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -2536,14 +2536,14 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-top"
+        class="sue-tabs-body sue-tabs-body-top"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           tabindex="0"
         >
@@ -2557,31 +2557,31 @@ Array [
 
 exports[`renders components/tabs/demo/custom-tab-bar.tsx correctly 1`] = `
 <div
-  class="ant-tabs ant-tabs-top css-var-test-id ant-tabs-css-var"
+  class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
 >
   <div
     style="z-index:1"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
       style="background:#ffffff"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -2589,12 +2589,12 @@ exports[`renders components/tabs/demo/custom-tab-bar.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="2"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -2602,12 +2602,12 @@ exports[`renders components/tabs/demo/custom-tab-bar.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="3"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -2615,26 +2615,26 @@ exports[`renders components/tabs/demo/custom-tab-bar.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
         style="background:#ffffff"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -2656,14 +2656,14 @@ exports[`renders components/tabs/demo/custom-tab-bar.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-tabs-body-holder"
+    class="sue-tabs-body-holder"
   >
     <div
-      class="ant-tabs-body ant-tabs-body-top"
+      class="sue-tabs-body sue-tabs-body-top"
     >
       <div
         aria-hidden="false"
-        class="ant-tabs-content ant-tabs-content-active"
+        class="sue-tabs-content sue-tabs-content-active"
         role="tabpanel"
         style="height:200px"
         tabindex="0"
@@ -2677,25 +2677,25 @@ exports[`renders components/tabs/demo/custom-tab-bar.tsx correctly 1`] = `
 
 exports[`renders components/tabs/demo/custom-tab-bar-node.tsx correctly 1`] = `
 <div
-  class="ant-tabs ant-tabs-top acss-2wa7y3 css-var-test-id ant-tabs-css-var"
+  class="sue-tabs sue-tabs-top acss-2wa7y3 css-var-test-id sue-tabs-css-var"
 >
   <div
     aria-orientation="horizontal"
-    class="ant-tabs-nav"
+    class="sue-tabs-nav"
     role="tablist"
   >
     <div
-      class="ant-tabs-nav-wrap"
+      class="sue-tabs-nav-wrap"
     >
       <div
-        class="ant-tabs-nav-list"
+        class="sue-tabs-nav-list"
         style="transform:translate(0px, 0px)"
       >
         <div
           aria-describedby="DndDescribedBy-0"
           aria-disabled="false"
           aria-roledescription="sortable"
-          class="ant-tabs-tab ant-tabs-tab-active"
+          class="sue-tabs-tab sue-tabs-tab-active"
           data-node-key="1"
           role="button"
           style="cursor:move"
@@ -2703,7 +2703,7 @@ exports[`renders components/tabs/demo/custom-tab-bar-node.tsx correctly 1`] = `
         >
           <div
             aria-selected="true"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="0"
           >
@@ -2714,7 +2714,7 @@ exports[`renders components/tabs/demo/custom-tab-bar-node.tsx correctly 1`] = `
           aria-describedby="DndDescribedBy-0"
           aria-disabled="false"
           aria-roledescription="sortable"
-          class="ant-tabs-tab"
+          class="sue-tabs-tab"
           data-node-key="2"
           role="button"
           style="cursor:move"
@@ -2722,7 +2722,7 @@ exports[`renders components/tabs/demo/custom-tab-bar-node.tsx correctly 1`] = `
         >
           <div
             aria-selected="false"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="-1"
           >
@@ -2733,7 +2733,7 @@ exports[`renders components/tabs/demo/custom-tab-bar-node.tsx correctly 1`] = `
           aria-describedby="DndDescribedBy-0"
           aria-disabled="false"
           aria-roledescription="sortable"
-          class="ant-tabs-tab"
+          class="sue-tabs-tab"
           data-node-key="3"
           role="button"
           style="cursor:move"
@@ -2741,7 +2741,7 @@ exports[`renders components/tabs/demo/custom-tab-bar-node.tsx correctly 1`] = `
         >
           <div
             aria-selected="false"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="-1"
           >
@@ -2749,25 +2749,25 @@ exports[`renders components/tabs/demo/custom-tab-bar-node.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+          class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
         />
       </div>
     </div>
     <div
-      class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+      class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
     >
       <button
         aria-controls="null-more-popup"
         aria-expanded="false"
         aria-haspopup="listbox"
-        class="ant-tabs-nav-more"
+        class="sue-tabs-nav-more"
         id="null-more"
         style="visibility:hidden;order:1"
         type="button"
       >
         <span
           aria-label="ellipsis"
-          class="anticon anticon-ellipsis"
+          class="sue-icon sue-icon-ellipsis"
           role="img"
         >
           <svg
@@ -2788,14 +2788,14 @@ exports[`renders components/tabs/demo/custom-tab-bar-node.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-tabs-body-holder"
+    class="sue-tabs-body-holder"
   >
     <div
-      class="ant-tabs-body ant-tabs-body-top"
+      class="sue-tabs-body sue-tabs-body-top"
     >
       <div
         aria-hidden="false"
-        class="ant-tabs-content ant-tabs-content-active"
+        class="sue-tabs-content sue-tabs-content-active"
         role="tabpanel"
         tabindex="0"
       >
@@ -2808,27 +2808,27 @@ exports[`renders components/tabs/demo/custom-tab-bar-node.tsx correctly 1`] = `
 
 exports[`renders components/tabs/demo/disabled.tsx correctly 1`] = `
 <div
-  class="ant-tabs ant-tabs-top css-var-test-id ant-tabs-css-var"
+  class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
 >
   <div
     aria-orientation="horizontal"
-    class="ant-tabs-nav"
+    class="sue-tabs-nav"
     role="tablist"
   >
     <div
-      class="ant-tabs-nav-wrap"
+      class="sue-tabs-nav-wrap"
     >
       <div
-        class="ant-tabs-nav-list"
+        class="sue-tabs-nav-list"
         style="transform:translate(0px, 0px)"
       >
         <div
-          class="ant-tabs-tab ant-tabs-tab-active"
+          class="sue-tabs-tab sue-tabs-tab-active"
           data-node-key="1"
         >
           <div
             aria-selected="true"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="0"
           >
@@ -2836,25 +2836,25 @@ exports[`renders components/tabs/demo/disabled.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-tab ant-tabs-tab-disabled"
+          class="sue-tabs-tab sue-tabs-tab-disabled"
           data-node-key="2"
         >
           <div
             aria-disabled="true"
             aria-selected="false"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
           >
             Tab 2
           </div>
         </div>
         <div
-          class="ant-tabs-tab"
+          class="sue-tabs-tab"
           data-node-key="3"
         >
           <div
             aria-selected="false"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="-1"
           >
@@ -2862,25 +2862,25 @@ exports[`renders components/tabs/demo/disabled.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+          class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
         />
       </div>
     </div>
     <div
-      class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+      class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
     >
       <button
         aria-controls="null-more-popup"
         aria-expanded="false"
         aria-haspopup="listbox"
-        class="ant-tabs-nav-more"
+        class="sue-tabs-nav-more"
         id="null-more"
         style="visibility:hidden;order:1"
         type="button"
       >
         <span
           aria-label="ellipsis"
-          class="anticon anticon-ellipsis"
+          class="sue-icon sue-icon-ellipsis"
           role="img"
         >
           <svg
@@ -2901,14 +2901,14 @@ exports[`renders components/tabs/demo/disabled.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-tabs-body-holder"
+    class="sue-tabs-body-holder"
   >
     <div
-      class="ant-tabs-body ant-tabs-body-top"
+      class="sue-tabs-body sue-tabs-body-top"
     >
       <div
         aria-hidden="false"
-        class="ant-tabs-content ant-tabs-content-active"
+        class="sue-tabs-content sue-tabs-content-active"
         role="tabpanel"
         tabindex="0"
       >
@@ -2921,27 +2921,27 @@ exports[`renders components/tabs/demo/disabled.tsx correctly 1`] = `
 
 exports[`renders components/tabs/demo/editable-card.tsx correctly 1`] = `
 <div
-  class="ant-tabs ant-tabs-top ant-tabs-editable ant-tabs-card ant-tabs-editable-card css-var-test-id ant-tabs-css-var"
+  class="sue-tabs sue-tabs-top sue-tabs-editable sue-tabs-card sue-tabs-editable-card css-var-test-id sue-tabs-css-var"
 >
   <div
     aria-orientation="horizontal"
-    class="ant-tabs-nav"
+    class="sue-tabs-nav"
     role="tablist"
   >
     <div
-      class="ant-tabs-nav-wrap"
+      class="sue-tabs-nav-wrap"
     >
       <div
-        class="ant-tabs-nav-list"
+        class="sue-tabs-nav-list"
         style="transform:translate(0px, 0px)"
       >
         <div
-          class="ant-tabs-tab ant-tabs-tab-with-remove ant-tabs-tab-active"
+          class="sue-tabs-tab sue-tabs-tab-with-remove sue-tabs-tab-active"
           data-node-key="1"
         >
           <div
             aria-selected="true"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="0"
           >
@@ -2949,13 +2949,13 @@ exports[`renders components/tabs/demo/editable-card.tsx correctly 1`] = `
           </div>
           <button
             aria-label="remove"
-            class="ant-tabs-tab-remove"
+            class="sue-tabs-tab-remove"
             tabindex="0"
             type="button"
           >
             <span
               aria-label="close"
-              class="anticon anticon-close"
+              class="sue-icon sue-icon-close"
               role="img"
             >
               <svg
@@ -2976,12 +2976,12 @@ exports[`renders components/tabs/demo/editable-card.tsx correctly 1`] = `
           </button>
         </div>
         <div
-          class="ant-tabs-tab ant-tabs-tab-with-remove"
+          class="sue-tabs-tab sue-tabs-tab-with-remove"
           data-node-key="2"
         >
           <div
             aria-selected="false"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="-1"
           >
@@ -2989,13 +2989,13 @@ exports[`renders components/tabs/demo/editable-card.tsx correctly 1`] = `
           </div>
           <button
             aria-label="remove"
-            class="ant-tabs-tab-remove"
+            class="sue-tabs-tab-remove"
             tabindex="-1"
             type="button"
           >
             <span
               aria-label="close"
-              class="anticon anticon-close"
+              class="sue-icon sue-icon-close"
               role="img"
             >
               <svg
@@ -3016,12 +3016,12 @@ exports[`renders components/tabs/demo/editable-card.tsx correctly 1`] = `
           </button>
         </div>
         <div
-          class="ant-tabs-tab"
+          class="sue-tabs-tab"
           data-node-key="3"
         >
           <div
             aria-selected="false"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="-1"
           >
@@ -3030,12 +3030,12 @@ exports[`renders components/tabs/demo/editable-card.tsx correctly 1`] = `
         </div>
         <button
           aria-label="Add tab"
-          class="ant-tabs-nav-add"
+          class="sue-tabs-nav-add"
           type="button"
         >
           <span
             aria-label="plus"
-            class="anticon anticon-plus"
+            class="sue-icon sue-icon-plus"
             role="img"
           >
             <svg
@@ -3057,25 +3057,25 @@ exports[`renders components/tabs/demo/editable-card.tsx correctly 1`] = `
           </span>
         </button>
         <div
-          class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+          class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
         />
       </div>
     </div>
     <div
-      class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+      class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
     >
       <button
         aria-controls="null-more-popup"
         aria-expanded="false"
         aria-haspopup="listbox"
-        class="ant-tabs-nav-more"
+        class="sue-tabs-nav-more"
         id="null-more"
         style="visibility:hidden;order:1"
         type="button"
       >
         <span
           aria-label="ellipsis"
-          class="anticon anticon-ellipsis"
+          class="sue-icon sue-icon-ellipsis"
           role="img"
         >
           <svg
@@ -3095,12 +3095,12 @@ exports[`renders components/tabs/demo/editable-card.tsx correctly 1`] = `
       </button>
       <button
         aria-label="Add tab"
-        class="ant-tabs-nav-add"
+        class="sue-tabs-nav-add"
         type="button"
       >
         <span
           aria-label="plus"
-          class="anticon anticon-plus"
+          class="sue-icon sue-icon-plus"
           role="img"
         >
           <svg
@@ -3124,14 +3124,14 @@ exports[`renders components/tabs/demo/editable-card.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-tabs-body-holder"
+    class="sue-tabs-body-holder"
   >
     <div
-      class="ant-tabs-body ant-tabs-body-top"
+      class="sue-tabs-body sue-tabs-body-top"
     >
       <div
         aria-hidden="false"
-        class="ant-tabs-content ant-tabs-content-active"
+        class="sue-tabs-content sue-tabs-content-active"
         role="tabpanel"
         tabindex="0"
       >
@@ -3145,27 +3145,27 @@ exports[`renders components/tabs/demo/editable-card.tsx correctly 1`] = `
 exports[`renders components/tabs/demo/extra.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-tabs ant-tabs-top css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -3173,12 +3173,12 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="2"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -3186,12 +3186,12 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="3"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -3199,25 +3199,25 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -3237,10 +3237,10 @@ Array [
         </button>
       </div>
       <div
-        class="ant-tabs-extra-content"
+        class="sue-tabs-extra-content"
       >
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           type="button"
         >
           <span>
@@ -3250,14 +3250,14 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-top"
+        class="sue-tabs-body sue-tabs-body-top"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           tabindex="0"
         >
@@ -3273,47 +3273,47 @@ Array [
     You can also specify its direction or both side
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-rail"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
   />,
   <div
-    class="ant-checkbox-group css-var-test-id ant-checkbox-css-var"
+    class="sue-checkbox-group css-var-test-id sue-checkbox-css-var"
     role="group"
   >
     <label
-      class="ant-checkbox-wrapper ant-checkbox-wrapper-checked ant-checkbox-group-item css-var-test-id ant-checkbox-css-var"
+      class="sue-checkbox-wrapper sue-checkbox-wrapper-checked sue-checkbox-group-item css-var-test-id sue-checkbox-css-var"
     >
       <span
-        class="ant-checkbox ant-wave-target ant-checkbox-checked"
+        class="sue-checkbox sue-wave-target sue-checkbox-checked"
       >
         <input
           checked=""
-          class="ant-checkbox-input"
+          class="sue-checkbox-input"
           type="checkbox"
           value="left"
         />
       </span>
       <span
-        class="ant-checkbox-label"
+        class="sue-checkbox-label"
       >
         left
       </span>
     </label>
     <label
-      class="ant-checkbox-wrapper ant-checkbox-wrapper-checked ant-checkbox-group-item css-var-test-id ant-checkbox-css-var"
+      class="sue-checkbox-wrapper sue-checkbox-wrapper-checked sue-checkbox-group-item css-var-test-id sue-checkbox-css-var"
     >
       <span
-        class="ant-checkbox ant-wave-target ant-checkbox-checked"
+        class="sue-checkbox sue-wave-target sue-checkbox-checked"
       >
         <input
           checked=""
-          class="ant-checkbox-input"
+          class="sue-checkbox-input"
           type="checkbox"
           value="right"
         />
       </span>
       <span
-        class="ant-checkbox-label"
+        class="sue-checkbox-label"
       >
         right
       </span>
@@ -3322,18 +3322,18 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-tabs ant-tabs-top css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
     >
       <div
-        class="ant-tabs-extra-content"
+        class="sue-tabs-extra-content"
       >
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="margin-inline-end:16px"
           type="button"
         >
@@ -3343,19 +3343,19 @@ Array [
         </button>
       </div>
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -3363,12 +3363,12 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="2"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -3376,12 +3376,12 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="3"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -3389,25 +3389,25 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -3427,10 +3427,10 @@ Array [
         </button>
       </div>
       <div
-        class="ant-tabs-extra-content"
+        class="sue-tabs-extra-content"
       >
         <button
-          class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
           style="margin-inline-start:16px"
           type="button"
         >
@@ -3441,14 +3441,14 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-top"
+        class="sue-tabs-body sue-tabs-body-top"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           tabindex="0"
         >
@@ -3462,36 +3462,36 @@ Array [
 
 exports[`renders components/tabs/demo/icon.tsx correctly 1`] = `
 <div
-  class="ant-tabs ant-tabs-top css-var-test-id ant-tabs-css-var"
+  class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
 >
   <div
     aria-orientation="horizontal"
-    class="ant-tabs-nav"
+    class="sue-tabs-nav"
     role="tablist"
   >
     <div
-      class="ant-tabs-nav-wrap"
+      class="sue-tabs-nav-wrap"
     >
       <div
-        class="ant-tabs-nav-list"
+        class="sue-tabs-nav-list"
         style="transform:translate(0px, 0px)"
       >
         <div
-          class="ant-tabs-tab"
+          class="sue-tabs-tab"
           data-node-key="1"
         >
           <div
             aria-selected="false"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="-1"
           >
             <span
-              class="ant-tabs-tab-icon"
+              class="sue-tabs-tab-icon"
             >
               <span
                 aria-label="apple"
-                class="anticon anticon-apple"
+                class="sue-icon sue-icon-apple"
                 role="img"
               >
                 <svg
@@ -3515,21 +3515,21 @@ exports[`renders components/tabs/demo/icon.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-tab ant-tabs-tab-active"
+          class="sue-tabs-tab sue-tabs-tab-active"
           data-node-key="2"
         >
           <div
             aria-selected="true"
-            class="ant-tabs-tab-btn"
+            class="sue-tabs-tab-btn"
             role="tab"
             tabindex="0"
           >
             <span
-              class="ant-tabs-tab-icon"
+              class="sue-tabs-tab-icon"
             >
               <span
                 aria-label="android"
-                class="anticon anticon-android"
+                class="sue-icon sue-icon-android"
                 role="img"
               >
                 <svg
@@ -3553,25 +3553,25 @@ exports[`renders components/tabs/demo/icon.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+          class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
         />
       </div>
     </div>
     <div
-      class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+      class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
     >
       <button
         aria-controls="null-more-popup"
         aria-expanded="false"
         aria-haspopup="listbox"
-        class="ant-tabs-nav-more"
+        class="sue-tabs-nav-more"
         id="null-more"
         style="visibility:hidden;order:1"
         type="button"
       >
         <span
           aria-label="ellipsis"
-          class="anticon anticon-ellipsis"
+          class="sue-icon sue-icon-ellipsis"
           role="img"
         >
           <svg
@@ -3592,14 +3592,14 @@ exports[`renders components/tabs/demo/icon.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-tabs-body-holder"
+    class="sue-tabs-body-holder"
   >
     <div
-      class="ant-tabs-body ant-tabs-body-top"
+      class="sue-tabs-body sue-tabs-body-top"
     >
       <div
         aria-hidden="false"
-        class="ant-tabs-content ant-tabs-content-active"
+        class="sue-tabs-content sue-tabs-content-active"
         role="tabpanel"
         tabindex="0"
       >
@@ -3613,14 +3613,14 @@ exports[`renders components/tabs/demo/icon.tsx correctly 1`] = `
 exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
 <div>
   <div
-    class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+    class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
     style="width:200px"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       />
       <input
@@ -3628,7 +3628,7 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -3637,11 +3637,11 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -3661,14 +3661,14 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+    class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
     style="width:200px"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       />
       <input
@@ -3676,7 +3676,7 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -3685,11 +3685,11 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -3709,14 +3709,14 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+    class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
     style="width:200px"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       />
       <input
@@ -3724,7 +3724,7 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -3733,11 +3733,11 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -3757,14 +3757,14 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+    class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
     style="width:200px"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       />
       <input
@@ -3772,7 +3772,7 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -3781,11 +3781,11 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -3805,27 +3805,27 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-tabs ant-tabs-top css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -3833,12 +3833,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="2"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -3846,25 +3846,25 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -3885,40 +3885,40 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-top"
+        class="sue-tabs-body sue-tabs-body-top"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           tabindex="0"
         >
           <div
-            class="ant-tabs ant-tabs-top css-var-test-id ant-tabs-css-var"
+            class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
             style="height:300px"
           >
             <div
               aria-orientation="horizontal"
-              class="ant-tabs-nav"
+              class="sue-tabs-nav"
               role="tablist"
             >
               <div
-                class="ant-tabs-nav-wrap"
+                class="sue-tabs-nav-wrap"
               >
                 <div
-                  class="ant-tabs-nav-list"
+                  class="sue-tabs-nav-list"
                   style="transform:translate(0px, 0px)"
                 >
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="0"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -3926,12 +3926,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab ant-tabs-tab-active"
+                    class="sue-tabs-tab sue-tabs-tab-active"
                     data-node-key="1"
                   >
                     <div
                       aria-selected="true"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="0"
                     >
@@ -3939,12 +3939,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="2"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -3952,12 +3952,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="3"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -3965,12 +3965,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="4"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -3978,12 +3978,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="5"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -3991,12 +3991,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="6"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4004,12 +4004,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="7"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4017,12 +4017,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="8"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4030,12 +4030,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="9"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4043,12 +4043,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="10"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4056,12 +4056,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="11"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4069,12 +4069,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="12"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4082,12 +4082,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="13"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4095,12 +4095,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="14"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4108,12 +4108,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="15"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4121,12 +4121,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="16"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4134,12 +4134,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="17"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4147,12 +4147,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="18"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4160,12 +4160,12 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-tab"
+                    class="sue-tabs-tab"
                     data-node-key="19"
                   >
                     <div
                       aria-selected="false"
-                      class="ant-tabs-tab-btn"
+                      class="sue-tabs-tab-btn"
                       role="tab"
                       tabindex="-1"
                     >
@@ -4173,25 +4173,25 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
                     </div>
                   </div>
                   <div
-                    class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+                    class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
                   />
                 </div>
               </div>
               <div
-                class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+                class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
               >
                 <button
                   aria-controls="null-more-popup"
                   aria-expanded="false"
                   aria-haspopup="listbox"
-                  class="ant-tabs-nav-more"
+                  class="sue-tabs-nav-more"
                   id="null-more"
                   style="visibility:hidden;order:1"
                   type="button"
                 >
                   <span
                     aria-label="ellipsis"
-                    class="anticon anticon-ellipsis"
+                    class="sue-icon sue-icon-ellipsis"
                     role="img"
                   >
                     <svg
@@ -4212,14 +4212,14 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
               </div>
             </div>
             <div
-              class="ant-tabs-body-holder"
+              class="sue-tabs-body-holder"
             >
               <div
-                class="ant-tabs-body ant-tabs-body-top"
+                class="sue-tabs-body sue-tabs-body-top"
               >
                 <div
                   aria-hidden="false"
-                  class="ant-tabs-content ant-tabs-content-active"
+                  class="sue-tabs-content sue-tabs-content-active"
                   role="tabpanel"
                   tabindex="0"
                 >
@@ -4238,94 +4238,94 @@ exports[`renders components/tabs/demo/nest.tsx correctly 1`] = `
 exports[`renders components/tabs/demo/placement.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="margin-bottom:24px"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       Tab placement:
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-radio-group ant-radio-group-outline css-var-test-id ant-radio-css-var"
+        class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
         role="radiogroup"
       >
         <label
-          class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+          class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
         >
           <span
-            class="ant-radio-button"
+            class="sue-radio-button"
           >
             <input
-              class="ant-radio-button-input"
+              class="sue-radio-button-input"
               name="test-id"
               type="radio"
               value="top"
             />
           </span>
           <span
-            class="ant-radio-button-label"
+            class="sue-radio-button-label"
           >
             top
           </span>
         </label>
         <label
-          class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+          class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
         >
           <span
-            class="ant-radio-button"
+            class="sue-radio-button"
           >
             <input
-              class="ant-radio-button-input"
+              class="sue-radio-button-input"
               name="test-id"
               type="radio"
               value="bottom"
             />
           </span>
           <span
-            class="ant-radio-button-label"
+            class="sue-radio-button-label"
           >
             bottom
           </span>
         </label>
         <label
-          class="ant-radio-button-wrapper ant-radio-button-wrapper-checked css-var-test-id ant-radio-css-var"
+          class="sue-radio-button-wrapper sue-radio-button-wrapper-checked css-var-test-id sue-radio-css-var"
         >
           <span
-            class="ant-radio-button ant-radio-button-checked"
+            class="sue-radio-button sue-radio-button-checked"
           >
             <input
               checked=""
-              class="ant-radio-button-input"
+              class="sue-radio-button-input"
               name="test-id"
               type="radio"
               value="start"
             />
           </span>
           <span
-            class="ant-radio-button-label"
+            class="sue-radio-button-label"
           >
             start
           </span>
         </label>
         <label
-          class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+          class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
         >
           <span
-            class="ant-radio-button"
+            class="sue-radio-button"
           >
             <input
-              class="ant-radio-button-input"
+              class="sue-radio-button-input"
               name="test-id"
               type="radio"
               value="end"
             />
           </span>
           <span
-            class="ant-radio-button-label"
+            class="sue-radio-button-label"
           >
             end
           </span>
@@ -4334,27 +4334,27 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-tabs ant-tabs-left css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-left css-var-test-id sue-tabs-css-var"
   >
     <div
       aria-orientation="vertical"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -4362,12 +4362,12 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="2"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -4375,12 +4375,12 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="3"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -4388,25 +4388,25 @@ Array [
             </div>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -4427,14 +4427,14 @@ Array [
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-left"
+        class="sue-tabs-body sue-tabs-body-left"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           tabindex="0"
         >
@@ -4449,92 +4449,92 @@ Array [
 exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
 <div>
   <div
-    class="ant-radio-group ant-radio-group-outline css-var-test-id ant-radio-css-var"
+    class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
     role="radiogroup"
     style="margin-bottom:16px"
   >
     <label
-      class="ant-radio-button-wrapper ant-radio-button-wrapper-checked css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper sue-radio-button-wrapper-checked css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button ant-radio-button-checked"
+        class="sue-radio-button sue-radio-button-checked"
       >
         <input
           checked=""
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="small"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         Small
       </span>
     </label>
     <label
-      class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button"
+        class="sue-radio-button"
       >
         <input
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="medium"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         Medium
       </span>
     </label>
     <label
-      class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button"
+        class="sue-radio-button"
       >
         <input
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="large"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         Large
       </span>
     </label>
   </div>
   <div
-    class="ant-tabs ant-tabs-top ant-tabs-small css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-top sue-tabs-small css-var-test-id sue-tabs-css-var"
     style="margin-bottom:32px"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -4542,12 +4542,12 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="2"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -4555,12 +4555,12 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="3"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -4568,25 +4568,25 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -4607,14 +4607,14 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-top"
+        class="sue-tabs-body sue-tabs-body-top"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           tabindex="0"
         >
@@ -4624,28 +4624,28 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-tabs ant-tabs-top ant-tabs-small ant-tabs-card css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-top sue-tabs-small sue-tabs-card css-var-test-id sue-tabs-css-var"
     style="margin-bottom:32px"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -4653,12 +4653,12 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="2"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -4666,12 +4666,12 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="3"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -4679,25 +4679,25 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -4718,14 +4718,14 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-top"
+        class="sue-tabs-body sue-tabs-body-top"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           tabindex="0"
         >
@@ -4735,27 +4735,27 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-tabs ant-tabs-top ant-tabs-editable ant-tabs-small ant-tabs-card ant-tabs-editable-card css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-top sue-tabs-editable sue-tabs-small sue-tabs-card sue-tabs-editable-card css-var-test-id sue-tabs-css-var"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-with-remove ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-with-remove sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -4763,13 +4763,13 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
             </div>
             <button
               aria-label="remove"
-              class="ant-tabs-tab-remove"
+              class="sue-tabs-tab-remove"
               tabindex="0"
               type="button"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -4790,12 +4790,12 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
             </button>
           </div>
           <div
-            class="ant-tabs-tab ant-tabs-tab-with-remove"
+            class="sue-tabs-tab sue-tabs-tab-with-remove"
             data-node-key="2"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -4803,13 +4803,13 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
             </div>
             <button
               aria-label="remove"
-              class="ant-tabs-tab-remove"
+              class="sue-tabs-tab-remove"
               tabindex="-1"
               type="button"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -4830,12 +4830,12 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
             </button>
           </div>
           <div
-            class="ant-tabs-tab ant-tabs-tab-with-remove"
+            class="sue-tabs-tab sue-tabs-tab-with-remove"
             data-node-key="3"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -4843,13 +4843,13 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
             </div>
             <button
               aria-label="remove"
-              class="ant-tabs-tab-remove"
+              class="sue-tabs-tab-remove"
               tabindex="-1"
               type="button"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -4871,12 +4871,12 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
           </div>
           <button
             aria-label="Add tab"
-            class="ant-tabs-nav-add"
+            class="sue-tabs-nav-add"
             type="button"
           >
             <span
               aria-label="plus"
-              class="anticon anticon-plus"
+              class="sue-icon sue-icon-plus"
               role="img"
             >
               <svg
@@ -4898,25 +4898,25 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
             </span>
           </button>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -4936,12 +4936,12 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
         </button>
         <button
           aria-label="Add tab"
-          class="ant-tabs-nav-add"
+          class="sue-tabs-nav-add"
           type="button"
         >
           <span
             aria-label="plus"
-            class="anticon anticon-plus"
+            class="sue-icon sue-icon-plus"
             role="img"
           >
             <svg
@@ -4965,14 +4965,14 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-top"
+        class="sue-tabs-body sue-tabs-body-top"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           tabindex="0"
         >
@@ -4987,74 +4987,74 @@ exports[`renders components/tabs/demo/size.tsx correctly 1`] = `
 exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
 <div>
   <div
-    class="ant-radio-group ant-radio-group-outline css-var-test-id ant-radio-css-var"
+    class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
     role="radiogroup"
     style="margin-bottom:8px"
   >
     <label
-      class="ant-radio-button-wrapper ant-radio-button-wrapper-checked css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper sue-radio-button-wrapper-checked css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button ant-radio-button-checked"
+        class="sue-radio-button sue-radio-button-checked"
       >
         <input
           checked=""
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="top"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         Horizontal
       </span>
     </label>
     <label
-      class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button"
+        class="sue-radio-button"
       >
         <input
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="left"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         Vertical
       </span>
     </label>
   </div>
   <div
-    class="ant-tabs ant-tabs-top css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
     style="height:220px"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="0"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5062,13 +5062,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-disabled="false"
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -5076,13 +5076,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="2"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5090,13 +5090,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="3"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5104,13 +5104,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="4"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5118,13 +5118,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="5"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5132,13 +5132,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="6"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5146,13 +5146,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="7"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5160,13 +5160,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="8"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5174,13 +5174,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="9"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5188,13 +5188,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="10"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5202,13 +5202,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="11"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5216,13 +5216,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="12"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5230,13 +5230,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="13"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5244,13 +5244,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="14"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5258,13 +5258,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="15"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5272,13 +5272,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="16"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5286,13 +5286,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="17"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5300,13 +5300,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="18"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5314,13 +5314,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="19"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5328,13 +5328,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="20"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5342,13 +5342,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="21"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5356,13 +5356,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="22"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5370,13 +5370,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="23"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5384,13 +5384,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="24"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5398,13 +5398,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="25"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5412,13 +5412,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="26"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5426,13 +5426,13 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="27"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5440,26 +5440,26 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab ant-tabs-tab-disabled"
+            class="sue-tabs-tab sue-tabs-tab-disabled"
             data-node-key="28"
           >
             <div
               aria-disabled="true"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
             >
               Tab-28
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="29"
           >
             <div
               aria-disabled="false"
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5467,25 +5467,25 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -5506,14 +5506,14 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-top"
+        class="sue-tabs-body sue-tabs-body-top"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           tabindex="0"
         >
@@ -5527,33 +5527,33 @@ exports[`renders components/tabs/demo/slide.tsx correctly 1`] = `
 
 exports[`renders components/tabs/demo/style-class.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-tabs ant-tabs-top acss-1umkjc1 css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-top acss-1umkjc1 css-var-test-id sue-tabs-css-var"
     style="border-width:2px;border-style:dashed;padding:16px;margin-bottom:10px"
   >
     <div
       aria-orientation="horizontal"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
       style="background-color:rgba(245,245,245,0.5)"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-active"
             data-node-key="1"
             style="font-weight:bold;color:#1890ff;padding:6px 10px"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -5561,13 +5561,13 @@ exports[`renders components/tabs/demo/style-class.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="2"
             style="font-weight:bold;color:#1890ff;padding:6px 10px"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5575,13 +5575,13 @@ exports[`renders components/tabs/demo/style-class.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="3"
             style="font-weight:bold;color:#1890ff;padding:6px 10px"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5589,26 +5589,26 @@ exports[`renders components/tabs/demo/style-class.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
             style="background-color:rgba(255,77,79, 0.3);height:4px"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -5629,15 +5629,15 @@ exports[`renders components/tabs/demo/style-class.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-top"
+        class="sue-tabs-body sue-tabs-body-top"
         style="background-color:rgba(230,247,255,0.8)"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           style="padding:16px"
           tabindex="0"
@@ -5648,29 +5648,29 @@ exports[`renders components/tabs/demo/style-class.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-tabs ant-tabs-left ant-tabs-card acss-1umkjc1 css-var-test-id ant-tabs-css-var"
+    class="sue-tabs sue-tabs-left sue-tabs-card acss-1umkjc1 css-var-test-id sue-tabs-css-var"
     style="background-color:rgba(250,250,250, 0.8);border-color:#d9d9d9"
   >
     <div
       aria-orientation="vertical"
-      class="ant-tabs-nav"
+      class="sue-tabs-nav"
       role="tablist"
       style="text-align:start"
     >
       <div
-        class="ant-tabs-nav-wrap"
+        class="sue-tabs-nav-wrap"
       >
         <div
-          class="ant-tabs-nav-list"
+          class="sue-tabs-nav-list"
           style="transform:translate(0px, 0px)"
         >
           <div
-            class="ant-tabs-tab ant-tabs-tab-active"
+            class="sue-tabs-tab sue-tabs-tab-active"
             data-node-key="1"
           >
             <div
               aria-selected="true"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="0"
             >
@@ -5678,12 +5678,12 @@ exports[`renders components/tabs/demo/style-class.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="2"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5691,12 +5691,12 @@ exports[`renders components/tabs/demo/style-class.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-tab"
+            class="sue-tabs-tab"
             data-node-key="3"
           >
             <div
               aria-selected="false"
-              class="ant-tabs-tab-btn"
+              class="sue-tabs-tab-btn"
               role="tab"
               tabindex="-1"
             >
@@ -5704,25 +5704,25 @@ exports[`renders components/tabs/demo/style-class.tsx correctly 1`] = `
             </div>
           </div>
           <div
-            class="ant-tabs-ink-bar ant-tabs-ink-bar-animated"
+            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
           />
         </div>
       </div>
       <div
-        class="ant-tabs-nav-operations ant-tabs-nav-operations-hidden"
+        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
       >
         <button
           aria-controls="null-more-popup"
           aria-expanded="false"
           aria-haspopup="listbox"
-          class="ant-tabs-nav-more"
+          class="sue-tabs-nav-more"
           id="null-more"
           style="visibility:hidden;order:1"
           type="button"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -5743,14 +5743,14 @@ exports[`renders components/tabs/demo/style-class.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-tabs-body-holder"
+      class="sue-tabs-body-holder"
     >
       <div
-        class="ant-tabs-body ant-tabs-body-left"
+        class="sue-tabs-body sue-tabs-body-left"
       >
         <div
           aria-hidden="false"
-          class="ant-tabs-content ant-tabs-content-active"
+          class="sue-tabs-content sue-tabs-content-active"
           role="tabpanel"
           tabindex="0"
         >

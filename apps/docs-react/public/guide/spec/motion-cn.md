@@ -1,6 +1,6 @@
 # 动效
 
-> [Ant Motion](https://motion.ant.design/) 是 Sue Design 中提炼出来的动效语言。他不仅仅是动效语言，同时也是一套 React 框架动效解决方案，可以帮助开发者，更容易在项目中使用动效。我们提供了单项，组合动画，以及整套解决方案。
+> Ant Motion 是 Sue Design 中提炼出来的动效语言。他不仅仅是动效语言，同时也是一套 React 框架动效解决方案，可以帮助开发者，更容易在项目中使用动效。我们提供了单项，组合动画，以及整套解决方案。
 
 界面动效能加强用户认知且增加活力。
 
@@ -97,4 +97,4 @@ export default Principle;
 
 <br />
 
-> 更多详细内容请前往 [Ant Motion 动效原则](https://motion.ant.design/language/basic) 查看。
+> 更多详细内容请前往 Ant Motion 动效原则 查看。

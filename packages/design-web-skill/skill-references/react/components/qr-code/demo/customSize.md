@@ -48,8 +48,8 @@ const App: React.FC = () => {
         errorLevel="H"
         size={size}
         iconSize={size / 4}
-        value="https://ant.design/"
-        icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+        value="https://design.example"
+        icon="/demo/logo.svg"
       />
     </>
   );

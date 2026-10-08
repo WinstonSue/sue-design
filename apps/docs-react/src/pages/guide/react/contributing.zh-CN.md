@@ -9,11 +9,11 @@ title: 贡献指南
 
 ## 行为准则
 
-我们有一份 [行为准则](https://github.com/sue-design/sue-design/blob/master/CODE_OF_CONDUCT.md)，希望所有的贡献者都能遵守，请花时间阅读一遍全文以确保你能明白哪些是可以做的，哪些是不可以做的。
+我们有一份 行为准则，希望所有的贡献者都能遵守，请花时间阅读一遍全文以确保你能明白哪些是可以做的，哪些是不可以做的。
 
 ## 透明的开发
 
-我们所有的工作都会放在 [GitHub](https://github.com/sue-design) 上。不管是核心团队的成员还是外部贡献者的 pull request 都需要经过同样流程的 review。
+我们所有的工作都会放在 GitHub 上。不管是核心团队的成员还是外部贡献者的 pull request 都需要经过同样流程的 review。
 
 ## 分支管理
 
@@ -21,15 +21,15 @@ title: 贡献指南
 
 ## Bugs
 
-我们使用 [GitHub Issues](https://github.com/sue-design/sue-design/issues) 来做 bug 追踪。 如果你想要你发现的 bug 被快速解决，最好的办法就是通过我们提供的 [issue 小助手](http://new-issue.ant.design) 来提 issue，并且能使用这个 [模板](https://u.ant.design/reproduce) 来提供重现。
+我们使用 GitHub Issues 来做 bug 追踪。 如果你想要你发现的 bug 被快速解决，最好的办法就是通过我们提供的 issue 小助手 来提 issue，并且能使用这个 模板 来提供重现。
 
 在你报告一个 bug 之前，请先确保已经搜索过已有的 issue 和阅读了我们的 [常见问题](/docs/react/faq)。
 
 ## 新增功能
 
-如果你有改进我们的 API 或者新增功能的想法，我们同样推荐你使用我们提供的 [issue 小助手](http://new-issue.ant.design) 来新建一个添加新功能的 issue。
+如果你有改进我们的 API 或者新增功能的想法，我们同样推荐你使用我们提供的 issue 小助手 来新建一个添加新功能的 issue。
 
-如果你希望协助开发新的 API，请参考 [API 规范](https://github.com/sue-design/sue-design/wiki/API-Naming-rules) 进行命名。
+如果你希望协助开发新的 API，请参考 API 规范 进行命名。
 
 ## 第一次贡献
 
@@ -37,7 +37,7 @@ title: 贡献指南
 
 [如何优雅地在 GitHub 上贡献代码](https://segmentfault.com/a/1190000000736629)
 
-为了能帮助你开始你的第一次尝试，我们用 [good first issues](https://github.com/sue-design/sue-design/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) 标记了一些比较容易修复的 bug 和小功能。这些 issue 可以很好地作为你的首次尝试。
+为了能帮助你开始你的第一次尝试，我们用 good first issues 标记了一些比较容易修复的 bug 和小功能。这些 issue 可以很好地作为你的首次尝试。
 
 如果你打算开始处理一个 issue，请先检查一下 issue 下面的留言以确保没有别人正在处理这个 issue。如果当前没有人在处理的话你可以留言告知其他人你将会处理这个 issue，以免别人重复劳动。
 
@@ -60,13 +60,13 @@ Sue Design 团队会关注所有的 pull request，我们会 review 以及合并
 
 给 [react-component](https://github.com/react-component/) 发送 pull request：
 
-由于 antd 的大部分组件都是基于 react-component 的，所以有时候你需要给相应的 react-component 仓库发送 pull request。如果你修复了某个 bug，那么我们在合并你的修改后会尽快发布一个 patch 版本，然后你只要重新安装你的依赖就可以使用新发布的版本了。如果你的 pull request 是新增了某个功能，那么在你的修改合并并且发布版本后，你还需要发送一个 pull request 到 [Sue Design](https://github.com/sue-design/sue-design/) 来升级相应的依赖、文档以及 TypeScript 的类型定义。
+由于 Sue Design 的大部分组件都是基于 react-component 的，所以有时候你需要给相应的 react-component 仓库发送 pull request。如果你修复了某个 bug，那么我们在合并你的修改后会尽快发布一个 patch 版本，然后你只要重新安装你的依赖就可以使用新发布的版本了。如果你的 pull request 是新增了某个功能，那么在你的修改合并并且发布版本后，你还需要发送一个 pull request 到 Sue Design 来升级相应的依赖、文档以及 TypeScript 的类型定义。
 
 ## 开发流程
 
 推荐使用 `npm` 或 `yarn` 作为包管理工具。
 
-在你 clone 了 antd 的代码并且使用
+在你 clone 了 Sue Design 的代码并且使用
 
 <InstallDependencies npm='$ npm install' yarn='$ yarn'></InstallDependencies>
 
@@ -96,7 +96,7 @@ Sue Design 团队会关注所有的 pull request，我们会 review 以及合并
 
 ### 构建
 
-构建 antd 的 UMD 版本到 dist 目录。
+构建 Sue Design 的 UMD 版本到 dist 目录。
 
 <InstallDependencies npm='$ npm run dist' yarn='$ yarn dist'></InstallDependencies>
 
@@ -107,10 +107,10 @@ Sue Design 团队会关注所有的 pull request，我们会 review 以及合并
 
 ## 加入社区
 
-如果你的贡献度足够高，并且希望和 Sue Design 团队一起参与维护工作，你可以[申请成为社区协作者](https://github.com/sue-design/sue-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator)。
+如果你的贡献度足够高，并且希望和 Sue Design 团队一起参与维护工作，你可以申请成为社区协作者。
 
-你还可以参考下面三篇社区成员写的贡献指南，一步一步成为 antd 的贡献者吧：
+你还可以参考下面三篇社区成员写的贡献指南，一步一步成为 Sue Design 的贡献者吧：
 
-- [记录向：如何快速的成为 Sue Design 的 contributor](https://zhuanlan.zhihu.com/p/123367842) [@Rustin-Liu](https://github.com/Rustin-Liu)
-- [从 0 开始，成为 Ant-Design Contributor](https://zhuanlan.zhihu.com/p/143895612) [@fireairforce](https://github.com/fireairforce)
+- [记录向：如何快速的成为 Sue Design 的 contributor](https://zhuanlan.zhihu.com/p/123367842) @Rustin-Liu
+- [从 0 开始，成为 Ant-Design Contributor](https://zhuanlan.zhihu.com/p/143895612) @fireairforce
 - [如何成长为 Collaborator](/docs/blog/to-be-collaborator-cn)

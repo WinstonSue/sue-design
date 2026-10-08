@@ -12,7 +12,7 @@ import { Dropdown, Space } from '@sue/design-web-react';
 const items: MenuProps['items'] = [
   {
     label: (
-      <a href="https://www.antgroup.com" target="_blank" rel="noopener noreferrer">
+      <a href="#" target="_blank" rel="noopener noreferrer">
         1st menu item
       </a>
     ),
@@ -20,7 +20,7 @@ const items: MenuProps['items'] = [
   },
   {
     label: (
-      <a href="https://www.aliyun.com" target="_blank" rel="noopener noreferrer">
+      <a href="#" target="_blank" rel="noopener noreferrer">
         2nd menu item
       </a>
     ),

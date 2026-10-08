@@ -10,7 +10,7 @@ import antdvPkg from '../../../../../../packages/design-web-vue/package.json'
 function genFilesMap(title: string, code: string) {
   return {
     'package.json': JSON.stringify({
-      name: 'antdv-next-demo',
+      name: 'sue-design-demo',
       version: antdvPkg.version,
       private: true,
       dependencies: {
@@ -54,11 +54,11 @@ export default defineConfig({
 })`,
     'src/main.ts': `import { createApp } from 'vue';
 import App from './App.vue';
-import antd from '@sue/design-web-vue';
+import sueDesign from '@sue/design-web-vue';
 import '@sue/design-spec/reset.css';
 
 const app = createApp(App);
-app.use(antd);
+app.use(sueDesign);
 app.mount('#app');`,
     'src/Demo.vue': code,
     'src/App.vue': `<script setup lang="ts">
@@ -102,7 +102,7 @@ export function openStackBlitz(
 
   sdk.openProject({
     title,
-    description: 'Ant Design Vue Next Demo',
+    description: 'Sue Design Demo',
     template: 'node',
     files,
   }, {
@@ -118,7 +118,7 @@ export function iframeStackBlitz(
   const files = genFilesMap(title, code)
   return sdk.embedProject(elementId, {
     title,
-    description: 'Ant Design Vue Next Demo',
+    description: 'Sue Design Demo',
     template: 'javascript',
     files,
   }, {

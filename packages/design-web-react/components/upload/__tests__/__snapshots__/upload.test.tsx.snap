@@ -2,13 +2,13 @@
 
 exports[`Upload rtl render component should be rendered correctly in RTL direction 1`] = `
 <span
-  class="ant-upload-wrapper css-var-root ant-upload-rtl"
+  class="sue-upload-wrapper css-var-root sue-upload-rtl"
 >
   <div
-    class="ant-upload ant-upload-select ant-upload-hidden"
+    class="sue-upload sue-upload-select sue-upload-hidden"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -19,7 +19,7 @@ exports[`Upload rtl render component should be rendered correctly in RTL directi
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   />
 </span>
 `;

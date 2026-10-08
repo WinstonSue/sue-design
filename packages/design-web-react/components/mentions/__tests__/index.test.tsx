@@ -66,13 +66,13 @@ describe('Mentions', () => {
 
     const { container } = render(<Mentions onFocus={onFocus} onBlur={onBlur} />);
     fireEvent.focus(container.querySelector('textarea')!);
-    expect(container.querySelector('.ant-mentions')).toHaveClass('ant-mentions-focused');
+    expect(container.querySelector('.sue-mentions')).toHaveClass('sue-mentions-focused');
     expect(onFocus).toHaveBeenCalled();
     fireEvent.blur(container.querySelector('textarea')!);
     act(() => {
       jest.runAllTimers();
     });
-    expect(container.querySelector('.ant-mentions')).not.toHaveClass('ant-mentions-focused');
+    expect(container.querySelector('.sue-mentions')).not.toHaveClass('sue-mentions-focused');
     expect(onBlur).toHaveBeenCalled();
   });
 
@@ -83,14 +83,14 @@ describe('Mentions', () => {
   it('loading', () => {
     const wrapper = render(<Mentions loading />);
     simulateInput(wrapper, '@');
-    expect(wrapper.container.querySelectorAll('li.ant-mentions-dropdown-menu-item').length).toBe(1);
-    expect(wrapper.container.querySelectorAll('.ant-spin').length).toBeTruthy();
+    expect(wrapper.container.querySelectorAll('li.sue-mentions-dropdown-menu-item').length).toBe(1);
+    expect(wrapper.container.querySelectorAll('.sue-spin').length).toBeTruthy();
   });
 
   it('notFoundContent', () => {
     const wrapper = render(<Mentions notFoundContent={<span className="bamboo-light" />} />);
     simulateInput(wrapper, '@');
-    expect(wrapper.container.querySelectorAll('li.ant-mentions-dropdown-menu-item').length).toBe(1);
+    expect(wrapper.container.querySelectorAll('li.sue-mentions-dropdown-menu-item').length).toBe(1);
     expect(wrapper.container.querySelectorAll('.bamboo-light').length).toBeTruthy();
   });
 
@@ -98,7 +98,7 @@ describe('Mentions', () => {
     const wrapper = render(<Mentions allowClear defaultValue="111" />);
     const textareaInstance = wrapper.container.querySelector('textarea')!;
     expect(textareaInstance.value).toBe('111');
-    fireEvent.click(wrapper.container.querySelector('.ant-mentions-clear-icon')!);
+    fireEvent.click(wrapper.container.querySelector('.sue-mentions-clear-icon')!);
     expect(textareaInstance.value).toBe('');
   });
 
@@ -106,15 +106,15 @@ describe('Mentions', () => {
     const { container, rerender } = render(
       <Mentions allowClear={{ clearIcon: 'clear', disabled: true }} defaultValue="111" />,
     );
-    expect(container.querySelector('.ant-mentions-clear-icon-hidden')).toBeTruthy();
+    expect(container.querySelector('.sue-mentions-clear-icon-hidden')).toBeTruthy();
 
     rerender(<Mentions allowClear={{ clearIcon: 'clear', disabled: false }} defaultValue="111" />);
-    expect(container.querySelector('.ant-mentions-clear-icon-hidden')).toBeFalsy();
+    expect(container.querySelector('.sue-mentions-clear-icon-hidden')).toBeFalsy();
   });
 
   it('should support custom clearIcon', () => {
     const { container } = render(<Mentions allowClear={{ clearIcon: 'clear' }} />);
-    expect(container.querySelector('.ant-mentions-clear-icon')?.textContent).toBe('clear');
+    expect(container.querySelector('.sue-mentions-clear-icon')?.textContent).toBe('clear');
   });
 
   describe('allowClear with ConfigProvider', () => {
@@ -124,8 +124,8 @@ describe('Mentions', () => {
           <Mentions defaultValue="111" />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-mentions-clear-icon')).toBeTruthy();
-      expect(container.querySelector('.ant-mentions-clear-icon-hidden')).toBeFalsy();
+      expect(container.querySelector('.sue-mentions-clear-icon')).toBeTruthy();
+      expect(container.querySelector('.sue-mentions-clear-icon-hidden')).toBeFalsy();
     });
 
     it('should override ConfigProvider allowClear when prop is false', () => {
@@ -134,7 +134,7 @@ describe('Mentions', () => {
           <Mentions defaultValue="111" allowClear={false} />
         </ConfigProvider>,
       );
-      expect(container.querySelector('.ant-mentions-clear-icon')).toBeFalsy();
+      expect(container.querySelector('.sue-mentions-clear-icon')).toBeFalsy();
     });
   });
 
@@ -144,13 +144,13 @@ describe('Mentions', () => {
     );
     simulateInput(wrapper, '@');
     const { container } = wrapper;
-    fireEvent.mouseEnter(container.querySelector('li.ant-mentions-dropdown-menu-item:last-child')!);
+    fireEvent.mouseEnter(container.querySelector('li.sue-mentions-dropdown-menu-item:last-child')!);
     fireEvent.focus(container.querySelector('textarea')!);
     act(() => {
       jest.runAllTimers();
     });
     expect(
-      wrapper.container.querySelector('.ant-mentions-dropdown-menu-item-active')?.textContent,
+      wrapper.container.querySelector('.sue-mentions-dropdown-menu-item-active')?.textContent,
     ).toBe('Yesmeck');
   });
 
@@ -192,14 +192,14 @@ describe('Mentions', () => {
       simulateInput(wrapper, '@');
       const { container } = wrapper;
       fireEvent.mouseEnter(
-        container.querySelector('li.ant-mentions-dropdown-menu-item:last-child')!,
+        container.querySelector('li.sue-mentions-dropdown-menu-item:last-child')!,
       );
       fireEvent.focus(container.querySelector('textarea')!);
       act(() => {
         jest.runAllTimers();
       });
-      const root = container.querySelector('.ant-mentions');
-      const popup = container.querySelector('.ant-mentions-dropdown');
+      const root = container.querySelector('.sue-mentions');
+      const popup = container.querySelector('.sue-mentions-dropdown');
       const textarea = container.querySelector('.rc-textarea');
       expect(root).toHaveClass(customClassNames.root);
       expect(popup).toHaveClass(customClassNames.popup);

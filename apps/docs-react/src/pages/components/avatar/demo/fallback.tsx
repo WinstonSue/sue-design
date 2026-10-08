@@ -3,10 +3,10 @@ import { Avatar, Space } from '@sue/design-web-react';
 
 const App: React.FC = () => (
   <Space>
-    <Avatar shape="circle" src="http://abc.com/not-exist.jpg">
+    <Avatar shape="circle" src="/demo/not-exist.jpg">
       A
     </Avatar>
-    <Avatar shape="circle" src="http://abc.com/not-exist.jpg">
+    <Avatar shape="circle" src="/demo/not-exist.jpg">
       ABC
     </Avatar>
   </Space>

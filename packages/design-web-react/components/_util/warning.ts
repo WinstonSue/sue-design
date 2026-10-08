@@ -16,7 +16,7 @@ type Warning = (valid: boolean, component: string, message?: string) => void;
 let _warning: Warning = noop;
 if (process.env.NODE_ENV !== 'production') {
   _warning = (valid, component, message) => {
-    rcWarning(valid, `[antd: ${component}] ${message}`);
+    rcWarning(valid, `[sue: ${component}] ${message}`);
 
     // StrictMode will inject console which will not throw warning in React 17.
     if (process.env.NODE_ENV === 'test') {
@@ -78,7 +78,7 @@ export const useDevWarning: (component: string) => TypeWarning =
               // Warning for the first time
               if (!existWarning) {
                 console.warn(
-                  '[antd] There exists deprecated usage in your code:',
+                  '[Sue Design] There exists deprecated usage in your code:',
                   deprecatedWarnList,
                 );
               }

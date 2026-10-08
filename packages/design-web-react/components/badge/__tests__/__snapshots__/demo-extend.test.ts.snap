@@ -2,34 +2,34 @@
 
 exports[`renders components/badge/demo/basic.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-medium ant-space-gap-col-medium css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-medium sue-space-gap-col-medium css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
-        class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+        class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
       >
         <span
-          class="ant-avatar-string"
+          class="sue-avatar-string"
           style="-webkit-transform: scale(1); transform: scale(1);"
         />
       </span>
       <sup
-        class="ant-scroll-number ant-badge-count"
+        class="sue-scroll-number sue-badge-count"
         data-show="true"
         title="5"
       >
         <bdi>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               5
             </span>
@@ -39,21 +39,21 @@ exports[`renders components/badge/demo/basic.tsx extend context correctly 1`] = 
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
-        class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+        class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
       >
         <span
-          class="ant-avatar-string"
+          class="sue-avatar-string"
           style="-webkit-transform: scale(1); transform: scale(1);"
         />
       </span>
       <sup
-        class="ant-scroll-number ant-badge-count"
+        class="sue-scroll-number sue-badge-count"
         data-show="true"
         title="0"
       >
@@ -62,22 +62,22 @@ exports[`renders components/badge/demo/basic.tsx extend context correctly 1`] = 
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
-        class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+        class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
       >
         <span
-          class="ant-avatar-string"
+          class="sue-avatar-string"
           style="-webkit-transform: scale(1); transform: scale(1);"
         />
       </span>
       <span
         aria-label="clock-circle"
-        class="anticon anticon-clock-circle ant-scroll-number-custom-component"
+        class="sue-icon sue-icon-clock-circle sue-scroll-number-custom-component"
         role="img"
         style="color: rgb(245, 34, 45);"
       >
@@ -107,40 +107,40 @@ exports[`renders components/badge/demo/basic.tsx extend context correctly 2`] = 
 
 exports[`renders components/badge/demo/change.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-large ant-space-gap-col-large css-var-test-id"
+      class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-large sue-space-gap-col-large css-var-test-id"
     >
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge css-var-test-id"
+          class="sue-badge css-var-test-id"
         >
           <span
-            class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
           >
             <span
-              class="ant-avatar-string"
+              class="sue-avatar-string"
               style="-webkit-transform: scale(1); transform: scale(1);"
             />
           </span>
           <sup
-            class="ant-scroll-number ant-badge-count"
+            class="sue-scroll-number sue-badge-count"
             data-show="true"
             title="5"
           >
             <bdi>
               <span
-                class="ant-scroll-number-only"
+                class="sue-scroll-number-only"
                 style="transition: none;"
               >
                 <span
-                  class="ant-scroll-number-only-unit current"
+                  class="sue-scroll-number-only-unit current"
                 >
                   5
                 </span>
@@ -150,21 +150,21 @@ exports[`renders components/badge/demo/change.tsx extend context correctly 1`] =
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <div
-          class="ant-space-compact"
+          class="sue-space-compact"
         >
           <button
-            class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-compact-item ant-btn-compact-first-item"
+            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-btn-compact-first-item"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="minus"
-                class="anticon anticon-minus"
+                class="sue-icon sue-icon-minus"
                 role="img"
               >
                 <svg
@@ -184,15 +184,15 @@ exports[`renders components/badge/demo/change.tsx extend context correctly 1`] =
             </span>
           </button>
           <button
-            class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-compact-item"
+            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="plus"
-                class="anticon anticon-plus"
+                class="sue-icon sue-icon-plus"
                 role="img"
               >
                 <svg
@@ -215,15 +215,15 @@ exports[`renders components/badge/demo/change.tsx extend context correctly 1`] =
             </span>
           </button>
           <button
-            class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-compact-item ant-btn-compact-last-item"
+            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="question"
-                class="anticon anticon-question"
+                class="sue-icon sue-icon-question"
                 role="img"
               >
                 <svg
@@ -247,51 +247,51 @@ exports[`renders components/badge/demo/change.tsx extend context correctly 1`] =
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-large ant-space-gap-col-large css-var-test-id"
+      class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-large sue-space-gap-col-large css-var-test-id"
     >
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge css-var-test-id"
+          class="sue-badge css-var-test-id"
         >
           <span
-            class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
           >
             <span
-              class="ant-avatar-string"
+              class="sue-avatar-string"
               style="-webkit-transform: scale(1); transform: scale(1);"
             />
           </span>
           <sup
-            class="ant-scroll-number ant-badge-dot"
+            class="sue-scroll-number sue-badge-dot"
             data-show="true"
           />
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <button
           aria-checked="true"
-          class="ant-switch css-var-test-id ant-switch-checked"
+          class="sue-switch css-var-test-id sue-switch-checked"
           role="switch"
           type="button"
         >
           <div
-            class="ant-switch-handle"
+            class="sue-switch-handle"
           />
           <span
-            class="ant-switch-inner"
+            class="sue-switch-inner"
           >
             <span
-              class="ant-switch-inner-checked"
+              class="sue-switch-inner-checked"
             />
             <span
-              class="ant-switch-inner-unchecked"
+              class="sue-switch-inner-unchecked"
             />
           </span>
         </button>
@@ -306,227 +306,227 @@ exports[`renders components/badge/demo/change.tsx extend context correctly 2`] =
 exports[`renders components/badge/demo/colorful.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Presets
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-color-pink"
+          class="sue-badge-status-dot sue-badge-color-pink"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           pink
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-color-red"
+          class="sue-badge-status-dot sue-badge-color-red"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           red
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-color-yellow"
+          class="sue-badge-status-dot sue-badge-color-yellow"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           yellow
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-color-orange"
+          class="sue-badge-status-dot sue-badge-color-orange"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           orange
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-color-cyan"
+          class="sue-badge-status-dot sue-badge-color-cyan"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           cyan
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-color-green"
+          class="sue-badge-status-dot sue-badge-color-green"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           green
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-color-blue"
+          class="sue-badge-status-dot sue-badge-color-blue"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           blue
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-color-purple"
+          class="sue-badge-status-dot sue-badge-color-purple"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           purple
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-color-geekblue"
+          class="sue-badge-status-dot sue-badge-color-geekblue"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           geekblue
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-color-magenta"
+          class="sue-badge-status-dot sue-badge-color-magenta"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           magenta
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-color-volcano"
+          class="sue-badge-status-dot sue-badge-color-volcano"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           volcano
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-color-gold"
+          class="sue-badge-status-dot sue-badge-color-gold"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           gold
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-color-lime"
+          class="sue-badge-status-dot sue-badge-color-lime"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           lime
         </span>
@@ -534,87 +534,87 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Custom
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>,
   <div
-    class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot"
+          class="sue-badge-status-dot"
           style="color: rgb(255, 85, 0); background: rgb(255, 85, 0);"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           #f50
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot"
+          class="sue-badge-status-dot"
           style="color: rgb(45, 183, 245); background: rgb(45, 183, 245);"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           rgb(45, 183, 245)
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot"
+          class="sue-badge-status-dot"
           style="color: rgb(135, 208, 103); background: rgb(135, 208, 103);"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           hsl(102, 53%, 61%)
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot"
+          class="sue-badge-status-dot"
           style="color: rgb(15, 142, 232); background: rgb(15, 142, 232);"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           hwb(205 6% 9%)
         </span>
@@ -629,14 +629,14 @@ exports[`renders components/badge/demo/colorful.tsx extend context correctly 2`]
 exports[`renders components/badge/demo/colorful-with-count-debug.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-medium ant-space-gap-col-large css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-medium sue-space-gap-col-large css-var-test-id"
     style="flex-wrap: wrap;"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <div
           style="width: 90px; height: 90px; line-height: 90px; background: rgb(204, 204, 204); text-align: center;"
@@ -644,27 +644,27 @@ Array [
           pink
         </div>
         <sup
-          class="ant-scroll-number ant-badge-count ant-badge-multiple-words ant-badge-color-pink"
+          class="sue-scroll-number sue-badge-count sue-badge-multiple-words sue-badge-color-pink"
           data-show="true"
           title="44"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
             </span>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
@@ -674,10 +674,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <div
           style="width: 90px; height: 90px; line-height: 90px; background: rgb(204, 204, 204); text-align: center;"
@@ -685,27 +685,27 @@ Array [
           red
         </div>
         <sup
-          class="ant-scroll-number ant-badge-count ant-badge-multiple-words ant-badge-color-red"
+          class="sue-scroll-number sue-badge-count sue-badge-multiple-words sue-badge-color-red"
           data-show="true"
           title="44"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
             </span>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
@@ -715,10 +715,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <div
           style="width: 90px; height: 90px; line-height: 90px; background: rgb(204, 204, 204); text-align: center;"
@@ -726,27 +726,27 @@ Array [
           yellow
         </div>
         <sup
-          class="ant-scroll-number ant-badge-count ant-badge-multiple-words ant-badge-color-yellow"
+          class="sue-scroll-number sue-badge-count sue-badge-multiple-words sue-badge-color-yellow"
           data-show="true"
           title="44"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
             </span>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
@@ -756,10 +756,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <div
           style="width: 90px; height: 90px; line-height: 90px; background: rgb(204, 204, 204); text-align: center;"
@@ -767,27 +767,27 @@ Array [
           orange
         </div>
         <sup
-          class="ant-scroll-number ant-badge-count ant-badge-multiple-words ant-badge-color-orange"
+          class="sue-scroll-number sue-badge-count sue-badge-multiple-words sue-badge-color-orange"
           data-show="true"
           title="44"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
             </span>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
@@ -797,10 +797,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <div
           style="width: 90px; height: 90px; line-height: 90px; background: rgb(204, 204, 204); text-align: center;"
@@ -808,27 +808,27 @@ Array [
           cyan
         </div>
         <sup
-          class="ant-scroll-number ant-badge-count ant-badge-multiple-words ant-badge-color-cyan"
+          class="sue-scroll-number sue-badge-count sue-badge-multiple-words sue-badge-color-cyan"
           data-show="true"
           title="44"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
             </span>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
@@ -838,10 +838,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <div
           style="width: 90px; height: 90px; line-height: 90px; background: rgb(204, 204, 204); text-align: center;"
@@ -849,27 +849,27 @@ Array [
           green
         </div>
         <sup
-          class="ant-scroll-number ant-badge-count ant-badge-multiple-words ant-badge-color-green"
+          class="sue-scroll-number sue-badge-count sue-badge-multiple-words sue-badge-color-green"
           data-show="true"
           title="44"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
             </span>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
@@ -879,10 +879,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <div
           style="width: 90px; height: 90px; line-height: 90px; background: rgb(204, 204, 204); text-align: center;"
@@ -890,27 +890,27 @@ Array [
           blue
         </div>
         <sup
-          class="ant-scroll-number ant-badge-count ant-badge-multiple-words ant-badge-color-blue"
+          class="sue-scroll-number sue-badge-count sue-badge-multiple-words sue-badge-color-blue"
           data-show="true"
           title="44"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
             </span>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
@@ -920,10 +920,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <div
           style="width: 90px; height: 90px; line-height: 90px; background: rgb(204, 204, 204); text-align: center;"
@@ -931,27 +931,27 @@ Array [
           purple
         </div>
         <sup
-          class="ant-scroll-number ant-badge-count ant-badge-multiple-words ant-badge-color-purple"
+          class="sue-scroll-number sue-badge-count sue-badge-multiple-words sue-badge-color-purple"
           data-show="true"
           title="44"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
             </span>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
@@ -961,10 +961,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <div
           style="width: 90px; height: 90px; line-height: 90px; background: rgb(204, 204, 204); text-align: center;"
@@ -972,27 +972,27 @@ Array [
           geekblue
         </div>
         <sup
-          class="ant-scroll-number ant-badge-count ant-badge-multiple-words ant-badge-color-geekblue"
+          class="sue-scroll-number sue-badge-count sue-badge-multiple-words sue-badge-color-geekblue"
           data-show="true"
           title="44"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
             </span>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
@@ -1002,10 +1002,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <div
           style="width: 90px; height: 90px; line-height: 90px; background: rgb(204, 204, 204); text-align: center;"
@@ -1013,27 +1013,27 @@ Array [
           magenta
         </div>
         <sup
-          class="ant-scroll-number ant-badge-count ant-badge-multiple-words ant-badge-color-magenta"
+          class="sue-scroll-number sue-badge-count sue-badge-multiple-words sue-badge-color-magenta"
           data-show="true"
           title="44"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
             </span>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
@@ -1043,10 +1043,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <div
           style="width: 90px; height: 90px; line-height: 90px; background: rgb(204, 204, 204); text-align: center;"
@@ -1054,27 +1054,27 @@ Array [
           volcano
         </div>
         <sup
-          class="ant-scroll-number ant-badge-count ant-badge-multiple-words ant-badge-color-volcano"
+          class="sue-scroll-number sue-badge-count sue-badge-multiple-words sue-badge-color-volcano"
           data-show="true"
           title="44"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
             </span>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
@@ -1084,10 +1084,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <div
           style="width: 90px; height: 90px; line-height: 90px; background: rgb(204, 204, 204); text-align: center;"
@@ -1095,27 +1095,27 @@ Array [
           gold
         </div>
         <sup
-          class="ant-scroll-number ant-badge-count ant-badge-multiple-words ant-badge-color-gold"
+          class="sue-scroll-number sue-badge-count sue-badge-multiple-words sue-badge-color-gold"
           data-show="true"
           title="44"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
             </span>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
@@ -1125,10 +1125,10 @@ Array [
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <div
           style="width: 90px; height: 90px; line-height: 90px; background: rgb(204, 204, 204); text-align: center;"
@@ -1136,27 +1136,27 @@ Array [
           lime
         </div>
         <sup
-          class="ant-scroll-number ant-badge-count ant-badge-multiple-words ant-badge-color-lime"
+          class="sue-scroll-number sue-badge-count sue-badge-multiple-words sue-badge-color-lime"
           data-show="true"
           title="44"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
             </span>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 4
               </span>
@@ -1167,212 +1167,212 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-medium ant-space-gap-col-large css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-medium sue-space-gap-col-large css-var-test-id"
     style="flex-wrap: wrap;"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing ant-badge-color-pink"
+          class="sue-badge-status-dot sue-badge-status-processing sue-badge-color-pink"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           loading
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing ant-badge-color-red"
+          class="sue-badge-status-dot sue-badge-status-processing sue-badge-color-red"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           loading
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing ant-badge-color-yellow"
+          class="sue-badge-status-dot sue-badge-status-processing sue-badge-color-yellow"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           loading
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing ant-badge-color-orange"
+          class="sue-badge-status-dot sue-badge-status-processing sue-badge-color-orange"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           loading
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing ant-badge-color-cyan"
+          class="sue-badge-status-dot sue-badge-status-processing sue-badge-color-cyan"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           loading
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing ant-badge-color-green"
+          class="sue-badge-status-dot sue-badge-status-processing sue-badge-color-green"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           loading
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing ant-badge-color-blue"
+          class="sue-badge-status-dot sue-badge-status-processing sue-badge-color-blue"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           loading
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing ant-badge-color-purple"
+          class="sue-badge-status-dot sue-badge-status-processing sue-badge-color-purple"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           loading
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing ant-badge-color-geekblue"
+          class="sue-badge-status-dot sue-badge-status-processing sue-badge-color-geekblue"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           loading
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing ant-badge-color-magenta"
+          class="sue-badge-status-dot sue-badge-status-processing sue-badge-color-magenta"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           loading
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing ant-badge-color-volcano"
+          class="sue-badge-status-dot sue-badge-status-processing sue-badge-color-volcano"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           loading
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing ant-badge-color-gold"
+          class="sue-badge-status-dot sue-badge-status-processing sue-badge-color-gold"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           loading
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing ant-badge-color-lime"
+          class="sue-badge-status-dot sue-badge-status-processing sue-badge-color-lime"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           loading
         </span>
@@ -1386,34 +1386,34 @@ exports[`renders components/badge/demo/colorful-with-count-debug.tsx extend cont
 
 exports[`renders components/badge/demo/component-token.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
-        class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+        class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
       >
         <span
-          class="ant-avatar-string"
+          class="sue-avatar-string"
           style="-webkit-transform: scale(1); transform: scale(1);"
         />
       </span>
       <sup
-        class="ant-scroll-number ant-badge-count"
+        class="sue-scroll-number sue-badge-count"
         data-show="true"
         title="5"
       >
         <bdi>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               5
             </span>
@@ -1423,33 +1423,33 @@ exports[`renders components/badge/demo/component-token.tsx extend context correc
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge ant-badge-not-a-wrapper css-var-test-id"
+      class="sue-badge sue-badge-not-a-wrapper css-var-test-id"
     >
       <sup
-        class="ant-scroll-number ant-badge-count ant-badge-multiple-words"
+        class="sue-scroll-number sue-badge-count sue-badge-multiple-words"
         data-show="true"
         title="26"
       >
         <bdi>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               2
             </span>
           </span>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               6
             </span>
@@ -1459,14 +1459,14 @@ exports[`renders components/badge/demo/component-token.tsx extend context correc
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
         aria-label="notification"
-        class="anticon anticon-notification"
+        class="sue-icon sue-icon-notification"
         role="img"
       >
         <svg
@@ -1484,35 +1484,35 @@ exports[`renders components/badge/demo/component-token.tsx extend context correc
         </svg>
       </span>
       <sup
-        class="ant-scroll-number ant-badge-dot"
+        class="sue-scroll-number sue-badge-dot"
         data-show="true"
       />
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+      class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
     >
       <span
-        class="ant-badge-status-dot ant-badge-status-success"
+        class="sue-badge-status-dot sue-badge-status-success"
       />
       <span
-        class="ant-badge-status-text"
+        class="sue-badge-status-text"
       >
         Success
       </span>
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge ant-badge-not-a-wrapper css-var-test-id"
+      class="sue-badge sue-badge-not-a-wrapper css-var-test-id"
     >
       <sup
-        class="ant-scroll-number ant-badge-count ant-badge-count-sm"
+        class="sue-scroll-number sue-badge-count sue-badge-count-sm"
         data-show="true"
         title="0"
       >
@@ -1527,17 +1527,17 @@ exports[`renders components/badge/demo/component-token.tsx extend context correc
 
 exports[`renders components/badge/demo/dot.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
         aria-label="notification"
-        class="anticon anticon-notification"
+        class="sue-icon sue-icon-notification"
         role="img"
         style="font-size: 16px;"
       >
@@ -1556,16 +1556,16 @@ exports[`renders components/badge/demo/dot.tsx extend context correctly 1`] = `
         </svg>
       </span>
       <sup
-        class="ant-scroll-number ant-badge-dot"
+        class="sue-scroll-number sue-badge-dot"
         data-show="true"
       />
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <a
         href="#"
@@ -1573,7 +1573,7 @@ exports[`renders components/badge/demo/dot.tsx extend context correctly 1`] = `
         Link something
       </a>
       <sup
-        class="ant-scroll-number ant-badge-dot"
+        class="sue-scroll-number sue-badge-dot"
         data-show="true"
       />
     </span>
@@ -1588,28 +1588,28 @@ exports[`renders components/badge/demo/link.tsx extend context correctly 1`] = `
   href="#"
 >
   <span
-    class="ant-badge css-var-test-id"
+    class="sue-badge css-var-test-id"
   >
     <span
-      class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+      class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
     >
       <span
-        class="ant-avatar-string"
+        class="sue-avatar-string"
         style="-webkit-transform: scale(1); transform: scale(1);"
       />
     </span>
     <sup
-      class="ant-scroll-number ant-badge-count"
+      class="sue-scroll-number sue-badge-count"
       data-show="true"
       title="5"
     >
       <bdi>
         <span
-          class="ant-scroll-number-only"
+          class="sue-scroll-number-only"
           style="transition: none;"
         >
           <span
-            class="ant-scroll-number-only-unit current"
+            class="sue-scroll-number-only-unit current"
           >
             5
           </span>
@@ -1624,42 +1624,42 @@ exports[`renders components/badge/demo/link.tsx extend context correctly 2`] = `
 
 exports[`renders components/badge/demo/mix.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-medium ant-space-gap-col-medium css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-medium sue-space-gap-col-medium css-var-test-id"
   style="flex-wrap: wrap;"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-medium ant-space-gap-col-medium css-var-test-id"
+      class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-medium sue-space-gap-col-medium css-var-test-id"
       style="flex-wrap: wrap;"
     >
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge css-var-test-id"
+          class="sue-badge css-var-test-id"
         >
           <span
-            class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
           >
             <span
-              class="ant-avatar-string"
+              class="sue-avatar-string"
               style="-webkit-transform: scale(1); transform: scale(1);"
             />
           </span>
           <sup
-            class="ant-scroll-number ant-badge-count ant-badge-status-success"
+            class="sue-scroll-number sue-badge-count sue-badge-status-success"
             data-show="true"
             title="5"
           >
             <bdi>
               <span
-                class="ant-scroll-number-only"
+                class="sue-scroll-number-only"
                 style="transition: none;"
               >
                 <span
-                  class="ant-scroll-number-only-unit current"
+                  class="sue-scroll-number-only-unit current"
                 >
                   5
                 </span>
@@ -1669,31 +1669,31 @@ exports[`renders components/badge/demo/mix.tsx extend context correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge css-var-test-id"
+          class="sue-badge css-var-test-id"
         >
           <span
-            class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
           >
             <span
-              class="ant-avatar-string"
+              class="sue-avatar-string"
               style="-webkit-transform: scale(1); transform: scale(1);"
             />
           </span>
           <sup
-            class="ant-scroll-number ant-badge-count ant-badge-status-warning"
+            class="sue-scroll-number sue-badge-count sue-badge-status-warning"
             data-show="true"
             title="5"
           >
             <bdi>
               <span
-                class="ant-scroll-number-only"
+                class="sue-scroll-number-only"
                 style="transition: none;"
               >
                 <span
-                  class="ant-scroll-number-only-unit current"
+                  class="sue-scroll-number-only-unit current"
                 >
                   5
                 </span>
@@ -1703,31 +1703,31 @@ exports[`renders components/badge/demo/mix.tsx extend context correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge css-var-test-id"
+          class="sue-badge css-var-test-id"
         >
           <span
-            class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
           >
             <span
-              class="ant-avatar-string"
+              class="sue-avatar-string"
               style="-webkit-transform: scale(1); transform: scale(1);"
             />
           </span>
           <sup
-            class="ant-scroll-number ant-badge-count ant-badge-color-blue"
+            class="sue-scroll-number sue-badge-count sue-badge-color-blue"
             data-show="true"
             title="5"
           >
             <bdi>
               <span
-                class="ant-scroll-number-only"
+                class="sue-scroll-number-only"
                 style="transition: none;"
               >
                 <span
-                  class="ant-scroll-number-only-unit current"
+                  class="sue-scroll-number-only-unit current"
                 >
                   5
                 </span>
@@ -1737,32 +1737,32 @@ exports[`renders components/badge/demo/mix.tsx extend context correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge css-var-test-id"
+          class="sue-badge css-var-test-id"
         >
           <span
-            class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
           >
             <span
-              class="ant-avatar-string"
+              class="sue-avatar-string"
               style="-webkit-transform: scale(1); transform: scale(1);"
             />
           </span>
           <sup
-            class="ant-scroll-number ant-badge-count"
+            class="sue-scroll-number sue-badge-count"
             data-show="true"
             style="background: rgb(250, 84, 28);"
             title="5"
           >
             <bdi>
               <span
-                class="ant-scroll-number-only"
+                class="sue-scroll-number-only"
                 style="transition: none;"
               >
                 <span
-                  class="ant-scroll-number-only-unit current"
+                  class="sue-scroll-number-only-unit current"
                 >
                   5
                 </span>
@@ -1772,101 +1772,101 @@ exports[`renders components/badge/demo/mix.tsx extend context correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge ant-badge-status css-var-test-id"
+          class="sue-badge sue-badge-status css-var-test-id"
         >
           <span
-            class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
           >
             <span
-              class="ant-avatar-string"
+              class="sue-avatar-string"
               style="-webkit-transform: scale(1); transform: scale(1);"
             />
           </span>
           <sup
-            class="ant-scroll-number ant-badge-dot ant-badge-status-success"
+            class="sue-scroll-number sue-badge-dot sue-badge-status-success"
             data-show="true"
           />
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge ant-badge-status css-var-test-id"
+          class="sue-badge sue-badge-status css-var-test-id"
         >
           <span
-            class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
           >
             <span
-              class="ant-avatar-string"
+              class="sue-avatar-string"
               style="-webkit-transform: scale(1); transform: scale(1);"
             />
           </span>
           <sup
-            class="ant-scroll-number ant-badge-dot ant-badge-status-warning"
+            class="sue-scroll-number sue-badge-dot sue-badge-status-warning"
             data-show="true"
           />
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge ant-badge-status css-var-test-id"
+          class="sue-badge sue-badge-status css-var-test-id"
         >
           <span
-            class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
           >
             <span
-              class="ant-avatar-string"
+              class="sue-avatar-string"
               style="-webkit-transform: scale(1); transform: scale(1);"
             />
           </span>
           <sup
-            class="ant-scroll-number ant-badge-dot ant-badge-status-processing"
+            class="sue-scroll-number sue-badge-dot sue-badge-status-processing"
             data-show="true"
           />
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge ant-badge-status css-var-test-id"
+          class="sue-badge sue-badge-status css-var-test-id"
         >
           <span
-            class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
           >
             <span
-              class="ant-avatar-string"
+              class="sue-avatar-string"
               style="-webkit-transform: scale(1); transform: scale(1);"
             />
           </span>
           <sup
-            class="ant-scroll-number ant-badge-dot ant-badge-color-blue"
+            class="sue-scroll-number sue-badge-dot sue-badge-color-blue"
             data-show="true"
           />
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge ant-badge-status css-var-test-id"
+          class="sue-badge sue-badge-status css-var-test-id"
         >
           <span
-            class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
           >
             <span
-              class="ant-avatar-string"
+              class="sue-avatar-string"
               style="-webkit-transform: scale(1); transform: scale(1);"
             />
           </span>
           <sup
-            class="ant-scroll-number ant-badge-dot"
+            class="sue-scroll-number sue-badge-dot"
             data-show="true"
             style="background: rgb(250, 84, 28);"
           />
@@ -1875,20 +1875,20 @@ exports[`renders components/badge/demo/mix.tsx extend context correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-medium ant-space-gap-col-medium css-var-test-id"
+      class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-medium sue-space-gap-col-medium css-var-test-id"
       style="flex-wrap: wrap;"
     >
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge ant-badge-not-a-wrapper css-var-test-id"
+          class="sue-badge sue-badge-not-a-wrapper css-var-test-id"
         >
           <sup
-            class="ant-scroll-number ant-badge-count"
+            class="sue-scroll-number sue-badge-count"
             data-show="true"
             title="0"
           >
@@ -1897,13 +1897,13 @@ exports[`renders components/badge/demo/mix.tsx extend context correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge ant-badge-not-a-wrapper css-var-test-id"
+          class="sue-badge sue-badge-not-a-wrapper css-var-test-id"
         >
           <sup
-            class="ant-scroll-number ant-badge-count ant-badge-color-blue"
+            class="sue-scroll-number sue-badge-count sue-badge-color-blue"
             data-show="true"
             title="0"
           >
@@ -1912,13 +1912,13 @@ exports[`renders components/badge/demo/mix.tsx extend context correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge ant-badge-not-a-wrapper css-var-test-id"
+          class="sue-badge sue-badge-not-a-wrapper css-var-test-id"
         >
           <sup
-            class="ant-scroll-number ant-badge-count"
+            class="sue-scroll-number sue-badge-count"
             data-show="true"
             style="background: rgb(255, 0, 255);"
             title="0"
@@ -1928,21 +1928,21 @@ exports[`renders components/badge/demo/mix.tsx extend context correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge css-var-test-id"
+          class="sue-badge css-var-test-id"
         >
           <span
-            class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
           >
             <span
-              class="ant-avatar-string"
+              class="sue-avatar-string"
               style="-webkit-transform: scale(1); transform: scale(1);"
             />
           </span>
           <sup
-            class="ant-scroll-number ant-badge-count"
+            class="sue-scroll-number sue-badge-count"
             data-show="true"
             title="0"
           >
@@ -1951,21 +1951,21 @@ exports[`renders components/badge/demo/mix.tsx extend context correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge css-var-test-id"
+          class="sue-badge css-var-test-id"
         >
           <span
-            class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+            class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
           >
             <span
-              class="ant-avatar-string"
+              class="sue-avatar-string"
               style="-webkit-transform: scale(1); transform: scale(1);"
             />
           </span>
           <sup
-            class="ant-scroll-number ant-badge-count ant-badge-color-blue"
+            class="sue-scroll-number sue-badge-count sue-badge-color-blue"
             data-show="true"
             title="0"
           >
@@ -1974,36 +1974,36 @@ exports[`renders components/badge/demo/mix.tsx extend context correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+          class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
         />
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+          class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
         >
           <span
-            class="ant-badge-status-dot ant-badge-status-success"
+            class="sue-badge-status-dot sue-badge-status-success"
           />
           <span
-            class="ant-badge-status-text"
+            class="sue-badge-status-text"
           >
             0
           </span>
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
-          class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+          class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
         >
           <span
-            class="ant-badge-status-dot ant-badge-status-warning"
+            class="sue-badge-status-dot sue-badge-status-warning"
           />
         </span>
       </div>
@@ -2016,61 +2016,61 @@ exports[`renders components/badge/demo/mix.tsx extend context correctly 2`] = `[
 
 exports[`renders components/badge/demo/no-wrapper.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <button
       aria-checked="true"
-      class="ant-switch css-var-test-id ant-switch-checked"
+      class="sue-switch css-var-test-id sue-switch-checked"
       role="switch"
       type="button"
     >
       <div
-        class="ant-switch-handle"
+        class="sue-switch-handle"
       />
       <span
-        class="ant-switch-inner"
+        class="sue-switch-inner"
       >
         <span
-          class="ant-switch-inner-checked"
+          class="sue-switch-inner-checked"
         />
         <span
-          class="ant-switch-inner-unchecked"
+          class="sue-switch-inner-unchecked"
         />
       </span>
     </button>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge ant-badge-not-a-wrapper css-var-test-id"
+      class="sue-badge sue-badge-not-a-wrapper css-var-test-id"
     >
       <sup
-        class="ant-scroll-number ant-badge-count ant-badge-multiple-words"
+        class="sue-scroll-number sue-badge-count sue-badge-multiple-words"
         data-show="true"
         style="background: rgb(250, 173, 20);"
         title="11"
       >
         <bdi>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               1
             </span>
           </span>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               1
             </span>
@@ -2080,33 +2080,33 @@ exports[`renders components/badge/demo/no-wrapper.tsx extend context correctly 1
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge ant-badge-not-a-wrapper css-var-test-id"
+      class="sue-badge sue-badge-not-a-wrapper css-var-test-id"
     >
       <sup
-        class="ant-scroll-number ant-badge-count ant-badge-multiple-words"
+        class="sue-scroll-number sue-badge-count sue-badge-multiple-words"
         data-show="true"
         title="25"
       >
         <bdi>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               2
             </span>
           </span>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               5
             </span>
@@ -2116,14 +2116,14 @@ exports[`renders components/badge/demo/no-wrapper.tsx extend context correctly 1
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge ant-badge-not-a-wrapper css-var-test-id"
+      class="sue-badge sue-badge-not-a-wrapper css-var-test-id"
     >
       <span
         aria-label="clock-circle"
-        class="anticon anticon-clock-circle ant-scroll-number-custom-component"
+        class="sue-icon sue-icon-clock-circle sue-scroll-number-custom-component"
         role="img"
         style="color: rgb(245, 34, 45);"
       >
@@ -2147,13 +2147,13 @@ exports[`renders components/badge/demo/no-wrapper.tsx extend context correctly 1
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge ant-badge-not-a-wrapper site-badge-count-109 css-var-test-id"
+      class="sue-badge sue-badge-not-a-wrapper site-badge-count-109 css-var-test-id"
     >
       <sup
-        class="ant-scroll-number ant-badge-count ant-badge-multiple-words"
+        class="sue-scroll-number sue-badge-count sue-badge-multiple-words"
         data-show="true"
         style="background-color: rgb(82, 196, 26);"
         title="109"
@@ -2169,29 +2169,29 @@ exports[`renders components/badge/demo/no-wrapper.tsx extend context correctly 2
 
 exports[`renders components/badge/demo/offset.tsx extend context correctly 1`] = `
 <span
-  class="ant-badge css-var-test-id"
+  class="sue-badge css-var-test-id"
 >
   <span
-    class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+    class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
   >
     <span
-      class="ant-avatar-string"
+      class="sue-avatar-string"
       style="-webkit-transform: scale(1); transform: scale(1);"
     />
   </span>
   <sup
-    class="ant-scroll-number ant-badge-count"
+    class="sue-scroll-number sue-badge-count"
     data-show="true"
     style="margin-top: 10px; inset-inline-end: -10px;"
     title="5"
   >
     <bdi>
       <span
-        class="ant-scroll-number-only"
+        class="sue-scroll-number-only"
         style="transition: none;"
       >
         <span
-          class="ant-scroll-number-only-unit current"
+          class="sue-scroll-number-only-unit current"
         >
           5
         </span>
@@ -2205,44 +2205,44 @@ exports[`renders components/badge/demo/offset.tsx extend context correctly 2`] =
 
 exports[`renders components/badge/demo/overflow.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-large ant-space-gap-col-large css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-large sue-space-gap-col-large css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
-        class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+        class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
       >
         <span
-          class="ant-avatar-string"
+          class="sue-avatar-string"
           style="-webkit-transform: scale(1); transform: scale(1);"
         />
       </span>
       <sup
-        class="ant-scroll-number ant-badge-count ant-badge-multiple-words"
+        class="sue-scroll-number sue-badge-count sue-badge-multiple-words"
         data-show="true"
         title="99"
       >
         <bdi>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               9
             </span>
           </span>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               9
             </span>
@@ -2252,21 +2252,21 @@ exports[`renders components/badge/demo/overflow.tsx extend context correctly 1`]
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
-        class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+        class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
       >
         <span
-          class="ant-avatar-string"
+          class="sue-avatar-string"
           style="-webkit-transform: scale(1); transform: scale(1);"
         />
       </span>
       <sup
-        class="ant-scroll-number ant-badge-count ant-badge-multiple-words"
+        class="sue-scroll-number sue-badge-count sue-badge-multiple-words"
         data-show="true"
         title="100"
       >
@@ -2275,21 +2275,21 @@ exports[`renders components/badge/demo/overflow.tsx extend context correctly 1`]
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
-        class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+        class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
       >
         <span
-          class="ant-avatar-string"
+          class="sue-avatar-string"
           style="-webkit-transform: scale(1); transform: scale(1);"
         />
       </span>
       <sup
-        class="ant-scroll-number ant-badge-count ant-badge-multiple-words"
+        class="sue-scroll-number sue-badge-count sue-badge-multiple-words"
         data-show="true"
         title="99"
       >
@@ -2298,21 +2298,21 @@ exports[`renders components/badge/demo/overflow.tsx extend context correctly 1`]
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
-        class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+        class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
       >
         <span
-          class="ant-avatar-string"
+          class="sue-avatar-string"
           style="-webkit-transform: scale(1); transform: scale(1);"
         />
       </span>
       <sup
-        class="ant-scroll-number ant-badge-count ant-badge-multiple-words"
+        class="sue-scroll-number sue-badge-count sue-badge-multiple-words"
         data-show="true"
         title="1000"
       >
@@ -2327,341 +2327,341 @@ exports[`renders components/badge/demo/overflow.tsx extend context correctly 2`]
 
 exports[`renders components/badge/demo/ribbon.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-medium ant-space-gap-col-medium css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-medium sue-space-gap-col-medium css-var-test-id"
   style="width: 100%;"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-ribbon-wrapper css-var-test-id"
+      class="sue-ribbon-wrapper css-var-test-id"
     >
       <div
-        class="ant-card ant-card-bordered ant-card-small css-var-test-id"
+        class="sue-card sue-card-bordered sue-card-small css-var-test-id"
       >
         <div
-          class="ant-card-head"
+          class="sue-card-head"
         >
           <div
-            class="ant-card-head-wrapper"
+            class="sue-card-head-wrapper"
           >
             <div
-              class="ant-card-head-title"
+              class="sue-card-head-title"
             >
               Pushes open the window
             </div>
           </div>
         </div>
         <div
-          class="ant-card-body"
+          class="sue-card-body"
         >
           and raises the spyglass.
         </div>
       </div>
       <div
-        class="ant-ribbon ant-ribbon-placement-end"
+        class="sue-ribbon sue-ribbon-placement-end"
       >
         <span
-          class="ant-ribbon-content"
+          class="sue-ribbon-content"
         >
           Hippies
         </span>
         <div
-          class="ant-ribbon-corner"
+          class="sue-ribbon-corner"
         />
       </div>
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-ribbon-wrapper css-var-test-id"
+      class="sue-ribbon-wrapper css-var-test-id"
     >
       <div
-        class="ant-card ant-card-bordered ant-card-small css-var-test-id"
+        class="sue-card sue-card-bordered sue-card-small css-var-test-id"
       >
         <div
-          class="ant-card-head"
+          class="sue-card-head"
         >
           <div
-            class="ant-card-head-wrapper"
+            class="sue-card-head-wrapper"
           >
             <div
-              class="ant-card-head-title"
+              class="sue-card-head-title"
             >
               Pushes open the window
             </div>
           </div>
         </div>
         <div
-          class="ant-card-body"
+          class="sue-card-body"
         >
           and raises the spyglass.
         </div>
       </div>
       <div
-        class="ant-ribbon ant-ribbon-placement-end ant-ribbon-color-pink"
+        class="sue-ribbon sue-ribbon-placement-end sue-ribbon-color-pink"
       >
         <span
-          class="ant-ribbon-content"
+          class="sue-ribbon-content"
         >
           Hippies
         </span>
         <div
-          class="ant-ribbon-corner"
+          class="sue-ribbon-corner"
         />
       </div>
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-ribbon-wrapper css-var-test-id"
+      class="sue-ribbon-wrapper css-var-test-id"
     >
       <div
-        class="ant-card ant-card-bordered ant-card-small css-var-test-id"
+        class="sue-card sue-card-bordered sue-card-small css-var-test-id"
       >
         <div
-          class="ant-card-head"
+          class="sue-card-head"
         >
           <div
-            class="ant-card-head-wrapper"
+            class="sue-card-head-wrapper"
           >
             <div
-              class="ant-card-head-title"
+              class="sue-card-head-title"
             >
               Pushes open the window
             </div>
           </div>
         </div>
         <div
-          class="ant-card-body"
+          class="sue-card-body"
         >
           and raises the spyglass.
         </div>
       </div>
       <div
-        class="ant-ribbon ant-ribbon-placement-end ant-ribbon-color-red"
+        class="sue-ribbon sue-ribbon-placement-end sue-ribbon-color-red"
       >
         <span
-          class="ant-ribbon-content"
+          class="sue-ribbon-content"
         >
           Hippies
         </span>
         <div
-          class="ant-ribbon-corner"
+          class="sue-ribbon-corner"
         />
       </div>
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-ribbon-wrapper css-var-test-id"
+      class="sue-ribbon-wrapper css-var-test-id"
     >
       <div
-        class="ant-card ant-card-bordered ant-card-small css-var-test-id"
+        class="sue-card sue-card-bordered sue-card-small css-var-test-id"
       >
         <div
-          class="ant-card-head"
+          class="sue-card-head"
         >
           <div
-            class="ant-card-head-wrapper"
+            class="sue-card-head-wrapper"
           >
             <div
-              class="ant-card-head-title"
+              class="sue-card-head-title"
             >
               Pushes open the window
             </div>
           </div>
         </div>
         <div
-          class="ant-card-body"
+          class="sue-card-body"
         >
           and raises the spyglass.
         </div>
       </div>
       <div
-        class="ant-ribbon ant-ribbon-placement-end ant-ribbon-color-cyan"
+        class="sue-ribbon sue-ribbon-placement-end sue-ribbon-color-cyan"
       >
         <span
-          class="ant-ribbon-content"
+          class="sue-ribbon-content"
         >
           Hippies
         </span>
         <div
-          class="ant-ribbon-corner"
+          class="sue-ribbon-corner"
         />
       </div>
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-ribbon-wrapper css-var-test-id"
+      class="sue-ribbon-wrapper css-var-test-id"
     >
       <div
-        class="ant-card ant-card-bordered ant-card-small css-var-test-id"
+        class="sue-card sue-card-bordered sue-card-small css-var-test-id"
       >
         <div
-          class="ant-card-head"
+          class="sue-card-head"
         >
           <div
-            class="ant-card-head-wrapper"
+            class="sue-card-head-wrapper"
           >
             <div
-              class="ant-card-head-title"
+              class="sue-card-head-title"
             >
               Pushes open the window
             </div>
           </div>
         </div>
         <div
-          class="ant-card-body"
+          class="sue-card-body"
         >
           and raises the spyglass.
         </div>
       </div>
       <div
-        class="ant-ribbon ant-ribbon-placement-end ant-ribbon-color-green"
+        class="sue-ribbon sue-ribbon-placement-end sue-ribbon-color-green"
       >
         <span
-          class="ant-ribbon-content"
+          class="sue-ribbon-content"
         >
           Hippies
         </span>
         <div
-          class="ant-ribbon-corner"
+          class="sue-ribbon-corner"
         />
       </div>
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-ribbon-wrapper css-var-test-id"
+      class="sue-ribbon-wrapper css-var-test-id"
     >
       <div
-        class="ant-card ant-card-bordered ant-card-small css-var-test-id"
+        class="sue-card sue-card-bordered sue-card-small css-var-test-id"
       >
         <div
-          class="ant-card-head"
+          class="sue-card-head"
         >
           <div
-            class="ant-card-head-wrapper"
+            class="sue-card-head-wrapper"
           >
             <div
-              class="ant-card-head-title"
+              class="sue-card-head-title"
             >
               Pushes open the window
             </div>
           </div>
         </div>
         <div
-          class="ant-card-body"
+          class="sue-card-body"
         >
           and raises the spyglass.
         </div>
       </div>
       <div
-        class="ant-ribbon ant-ribbon-placement-end ant-ribbon-color-purple"
+        class="sue-ribbon sue-ribbon-placement-end sue-ribbon-color-purple"
       >
         <span
-          class="ant-ribbon-content"
+          class="sue-ribbon-content"
         >
           Hippies
         </span>
         <div
-          class="ant-ribbon-corner"
+          class="sue-ribbon-corner"
         />
       </div>
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-ribbon-wrapper css-var-test-id"
+      class="sue-ribbon-wrapper css-var-test-id"
     >
       <div
-        class="ant-card ant-card-bordered ant-card-small css-var-test-id"
+        class="sue-card sue-card-bordered sue-card-small css-var-test-id"
       >
         <div
-          class="ant-card-head"
+          class="sue-card-head"
         >
           <div
-            class="ant-card-head-wrapper"
+            class="sue-card-head-wrapper"
           >
             <div
-              class="ant-card-head-title"
+              class="sue-card-head-title"
             >
               Pushes open the window
             </div>
           </div>
         </div>
         <div
-          class="ant-card-body"
+          class="sue-card-body"
         >
           and raises the spyglass.
         </div>
       </div>
       <div
-        class="ant-ribbon ant-ribbon-placement-end ant-ribbon-color-volcano"
+        class="sue-ribbon sue-ribbon-placement-end sue-ribbon-color-volcano"
       >
         <span
-          class="ant-ribbon-content"
+          class="sue-ribbon-content"
         >
           Hippies
         </span>
         <div
-          class="ant-ribbon-corner"
+          class="sue-ribbon-corner"
         />
       </div>
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-ribbon-wrapper css-var-test-id"
+      class="sue-ribbon-wrapper css-var-test-id"
     >
       <div
-        class="ant-card ant-card-bordered ant-card-small css-var-test-id"
+        class="sue-card sue-card-bordered sue-card-small css-var-test-id"
       >
         <div
-          class="ant-card-head"
+          class="sue-card-head"
         >
           <div
-            class="ant-card-head-wrapper"
+            class="sue-card-head-wrapper"
           >
             <div
-              class="ant-card-head-title"
+              class="sue-card-head-title"
             >
               Pushes open the window
             </div>
           </div>
         </div>
         <div
-          class="ant-card-body"
+          class="sue-card-body"
         >
           and raises the spyglass.
         </div>
       </div>
       <div
-        class="ant-ribbon ant-ribbon-placement-end ant-ribbon-color-magenta"
+        class="sue-ribbon sue-ribbon-placement-end sue-ribbon-color-magenta"
       >
         <span
-          class="ant-ribbon-content"
+          class="sue-ribbon-content"
         >
           Hippies
         </span>
         <div
-          class="ant-ribbon-corner"
+          class="sue-ribbon-corner"
         />
       </div>
     </div>
@@ -2673,155 +2673,155 @@ exports[`renders components/badge/demo/ribbon.tsx extend context correctly 2`] =
 
 exports[`renders components/badge/demo/ribbon-debug.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   style="width: 100%;"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-ribbon-wrapper css-var-test-id"
+      class="sue-ribbon-wrapper css-var-test-id"
     >
       <div
-        class="ant-card ant-card-bordered css-var-test-id"
+        class="sue-card sue-card-bordered css-var-test-id"
       >
         <div
-          class="ant-card-body"
+          class="sue-card-body"
         >
           推开窗户举起望远镜
         </div>
       </div>
       <div
-        class="ant-ribbon ant-ribbon-placement-end"
+        class="sue-ribbon sue-ribbon-placement-end"
       >
         <span
-          class="ant-ribbon-content"
+          class="sue-ribbon-content"
         >
           啦啦啦啦
         </span>
         <div
-          class="ant-ribbon-corner"
+          class="sue-ribbon-corner"
         />
       </div>
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-ribbon-wrapper css-var-test-id"
+      class="sue-ribbon-wrapper css-var-test-id"
     >
       <div
-        class="ant-card ant-card-bordered css-var-test-id"
+        class="sue-card sue-card-bordered css-var-test-id"
       >
         <div
-          class="ant-card-body"
+          class="sue-card-body"
         >
           推开窗户举起望远镜
         </div>
       </div>
       <div
-        class="ant-ribbon ant-ribbon-placement-end ant-ribbon-color-purple"
+        class="sue-ribbon sue-ribbon-placement-end sue-ribbon-color-purple"
       >
         <span
-          class="ant-ribbon-content"
+          class="sue-ribbon-content"
         >
           啦啦啦啦
         </span>
         <div
-          class="ant-ribbon-corner"
+          class="sue-ribbon-corner"
         />
       </div>
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-ribbon-wrapper css-var-test-id"
+      class="sue-ribbon-wrapper css-var-test-id"
     >
       <div
-        class="ant-card ant-card-bordered css-var-test-id"
+        class="sue-card sue-card-bordered css-var-test-id"
       >
         <div
-          class="ant-card-body"
+          class="sue-card-body"
         >
           推开窗户举起望远镜
         </div>
       </div>
       <div
-        class="ant-ribbon ant-ribbon-placement-end"
+        class="sue-ribbon sue-ribbon-placement-end"
         style="background: rgb(45, 183, 245);"
       >
         <span
-          class="ant-ribbon-content"
+          class="sue-ribbon-content"
         >
           啦啦啦啦
         </span>
         <div
-          class="ant-ribbon-corner"
+          class="sue-ribbon-corner"
           style="color: rgb(45, 183, 245);"
         />
       </div>
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-ribbon-wrapper css-var-test-id"
+      class="sue-ribbon-wrapper css-var-test-id"
     >
       <div
-        class="ant-card ant-card-bordered css-var-test-id"
+        class="sue-card sue-card-bordered css-var-test-id"
       >
         <div
-          class="ant-card-body"
+          class="sue-card-body"
         >
           推开窗户举起望远镜
         </div>
       </div>
       <div
-        class="ant-ribbon ant-ribbon-placement-start"
+        class="sue-ribbon sue-ribbon-placement-start"
         style="background: rgb(45, 183, 245);"
       >
         <span
-          class="ant-ribbon-content"
+          class="sue-ribbon-content"
         >
           啦啦啦啦
         </span>
         <div
-          class="ant-ribbon-corner"
+          class="sue-ribbon-corner"
           style="color: rgb(45, 183, 245);"
         />
       </div>
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-ribbon-wrapper css-var-test-id"
+      class="sue-ribbon-wrapper css-var-test-id"
     >
       <div
-        class="ant-card ant-card-bordered css-var-test-id"
+        class="sue-card sue-card-bordered css-var-test-id"
       >
         <div
-          class="ant-card-body"
+          class="sue-card-body"
         >
           推开窗户举起望远镜
         </div>
       </div>
       <div
-        class="ant-ribbon ant-ribbon-placement-end"
+        class="sue-ribbon sue-ribbon-placement-end"
         style="background: rgb(45, 183, 245);"
       >
         <span
-          class="ant-ribbon-content"
+          class="sue-ribbon-content"
         >
           啦啦啦啦
         </span>
         <div
-          class="ant-ribbon-corner"
+          class="sue-ribbon-corner"
           style="color: rgb(45, 183, 245);"
         />
       </div>
@@ -2834,34 +2834,34 @@ exports[`renders components/badge/demo/ribbon-debug.tsx extend context correctly
 
 exports[`renders components/badge/demo/size.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-medium ant-space-gap-col-medium css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-medium sue-space-gap-col-medium css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
-        class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+        class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
       >
         <span
-          class="ant-avatar-string"
+          class="sue-avatar-string"
           style="-webkit-transform: scale(1); transform: scale(1);"
         />
       </span>
       <sup
-        class="ant-scroll-number ant-badge-count"
+        class="sue-scroll-number sue-badge-count"
         data-show="true"
         title="5"
       >
         <bdi>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               5
             </span>
@@ -2871,31 +2871,31 @@ exports[`renders components/badge/demo/size.tsx extend context correctly 1`] = `
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
-        class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+        class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
       >
         <span
-          class="ant-avatar-string"
+          class="sue-avatar-string"
           style="-webkit-transform: scale(1); transform: scale(1);"
         />
       </span>
       <sup
-        class="ant-scroll-number ant-badge-count ant-badge-count-sm"
+        class="sue-scroll-number sue-badge-count sue-badge-count-sm"
         data-show="true"
         title="5"
       >
         <bdi>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               5
             </span>
@@ -2912,143 +2912,143 @@ exports[`renders components/badge/demo/size.tsx extend context correctly 2`] = `
 exports[`renders components/badge/demo/status.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-success"
+          class="sue-badge-status-dot sue-badge-status-success"
         />
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-error"
+          class="sue-badge-status-dot sue-badge-status-error"
         />
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-default"
+          class="sue-badge-status-dot sue-badge-status-default"
         />
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing"
+          class="sue-badge-status-dot sue-badge-status-processing"
         />
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-warning"
+          class="sue-badge-status-dot sue-badge-status-warning"
         />
       </span>
     </div>
   </div>,
   <br />,
   <div
-    class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-success"
+          class="sue-badge-status-dot sue-badge-status-success"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           Success
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-error"
+          class="sue-badge-status-dot sue-badge-status-error"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           Error
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-default"
+          class="sue-badge-status-dot sue-badge-status-default"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           Default
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-processing"
+          class="sue-badge-status-dot sue-badge-status-processing"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           Processing
         </span>
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
-        class="ant-badge ant-badge-status ant-badge-not-a-wrapper css-var-test-id"
+        class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
       >
         <span
-          class="ant-badge-status-dot ant-badge-status-warning"
+          class="sue-badge-status-dot sue-badge-status-warning"
         />
         <span
-          class="ant-badge-status-text"
+          class="sue-badge-status-text"
         >
           Warning
         </span>
@@ -3062,38 +3062,38 @@ exports[`renders components/badge/demo/status.tsx extend context correctly 2`] =
 
 exports[`renders components/badge/demo/style-class.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-large ant-space-gap-col-large css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-large sue-space-gap-col-large css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-flex css-var-test-id ant-flex-gap-medium"
+      class="sue-flex css-var-test-id sue-flex-gap-medium"
     >
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
         style="border-radius: 8px;"
       >
         <span
-          class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+          class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
         >
           <span
-            class="ant-avatar-string"
+            class="sue-avatar-string"
             style="-webkit-transform: scale(1); transform: scale(1);"
           />
         </span>
         <sup
-          class="ant-scroll-number acss-14ziq9w ant-badge-count ant-badge-count-sm"
+          class="sue-scroll-number acss-14ziq9w sue-badge-count sue-badge-count-sm"
           data-show="true"
           title="5"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 5
               </span>
@@ -3102,29 +3102,29 @@ exports[`renders components/badge/demo/style-class.tsx extend context correctly 
         </sup>
       </span>
       <span
-        class="ant-badge css-var-test-id"
+        class="sue-badge css-var-test-id"
       >
         <span
-          class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+          class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
         >
           <span
-            class="ant-avatar-string"
+            class="sue-avatar-string"
             style="-webkit-transform: scale(1); transform: scale(1);"
           />
         </span>
         <sup
-          class="ant-scroll-number acss-14ziq9w ant-badge-count"
+          class="sue-scroll-number acss-14ziq9w sue-badge-count"
           data-show="true"
           style="font-size: 14px; background-color: rgb(105, 111, 199);"
           title="5"
         >
           <bdi>
             <span
-              class="ant-scroll-number-only"
+              class="sue-scroll-number-only"
               style="transition: none;"
             >
               <span
-                class="ant-scroll-number-only-unit current"
+                class="sue-scroll-number-only-unit current"
               >
                 5
               </span>
@@ -3135,87 +3135,87 @@ exports[`renders components/badge/demo/style-class.tsx extend context correctly 
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+      class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
     >
       <div
-        class="ant-ribbon-wrapper css-var-test-id acss-15qh5u5"
+        class="sue-ribbon-wrapper css-var-test-id acss-15qh5u5"
       >
         <div
-          class="ant-card ant-card-bordered ant-card-small css-var-test-id"
+          class="sue-card sue-card-bordered sue-card-small css-var-test-id"
         >
           <div
-            class="ant-card-head"
+            class="sue-card-head"
           >
             <div
-              class="ant-card-head-wrapper"
+              class="sue-card-head-wrapper"
             >
               <div
-                class="ant-card-head-title"
+                class="sue-card-head-title"
               >
                 Card with custom ribbon
               </div>
             </div>
           </div>
           <div
-            class="ant-card-body"
+            class="sue-card-body"
           >
             This card has a customized ribbon with semantic classNames and styles.
           </div>
         </div>
         <div
-          class="ant-ribbon ant-ribbon-placement-end"
+          class="sue-ribbon sue-ribbon-placement-end"
           style="box-shadow: 0 2px 4px rgba(0,0,0,0.1);"
         >
           <span
-            class="ant-ribbon-content"
+            class="sue-ribbon-content"
           >
             Custom Ribbon
           </span>
           <div
-            class="ant-ribbon-corner"
+            class="sue-ribbon-corner"
           />
         </div>
       </div>
       <div
-        class="ant-ribbon-wrapper css-var-test-id acss-15qh5u5"
+        class="sue-ribbon-wrapper css-var-test-id acss-15qh5u5"
       >
         <div
-          class="ant-card ant-card-bordered ant-card-small css-var-test-id"
+          class="sue-card sue-card-bordered sue-card-small css-var-test-id"
         >
           <div
-            class="ant-card-head"
+            class="sue-card-head"
           >
             <div
-              class="ant-card-head-wrapper"
+              class="sue-card-head-wrapper"
             >
               <div
-                class="ant-card-head-title"
+                class="sue-card-head-title"
               >
                 Card with custom ribbon
               </div>
             </div>
           </div>
           <div
-            class="ant-card-body"
+            class="sue-card-body"
           >
             This card has a customized ribbon with semantic classNames and styles.
           </div>
         </div>
         <div
-          class="ant-ribbon ant-ribbon-placement-end"
+          class="sue-ribbon sue-ribbon-placement-end"
           style="background: rgb(105, 111, 199); box-shadow: 0 2px 4px rgba(0,0,0,0.1);"
         >
           <span
-            class="ant-ribbon-content"
+            class="sue-ribbon-content"
             style="font-weight: bold;"
           >
             Custom Ribbon
           </span>
           <div
-            class="ant-ribbon-corner"
+            class="sue-ribbon-corner"
             style="color: rgb(105, 111, 199);"
           />
         </div>
@@ -3229,34 +3229,34 @@ exports[`renders components/badge/demo/style-class.tsx extend context correctly 
 
 exports[`renders components/badge/demo/title.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-large ant-space-gap-col-large css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-large sue-space-gap-col-large css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
-        class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+        class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
       >
         <span
-          class="ant-avatar-string"
+          class="sue-avatar-string"
           style="-webkit-transform: scale(1); transform: scale(1);"
         />
       </span>
       <sup
-        class="ant-scroll-number ant-badge-count"
+        class="sue-scroll-number sue-badge-count"
         data-show="true"
         title="Custom hover text"
       >
         <bdi>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               5
             </span>
@@ -3266,41 +3266,41 @@ exports[`renders components/badge/demo/title.tsx extend context correctly 1`] = 
     </span>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <span
-      class="ant-badge css-var-test-id"
+      class="sue-badge css-var-test-id"
     >
       <span
-        class="ant-avatar ant-avatar-lg ant-avatar-square css-var-test-id ant-avatar-css-var"
+        class="sue-avatar sue-avatar-lg sue-avatar-square css-var-test-id sue-avatar-css-var"
       >
         <span
-          class="ant-avatar-string"
+          class="sue-avatar-string"
           style="-webkit-transform: scale(1); transform: scale(1);"
         />
       </span>
       <sup
-        class="ant-scroll-number ant-badge-count ant-badge-multiple-words"
+        class="sue-scroll-number sue-badge-count sue-badge-multiple-words"
         data-show="true"
         title="Negative"
       >
         <bdi>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               -
             </span>
           </span>
           <span
-            class="ant-scroll-number-only"
+            class="sue-scroll-number-only"
             style="transition: none;"
           >
             <span
-              class="ant-scroll-number-only-unit current"
+              class="sue-scroll-number-only-unit current"
             >
               5
             </span>

@@ -7,7 +7,7 @@ withDefaults(defineProps<{
 </script>
 
 <template>
-  <sue-tooltip title="Hello, Antdv Next!" :placement="placement">
+  <sue-tooltip title="Hello, Sue Design!" :placement="placement">
     <sue-button type="primary">
       Button
     </sue-button>

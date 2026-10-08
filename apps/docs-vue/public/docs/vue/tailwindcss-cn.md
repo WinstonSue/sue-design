@@ -10,9 +10,9 @@
 </template>
 ```
 
-如果你希望在 `@sue/design-web-vue` 项目中继续使用 Tailwind CSS，同时让工具类和 Ant Design 的设计 Token 保持一致，可以使用 `@sue/design-web-vue/tailwind`。
+如果你希望在 `@sue/design-web-vue` 项目中继续使用 Tailwind CSS，同时让工具类和 Sue Design 的设计 Token 保持一致，可以使用 `@sue/design-web-vue/tailwind`。
 
-这个插件会把 Ant Design 的 CSS 变量映射到 Tailwind 的主题系统中，让你在使用 `bg-primary`、`shadow-card`、`text-h1` 这类类名时，仍然能跟随 `@sue/design-web-vue` 的运行时主题变化。
+这个插件会把 Sue Design 的 CSS 变量映射到 Tailwind 的主题系统中，让你在使用 `bg-primary`、`shadow-card`、`text-h1` 这类类名时，仍然能跟随 `@sue/design-web-vue` 的运行时主题变化。
 
 ## 版本兼容
 
@@ -49,7 +49,7 @@ pnpm add -D tailwindcss @sue/design-web-vue/tailwind@~1.0
 适合以下场景：
 
 - 你的项目已经在使用 Tailwind CSS
-- 你希望工具类与 Ant Design 设计 Token 对齐
+- 你希望工具类与 Sue Design 设计 Token 对齐
 - 你希望保留 Tailwind 的开发体验，同时接入 `@sue/design-web-vue` 主题变量
 - 你需要运行时主题切换，而不是把颜色写死在构建产物里
 
@@ -147,7 +147,7 @@ export default {
   <div class="bg-primary text-white p-lg rounded-lg shadow-card">
     <h1 class="text-h1 text-primary">经典 theme.css</h1>
     <p class="text-text-secondary mt-sm">
-      使用 Tailwind CSS 工具类和 Ant Design 设计变量
+      使用 Tailwind CSS 工具类和 Sue Design 设计变量
     </p>
   </div>
 
@@ -212,16 +212,16 @@ export default {
 | `shadow-sec` | `shadow-ant-sec` | 次级阴影 |
 | `shadow-ter` | `shadow-ant-ter` | 第三级阴影 |
 
-## 间距 token（与 antdv 1.3.0 对齐）
+## 间距 token（与 Sue Design 1.3.0 对齐）
 
 - Padding：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`
 - Margin：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`、`xxl`
 
-> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 antdv 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @sue/design-web-vue，请固定 `@sue/design-web-vue/tailwind` 在 1.0.x。
+> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 Sue Design 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @sue/design-web-vue，请固定 `@sue/design-web-vue/tailwind` 在 1.0.x。
 
 ## 1.3.0 新增的 token（1.1.0 起可用）
 
-完整的语义 token 都已对齐 antdv 1.3.0：
+完整的语义 token 都已对齐 Sue Design 1.3.0：
 
 - Primary / Success / Warning / Error / Info 每个语义色都提供 `*-bg`、`*-bg-hover`、`*-border`、`*-border-hover`、`*-hover`、`*`、`*-active`、`*-text`、`*-text-hover`、`*-text-active` 十档
 - Error 独有：`error-bg-filled-hover`、`error-bg-active`、`error-affix`
@@ -235,7 +235,7 @@ export default {
 
 ## 与主题系统的关系
 
-该插件依赖 Ant Design 的 CSS 变量体系，所以建议确保应用已正确包裹 `ConfigProvider`，并按需结合 [定制主题](/docs/vue/customize-theme) 调整 Token。
+该插件依赖 Sue Design 的 CSS 变量体系，所以建议确保应用已正确包裹 `ConfigProvider`，并按需结合 [定制主题](/docs/vue/customize-theme) 调整 Token。
 
 ```vue
 <script setup lang="ts">
@@ -252,7 +252,7 @@ import { ConfigProvider } from '@sue/design-web-vue'
 ## 注意事项
 
 - v4 推荐直接引入 `compat.css`：命名空间安全、不与 Tailwind 内置 utility 冲突；如需迁移老项目可暂时使用 `theme.css`。
-- 1.1.0 起 `theme.css` 已移除 `p-xxl` / `p-xxxl` / `m-xxxl`，以匹配 antdv 1.3.0 的真实 CSS 变量。
+- 1.1.0 起 `theme.css` 已移除 `p-xxl` / `p-xxxl` / `m-xxxl`，以匹配 Sue Design 1.3.0 的真实 CSS 变量。
 - v3 和 v4 都不会覆盖 Tailwind 全局 spacing 规则，所以 `gap-*`、`max-w-*` 等类仍保持 Tailwind 默认行为。
 - 如果你修改了 CSS 变量前缀，需要同步配置 `antPrefix`。
 - `compat.css` 的命名空间默认是 `ant`（即 `bg-ant-primary`）。可通过 `generateCompatThemeCSS({ tokenPrefix: 'antd' })` 改为 `antd`，相应工具类变为 `bg-antd-primary`。

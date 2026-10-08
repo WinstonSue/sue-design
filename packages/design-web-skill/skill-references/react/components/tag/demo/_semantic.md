@@ -40,7 +40,7 @@ const App: React.FC = () => {
       ]}
     >
       <Tag icon={<Hexagon  />} closeIcon>
-        Ant Design
+        Sue Design
       </Tag>
     </SemanticPreview>
   );

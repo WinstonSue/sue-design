@@ -17,7 +17,7 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
 ])
 
@@ -90,7 +90,7 @@ async function handlePreview(file: UploadFile) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-card"
     :before-upload="beforeUpload"
     :on-preview="handlePreview"

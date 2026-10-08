@@ -30,13 +30,8 @@ export default defineConfig({
       { find: '@ant-design/cssinjs', replacement: cssinjsEntry },
       { find: '@ant-design/cssinjs-utils', replacement: cssinjsUtilsEntry },
       {
-        // Static CSS comes from package dist (build:style), not components alias.
         find: /^@sue\/design-web-react\/dist\/(.*)$/,
         replacement: path.resolve(baseUrl, '../../packages/design-web-react/dist/$1'),
-      },
-      {
-        find: /^antd$/,
-        replacement: path.resolve(baseUrl, 'src/shims/antd.ts'),
       },
       {
         find: /^@sue\/design-web-react$/,
@@ -44,6 +39,15 @@ export default defineConfig({
       },
       {
         find: /^@sue\/design-web-react\/(.*)$/,
+        replacement: `${componentsRoot}/$1`,
+      },
+      // Third-party packages such as antd-style still import `antd`.
+      {
+        find: /^antd$/,
+        replacement: path.join(componentsRoot, 'index.ts'),
+      },
+      {
+        find: /^antd\/(?:es|lib)\/(.*)$/,
         replacement: `${componentsRoot}/$1`,
       },
     ],
@@ -58,6 +62,6 @@ export default defineConfig({
       'antd-style',
       'hoist-non-react-statics',
     ],
-    exclude: ['@sue/design-web-react'],
+    exclude: ['@sue/design-web-react', 'antd'],
   },
 })

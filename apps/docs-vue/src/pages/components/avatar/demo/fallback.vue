@@ -11,10 +11,10 @@ When the image does not exist, if `src` is a VNode, it will try to fall back to 
 
 <template>
   <sue-space>
-    <sue-avatar shape="circle" src="http://abc.com/not-exist.jpg">
+    <sue-avatar shape="circle" src="/demo/not-exist.jpg">
       A
     </sue-avatar>
-    <sue-avatar shape="circle" src="http://abc.com/not-exist.jpg">
+    <sue-avatar shape="circle" src="/demo/not-exist.jpg">
       ABC
     </sue-avatar>
   </sue-space>

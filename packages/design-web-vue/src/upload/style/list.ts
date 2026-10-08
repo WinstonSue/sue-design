@@ -3,7 +3,7 @@ import type { UploadToken } from '.'
 
 import type { GenerateStyle } from '../../theme/internal'
 import { unit } from '@sue/cssinjs'
-import { clearFix, textEllipsis } from '../../style'
+import { clearFix, resetLucideSvg, textEllipsis } from '../../style'
 
 const genListStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {
   const { componentCls, iconCls, fontSize, lineHeight, motionDurationSlow, calc } = token
@@ -57,6 +57,8 @@ const genListStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {
               transition: `all ${motionDurationSlow}`,
             },
 
+            svg: resetLucideSvg(),
+
             [`
               ${actionCls}:focus-visible,
               &.picture ${actionCls}
@@ -65,10 +67,12 @@ const genListStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {
             },
           },
 
-          [`${componentCls}-icon ${iconCls}`]: {
+          [`${componentCls}-icon ${iconCls}, ${componentCls}-icon svg`]: {
             color: token.colorIcon,
             fontSize,
           },
+
+          [`${componentCls}-icon svg`]: resetLucideSvg(),
 
           [`${itemCls}-progress`]: {
             position: 'absolute',
@@ -91,7 +95,7 @@ const genListStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {
 
         [`${itemCls}-error`]: {
           color: token.colorError,
-          [`${itemCls}-name, ${componentCls}-icon ${iconCls}`]: {
+          [`${itemCls}-name, ${componentCls}-icon ${iconCls}, ${componentCls}-icon svg`]: {
             color: token.colorError,
           },
 

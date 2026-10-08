@@ -34,7 +34,7 @@ describe('Watermark', () => {
   });
 
   it('The watermark should render successfully', () => {
-    const { container } = render(<Watermark className="watermark" content="Ant Design" />);
+    const { container } = render(<Watermark className="watermark" content="Sue Design" />);
     expect(container.querySelector('.watermark div')).toBeTruthy();
     expect(container).toMatchSnapshot();
   });
@@ -44,7 +44,7 @@ describe('Watermark', () => {
       <Watermark
         className="watermark"
         offset={[200, 200]}
-        content={['Ant Design', 'Ant Design Pro']}
+        content={['Sue Design', 'Sue Design Pro']}
       />,
     );
     const target = container.querySelector<HTMLDivElement>('.watermark div');
@@ -74,7 +74,7 @@ describe('Watermark', () => {
       render(
         <Watermark
           content={[
-            { text: 'Ant Design', font: { fontSize: 20, fontWeight: 'bold' } },
+            { text: 'Sue Design', font: { fontSize: 20, fontWeight: 'bold' } },
             {
               text: 'Happy Working',
               font: { fontFamily: 'serif', fontSize: 12, fontStyle: 'italic' },
@@ -96,9 +96,9 @@ describe('Watermark', () => {
         ]),
       );
       const textCalls = fillText.mock.calls.filter(([text]) =>
-        ['Ant Design', 'Happy Working', 'Fallback'].includes(text as string),
+        ['Sue Design', 'Happy Working', 'Fallback'].includes(text as string),
       );
-      expect(textCalls.map(([text]) => text)).toEqual(['Ant Design', 'Happy Working', 'Fallback']);
+      expect(textCalls.map(([text]) => text)).toEqual(['Sue Design', 'Happy Working', 'Fallback']);
       textCalls.forEach(([, x, y]) => {
         expect(Number.isFinite(x)).toBeTruthy();
         expect(Number.isFinite(y)).toBeTruthy();
@@ -115,7 +115,7 @@ describe('Watermark', () => {
         className="watermark"
         width={200}
         height={200}
-        content="Ant Design"
+        content="Sue Design"
         gap={[100, 100]}
       />,
     );
@@ -137,7 +137,7 @@ describe('Watermark', () => {
       this.onerror?.();
     });
     const { container } = render(
-      <Watermark className="watermark" content="Ant Design" image="https://test.svg" />,
+      <Watermark className="watermark" content="Sue Design" image="https://test.svg" />,
     );
     expect(container.querySelector('.watermark div')).toBeTruthy();
     expect(container).toMatchSnapshot();
@@ -211,13 +211,13 @@ describe('Watermark', () => {
     test(
       'Modal',
       <Modal open />,
-      () => document.body.querySelector('.ant-modal-container')!.lastChild!,
+      () => document.body.querySelector('.sue-modal-container')!.lastChild!,
     );
 
     test(
       'Drawer',
       <Drawer open />,
-      () => document.body.querySelector('.ant-drawer-section')!.lastChild!,
+      () => document.body.querySelector('.sue-drawer-section')!.lastChild!,
     );
 
     it('inherit = false', async () => {
@@ -228,8 +228,8 @@ describe('Watermark', () => {
       );
       await waitFakeTimer();
 
-      expect(document.body.querySelector('.ant-drawer-section')!.lastChild).toHaveClass(
-        'ant-drawer-body',
+      expect(document.body.querySelector('.sue-drawer-section')!.lastChild).toHaveClass(
+        'sue-drawer-body',
       );
     });
   });

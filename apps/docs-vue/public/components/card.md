@@ -78,7 +78,7 @@ You can use `sue-card-meta` to support more flexible content.
       <img
         draggable="false"
         alt="example"
-        src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png"
+        src="/demo/cover.svg"
       >
     </template>
     <sue-card-meta title="Europe Street beat" description="www.instagram.com" />
@@ -132,7 +132,7 @@ const loading = ref(true)
       </template>
       <sue-card-meta title="Card title">
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="/demo/avatar.svg" />
         </template>
         <template #description>
           <p>This is the description</p>
@@ -148,7 +148,7 @@ const loading = ref(true)
       </template>
       <sue-card-meta title="Card title">
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=2" />
+          <sue-avatar src="/demo/avatar-2.svg" />
         </template>
         <template #description>
           <p>This is the description</p>
@@ -329,7 +329,7 @@ import { Ellipsis, Pencil, Settings } from '@lucide/vue'
       <img
         draggable="false"
         alt="example"
-        src="https://gw.alipayobjects.com/zos/rmsportal/JiqGstEfoWAOHiTxclqi.png"
+        src="/demo/cover.svg"
       >
     </template>
     <template #actions>
@@ -339,7 +339,7 @@ import { Ellipsis, Pencil, Settings } from '@lucide/vue'
     </template>
     <sue-card-meta title="Card title" description="This is the description">
       <template #avatar>
-        <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+        <sue-avatar src="/demo/avatar.svg" />
       </template>
     </sue-card-meta>
   </sue-card>
@@ -427,7 +427,7 @@ const stylesCardMeta = {
       </template>
       <sue-card-meta title="Object Card Meta title" description="This is the description">
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="/demo/avatar.svg" />
         </template>
       </sue-card-meta>
     </sue-card>
@@ -452,7 +452,7 @@ const stylesCardMeta = {
         :styles="stylesCardMeta"
       >
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="/demo/avatar.svg" />
         </template>
       </sue-card-meta>
     </sue-card>
@@ -481,7 +481,7 @@ const stylesCardMeta = {
 ### Cover and actions without body
 ```vue
 <script setup lang="ts">
-const cover = 'https://api.dicebear.com/7.x/miniavs/svg?seed=8'
+const cover = '/demo/avatar.svg'
 </script>
 
 <template>

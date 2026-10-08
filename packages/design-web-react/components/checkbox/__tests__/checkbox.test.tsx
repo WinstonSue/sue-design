@@ -41,12 +41,11 @@ describe('Checkbox', () => {
     const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
     render(<Checkbox value />);
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Checkbox] `value` is not a valid prop, do you mean `checked`?',
+      'Warning: [sue: Checkbox] `value` is not a valid prop, do you mean `checked`?',
     );
     errorSpy.mockRestore();
   });
 
-  // https://github.com/ant-design/ant-design/issues/50768
   it('onFocus / onBlur', () => {
     const onBlur = jest.fn();
     const onFocus = jest.fn();

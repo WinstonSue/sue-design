@@ -12,8 +12,8 @@ import { ArrowLeftRight, ChevronLeft, ChevronRight, Download, RotateCcw, RotateC
 import { ref } from 'vue'
 
 const imageList = [
-  'https://www.@sue/design-web-vue.com/antdv-next.svg',
-  'https://cn.vuejs.org/logo.svg',
+  '/demo/logo.svg',
+  '/demo/logo-alt.svg',
 ]
 const current = ref(0)
 function handlePreviewChange(val: number) {

@@ -46,8 +46,8 @@ const CustomizedForm: React.FC<CustomizedFormProps> = ({ onChange, fields }) => 
 
 const App: React.FC = () => {
   const [fields, setFields] = useState<FieldData[]>([
-    { name: ['username'], value: 'Ant Design' },
-    { name: ['profile', 'email'], value: 'antd@example.com' },
+    { name: ['username'], value: 'Sue Design' },
+    { name: ['profile', 'email'], value: 'Sue Design@example.com' },
   ]);
 
   return (

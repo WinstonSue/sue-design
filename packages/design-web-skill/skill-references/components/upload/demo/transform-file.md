@@ -31,7 +31,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
         ctx.fillStyle = 'red'
         ctx.textBaseline = 'middle'
         ctx.font = '33px Arial'
-        ctx.fillText('Antdv Next', 20, 20)
+        ctx.fillText('Sue Design', 20, 20)
         canvas.toBlob((result) => {
           if (result) {
             resolve(result)
@@ -48,7 +48,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture"
     :before-upload="beforeUpload"
   >

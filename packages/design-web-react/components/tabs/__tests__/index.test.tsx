@@ -30,7 +30,7 @@ describe('Tabs', () => {
     });
 
     it('add card', () => {
-      fireEvent.click(wrapper.querySelector('.ant-tabs-nav-add')!);
+      fireEvent.click(wrapper.querySelector('.sue-tabs-nav-add')!);
       expect(handleEdit.mock.calls[0][1]).toBe('add');
     });
 
@@ -40,7 +40,7 @@ describe('Tabs', () => {
     });
 
     it('validateElement', () => {
-      expect(wrapper.querySelectorAll('.ant-tabs-tab').length).toBe(1);
+      expect(wrapper.querySelectorAll('.sue-tabs-tab').length).toBe(1);
     });
   });
 
@@ -74,7 +74,7 @@ describe('Tabs', () => {
     const onNextClick = { onNextClick() {} } as any;
     render(<Tabs {...onNextClick} items={defaultItems} />);
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Tabs] `onPrevClick` and `onNextClick` has been removed. Please use `onTabScroll` instead.',
+      'Warning: [sue: Tabs] `onPrevClick` and `onNextClick` has been removed. Please use `onTabScroll` instead.',
     );
     errorSpy.mockRestore();
   });
@@ -98,16 +98,16 @@ describe('Tabs', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.Tabs_1 .ant-tabs-ink-bar')).toHaveStyle({ width: 12 });
-    expect(container.querySelector('.Tabs_2 .ant-tabs-ink-bar')).toHaveStyle({ width: 12 });
-    expect(container.querySelector('.Tabs_3 .ant-tabs-ink-bar')).toHaveStyle({ width: 4 });
+    expect(container.querySelector('.Tabs_1 .sue-tabs-ink-bar')).toHaveStyle({ width: 12 });
+    expect(container.querySelector('.Tabs_2 .sue-tabs-ink-bar')).toHaveStyle({ width: 12 });
+    expect(container.querySelector('.Tabs_3 .sue-tabs-ink-bar')).toHaveStyle({ width: 4 });
   });
 
   it('indicator size prop', () => {
     const { container } = render(
       <Tabs indicator={{ size: 10 }} items={[{ key: '1', label: 'Tab 1' }]} />,
     );
-    expect(container.querySelector('.ant-tabs-ink-bar')).toHaveStyle({ width: 10 });
+    expect(container.querySelector('.sue-tabs-ink-bar')).toHaveStyle({ width: 10 });
   });
 
   it('support classnames and styles', () => {
@@ -143,12 +143,12 @@ describe('Tabs', () => {
         })}
       />,
     );
-    const root = container.querySelector('.ant-tabs');
-    const item = container.querySelector('.ant-tabs-tab');
-    const indicator = container.querySelector('.ant-tabs-ink-bar');
-    const header = container.querySelector('.ant-tabs-nav');
-    const body = container.querySelector('.ant-tabs-body');
-    const content = container.querySelector('.ant-tabs-content');
+    const root = container.querySelector('.sue-tabs');
+    const item = container.querySelector('.sue-tabs-tab');
+    const indicator = container.querySelector('.sue-tabs-ink-bar');
+    const header = container.querySelector('.sue-tabs-nav');
+    const body = container.querySelector('.sue-tabs-body');
+    const content = container.querySelector('.sue-tabs-content');
     expect(root).toHaveClass(customClassnames.root);
     expect(item).toHaveClass(customClassnames.item);
     expect(indicator).toHaveClass(customClassnames.indicator);
@@ -173,11 +173,11 @@ describe('Tabs', () => {
     };
 
     it.each([
-      ['LTR: start -> left', { tabPlacement: 'start' }, 'ltr', '.ant-tabs-left'],
-      ['LTR: end -> right', { tabPlacement: 'end' }, 'ltr', '.ant-tabs-right'],
-      ['RTL: start -> right', { tabPlacement: 'start' }, 'rtl', '.ant-tabs-right'],
-      ['RTL: end -> left', { tabPlacement: 'end' }, 'rtl', '.ant-tabs-left'],
-      ['no placement', {}, 'ltr', '.ant-tabs-top'],
+      ['LTR: start -> left', { tabPlacement: 'start' }, 'ltr', '.sue-tabs-left'],
+      ['LTR: end -> right', { tabPlacement: 'end' }, 'ltr', '.sue-tabs-right'],
+      ['RTL: start -> right', { tabPlacement: 'start' }, 'rtl', '.sue-tabs-right'],
+      ['RTL: end -> left', { tabPlacement: 'end' }, 'rtl', '.sue-tabs-left'],
+      ['no placement', {}, 'ltr', '.sue-tabs-top'],
     ])('%s', (_, props, direction, expectedClass) => {
       const { container } = renderTabs(props, direction as 'ltr' | 'rtl');
       expect(container.querySelector(expectedClass)).toBeTruthy();

@@ -32,7 +32,7 @@ describe('TimeLine', () => {
         />,
       );
 
-      expect(container.querySelectorAll('li.ant-timeline-item')).toHaveLength(3);
+      expect(container.querySelectorAll('li.sue-timeline-item')).toHaveLength(3);
     });
 
     it('supports pending item via items', () => {
@@ -48,7 +48,7 @@ describe('TimeLine', () => {
         />,
       );
 
-      expect(container.querySelectorAll('.ant-timeline-item')).toHaveLength(4);
+      expect(container.querySelectorAll('.sue-timeline-item')).toHaveLength(4);
     });
   });
 
@@ -60,7 +60,7 @@ describe('TimeLine', () => {
         },
       ],
     });
-    expect(container.querySelector('li.ant-timeline-item')).toHaveClass('ant-steps-item-process');
+    expect(container.querySelector('li.sue-timeline-item')).toHaveClass('sue-steps-item-process');
   });
 
   describe('the item rendering sequence is controlled by reverse', () => {
@@ -70,7 +70,7 @@ describe('TimeLine', () => {
     it('items is in order when prop reverse is false', () => {
       const { container } = renderFactory({ reverse: false });
       const textContents = getTextContents(
-        container.querySelectorAll('.ant-timeline-item-content'),
+        container.querySelectorAll('.sue-timeline-item-content'),
       );
       expect(textContents).toEqual(['foo', 'bar', 'baz']);
     });
@@ -78,7 +78,7 @@ describe('TimeLine', () => {
     it('items is reversed when prop reverse is true', () => {
       const { container } = renderFactory({ reverse: true });
       const textContents = getTextContents(
-        container.querySelectorAll('.ant-timeline-item-content'),
+        container.querySelectorAll('.sue-timeline-item-content'),
       );
       expect(textContents).toEqual(['baz', 'bar', 'foo']);
     });
@@ -102,16 +102,16 @@ describe('TimeLine', () => {
         ]}
       />,
     );
-    expect(container.querySelectorAll('.ant-timeline-item-title')).toHaveLength(1);
-    expect(container.querySelector('.ant-timeline-item-title')).toHaveTextContent(title);
+    expect(container.querySelectorAll('.sue-timeline-item-title')).toHaveLength(1);
+    expect(container.querySelector('.sue-timeline-item-title')).toHaveTextContent(title);
   });
 
   it('TimeLine className should correctly', () => {
     const { container } = renderFactory({ className: 'timelineBox' });
 
-    expect(container.querySelector('.ant-timeline')).toHaveClass('timelineBox');
+    expect(container.querySelector('.sue-timeline')).toHaveClass('timelineBox');
 
-    expect(container.querySelectorAll('li.ant-timeline-item')[0]).not.toHaveClass('timelineBox');
+    expect(container.querySelectorAll('li.sue-timeline-item')[0]).not.toHaveClass('timelineBox');
   });
 
   it('TimeLineItem className should correctly', () => {
@@ -144,8 +144,8 @@ describe('TimeLine', () => {
             ]}
           />,
         );
-        expect(container.querySelector('.ant-timeline-item')).toHaveClass(
-          `ant-timeline-item-color-${color}`,
+        expect(container.querySelector('.sue-timeline-item')).toHaveClass(
+          `sue-timeline-item-color-${color}`,
         );
       });
     });
@@ -155,7 +155,6 @@ describe('TimeLine', () => {
       (color) => !presetColors.includes(color),
     );
 
-    // https://github.com/ant-design/ant-design/issues/39386
     nonPresetColors.forEach((color) => {
       it(`className should not have a non-preset color ${color}`, () => {
         const { container } = render(
@@ -168,8 +167,8 @@ describe('TimeLine', () => {
             ]}
           />,
         );
-        expect(container.querySelector('.ant-timeline-item')).not.toHaveClass(
-          `ant-timeline-item-color-${color}`,
+        expect(container.querySelector('.sue-timeline-item')).not.toHaveClass(
+          `sue-timeline-item-color-${color}`,
         );
       });
     });
@@ -179,10 +178,10 @@ describe('TimeLine', () => {
     const { container, rerender } = render(
       <TimeLine items={[{ content: 'Create a services' }]} mode="start" />,
     );
-    expect(container.querySelector('.ant-timeline-item-placement-start')).toBeTruthy();
+    expect(container.querySelector('.sue-timeline-item-placement-start')).toBeTruthy();
 
     rerender(<TimeLine items={[{ content: 'Create a services' }]} mode="end" />);
-    expect(container.querySelector('.ant-timeline-item-placement-end')).toBeTruthy();
+    expect(container.querySelector('.sue-timeline-item-placement-end')).toBeTruthy();
   });
 
   describe('Timeline placement', () => {
@@ -191,9 +190,9 @@ describe('TimeLine', () => {
     );
 
     it.each([
-      ['should use placement=end', { placement: 'end' }, '.ant-timeline-item-placement-end'],
-      ['should use placement=start', { placement: 'start' }, '.ant-timeline-item-placement-start'],
-      ['should default to start placement class', {}, '.ant-timeline-item-placement-start'],
+      ['should use placement=end', { placement: 'end' }, '.sue-timeline-item-placement-end'],
+      ['should use placement=start', { placement: 'start' }, '.sue-timeline-item-placement-start'],
+      ['should default to start placement class', {}, '.sue-timeline-item-placement-start'],
     ])('%s', (_, props, expectedClass) => {
       const { container } = render(renderTimeline(props));
       expect(container.querySelector(expectedClass)).toBeTruthy();
@@ -250,12 +249,12 @@ describe('TimeLine', () => {
       />,
     );
 
-    const timelineElement = container.querySelector('.ant-timeline');
-    const itemElements = container.querySelectorAll('.ant-timeline-item');
-    const iconElements = container.querySelectorAll('.ant-timeline-item-icon');
-    const titleElements = container.querySelectorAll('.ant-timeline-item-title');
-    const contentElements = container.querySelectorAll('.ant-timeline-item-content');
-    const railElements = container.querySelectorAll('.ant-timeline-item-rail');
+    const timelineElement = container.querySelector('.sue-timeline');
+    const itemElements = container.querySelectorAll('.sue-timeline-item');
+    const iconElements = container.querySelectorAll('.sue-timeline-item-icon');
+    const titleElements = container.querySelectorAll('.sue-timeline-item-title');
+    const contentElements = container.querySelectorAll('.sue-timeline-item-content');
+    const railElements = container.querySelectorAll('.sue-timeline-item-rail');
 
     expect(timelineElement).toHaveClass('custom-timeline-root');
     expect(timelineElement).toHaveAttribute('style');

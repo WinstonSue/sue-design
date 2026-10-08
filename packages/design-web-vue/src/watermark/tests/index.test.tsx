@@ -144,7 +144,7 @@ describe('watermark', () => {
   })
 
   it('the watermark should render successfully', async () => {
-    const wrapper = mount(<Watermark content="Ant Design" rootClass="watermark" class="watermark" />)
+    const wrapper = mount(<Watermark content="Sue Design" rootClass="watermark" class="watermark" />)
 
     await waitFakeTimer()
     expect(wrapper.find('.watermark').exists()).toBeTruthy()
@@ -153,7 +153,7 @@ describe('watermark', () => {
   })
 
   it('uses popup base minus one as the default z-index', async () => {
-    const wrapper = mount(<Watermark content="Ant Design" />)
+    const wrapper = mount(<Watermark content="Sue Design" />)
 
     await waitFakeTimer()
 
@@ -167,7 +167,7 @@ describe('watermark', () => {
       <Watermark
         rootClass="watermark"
         offset={[200, 200]}
-        content={['Ant Design', 'Ant Design Pro']}
+        content={['Sue Design', 'Sue Design Pro']}
         class="watermark"
       />,
     )
@@ -194,7 +194,7 @@ describe('watermark', () => {
         rootClass="watermark"
         width={200}
         height={200}
-        content="Ant Design"
+        content="Sue Design"
         gap={[100, 100]}
         class="watermark"
       />,
@@ -220,7 +220,7 @@ describe('watermark', () => {
     const wrapper = mount(
       <Watermark
         rootClass="watermark"
-        content="Ant Design"
+        content="Sue Design"
         image="https://test.svg"
         class="watermark"
       />,

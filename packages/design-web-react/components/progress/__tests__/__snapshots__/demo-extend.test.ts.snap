@@ -2,26 +2,26 @@
 
 exports[`renders components/progress/demo/circle.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-small"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-small"
 >
   <div
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="75"
-    class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 120px; height: 120px; font-size: 24px;"
     >
       <svg
-        class="ant-progress-circle"
+        class="sue-progress-circle"
         role="presentation"
         viewBox="0 0 100 100"
       >
         <circle
-          class="ant-progress-circle-rail"
+          class="sue-progress-circle-rail"
           cx="50"
           cy="50"
           r="47"
@@ -30,7 +30,7 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="1"
@@ -40,7 +40,7 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 76.82742735936014; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="0"
@@ -51,7 +51,7 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
         />
       </svg>
       <span
-        class="ant-progress-indicator"
+        class="sue-progress-indicator"
         title="75%"
       >
         75%
@@ -62,20 +62,20 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="70"
-    class="ant-progress ant-progress-status-exception ant-progress-circle ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-exception sue-progress-circle sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 120px; height: 120px; font-size: 24px;"
     >
       <svg
-        class="ant-progress-circle"
+        class="sue-progress-circle"
         role="presentation"
         viewBox="0 0 100 100"
       >
         <circle
-          class="ant-progress-circle-rail"
+          class="sue-progress-circle-rail"
           cx="50"
           cy="50"
           r="47"
@@ -84,7 +84,7 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="1"
@@ -94,7 +94,7 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 91.59291283123217; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="0"
@@ -105,11 +105,11 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
         />
       </svg>
       <span
-        class="ant-progress-indicator"
+        class="sue-progress-indicator"
       >
         <span
           aria-label="close"
-          class="anticon anticon-close"
+          class="sue-icon sue-icon-close"
           role="img"
         >
           <svg
@@ -134,20 +134,20 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="100"
-    class="ant-progress ant-progress-status-success ant-progress-circle ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-success sue-progress-circle sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 120px; height: 120px; font-size: 24px;"
     >
       <svg
-        class="ant-progress-circle"
+        class="sue-progress-circle"
         role="presentation"
         viewBox="0 0 100 100"
       >
         <circle
-          class="ant-progress-circle-rail"
+          class="sue-progress-circle-rail"
           cx="50"
           cy="50"
           r="47"
@@ -156,7 +156,7 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="1"
@@ -166,7 +166,7 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="0"
@@ -177,11 +177,11 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
         />
       </svg>
       <span
-        class="ant-progress-indicator"
+        class="sue-progress-indicator"
       >
         <span
           aria-label="check"
-          class="anticon anticon-check"
+          class="sue-icon sue-icon-check"
           role="img"
         >
           <svg
@@ -208,27 +208,27 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 2`
 
 exports[`renders components/progress/demo/circle-micro.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-center ant-flex-gap-small"
+  class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
 >
   <div
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="60"
-    class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-inline-circle ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-inline-circle sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
       aria-describedby="test-id"
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 14px; height: 14px; font-size: 8.1px;"
     >
       <svg
-        class="ant-progress-circle"
+        class="sue-progress-circle"
         role="presentation"
         viewBox="0 0 100 100"
       >
         <circle
-          class="ant-progress-circle-rail"
+          class="sue-progress-circle-rail"
           cx="50"
           cy="50"
           r="40"
@@ -238,7 +238,7 @@ exports[`renders components/progress/demo/circle-micro.tsx extend context correc
           style="stroke: #e6f4ff; stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="1"
@@ -248,7 +248,7 @@ exports[`renders components/progress/demo/circle-micro.tsx extend context correc
           style="stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 110.53096491487338; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="0"
@@ -260,24 +260,24 @@ exports[`renders components/progress/demo/circle-micro.tsx extend context correc
       </svg>
     </div>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute; bottom: 0px; left: 0px;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="In progress, 60% complete"
         >
           In progress, 60% complete
@@ -295,26 +295,26 @@ exports[`renders components/progress/demo/circle-micro.tsx extend context correc
 
 exports[`renders components/progress/demo/circle-mini.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-small"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-small"
 >
   <div
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="30"
-    class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 80px; height: 80px; font-size: 18px;"
     >
       <svg
-        class="ant-progress-circle"
+        class="sue-progress-circle"
         role="presentation"
         viewBox="0 0 100 100"
       >
         <circle
-          class="ant-progress-circle-rail"
+          class="sue-progress-circle-rail"
           cx="50"
           cy="50"
           r="47"
@@ -323,7 +323,7 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="1"
@@ -333,7 +333,7 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 209.7167966062084; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="0"
@@ -344,7 +344,7 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
         />
       </svg>
       <span
-        class="ant-progress-indicator"
+        class="sue-progress-indicator"
         title="30%"
       >
         30%
@@ -355,20 +355,20 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="70"
-    class="ant-progress ant-progress-status-exception ant-progress-circle ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-exception sue-progress-circle sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 80px; height: 80px; font-size: 18px;"
     >
       <svg
-        class="ant-progress-circle"
+        class="sue-progress-circle"
         role="presentation"
         viewBox="0 0 100 100"
       >
         <circle
-          class="ant-progress-circle-rail"
+          class="sue-progress-circle-rail"
           cx="50"
           cy="50"
           r="47"
@@ -377,7 +377,7 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="1"
@@ -387,7 +387,7 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 91.59291283123217; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="0"
@@ -398,11 +398,11 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
         />
       </svg>
       <span
-        class="ant-progress-indicator"
+        class="sue-progress-indicator"
       >
         <span
           aria-label="close"
-          class="anticon anticon-close"
+          class="sue-icon sue-icon-close"
           role="img"
         >
           <svg
@@ -427,20 +427,20 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="100"
-    class="ant-progress ant-progress-status-success ant-progress-circle ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-success sue-progress-circle sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 80px; height: 80px; font-size: 18px;"
     >
       <svg
-        class="ant-progress-circle"
+        class="sue-progress-circle"
         role="presentation"
         viewBox="0 0 100 100"
       >
         <circle
-          class="ant-progress-circle-rail"
+          class="sue-progress-circle-rail"
           cx="50"
           cy="50"
           r="47"
@@ -449,7 +449,7 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="1"
@@ -459,7 +459,7 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="0"
@@ -470,11 +470,11 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
         />
       </svg>
       <span
-        class="ant-progress-indicator"
+        class="sue-progress-indicator"
       >
         <span
           aria-label="check"
-          class="anticon anticon-check"
+          class="sue-icon sue-icon-check"
           role="img"
         >
           <svg
@@ -502,22 +502,22 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
 exports[`renders components/progress/demo/circle-steps.tsx extend context correctly 1`] = `
 Array [
   <h5
-    class="ant-typography css-var-test-id"
+    class="sue-typography css-var-test-id"
   >
     Custom count:
   </h5>,
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="left: 0%; width: 37.5%;"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-describedby="test-id"
@@ -526,25 +526,25 @@ Array [
       aria-valuemax="10"
       aria-valuemin="2"
       aria-valuenow="5"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="left: 37.5%; transform: translateX(-50%);"
       tabindex="0"
     />
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-slider-tooltip ant-tooltip-placement-top"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-slider-tooltip sue-tooltip-placement-top"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute; bottom: 0px; left: 0px;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -553,22 +553,22 @@ Array [
     </div>
   </div>,
   <h5
-    class="ant-typography css-var-test-id"
+    class="sue-typography css-var-test-id"
   >
     Custom gap:
   </h5>,
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-horizontal"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="left: 0%; width: 20%;"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-describedby="test-id"
@@ -577,25 +577,25 @@ Array [
       aria-valuemax="40"
       aria-valuemin="0"
       aria-valuenow="8"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="left: 20%; transform: translateX(-50%);"
       tabindex="0"
     />
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-slider-tooltip ant-tooltip-placement-top"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-slider-tooltip sue-tooltip-placement-top"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute; bottom: 0px; left: 0px;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -604,27 +604,27 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-medium"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-medium"
     style="margin-top: 16px;"
   >
     <div
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-steps ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-steps sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -633,7 +633,7 @@ Array [
             style="stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -642,7 +642,7 @@ Array [
             style="stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(163.125deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -651,7 +651,7 @@ Array [
             style="stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(198.74999999999997deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -660,7 +660,7 @@ Array [
             style="stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(234.37499999999994deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -669,7 +669,7 @@ Array [
             style="stroke: rgba(0, 0, 0, 0.06); stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(269.99999999999994deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -678,7 +678,7 @@ Array [
             style="stroke: rgba(0, 0, 0, 0.06); stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(305.625deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -687,7 +687,7 @@ Array [
             style="stroke: rgba(0, 0, 0, 0.06); stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(341.24999999999994deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -697,7 +697,7 @@ Array [
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="50%"
         >
           50%
@@ -708,20 +708,20 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="100"
-      class="ant-progress ant-progress-status-success ant-progress-circle ant-progress-steps ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-success sue-progress-circle sue-progress-steps sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -730,7 +730,7 @@ Array [
             style="stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 208.06192982974676; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -739,7 +739,7 @@ Array [
             style="stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 208.06192982974676; transform: rotate(-18deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -748,7 +748,7 @@ Array [
             style="stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 208.06192982974676; transform: rotate(54deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -757,7 +757,7 @@ Array [
             style="stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 208.06192982974676; transform: rotate(126deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -767,11 +767,11 @@ Array [
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
         >
           <span
             aria-label="check"
-            class="anticon anticon-check"
+            class="sue-icon sue-icon-check"
             role="img"
           >
             <svg
@@ -800,33 +800,33 @@ exports[`renders components/progress/demo/circle-steps.tsx extend context correc
 exports[`renders components/progress/demo/component-token.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+        class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
         role="progressbar"
       >
         <div
-          class="ant-progress-body"
+          class="sue-progress-body"
           style="width: 100%;"
         >
           <div
-            class="ant-progress-rail"
+            class="sue-progress-rail"
             style="height: 8px;"
           >
             <div
-              class="ant-progress-track"
+              class="sue-progress-track"
               style="width: 50%; height: 8px;"
             />
           </div>
           <span
-            class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+            class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
             title="50%"
           >
             50%
@@ -835,30 +835,30 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info ant-progress-small css-var-test-id"
+        class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info sue-progress-small css-var-test-id"
         role="progressbar"
       >
         <div
-          class="ant-progress-body"
+          class="sue-progress-body"
           style="width: 100%;"
         >
           <div
-            class="ant-progress-rail"
+            class="sue-progress-rail"
             style="height: 6px;"
           >
             <div
-              class="ant-progress-track"
+              class="sue-progress-track"
               style="width: 50%; height: 6px;"
             />
           </div>
           <span
-            class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+            class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
             title="50%"
           >
             50%
@@ -867,30 +867,30 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+        class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
         role="progressbar"
       >
         <div
-          class="ant-progress-body"
+          class="sue-progress-body"
           style="width: 300px;"
         >
           <div
-            class="ant-progress-rail"
+            class="sue-progress-rail"
             style="height: 20px;"
           >
             <div
-              class="ant-progress-track"
+              class="sue-progress-track"
               style="width: 50%; height: 20px;"
             />
           </div>
           <span
-            class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+            class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
             title="50%"
           >
             50%
@@ -902,30 +902,30 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center css-var-test-id"
     style="column-gap: 30px; row-gap: 30px;"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+        class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
         role="progressbar"
       >
         <div
-          class="ant-progress-body"
+          class="sue-progress-body"
           style="width: 120px; height: 120px; font-size: 24px;"
         >
           <svg
-            class="ant-progress-circle"
+            class="sue-progress-circle"
             role="presentation"
             viewBox="0 0 100 100"
           >
             <circle
-              class="ant-progress-circle-rail"
+              class="sue-progress-circle-rail"
               cx="50"
               cy="50"
               r="47"
@@ -934,7 +934,7 @@ Array [
               style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
             />
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="1"
@@ -944,7 +944,7 @@ Array [
               style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 150.6548547187203; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
             />
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="0"
@@ -955,7 +955,7 @@ Array [
             />
           </svg>
           <span
-            class="ant-progress-indicator"
+            class="sue-progress-indicator"
             title="50%"
           >
             50%
@@ -964,26 +964,26 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info ant-progress-small css-var-test-id"
+        class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info sue-progress-small css-var-test-id"
         role="progressbar"
       >
         <div
-          class="ant-progress-body"
+          class="sue-progress-body"
           style="width: 60px; height: 60px; font-size: 15px;"
         >
           <svg
-            class="ant-progress-circle"
+            class="sue-progress-circle"
             role="presentation"
             viewBox="0 0 100 100"
           >
             <circle
-              class="ant-progress-circle-rail"
+              class="sue-progress-circle-rail"
               cx="50"
               cy="50"
               r="47"
@@ -992,7 +992,7 @@ Array [
               style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
             />
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="1"
@@ -1002,7 +1002,7 @@ Array [
               style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 150.6548547187203; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
             />
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="0"
@@ -1013,7 +1013,7 @@ Array [
             />
           </svg>
           <span
-            class="ant-progress-indicator"
+            class="sue-progress-indicator"
             title="50%"
           >
             50%
@@ -1022,27 +1022,27 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-inline-circle ant-progress-show-info css-var-test-id"
+        class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-inline-circle sue-progress-show-info css-var-test-id"
         role="progressbar"
       >
         <div
           aria-describedby="test-id"
-          class="ant-progress-body"
+          class="sue-progress-body"
           style="width: 20px; height: 20px; font-size: 9px;"
         >
           <svg
-            class="ant-progress-circle"
+            class="sue-progress-circle"
             role="presentation"
             viewBox="0 0 100 100"
           >
             <circle
-              class="ant-progress-circle-rail"
+              class="sue-progress-circle-rail"
               cx="50"
               cy="50"
               r="42.5"
@@ -1051,7 +1051,7 @@ Array [
               style="stroke-dasharray: 267.0353755551324px 267.0353755551324; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
             />
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="1"
@@ -1061,7 +1061,7 @@ Array [
               style="stroke-dasharray: 267.0353755551324px 267.0353755551324; stroke-dashoffset: 141.0176877775662; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
             />
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="0"
@@ -1073,24 +1073,24 @@ Array [
           </svg>
         </div>
         <div
-          class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
           style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
         >
           <div
-            class="ant-tooltip-arrow"
+            class="sue-tooltip-arrow"
             style="position: absolute; bottom: 0px; left: 0px;"
           >
             <span
-              class="ant-tooltip-arrow-content"
+              class="sue-tooltip-arrow-content"
             />
           </div>
           <div
-            class="ant-tooltip-container"
+            class="sue-tooltip-container"
             id="test-id"
             role="tooltip"
           >
             <span
-              class="ant-progress-indicator"
+              class="sue-progress-indicator"
               title="50%"
             >
               50%
@@ -1103,30 +1103,30 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center css-var-test-id"
     style="column-gap: 30px; row-gap: 30px;"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+        class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
         role="progressbar"
       >
         <div
-          class="ant-progress-body"
+          class="sue-progress-body"
           style="width: 120px; height: 120px; font-size: 24px;"
         >
           <svg
-            class="ant-progress-circle"
+            class="sue-progress-circle"
             role="presentation"
             viewBox="0 0 100 100"
           >
             <circle
-              class="ant-progress-circle-rail"
+              class="sue-progress-circle-rail"
               cx="50"
               cy="50"
               r="47"
@@ -1135,7 +1135,7 @@ Array [
               style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
             />
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="1"
@@ -1145,7 +1145,7 @@ Array [
               style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 119.89342665232022; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
             />
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="0"
@@ -1156,7 +1156,7 @@ Array [
             />
           </svg>
           <span
-            class="ant-progress-indicator"
+            class="sue-progress-indicator"
             title="50%"
           >
             50%
@@ -1165,26 +1165,26 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info ant-progress-small css-var-test-id"
+        class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info sue-progress-small css-var-test-id"
         role="progressbar"
       >
         <div
-          class="ant-progress-body"
+          class="sue-progress-body"
           style="width: 60px; height: 60px; font-size: 15px;"
         >
           <svg
-            class="ant-progress-circle"
+            class="sue-progress-circle"
             role="presentation"
             viewBox="0 0 100 100"
           >
             <circle
-              class="ant-progress-circle-rail"
+              class="sue-progress-circle-rail"
               cx="50"
               cy="50"
               r="47"
@@ -1193,7 +1193,7 @@ Array [
               style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
             />
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="1"
@@ -1203,7 +1203,7 @@ Array [
               style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 119.89342665232022; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
             />
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="0"
@@ -1214,7 +1214,7 @@ Array [
             />
           </svg>
           <span
-            class="ant-progress-indicator"
+            class="sue-progress-indicator"
             title="50%"
           >
             50%
@@ -1223,27 +1223,27 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+        class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
         role="progressbar"
       >
         <div
           aria-describedby="test-id"
-          class="ant-progress-body"
+          class="sue-progress-body"
           style="width: 20px; height: 20px; font-size: 9px;"
         >
           <svg
-            class="ant-progress-circle"
+            class="sue-progress-circle"
             role="presentation"
             viewBox="0 0 100 100"
           >
             <circle
-              class="ant-progress-circle-rail"
+              class="sue-progress-circle-rail"
               cx="50"
               cy="50"
               r="42.5"
@@ -1252,7 +1252,7 @@ Array [
               style="stroke-dasharray: 211.40300564781316px 267.0353755551324; stroke-dashoffset: 0; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
             />
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="1"
@@ -1262,7 +1262,7 @@ Array [
               style="stroke-dasharray: 211.40300564781316px 267.0353755551324; stroke-dashoffset: 113.20150282390658; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
             />
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="0"
@@ -1274,24 +1274,24 @@ Array [
           </svg>
         </div>
         <div
-          class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
           style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
         >
           <div
-            class="ant-tooltip-arrow"
+            class="sue-tooltip-arrow"
             style="position: absolute; bottom: 0px; left: 0px;"
           >
             <span
-              class="ant-tooltip-arrow-content"
+              class="sue-tooltip-arrow-content"
             />
           </div>
           <div
-            class="ant-tooltip-container"
+            class="sue-tooltip-container"
             id="test-id"
             role="tooltip"
           >
             <span
-              class="ant-progress-indicator"
+              class="sue-progress-indicator"
               title="50%"
             >
               50%
@@ -1304,36 +1304,36 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center css-var-test-id"
     style="flex-wrap: wrap; column-gap: 30px; row-gap: 30px;"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-progress ant-progress-status-normal ant-progress-steps ant-progress-show-info css-var-test-id"
+        class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info css-var-test-id"
         role="progressbar"
       >
         <div
-          class="ant-progress-steps-body"
+          class="sue-progress-steps-body"
         >
           <div
-            class="ant-progress-steps-item ant-progress-steps-item-active"
+            class="sue-progress-steps-item sue-progress-steps-item-active"
             style="width: 14px; height: 8px;"
           />
           <div
-            class="ant-progress-steps-item ant-progress-steps-item-active"
+            class="sue-progress-steps-item sue-progress-steps-item-active"
             style="width: 14px; height: 8px;"
           />
           <div
-            class="ant-progress-steps-item"
+            class="sue-progress-steps-item"
             style="width: 14px; height: 8px;"
           />
           <span
-            class="ant-progress-indicator"
+            class="sue-progress-indicator"
             title="50%"
           >
             50%
@@ -1342,32 +1342,32 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-progress ant-progress-status-normal ant-progress-steps ant-progress-show-info ant-progress-small css-var-test-id"
+        class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info sue-progress-small css-var-test-id"
         role="progressbar"
       >
         <div
-          class="ant-progress-steps-body"
+          class="sue-progress-steps-body"
         >
           <div
-            class="ant-progress-steps-item ant-progress-steps-item-active"
+            class="sue-progress-steps-item sue-progress-steps-item-active"
             style="width: 2px; height: 8px;"
           />
           <div
-            class="ant-progress-steps-item ant-progress-steps-item-active"
+            class="sue-progress-steps-item sue-progress-steps-item-active"
             style="width: 2px; height: 8px;"
           />
           <div
-            class="ant-progress-steps-item"
+            class="sue-progress-steps-item"
             style="width: 2px; height: 8px;"
           />
           <span
-            class="ant-progress-indicator"
+            class="sue-progress-indicator"
             title="50%"
           >
             50%
@@ -1376,32 +1376,32 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-progress ant-progress-status-normal ant-progress-steps ant-progress-show-info css-var-test-id"
+        class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info css-var-test-id"
         role="progressbar"
       >
         <div
-          class="ant-progress-steps-body"
+          class="sue-progress-steps-body"
         >
           <div
-            class="ant-progress-steps-item ant-progress-steps-item-active"
+            class="sue-progress-steps-item sue-progress-steps-item-active"
             style="width: 20px; height: 20px;"
           />
           <div
-            class="ant-progress-steps-item ant-progress-steps-item-active"
+            class="sue-progress-steps-item sue-progress-steps-item-active"
             style="width: 20px; height: 20px;"
           />
           <div
-            class="ant-progress-steps-item"
+            class="sue-progress-steps-item"
             style="width: 20px; height: 20px;"
           />
           <span
-            class="ant-progress-indicator"
+            class="sue-progress-indicator"
             title="50%"
           >
             50%
@@ -1410,32 +1410,32 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
-        class="ant-progress ant-progress-status-normal ant-progress-steps ant-progress-show-info css-var-test-id"
+        class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info css-var-test-id"
         role="progressbar"
       >
         <div
-          class="ant-progress-steps-body"
+          class="sue-progress-steps-body"
         >
           <div
-            class="ant-progress-steps-item ant-progress-steps-item-active"
+            class="sue-progress-steps-item sue-progress-steps-item-active"
             style="width: 20px; height: 30px;"
           />
           <div
-            class="ant-progress-steps-item ant-progress-steps-item-active"
+            class="sue-progress-steps-item sue-progress-steps-item-active"
             style="width: 20px; height: 30px;"
           />
           <div
-            class="ant-progress-steps-item"
+            class="sue-progress-steps-item"
             style="width: 20px; height: 30px;"
           />
           <span
-            class="ant-progress-indicator"
+            class="sue-progress-indicator"
             title="50%"
           >
             50%
@@ -1451,46 +1451,46 @@ exports[`renders components/progress/demo/component-token.tsx extend context cor
 
 exports[`renders components/progress/demo/dashboard.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-large ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-large sue-flex-vertical"
 >
   <div>
     gapDegree:
     <div
       aria-label="segmented control"
       aria-orientation="horizontal"
-      class="ant-segmented css-var-test-id"
+      class="sue-segmented css-var-test-id"
       role="radiogroup"
       tabindex="0"
     >
       <div
-        class="ant-segmented-group"
+        class="sue-segmented-group"
       >
         <label
-          class="ant-segmented-item ant-segmented-item-selected"
+          class="sue-segmented-item sue-segmented-item-selected"
         >
           <input
             checked=""
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="50"
           >
             50
           </div>
         </label>
         <label
-          class="ant-segmented-item"
+          class="sue-segmented-item"
         >
           <input
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="100"
           >
             100
@@ -1504,69 +1504,69 @@ exports[`renders components/progress/demo/dashboard.tsx extend context correctly
     <div
       aria-label="segmented control"
       aria-orientation="horizontal"
-      class="ant-segmented css-var-test-id"
+      class="sue-segmented css-var-test-id"
       role="radiogroup"
       tabindex="0"
     >
       <div
-        class="ant-segmented-group"
+        class="sue-segmented-group"
       >
         <label
-          class="ant-segmented-item"
+          class="sue-segmented-item"
         >
           <input
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="start"
           >
             start
           </div>
         </label>
         <label
-          class="ant-segmented-item"
+          class="sue-segmented-item"
         >
           <input
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="end"
           >
             end
           </div>
         </label>
         <label
-          class="ant-segmented-item"
+          class="sue-segmented-item"
         >
           <input
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="top"
           >
             top
           </div>
         </label>
         <label
-          class="ant-segmented-item ant-segmented-item-selected"
+          class="sue-segmented-item sue-segmented-item-selected"
         >
           <input
             checked=""
-            class="ant-segmented-item-input"
+            class="sue-segmented-item-input"
             name="test-id"
             type="radio"
           />
           <div
-            class="ant-segmented-item-label"
+            class="sue-segmented-item-label"
             title="bottom"
           >
             bottom
@@ -1579,20 +1579,20 @@ exports[`renders components/progress/demo/dashboard.tsx extend context correctly
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="30"
-    class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 120px; height: 120px; font-size: 24px;"
     >
       <svg
-        class="ant-progress-circle"
+        class="sue-progress-circle"
         role="presentation"
         viewBox="0 0 100 100"
       >
         <circle
-          class="ant-progress-circle-rail"
+          class="sue-progress-circle-rail"
           cx="50"
           cy="50"
           r="47"
@@ -1601,7 +1601,7 @@ exports[`renders components/progress/demo/dashboard.tsx extend context correctly
           style="stroke-dasharray: 254.29447201557383px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(115deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="1"
@@ -1611,7 +1611,7 @@ exports[`renders components/progress/demo/dashboard.tsx extend context correctly
           style="stroke-dasharray: 254.29447201557383px 295.3097094374406; stroke-dashoffset: 181.00613041090168; transform: rotate(115deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="0"
@@ -1622,7 +1622,7 @@ exports[`renders components/progress/demo/dashboard.tsx extend context correctly
         />
       </svg>
       <span
-        class="ant-progress-indicator"
+        class="sue-progress-indicator"
         title="30%"
       >
         30%
@@ -1636,33 +1636,33 @@ exports[`renders components/progress/demo/dashboard.tsx extend context correctly
 
 exports[`renders components/progress/demo/dynamic.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
 >
   <div
-    class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+    class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
   >
     <div
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="0"
-      class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 100%;"
       >
         <div
-          class="ant-progress-rail"
+          class="sue-progress-rail"
           style="height: 8px;"
         >
           <div
-            class="ant-progress-track"
+            class="sue-progress-track"
             style="width: 0%; height: 8px;"
           />
         </div>
         <span
-          class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+          class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
           title="0%"
         >
           0%
@@ -1673,20 +1673,20 @@ exports[`renders components/progress/demo/dynamic.tsx extend context correctly 1
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="0"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -1695,7 +1695,7 @@ exports[`renders components/progress/demo/dynamic.tsx extend context correctly 1
             style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -1705,7 +1705,7 @@ exports[`renders components/progress/demo/dynamic.tsx extend context correctly 1
             style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -1716,7 +1716,7 @@ exports[`renders components/progress/demo/dynamic.tsx extend context correctly 1
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="0%"
         >
           0%
@@ -1725,18 +1725,18 @@ exports[`renders components/progress/demo/dynamic.tsx extend context correctly 1
     </div>
   </div>
   <div
-    class="ant-space-compact"
+    class="sue-space-compact"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-compact-item ant-btn-compact-first-item"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-btn-compact-first-item"
       type="button"
     >
       <span
-        class="ant-btn-icon"
+        class="sue-btn-icon"
       >
         <span
           aria-label="minus"
-          class="anticon anticon-minus"
+          class="sue-icon sue-icon-minus"
           role="img"
         >
           <svg
@@ -1756,15 +1756,15 @@ exports[`renders components/progress/demo/dynamic.tsx extend context correctly 1
       </span>
     </button>
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-compact-item ant-btn-compact-last-item"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item"
       type="button"
     >
       <span
-        class="ant-btn-icon"
+        class="sue-btn-icon"
       >
         <span
           aria-label="plus"
-          class="anticon anticon-plus"
+          class="sue-icon sue-icon-plus"
           role="img"
         >
           <svg
@@ -1794,26 +1794,26 @@ exports[`renders components/progress/demo/dynamic.tsx extend context correctly 2
 
 exports[`renders components/progress/demo/format.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-small"
+  class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-small"
 >
   <div
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="75"
-    class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 120px; height: 120px; font-size: 24px;"
     >
       <svg
-        class="ant-progress-circle"
+        class="sue-progress-circle"
         role="presentation"
         viewBox="0 0 100 100"
       >
         <circle
-          class="ant-progress-circle-rail"
+          class="sue-progress-circle-rail"
           cx="50"
           cy="50"
           r="47"
@@ -1822,7 +1822,7 @@ exports[`renders components/progress/demo/format.tsx extend context correctly 1`
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="1"
@@ -1832,7 +1832,7 @@ exports[`renders components/progress/demo/format.tsx extend context correctly 1`
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 76.82742735936014; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="0"
@@ -1843,7 +1843,7 @@ exports[`renders components/progress/demo/format.tsx extend context correctly 1`
         />
       </svg>
       <span
-        class="ant-progress-indicator"
+        class="sue-progress-indicator"
         title="75 Days"
       >
         75 Days
@@ -1854,20 +1854,20 @@ exports[`renders components/progress/demo/format.tsx extend context correctly 1`
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="100"
-    class="ant-progress ant-progress-status-success ant-progress-circle ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-success sue-progress-circle sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 120px; height: 120px; font-size: 24px;"
     >
       <svg
-        class="ant-progress-circle"
+        class="sue-progress-circle"
         role="presentation"
         viewBox="0 0 100 100"
       >
         <circle
-          class="ant-progress-circle-rail"
+          class="sue-progress-circle-rail"
           cx="50"
           cy="50"
           r="47"
@@ -1876,7 +1876,7 @@ exports[`renders components/progress/demo/format.tsx extend context correctly 1`
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="1"
@@ -1886,7 +1886,7 @@ exports[`renders components/progress/demo/format.tsx extend context correctly 1`
           style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
         />
         <circle
-          class="ant-progress-circle-path"
+          class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="0"
@@ -1897,7 +1897,7 @@ exports[`renders components/progress/demo/format.tsx extend context correctly 1`
         />
       </svg>
       <span
-        class="ant-progress-indicator"
+        class="sue-progress-indicator"
         title="Done"
       >
         Done
@@ -1911,30 +1911,30 @@ exports[`renders components/progress/demo/format.tsx extend context correctly 2`
 
 exports[`renders components/progress/demo/gradient-line.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="99"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 8px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 99.9%; height: 8px; background: linear-gradient(to right, #108ee9 0%, #87d068 100%); --progress-line-stroke-color: linear-gradient(to right, #108ee9 0%, #87d068 100%);"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="99.9%"
       >
         99.9%
@@ -1945,24 +1945,24 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="50"
-    class="ant-progress ant-progress-status-active ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-active sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 8px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 50%; height: 8px; background: linear-gradient(to right, #108ee9, #87d068); --progress-line-stroke-color: linear-gradient(to right, #108ee9, #87d068);"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="50%"
       >
         50%
@@ -1970,26 +1970,26 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-small"
   >
     <div
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="90"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body ant-progress-circle-gradient"
+        class="sue-progress-body sue-progress-circle-gradient"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -2001,7 +2001,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             id="test-id-gradient-conic"
           >
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="1"
@@ -2028,7 +2028,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             </div>
           </foreignobject>
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -2039,7 +2039,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="90%"
         >
           90%
@@ -2050,20 +2050,20 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="100"
-      class="ant-progress ant-progress-status-success ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-success sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body ant-progress-circle-gradient"
+        class="sue-progress-body sue-progress-circle-gradient"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -2075,7 +2075,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             id="test-id-gradient-conic"
           >
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="1"
@@ -2102,7 +2102,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             </div>
           </foreignobject>
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -2113,11 +2113,11 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
         >
           <span
             aria-label="check"
-            class="anticon anticon-check"
+            class="sue-icon sue-icon-check"
             role="img"
           >
             <svg
@@ -2141,20 +2141,20 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="93"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body ant-progress-circle-gradient"
+        class="sue-progress-body sue-progress-circle-gradient"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -2166,7 +2166,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             id="test-id-gradient-conic"
           >
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="1"
@@ -2193,7 +2193,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             </div>
           </foreignobject>
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -2204,7 +2204,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="93%"
         >
           93%
@@ -2213,26 +2213,26 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-small"
   >
     <div
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="90"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body ant-progress-circle-gradient"
+        class="sue-progress-body sue-progress-circle-gradient"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -2244,7 +2244,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             id="test-id-gradient-conic"
           >
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="1"
@@ -2271,7 +2271,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             </div>
           </foreignobject>
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -2282,7 +2282,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="90%"
         >
           90%
@@ -2293,20 +2293,20 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="100"
-      class="ant-progress ant-progress-status-success ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-success sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body ant-progress-circle-gradient"
+        class="sue-progress-body sue-progress-circle-gradient"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -2318,7 +2318,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             id="test-id-gradient-conic"
           >
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="1"
@@ -2345,7 +2345,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             </div>
           </foreignobject>
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -2356,11 +2356,11 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
         >
           <span
             aria-label="check"
-            class="anticon anticon-check"
+            class="sue-icon sue-icon-check"
             role="img"
           >
             <svg
@@ -2384,20 +2384,20 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="93"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body ant-progress-circle-gradient"
+        class="sue-progress-body sue-progress-circle-gradient"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -2409,7 +2409,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             id="test-id-gradient-conic"
           >
             <circle
-              class="ant-progress-circle-path"
+              class="sue-progress-circle-path"
               cx="50"
               cy="50"
               opacity="1"
@@ -2436,7 +2436,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             </div>
           </foreignobject>
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -2447,7 +2447,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="93%"
         >
           93%
@@ -2462,29 +2462,29 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
 
 exports[`renders components/progress/demo/info-position.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
 >
   <div
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="0"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-center ant-progress-line-position-inner ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-center sue-progress-line-position-inner sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 200px;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 20px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 0%; height: 20px; --progress-line-stroke-color: #E6F4FF; background: rgb(230, 244, 255);"
         >
           <span
-            class="ant-progress-indicator ant-progress-indicator-bright ant-progress-indicator-center ant-progress-indicator-inner"
+            class="sue-progress-indicator sue-progress-indicator-bright sue-progress-indicator-center sue-progress-indicator-inner"
             title="0%"
           >
             0%
@@ -2497,23 +2497,23 @@ exports[`renders components/progress/demo/info-position.tsx extend context corre
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="10"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-center ant-progress-line-position-inner ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-center sue-progress-line-position-inner sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 300px;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 20px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 10%; height: 20px;"
         >
           <span
-            class="ant-progress-indicator ant-progress-indicator-center ant-progress-indicator-inner"
+            class="sue-progress-indicator sue-progress-indicator-center sue-progress-indicator-inner"
             title="10%"
           >
             10%
@@ -2526,23 +2526,23 @@ exports[`renders components/progress/demo/info-position.tsx extend context corre
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="50"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-start ant-progress-line-position-inner ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-start sue-progress-line-position-inner sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 300px;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 20px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 50%; height: 20px; --progress-line-stroke-color: #B7EB8F; background: rgb(183, 235, 143);"
         >
           <span
-            class="ant-progress-indicator ant-progress-indicator-bright ant-progress-indicator-start ant-progress-indicator-inner"
+            class="sue-progress-indicator sue-progress-indicator-bright sue-progress-indicator-start sue-progress-indicator-inner"
             title="50%"
           >
             50%
@@ -2555,23 +2555,23 @@ exports[`renders components/progress/demo/info-position.tsx extend context corre
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="60"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-inner ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-inner sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 300px;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 20px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 60%; height: 20px; --progress-line-stroke-color: #001342; background: rgb(0, 19, 66);"
         >
           <span
-            class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-inner"
+            class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-inner"
             title="60%"
           >
             60%
@@ -2584,23 +2584,23 @@ exports[`renders components/progress/demo/info-position.tsx extend context corre
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="100"
-    class="ant-progress ant-progress-status-success ant-progress-line ant-progress-line-align-center ant-progress-line-position-inner ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-success sue-progress-line sue-progress-line-align-center sue-progress-line-position-inner sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 400px;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 20px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 100%; height: 20px;"
         >
           <span
-            class="ant-progress-indicator ant-progress-indicator-center ant-progress-indicator-inner"
+            class="sue-progress-indicator sue-progress-indicator-center sue-progress-indicator-inner"
             title="100%"
           >
             100%
@@ -2613,24 +2613,24 @@ exports[`renders components/progress/demo/info-position.tsx extend context corre
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="60"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-start ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-start sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 8px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 60%; height: 8px;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-start ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-start sue-progress-indicator-outer"
         title="60%"
       >
         60%
@@ -2641,28 +2641,28 @@ exports[`renders components/progress/demo/info-position.tsx extend context corre
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="100"
-    class="ant-progress ant-progress-status-success ant-progress-line ant-progress-line-align-start ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-success sue-progress-line sue-progress-line-align-start sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 8px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 100%; height: 8px;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-start ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-start sue-progress-indicator-outer"
       >
         <span
           aria-label="check-circle"
-          class="anticon anticon-check-circle"
+          class="sue-icon sue-icon-check-circle"
           role="img"
         >
           <svg
@@ -2686,24 +2686,24 @@ exports[`renders components/progress/demo/info-position.tsx extend context corre
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="60"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-center ant-progress-line-position-outer ant-progress-show-info ant-progress-small css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-center sue-progress-line-position-outer sue-progress-show-info sue-progress-small css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body ant-progress-body-layout-bottom"
+      class="sue-progress-body sue-progress-body-layout-bottom"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 6px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 60%; height: 6px;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-center ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-center sue-progress-indicator-outer"
         title="60%"
       >
         60%
@@ -2714,28 +2714,28 @@ exports[`renders components/progress/demo/info-position.tsx extend context corre
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="100"
-    class="ant-progress ant-progress-status-success ant-progress-line ant-progress-line-align-center ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-success sue-progress-line sue-progress-line-align-center sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body ant-progress-body-layout-bottom"
+      class="sue-progress-body sue-progress-body-layout-bottom"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 8px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 100%; height: 8px;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-center ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-center sue-progress-indicator-outer"
       >
         <span
           aria-label="check-circle"
-          class="anticon anticon-check-circle"
+          class="sue-icon sue-icon-check-circle"
           role="img"
         >
           <svg
@@ -2762,30 +2762,30 @@ exports[`renders components/progress/demo/info-position.tsx extend context corre
 
 exports[`renders components/progress/demo/line.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
 >
   <div
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="30"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 8px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 30%; height: 8px;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="30%"
       >
         30%
@@ -2796,24 +2796,24 @@ exports[`renders components/progress/demo/line.tsx extend context correctly 1`] 
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="50"
-    class="ant-progress ant-progress-status-active ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-active sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 8px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 50%; height: 8px;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="50%"
       >
         50%
@@ -2824,28 +2824,28 @@ exports[`renders components/progress/demo/line.tsx extend context correctly 1`] 
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="70"
-    class="ant-progress ant-progress-status-exception ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-exception sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 8px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 70%; height: 8px;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -2870,28 +2870,28 @@ exports[`renders components/progress/demo/line.tsx extend context correctly 1`] 
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="100"
-    class="ant-progress ant-progress-status-success ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-success sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 8px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 100%; height: 8px;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
       >
         <span
           aria-label="check-circle"
-          class="anticon anticon-check-circle"
+          class="sue-icon sue-icon-check-circle"
           role="img"
         >
           <svg
@@ -2915,19 +2915,19 @@ exports[`renders components/progress/demo/line.tsx extend context correctly 1`] 
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="50"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 8px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 50%; height: 8px;"
         />
       </div>
@@ -2940,31 +2940,31 @@ exports[`renders components/progress/demo/line.tsx extend context correctly 2`] 
 
 exports[`renders components/progress/demo/line-mini.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
   style="width: 180px;"
 >
   <div
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="30"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info ant-progress-small css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info sue-progress-small css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 6px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 30%; height: 6px;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="30%"
       >
         30%
@@ -2975,24 +2975,24 @@ exports[`renders components/progress/demo/line-mini.tsx extend context correctly
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="50"
-    class="ant-progress ant-progress-status-active ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info ant-progress-small css-var-test-id"
+    class="sue-progress sue-progress-status-active sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info sue-progress-small css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 6px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 50%; height: 6px;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="50%"
       >
         50%
@@ -3003,28 +3003,28 @@ exports[`renders components/progress/demo/line-mini.tsx extend context correctly
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="70"
-    class="ant-progress ant-progress-status-exception ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info ant-progress-small css-var-test-id"
+    class="sue-progress sue-progress-status-exception sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info sue-progress-small css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 6px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 70%; height: 6px;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -3049,28 +3049,28 @@ exports[`renders components/progress/demo/line-mini.tsx extend context correctly
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="100"
-    class="ant-progress ant-progress-status-success ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info ant-progress-small css-var-test-id"
+    class="sue-progress sue-progress-status-success sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info sue-progress-small css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 6px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 100%; height: 6px;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
       >
         <span
           aria-label="check-circle"
-          class="anticon anticon-check-circle"
+          class="sue-icon sue-icon-check-circle"
           role="img"
         >
           <svg
@@ -3097,30 +3097,30 @@ exports[`renders components/progress/demo/line-mini.tsx extend context correctly
 
 exports[`renders components/progress/demo/linecap.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
 >
   <div
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="75"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="border-radius: 0; height: 8px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 75%; height: 8px; border-radius: 0;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="75%"
       >
         75%
@@ -3128,26 +3128,26 @@ exports[`renders components/progress/demo/linecap.tsx extend context correctly 1
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-small"
   >
     <div
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="75"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -3156,7 +3156,7 @@ exports[`renders components/progress/demo/linecap.tsx extend context correctly 1
             style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -3166,7 +3166,7 @@ exports[`renders components/progress/demo/linecap.tsx extend context correctly 1
             style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 73.82742735936014; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -3177,7 +3177,7 @@ exports[`renders components/progress/demo/linecap.tsx extend context correctly 1
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="75%"
         >
           75%
@@ -3188,20 +3188,20 @@ exports[`renders components/progress/demo/linecap.tsx extend context correctly 1
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="75"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -3210,7 +3210,7 @@ exports[`renders components/progress/demo/linecap.tsx extend context correctly 1
             style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -3220,7 +3220,7 @@ exports[`renders components/progress/demo/linecap.tsx extend context correctly 1
             style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 58.44671332616011; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -3231,7 +3231,7 @@ exports[`renders components/progress/demo/linecap.tsx extend context correctly 1
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="75%"
         >
           75%
@@ -3246,35 +3246,35 @@ exports[`renders components/progress/demo/linecap.tsx extend context correctly 2
 
 exports[`renders components/progress/demo/segment.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
 >
   <div
     aria-describedby="test-id"
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="30"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail"
+        class="sue-progress-rail"
         style="height: 8px;"
       >
         <div
-          class="ant-progress-track"
+          class="sue-progress-track"
           style="width: 60%; height: 8px;"
         />
         <div
-          class="ant-progress-track ant-progress-track-success"
+          class="sue-progress-track sue-progress-track-success"
           style="width: 30%; height: 8px;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="60%"
       >
         60%
@@ -3282,19 +3282,19 @@ exports[`renders components/progress/demo/segment.tsx extend context correctly 1
     </div>
   </div>
   <div
-    class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+    class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div
-      class="ant-tooltip-arrow"
+      class="sue-tooltip-arrow"
       style="position: absolute; bottom: 0px; left: 0px;"
     >
       <span
-        class="ant-tooltip-arrow-content"
+        class="sue-tooltip-arrow-content"
       />
     </div>
     <div
-      class="ant-tooltip-container"
+      class="sue-tooltip-container"
       id="test-id"
       role="tooltip"
     >
@@ -3302,27 +3302,27 @@ exports[`renders components/progress/demo/segment.tsx extend context correctly 1
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-gap-small"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-small"
   >
     <div
       aria-describedby="test-id"
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="30"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -3331,7 +3331,7 @@ exports[`renders components/progress/demo/segment.tsx extend context correctly 1
             style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -3341,7 +3341,7 @@ exports[`renders components/progress/demo/segment.tsx extend context correctly 1
             style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 209.7167966062084; transform: rotate(18deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -3352,7 +3352,7 @@ exports[`renders components/progress/demo/segment.tsx extend context correctly 1
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="60%"
         >
           60%
@@ -3360,19 +3360,19 @@ exports[`renders components/progress/demo/segment.tsx extend context correctly 1
       </div>
     </div>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute; bottom: 0px; left: 0px;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -3384,20 +3384,20 @@ exports[`renders components/progress/demo/segment.tsx extend context correctly 1
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="30"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -3406,7 +3406,7 @@ exports[`renders components/progress/demo/segment.tsx extend context correctly 1
             style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -3416,7 +3416,7 @@ exports[`renders components/progress/demo/segment.tsx extend context correctly 1
             style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 166.6507973132483; transform: rotate(213deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -3427,7 +3427,7 @@ exports[`renders components/progress/demo/segment.tsx extend context correctly 1
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="60%"
         >
           60%
@@ -3435,19 +3435,19 @@ exports[`renders components/progress/demo/segment.tsx extend context correctly 1
       </div>
     </div>
     <div
-      class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
       style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div
-        class="ant-tooltip-arrow"
+        class="sue-tooltip-arrow"
         style="position: absolute; bottom: 0px; left: 0px;"
       >
         <span
-          class="ant-tooltip-arrow-content"
+          class="sue-tooltip-arrow-content"
         />
       </div>
       <div
-        class="ant-tooltip-container"
+        class="sue-tooltip-container"
         id="test-id"
         role="tooltip"
       >
@@ -3462,34 +3462,34 @@ exports[`renders components/progress/demo/segment.tsx extend context correctly 2
 
 exports[`renders components/progress/demo/size.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+    class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
     style="width: 300px;"
   >
     <div
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 100%;"
       >
         <div
-          class="ant-progress-rail"
+          class="sue-progress-rail"
           style="height: 8px;"
         >
           <div
-            class="ant-progress-track"
+            class="sue-progress-track"
             style="width: 50%; height: 8px;"
           />
         </div>
         <span
-          class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+          class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
           title="50%"
         >
           50%
@@ -3500,24 +3500,24 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info ant-progress-small css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info sue-progress-small css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 100%;"
       >
         <div
-          class="ant-progress-rail"
+          class="sue-progress-rail"
           style="height: 6px;"
         >
           <div
-            class="ant-progress-track"
+            class="sue-progress-track"
             style="width: 50%; height: 6px;"
           />
         </div>
         <span
-          class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+          class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
           title="50%"
         >
           50%
@@ -3528,24 +3528,24 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 300px;"
       >
         <div
-          class="ant-progress-rail"
+          class="sue-progress-rail"
           style="height: 20px;"
         >
           <div
-            class="ant-progress-track"
+            class="sue-progress-track"
             style="width: 50%; height: 20px;"
           />
         </div>
         <span
-          class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+          class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
           title="50%"
         >
           50%
@@ -3554,27 +3554,27 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center"
     style="gap: 30px;"
   >
     <div
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -3583,7 +3583,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -3593,7 +3593,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 150.6548547187203; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -3604,7 +3604,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="50%"
         >
           50%
@@ -3615,20 +3615,20 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info ant-progress-small css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info sue-progress-small css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 60px; height: 60px; font-size: 15px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -3637,7 +3637,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -3647,7 +3647,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 150.6548547187203; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -3658,7 +3658,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="50%"
         >
           50%
@@ -3669,21 +3669,21 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-inline-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-inline-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
         aria-describedby="test-id"
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 20px; height: 20px; font-size: 9px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="42.5"
@@ -3692,7 +3692,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             style="stroke-dasharray: 267.0353755551324px 267.0353755551324; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -3702,7 +3702,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             style="stroke-dasharray: 267.0353755551324px 267.0353755551324; stroke-dashoffset: 141.0176877775662; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -3714,24 +3714,24 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
         </svg>
       </div>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
           <span
-            class="ant-progress-indicator"
+            class="sue-progress-indicator"
             title="50%"
           >
             50%
@@ -3741,27 +3741,27 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center"
     style="gap: 30px;"
   >
     <div
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 120px; height: 120px; font-size: 24px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -3770,7 +3770,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -3780,7 +3780,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 119.89342665232022; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -3791,7 +3791,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="50%"
         >
           50%
@@ -3802,20 +3802,20 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info ant-progress-small css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info sue-progress-small css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 60px; height: 60px; font-size: 15px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="47"
@@ -3824,7 +3824,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -3834,7 +3834,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 119.89342665232022; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -3845,7 +3845,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
           />
         </svg>
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="50%"
         >
           50%
@@ -3856,21 +3856,21 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-circle ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
         aria-describedby="test-id"
-        class="ant-progress-body"
+        class="sue-progress-body"
         style="width: 20px; height: 20px; font-size: 9px;"
       >
         <svg
-          class="ant-progress-circle"
+          class="sue-progress-circle"
           role="presentation"
           viewBox="0 0 100 100"
         >
           <circle
-            class="ant-progress-circle-rail"
+            class="sue-progress-circle-rail"
             cx="50"
             cy="50"
             r="42.5"
@@ -3879,7 +3879,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             style="stroke-dasharray: 211.40300564781316px 267.0353755551324; stroke-dashoffset: 0; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
@@ -3889,7 +3889,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             style="stroke-dasharray: 211.40300564781316px 267.0353755551324; stroke-dashoffset: 113.20150282390658; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
           />
           <circle
-            class="ant-progress-circle-path"
+            class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="0"
@@ -3901,24 +3901,24 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
         </svg>
       </div>
       <div
-        class="ant-tooltip ant-zoom-big-fast-appear ant-zoom-big-fast-appear-prepare ant-zoom-big-fast ant-tooltip-css-var css-var-test-id ant-tooltip-placement-top"
+        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
       >
         <div
-          class="ant-tooltip-arrow"
+          class="sue-tooltip-arrow"
           style="position: absolute; bottom: 0px; left: 0px;"
         >
           <span
-            class="ant-tooltip-arrow-content"
+            class="sue-tooltip-arrow-content"
           />
         </div>
         <div
-          class="ant-tooltip-container"
+          class="sue-tooltip-container"
           id="test-id"
           role="tooltip"
         >
           <span
-            class="ant-progress-indicator"
+            class="sue-progress-indicator"
             title="50%"
           >
             50%
@@ -3928,33 +3928,33 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap ant-flex-align-center"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-align-center"
     style="gap: 30px;"
   >
     <div
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-steps ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-steps-body"
+        class="sue-progress-steps-body"
       >
         <div
-          class="ant-progress-steps-item ant-progress-steps-item-active"
+          class="sue-progress-steps-item sue-progress-steps-item-active"
           style="width: 14px; height: 8px;"
         />
         <div
-          class="ant-progress-steps-item ant-progress-steps-item-active"
+          class="sue-progress-steps-item sue-progress-steps-item-active"
           style="width: 14px; height: 8px;"
         />
         <div
-          class="ant-progress-steps-item"
+          class="sue-progress-steps-item"
           style="width: 14px; height: 8px;"
         />
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="50%"
         >
           50%
@@ -3965,26 +3965,26 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-steps ant-progress-show-info ant-progress-small css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info sue-progress-small css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-steps-body"
+        class="sue-progress-steps-body"
       >
         <div
-          class="ant-progress-steps-item ant-progress-steps-item-active"
+          class="sue-progress-steps-item sue-progress-steps-item-active"
           style="width: 2px; height: 8px;"
         />
         <div
-          class="ant-progress-steps-item ant-progress-steps-item-active"
+          class="sue-progress-steps-item sue-progress-steps-item-active"
           style="width: 2px; height: 8px;"
         />
         <div
-          class="ant-progress-steps-item"
+          class="sue-progress-steps-item"
           style="width: 2px; height: 8px;"
         />
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="50%"
         >
           50%
@@ -3995,26 +3995,26 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-steps ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-steps-body"
+        class="sue-progress-steps-body"
       >
         <div
-          class="ant-progress-steps-item ant-progress-steps-item-active"
+          class="sue-progress-steps-item sue-progress-steps-item-active"
           style="width: 20px; height: 20px;"
         />
         <div
-          class="ant-progress-steps-item ant-progress-steps-item-active"
+          class="sue-progress-steps-item sue-progress-steps-item-active"
           style="width: 20px; height: 20px;"
         />
         <div
-          class="ant-progress-steps-item"
+          class="sue-progress-steps-item"
           style="width: 20px; height: 20px;"
         />
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="50%"
         >
           50%
@@ -4025,26 +4025,26 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-progress ant-progress-status-normal ant-progress-steps ant-progress-show-info css-var-test-id"
+      class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info css-var-test-id"
       role="progressbar"
     >
       <div
-        class="ant-progress-steps-body"
+        class="sue-progress-steps-body"
       >
         <div
-          class="ant-progress-steps-item ant-progress-steps-item-active"
+          class="sue-progress-steps-item sue-progress-steps-item-active"
           style="width: 20px; height: 30px;"
         />
         <div
-          class="ant-progress-steps-item ant-progress-steps-item-active"
+          class="sue-progress-steps-item sue-progress-steps-item-active"
           style="width: 20px; height: 30px;"
         />
         <div
-          class="ant-progress-steps-item"
+          class="sue-progress-steps-item"
           style="width: 20px; height: 30px;"
         />
         <span
-          class="ant-progress-indicator"
+          class="sue-progress-indicator"
           title="50%"
         >
           50%
@@ -4059,32 +4059,32 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 2`] 
 
 exports[`renders components/progress/demo/steps.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
 >
   <div
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="50"
-    class="ant-progress ant-progress-status-normal ant-progress-steps ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-steps-body"
+      class="sue-progress-steps-body"
     >
       <div
-        class="ant-progress-steps-item ant-progress-steps-item-active"
+        class="sue-progress-steps-item sue-progress-steps-item-active"
         style="width: 14px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item ant-progress-steps-item-active"
+        class="sue-progress-steps-item sue-progress-steps-item-active"
         style="width: 14px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item"
+        class="sue-progress-steps-item"
         style="width: 14px; height: 8px;"
       />
       <span
-        class="ant-progress-indicator"
+        class="sue-progress-indicator"
         title="50%"
       >
         50%
@@ -4095,34 +4095,34 @@ exports[`renders components/progress/demo/steps.tsx extend context correctly 1`]
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="30"
-    class="ant-progress ant-progress-status-normal ant-progress-steps ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-steps-body"
+      class="sue-progress-steps-body"
     >
       <div
-        class="ant-progress-steps-item ant-progress-steps-item-active"
+        class="sue-progress-steps-item sue-progress-steps-item-active"
         style="width: 14px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item ant-progress-steps-item-active"
+        class="sue-progress-steps-item sue-progress-steps-item-active"
         style="width: 14px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item"
+        class="sue-progress-steps-item"
         style="width: 14px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item"
+        class="sue-progress-steps-item"
         style="width: 14px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item"
+        class="sue-progress-steps-item"
         style="width: 14px; height: 8px;"
       />
       <span
-        class="ant-progress-indicator"
+        class="sue-progress-indicator"
         title="30%"
       >
         30%
@@ -4133,38 +4133,38 @@ exports[`renders components/progress/demo/steps.tsx extend context correctly 1`]
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="100"
-    class="ant-progress ant-progress-status-success ant-progress-steps ant-progress-show-info ant-progress-small css-var-test-id"
+    class="sue-progress sue-progress-status-success sue-progress-steps sue-progress-show-info sue-progress-small css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-steps-body"
+      class="sue-progress-steps-body"
     >
       <div
-        class="ant-progress-steps-item ant-progress-steps-item-active"
+        class="sue-progress-steps-item sue-progress-steps-item-active"
         style="background-color: rgb(56, 158, 13); width: 2px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item ant-progress-steps-item-active"
+        class="sue-progress-steps-item sue-progress-steps-item-active"
         style="background-color: rgb(56, 158, 13); width: 2px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item ant-progress-steps-item-active"
+        class="sue-progress-steps-item sue-progress-steps-item-active"
         style="background-color: rgb(56, 158, 13); width: 2px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item ant-progress-steps-item-active"
+        class="sue-progress-steps-item sue-progress-steps-item-active"
         style="background-color: rgb(56, 158, 13); width: 2px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item ant-progress-steps-item-active"
+        class="sue-progress-steps-item sue-progress-steps-item-active"
         style="background-color: rgb(56, 158, 13); width: 2px; height: 8px;"
       />
       <span
-        class="ant-progress-indicator"
+        class="sue-progress-indicator"
       >
         <span
           aria-label="check-circle"
-          class="anticon anticon-check-circle"
+          class="sue-icon sue-icon-check-circle"
           role="img"
         >
           <svg
@@ -4188,34 +4188,34 @@ exports[`renders components/progress/demo/steps.tsx extend context correctly 1`]
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="60"
-    class="ant-progress ant-progress-status-normal ant-progress-steps ant-progress-show-info css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-steps-body"
+      class="sue-progress-steps-body"
     >
       <div
-        class="ant-progress-steps-item ant-progress-steps-item-active"
+        class="sue-progress-steps-item sue-progress-steps-item-active"
         style="background-color: rgb(56, 158, 13); width: 14px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item ant-progress-steps-item-active"
+        class="sue-progress-steps-item sue-progress-steps-item-active"
         style="background-color: rgb(56, 158, 13); width: 14px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item ant-progress-steps-item-active"
+        class="sue-progress-steps-item sue-progress-steps-item-active"
         style="background-color: rgb(245, 34, 45); width: 14px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item"
+        class="sue-progress-steps-item"
         style="width: 14px; height: 8px;"
       />
       <div
-        class="ant-progress-steps-item"
+        class="sue-progress-steps-item"
         style="width: 14px; height: 8px;"
       />
       <span
-        class="ant-progress-indicator"
+        class="sue-progress-indicator"
         title="60%"
       >
         60%
@@ -4229,30 +4229,30 @@ exports[`renders components/progress/demo/steps.tsx extend context correctly 2`]
 
 exports[`renders components/progress/demo/style-class.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-large ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-large sue-flex-vertical"
 >
   <div
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="10"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info demo-progress-root css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info demo-progress-root css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail demo-progress-rail"
+        class="sue-progress-rail demo-progress-rail"
         style="background-color: rgba(0, 0, 0, 0.1); border-radius: 8px; height: 8px;"
       >
         <div
-          class="ant-progress-track demo-progress-track"
+          class="sue-progress-track demo-progress-track"
           style="width: 10%; height: 8px; border-radius: 8px; background-image: linear-gradient( to right, hsla(180, 85%, 65%, 1), hsla(210, 90%, 55%, 0.95) ); transition: all 0.3s ease;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="10%"
       >
         10%
@@ -4263,24 +4263,24 @@ exports[`renders components/progress/demo/style-class.tsx extend context correct
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="20"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info demo-progress-root css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info demo-progress-root css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail demo-progress-rail"
+        class="sue-progress-rail demo-progress-rail"
         style="background-color: rgba(0, 0, 0, 0.1); border-radius: 8px; height: 8px;"
       >
         <div
-          class="ant-progress-track demo-progress-track"
+          class="sue-progress-track demo-progress-track"
           style="width: 20%; height: 8px; border-radius: 8px; background-image: linear-gradient( to right, hsla(160, 85%, 65%, 1), hsla(190, 90%, 55%, 0.95) ); transition: all 0.3s ease;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="20%"
       >
         20%
@@ -4291,24 +4291,24 @@ exports[`renders components/progress/demo/style-class.tsx extend context correct
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="40"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info demo-progress-root css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info demo-progress-root css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail demo-progress-rail"
+        class="sue-progress-rail demo-progress-rail"
         style="background-color: rgba(0, 0, 0, 0.1); border-radius: 8px; height: 8px;"
       >
         <div
-          class="ant-progress-track demo-progress-track"
+          class="sue-progress-track demo-progress-track"
           style="width: 40%; height: 8px; border-radius: 8px; background-image: linear-gradient( to right, hsla(120, 85%, 65%, 1), hsla(150, 90%, 55%, 0.95) ); transition: all 0.3s ease;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="40%"
       >
         40%
@@ -4319,24 +4319,24 @@ exports[`renders components/progress/demo/style-class.tsx extend context correct
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="60"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info demo-progress-root css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info demo-progress-root css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail demo-progress-rail"
+        class="sue-progress-rail demo-progress-rail"
         style="background-color: rgba(0, 0, 0, 0.1); border-radius: 8px; height: 8px;"
       >
         <div
-          class="ant-progress-track demo-progress-track"
+          class="sue-progress-track demo-progress-track"
           style="width: 60%; height: 8px; border-radius: 8px; background-image: linear-gradient( to right, hsla(80, 85%, 65%, 1), hsla(110, 90%, 55%, 0.95) ); transition: all 0.3s ease;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="60%"
       >
         60%
@@ -4347,24 +4347,24 @@ exports[`renders components/progress/demo/style-class.tsx extend context correct
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="80"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info demo-progress-root css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info demo-progress-root css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail demo-progress-rail"
+        class="sue-progress-rail demo-progress-rail"
         style="background-color: rgba(0, 0, 0, 0.1); border-radius: 8px; height: 8px;"
       >
         <div
-          class="ant-progress-track demo-progress-track"
+          class="sue-progress-track demo-progress-track"
           style="width: 80%; height: 8px; border-radius: 8px; background-image: linear-gradient( to right, hsla(40, 85%, 65%, 1), hsla(70, 90%, 55%, 0.95) ); transition: all 0.3s ease;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="80%"
       >
         80%
@@ -4375,24 +4375,24 @@ exports[`renders components/progress/demo/style-class.tsx extend context correct
     aria-valuemax="100"
     aria-valuemin="0"
     aria-valuenow="99"
-    class="ant-progress ant-progress-status-normal ant-progress-line ant-progress-line-align-end ant-progress-line-position-outer ant-progress-show-info demo-progress-root css-var-test-id"
+    class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info demo-progress-root css-var-test-id"
     role="progressbar"
   >
     <div
-      class="ant-progress-body"
+      class="sue-progress-body"
       style="width: 100%;"
     >
       <div
-        class="ant-progress-rail demo-progress-rail"
+        class="sue-progress-rail demo-progress-rail"
         style="background-color: rgba(0, 0, 0, 0.1); border-radius: 8px; height: 8px;"
       >
         <div
-          class="ant-progress-track demo-progress-track"
+          class="sue-progress-track demo-progress-track"
           style="width: 99%; height: 8px; border-radius: 8px; background-image: linear-gradient( to right, hsla(2, 85%, 65%, 1), hsla(32, 90%, 55%, 0.95) ); transition: all 0.3s ease;"
         />
       </div>
       <span
-        class="ant-progress-indicator ant-progress-indicator-end ant-progress-indicator-outer"
+        class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
         title="99%"
       >
         99%

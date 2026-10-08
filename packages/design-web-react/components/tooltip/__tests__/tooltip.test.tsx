@@ -61,13 +61,13 @@ describe('Tooltip', () => {
     await waitFakeTimer();
     expect(onOpenChange).not.toHaveBeenCalled();
     expect(isTooltipOpen()).toBeFalsy();
-    expect(container.querySelector('.ant-tooltip-open')).toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).toBeNull();
 
     fireEvent.mouseLeave(divElement!);
     await waitFakeTimer();
     expect(onOpenChange).not.toHaveBeenCalled();
     expect(isTooltipOpen()).toBeFalsy();
-    expect(container.querySelector('.ant-tooltip-open')).toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).toBeNull();
 
     // update `title` value.
     rerender(
@@ -85,13 +85,13 @@ describe('Tooltip', () => {
     await waitFakeTimer();
     expect(onOpenChange).toHaveBeenLastCalledWith(true);
     expect(isTooltipOpen()).toBeTruthy();
-    expect(container.querySelector('.ant-tooltip-open')).not.toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).not.toBeNull();
 
     fireEvent.mouseLeave(divElement!);
     await waitFakeTimer();
     expect(onOpenChange).toHaveBeenLastCalledWith(false);
     expect(isTooltipOpen()).toBeFalsy();
-    expect(container.querySelector('.ant-tooltip-open')).toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).toBeNull();
 
     // add `open` props.
     rerender(
@@ -111,14 +111,14 @@ describe('Tooltip', () => {
     expect(onOpenChange).toHaveBeenLastCalledWith(true);
     const lastCount = onOpenChange.mock.calls.length;
     expect(isTooltipOpen()).toBeFalsy();
-    expect(container.querySelector('.ant-tooltip-open')).toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).toBeNull();
 
     // always trigger onOpenChange
     fireEvent.mouseLeave(divElement!);
     await waitFakeTimer();
     expect(onOpenChange.mock.calls.length).toBe(lastCount); // no change with lastCount
     expect(isTooltipOpen()).toBeFalsy();
-    expect(container.querySelector('.ant-tooltip-open')).toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).toBeNull();
   });
 
   it('should hide when mouse leave native disabled button', async () => {
@@ -145,13 +145,13 @@ describe('Tooltip', () => {
     await waitFakeTimer();
     expect(onOpenChange).toHaveBeenCalledWith(true);
     expect(isTooltipOpen()).toBeTruthy();
-    expect(container.querySelector('.ant-tooltip-open')).not.toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).not.toBeNull();
 
     fireEvent.pointerLeave(button);
     await waitFakeTimer();
     expect(onOpenChange).toHaveBeenCalledWith(false);
     expect(isTooltipOpen()).toBeFalsy();
-    expect(container.querySelector('.ant-tooltip-open')).toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).toBeNull();
   });
 
   describe('should hide when mouse leave antd disabled component', () => {
@@ -179,13 +179,13 @@ describe('Tooltip', () => {
         await waitFakeTimer();
         expect(onOpenChange).toHaveBeenCalledWith(true);
         expect(isTooltipOpen()).toBeTruthy();
-        expect(container.querySelector('.ant-tooltip-open')).not.toBeNull();
+        expect(container.querySelector('.sue-tooltip-open')).not.toBeNull();
 
         fireEvent.pointerLeave(button);
         await waitFakeTimer();
         expect(onOpenChange).toHaveBeenCalledWith(false);
         expect(isTooltipOpen()).toBeFalsy();
-        expect(container.querySelector('.ant-tooltip-open')).toBeNull();
+        expect(container.querySelector('.sue-tooltip-open')).toBeNull();
       });
     }
 
@@ -220,20 +220,20 @@ describe('Tooltip', () => {
       </Tooltip>,
     );
 
-    expect(container.getElementsByClassName('ant-picker')).toHaveLength(1);
-    const picker = container.getElementsByClassName('ant-picker')[0];
+    expect(container.getElementsByClassName('sue-picker')).toHaveLength(1);
+    const picker = container.getElementsByClassName('sue-picker')[0];
 
     fireEvent.mouseEnter(picker);
     await waitFakeTimer();
     expect(onOpenChange).toHaveBeenCalledWith(true);
     expect(isTooltipOpen()).toBeTruthy();
-    expect(container.querySelector('.ant-tooltip-open')).not.toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).not.toBeNull();
 
     fireEvent.mouseLeave(picker);
     await waitFakeTimer();
     expect(onOpenChange).toHaveBeenCalledWith(false);
     expect(isTooltipOpen()).toBeFalsy();
-    expect(container.querySelector('.ant-tooltip-open')).toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).toBeNull();
   });
 
   it('should works for input group', async () => {
@@ -248,29 +248,28 @@ describe('Tooltip', () => {
       </Tooltip>,
     );
 
-    expect(container.getElementsByClassName('ant-space-compact')).toHaveLength(1);
-    const inputGroup = container.getElementsByClassName('ant-space-compact')[0];
+    expect(container.getElementsByClassName('sue-space-compact')).toHaveLength(1);
+    const inputGroup = container.getElementsByClassName('sue-space-compact')[0];
     fireEvent.mouseEnter(inputGroup);
     await waitFakeTimer();
     expect(onOpenChange).toHaveBeenCalledWith(true);
     expect(isTooltipOpen()).toBeTruthy();
-    expect(container.querySelector('.ant-tooltip-open')).not.toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).not.toBeNull();
 
     fireEvent.mouseLeave(inputGroup);
     await waitFakeTimer();
     expect(onOpenChange).toHaveBeenCalledWith(false);
     expect(isTooltipOpen()).toBeFalsy();
-    expect(container.querySelector('.ant-tooltip-open')).toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).toBeNull();
   });
 
-  // https://github.com/ant-design/ant-design/issues/20891
   it('should display zero', () => {
     const { container } = render(
       <Tooltip title={0} open>
         <div />
       </Tooltip>,
     );
-    expect(container.querySelector('.ant-tooltip-container')?.innerHTML).toBe('0');
+    expect(container.querySelector('.sue-tooltip-container')?.innerHTML).toBe('0');
   });
 
   it('autoAdjustOverflow should be object or undefined', () => {
@@ -324,7 +323,7 @@ describe('Tooltip', () => {
         const element = container.getElementsByTagName('span')[0];
         fireEvent.mouseEnter(element);
         await waitFakeTimer();
-        expect(document.querySelector(`.ant-tooltip-placement-${placement}`)).toBeTruthy();
+        expect(document.querySelector(`.sue-tooltip-placement-${placement}`)).toBeTruthy();
       });
 
       it(`${name} with arrowPointAtCenter`, async () => {
@@ -369,7 +368,7 @@ describe('Tooltip', () => {
     const button = container.getElementsByTagName('span')[0];
     fireEvent.mouseEnter(button);
     await waitFakeTimer();
-    expect(document.querySelector('.ant-tooltip')).not.toBeNull();
+    expect(document.querySelector('.sue-tooltip')).not.toBeNull();
   });
 
   it('should pass styles.container through to the inner component', () => {
@@ -378,7 +377,7 @@ describe('Tooltip', () => {
         <div />
       </Tooltip>,
     );
-    expect(container.querySelector<HTMLDivElement>('.ant-tooltip-container')).toHaveStyle({
+    expect(container.querySelector<HTMLDivElement>('.sue-tooltip-container')).toHaveStyle({
       color: 'rgb(255, 0, 0)',
     });
   });
@@ -398,7 +397,7 @@ describe('Tooltip', () => {
 
     fireEvent.pointerEnter(container.getElementsByTagName('button')[0]);
     expect(onOpenChange).toHaveBeenLastCalledWith(true);
-    expect(container.querySelector('.ant-tooltip-open')).not.toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).not.toBeNull();
   });
 
   it('should work with disabled Radio', () => {
@@ -416,7 +415,7 @@ describe('Tooltip', () => {
 
     fireEvent.pointerEnter(container.getElementsByTagName('input')[0]);
     expect(onOpenChange).toHaveBeenLastCalledWith(true);
-    expect(container.querySelector('.ant-tooltip-open')).not.toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).not.toBeNull();
   });
 
   it('should work with Fragment children', async () => {
@@ -443,13 +442,13 @@ describe('Tooltip', () => {
     expect(onOpenChange).toHaveBeenLastCalledWith(true);
     await waitFakeTimer();
     expect(isTooltipOpen()).toBeTruthy();
-    expect(container.querySelector('.ant-tooltip-open')).not.toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).not.toBeNull();
 
     fireEvent.mouseLeave(divElement!);
     expect(onOpenChange).toHaveBeenLastCalledWith(false);
     await waitFakeTimer();
     expect(isTooltipOpen()).toBeFalsy();
-    expect(container.querySelector('.ant-tooltip-open')).toBeNull();
+    expect(container.querySelector('.sue-tooltip-open')).toBeNull();
   });
 
   it('not inject className when children className is not string type', () => {
@@ -461,7 +460,7 @@ describe('Tooltip', () => {
     );
 
     expect(container.querySelector('.bamboo')).toBeTruthy();
-    expect(container.querySelector('.ant-tooltip')).toBeTruthy();
+    expect(container.querySelector('.sue-tooltip')).toBeTruthy();
   });
 
   it('support arrow props pass false to hide arrow', () => {
@@ -499,8 +498,8 @@ describe('Tooltip', () => {
       </Tooltip>,
     );
 
-    const tooltipElement = container.querySelector<HTMLElement>('.ant-tooltip');
-    const tooltipContainerElement = container.querySelector<HTMLElement>('.ant-tooltip-container');
+    const tooltipElement = container.querySelector<HTMLElement>('.sue-tooltip');
+    const tooltipContainerElement = container.querySelector<HTMLElement>('.sue-tooltip-container');
 
     // 验证 classNames
     expect(tooltipElement).toHaveClass(customClassNames.root);
@@ -527,7 +526,7 @@ describe('Tooltip', () => {
       );
     };
     const { container } = render(<TooltipTestComponent />);
-    const getTooltipArrow = () => container.querySelector('.ant-tooltip-arrow');
+    const getTooltipArrow = () => container.querySelector('.sue-tooltip-arrow');
     const configbtn = container.querySelector('.configArrow');
 
     expect(getTooltipArrow()).not.toBeNull();
@@ -551,7 +550,7 @@ describe('Tooltip', () => {
     };
 
     const { container } = render(<TooltipTestComponent />);
-    const getTooltipArrow = () => container.querySelector('.ant-tooltip-arrow');
+    const getTooltipArrow = () => container.querySelector('.sue-tooltip-arrow');
     const toggleArrowBtn = container.querySelector('.toggleArrow');
 
     // Initial render, arrow should be visible because Tooltip's arrow prop is true
@@ -566,7 +565,7 @@ describe('Tooltip', () => {
     expect(getTooltipArrow()).not.toBeNull();
   });
   describe('parseColor', () => {
-    const prefixCls = 'ant-tooltip';
+    const prefixCls = 'sue-tooltip';
     it('should set white text for dark backgrounds', () => {
       const darkColor = '#003366'; // 深色
       const { overlayStyle } = parseColor(defaultPrefixCls, prefixCls, darkColor);
@@ -589,7 +588,7 @@ describe('Tooltip', () => {
         </Tooltip>,
       );
       const [varName] = genCssVar(defaultPrefixCls, 'tooltip');
-      const tooltipContainer = container.querySelector('.ant-tooltip-container');
+      const tooltipContainer = container.querySelector('.sue-tooltip-container');
       expect(tooltipContainer).toHaveStyle({ [varName('overlay-color')]: '#FFF' });
     });
     it('actual tooltip color rendering (styles)', () => {
@@ -604,7 +603,7 @@ describe('Tooltip', () => {
         </Tooltip>,
       );
 
-      const tooltipContainer = container.querySelector('.ant-tooltip-container');
+      const tooltipContainer = container.querySelector('.sue-tooltip-container');
       expect(tooltipContainer!).toHaveStyle({
         color: 'rgb(0, 255, 255)',
       });
@@ -629,10 +628,10 @@ describe('Tooltip', () => {
       </ConfigProvider>,
     );
 
-    const tooltip = container.querySelector('.ant-tooltip');
+    const tooltip = container.querySelector('.sue-tooltip');
     expect(tooltip).toHaveClass('custom-tooltip-root');
 
-    const arrow = container.querySelector('.ant-tooltip-arrow');
+    const arrow = container.querySelector('.sue-tooltip-arrow');
     expect(arrow).toHaveStyle({ background: 'red' });
   });
 });

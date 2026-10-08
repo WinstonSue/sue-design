@@ -31,7 +31,7 @@ const handleMenuClick: MenuProps['onClick'] = (info) => {
 }
 
 const pageTurning = computed(() => {
-  const menus: AntdvMenuItem[] = siderMenus.value.reduce(
+  const menus: DocsMenuItem[] = siderMenus.value.reduce(
     (pre, current) => {
       if (current.children) {
         return [...pre, ...current.children]

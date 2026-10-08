@@ -74,18 +74,18 @@ describe('Popconfirm', () => {
       </Popconfirm>,
     );
 
-    expect(popconfirm.container.querySelector('.ant-popover')).toBe(null);
+    expect(popconfirm.container.querySelector('.sue-popover')).toBe(null);
 
     const triggerNode = popconfirm.container.querySelectorAll('span')[0];
     fireEvent.click(triggerNode);
 
     await waitFakeTimer(100);
 
-    expect(popconfirm.container.querySelector('.ant-popover')).not.toBeNull();
-    expect(popconfirm.container.querySelector('.ant-popover')).toHaveClass(
-      'ant-popover-placement-top',
+    expect(popconfirm.container.querySelector('.sue-popover')).not.toBeNull();
+    expect(popconfirm.container.querySelector('.sue-popover')).toHaveClass(
+      'sue-popover-placement-top',
     );
-    expect(popconfirm.container.querySelector('.ant-popover')).toMatchSnapshot();
+    expect(popconfirm.container.querySelector('.sue-popover')).toMatchSnapshot();
   });
 
   it('shows content for render functions', async () => {
@@ -97,15 +97,15 @@ describe('Popconfirm', () => {
       </Popconfirm>,
     );
 
-    expect(popconfirm.container.querySelector('.ant-popover')).toBe(null);
+    expect(popconfirm.container.querySelector('.sue-popover')).toBe(null);
 
     const triggerNode = popconfirm.container.querySelectorAll('span')[0];
     fireEvent.click(triggerNode);
     await waitFakeTimer(100);
 
-    expect(popconfirm.container.querySelector('.ant-popover')).not.toBe(null);
-    expect(popconfirm.container.querySelector('.ant-popover')?.innerHTML).toContain('some-title');
-    expect(popconfirm.container.querySelector('.ant-popover')).toMatchSnapshot();
+    expect(popconfirm.container.querySelector('.sue-popover')).not.toBe(null);
+    expect(popconfirm.container.querySelector('.sue-popover')?.innerHTML).toContain('some-title');
+    expect(popconfirm.container.querySelector('.sue-popover')).toMatchSnapshot();
   });
 
   it('should be controlled by open', () => {
@@ -116,16 +116,16 @@ describe('Popconfirm', () => {
       </Popconfirm>,
     );
 
-    expect(popconfirm.container.querySelector('.ant-popover')).toBe(null);
+    expect(popconfirm.container.querySelector('.sue-popover')).toBe(null);
     popconfirm.rerender(
       <Popconfirm title="code" open>
         <span>show me your code</span>
       </Popconfirm>,
     );
 
-    expect(popconfirm.container.querySelector('.ant-popover')).not.toBe(null);
-    expect(popconfirm.container.querySelector('.ant-popover')).not.toHaveClass(
-      'ant-popover-hidden',
+    expect(popconfirm.container.querySelector('.sue-popover')).not.toBe(null);
+    expect(popconfirm.container.querySelector('.sue-popover')).not.toHaveClass(
+      'sue-popover-hidden',
     );
 
     popconfirm.rerender(
@@ -136,7 +136,7 @@ describe('Popconfirm', () => {
     act(() => {
       jest.runAllTimers();
     });
-    expect(popconfirm.container.querySelector('.ant-popover')).not.toBe(null);
+    expect(popconfirm.container.querySelector('.sue-popover')).not.toBe(null);
     jest.useRealTimers();
   });
 
@@ -146,7 +146,7 @@ describe('Popconfirm', () => {
         <span>show me your code</span>
       </Popconfirm>,
     );
-    const titleNode = container.querySelector('.ant-popconfirm-title');
+    const titleNode = container.querySelector('.sue-popconfirm-title');
     expect(titleNode).not.toBe(null);
     expect(titleNode?.textContent).toContain('0');
   });
@@ -164,14 +164,14 @@ describe('Popconfirm', () => {
     fireEvent.click(triggerNode);
     await waitFakeTimer();
 
-    fireEvent.click(popconfirm.container.querySelector('.ant-btn-primary')!);
+    fireEvent.click(popconfirm.container.querySelector('.sue-btn-primary')!);
     expect(confirm).toHaveBeenCalled();
     expect(onOpenChange).toHaveBeenLastCalledWith(false);
 
     fireEvent.click(triggerNode);
     await waitFakeTimer();
 
-    fireEvent.click(popconfirm.container.querySelector('.ant-btn')!);
+    fireEvent.click(popconfirm.container.querySelector('.sue-btn')!);
     expect(cancel).toHaveBeenCalled();
     expect(onOpenChange).toHaveBeenLastCalledWith(false);
   });
@@ -192,7 +192,7 @@ describe('Popconfirm', () => {
     fireEvent.click(triggerNode);
     expect(onOpenChange).toHaveBeenCalledTimes(1);
 
-    fireEvent.click(popconfirm.container.querySelectorAll('.ant-btn')[0]);
+    fireEvent.click(popconfirm.container.querySelectorAll('.sue-btn')[0]);
     await waitFakeTimer();
     expect(onOpenChange).toHaveBeenCalledWith(false);
   });
@@ -233,7 +233,7 @@ describe('Popconfirm', () => {
         <span>show me your code</span>
       </Popconfirm>,
     );
-    expect(wrapper.container.querySelector('.ant-popover')).toBeTruthy();
+    expect(wrapper.container.querySelector('.sue-popover')).toBeTruthy();
   });
 
   it('should not open in disabled', () => {
@@ -244,7 +244,7 @@ describe('Popconfirm', () => {
     );
     const triggerNode = wrapper.container.querySelectorAll('span')[0];
     fireEvent.click(triggerNode);
-    expect(wrapper.container.querySelector('.ant-popover')).toBeFalsy();
+    expect(wrapper.container.querySelector('.sue-popover')).toBeFalsy();
   });
 
   it('should be closed by pressing ESC', () => {
@@ -303,7 +303,7 @@ describe('Popconfirm', () => {
     expect(container.textContent).toBe('Test');
 
     fireEvent.click(container.querySelector('.clickTarget')!);
-    fireEvent.click(container.querySelector('.ant-btn-primary')!);
+    fireEvent.click(container.querySelector('.sue-btn-primary')!);
 
     await waitFakeTimer(500);
     // expect(container.textContent).toEqual('Unmounted');
@@ -332,8 +332,8 @@ describe('Popconfirm', () => {
       </Popconfirm>,
     );
 
-    expect(document.body.querySelectorAll('.ant-btn')[0].textContent).toBe('Cancel');
-    expect(document.body.querySelectorAll('.ant-btn')[1].textContent).toBe('OK');
+    expect(document.body.querySelectorAll('.sue-btn')[0].textContent).toBe('Cancel');
+    expect(document.body.querySelectorAll('.sue-btn')[1].textContent).toBe('OK');
   });
 
   it('should apply custom styles to Popconfirm', () => {
@@ -353,8 +353,8 @@ describe('Popconfirm', () => {
       </Popconfirm>,
     );
 
-    const popconfirmElement = container.querySelector('.ant-popconfirm');
-    const popconfirmBodyElement = container.querySelector('.ant-popover-container');
+    const popconfirmElement = container.querySelector('.sue-popconfirm');
+    const popconfirmBodyElement = container.querySelector('.sue-popover-container');
 
     // 验证 classNames
     expect(popconfirmElement).toHaveClass('custom-root');
@@ -384,7 +384,7 @@ describe('Popconfirm', () => {
       );
     };
     const { container } = render(<TooltipTestComponent />);
-    const getTooltipArrow = () => container.querySelector('.ant-popover-arrow');
+    const getTooltipArrow = () => container.querySelector('.sue-popover-arrow');
     const configbtn = container.querySelector('.configArrow');
 
     expect(getTooltipArrow()).not.toBeNull();
@@ -413,7 +413,7 @@ describe('Popconfirm', () => {
 
     const { container } = render(<TooltipTestComponent />);
 
-    const getTooltipArrow = () => container.querySelector('.ant-popover-arrow');
+    const getTooltipArrow = () => container.querySelector('.sue-popover-arrow');
     const toggleArrowBtn = container.querySelector('.toggleArrow');
 
     // Initial render, arrow should be visible because Tooltip's arrow prop is true
@@ -440,7 +440,7 @@ describe('Popconfirm', () => {
     );
 
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [antd: Popconfirm] The second `onOpenChange` parameter is internal and unsupported. Please lock to a previous version if needed.',
+      'Warning: [sue: Popconfirm] The second `onOpenChange` parameter is internal and unsupported. Please lock to a previous version if needed.',
     );
 
     errorSpy.mockRestore();
@@ -464,10 +464,10 @@ describe('Popconfirm', () => {
       </ConfigProvider>,
     );
 
-    const popconfirm = container.querySelector('.ant-popover');
+    const popconfirm = container.querySelector('.sue-popover');
     expect(popconfirm).not.toHaveClass('custom-tooltip-root');
 
-    const arrow = container.querySelector('.ant-popover-arrow');
+    const arrow = container.querySelector('.sue-popover-arrow');
     expect(arrow).not.toHaveStyle({ background: 'red' });
   });
 });

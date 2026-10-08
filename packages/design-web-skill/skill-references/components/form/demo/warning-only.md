@@ -32,7 +32,7 @@ function handleFinishFailed() {
 }
 
 function handleFill() {
-  formRef.value?.setFieldsValue?.({ url: 'https://taobao.com/' })
+  formRef.value?.setFieldsValue?.({ url: 'https://design.example' })
 }
 </script>
 

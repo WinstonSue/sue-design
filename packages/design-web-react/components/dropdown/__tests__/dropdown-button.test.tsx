@@ -82,7 +82,7 @@ describe('DropdownButton', () => {
         key: '1',
       },
     ];
-    const { asFragment } = render(<DropdownButton menu={{ items }} href="https://ant.design" />);
+    const { asFragment } = render(<DropdownButton menu={{ items }} href="" />);
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
@@ -112,8 +112,8 @@ describe('DropdownButton', () => {
         open
       />,
     );
-    expect(container.querySelector<HTMLElement>('.ant-dropdown')).toHaveClass('test-className');
-    expect(container.querySelector<HTMLElement>('.ant-dropdown')).toHaveStyle({ padding: '20px' });
+    expect(container.querySelector<HTMLElement>('.sue-dropdown')).toHaveClass('test-className');
+    expect(container.querySelector<HTMLElement>('.sue-dropdown')).toHaveStyle({ padding: '20px' });
   });
 
   it('should support loading', () => {
@@ -125,7 +125,7 @@ describe('DropdownButton', () => {
     ];
     const { container } = render(<DropdownButton menu={{ items }} loading />);
 
-    expect(container.querySelector('.ant-dropdown-button .ant-btn-loading')).toHaveClass('ant-btn');
+    expect(container.querySelector('.sue-dropdown-button .sue-btn-loading')).toHaveClass('sue-btn');
   });
 
   it('should support popupRender', () => {
@@ -144,7 +144,7 @@ describe('DropdownButton', () => {
     ];
     const { container } = render(<DropdownButton open autoFocus menu={{ items }} />);
     await waitFakeTimer();
-    expect(container.querySelector('.ant-dropdown-menu-item-active')).toBeTruthy();
+    expect(container.querySelector('.sue-dropdown-menu-item-active')).toBeTruthy();
   });
 
   it('should support destroyOnHidden', () => {

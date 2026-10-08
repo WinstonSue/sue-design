@@ -26,13 +26,13 @@ $ npm run dev
 
 Open the browser at http://localhost:3000. It renders a title saying `Rsbuild with React` on the page, which is considered successful.
 
-## Import antd
+## Import Sue Design
 
-Now we install `antd` from yarn or npm or pnpm or bun.
+Now we install `Sue Design` from yarn or npm or pnpm or bun.
 
-<InstallDependencies npm='$ npm install antd --save' yarn='$ yarn add antd' pnpm='$ pnpm install antd --save' bun='$ bun add antd'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
 
-Modify `src/App.tsx`, import Button component from `antd`.
+Modify `src/App.tsx`, import Button component from `Sue Design`.
 
 ```tsx
 import React from 'react';
@@ -47,7 +47,7 @@ const App: React.FC = () => (
 export default App;
 ```
 
-OK, you should now see a blue primary button displayed on the page. Next you can choose any components of `antd` to develop your application. Visit other workflows of `Rsbuild` at its [Official documentation](https://rsbuild.dev).
+OK, you should now see a blue primary button displayed on the page. Next you can choose any components of `Sue Design` to develop your application. Visit other workflows of `Rsbuild` at its [Official documentation](https://rsbuild.dev).
 
 ### Customize Theme
 
@@ -66,4 +66,4 @@ const App: React.FC = () => (
 export default App;
 ```
 
-We are successfully running the antd components using Rsbuild now, let’s start build your own application!
+We are successfully running the Sue Design components using Rsbuild now, let’s start build your own application!

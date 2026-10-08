@@ -470,7 +470,6 @@ const InternalTable = <RecordType extends AnyObject = AnyObject>(
     // Pass `baseColumns` (pre-responsive) so `defaultSortOrder` and controlled
     // `sortOrder` on a `responsive` column are still honored when the column
     // is hidden at the current breakpoint.
-    // See: https://github.com/ant-design/ant-design/issues/32847
     baseColumns,
     onSorterChange,
     sortDirections: sortDirections || ['ascend', 'descend'],
@@ -680,7 +679,7 @@ const InternalTable = <RecordType extends AnyObject = AnyObject>(
     // When dataSource is null/undefined (detected by reference equality with EMPTY_LIST),
     // and the table is in a loading state, we only show the loading spinner without the empty placeholder.
     // For empty arrays (datasource={[]}), both loading and empty states would normally be shown.
-    // discussion https://github.com/ant-design/ant-design/issues/54601#issuecomment-3158091383
+ // discussion
     if (spinProps?.spinning && rawData === EMPTY_LIST) {
       return null;
     }

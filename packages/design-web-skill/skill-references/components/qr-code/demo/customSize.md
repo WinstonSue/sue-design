@@ -57,7 +57,7 @@ function decline() {
     :size="size"
     :icon-size="size / 4"
     value="https://@sue/design-web-vue.com/"
-    icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+    icon="/demo/logo.svg"
   />
 </template>
 ```

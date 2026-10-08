@@ -90,7 +90,7 @@ describe('config-provider static methods', () => {
     await waitFakeTimer(1, 5)
 
     const iconStyles = Array.from(document.querySelectorAll('style'))
-      .filter(style => style.innerHTML.includes('.sue-icon') && style.innerHTML.includes('@layer antd'))
+      .filter(style => style.innerHTML.includes('.sue-icon') && style.innerHTML.includes('@layer sue'))
 
     expect(iconStyles.length).toBeGreaterThan(0)
   })

@@ -66,7 +66,6 @@ const OptionList = defineComponent({
       listRef.value?.scrollTo(typeof args === 'number' ? { index: args } : args)
     }
 
-    // https://github.com/ant-design/ant-design/issues/34975
     const isSelected = (value: RawValueType): boolean => {
       if (baseProps.value?.mode === 'combobox') {
         return false
@@ -132,7 +131,6 @@ const OptionList = defineComponent({
       { immediate: true },
     )
 
-    // https://github.com/ant-design/ant-design/issues/48036
     const isAriaSelected = (value: RawValueType): boolean => {
       if (baseProps.value?.mode === 'combobox') {
         return String(value).toLowerCase() === (baseProps.value?.searchValue || '').toLowerCase()
@@ -428,9 +426,7 @@ const OptionList = defineComponent({
                 const iconVisible
                   = !menuItemSelectedIcon || typeof menuItemSelectedIcon === 'function' || selected
 
-                // https://github.com/ant-design/ant-design/issues/34145
                 const content = typeof mergedLabel === 'number' ? mergedLabel : mergedLabel || value
-                // https://github.com/ant-design/ant-design/issues/26717
                 let optionTitle = isTitleType(content) ? content.toString() : undefined
                 if (title !== undefined) {
                   optionTitle = title

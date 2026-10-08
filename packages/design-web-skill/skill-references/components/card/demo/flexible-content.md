@@ -13,7 +13,7 @@ You can use `sue-card-meta` to support more flexible content.
       <img
         draggable="false"
         alt="example"
-        src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png"
+        src="/demo/cover.svg"
       >
     </template>
     <sue-card-meta title="Europe Street beat" description="www.instagram.com" />

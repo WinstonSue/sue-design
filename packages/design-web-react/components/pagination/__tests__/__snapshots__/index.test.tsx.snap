@@ -2,22 +2,22 @@
 
 exports[`Pagination ConfigProvider should be rendered correctly in RTL 1`] = `
 <ul
-  class="ant-pagination ant-pagination-rtl css-var-root"
+  class="sue-pagination sue-pagination-rtl css-var-root"
 >
   <li
     aria-disabled="true"
-    class="ant-pagination-prev ant-pagination-disabled"
+    class="sue-pagination-prev sue-pagination-disabled"
     title="Previous Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       disabled=""
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="right"
-        class="anticon anticon-right"
+        class="sue-icon sue-icon-right"
         role="img"
       >
         <svg
@@ -37,7 +37,7 @@ exports[`Pagination ConfigProvider should be rendered correctly in RTL 1`] = `
     </button>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+    class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
     tabindex="0"
     title="1"
   >
@@ -48,7 +48,7 @@ exports[`Pagination ConfigProvider should be rendered correctly in RTL 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-2"
+    class="sue-pagination-item sue-pagination-item-2"
     tabindex="0"
     title="2"
   >
@@ -59,7 +59,7 @@ exports[`Pagination ConfigProvider should be rendered correctly in RTL 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-3"
+    class="sue-pagination-item sue-pagination-item-3"
     tabindex="0"
     title="3"
   >
@@ -70,7 +70,7 @@ exports[`Pagination ConfigProvider should be rendered correctly in RTL 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-4"
+    class="sue-pagination-item sue-pagination-item-4"
     tabindex="0"
     title="4"
   >
@@ -81,7 +81,7 @@ exports[`Pagination ConfigProvider should be rendered correctly in RTL 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-5"
+    class="sue-pagination-item sue-pagination-item-5"
     tabindex="0"
     title="5"
   >
@@ -93,18 +93,18 @@ exports[`Pagination ConfigProvider should be rendered correctly in RTL 1`] = `
   </li>
   <li
     aria-disabled="false"
-    class="ant-pagination-next"
+    class="sue-pagination-next"
     tabindex="0"
     title="Next Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="left"
-        class="anticon anticon-left"
+        class="sue-icon sue-icon-left"
         role="img"
       >
         <svg
@@ -128,22 +128,22 @@ exports[`Pagination ConfigProvider should be rendered correctly in RTL 1`] = `
 
 exports[`Pagination ConfigProvider should be rendered correctly when componentSize is large 1`] = `
 <ul
-  class="ant-pagination ant-pagination-large css-var-root"
+  class="sue-pagination sue-pagination-large css-var-root"
 >
   <li
     aria-disabled="true"
-    class="ant-pagination-prev ant-pagination-disabled"
+    class="sue-pagination-prev sue-pagination-disabled"
     title="Previous Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       disabled=""
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="left"
-        class="anticon anticon-left"
+        class="sue-icon sue-icon-left"
         role="img"
       >
         <svg
@@ -163,7 +163,7 @@ exports[`Pagination ConfigProvider should be rendered correctly when componentSi
     </button>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+    class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
     tabindex="0"
     title="1"
   >
@@ -174,7 +174,7 @@ exports[`Pagination ConfigProvider should be rendered correctly when componentSi
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-2"
+    class="sue-pagination-item sue-pagination-item-2"
     tabindex="0"
     title="2"
   >
@@ -185,7 +185,7 @@ exports[`Pagination ConfigProvider should be rendered correctly when componentSi
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-3"
+    class="sue-pagination-item sue-pagination-item-3"
     tabindex="0"
     title="3"
   >
@@ -196,7 +196,7 @@ exports[`Pagination ConfigProvider should be rendered correctly when componentSi
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-4"
+    class="sue-pagination-item sue-pagination-item-4"
     tabindex="0"
     title="4"
   >
@@ -207,7 +207,7 @@ exports[`Pagination ConfigProvider should be rendered correctly when componentSi
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-5"
+    class="sue-pagination-item sue-pagination-item-5"
     tabindex="0"
     title="5"
   >
@@ -219,18 +219,18 @@ exports[`Pagination ConfigProvider should be rendered correctly when componentSi
   </li>
   <li
     aria-disabled="false"
-    class="ant-pagination-next"
+    class="sue-pagination-next"
     tabindex="0"
     title="Next Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="right"
-        class="anticon anticon-right"
+        class="sue-icon sue-icon-right"
         role="img"
       >
         <svg
@@ -250,13 +250,13 @@ exports[`Pagination ConfigProvider should be rendered correctly when componentSi
     </button>
   </li>
   <li
-    class="ant-pagination-options"
+    class="sue-pagination-options"
   >
     <div
-      class="ant-select ant-select-lg ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-lg sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-root sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="10 / page"
       >
         10 / page
@@ -266,7 +266,7 @@ exports[`Pagination ConfigProvider should be rendered correctly when componentSi
           aria-haspopup="listbox"
           aria-label="Page Size"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -274,11 +274,11 @@ exports[`Pagination ConfigProvider should be rendered correctly when componentSi
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -303,22 +303,22 @@ exports[`Pagination ConfigProvider should be rendered correctly when componentSi
 
 exports[`Pagination rtl render component should be rendered correctly in RTL direction 1`] = `
 <ul
-  class="ant-pagination ant-pagination-rtl css-var-root"
+  class="sue-pagination sue-pagination-rtl css-var-root"
 >
   <li
     aria-disabled="true"
-    class="ant-pagination-prev ant-pagination-disabled"
+    class="sue-pagination-prev sue-pagination-disabled"
     title="Previous Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       disabled=""
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="right"
-        class="anticon anticon-right"
+        class="sue-icon sue-icon-right"
         role="img"
       >
         <svg
@@ -338,7 +338,7 @@ exports[`Pagination rtl render component should be rendered correctly in RTL dir
     </button>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-disabled"
+    class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-disabled"
     tabindex="0"
     title="1"
   >
@@ -350,18 +350,18 @@ exports[`Pagination rtl render component should be rendered correctly in RTL dir
   </li>
   <li
     aria-disabled="true"
-    class="ant-pagination-next ant-pagination-disabled"
+    class="sue-pagination-next sue-pagination-disabled"
     title="Next Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       disabled=""
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="left"
-        class="anticon anticon-left"
+        class="sue-icon sue-icon-left"
         role="img"
       >
         <svg

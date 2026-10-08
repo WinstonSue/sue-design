@@ -7,8 +7,8 @@ title: Server Side Rendering
 
 There are two options for server-side rendering styles, each with advantages and disadvantages:
 
-- **Inline mode**: there is no need to request additional style files during rendering. The advantage is to reduce additional network requests. The disadvantage is that the HTML volume will increase and the speed of the first screen rendering will be affected. Relevant discussion: [#39891](https://github.com/sue-design/sue-design/issues/39891)
-- **Whole export**: The antd component is pre-baked and styled as a css file to be introduced in the page. The advantage is that when opening any page, the same set of css files will be reused just like the traditional css scheme to hit the cache. The disadvantage is that if there are multiple themes in the page, additional baking is required
+- **Inline mode**: there is no need to request additional style files during rendering. The advantage is to reduce additional network requests. The disadvantage is that the HTML volume will increase and the speed of the first screen rendering will be affected. Relevant discussion: #39891
+- **Whole export**: The Sue Design component is pre-baked and styled as a css file to be introduced in the page. The advantage is that when opening any page, the same set of css files will be reused just like the traditional css scheme to hit the cache. The disadvantage is that if there are multiple themes in the page, additional baking is required
 
 ## Inline Style
 
@@ -136,7 +136,7 @@ fs.writeFileSync(outputPath, css);
 
 You can choose to execute this script before starting the development command or before compiling. Running this script will generate a full sue.css file directly in the specified directory of the current project (e.g. public).
 
-Take Next.js for example（[example](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-inline-style)）：
+Take Next.js for example（example）：
 
 ```json
 // package.json
@@ -231,7 +231,7 @@ const cssText = extractStyle((node) => (
 ));
 ```
 
-More about static-style-extract, see [static-style-extract](https://github.com/sue-design/static-style-extract).
+More about static-style-extract, see static-style-extract.
 
 ## Extract on demand
 
@@ -338,4 +338,4 @@ export default class MyDocument extends Document {
 }
 ```
 
-See the demo：[Export the css files on demand demo](https://github.com/sue-design/sue-design-examples/tree/main/examples/with-nextjs-generate-css-on-demand)
+See the demo：Export the css files on demand demo

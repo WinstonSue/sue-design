@@ -69,18 +69,6 @@ export default defineConfig({
         replacement: `${path.resolve(baseUrl, '../../packages/cssinjs/src')}/`,
       },
       {
-        find: /^antdv-next/,
-        replacement: path.resolve(baseUrl, '../../packages/design-web-vue/src'),
-      },
-      {
-        find: /^@antdv-next\/cssinjs/,
-        replacement: path.resolve(baseUrl, '../../packages/cssinjs/src'),
-      },
-      {
-        find: /^@antdv-next\/pro/,
-        replacement: path.resolve(baseUrl, './src/pro'),
-      },
-      {
         find: '@',
         replacement: '/src',
       },

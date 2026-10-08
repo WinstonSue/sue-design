@@ -61,14 +61,12 @@ const loadingCircle = new Keyframes('loadingCircle', {
 });
 
 export const clearFix = (): CSSObject => ({
-  // https://github.com/ant-design/ant-design/issues/21301#issuecomment-583955229
   '&::before': {
     display: 'table',
     content: '""',
   },
 
   '&::after': {
-    // https://github.com/ant-design/ant-design/issues/21864
     display: 'table',
     clear: 'both',
     content: '""',
@@ -108,7 +106,6 @@ export const genLinkStyle: GenerateStyle<AliasToken, CSSObject> = (token) => ({
       outline: 0,
     },
 
-    // https://github.com/ant-design/ant-design/issues/22503
     '&:focus': {
       textDecoration: token.linkFocusDecoration,
       outline: 0,

@@ -597,18 +597,221 @@ URL: https://www.ylib.design/llms-semantic-cn.md
 - `item`: 文件项元素，包含内边距、背景色、边框样式、悬停效果、状态颜色、过渡动画等样式
 
 ---
-Title: Ant Design of Vue
+Title: FAQ
+URL: https://www.ylib.design/docs/vue/faq-cn.md
+---
+
+## 多个组件放一排时没有垂直对齐怎么办？
+
+尝试使用 [Space](/components/space-cn) 组件来使他们对齐。
+
+## 我的组件默认语言是英文的？如何切回中文的。
+
+请尝试使用 [ConfigProvider](/components/config-provider-cn#config-provider-demo-locale) 组件来包裹你的应用。
+
+如果日期组件的国际化仍未生效，请配置 `dayjs.locale('zh-cn')` 并**检查你本地的 `dayjs` 版本和 `@sue/design-web-vue` 依赖的 `dayjs` 版本是否一致**。
+
+## 为什么时间类组件的国际化 locale 设置不生效？
+
+请检查是否正确设置了 dayjs 语言包。
+
+```js
+import dayjs from 'dayjs';
+
+import 'dayjs/locale/zh-cn';
+
+dayjs.locale('zh-cn');
+```
+
+如果还有问题，请检查是否有两个版本的 dayjs 共存？
+
+```jsx
+npm ls dayjs
+```
+
+一般来说，如果项目中依赖的 dayjs 版本和 @sue/design-web-vue 依赖的 dayjs 版本 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。
+
+---
+Title: LLMs.txt
+URL: https://www.ylib.design/docs/vue/llms-cn.md
+---
+
+本指南介绍如何让 Cursor、Windsurf 和 Claude 等 AI 工具更好地理解 Sue Design。
+
+## 什么是 LLMs.txt？
+
+我们支持通过 [LLMs.txt](https://llmstxt.org/) 文件向大语言模型（LLMs）提供 Sue Design 文档。此功能可帮助 AI 工具更好地理解我们的组件库、API 及使用模式。
+
+## 可用资源
+
+我们提供多个 LLMs.txt 路由来帮助 AI 工具访问文档：
+
+- [llms.txt](https://design.example/llms.txt) - 包含所有组件及其文档链接的结构化概览
+- [llms-full.txt](https://design.example/llms-full.txt) - 提供包含实现细节和示例的完整文档
+
+## 在 AI 工具中的使用
+
+### Cursor
+
+在 Cursor 中使用 `@Docs` 功能将 LLMs.txt 文件包含到您的项目中。这有助于 Cursor 为 Sue Design 组件提供更准确的代码建议和文档。
+
+[详细了解 Cursor 中的 @Docs 功能](https://docs.cursor.com/zh/context/@-symbols/@-docs)
+
+### Windsurf
+
+通过 `@` 引用或在 `.windsurf/rules` 文件中配置 LLMs.txt 文件，以增强 Windsurf 对 Sue Design 组件的理解。
+
+[详细了解 Windsurf Memories 功能](https://docs.windsurf.com/windsurf/cascade/memories)
+
+### Claude Code
+
+在 Claude Code 中，将 `LLMs.txt` 添加到工作区的知识库（Docs / Context Files）配置中，即可在代码补全与解释时引用其中的内容，从而提升对 Sue Design 组件的理解。
+
+[详细了解 Claude Code 文档上下文配置](https://code.claude.com/docs)
+
+### Gemini CLI
+
+在 Gemini CLI 中，可以通过 `--context` 参数或在 `.gemini/config.json` 中指定 `LLMs.txt` 文件路径，让 Gemini 在回答和生成代码时参考该文档。
+
+[详细了解 Gemini CLI 上下文配置](https://ai.google.dev/gemini-api/docs?hl=zh-cn)
+
+### Trae
+
+在 Trae 中，将 `LLMs.txt` 文件放入项目的 knowledge sources 并在设置里开启引用，即可让 Trae 在生成或分析代码时更好地支持 Sue Design 组件。
+
+[详细了解 Trae 的知识源功能](https://trae.ai/docs)
+
+### Qoder
+
+在 Qoder 中，可以在 `.qoder/config.yml` 中添加 `LLMs.txt` 作为外部知识文件，或在对话中通过 `@docs LLMs.txt` 进行临时引用，增强对 Sue Design 组件的支持。
+
+[详细了解 Qoder 配置方法](https://docs.qoder.com/)
+
+### 其他 AI 工具
+
+任何支持 LLMs.txt 的 AI 工具均可使用以上路径来更好地理解 Sue Design。
+
+---
+Title: Nuxt支持
+URL: https://www.ylib.design/docs/vue/nuxt-cn.md
+---
+
+`@sue/design-web-vue/nuxt` 是 `@sue/design-web-vue` 官方提供的 Nuxt 模块。
+
+## 版本要求
+
+- Nuxt >= 4.0.0
+- Vue >= 3.5.0
+- @sue/design-web-vue >= 1.0.4
+- @sue/design-web-vue >= 1.0.1
+
+## 安装
+
+```shell
+npx nuxi@latest module add @sue/design-web-vue/nuxt
+```
+
+或手动安装依赖：
+
+<InstallDependencies
+  npm='$ npm i -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
+  yarn='$ yarn add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
+  pnpm='$ pnpm add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
+  bun='$ bun add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
+/>
+
+## 配置
+
+```ts
+export default defineNuxtConfig({
+  modules: ['@sue/design-web-vue/nuxt'],
+})
+```
+
+模块的配置键是 `Sue Design`。
+
+## 使用
+
+功能图标请从 `@lucide/vue` 导入。组件库不再重导出图标。
+
+```vue
+<script setup>
+import { House } from '@lucide/vue'
+</script>
+
+<template>
+  <sue-button type="primary">Primary</sue-button>
+  <House size="1em" />
+</template>
+```
+
+默认情况下，组件会以 `A` 前缀注册，比如 `AButton`、`ATable`、`AQrcode`。
+
+## 样式
+
+引入基础重置样式：
+
+```ts
+export default defineNuxtConfig({
+  css: ['@sue/design-spec/reset.css'],
+})
+```
+
+如果你使用 zero-runtime 主题模式(推荐模式)，还需要引入：
+
+```ts
+export default defineNuxtConfig({
+  css: [
+    '@sue/design-spec/reset.css',
+    '@sue/design-web-vue/dist/sue.css',
+  ],
+})
+```
+
+## 选项
+
+| 选项 | 类型 | 默认值 | 说明 |
+| --- | --- | --- | --- |
+| `prefix` | `string` | `'A'` | 自动注册组件的统一前缀。 |
+| `include` | `ComponentName[]` | `undefined` | 仅注册列表中的组件，优先级高于 `exclude`。 |
+| `exclude` | `ComponentName[]` | `undefined` | 当未设置 `include` 时，排除列表中的组件。 |
+
+说明：
+
+- 图标从 `@lucide/vue` 导入，不再由该模块自动注册。
+- `ComponentName` 类型可从模块类型定义中获取。
+
+## 完整示例
+
+`assets/entry.css`
+
+```css
+@import "@sue/design-spec/reset.css";
+
+```
+
+```ts
+export default defineNuxtConfig({
+  modules: ['@sue/design-web-vue/nuxt'],
+  css: ['~/assets/entry.css'],
+  Sue Design: {
+    prefix: 'A',
+    include: ['Button', 'Table', 'QRCode'],
+  },
+})
+```
+
+---
+Title: Sue Design
 URL: https://www.ylib.design/docs/vue/introduce-cn.md
 ---
 
-`@sue/design-web-vue` 是基于 Ant Design 设计体系的 Vue 实现，提供了丰富的高质量 Vue 组件，帮助开发者快速构建现代化的 Web 应用。
+`@sue/design-web-vue` 是基于 Sue Design 设计体系的 Vue 实现，提供了丰富的高质量 Vue 组件，帮助开发者快速构建现代化的 Web 应用。
 
 <div class="pic-plus">
-  <img width="150" draggable="false" src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"/>
-  <span>+</span>
   <img width="150" draggable="false" src="../../../assets/vue.svg"/>
   <span>=</span>
-  <img width="190" draggable="false" src="../../../assets/antdv-next.svg"/>
+  <img width="190" draggable="false" src="../../../assets/sue-design.svg"/>
 </div>
 
 ---
@@ -618,7 +821,7 @@ URL: https://www.ylib.design/docs/vue/introduce-cn.md
 - 🌈 提炼自企业级中后台产品的交互语言和视觉风格。
 - 📦 开箱即用的高质量 Vue3 组件。
 - 🛡 使用 TypeScript 开发，提供完整的类型定义文件。
-- ⚙️ 共享<a href="https://ant.design/docs/resources-cn" target="_blank" rel="noopener noreferrer"> Ant Design of React </a>设计资源体系。
+- ⚙️ 与 Sue Design React 共享设计资源体系。
 - 🌍 数十个国际化语言支持。
 - 🎨 深入每个细节的主题定制能力。
 
@@ -628,15 +831,13 @@ URL: https://www.ylib.design/docs/vue/introduce-cn.md
 - 支持服务端渲染。
 - [Electron](https://www.electronjs.org/)
 
-| [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/edge/edge_48x48.png" alt="Edge" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Edge | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" alt="Firefox" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Firefox | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" alt="Chrome" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Chrome | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/safari/safari_48x48.png" alt="Safari" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Safari | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/opera/opera_48x48.png" alt="Opera" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Opera | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/electron/electron_48x48.png" alt="Electron" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Electron |
+| Edge | Firefox | Chrome | Safari | Opera | Electron |
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
 > `vue3` 之后不再支持 IE8。 `@sue/design-web-vue` 默认不支持 IE。推荐从`vue@3.5.x`版本开始使。
 
 ## 版本
-
-- 稳定版：[![npm package](https://img.shields.io/npm/v/antdv-next.svg?style=flat-square)](https://www.npmjs.org/package/antdv-next)
 
 ## 安装
 
@@ -729,211 +930,6 @@ import '@sue/design-web-vue/dist/sue.css'
 - [所有组件](/components/overview-cn)
 
 ---
-Title: FAQ
-URL: https://www.ylib.design/docs/vue/faq-cn.md
----
-
-## 多个组件放一排时没有垂直对齐怎么办？
-
-尝试使用 [Space](/components/space-cn) 组件来使他们对齐。
-
-## 我的组件默认语言是英文的？如何切回中文的。
-
-请尝试使用 [ConfigProvider](/components/config-provider-cn#config-provider-demo-locale) 组件来包裹你的应用。
-
-如果日期组件的国际化仍未生效，请配置 `dayjs.locale('zh-cn')` 并**检查你本地的 `dayjs` 版本和 `@sue/design-web-vue` 依赖的 `dayjs` 版本是否一致**。
-
-## 为什么时间类组件的国际化 locale 设置不生效？
-
-请检查是否正确设置了 dayjs 语言包。
-
-```js
-import dayjs from 'dayjs';
-
-import 'dayjs/locale/zh-cn';
-
-dayjs.locale('zh-cn');
-```
-
-如果还有问题，请检查是否有两个版本的 dayjs 共存？
-
-```jsx
-npm ls dayjs
-```
-
-一般来说，如果项目中依赖的 dayjs 版本和 @sue/design-web-vue 依赖的 dayjs 版本 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。
-
----
-Title: LLMs.txt
-URL: https://www.ylib.design/docs/vue/llms-cn.md
----
-
-本指南介绍如何让 Cursor、Windsurf 和 Claude 等 AI 工具更好地理解 Antdv Next。
-
-## 什么是 LLMs.txt？
-
-我们支持通过 [LLMs.txt](https://llmstxt.org/) 文件向大语言模型（LLMs）提供 Antdv Next 文档。此功能可帮助 AI 工具更好地理解我们的组件库、API 及使用模式。
-
-## 可用资源
-
-我们提供多个 LLMs.txt 路由来帮助 AI 工具访问文档：
-
-- [llms.txt](https://antdv-next.com/llms.txt) - 包含所有组件及其文档链接的结构化概览
-- [llms-full.txt](https://antdv-next.com/llms-full.txt) - 提供包含实现细节和示例的完整文档
-
-## 在 AI 工具中的使用
-
-### Cursor
-
-在 Cursor 中使用 `@Docs` 功能将 LLMs.txt 文件包含到您的项目中。这有助于 Cursor 为 Antdv Next 组件提供更准确的代码建议和文档。
-
-[详细了解 Cursor 中的 @Docs 功能](https://docs.cursor.com/zh/context/@-symbols/@-docs)
-
-### Windsurf
-
-通过 `@` 引用或在 `.windsurf/rules` 文件中配置 LLMs.txt 文件，以增强 Windsurf 对 Antdv Next 组件的理解。
-
-[详细了解 Windsurf Memories 功能](https://docs.windsurf.com/windsurf/cascade/memories)
-
-### Claude Code
-
-在 Claude Code 中，将 `LLMs.txt` 添加到工作区的知识库（Docs / Context Files）配置中，即可在代码补全与解释时引用其中的内容，从而提升对 Antdv Next 组件的理解。
-
-[详细了解 Claude Code 文档上下文配置](https://code.claude.com/docs)
-
-### Gemini CLI
-
-在 Gemini CLI 中，可以通过 `--context` 参数或在 `.gemini/config.json` 中指定 `LLMs.txt` 文件路径，让 Gemini 在回答和生成代码时参考该文档。
-
-[详细了解 Gemini CLI 上下文配置](https://ai.google.dev/gemini-api/docs?hl=zh-cn)
-
-### Trae
-
-在 Trae 中，将 `LLMs.txt` 文件放入项目的 knowledge sources 并在设置里开启引用，即可让 Trae 在生成或分析代码时更好地支持 Antdv Next 组件。
-
-[详细了解 Trae 的知识源功能](https://trae.ai/docs)
-
-### Qoder
-
-在 Qoder 中，可以在 `.qoder/config.yml` 中添加 `LLMs.txt` 作为外部知识文件，或在对话中通过 `@docs LLMs.txt` 进行临时引用，增强对 Antdv Next 组件的支持。
-
-[详细了解 Qoder 配置方法](https://docs.qoder.com/)
-
-### 其他 AI 工具
-
-任何支持 LLMs.txt 的 AI 工具均可使用以上路径来更好地理解 Antdv Next。
-
----
-Title: Nuxt支持
-URL: https://www.ylib.design/docs/vue/nuxt-cn.md
----
-
-`@sue/design-web-vue/nuxt` 是 `@sue/design-web-vue` 官方提供的 Nuxt 模块。
-
-## 版本要求
-
-- Nuxt >= 4.0.0
-- Vue >= 3.5.0
-- @sue/design-web-vue >= 1.0.4
-- @sue/design-web-vue >= 1.0.1
-
-## 安装
-
-```shell
-npx nuxi@latest module add @sue/design-web-vue/nuxt
-```
-
-或手动安装依赖：
-
-<InstallDependencies
-  npm='$ npm i -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  yarn='$ yarn add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  pnpm='$ pnpm add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  bun='$ bun add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-/>
-
-## 配置
-
-```ts
-export default defineNuxtConfig({
-  modules: ['@sue/design-web-vue/nuxt'],
-})
-```
-
-模块的配置键是 `antd`。
-
-## 使用
-
-功能图标请从 `@lucide/vue` 导入。组件库不再重导出图标。
-
-```vue
-<script setup>
-import { House } from '@lucide/vue'
-</script>
-
-<template>
-  <sue-button type="primary">Primary</sue-button>
-  <House size="1em" />
-</template>
-```
-
-默认情况下，组件会以 `A` 前缀注册，比如 `AButton`、`ATable`、`AQrcode`。
-
-## 样式
-
-引入基础重置样式：
-
-```ts
-export default defineNuxtConfig({
-  css: ['@sue/design-spec/reset.css'],
-})
-```
-
-如果你使用 zero-runtime 主题模式(推荐模式)，还需要引入：
-
-```ts
-export default defineNuxtConfig({
-  css: [
-    '@sue/design-spec/reset.css',
-    '@sue/design-web-vue/dist/sue.css',
-  ],
-})
-```
-
-## 选项
-
-| 选项 | 类型 | 默认值 | 说明 |
-| --- | --- | --- | --- |
-| `prefix` | `string` | `'A'` | 自动注册组件的统一前缀。 |
-| `include` | `ComponentName[]` | `undefined` | 仅注册列表中的组件，优先级高于 `exclude`。 |
-| `exclude` | `ComponentName[]` | `undefined` | 当未设置 `include` 时，排除列表中的组件。 |
-
-说明：
-
-- 图标从 `@lucide/vue` 导入，不再由该模块自动注册。
-- `ComponentName` 类型可从模块类型定义中获取。
-
-## 完整示例
-
-`assets/entry.css`
-
-```css
-@import "@sue/design-spec/reset.css";
-
-```
-
-```ts
-export default defineNuxtConfig({
-  modules: ['@sue/design-web-vue/nuxt'],
-  css: ['~/assets/entry.css'],
-  antd: {
-    prefix: 'A',
-    include: ['Button', 'Table', 'QRCode'],
-  },
-})
-```
-
----
 Title: Tailwind CSS
 URL: https://www.ylib.design/docs/vue/tailwindcss-cn.md
 ---
@@ -948,9 +944,9 @@ URL: https://www.ylib.design/docs/vue/tailwindcss-cn.md
 </template>
 ```
 
-如果你希望在 `@sue/design-web-vue` 项目中继续使用 Tailwind CSS，同时让工具类和 Ant Design 的设计 Token 保持一致，可以使用 `@sue/design-web-vue/tailwind`。
+如果你希望在 `@sue/design-web-vue` 项目中继续使用 Tailwind CSS，同时让工具类和 Sue Design 的设计 Token 保持一致，可以使用 `@sue/design-web-vue/tailwind`。
 
-这个插件会把 Ant Design 的 CSS 变量映射到 Tailwind 的主题系统中，让你在使用 `bg-primary`、`shadow-card`、`text-h1` 这类类名时，仍然能跟随 `@sue/design-web-vue` 的运行时主题变化。
+这个插件会把 Sue Design 的 CSS 变量映射到 Tailwind 的主题系统中，让你在使用 `bg-primary`、`shadow-card`、`text-h1` 这类类名时，仍然能跟随 `@sue/design-web-vue` 的运行时主题变化。
 
 ## 版本兼容
 
@@ -987,7 +983,7 @@ pnpm add -D tailwindcss @sue/design-web-vue/tailwind@~1.0
 适合以下场景：
 
 - 你的项目已经在使用 Tailwind CSS
-- 你希望工具类与 Ant Design 设计 Token 对齐
+- 你希望工具类与 Sue Design 设计 Token 对齐
 - 你希望保留 Tailwind 的开发体验，同时接入 `@sue/design-web-vue` 主题变量
 - 你需要运行时主题切换，而不是把颜色写死在构建产物里
 
@@ -1085,7 +1081,7 @@ export default {
   <div class="bg-primary text-white p-lg rounded-lg shadow-card">
     <h1 class="text-h1 text-primary">经典 theme.css</h1>
     <p class="text-text-secondary mt-sm">
-      使用 Tailwind CSS 工具类和 Ant Design 设计变量
+      使用 Tailwind CSS 工具类和 Sue Design 设计变量
     </p>
   </div>
 
@@ -1150,16 +1146,16 @@ export default {
 | `shadow-sec` | `shadow-ant-sec` | 次级阴影 |
 | `shadow-ter` | `shadow-ant-ter` | 第三级阴影 |
 
-## 间距 token（与 antdv 1.3.0 对齐）
+## 间距 token（与 Sue Design 1.3.0 对齐）
 
 - Padding：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`
 - Margin：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`、`xxl`
 
-> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 antdv 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @sue/design-web-vue，请固定 `@sue/design-web-vue/tailwind` 在 1.0.x。
+> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 Sue Design 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @sue/design-web-vue，请固定 `@sue/design-web-vue/tailwind` 在 1.0.x。
 
 ## 1.3.0 新增的 token（1.1.0 起可用）
 
-完整的语义 token 都已对齐 antdv 1.3.0：
+完整的语义 token 都已对齐 Sue Design 1.3.0：
 
 - Primary / Success / Warning / Error / Info 每个语义色都提供 `*-bg`、`*-bg-hover`、`*-border`、`*-border-hover`、`*-hover`、`*`、`*-active`、`*-text`、`*-text-hover`、`*-text-active` 十档
 - Error 独有：`error-bg-filled-hover`、`error-bg-active`、`error-affix`
@@ -1173,7 +1169,7 @@ export default {
 
 ## 与主题系统的关系
 
-该插件依赖 Ant Design 的 CSS 变量体系，所以建议确保应用已正确包裹 `ConfigProvider`，并按需结合 [定制主题](/docs/vue/customize-theme) 调整 Token。
+该插件依赖 Sue Design 的 CSS 变量体系，所以建议确保应用已正确包裹 `ConfigProvider`，并按需结合 [定制主题](/docs/vue/customize-theme) 调整 Token。
 
 ```vue
 <script setup lang="ts">
@@ -1190,7 +1186,7 @@ import { ConfigProvider } from '@sue/design-web-vue'
 ## 注意事项
 
 - v4 推荐直接引入 `compat.css`：命名空间安全、不与 Tailwind 内置 utility 冲突；如需迁移老项目可暂时使用 `theme.css`。
-- 1.1.0 起 `theme.css` 已移除 `p-xxl` / `p-xxxl` / `m-xxxl`，以匹配 antdv 1.3.0 的真实 CSS 变量。
+- 1.1.0 起 `theme.css` 已移除 `p-xxl` / `p-xxxl` / `m-xxxl`，以匹配 Sue Design 1.3.0 的真实 CSS 变量。
 - v3 和 v4 都不会覆盖 Tailwind 全局 spacing 规则，所以 `gap-*`、`max-w-*` 等类仍保持 Tailwind 默认行为。
 - 如果你修改了 CSS 变量前缀，需要同步配置 `antPrefix`。
 - `compat.css` 的命名空间默认是 `ant`（即 `bg-ant-primary`）。可通过 `generateCompatThemeCSS({ tokenPrefix: 'antd' })` 改为 `antd`，相应工具类变为 `bg-antd-primary`。
@@ -1210,9 +1206,9 @@ URL: https://www.ylib.design/docs/vue/unocss-cn.md
 </template>
 ```
 
-如果你希望在 `@sue/design-web-vue` 项目里使用原子化工具类，并且让这些工具类直接映射到 Ant Design 的 CSS 变量体系，可以使用 `@sue/design-web-vue/unocss`。
+如果你希望在 `@sue/design-web-vue` 项目里使用原子化工具类，并且让这些工具类直接映射到 Sue Design 的 CSS 变量体系，可以使用 `@sue/design-web-vue/unocss`。
 
-这个包提供了面向 Ant Design 设计 Token 的 UnoCSS 预设，适合希望继续使用 UnoCSS / Wind 风格语法，同时保持运行时主题切换能力的项目。
+这个包提供了面向 Sue Design 设计 Token 的 UnoCSS 预设，适合希望继续使用 UnoCSS / Wind 风格语法，同时保持运行时主题切换能力的项目。
 
 ## 版本兼容
 
@@ -1385,12 +1381,12 @@ export default defineConfig({
 
 > `allowUnprefixed: false` 只关闭旧裸写法，**不会改变** `theme.colors.primary` 等键的命名。`sue-bg-primary` 与 `bg-ant-primary` 仍然可用。
 
-## 间距 token（与 antdv 1.3.0 对齐）
+## 间距 token（与 Sue Design 1.3.0 对齐）
 
 - Padding：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`
 - Margin：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`、`xxl`
 
-> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 antdv 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @sue/design-web-vue，请固定 `@sue/design-web-vue/unocss` 在 1.0.x。
+> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 Sue Design 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @sue/design-web-vue，请固定 `@sue/design-web-vue/unocss` 在 1.0.x。
 
 ## 工具类示例
 
@@ -1458,7 +1454,7 @@ export default defineConfig({
 
 ## 1.3.0 新增的 token（1.1.0 起可用）
 
-完整的语义 token 都已对齐 antdv 1.3.0：
+完整的语义 token 都已对齐 Sue Design 1.3.0：
 
 - Primary / Success / Warning / Error / Info 每个语义色都提供 `*-bg`、`*-bg-hover`、`*-border`、`*-border-hover`、`*-hover`、`*`、`*-active`、`*-text`、`*-text-hover`、`*-text-active` 十档
 - Error 独有：`error-bg-filled-hover`、`error-bg-active`、`error-affix`
@@ -1472,7 +1468,7 @@ export default defineConfig({
 
 ## 主题与变量说明
 
-这个预设本质上是把工具类映射到 Ant Design 的 CSS 变量，例如颜色、圆角、阴影和字号都会跟随当前主题变量变化。
+这个预设本质上是把工具类映射到 Sue Design 的 CSS 变量，例如颜色、圆角、阴影和字号都会跟随当前主题变量变化。
 
 因此在使用时，建议确保应用已经正确接入 `ConfigProvider`，并按需结合 [定制主题](/docs/vue/customize-theme) 调整设计 Token。
 
@@ -1483,7 +1479,7 @@ export default defineConfig({
 - `allowUnprefixed` 默认是 `true`，但在下一个 major 中会改为 `false`，推荐尽早迁移到 `a-*` 或 `*-ant-*` 写法。
 - `allowUnprefixed: false` 仅关闭裸写法，**不会改变** theme key 结构（`colors.primary` 始终是 `colors.primary`）。
 - `antPrefix` 默认是 `ant`，如果你自定义了 `prefixCls` 或 CSS 变量前缀，需要同步调整这里的配置。
-- `tokenPrefix` 默认是 `ant`，可改为其他值（如 `antd`）来定制 namespace；置空字符串则关闭 namespace 安全模式。
+- `tokenPrefix` 默认是 `ant`，可改为其他值（如 `Sue Design`）来定制 namespace；置空字符串则关闭 namespace 安全模式。
 
 ---
 Title: 国际化
@@ -1594,7 +1590,7 @@ Title: 定制主题
 URL: https://www.ylib.design/docs/vue/customize-theme-cn.md
 ---
 
-Antdv Next 设计规范和技术上支持灵活的样式定制，以满足业务和品牌上多样化的视觉需求，包括但不限于全局样式（主色、圆角、边框）和指定组件的视觉定制。
+Sue Design 设计规范和技术上支持灵活的样式定制，以满足业务和品牌上多样化的视觉需求，包括但不限于全局样式（主色、圆角、边框）和指定组件的视觉定制。
 
 我们提供了一套全新的定制主题方案。有了 CSS-in-JS 的加持后，动态主题的能力也得到了加强，包括但不限于：
 
@@ -1783,7 +1779,7 @@ onBeforeUnmount(() => {
 
 ### 零运行时 zeroRuntime {#zero-runtime}
 
-我们提供了 `zeroRuntime` 模式来进一步提升应用性能。开启后，Antdv Next 将不再在运行时生成组件样式，所以需要自行引入样式文件。
+我们提供了 `zeroRuntime` 模式来进一步提升应用性能。开启后，Sue Design 将不再在运行时生成组件样式，所以需要自行引入样式文件。
 
 :::warning 注意
 此配置为静态配置，无法通过 `ConfigProvider` 动态配置！
@@ -1890,7 +1886,7 @@ const primary = ref('#1677ff')
 </template>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue' // 或 ant-design-vue
+import { theme } from '@sue/design-web-vue' // 或 @sue/design-web-vue
 
 const { useToken } = theme
 const { token } = useToken()
@@ -1945,7 +1941,7 @@ export default defineConfig({
 
 ## 基本概念
 
-在 Design Token 中我们提供了一套更加贴合设计的三层结构，将 Design Token 拆解为 Seed Token、Map Token 和 Alias Token 三部分。这三组 Token 并不是简单的分组，而是一个三层的派生关系，由 Seed Token 派生 Map Token，再由 Map Token 派生 Alias Token。在大部分情况下，使用 Seed Token 就可以满足定制主题的需要。但如果您需要更高程度的主题定制，您需要了解 antd 中 Design Token 的生命周期。
+在 Design Token 中我们提供了一套更加贴合设计的三层结构，将 Design Token 拆解为 Seed Token、Map Token 和 Alias Token 三部分。这三组 Token 并不是简单的分组，而是一个三层的派生关系，由 Seed Token 派生 Map Token，再由 Map Token 派生 Alias Token。在大部分情况下，使用 Seed Token 就可以满足定制主题的需要。但如果您需要更高程度的主题定制，您需要了解 Sue Design 中 Design Token 的生命周期。
 
 ### 演变过程
 
@@ -1953,7 +1949,7 @@ export default defineConfig({
 
 ### 基础变量（Seed Token）
 
-Seed Token 意味着所有设计意图的起源。比如我们可以通过改变 `colorPrimary` 来改变主题色，antd 内部的算法会自动的根据 Seed Token 计算出对应的一系列颜色并应用：
+Seed Token 意味着所有设计意图的起源。比如我们可以通过改变 `colorPrimary` 来改变主题色，Sue Design 内部的算法会自动的根据 Seed Token 计算出对应的一系列颜色并应用：
 
 ```tsx
 const theme = {
@@ -2019,7 +2015,7 @@ const theme = {
 
 | 属性 | 说明 | 类型 | 默认值 |
 | --- | --- | --- | --- |
-| `Component` (可以是任意 antd 组件名，如 `Button`) | 用于修改 Component Token 以及覆盖该组件消费的 Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
+| `Component` (可以是任意 Sue Design 组件名，如 `Button`) | 用于修改 Component Token 以及覆盖该组件消费的 Alias Token | `ComponentToken & AliasToken & { algorithm: boolean \| (token: SeedToken) => MapToken` \| `((token: SeedToken) => MapToken)[]}` | - |
 
 > 组件级别的 `algorithm` 默认为 `false`，此时组件 Token 仅仅会覆盖该组件使用的 token，不会进行派生计算。设置为 `true` 时会继承当前全局算法；也可以和全局的 `algorithm` 一样传入一个或多个算法，这将会针对该组件覆盖全局的算法。
 
@@ -2057,7 +2053,7 @@ Title: 快速上手
 URL: https://www.ylib.design/docs/vue/getting-started-cn.md
 ---
 
-Antdv Next 致力于提供给程序员**愉悦**的开发体验。
+Sue Design 致力于提供给程序员**愉悦**的开发体验。
 
 > 在开始之前，推荐先学习 [Vue](https://vuejs.dev)，并正确安装和配置了 [Node.js](https://nodejs.org/) v20 或以上。官方指南假设你已了解关于 HTML、CSS 和 JavaScript 的中级知识，并且已经完全掌握了 Vue 全家桶的正确开发方式。如果你刚开始学习前端或者 Vue，将 UI 框架作为你的第一步可能不是最好的主意。
 
@@ -2065,13 +2061,13 @@ Antdv Next 致力于提供给程序员**愉悦**的开发体验。
 
 ## 第一个例子
 
-这是一个最简单的 Antdv Next 组件的在线 stackblitz 演示。
+这是一个最简单的 Sue Design 组件的在线 stackblitz 演示。
 
 <iframe src="https://stackblitz.com/edit/vitejs-vite-stk21cho?embed=1&file=src%2FApp.vue&hideExplorer=1&hideNavigation=1" width="100%" height="500px" frameborder="0"></iframe>
 
 ### 1. 创建一个 stackblitz
 
-访问 [Antdv Next Start Template](https://stackblitz.com/edit/vitejs-vite-stk21cho?file=src%2FApp.vue) 创建一个 stackblitz 的在线示例，别忘了保存以创建一个新的实例。
+访问 [Sue Design Start Template](https://stackblitz.com/edit/vitejs-vite-stk21cho?file=src%2FApp.vue) 创建一个 stackblitz 的在线示例，别忘了保存以创建一个新的实例。
 
 ### 2. 使用组件
 
@@ -2121,14 +2117,14 @@ const value = ref
 > 这里只介绍vite的使用方式，具体的请参考[@sue/design-web-vue/auto-import-resolver](https://www.npmjs.com/package/@sue/design-web-vue/auto-import-resolver)
 
 ```ts
-import { AntdvNextResolver } from '@sue/design-web-vue/auto-import-resolver'
+import { SueDesignResolver } from '@sue/design-web-vue/auto-import-resolver'
 // vite.config.ts
 import Components from 'unplugin-vue-components/vite'
 
 export default defineConfig({
   plugins: [
     Components({
-      resolvers: [AntdvNextResolver],
+      resolvers: [SueDesignResolver],
     }),
   ],
 })
@@ -2139,16 +2135,16 @@ Title: 技能
 URL: https://www.ylib.design/docs/vue/skills-cn.md
 ---
 
-Agent Skills 是扩展 AI 功能的模块化能力。Antdv Next Skills 为 AI Agent 提供 Antdv Next 组件库的专业知识，让 AI 能够准确理解和使用组件。
+Agent Skills 是扩展 AI 功能的模块化能力。Sue Design Skills 为 AI Agent 提供 Sue Design 组件库的专业知识，让 AI 能够准确理解和使用组件。
 
 ## 什么是 Agent Skills？
 
 Agent Skills 是可重用的、基于文件系统的资源，为 AI Agent 提供特定领域的专业知识：工作流、上下文和最佳实践，将通用代理转变为专家。与提示不同（提示是对话级别的一次性任务指令），**Skills 按需加载，无需在多个对话中重复提供相同的指导**。
 
-### 为什么使用 Antdv Next Skills？
+### 为什么使用 Sue Design Skills？
 
 **主要优势**：
-- **专业化 AI**：为 Antdv Next 组件开发定制功能，让 AI 成为组件库专家
+- **专业化 AI**：为 Sue Design 组件开发定制功能，让 AI 成为组件库专家
 - **减少重复**：创建一次，自动使用。无需每次都告诉 AI 如何使用组件
 - **组合功能**：结合 Skills 构建复杂的组件开发工作流
 - **减少幻觉**：通过提供真实的文档和示例，避免 AI 生成不存在的 Props 或错误的用法
@@ -2171,7 +2167,7 @@ Skills 可以包含三种类型的内容，每种在不同时间加载：
 | **第 3 级：资源** | 按需 | 实际上无限制 | 通过 bash 执行的捆绑文件，不将内容加载到上下文中 |
 
 **这意味着什么？**
-- AI Agent 启动时只知道「有一个 Antdv Next Skill 可以帮助处理组件」
+- AI Agent 启动时只知道「有一个 Sue Design Skill 可以帮助处理组件」
 - 当你请求「使用 Button 组件」时，AI 才加载 Button 的完整文档
 - 如果文档引用了示例代码，AI 会按需读取这些文件
 - 未使用的组件文档不会消耗任何上下文
@@ -2182,11 +2178,11 @@ Skills 可以包含三种类型的内容，每种在不同时间加载：
 
 ::: tip 需要注意的是
 
-我们建议不要单独食用 Antdv Next Skill 配合 [Antfu Skills 集合] 来使用更佳，如果你使用 `vue` 可以将 `vue` 的skill以及相关的 `skills` 全都导入以减少 `AI` 幻觉，让他的输出更为标准！
+我们建议不要单独食用 Sue Design Skill 配合 [Antfu Skills 集合] 来使用更佳，如果你使用 `vue` 可以将 `vue` 的skill以及相关的 `skills` 全都导入以减少 `AI` 幻觉，让他的输出更为标准！
 
 :::
 
-通过 Skills CLI 安装 Antdv Next 技能集：
+通过 Skills CLI 安装 Sue Design 技能集：
 
 ```bash
 npx skills add @sue/design-web-vue/skills
@@ -2194,7 +2190,7 @@ npx skills add @sue/design-web-vue/skills
 
 ## 使用方法
 
-安装后，AI Agent 会在与 Antdv Next 组件相关的请求中**自动使用** Skills。为了获得最稳定的效果，建议在提示词前显式声明：
+安装后，AI Agent 会在与 Sue Design 组件相关的请求中**自动使用** Skills。为了获得最稳定的效果，建议在提示词前显式声明：
 
 ```
 use @sue/design-web-vue skill, <你的需求>
@@ -2228,15 +2224,15 @@ use @sue/design-web-vue skill, 为什么我的 Form 组件验证不生效？
 
 ### Skill 结构
 
-Antdv Next Skills 遵循标准 Skill 结构：
+Sue Design Skills 遵循标准 Skill 结构：
 
 ```yaml
 ---
 name: @sue/design-web-vue
-description: Antdv Next 组件库开发专家...
+description: Sue Design 组件库开发专家...
 ---
 
-# Antdv Next 组件开发
+# Sue Design 组件开发
 
 ## 快速开始
 [组件开发工作流]
@@ -2265,7 +2261,7 @@ pnpm run generate:zh  # 生成中文版本
 
 ## 支持的AI平台
 
-Antdv Next Skills 作为**自定义 Skills** 可在多个 AI 平台使用：
+Sue Design Skills 作为**自定义 Skills** 可在多个 AI 平台使用：
 
 1. Claude Code
 2. Codex
@@ -2276,7 +2272,7 @@ Antdv Next Skills 作为**自定义 Skills** 可在多个 AI 平台使用：
 
 ## 贡献
 
-该项目是一个**早期实验**，旨在为 AI Agent 提供面向 Antdv Next 的专用技能。欢迎通过 [GitHub Issues] 提供反馈，帮助我们提升覆盖范围与准确性。
+该项目是一个**早期实验**，旨在为 AI Agent 提供面向 Sue Design 的专用技能。欢迎通过 [GitHub Issues] 提供反馈，帮助我们提升覆盖范围与准确性。
 
 ---
 Title: 进阶使用
@@ -2285,7 +2281,7 @@ URL: https://www.ylib.design/docs/vue/compatible-style-cn.md
 
 ## 默认样式兼容性说明
 
-Antdv Next 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q=defaults)。默认情况下，我们使用了一些现代 CSS 特性来提高样式的可维护性和可扩展性，这些特性在旧版浏览器中可能不被支持，好在我们可以通过一些降级兼容方案来解决。
+Sue Design 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q=defaults)。默认情况下，我们使用了一些现代 CSS 特性来提高样式的可维护性和可扩展性，这些特性在旧版浏览器中可能不被支持，好在我们可以通过一些降级兼容方案来解决。
 
 | 特性 | @sue/design-web-vue 版本 | 兼容性 | 最低 Chrome 版本 | 降级兼容方案 |
 | --- |---------------| --- | --- | --- |
@@ -2302,7 +2298,7 @@ Antdv Next 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q
 - Chrome 最低支持版本：88
 - 默认启用：是
 
-Antdv Next 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优先级，以减少用户升级时额外调整自定义样式的成本，不过 `:where` 语法的[兼容性](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)在低版本浏览器比较差。在某些场景下你如果需要支持旧版浏览器，你可以使用 `@sue/cssinjs` 取消默认的降权操作（请注意版本保持与 antd 一致）：
+Sue Design 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优先级，以减少用户升级时额外调整自定义样式的成本，不过 `:where` 语法的[兼容性](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)在低版本浏览器比较差。在某些场景下你如果需要支持旧版浏览器，你可以使用 `@sue/cssinjs` 取消默认的降权操作（请注意版本保持与 Sue Design 一致）：
 
 ```vue
 <template>
@@ -2346,7 +2342,7 @@ Antdv Next 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优�
 - Chrome 最低支持版本：89
 - 默认启用：是
 
-为了统一 LTR 和 RTL 样式，Antdv Next 使用了 CSS 逻辑属性。例如原 `margin-left` 使用 `margin-inline-start` 代替，使其在 LTR 和 RTL 下都为起始位置间距。如果你需要兼容旧版浏览器（如 360 浏览器、QQ 浏览器 等等），可以通过 `@sue/cssinjs` 的 `StyleProvider` 配置 `transformers` 将其转换：
+为了统一 LTR 和 RTL 样式，Sue Design 使用了 CSS 逻辑属性。例如原 `margin-left` 使用 `margin-inline-start` 代替，使其在 LTR 和 RTL 下都为起始位置间距。如果你需要兼容旧版浏览器（如 360 浏览器、QQ 浏览器 等等），可以通过 `@sue/cssinjs` 的 `StyleProvider` 配置 `transformers` 将其转换：
 
 ```vue
 <script lang="ts" setup>
@@ -2413,7 +2409,7 @@ import { autoPrefixTransformer } from '@sue/cssinjs'
 - Chrome 最低支持版本：99
 - 默认启用：否
 
-Antdv Next 从 `1.0.0` 起支持配置 `layer` 进行统一降权。经过降权后，antd 的样式将始终低于默认的 CSS 选择器优先级，以便于用户进行样式覆盖（请务必注意检查 `@layer` 浏览器兼容性）。StyleProvider 开启 `layer` 时，子元素**必须**包裹 ConfigProvider 以更新图标相关样式：
+Sue Design 从 `1.0.0` 起支持配置 `layer` 进行统一降权。经过降权后，Sue Design 的样式将始终低于默认的 CSS 选择器优先级，以便于用户进行样式覆盖（请务必注意检查 `@layer` 浏览器兼容性）。StyleProvider 开启 `layer` 时，子元素**必须**包裹 ConfigProvider 以更新图标相关样式：
 
 ```vue
 <template>
@@ -2425,7 +2421,7 @@ Antdv Next 从 `1.0.0` 起支持配置 `layer` 进行统一降权。经过降权
 </template>
 ```
 
-antd 的样式会被封装在 `@layer` 中，以降低优先级：
+Sue Design 的样式会被封装在 `@layer` 中，以降低优先级：
 
 ```diff
 ++  @layer antd {
@@ -2437,7 +2433,7 @@ antd 的样式会被封装在 `@layer` 中，以降低优先级：
 
 ⚠️ zeroRuntime 场景注意事项
 
-当你开启 `zeroRuntime` 时，antd 的样式会通过预构建方式产出为 `sue.css`。如果你同时启用了 `@layer` 降权机制，请务必确保 `sue.css` 也被放入同一 layer（例如 `layer(sue)`），否则其权重会高于 StyleProvider 注入的样式，导致降权失效或覆盖顺序异常。
+当你开启 `zeroRuntime` 时，Sue Design 的样式会通过预构建方式产出为 `sue.css`。如果你同时启用了 `@layer` 降权机制，请务必确保 `sue.css` 也被放入同一 layer（例如 `layer(sue)`），否则其权重会高于 StyleProvider 注入的样式，导致降权失效或覆盖顺序异常。
 
 ```css
 /* global.css / app.css */
@@ -2529,9 +2525,9 @@ render(
 
 ## 兼容三方样式库
 
-在某些情况下，你可能需要 antd 与其他样式库共存，比如 `Tailwind CSS`、`Emotion`、`styled-components` 等。不同于传统 CSS 方案，这些三方库往往不太容易通过提升 CSS 选择器优先级的方式覆盖 antd 的样式。你可以通过为 antd 配置 `@layer` 降低其 CSS 选择器权重，同时通过合理安排 `@layer` 顺序来解决样式覆盖问题：
+在某些情况下，你可能需要 Sue Design 与其他样式库共存，比如 `Tailwind CSS`、`Emotion`、`styled-components` 等。不同于传统 CSS 方案，这些三方库往往不太容易通过提升 CSS 选择器优先级的方式覆盖 Sue Design 的样式。你可以通过为 Sue Design 配置 `@layer` 降低其 CSS 选择器权重，同时通过合理安排 `@layer` 顺序来解决样式覆盖问题：
 
-### antd 配置 `@layer`
+### Sue Design 配置 `@layer`
 
 如前所述，使用 StyleProvider 时必须包裹 ConfigProvider 以更新图标相关样式：
 
@@ -2551,7 +2547,7 @@ render(
 
 #### TailwindCSS v3
 
-在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序。让 `tailwind-base` 置于 `antd` 之前：
+在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序。让 `tailwind-base` 置于 `Sue Design` 之前：
 
 ```less
 @layer tailwind-base, antd;
@@ -2565,7 +2561,7 @@ render(
 
 #### TailwindCSS v4
 
-在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序，让 `antd` 置于恰当位置：
+在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序，让 `Sue Design` 置于恰当位置：
 
 ```less
 @layer theme, base, antd, components, utilities;
@@ -2575,7 +2571,7 @@ render(
 
 ### reset.css 和 sue.css
 
-如果你使用了 antd 的 `reset.css` 样式，你需要为其指定 `@layer` 以防止将 antd 降权的样式覆盖。同理，在 `zeroRuntime` 场景下如果你单独引入 `sue.css`，也必须为其添加 `layer(sue)` 以保持层级一致：
+如果你使用了 Sue Design 的 `reset.css` 样式，你需要为其指定 `@layer` 以防止将 Sue Design 降权的样式覆盖。同理，在 `zeroRuntime` 场景下如果你单独引入 `sue.css`，也必须为其添加 `layer(sue)` 以保持层级一致：
 
 ```css
 /* reset.css 和 sue.css 都需要指定 layer */
@@ -2584,19 +2580,19 @@ render(
 /* reset 样式 */
 @import url(@sue/design-spec/reset.css) layer(reset);
 
-/* antd 样式 */
+/* Sue Design 样式 */
 @import url(sue.css) layer(sue);
 ```
 
 这样写可以确保：
 
-- `reset.css` 不会覆盖被降权的 antd 样式
+- `reset.css` 不会覆盖被降权的 Sue Design 样式
 - `sue.css`（zeroRuntime 场景）与 StyleProvider layer 的注入层保持一致
 - 三方样式库 / Tailwind / Emotion 等的层级策略依旧生效
 
 ### 其他 CSS-in-JS 库
 
-当你为 antd 配置完 `@layer` 后，你不需要为其他的 CSS-in-JS 库做任何额外的配置。你的 CSS-in-JS 已经可以完全覆盖 antd 的样式了。
+当你为 Sue Design 配置完 `@layer` 后，你不需要为其他的 CSS-in-JS 库做任何额外的配置。你的 CSS-in-JS 已经可以完全覆盖 Sue Design 的样式了。
 
 ### SSR 场景
 
@@ -3789,7 +3785,7 @@ URL: https://www.ylib.design/components/app-cn.md
 ## 何时使用 {#when-to-use}
 
 - 提供可消费 provider/inject 的 `message.xxx`、`Modal.xxx`、`notification.xxx` 的静态方法，可以简化 useMessage 等方法需要手动植入 `contextHolder` 的问题。
-- 提供基于 `.sue-app` 的默认重置样式，解决原生元素没有 antd 规范样式的问题。
+- 提供基于 `.sue-app` 的默认重置样式，解决原生元素没有 Sue Design 规范样式的问题。
 
 ## 代码演示 {#examples}
 
@@ -3849,7 +3845,7 @@ import MyPage2 from './myPage2.vue'
   const showNotification = () => {
     notification.info({
       message: `Notification topLeft`,
-      description: 'Hello, Antdv Next!!',
+      description: 'Hello, Sue Design!!',
       placement: 'topLeft',
     });
   };
@@ -3870,7 +3866,7 @@ import MyPage2 from './myPage2.vue'
   const showNotification = () => {
     notification.info({
       title: 'Notification',
-      description: 'Hello, Antdv Next!!',
+      description: 'Hello, Sue Design!!',
     });
   };
 </script>
@@ -4103,7 +4099,7 @@ const showSearch = {
 </template>
 ```
 ### 查询模式 - 确定类目
-[查询模式: 确定类目](https://ant.design/docs/spec/reaction#lookup-patterns) 示例。
+查询模式：确定类目示例。
 ```vue
 <script setup lang="ts">
 
@@ -4125,7 +4121,7 @@ function renderTitle(title: string) {
       h(
         'a',
         {
-          href: 'https://www.google.com/search?q=antd',
+          href: '#',
           target: '_blank',
           rel: 'noopener noreferrer',
         },
@@ -4218,7 +4214,7 @@ const options = [
 </style>
 ```
 ### 查询模式 - 不确定类目
-[查询模式: 不确定类目](https://ant.design/docs/spec/reaction#lookup-patterns) 示例。
+查询模式：不确定类目示例。
 ```vue
 <script setup lang="ts">
 import { h, ref } from 'vue'
@@ -4244,7 +4240,7 @@ function searchResult(query: string) {
             h(
               'a',
               {
-                href: `https://s.taobao.com/search?q=${query}`,
+                href: `#`,
                 target: '_blank',
                 rel: 'noopener noreferrer',
               },
@@ -4697,7 +4693,7 @@ import { User } from '@lucide/vue'
 import { User } from '@lucide/vue'
 <script setup lang="ts">
 
-const url = 'https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg'
+const url = '/demo/logo.svg'
 </script>
 
 <template>
@@ -4818,12 +4814,12 @@ import { Hexagon, User } from '@lucide/vue'
 <template>
   <div>
     <sue-avatar-group>
-      <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
-      <a href="https://ant.design">
+      <sue-avatar src="/demo/avatar.svg" />
+      <a href="#">
         <sue-avatar style="background-color: #f56a00;">
           K
         </sue-avatar>
-      </a>
+      </a> 
       <sue-tooltip title="Ant User" placement="top">
         <sue-avatar style="background-color: #87d068;">
           <template #icon>
@@ -4844,7 +4840,7 @@ import { Hexagon, User } from '@lucide/vue'
         style: { color: '#f56a00', backgroundColor: '#fde3cf' },
       }"
     >
-      <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=2" />
+      <sue-avatar src="/demo/avatar-2.svg" />
       <sue-avatar style="background-color: #f56a00;">
         K
       </sue-avatar>
@@ -4869,7 +4865,7 @@ import { Hexagon, User } from '@lucide/vue'
         style: { color: '#f56a00', backgroundColor: '#fde3cf' },
       }"
     >
-      <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=3" />
+      <sue-avatar src="/demo/avatar-3.svg" />
       <sue-avatar style="background-color: #f56a00;">
         K
       </sue-avatar>
@@ -4895,7 +4891,7 @@ import { Hexagon, User } from '@lucide/vue'
         popover: { trigger: 'click' },
       }"
     >
-      <sue-avatar src="https://zos.alipayobjects.com/rmsportal/ODTLcjxAfvqbxHnVXCYX.png" />
+      <sue-avatar src="/demo/avatar.svg" />
       <sue-avatar style="background-color: #f56a00;">
         K
       </sue-avatar>
@@ -5185,7 +5181,7 @@ function random() {
     <sue-badge :count="5">
       <sue-avatar shape="square" size="large" />
     </sue-badge>
-  </a>
+  </a> 
 </template>
 ```
 ### 位置偏移
@@ -5891,21 +5887,21 @@ import { h } from 'vue'
 const menuItems = [
   {
     key: '1',
-    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: 'http://www.alipay.com/' }, 'General'),
+    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: '#' }, 'General'),
   },
   {
     key: '2',
-    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: 'http://www.taobao.com/' }, 'Layout'),
+    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: '#' }, 'Layout'),
   },
   {
     key: '3',
-    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: 'http://www.tmall.com/' }, 'Navigation'),
+    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: '#' }, 'Navigation'),
   },
 ]
 
 const items = [
   {
-    title: 'Antdv Next',
+    title: 'Sue Design',
   },
   {
     title: 'Component',
@@ -5973,15 +5969,15 @@ import { h } from 'vue'
 const menuItems = [
   {
     key: '1',
-    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: 'http://www.alipay.com/' }, 'General'),
+    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: '#' }, 'General'),
   },
   {
     key: '2',
-    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: 'http://www.taobao.com/' }, 'Layout'),
+    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: '#' }, 'Layout'),
   },
   {
     key: '3',
-    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: 'http://www.tmall.com/' }, 'Navigation'),
+    label: h('a', { target: '_blank', rel: 'noopener noreferrer', href: '#' }, 'Navigation'),
   },
 ]
 </script>
@@ -5989,7 +5985,7 @@ const menuItems = [
 <template>
   <sue-breadcrumb separator="">
     <sue-breadcrumb-item>
-      Antdv Next
+      Sue Design
     </sue-breadcrumb-item>
     <sue-breadcrumb-separator>
       >
@@ -6038,7 +6034,7 @@ const stylesFn: BreadcrumbProps['styles'] = (info) => {
 }
 
 const items = [
-  { title: 'Antdv Next' },
+  { title: 'Sue Design' },
   { title: 'Component' },
   { title: 'Breadcrumb' },
 ]
@@ -6196,7 +6192,7 @@ URL: https://www.ylib.design/components/button-cn.md
 
 标记了一个（或封装一组）操作命令，响应用户点击行为，触发相应的业务逻辑。
 
-在 Antdv Next 中我们提供了五种按钮。
+在 Sue Design 中我们提供了五种按钮。
 
 - 🔵 主按钮：用于主行动点，一个操作区域只能有一个主按钮。
 - ⚪️ 默认按钮：用于没有主次之分的一组行动点。
@@ -6434,7 +6430,7 @@ import { Search as SearchIcon } from '@lucide/vue'
         </template>
         Search
       </sue-button>
-      <sue-button href="https://www.google.com" target="_blank">
+      <sue-button href="#" target="_blank">
         <template #icon>
           <SearchIcon  />
         </template>
@@ -6528,7 +6524,7 @@ const position = ref<'start' | 'end'>('end')
         Search
       </sue-button>
       <sue-button
-        href="https://www.google.com"
+        href="#"
         target="_blank"
         :icon-placement="position"
       >
@@ -6587,10 +6583,10 @@ const position = ref<'start' | 'end'>('end')
       </sue-button>
     </sue-flex>
     <sue-flex gap="small">
-      <sue-button type="primary" href="https://antdv-next.com/index-cn">
+      <sue-button type="primary" href="#">
         Href Primary
       </sue-button>
-      <sue-button type="primary" href="https://antdv-next.com/index-cn" disabled>
+      <sue-button type="primary" href="#" disabled>
         Href Primary(disabled)
       </sue-button>
     </sue-flex>
@@ -7889,7 +7885,7 @@ p {
       <img
         draggable="false"
         alt="example"
-        src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png"
+        src="/demo/cover.svg"
       >
     </template>
     <sue-card-meta title="Europe Street beat" description="www.instagram.com" />
@@ -7943,7 +7939,7 @@ const loading = ref(true)
       </template>
       <sue-card-meta title="Card title">
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="/demo/avatar.svg" />
         </template>
         <template #description>
           <p>This is the description</p>
@@ -7959,7 +7955,7 @@ const loading = ref(true)
       </template>
       <sue-card-meta title="Card title">
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=2" />
+          <sue-avatar src="/demo/avatar-2.svg" />
         </template>
         <template #description>
           <p>This is the description</p>
@@ -8140,7 +8136,7 @@ import { Ellipsis, Pencil, Settings } from '@lucide/vue'
       <img
         draggable="false"
         alt="example"
-        src="https://gw.alipayobjects.com/zos/rmsportal/JiqGstEfoWAOHiTxclqi.png"
+        src="/demo/cover.svg"
       >
     </template>
     <template #actions>
@@ -8150,7 +8146,7 @@ import { Ellipsis, Pencil, Settings } from '@lucide/vue'
     </template>
     <sue-card-meta title="Card title" description="This is the description">
       <template #avatar>
-        <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+        <sue-avatar src="/demo/avatar.svg" />
       </template>
     </sue-card-meta>
   </sue-card>
@@ -8238,7 +8234,7 @@ const stylesCardMeta = {
       </template>
       <sue-card-meta title="Object Card Meta title" description="This is the description">
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="/demo/avatar.svg" />
         </template>
       </sue-card-meta>
     </sue-card>
@@ -8263,7 +8259,7 @@ const stylesCardMeta = {
         :styles="stylesCardMeta"
       >
         <template #avatar>
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=1" />
+          <sue-avatar src="/demo/avatar.svg" />
         </template>
       </sue-card-meta>
     </sue-card>
@@ -8292,7 +8288,7 @@ const stylesCardMeta = {
 ### 封面和操作区不渲染 body
 ```vue
 <script setup lang="ts">
-const cover = 'https://api.dicebear.com/7.x/miniavs/svg?seed=8'
+const cover = '/demo/avatar.svg'
 </script>
 
 <template>
@@ -10694,7 +10690,6 @@ const items = [
 import { ChevronRight } from '@lucide/vue'
 import type { CollapseProps } from '@sue/design-web-vue'
 import type { CSSProperties } from 'vue'
-import { ChevronRight } from '@sue/design-web-vue'
 import { theme } from '@sue/design-web-vue'
 import { computed, h } from 'vue'
 
@@ -11806,14 +11801,14 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
     percent: 50,
     name: 'image.png',
     status: 'uploading',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-3',
@@ -11929,10 +11924,10 @@ function confirm() {
         <p>Locale Modal</p>
       </sue-modal>
       <sue-space wrap :size="80">
-        <sue-qrcode value="https://ant.design/" status="expired" @refresh="() => console.log('refresh')" />
+        <sue-qrcode value="https://design.example" status="expired" @refresh="() => console.log('refresh')" />
         <sue-image
           :width="160"
-          src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+          src="/demo/placeholder.svg"
         />
       </sue-space>
       <sue-upload v-model:file-list="fileList" list-type="picture-card">
@@ -12864,7 +12859,6 @@ const configs: Array<{ name: string, wave: WaveConfig }> = [
 <script setup lang="ts">
 import { CircleAlert } from '@lucide/vue'
 import { StyleProvider } from '@sue/cssinjs'
-import { CircleAlert } from '@sue/design-web-vue'
 import { App, ConfigProvider, message, Modal, notification } from '@sue/design-web-vue'
 import { h, onBeforeUnmount, onMounted } from 'vue'
 
@@ -12977,14 +12971,14 @@ const disabled = ref(true)
 
 | 属性 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
-| componentDisabled | 设置 antd 组件禁用状态 | boolean | - | - |
-| componentSize | 设置 antd 组件大小 | `small` \| `medium` \| `large` | - | - |
+| componentDisabled | 设置 Sue Design 组件禁用状态 | boolean | - | - |
+| componentSize | 设置 Sue Design 组件大小 | `small` \| `medium` \| `large` | - | - |
 | csp | 设置 [Content Security Policy](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/CSP) 配置 | CSPConfig | - | - |
 | direction | 设置文本展示方向。 [示例](#config-provider-demo-direction) | `ltr` \| `rtl` | `ltr` | - |
 | getPopupContainer | 弹出框（Select, Tooltip, Menu 等等）渲染父节点，默认渲染到 body 上。 | `(trigger?: HTMLElement) => HTMLElement \| ShadowRoot` |  => document.body | - |
 | getTargetContainer | 配置 Affix、Anchor 滚动监听容器。 | ` => HTMLElement \| Window \| ShadowRoot` |  => window | - |
 | iconPrefixCls | 设置图标统一样式前缀 | string | `sueicon` | - |
-| locale | 语言包配置，语言包可到 [antd/locale](http://unpkg.com/antd/locale/) 目录下寻找 | Locale | - | - |
+| locale | 语言包配置，语言包可到 [Sue Design/locale](http://unpkg.com/Sue Design/locale/) 目录下寻找 | Locale | - | - |
 | popupMatchSelectWidth | 下拉菜单和选择器同宽。默认将设置 `min-width`，当值小于选择框宽度时会被忽略。`false` 时会关闭虚拟滚动 | boolean \| number | - | - |
 | popupOverflow | Select 类组件弹层展示逻辑，默认为可视区域滚动，可配置成滚动区域滚动 | `viewport` \| `scroll` | `viewport` | - |
 | prefixCls | 设置统一样式前缀 | string | `sue` | - |
@@ -13033,8 +13027,8 @@ const { componentDisabled, componentSize } = config.value
 
 | 返回值 | 说明 | 类型 | 默认值 | 版本 |
 | --- | --- | --- | --- | --- |
-| componentDisabled | antd 组件禁用状态 | boolean | - | - |
-| componentSize | antd 组件大小状态 | `small` \| `medium` \| `large` | - | - |
+| componentDisabled | Sue Design 组件禁用状态 | boolean | - | - |
+| componentSize | Sue Design 组件大小状态 | `small` \| `medium` \| `large` | - | - |
 
 ### 组件配置 {#component-config}
 
@@ -14461,7 +14455,6 @@ function handleChange(date: any, dateString: string | string[]) {
 import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { ChevronDown } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import { computed, h, ref, resolveComponent } from 'vue'
 
@@ -14863,7 +14856,6 @@ const placement = shallowRef<PlacementType>('topLeft')
 <script setup lang="ts">
 import { Smile } from '@lucide/vue'
 import type { Dayjs } from 'dayjs'
-import { Smile } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const smileIcon = h(Smile)
@@ -16350,7 +16342,7 @@ function showLoading() {
 </template>
 ```
 ### 额外操作
-在 Antdv Next 规范中，操作按钮建议放在抽屉的右上角，可以使用 `extra` 属性来实现。
+在 Sue Design 规范中，操作按钮建议放在抽屉的右上角，可以使用 `extra` 属性来实现。
 ```vue
 <script setup lang="ts">
 import type { DrawerProps } from '@sue/design-web-vue'
@@ -16707,11 +16699,11 @@ const DescriptionItem = defineComponent({
   <ul class="user-list">
     <li v-for="item in users" :key="item.id" class="user-list-item">
       <div class="user-meta">
-        <sue-avatar src="https://gw.alipayobjects.com/zos/rmsportal/BiazfanxmamNRoxxVxka.png" />
+        <sue-avatar src="/demo/avatar.svg" />
         <div>
-          <a href="https://ant.design/index-cn">
+          <a href="#">
             {{ item.name }}
-          </a>
+          </a> 
           <div class="user-desc">
             {{ item.description }}
           </div>
@@ -16805,9 +16797,9 @@ const DescriptionItem = defineComponent({
       </sue-col>
       <sue-col :span="12">
         <DescriptionItem title="Supervisor">
-          <a href="https://ant.design">
+          <a href="#">
             Lin
-          </a>
+          </a> 
         </DescriptionItem>
       </sue-col>
     </sue-row>
@@ -17369,9 +17361,9 @@ const items: MenuItemType[] = [
   },
 ]
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 </script>
 
@@ -17461,9 +17453,9 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 </script>
 
@@ -17576,9 +17568,9 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 </script>
 
@@ -17696,8 +17688,8 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  0: 'https://www.antgroup.com',
-  1: 'https://www.aliyun.com',
+  0: '#',
+  1: '#',
 }
 </script>
 
@@ -17744,9 +17736,9 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 </script>
 
@@ -17863,8 +17855,8 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  0: 'https://www.antgroup.com',
-  1: 'https://www.aliyun.com',
+  0: '#',
+  1: '#',
 }
 </script>
 
@@ -18090,9 +18082,9 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 
 const { token } = theme.useToken()
@@ -18628,8 +18620,8 @@ const blockContent = `AntV 是蚂蚁集团全新一代数据可视化解决方�
     </sue-editable-paragraph>
 
     <sue-editable-paragraph>
-      After massive project practice and summaries, Antdv Next, a design language for background
-      applications, is refined by Ant UED Team, which aims to
+      After massive project practice and summaries, Sue Design, a design language for background
+      applications, is refined by Sue Design, which aims to
       <sue-editable-text strong>
         uniform the user interface specs for internal background projects, lower the unnecessary
         cost of design differences and implementation and liberate the resources of design and
@@ -18668,7 +18660,7 @@ const blockContent = `AntV 是蚂蚁集团全新一代数据可视化解决方�
 
     <sue-editable-paragraph>
       随着商业化的趋势,越来越多的企业级产品对更好的用户体验有了进一步的要求。带着这样的一个终极目标,我们(蚂蚁集团体验技术部)经过大量的项目实践和总结,逐步打磨出一个服务于企业级产品的设计体系
-      Antdv Next。基于<sue-editable-text mark>
+      Sue Design。基于<sue-editable-text mark>
         『确定』和『自然』
       </sue-editable-text>
       的设计价值观,通过模块化的解决方案,降低冗余的生产成本,让设计者专注于
@@ -18709,22 +18701,22 @@ const blockContent = `AntV 是蚂蚁集团全新一代数据可视化解决方�
 <template>
   <div>
     <sue-editable-text :level="1">
-      h1. Antdv Next
+      h1. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="2">
-      h2. Antdv Next
+      h2. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="3">
-      h3. Antdv Next
+      h3. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="4">
-      h4. Antdv Next
+      h4. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="5">
-      h5. Antdv Next
+      h5. Sue Design
     </sue-editable-text>
     <sue-editable-text :level="6">
-      h6. Antdv Next
+      h6. Sue Design
     </sue-editable-text>
   </div>
 </template>
@@ -18734,42 +18726,42 @@ const blockContent = `AntV 是蚂蚁集团全新一代数据可视化解决方�
 ```vue
 <template>
   <sue-space vertical>
-    <sue-editable-text>Antdv Next (default)</sue-editable-text>
+    <sue-editable-text>Sue Design (default)</sue-editable-text>
     <sue-editable-text type="secondary">
-      Antdv Next (secondary)
+      Sue Design (secondary)
     </sue-editable-text>
     <sue-editable-text type="success">
-      Antdv Next (success)
+      Sue Design (success)
     </sue-editable-text>
     <sue-editable-text type="warning">
-      Antdv Next (warning)
+      Sue Design (warning)
     </sue-editable-text>
     <sue-editable-text type="danger">
-      Antdv Next (danger)
+      Sue Design (danger)
     </sue-editable-text>
     <sue-editable-text disabled>
-      Antdv Next (disabled)
+      Sue Design (disabled)
     </sue-editable-text>
     <sue-editable-text mark>
-      Antdv Next (mark)
+      Sue Design (mark)
     </sue-editable-text>
     <sue-editable-text code>
-      Antdv Next (code)
+      Sue Design (code)
     </sue-editable-text>
     <sue-editable-text keyboard>
-      Antdv Next (keyboard)
+      Sue Design (keyboard)
     </sue-editable-text>
     <sue-editable-text underline>
-      Antdv Next (underline)
+      Sue Design (underline)
     </sue-editable-text>
     <sue-editable-text delete>
-      Antdv Next (delete)
+      Sue Design (delete)
     </sue-editable-text>
     <sue-editable-text strong>
-      Antdv Next (strong)
+      Sue Design (strong)
     </sue-editable-text>
     <sue-editable-text italic>
-      Antdv Next (italic)
+      Sue Design (italic)
     </sue-editable-text>
   </sue-space>
 </template>
@@ -18887,19 +18879,19 @@ function onRadioChange(e: any) {
     {{ borderedStr }}
   </sue-editable-paragraph>
   <sue-editable-text editable :level="1" :style="{ margin: 0 }">
-    h1. Antdv Next
+    h1. Sue Design
   </sue-editable-text>
   <sue-editable-text editable :level="2" :style="{ margin: 0 }">
-    h2. Antdv Next
+    h2. Sue Design
   </sue-editable-text>
   <sue-editable-text editable :level="3" :style="{ margin: 0 }">
-    h3. Antdv Next
+    h3. Sue Design
   </sue-editable-text>
   <sue-editable-text editable :level="4" :style="{ margin: 0 }">
-    h4. Antdv Next
+    h4. Sue Design
   </sue-editable-text>
   <sue-editable-text editable :level="5" :style="{ margin: 0 }">
-    h5. Antdv Next
+    h5. Sue Design
   </sue-editable-text>
 </template>
 ```
@@ -18930,7 +18922,7 @@ const asyncCopyConfig = {
   <sue-editable-paragraph copyable>
     This is a copyable text.
   </sue-editable-paragraph>
-  <sue-editable-paragraph :copyable="{ text: 'Hello, Antdv Next!' }">
+  <sue-editable-paragraph :copyable="{ text: 'Hello, Sue Design!' }">
     Replace copy text.
   </sue-editable-paragraph>
   <sue-editable-paragraph :copyable="customCopyConfig">
@@ -18958,28 +18950,28 @@ const ellipsis = ref(true)
   <sue-switch v-model:checked="ellipsis" />
 
   <sue-editable-paragraph :ellipsis="ellipsis">
-    Antdv Next, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-paragraph>
 
   <sue-editable-paragraph :ellipsis="ellipsis ? { rows: 2, expandable: true, symbol: 'more' } : false">
-    Antdv Next, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team. Ant
-    Design, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design. Ant
+    Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-paragraph>
 
   <sue-editable-text
     :style="ellipsis ? { width: '200px' } : undefined"
     :ellipsis="ellipsis ? { tooltip: 'I am ellipsis now!' } : false"
   >
-    Antdv Next, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-text>
 
   <sue-editable-text
@@ -18987,7 +18979,7 @@ const ellipsis = ref(true)
     :style="ellipsis ? { width: '200px' } : undefined"
     :ellipsis="ellipsis ? { tooltip: 'I am ellipsis now!' } : false"
   >
-    Antdv Next, a design language for background applications, is refined by Ant UED Team.
+    Sue Design, a design language for background applications, is refined by Sue Design.
   </sue-editable-text>
 </template>
 ```
@@ -19000,7 +18992,7 @@ import { ref } from 'vue'
 const rows = ref(2)
 const expanded = ref(false)
 
-const text = 'Antdv Next, a design language for background applications, is refined by Ant UED Team.'.repeat(20)
+const text = 'Sue Design, a design language for background applications, is refined by Sue Design.'.repeat(20)
 
 function handleExpand(_: MouseEvent, info: { expanded: boolean }) {
   expanded.value = info.expanded
@@ -19224,7 +19216,7 @@ import { Empty } from '@sue/design-web-vue'
 <template>
   <sue-empty
     :styles="{ image: { height: '60px' } }"
-    image="https://gw.alipayobjects.com/zos/antfincdn/ZHrcdLPrvN/empty.svg"
+    image="/demo/empty.svg"
   >
     <template #description>
       Customize <a href="#API">Description</a>
@@ -19387,12 +19379,12 @@ const styles = {
   .site-empty-buildIn-simple {
     width: 55px;
     height: 35px;
-    background-image: url("https://user-images.githubusercontent.com/507615/54591679-b0ceb580-4a65-11e9-925c-ad15b4eae93d.png");
+    background-image: url("/demo/tour.svg");
   }
   .site-empty-buildIn-default {
     width: 121px;
     height: 116px;
-    background-image: url("https://user-images.githubusercontent.com/507615/54591670-ac0a0180-4a65-11e9-846c-e55ffce0fe7b.png");
+    background-image: url("/demo/tour.svg");
   }
 </style>
 
@@ -19644,16 +19636,16 @@ const imgStyle: CSSProperties = {
     <sue-flex justify="space-between">
       <img
         alt="avatar"
-        src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+        src="/demo/placeholder.svg"
         :style="imgStyle"
       >
       <sue-flex vertical align="flex-end" justify="space-between" :style="{ padding: '32px' }">
         <div>
           <sue-editable-text :level="3">
-            “antd is an enterprise-class UI design language and Vue UI library.”
+            “Sue Design is an enterprise-class UI design language and Vue UI library.”
           </sue-editable-text>
         </div>
-        <sue-button type="primary" href="https://antdv.com" target="_blank">
+        <sue-button type="primary" href="#" target="_blank">
           Get Start
         </sue-button>
       </sue-flex>
@@ -20032,7 +20024,7 @@ import { CircleHelp } from '@lucide/vue'
 <template>
   <sue-float-button shape="circle" style="inset-inline-end: calc(24px + 70px + 70px)" :badge="{ dot: true }" />
   <sue-float-button-group shape="circle" style="inset-inline-end: calc(24px + 70px)">
-    <sue-float-button href="https://antdv-next.com" :badge="{ count: 5, color: 'blue' }">
+    <sue-float-button href="#" :badge="{ count: 5, color: 'blue' }">
       <template #tooltip>
         <div>Custom badge color</div>
       </template>
@@ -20092,7 +20084,7 @@ const stylesFn: FloatButtonProps['styles'] = (info) => {
     <sue-float-button
       type="primary"
       :classes="classes"
-      href="https://ant.design/index-cn"
+      href="#"
       :styles="stylesFn"
     >
       <template #tooltip>
@@ -20809,7 +20801,7 @@ function handleFinishFailed() {
 }
 
 function handleFill() {
-  formRef.value?.setFieldsValue?.({ url: 'https://taobao.com/' })
+  formRef.value?.setFieldsValue?.({ url: 'https://design.example' })
 }
 </script>
 
@@ -20844,7 +20836,7 @@ function handleFill() {
 import { computed, reactive, watch } from 'vue'
 
 const model = reactive({
-  username: 'Antdv Next',
+  username: 'Sue Design',
   age: 18,
 })
 
@@ -21524,7 +21516,7 @@ function handleFinish(values: any) {
 import { reactive } from 'vue'
 
 const model = reactive({
-  username: 'Antdv Next',
+  username: 'Sue Design',
 })
 </script>
 
@@ -22937,7 +22929,7 @@ function handleFinishFailed(errorInfo: any) {
 import { reactive } from 'vue'
 
 const model = reactive({
-  username: 'Antdv Next',
+  username: 'Sue Design',
   level: 'normal',
   count: 2,
 })
@@ -23032,8 +23024,8 @@ const model = reactive({
 | labelCol | label 标签布局，同 `Col` 组件，设置 `span` `offset` 值，如 `{span: 3, offset: 12}` 或 `sm: {span: 3, offset: 12}` | ColProps | - | - |
 | wrapperCol | 需要为输入控件设置布局样式时，使用该属性，用法同 labelCol | ColProps | - | - |
 | feedbackIcons | 当 `Form.Item` 有 `hasFeedback` 属性时可以自定义图标 | FeedbackIcons | - | - |
-| size | 设置字段组件的尺寸（仅限 antd 组件） | SizeType | - | - |
-| disabled | 设置表单组件禁用，仅对 antd 组件有效 | boolean | false | - |
+| size | 设置字段组件的尺寸（仅限 Sue Design 组件） | SizeType | - | - |
+| disabled | 设置表单组件禁用，仅对 Sue Design 组件有效 | boolean | false | - |
 | scrollToFirstError | 提交失败自动滚动到第一个错误字段 | ScrollFocusOptions \| boolean | false | - |
 | requiredMark | 必选样式，可以切换为必选或者可选展示样式。此为 Form 配置，Form.Item 无法单独配置 | RequiredMark | true | - |
 | variant | 表单内控件变体 | Variant | `outlined` | - |
@@ -23245,7 +23237,7 @@ URL: https://www.ylib.design/components/grid-cn.md
   <img draggable="false" src="https://gw.alipayobjects.com/zos/bmw-prod/9189c9ef-c601-40dc-9960-c11dbb681888.svg" alt="grid design" />
 </div>
 
-在多数业务情况下，Antdv Next 需要在设计区域内解决大量信息收纳的问题，因此在 12 栅格系统的基础上，我们将整个设计建议区域按照 24 等分的原则进行划分。
+在多数业务情况下，Sue Design 需要在设计区域内解决大量信息收纳的问题，因此在 12 栅格系统的基础上，我们将整个设计建议区域按照 24 等分的原则进行划分。
 
 划分之后的信息区块我们称之为『盒子』。建议横向排列的盒子数量最多四个，最少一个。『盒子』在整个屏幕上占比见上图。设计部分基于盒子的单位定制盒子内部的排版规则，以保证视觉层面的舒适感。
 
@@ -23831,7 +23823,7 @@ Col 提供 `flex` 属性以支持填充。
 </style>
 ```
 ### 响应式布局
-参照 Bootstrap 的 [响应式设计](http://getbootstrap.com/css/#grid-media-queries)，预设七个响应尺寸：`xs` `sm` `md` `lg` `xl` `xxl` `xxxl`。
+参照 Bootstrap 的响应式设计，预设七个响应尺寸：`xs` `sm` `md` `lg` `xl` `xxl` `xxxl`。
 ```vue
 <template>
   <sue-row>
@@ -24140,7 +24132,7 @@ URL: https://www.ylib.design/components/image-cn.md
   <sue-image
     :width="200"
     alt="basic"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
   />
 </template>
 ```
@@ -24172,12 +24164,12 @@ function setRandom() {
 
 <template>
   <sue-space :size="12">
-    <sue-image :width="200" alt="basic image" :src="`https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?${random}`">
+    <sue-image :width="200" alt="basic image" :src="`/demo/placeholder.svg`">
       <template #placeholder>
         <sue-image
           :preview="false"
           alt="placeholder image"
-          src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+          src="/demo/placeholder.svg"
           :width="200"
         />
       </template>
@@ -24199,12 +24191,12 @@ function setRandom() {
     <sue-image
       alt="svg image"
       :width="200"
-      src="https://www.@sue/design-web-vue.com/antdv-next.svg"
+      src="/demo/logo.svg"
     />
     <sue-image
       :width="200"
       alt="svg image"
-      src="https://cn.vuejs.org/logo.svg"
+      src="/demo/logo-alt.svg"
     />
   </sue-image-preview-group>
 </template>
@@ -24214,15 +24206,15 @@ function setRandom() {
 ```vue
 <script setup lang="ts">
 const items = [
-  'https://gw.alipayobjects.com/zos/antfincdn/LlvErxo8H9/photo-1503185912284-5271ff81b9a8.webp',
-  'https://gw.alipayobjects.com/zos/antfincdn/cV16ZqzMjW/photo-1473091540282-9b846e7965e3.webp',
-  'https://gw.alipayobjects.com/zos/antfincdn/x43I27A55%26/photo-1438109491414-7198515b166b.webp',
+  '/demo/photo-1.svg',
+  '/demo/photo-1.svg',
+  '/demo/photo-1.svg',
 ]
 </script>
 
 <template>
   <sue-image-preview-group :items="items">
-    <sue-image alt="webp image" :width="200" src="https://gw.alipayobjects.com/zos/antfincdn/LlvErxo8H9/photo-1503185912284-5271ff81b9a8.webp" />
+    <sue-image alt="webp image" :width="200" src="/demo/photo-1.svg" />
   </sue-image-preview-group>
 </template>
 ```
@@ -24233,9 +24225,9 @@ const items = [
   <sue-image
     :width="200"
     alt="basic image"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+    src="/demo/placeholder.svg"
     :preview="{
-      src: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      src: '/demo/placeholder.svg',
     }"
   />
 </template>
@@ -24263,11 +24255,11 @@ const scaleStep = ref(0.5)
     alt="basic image"
     :width="200"
     style="display: none;"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+    src="/demo/placeholder.svg"
     :preview="{
       open,
       scaleStep,
-      src: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      src: '/demo/placeholder.svg',
       onOpenChange(val: boolean) {
         open = val
       },
@@ -24284,8 +24276,8 @@ import { ArrowLeftRight, ChevronLeft, ChevronRight, Download, RotateCcw, RotateC
 import { ref } from 'vue'
 
 const imageList = [
-  'https://www.@sue/design-web-vue.com/antdv-next.svg',
-  'https://cn.vuejs.org/logo.svg',
+  '/demo/logo.svg',
+  '/demo/logo-alt.svg',
 ]
 const current = ref(0)
 function handlePreviewChange(val: number) {
@@ -24372,18 +24364,18 @@ const imageRender = h('video', {
   muted: true,
   width: '100%',
   controls: true,
-  src: 'https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*uYT7SZwhJnUAAAAAAAAAAAAADgCCAQ',
+  src: '/demo/placeholder.svg',
 })
 </script>
 
 <template>
-  <sue-image :width="200" alt="slot image" src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png" :preview="{ actionsRender: () => null }">
+  <sue-image :width="200" alt="slot image" src="/demo/placeholder.svg" :preview="{ actionsRender: () => null }">
     <template #imageRender>
       <video
         muted
         width="100%"
         controls
-        src="https://mdn.alipayobjects.com/huamei_iwk9zp/afts/file/A*uYT7SZwhJnUAAAAAAAAAAAAADgCCAQ"
+        src="/demo/placeholder.svg"
       />
     </template>
   </sue-image>
@@ -24391,7 +24383,7 @@ const imageRender = h('video', {
   <sue-image
     :width="200"
     alt="preview image"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
     :preview="{
       imageRender: () => imageRender,
       actionsRender: () => null,
@@ -24406,7 +24398,7 @@ const imageRender = h('video', {
   <sue-image
     :width="100"
     alt="Default blur"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
     :preview="{
       mask: true,
     }"
@@ -24420,7 +24412,7 @@ const imageRender = h('video', {
   <sue-image
     :width="100"
     alt="Dimmed mask"
-    src="https://www.@sue/design-web-vue.com/antdv-next.svg"
+    src="/demo/logo.svg"
     :preview="{
       mask: { blur: false },
     }"
@@ -24434,7 +24426,7 @@ const imageRender = h('video', {
   <sue-image
     :width="100"
     alt="No mask"
-    src="https://cn.vuejs.org/logo.svg"
+    src="/demo/logo-alt.svg"
     :preview="{
       mask: false,
     }"
@@ -24452,7 +24444,7 @@ const imageRender = h('video', {
 ```vue
 <script setup lang="ts">
 const sharedProps = {
-  src: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+  src: '/demo/placeholder.svg',
   width: 160,
   alt: '示例图片',
 }
@@ -24532,7 +24524,7 @@ function handlePreviewGroupChange(current: number, prev: number) {
         <sue-image
           :width="200"
           alt="svg image"
-          src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+          src="/demo/logo.svg"
         />
         <sue-divider />
         <sue-image-preview-group
@@ -24543,11 +24535,11 @@ function handlePreviewGroupChange(current: number, prev: number) {
           <sue-image
             :width="200"
             alt="svg image"
-            src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+            src="/demo/logo.svg"
           />
           <sue-image
             :width="200"
-            src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
+            src="/demo/logo-alt.svg"
           />
         </sue-image-preview-group>
       </sue-modal>
@@ -26251,7 +26243,7 @@ const breadcrumbItems: BreadcrumbItemType[] = [
       </div>
     </sue-layout-content>
     <sue-layout-footer class="demo-footer">
-      Antdv Next ©{{ year }} Created by Ant UED
+      Sue Design ©{{ year }} Created by Sue Design
     </sue-layout-footer>
   </sue-layout>
 </template>
@@ -26369,7 +26361,7 @@ const breadcrumbItems: BreadcrumbItemType[] = [
       </sue-layout>
     </div>
     <sue-layout-footer class="demo-footer">
-      Antdv Next ©{{ year }} Created by Ant UED
+      Sue Design ©{{ year }} Created by Sue Design
     </sue-layout-footer>
   </sue-layout>
 </template>
@@ -26613,7 +26605,7 @@ const breadcrumbItems: BreadcrumbItemType[] = [
         </div>
       </sue-layout-content>
       <sue-layout-footer class="side-footer">
-        Antdv Next ©{{ year }} Created by Ant UED
+        Sue Design ©{{ year }} Created by Sue Design
       </sue-layout-footer>
     </sue-layout>
   </sue-layout>
@@ -26800,7 +26792,7 @@ function handleCollapse(collapsed: boolean, type: string) {
         </div>
       </sue-layout-content>
       <sue-layout-footer class="responsive-footer">
-        Antdv Next ©{{ year }} Created by Ant UED
+        Sue Design ©{{ year }} Created by Sue Design
       </sue-layout-footer>
     </sue-layout>
   </sue-layout>
@@ -26879,7 +26871,7 @@ const breadcrumbItems: BreadcrumbItemType[] = [
       </div>
     </sue-layout-content>
     <sue-layout-footer class="demo-footer">
-      Antdv Next ©{{ year }} Created by Ant UED
+      Sue Design ©{{ year }} Created by Sue Design
     </sue-layout-footer>
   </sue-layout>
 </template>
@@ -26992,7 +26984,7 @@ const items: MenuItemType[] = [
         </div>
       </sue-layout-content>
       <sue-layout-footer class="fixed-footer">
-        Antdv Next ©{{ year }} Created by Ant UED
+        Sue Design ©{{ year }} Created by Sue Design
       </sue-layout-footer>
     </sue-layout>
   </sue-layout>
@@ -27137,7 +27129,7 @@ const heights = [150, 50, 90, 70, 110, 150, 130, 80, 50, 90, 100, 150, 60, 50, 8
           <template #cover>
             <img
               alt="food"
-              src="https://images.unsplash.com/photo-1491961865842-98f7befd1a60?w=523&auto=format"
+              src="/demo/photo-1.svg"
             >
           </template>
           <sue-card-meta title="I'm Special" description="Let's have a meal" />
@@ -27184,22 +27176,22 @@ const items = heights.map((height, index) => ({
 ```vue
 <script setup lang="ts">
 const imageList = [
-  'https://images.unsplash.com/photo-1510001618818-4b4e3d86bf0f',
-  'https://images.unsplash.com/photo-1507513319174-e556268bb244',
-  'https://images.unsplash.com/photo-1474181487882-5abf3f0ba6c2',
-  'https://images.unsplash.com/photo-1492778297155-7be4c83960c7',
-  'https://images.unsplash.com/photo-1508062878650-88b52897f298',
-  'https://images.unsplash.com/photo-1506158278516-d720e72406fc',
-  'https://images.unsplash.com/photo-1552203274-e3c7bd771d26',
-  'https://images.unsplash.com/photo-1528163186890-de9b86b54b51',
-  'https://images.unsplash.com/photo-1727423304224-6d2fd99b864c',
-  'https://images.unsplash.com/photo-1675090391405-432434e23595',
-  'https://images.unsplash.com/photo-1554196967-97a8602084d9',
-  'https://images.unsplash.com/photo-1491961865842-98f7befd1a60',
-  'https://images.unsplash.com/photo-1721728613411-d56d2ddda959',
-  'https://images.unsplash.com/photo-1731901245099-20ac7f85dbaa',
-  'https://images.unsplash.com/photo-1617694455303-59af55af7e58',
-  'https://images.unsplash.com/photo-1709198165282-1dab551df890',
+  '/demo/photo-1.svg',
+  '/demo/photo-2.svg',
+  '/demo/photo-3.svg',
+  '/demo/photo-4.svg',
+  '/demo/photo-5.svg',
+  '/demo/photo-6.svg',
+  '/demo/photo-1.svg',
+  '/demo/photo-2.svg',
+  '/demo/photo-3.svg',
+  '/demo/photo-4.svg',
+  '/demo/photo-5.svg',
+  '/demo/photo-6.svg',
+  '/demo/photo-1.svg',
+  '/demo/photo-2.svg',
+  '/demo/photo-3.svg',
+  '/demo/photo-4.svg',
 ]
 
 const items = imageList.map((img, index) => ({
@@ -27569,16 +27561,21 @@ const loading = shallowRef(false)
 const users = shallowRef<SearchUser[]>([])
 let fetchId = 0
 
+const MOCK_USERS: SearchUser[] = [
+  { login: 'alice', avatar_url: '/demo/avatar.svg' },
+  { login: 'bob', avatar_url: '/demo/avatar-2.svg' },
+  { login: 'carol', avatar_url: '/demo/avatar-3.svg' },
+  { login: 'david', avatar_url: '/demo/avatar.svg' },
+  { login: 'ellen', avatar_url: '/demo/avatar-2.svg' },
+]
+
 async function fetchUsers(search: string): Promise<SearchUser[]> {
-  return fetch(`https://dummyjson.com/users/search?q=${encodeURIComponent(search)}`)
-    .then(res => res.json())
-    .then((res) => {
-      const items = Array.isArray(res?.users) ? res.users : []
-      return items.slice(0, 10).map((item: any) => ({
-        login: item.username ?? item.firstName ?? 'user',
-        avatar_url: item.image ?? '',
-      }))
-    })
+  const keyword = search.toLowerCase()
+  return new Promise((resolve) => {
+    window.setTimeout(() => {
+      resolve(MOCK_USERS.filter(user => user.login.includes(keyword)))
+    }, 240)
+  })
 }
 
 const debounceFetcher = debounce((search: string) => {
@@ -28164,7 +28161,7 @@ const items: MenuItemType[] = [
     label: h(
       'a',
       {
-        href: 'https://ant.design',
+        href: '#',
         target: '_blank',
         rel: 'noopener noreferrer',
       },
@@ -28742,11 +28739,11 @@ const items: MenuItemType[] = [
     label: h(
       'a',
       {
-        href: 'https://ant.design',
+        href: '#',
         target: '_blank',
         rel: 'noopener noreferrer',
       },
-      'Antdv Next',
+      'Sue Design',
     ),
   },
 ]
@@ -28920,11 +28917,11 @@ const selectedKeys = shallowRef(['1'])
           <LinkIcon  />
         </template>
         <a
-          href="https://antdv-next.com"
+          href="#"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Antdv Next
+          Sue Design
         </a>
       </sue-menu-item>
     </sue-menu>
@@ -29454,7 +29451,7 @@ import { message } from '@sue/design-web-vue'
 const [messageApi, ContextHolder] = message.useMessage()
 
 function info() {
-  messageApi.info('Hello, Antdv Next!')
+  messageApi.info('Hello, Sue Design!')
 }
 </script>
 
@@ -30636,7 +30633,7 @@ const sharedProps = computed<ModalProps>(() => ({
       :styles="styles"
     >
       <div :style="lineStyle">
-        Following the Ant Design specification, we developed a React UI library antd that contains a
+        Following the Sue Design specification, we developed a React UI library Sue Design that contains a
         set of high quality components and demos for building rich, interactive user interfaces.
       </div>
       <div :style="lineStyle">
@@ -30667,7 +30664,7 @@ const sharedProps = computed<ModalProps>(() => ({
       :mask="{ enabled: true, blur: true }"
     >
       <div :style="lineStyle">
-        Following the Ant Design specification, we developed a React UI library antd that contains a
+        Following the Sue Design specification, we developed a React UI library Sue Design that contains a
         set of high quality components and demos for building rich, interactive user interfaces.
       </div>
       <div :style="lineStyle">
@@ -30956,7 +30953,7 @@ import { notification } from '@sue/design-web-vue'
 import { defineComponent, h, inject, provide, reactive } from 'vue'
 
 const ContextKey = Symbol('notification-context')
-const contextValue = reactive({ name: 'Antdv Next' })
+const contextValue = reactive({ name: 'Sue Design' })
 
 provide(ContextKey, contextValue)
 
@@ -32248,7 +32245,7 @@ onMounted(() => {
 
 <template>
   <div class="h-300vh w-300vw flex items-center justify-center">
-    <sue-popconfirm title="Thanks for using antd. Have a nice day !" :open="open">
+    <sue-popconfirm title="Thanks for using Sue Design. Have a nice day !" :open="open">
       <sue-button type="primary">
         Scroll The Window
       </sue-button>
@@ -32784,7 +32781,7 @@ onMounted(() => {
 
 <template>
   <div class="h-300vh w-300vw flex items-center justify-center">
-    <sue-popover content="Thanks for using antd. Have a nice day !" :open="open">
+    <sue-popover content="Thanks for using Sue Design. Have a nice day !" :open="open">
       <sue-button type="primary">
         Scroll The Window
       </sue-button>
@@ -33185,7 +33182,7 @@ const gapDegree = ref<number>(50)
 </template>
 ```
 ### 边缘形状
-通过设定 `strokeLinecap="butt"` 可以将进度条边缘的形状从闭合的圆形的圆弧调整为断口，详见 [stroke-linecap](https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-linecap)。
+通过设定 `strokeLinecap="butt"` 可以将进度条边缘的形状从闭合的圆形的圆弧调整为断口，详见 `stroke-linecap`。
 ```vue
 <template>
   <sue-flex vertical gap="small">
@@ -33483,7 +33480,7 @@ URL: https://www.ylib.design/components/qr-code-cn.md
 <script setup lang="ts">
 import { ref } from 'vue'
 
-const text = ref('https://www.@sue/design-web-vue.com')
+const text = ref('https://design.example')
 </script>
 
 <template>
@@ -33499,8 +33496,8 @@ const text = ref('https://www.@sue/design-web-vue.com')
 <template>
   <sue-qrcode
     error-level="H"
-    value="'https://www.@sue/design-web-vue.com"
-    icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+    value="https://design.example"
+    icon="/demo/logo.svg"
   />
 </template>
 ```
@@ -33508,7 +33505,7 @@ const text = ref('https://www.@sue/design-web-vue.com')
 可以通过 `status` 的值控制二维码的状态，提供了 `active`、`expired`、`loading`、`scanned` 四个值。
 ```vue
 <script setup lang="ts">
-const value = 'https://www.@sue/design-web-vue.com'
+const value = 'https://design.example'
 </script>
 
 <template>
@@ -33525,7 +33522,7 @@ const value = 'https://www.@sue/design-web-vue.com'
 import { CircleCheck, CircleX, RotateCw } from '@lucide/vue'
 <script setup lang="ts">
 
-const value = 'https://antdv-next.com'
+const value = '#'
 </script>
 
 <template>
@@ -33572,8 +33569,8 @@ const value = 'https://antdv-next.com'
 ```vue
 <template>
   <sue-space>
-    <sue-qrcode type="canvas" value="https://www.@sue/design-web-vue.com" />
-    <sue-qrcode type="svg" value="https://www.@sue/design-web-vue.com" />
+    <sue-qrcode type="canvas" value="https://design.example" />
+    <sue-qrcode type="svg" value="https://design.example" />
   </sue-space>
 </template>
 ```
@@ -33630,8 +33627,8 @@ function decline() {
     error-level="H"
     :size="size"
     :icon-size="size / 4"
-    value="https://antdv-next.com/"
-    icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+    value="https://design.example"
+    icon="/demo/logo.svg"
   />
 </template>
 ```
@@ -33647,8 +33644,8 @@ const { token } = useToken()
 
 <template>
   <sue-space>
-    <sue-qrcode value="https://www.@sue/design-web-vue.com" :color="token.colorSuccessText" />
-    <sue-qrcode value="https://www.@sue/design-web-vue.com" :color="token.colorInfoText" :bg-color="token.colorBgLayout" />
+    <sue-qrcode value="https://design.example" :color="token.colorSuccessText" />
+    <sue-qrcode value="https://design.example" :color="token.colorInfoText" :bg-color="token.colorBgLayout" />
   </sue-space>
 </template>
 ```
@@ -33691,7 +33688,7 @@ function downloadSvgQRCode() {
   <sue-space vertical>
     <sue-segmented v-model:value="renderType" :options="['canvas', 'svg']" />
     <div>
-      <sue-qrcode ref="qrcode" :type="renderType" value="https://ant.design" bg-color="rgba(255,255,255,0.5)" style="margin-bottom: 16px;" icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg" />
+      <sue-qrcode ref="qrcode" :type="renderType" value="https://design.example" bg-color="rgba(255,255,255,0.5)" style="margin-bottom: 16px;" icon="/demo/logo.svg" />
       <sue-button type="primary" @click="renderType === 'canvas' ? downloadCanvasQRCode() : downloadSvgQRCode()">
         download
       </sue-button>
@@ -33710,7 +33707,7 @@ const level = ref<QRCodeProps['errorLevel']>('M')
 </script>
 
 <template>
-  <sue-qrcode style="margin-bottom: 16px;" :error-level="level" value="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg" />
+  <sue-qrcode style="margin-bottom: 16px;" :error-level="level" value="/demo/logo.svg" />
   <sue-segmented v-model:value="level" :options="['L', 'M', 'Q', 'H']" />
 </template>
 ```
@@ -33724,7 +33721,7 @@ defineOptions({ name: 'Popover' })
 <template>
   <sue-popover>
     <template #content>
-      <sue-qrcode value="https://ant.design" :bordered="false" />
+      <sue-qrcode value="https://design.example" :bordered="false" />
     </template>
     <sue-button type="primary">
       Hover me
@@ -34644,19 +34641,19 @@ const spring = ref('spring')
     <template #labelRender="{ value }">
       <template v-if="value === 'user1'">
         <div style="padding: 4px">
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+          <sue-avatar src="/demo/avatar.svg" />
           <div>User 1</div>
         </div>
       </template>
       <template v-else-if="value === 'user2'">
         <div style="padding: 4px">
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+          <sue-avatar src="/demo/avatar.svg" />
           <div>User 2</div>
         </div>
       </template>
       <template v-else-if="value === 'user3'">
         <div style="padding: 4px">
-          <sue-avatar src="https://api.dicebear.com/7.x/miniavs/svg?seed=8" />
+          <sue-avatar src="/demo/avatar.svg" />
           <div>User 3</div>
         </div>
       </template>
@@ -35439,20 +35436,16 @@ function fetchData(val: string, callback: (data: OptionItem[]) => void) {
   }
   currentValue = val
 
-  const params = new URLSearchParams({ code: 'utf-8', q: val })
-
   const fake = () => {
-    fetch(`https://suggest.taobao.com/sug?${params.toString()}`)
-      .then(response => response.json())
-      .then(({ result }) => {
-        if (currentValue === val) {
-          const options = result.map((item: string[]) => ({
-            value: item[0],
-            label: item[0],
-          }))
-          callback(options)
-        }
-      })
+    if (currentValue !== val) {
+      return
+    }
+    callback(
+      Array.from({ length: 5 }, (_, index) => {
+        const label = `${val} option ${index + 1}`
+        return { value: label, label }
+      }),
+    )
   }
 
   if (val) {
@@ -35562,18 +35555,25 @@ const fetching = shallowRef(false)
 
 let fetchId = 0
 
+const MOCK_USERS: UserValue[] = [
+  { label: 'Alice', value: '1', avatar: '/demo/avatar.svg' },
+  { label: 'Bob', value: '2', avatar: '/demo/avatar-2.svg' },
+  { label: 'Carol', value: '3', avatar: '/demo/avatar-3.svg' },
+  { label: 'David', value: '4', avatar: '/demo/avatar.svg' },
+  { label: 'Ellen', value: '5', avatar: '/demo/avatar-2.svg' },
+]
+
 async function fetchUserList(username: string): Promise<UserValue[]> {
-  console.log('fetching user', username)
-  return fetch(`https://660d2bd96ddfa2943b33731c.mockapi.io/api/users/?search=${username}`)
-    .then(res => res.json())
-    .then((res) => {
-      const results = Array.isArray(res) ? res : []
-      return results.map((user: { name: string, id: string, avatar: string }) => ({
-        label: user.name,
-        value: user.id,
-        avatar: user.avatar,
-      }))
-    })
+  const keyword = username.toLowerCase()
+  return new Promise((resolve) => {
+    window.setTimeout(() => {
+      resolve(
+        MOCK_USERS.filter(
+          user => user.label.toLowerCase().includes(keyword) || user.value.includes(keyword),
+        ),
+      )
+    }, 240)
+  })
 }
 
 const debounceFetcher = debounce((val: string) => {
@@ -36543,7 +36543,7 @@ function showSkeleton() {
   <sue-space vertical style="width: 100%" :size="16">
     <sue-skeleton :loading="loading" active>
       <h4 style="margin-bottom: 16px">
-        Antdv Next, a design language
+        Sue Design, a design language
       </h4>
       <p>
         We supply a series of design principles, practical patterns and high quality design
@@ -37543,13 +37543,13 @@ const value = ref('leaf1')
       <sue-input style="width: 30%" default-value="26888888" />
     </sue-space-compact>
     <sue-space-compact block size="small">
-      <sue-input style="width: calc(100% - 200px)" default-value="https://ant.design" />
+      <sue-input style="width: calc(100% - 200px)" default-value="https://design.example" />
       <sue-button type="primary">
         Submit
       </sue-button>
     </sue-space-compact>
     <sue-space-compact block>
-      <sue-input style="width: calc(100% - 200px)" default-value="https://ant.design" />
+      <sue-input style="width: calc(100% - 200px)" default-value="https://design.example" />
       <sue-button type="primary">
         Submit
       </sue-button>
@@ -42523,7 +42523,7 @@ const rowSelection = computed<TableProps['rowSelection']>(() => ({
 ### 行选择
 第一列是联动的选择框。可以通过 `rowSelection.type` 属性指定选择类型，默认为 `checkbox`。
 
-> 默认点击 checkbox 触发选择行为，需要点击行触发可以参考例子：<https://codesandbox.io/s/000vqw38rl>
+> 默认点击 checkbox 触发选择行为。
 ```vue
 <script setup lang="ts">
 import type { TableProps } from '@sue/design-web-vue'
@@ -43785,7 +43785,7 @@ URL: https://www.ylib.design/components/tabs-cn.md
 
 提供平级的区域将大块内容进行收纳和展现，保持界面整洁。
 
-Antdv Next 依次提供了三级选项卡，分别用于不同的场景。
+Sue Design 依次提供了三级选项卡，分别用于不同的场景。
 
 - 卡片式的页签，提供可关闭的样式，常用于容器顶部。
 - 既可用于容器顶部，也可用于容器内部，是最通用的 Tabs。
@@ -44780,7 +44780,6 @@ const customs = ['#f50', '#2db7f5', '#87d068', '#108ee9']
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
 import type { CSSProperties } from 'vue'
-import { Plus } from '@sue/design-web-vue'
 import { theme } from '@sue/design-web-vue'
 import { ref, watch } from 'vue'
 
@@ -45091,9 +45090,9 @@ function handleClose(tagName: string) {
         Basic Tag
       </sue-tag>
       <sue-tag disabled>
-        <a href="https://ant.design">Link Tag</a>
+        <a href="#">Link Tag</a>
       </sue-tag>
-      <sue-tag disabled href="https://ant.design">
+      <sue-tag disabled href="#">
         Href Tag
       </sue-tag>
       <sue-tag disabled color="success">
@@ -46509,7 +46508,7 @@ onMounted(() => {
 
 <template>
   <div class="h-300vh w-300vw flex items-center justify-center">
-    <sue-tooltip title="Thanks for using antd. Have a nice day !" :open="open">
+    <sue-tooltip title="Thanks for using Sue Design. Have a nice day !" :open="open">
       <sue-button type="primary">
         Scroll The Window
       </sue-button>
@@ -46842,7 +46841,7 @@ const steps: TourStepItem[] = [
         <img
           draggable="false"
           alt="tour.png"
-          src="https://user-images.githubusercontent.com/5378891/197385811-55df8480-7ff4-44bd-9d43-a7dade598d70.png"
+          src="/demo/tour.svg"
         >
       </template>
     </template>
@@ -46905,7 +46904,7 @@ const steps: TourStepItem[] = [
         <img
           draggable="false"
           alt="tour.png"
-          src="https://user-images.githubusercontent.com/5378891/197385811-55df8480-7ff4-44bd-9d43-a7dade598d70.png"
+          src="/demo/tour.svg"
         >
       </template>
     </template>
@@ -47023,7 +47022,7 @@ const steps: TourStepItem[] = [
         <img
           draggable="false"
           alt="tour.png"
-          src="https://user-images.githubusercontent.com/5378891/197385811-55df8480-7ff4-44bd-9d43-a7dade598d70.png"
+          src="/demo/tour.svg"
         >
       </template>
     </template>
@@ -47301,7 +47300,7 @@ const btnProps = {
 
 const coverNode = h('img', {
   alt: 'tour.png',
-  src: 'https://user-images.githubusercontent.com/5378891/197385811-55df8480-7ff4-44bd-9d43-a7dade598d70.png',
+  src: '/demo/tour.svg',
 })
 
 const steps: TourStepItem[] = [
@@ -50749,7 +50748,7 @@ const onChange: UploadEmits['change'] = (info) => {
   <sue-upload
     v-model:file-list="fileList"
     name="file"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :headers="{
       authorization: 'authorization-text',
     }"
@@ -50767,7 +50766,7 @@ const onChange: UploadEmits['change'] = (info) => {
 ### 用户头像
 点击上传用户头像，并使用 `beforeUpload` 限制用户上传的图片格式和大小。
 
-> `beforeUpload` 的返回值可以是一个 Promise 以支持异步处理，如服务端校验等：[示例](https://upload-react-component.vercel.app/demo/before-upload#beforeupload)。
+> `beforeUpload` 的返回值可以是一个 Promise 以支持异步处理，如服务端校验等：[示例](#)。
 ```vue
 <script setup lang="ts">
 import { Loader2, Plus } from '@lucide/vue'
@@ -50830,7 +50829,7 @@ const handleChange: UploadEmits['change'] = async (info) => {
       list-type="picture-card"
       class="avatar-uploader"
       :show-upload-list="false"
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :before-upload="beforeUpload"
       @change="handleChange"
     >
@@ -50855,7 +50854,7 @@ const handleChange: UploadEmits['change'] = async (info) => {
       list-type="picture-circle"
       class="avatar-uploader"
       :show-upload-list="false"
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :before-upload="beforeUpload"
       @change="handleChange"
     >
@@ -50889,21 +50888,21 @@ const defaultFileList: UploadFile[] = [
     uid: '1',
     name: 'xxx.png',
     status: 'uploading',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
     percent: 33,
   },
   {
     uid: '2',
     name: 'yyy.png',
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
     name: 'zzz.png',
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -50916,7 +50915,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :default-file-list="defaultFileList"
     @change="handleChange"
   >
@@ -50947,32 +50946,32 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-3',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-4',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-xxx',
     percent: 50,
     name: 'image.png',
     status: 'uploading',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-5',
@@ -51016,7 +51015,7 @@ function handleAfterOpenChange(visible: boolean) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-card"
     @preview="handlePreview"
     @change="handleChange"
@@ -51060,14 +51059,14 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-xxx',
     percent: 50,
     name: 'image.png',
     status: 'uploading',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-5',
@@ -51112,7 +51111,7 @@ function handleAfterOpenChange(visible: boolean) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-circle"
     @preview="handlePreview"
     @change="handleChange"
@@ -51156,7 +51155,7 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'xxx.png',
     status: 'done',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
   },
 ])
 
@@ -51178,7 +51177,7 @@ const handleChange: UploadEmits['change'] = (info) => {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     multiple
     :file-list="fileList"
     @change="handleChange"
@@ -51225,7 +51224,7 @@ const handleDrop: UploadEmits['drop'] = (event) => {
   <sue-upload-dragger
     name="file"
     multiple
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     @change="handleChange"
     @drop="handleDrop"
   >
@@ -51268,7 +51267,7 @@ const handleChange: UploadEmits['change'] = (info) => {
   <sue-upload
     name="file"
     pastable
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :headers="{
       authorization: 'authorization-text',
     }"
@@ -51292,7 +51291,7 @@ import { Upload as UploadIcon } from '@lucide/vue'
 </script>
 
 <template>
-  <sue-upload action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload" directory>
+  <sue-upload action="/upload" directory>
     <sue-button>
       <template #icon>
         <UploadIcon  />
@@ -51316,16 +51315,10 @@ const fileList = ref<UploadFile[]>([])
 const uploading = ref(false)
 
 function handleUpload() {
-  const formData = new FormData()
-  fileList.value.forEach((file) => {
-    formData.append('files[]', file as File)
-  })
   uploading.value = true
-  fetch('https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload', {
-    method: 'POST',
-    body: formData,
+  new Promise((resolve) => {
+    window.setTimeout(resolve, 240)
   })
-    .then(res => res.json())
     .then(() => {
       fileList.value = []
       message.success('upload successfully.')
@@ -51406,7 +51399,7 @@ const handleChange: UploadEmits['change'] = (info) => {
 </template>
 ```
 ### 图片列表样式
-上传文件为图片，可展示本地缩略图。`IE8/9` 不支持浏览器本地缩略图展示（[Ref](https://developer.mozilla.org/en-US/docs/Web/API/FileReader/readAsDataURL)），可以写 `thumbUrl` 属性来代替。
+上传文件为图片，可展示本地缩略图。`IE8/9` 不支持浏览器本地缩略图展示，可以写 `thumbUrl` 属性来代替。
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
@@ -51423,8 +51416,8 @@ const defaultFileList: UploadFile[] = [
     uid: '-1',
     name: 'yyy.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
-    thumbUrl: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
+    thumbUrl: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
@@ -51436,7 +51429,7 @@ const defaultFileList: UploadFile[] = [
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture"
     :default-file-list="defaultFileList"
   >
@@ -51458,18 +51451,13 @@ import type { UploadProps } from '@sue/design-web-vue'
 
 const previewFile: UploadProps['previewFile'] = (file) => {
   console.log('Your upload file:', file)
-  return fetch('https://next.json-generator.com/api/json/get/4ytyBoLK8', {
-    method: 'POST',
-    body: file as BodyInit,
-  })
-    .then(res => res.json())
-    .then(({ thumbnail }) => thumbnail)
+  return Promise.resolve('/demo/placeholder.svg')
 }
 </script>
 
 <template>
   <sue-upload
-    action="//jsonplaceholder.typicode.com/posts/"
+    action="/upload"
     list-type="picture"
     :preview-file="previewFile"
   >
@@ -51493,7 +51481,7 @@ import { Upload as UploadIcon } from '@lucide/vue'
 <template>
   <sue-space direction="vertical" style="width: 100%" size="large">
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       list-type="picture"
       :max-count="1"
     >
@@ -51505,7 +51493,7 @@ import { Upload as UploadIcon } from '@lucide/vue'
       </sue-button>
     </sue-upload>
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       list-type="picture"
       :max-count="3"
       multiple
@@ -51547,7 +51535,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
         ctx.fillStyle = 'red'
         ctx.textBaseline = 'middle'
         ctx.font = '33px Arial'
-        ctx.fillText('Antdv Next', 20, 20)
+        ctx.fillText('Sue Design', 20, 20)
         canvas.toBlob((result) => {
           if (result) {
             resolve(result)
@@ -51564,7 +51552,7 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture"
     :before-upload="beforeUpload"
   >
@@ -51603,7 +51591,7 @@ function mockOSSData() {
   return Promise.resolve({
     dir: 'user-dir/',
     expire: '1577811661',
-    host: 'https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload',
+    host: '/upload',
     accessId: 'c2hhb2RhaG9uZw==',
     policy: 'eGl4aWhhaGFrdWt1ZGFkYQ==',
     signature: 'ZGFob25nc2hhbw==',
@@ -51700,13 +51688,13 @@ const fileList = ref<UploadFile[]>([
     uid: '-2',
     name: 'pdf.pdf',
     status: 'done',
-    url: 'http://cdn07.foxitsoftware.cn/pub/foxit/cpdf/FoxitCompanyProfile.pdf',
+    url: '/demo/sample.pdf',
   },
   {
     uid: '-3',
     name: 'doc.doc',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.doc',
+    url: '/demo/sample.doc',
   },
   {
     uid: '-4',
@@ -51788,7 +51776,7 @@ const iconRender: UploadProps['iconRender'] = (file, listType) => {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-card"
     :on-preview="handlePreview"
     :icon-render="iconRender"
@@ -51831,14 +51819,14 @@ const defaultFileList: UploadFile[] = [
     size: 1234567,
     status: 'done',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '2',
     name: 'yyy.png',
     size: 1234567,
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
@@ -51846,7 +51834,7 @@ const defaultFileList: UploadFile[] = [
     size: 1234567,
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -51871,7 +51859,7 @@ const showUploadList: UploadProps['showUploadList'] = {
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :default-file-list="defaultFileList"
     :show-upload-list="showUploadList"
     @change="handleChange"
@@ -51899,25 +51887,25 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image1.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
     name: 'image2.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-3',
     name: 'image3.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-4',
     name: 'image4.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
   {
     uid: '-5',
@@ -51961,7 +51949,7 @@ function handleDrop(overUid: string, event: DragEvent) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     @change="handleChange"
   >
     <template #itemRender="{ originNode, file }">
@@ -52010,7 +51998,7 @@ const fileList = ref<UploadFile[]>([
     uid: '-1',
     name: 'image.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
   },
 ])
 
@@ -52083,7 +52071,7 @@ async function handlePreview(file: UploadFile) {
 <template>
   <sue-upload
     v-model:file-list="fileList"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture-card"
     :before-upload="beforeUpload"
     :on-preview="handlePreview"
@@ -52124,7 +52112,7 @@ function formatPercent(percent?: number) {
 <template>
   <sue-upload
     name="file"
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     :headers="{
       authorization: 'authorization-text',
     }"
@@ -52185,21 +52173,21 @@ const defaultFileList: UploadFile[] = [
     uid: '1',
     name: 'xxx.png',
     status: 'uploading',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
     percent: 33,
   },
   {
     uid: '2',
     name: 'yyy.png',
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
     name: 'zzz.png',
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -52213,7 +52201,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 <template>
   <sue-flex gap="large" vertical>
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :classes="classes"
       :default-file-list="defaultFileList"
       :styles="stylesObject"
@@ -52227,7 +52215,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
       </sue-button>
     </sue-upload>
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :classes="classes"
       :default-file-list="defaultFileList"
       :styles="stylesFn"
@@ -52263,21 +52251,21 @@ const defaultFileList: UploadFile[] = [
     uid: '1',
     name: 'xxx.png',
     status: 'uploading',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
     percent: 33,
   },
   {
     uid: '2',
     name: 'yyy.png',
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
     name: 'zzz.png',
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -52299,7 +52287,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
     }"
   >
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :default-file-list="defaultFileList"
       @change="handleChange"
     >
@@ -52486,7 +52474,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 
 ### 为何有时 Chrome 点击 Upload 无法弹出文件选择框？ {#faq-chrome-file-picker}
 
-与 `antd` 无关，原生上传也会失败。请重启 `Chrome` 浏览器，让其完成升级工作。
+与 `Sue Design` 无关，原生上传也会失败。请重启 `Chrome` 浏览器，让其完成升级工作。
 
 <img alt="点击 Chrome 重启启动按钮" src="" width="800" />
 
@@ -52526,7 +52514,7 @@ URL: https://www.ylib.design/components/watermark-cn.md
 最简单的用法。
 ```vue
 <template>
-  <sue-watermark content="Antdv Next">
+  <sue-watermark content="Sue Design">
     <div class="h-500px" />
   </sue-watermark>
 </template>
@@ -52535,7 +52523,7 @@ URL: https://www.ylib.design/components/watermark-cn.md
 通过 `content` 设置字符串数组指定多行文字水印内容。
 ```vue
 <template>
-  <sue-watermark :content="['Antdv Next', 'Happy Working']">
+  <sue-watermark :content="['Sue Design', 'Happy Working']">
     <div class="h-500px" />
   </sue-watermark>
 </template>
@@ -52544,7 +52532,7 @@ URL: https://www.ylib.design/components/watermark-cn.md
 通过 `image` 指定图片地址。为保证图片高清且不被拉伸，请设置 width 和 height，并上传至少两倍的宽高的 logo 图片地址。
 ```vue
 <template>
-  <sue-watermark :height="30" :width="130" image="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*lkAoRbywo0oAAAAAAAAAAAAADrJ8AQ/original">
+  <sue-watermark :height="30" :width="130" image="/demo/watermark.svg">
     <div class="h-500px" />
   </sue-watermark>
 </template>
@@ -52557,7 +52545,7 @@ import type { ColorValueType, WatermarkProps } from '@sue/design-web-vue'
 import { computed, reactive } from 'vue'
 
 const formState = reactive({
-  content: 'Antdv Next',
+  content: 'Sue Design',
   color: 'rgba(0, 0, 0, 0.15)' as ColorValueType,
   fontSize: 16,
   zIndex: 11,
@@ -52603,7 +52591,7 @@ const watermarkProps = computed<WatermarkProps>(() => ({
           The light-speed iteration of the digital world makes products more complex. However,
           human consciousness and attention resources are limited. Facing this design
           contradiction, the pursuit of natural interaction will be the consistent direction of
-          Ant Design.
+          Sue Design.
         </sue-editable-paragraph>
         <sue-editable-paragraph>
           Natural user cognition: According to cognitive psychology, about 80% of external
@@ -52626,7 +52614,7 @@ const watermarkProps = computed<WatermarkProps>(() => ({
       <img
         draggable="false"
         style="z-index: 10; width: 100%; max-width: 800px; position: relative;"
-        src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*zx7LTI_ECSAAAAAAAAAAAABkARQnAQ"
+        src="/demo/cover.svg"
         alt="img"
       >
     </sue-watermark>
@@ -52701,7 +52689,7 @@ const placeholderStyle = {
       Not Show in Drawer
     </sue-button>
   </sue-flex>
-  <sue-watermark content="Antdv Next">
+  <sue-watermark content="Sue Design">
     <sue-modal
       v-model:open="showModal"
       destroy-on-hidden
@@ -52724,7 +52712,7 @@ const placeholderStyle = {
       </div>
     </sue-drawer>
   </sue-watermark>
-  <sue-watermark content="Antdv Next" :inherit="false">
+  <sue-watermark content="Sue Design" :inherit="false">
     <sue-drawer
       v-model:open="showDrawer2"
       destroy-on-hidden
@@ -52792,7 +52780,7 @@ const placeholderStyle = {
   <sue-watermark
     :height="30"
     :width="130"
-    content="Antdv Next"
+    content="Sue Design"
     image="https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*lkAoRbywo0oAAAAAAAAAAAAADrJ8AQ/original"
   >
     <div style="height: 500px" />
@@ -52847,6 +52835,6 @@ Title: 组件总览
 URL: https://www.ylib.design/components/overview-cn.md
 ---
 
-`antd` 为 Web 应用提供了丰富的基础 UI 组件，我们还将持续探索企业级应用的最佳 UI 实践。
+`Sue Design` 为 Web 应用提供了丰富的基础 UI 组件，我们还将持续探索企业级应用的最佳 UI 实践。
 
 <ComponentOverview></ComponentOverview>

@@ -56,7 +56,7 @@ const App: React.FC = () => {
         items={[
           {
             key: 'semantic-message-1',
-            content: 'Hello, Ant Design!',
+            content: 'Hello, Sue Design!',
             type: 'success',
             duration: false,
           },

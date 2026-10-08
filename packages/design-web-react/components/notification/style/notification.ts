@@ -121,8 +121,6 @@ export const genListItemSharedStyle = (
 
     // ============================= Icon =============================
     // Icon & color style in different selector level
-    // https://github.com/ant-design/ant-design/issues/16503
-    // https://github.com/ant-design/ant-design/issues/15512
     [`${noticeCls}-icon`]: {
       flex: 'none',
       fontSize: varRef('icon-font-size'),

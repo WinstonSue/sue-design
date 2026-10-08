@@ -3,19 +3,19 @@
 exports[`renders components/image/demo/basic.tsx extend context correctly 1`] = `
 <div
   aria-label="basic"
-  class="ant-image css-var-test-id ant-image-css-var"
+  class="sue-image css-var-test-id sue-image-css-var"
   role="button"
   style="width: 200px;"
   tabindex="0"
 >
   <img
     alt="basic"
-    class="ant-image-img"
+    class="sue-image-img"
     src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
     width="200"
   />
   <div
-    class="ant-image-cover ant-image-cover-center"
+    class="sue-image-cover sue-image-cover-center"
   />
 </div>
 `;
@@ -26,36 +26,36 @@ exports[`renders components/image/demo/component-token.tsx extend context correc
 Array [
   <div
     aria-label="svg image"
-    class="ant-image css-var-test-id ant-image-css-var"
+    class="sue-image css-var-test-id sue-image-css-var"
     role="button"
     style="width: 150px;"
     tabindex="0"
   >
     <img
       alt="svg image"
-      class="ant-image-img"
+      class="sue-image-img"
       src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
       width="150"
     />
     <div
-      class="ant-image-cover ant-image-cover-center"
+      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
   <div
     aria-label="basic image"
-    class="ant-image css-var-test-id ant-image-css-var"
+    class="sue-image css-var-test-id sue-image-css-var"
     role="button"
     style="width: 150px;"
     tabindex="0"
   >
     <img
       alt="basic image"
-      class="ant-image-img"
+      class="sue-image-img"
       src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
       width="150"
     />
     <div
-      class="ant-image-cover ant-image-cover-center"
+      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
 ]
@@ -68,31 +68,31 @@ Array [
   <div>
     scaleStep: 
     <div
-      class="ant-input-number ant-input-number-mode-input css-var-test-id ant-input-number-css-var ant-input-number-outlined"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     >
       <input
         aria-valuemax="5"
         aria-valuemin="0.1"
         aria-valuenow="0.5"
         autocomplete="off"
-        class="ant-input-number-input"
+        class="sue-input-number-input"
         role="spinbutton"
         step="0.1"
         value="0.5"
       />
       <div
-        class="ant-input-number-actions"
+        class="sue-input-number-actions"
       >
         <span
           aria-disabled="false"
           aria-label="Increase Value"
-          class="ant-input-number-action ant-input-number-action-up"
+          class="sue-input-number-action sue-input-number-action-up"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -113,13 +113,13 @@ Array [
         <span
           aria-disabled="false"
           aria-label="Decrease Value"
-          class="ant-input-number-action ant-input-number-action-down"
+          class="sue-input-number-action sue-input-number-action-down"
           role="button"
           unselectable="on"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -142,7 +142,7 @@ Array [
   </div>,
   <br />,
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
   >
     <span>
@@ -151,20 +151,20 @@ Array [
   </button>,
   <div
     aria-label="basic image"
-    class="ant-image css-var-test-id ant-image-css-var"
+    class="sue-image css-var-test-id sue-image-css-var"
     role="button"
     style="width: 200px;"
     tabindex="0"
   >
     <img
       alt="basic image"
-      class="ant-image-img"
+      class="sue-image-img"
       src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
       style="display: none;"
       width="200"
     />
     <div
-      class="ant-image-cover ant-image-cover-center"
+      class="sue-image-cover sue-image-cover-center"
       style="display: none;"
     />
   </div>,
@@ -175,37 +175,37 @@ exports[`renders components/image/demo/controlled-preview.tsx extend context cor
 
 exports[`renders components/image/demo/coverPlacement.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center css-var-test-id"
   style="column-gap: 16px; row-gap: 16px;"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
       aria-label="basic image"
-      class="ant-image css-var-test-id ant-image-css-var"
+      class="sue-image css-var-test-id sue-image-css-var"
       role="button"
       style="width: 96px;"
       tabindex="0"
     >
       <img
         alt="basic image"
-        class="ant-image-img"
+        class="sue-image-img"
         src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
         width="96"
       />
       <div
-        class="ant-image-cover ant-image-cover-center"
+        class="sue-image-cover sue-image-cover-center"
       >
         <div
-          class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+          class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
         >
           <div
-            class="ant-space-item"
+            class="sue-space-item"
           >
             <span
               aria-label="zoom-in"
-              class="anticon anticon-zoom-in"
+              class="sue-icon sue-icon-zoom-in"
               role="img"
             >
               <svg
@@ -224,7 +224,7 @@ exports[`renders components/image/demo/coverPlacement.tsx extend context correct
             </span>
           </div>
           <div
-            class="ant-space-item"
+            class="sue-space-item"
           >
             center
           </div>
@@ -233,33 +233,33 @@ exports[`renders components/image/demo/coverPlacement.tsx extend context correct
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
       aria-label="image"
-      class="ant-image css-var-test-id ant-image-css-var"
+      class="sue-image css-var-test-id sue-image-css-var"
       role="button"
       style="width: 96px;"
       tabindex="0"
     >
       <img
         alt="image"
-        class="ant-image-img"
+        class="sue-image-img"
         src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
         width="96"
       />
       <div
-        class="ant-image-cover ant-image-cover-top"
+        class="sue-image-cover sue-image-cover-top"
       >
         <div
-          class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+          class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
         >
           <div
-            class="ant-space-item"
+            class="sue-space-item"
           >
             <span
               aria-label="zoom-in"
-              class="anticon anticon-zoom-in"
+              class="sue-icon sue-icon-zoom-in"
               role="img"
             >
               <svg
@@ -278,7 +278,7 @@ exports[`renders components/image/demo/coverPlacement.tsx extend context correct
             </span>
           </div>
           <div
-            class="ant-space-item"
+            class="sue-space-item"
           >
             top
           </div>
@@ -287,33 +287,33 @@ exports[`renders components/image/demo/coverPlacement.tsx extend context correct
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
       aria-label="image"
-      class="ant-image css-var-test-id ant-image-css-var"
+      class="sue-image css-var-test-id sue-image-css-var"
       role="button"
       style="width: 96px;"
       tabindex="0"
     >
       <img
         alt="image"
-        class="ant-image-img"
+        class="sue-image-img"
         src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
         width="96"
       />
       <div
-        class="ant-image-cover ant-image-cover-bottom"
+        class="sue-image-cover sue-image-cover-bottom"
       >
         <div
-          class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+          class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
         >
           <div
-            class="ant-space-item"
+            class="sue-space-item"
           >
             <span
               aria-label="zoom-in"
-              class="anticon anticon-zoom-in"
+              class="sue-icon sue-icon-zoom-in"
               role="img"
             >
               <svg
@@ -332,7 +332,7 @@ exports[`renders components/image/demo/coverPlacement.tsx extend context correct
             </span>
           </div>
           <div
-            class="ant-space-item"
+            class="sue-space-item"
           >
             bottom
           </div>
@@ -348,21 +348,21 @@ exports[`renders components/image/demo/coverPlacement.tsx extend context correct
 exports[`renders components/image/demo/fallback.tsx extend context correctly 1`] = `
 <div
   aria-label="basic image"
-  class="ant-image css-var-test-id ant-image-css-var"
+  class="sue-image css-var-test-id sue-image-css-var"
   role="button"
   style="width: 200px; height: 200px;"
   tabindex="0"
 >
   <img
     alt="basic image"
-    class="ant-image-img"
+    class="sue-image-img"
     height="200"
     src="error"
     style="height: 200px;"
     width="200"
   />
   <div
-    class="ant-image-cover ant-image-cover-center"
+    class="sue-image-cover sue-image-cover-center"
   />
 </div>
 `;
@@ -372,19 +372,19 @@ exports[`renders components/image/demo/fallback.tsx extend context correctly 2`]
 exports[`renders components/image/demo/imageRender.tsx extend context correctly 1`] = `
 <div
   aria-label="basic image"
-  class="ant-image css-var-test-id ant-image-css-var"
+  class="sue-image css-var-test-id sue-image-css-var"
   role="button"
   style="width: 200px;"
   tabindex="0"
 >
   <img
     alt="basic image"
-    class="ant-image-img"
+    class="sue-image-img"
     src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
     width="200"
   />
   <div
-    class="ant-image-cover ant-image-cover-center"
+    class="sue-image-cover sue-image-cover-center"
   />
 </div>
 `;
@@ -393,32 +393,32 @@ exports[`renders components/image/demo/imageRender.tsx extend context correctly 
 
 exports[`renders components/image/demo/mask.tsx extend context correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
       aria-label="blur preview"
-      class="ant-image css-var-test-id ant-image-css-var"
+      class="sue-image css-var-test-id sue-image-css-var"
       role="button"
       style="width: 100px;"
       tabindex="0"
     >
       <img
         alt="blur preview"
-        class="ant-image-img"
+        class="sue-image-img"
         src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
         width="100"
       />
       <div
-        class="ant-image-cover ant-image-cover-center"
+        class="sue-image-cover sue-image-cover-center"
       >
         <div
-          class="ant-space ant-space-vertical ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+          class="sue-space sue-space-vertical sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
         >
           <div
-            class="ant-space-item"
+            class="sue-space-item"
           >
             blur
           </div>
@@ -427,29 +427,29 @@ exports[`renders components/image/demo/mask.tsx extend context correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
       aria-label="Dimmed mask preview"
-      class="ant-image css-var-test-id ant-image-css-var"
+      class="sue-image css-var-test-id sue-image-css-var"
       role="button"
       style="width: 100px;"
       tabindex="0"
     >
       <img
         alt="Dimmed mask preview"
-        class="ant-image-img"
+        class="sue-image-img"
         src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
         width="100"
       />
       <div
-        class="ant-image-cover ant-image-cover-center"
+        class="sue-image-cover sue-image-cover-center"
       >
         <div
-          class="ant-space ant-space-vertical ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+          class="sue-space sue-space-vertical sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
         >
           <div
-            class="ant-space-item"
+            class="sue-space-item"
           >
             Dimmed mask
           </div>
@@ -458,29 +458,29 @@ exports[`renders components/image/demo/mask.tsx extend context correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
       aria-label="No mask preview"
-      class="ant-image css-var-test-id ant-image-css-var"
+      class="sue-image css-var-test-id sue-image-css-var"
       role="button"
       style="width: 100px;"
       tabindex="0"
     >
       <img
         alt="No mask preview"
-        class="ant-image-img"
+        class="sue-image-img"
         src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
         width="100"
       />
       <div
-        class="ant-image-cover ant-image-cover-center"
+        class="sue-image-cover sue-image-cover-center"
       >
         <div
-          class="ant-space ant-space-vertical ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+          class="sue-space sue-space-vertical sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
         >
           <div
-            class="ant-space-item"
+            class="sue-space-item"
           >
             No mask
           </div>
@@ -495,7 +495,7 @@ exports[`renders components/image/demo/mask.tsx extend context correctly 2`] = `
 
 exports[`renders components/image/demo/nested.tsx extend context correctly 1`] = `
 <button
-  class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
   type="button"
 >
   <span>
@@ -509,12 +509,12 @@ exports[`renders components/image/demo/nested.tsx extend context correctly 2`] =
 exports[`renders components/image/demo/placeholder.tsx extend context correctly 1`] = `
 Array [
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap"
     style="gap: 16px;"
   >
     <div
       aria-busy="true"
-      class="ant-image ant-image-progress-wrapper css-var-test-id ant-image-css-var"
+      class="sue-image sue-image-progress-wrapper css-var-test-id sue-image-css-var"
       style="width: 200px; height: 200px; border-radius: 8px;"
     >
       <span
@@ -525,18 +525,18 @@ Array [
         Loading
       </span>
       <div
-        class="ant-image-progress-ink-1"
+        class="sue-image-progress-ink-1"
       />
       <div
-        class="ant-image-progress-ink-2"
+        class="sue-image-progress-ink-2"
       />
       <div
-        class="ant-image-progress-content"
+        class="sue-image-progress-content"
       />
     </div>
     <div
       aria-busy="true"
-      class="ant-image ant-image-progress-wrapper css-var-test-id ant-image-css-var"
+      class="sue-image sue-image-progress-wrapper css-var-test-id sue-image-css-var"
       style="width: 200px; height: 200px; border-radius: 8px;"
     >
       <span
@@ -547,13 +547,13 @@ Array [
         Loading
       </span>
       <div
-        class="ant-image-progress-ink-1"
+        class="sue-image-progress-ink-1"
       />
       <div
-        class="ant-image-progress-ink-2"
+        class="sue-image-progress-ink-2"
       />
       <div
-        class="ant-image-progress-content"
+        class="sue-image-progress-content"
       >
         loading...
       </div>
@@ -563,25 +563,25 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
-      class="ant-image ant-image-progress-wrapper css-var-test-id ant-image-css-var"
+      class="sue-image sue-image-progress-wrapper css-var-test-id sue-image-css-var"
       role="progressbar"
       style="width: 200px; height: 200px; border-radius: 8px;"
     >
       <div
-        class="ant-image-progress-ink-1"
+        class="sue-image-progress-ink-1"
       />
       <div
-        class="ant-image-progress-ink-2"
+        class="sue-image-progress-ink-2"
       />
       <div
-        class="ant-image-progress-content"
+        class="sue-image-progress-content"
       >
         <div
-          class="ant-image-progress-rail"
+          class="sue-image-progress-rail"
           style="--progress-percent: 50%;"
         />
         <div
-          class="ant-image-progress-indicator"
+          class="sue-image-progress-indicator"
         >
           50%
         </div>
@@ -592,21 +592,21 @@ Array [
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="75"
-      class="ant-image ant-image-progress-wrapper css-var-test-id ant-image-css-var"
+      class="sue-image sue-image-progress-wrapper css-var-test-id sue-image-css-var"
       role="progressbar"
       style="width: 200px; height: 200px; border-radius: 8px;"
     >
       <div
-        class="ant-image-progress-ink-1"
+        class="sue-image-progress-ink-1"
       />
       <div
-        class="ant-image-progress-ink-2"
+        class="sue-image-progress-ink-2"
       />
       <div
-        class="ant-image-progress-content"
+        class="sue-image-progress-content"
       >
         <div
-          class="ant-image-progress-rail"
+          class="sue-image-progress-rail"
           style="--progress-percent: 75%;"
         />
         <div
@@ -618,15 +618,15 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-flex css-var-test-id ant-flex-wrap-wrap"
+    class="sue-flex css-var-test-id sue-flex-wrap-wrap"
     style="margin-top: 16px; gap: 16px;"
   >
     <div
-      class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+      class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
       style="gap: 8px;"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span>
@@ -635,14 +635,14 @@ Array [
       </button>
       <div
         aria-label="basic image"
-        class="ant-image css-var-test-id ant-image-css-var"
+        class="sue-image css-var-test-id sue-image-css-var"
         role="button"
         style="width: 200px; height: 200px; border-radius: 8px;"
         tabindex="0"
       >
         <img
           alt="basic image"
-          class="ant-image-img"
+          class="sue-image-img"
           height="200"
           src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?1479772800000"
           style="height: 200px; border-radius: 8px;"
@@ -650,24 +650,24 @@ Array [
         />
         <div
           aria-hidden="true"
-          class="ant-image-placeholder"
+          class="sue-image-placeholder"
         >
           <div
             style="width: 100%; height: 100%; background: rgba(255, 255, 255, 0.3); border-radius: 8px;"
           />
         </div>
         <div
-          class="ant-image-cover ant-image-cover-center"
+          class="sue-image-cover sue-image-cover-center"
           style="border-radius: 8px;"
         />
       </div>
     </div>
     <div
-      class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+      class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
       style="gap: 8px;"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid"
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
         type="button"
       >
         <span>
@@ -679,21 +679,21 @@ Array [
         aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="0"
-        class="ant-image ant-image-progress-wrapper css-var-test-id ant-image-css-var"
+        class="sue-image sue-image-progress-wrapper css-var-test-id sue-image-css-var"
         role="progressbar"
         style="width: 200px; height: 200px; border-radius: 8px;"
       >
         <div
-          class="ant-image-progress-ink-1"
+          class="sue-image-progress-ink-1"
         />
         <div
-          class="ant-image-progress-ink-2"
+          class="sue-image-progress-ink-2"
         />
         <div
-          class="ant-image-progress-content"
+          class="sue-image-progress-content"
         >
           <div
-            class="ant-image-progress-rail"
+            class="sue-image-progress-rail"
             style="--progress-percent: 0%;"
           />
           <div
@@ -714,36 +714,36 @@ exports[`renders components/image/demo/preview-group.tsx extend context correctl
 Array [
   <div
     aria-label="svg image"
-    class="ant-image css-var-test-id ant-image-css-var"
+    class="sue-image css-var-test-id sue-image-css-var"
     role="button"
     style="width: 200px;"
     tabindex="0"
   >
     <img
       alt="svg image"
-      class="ant-image-img"
+      class="sue-image-img"
       src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
       width="200"
     />
     <div
-      class="ant-image-cover ant-image-cover-center"
+      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
   <div
     aria-label="svg image"
-    class="ant-image css-var-test-id ant-image-css-var"
+    class="sue-image css-var-test-id sue-image-css-var"
     role="button"
     style="width: 200px;"
     tabindex="0"
   >
     <img
       alt="svg image"
-      class="ant-image-img"
+      class="sue-image-img"
       src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
       width="200"
     />
     <div
-      class="ant-image-cover ant-image-cover-center"
+      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
 ]
@@ -755,53 +755,53 @@ exports[`renders components/image/demo/preview-group-top-progress.tsx extend con
 Array [
   <div
     aria-label="svg image"
-    class="ant-image css-var-test-id ant-image-css-var"
+    class="sue-image css-var-test-id sue-image-css-var"
     role="button"
     style="width: 150px;"
     tabindex="0"
   >
     <img
       alt="svg image"
-      class="ant-image-img"
+      class="sue-image-img"
       src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
       width="150"
     />
     <div
-      class="ant-image-cover ant-image-cover-center"
+      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
   <div
     aria-label="svg image"
-    class="ant-image css-var-test-id ant-image-css-var"
+    class="sue-image css-var-test-id sue-image-css-var"
     role="button"
     style="width: 150px;"
     tabindex="0"
   >
     <img
       alt="svg image"
-      class="ant-image-img"
+      class="sue-image-img"
       src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
       width="150"
     />
     <div
-      class="ant-image-cover ant-image-cover-center"
+      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
   <div
     aria-label="svg image"
-    class="ant-image css-var-test-id ant-image-css-var"
+    class="sue-image css-var-test-id sue-image-css-var"
     role="button"
     style="width: 150px;"
     tabindex="0"
   >
     <img
       alt="svg image"
-      class="ant-image-img"
+      class="sue-image-img"
       src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
       width="150"
     />
     <div
-      class="ant-image-cover ant-image-cover-center"
+      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
 ]
@@ -812,19 +812,19 @@ exports[`renders components/image/demo/preview-group-top-progress.tsx extend con
 exports[`renders components/image/demo/preview-group-visible.tsx extend context correctly 1`] = `
 <div
   aria-label="webp image"
-  class="ant-image css-var-test-id ant-image-css-var"
+  class="sue-image css-var-test-id sue-image-css-var"
   role="button"
   style="width: 200px;"
   tabindex="0"
 >
   <img
     alt="webp image"
-    class="ant-image-img"
+    class="sue-image-img"
     src="https://gw.alipayobjects.com/zos/antfincdn/LlvErxo8H9/photo-1503185912284-5271ff81b9a8.webp"
     width="200"
   />
   <div
-    class="ant-image-cover ant-image-cover-center"
+    class="sue-image-cover sue-image-cover-center"
   />
 </div>
 `;
@@ -834,21 +834,21 @@ exports[`renders components/image/demo/preview-group-visible.tsx extend context 
 exports[`renders components/image/demo/preview-imgInfo.tsx extend context correctly 1`] = `
 <div
   aria-label="test"
-  class="ant-image css-var-test-id ant-image-css-var"
+  class="sue-image css-var-test-id sue-image-css-var"
   role="button"
   style="width: 200px; height: 200px;"
   tabindex="0"
 >
   <img
     alt="test"
-    class="ant-image-img"
+    class="sue-image-img"
     height="200px"
     src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
     style="height: 200px;"
     width="200px"
   />
   <div
-    class="ant-image-cover ant-image-cover-center"
+    class="sue-image-cover sue-image-cover-center"
   />
 </div>
 `;
@@ -858,29 +858,29 @@ exports[`renders components/image/demo/preview-imgInfo.tsx extend context correc
 exports[`renders components/image/demo/preview-mask.tsx extend context correctly 1`] = `
 <div
   aria-label="basic image"
-  class="ant-image css-var-test-id ant-image-css-var"
+  class="sue-image css-var-test-id sue-image-css-var"
   role="button"
   style="width: 96px;"
   tabindex="0"
 >
   <img
     alt="basic image"
-    class="ant-image-img"
+    class="sue-image-img"
     src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
     width="96"
   />
   <div
-    class="ant-image-cover ant-image-cover-center"
+    class="sue-image-cover sue-image-cover-center"
   >
     <div
-      class="ant-space ant-space-vertical ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+      class="sue-space sue-space-vertical sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     >
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         <span
           aria-label="zoom-in"
-          class="anticon anticon-zoom-in"
+          class="sue-icon sue-icon-zoom-in"
           role="img"
         >
           <svg
@@ -899,7 +899,7 @@ exports[`renders components/image/demo/preview-mask.tsx extend context correctly
         </span>
       </div>
       <div
-        class="ant-space-item"
+        class="sue-space-item"
       >
         Preview
       </div>
@@ -913,19 +913,19 @@ exports[`renders components/image/demo/preview-mask.tsx extend context correctly
 exports[`renders components/image/demo/previewSrc.tsx extend context correctly 1`] = `
 <div
   aria-label="basic image"
-  class="ant-image css-var-test-id ant-image-css-var"
+  class="sue-image css-var-test-id sue-image-css-var"
   role="button"
   style="width: 200px;"
   tabindex="0"
 >
   <img
     alt="basic image"
-    class="ant-image-img"
+    class="sue-image-img"
     src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
     width="200"
   />
   <div
-    class="ant-image-cover ant-image-cover-center"
+    class="sue-image-cover sue-image-cover-center"
   />
 </div>
 `;
@@ -934,42 +934,42 @@ exports[`renders components/image/demo/previewSrc.tsx extend context correctly 2
 
 exports[`renders components/image/demo/style-class.tsx extend context correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-gap-medium"
+  class="sue-flex css-var-test-id sue-flex-gap-medium"
 >
   <div
     aria-label="Example image"
-    class="ant-image css-var-test-id ant-image-css-var acss-1tjmp0k"
+    class="sue-image css-var-test-id sue-image-css-var acss-1tjmp0k"
     role="button"
     style="width: 160px;"
     tabindex="0"
   >
     <img
       alt="Example image"
-      class="ant-image-img"
+      class="sue-image-img"
       src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
       style="border-radius: 4px;"
       width="160"
     />
     <div
-      class="ant-image-cover ant-image-cover-center"
+      class="sue-image-cover sue-image-cover-center"
     />
   </div>
   <div
     aria-label="Example image"
-    class="ant-image css-var-test-id ant-image-css-var acss-1tjmp0k"
+    class="sue-image css-var-test-id sue-image-css-var acss-1tjmp0k"
     role="button"
     style="width: 160px; border: 2px solid rgb(165, 148, 249); border-radius: 8px; padding: 4px; transition: all 0.3s ease;"
     tabindex="0"
   >
     <img
       alt="Example image"
-      class="ant-image-img"
+      class="sue-image-img"
       src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
       style="border-radius: 4px; filter: grayscale(50%);"
       width="160"
     />
     <div
-      class="ant-image-cover ant-image-cover-center"
+      class="sue-image-cover sue-image-cover-center"
     />
   </div>
 </div>
@@ -981,36 +981,36 @@ exports[`renders components/image/demo/toolbarRender.tsx extend context correctl
 Array [
   <div
     aria-label="image-0"
-    class="ant-image css-var-test-id ant-image-css-var"
+    class="sue-image css-var-test-id sue-image-css-var"
     role="button"
     style="width: 200px;"
     tabindex="0"
   >
     <img
       alt="image-0"
-      class="ant-image-img"
+      class="sue-image-img"
       src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
       width="200"
     />
     <div
-      class="ant-image-cover ant-image-cover-center"
+      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
   <div
     aria-label="image-1"
-    class="ant-image css-var-test-id ant-image-css-var"
+    class="sue-image css-var-test-id sue-image-css-var"
     role="button"
     style="width: 200px;"
     tabindex="0"
   >
     <img
       alt="image-1"
-      class="ant-image-img"
+      class="sue-image-img"
       src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
       width="200"
     />
     <div
-      class="ant-image-cover ant-image-cover-center"
+      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
 ]

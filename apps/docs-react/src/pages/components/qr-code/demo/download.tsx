@@ -36,10 +36,10 @@ const App: React.FC = () => {
       <div>
         <QRCode
           type={renderType}
-          value="https://ant.design/"
+          value="https://design.example"
           bgColor="rgba(255,255,255,0.5)"
           style={{ marginBottom: 16 }}
-          icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+          icon="/demo/logo.svg"
         />
         <Button
           type="primary"

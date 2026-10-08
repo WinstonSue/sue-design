@@ -18,12 +18,12 @@ function setRandom() {
 
 <template>
   <sue-space :size="12">
-    <sue-image :width="200" alt="basic image" :src="`https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?${random}`">
+    <sue-image :width="200" alt="basic image" :src="`/demo/placeholder.svg`">
       <template #placeholder>
         <sue-image
           :preview="false"
           alt="placeholder image"
-          src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+          src="/demo/placeholder.svg"
           :width="200"
         />
       </template>

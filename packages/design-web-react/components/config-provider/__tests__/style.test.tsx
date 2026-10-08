@@ -77,7 +77,7 @@ describe('ConfigProvider support style and className props', () => {
         </Space>
       </ConfigProvider>,
     );
-    expect(container.querySelector('.ant-space-item')).toHaveClass('test-classNames');
+    expect(container.querySelector('.sue-space-item')).toHaveClass('test-classNames');
   });
 
   it('Should Space className works', () => {
@@ -93,7 +93,7 @@ describe('ConfigProvider support style and className props', () => {
         </Space>
       </ConfigProvider>,
     );
-    expect(container.querySelector('.ant-space')).toHaveClass('test-classNames');
+    expect(container.querySelector('.sue-space')).toHaveClass('test-classNames');
   });
 
   it('Should Space styles works', () => {
@@ -113,7 +113,7 @@ describe('ConfigProvider support style and className props', () => {
         </Space>
       </ConfigProvider>,
     );
-    expect(container.querySelector('.ant-space-item')).toHaveStyle('color: rgb(255, 0, 0)');
+    expect(container.querySelector('.sue-space-item')).toHaveStyle('color: rgb(255, 0, 0)');
   });
 
   it('Should Space style works', () => {
@@ -131,7 +131,7 @@ describe('ConfigProvider support style and className props', () => {
         </Space>
       </ConfigProvider>,
     );
-    expect(container.querySelector('.ant-space')).toHaveStyle('color: rgb(255, 0, 0)');
+    expect(container.querySelector('.sue-space')).toHaveStyle('color: rgb(255, 0, 0)');
   });
 
   it('Should Divider className works', () => {
@@ -144,7 +144,7 @@ describe('ConfigProvider support style and className props', () => {
         <Divider />
       </ConfigProvider>,
     );
-    expect(container.querySelector('.ant-divider')).toHaveClass('config-provider-className');
+    expect(container.querySelector('.sue-divider')).toHaveClass('config-provider-className');
   });
 
   it('Should Divider style works', () => {
@@ -160,7 +160,7 @@ describe('ConfigProvider support style and className props', () => {
         <Divider />
       </ConfigProvider>,
     );
-    expect(container.querySelector('.ant-divider'))?.toHaveStyle({
+    expect(container.querySelector('.sue-divider'))?.toHaveStyle({
       color: 'rgb(255, 0, 0)',
       height: '80px',
     });
@@ -174,7 +174,7 @@ describe('ConfigProvider support style and className props', () => {
           style: { color: 'rgb(255, 0, 0)' },
         }}
       >
-        <Watermark content="Ant Design">
+        <Watermark content="Sue Design">
           <div style={{ height: 500 }} />
         </Watermark>
       </ConfigProvider>,
@@ -196,8 +196,8 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    const selectors = '.ant-drawer-section .ant-drawer-close .cp-test-close-icon';
-    expect(document.querySelector('.ant-drawer-section')).toHaveClass('test-class');
+    const selectors = '.sue-drawer-section .sue-drawer-close .cp-test-close-icon';
+    expect(document.querySelector('.sue-drawer-section')).toHaveClass('test-class');
     expect(document.querySelector<HTMLSpanElement>(selectors)).toBeTruthy();
   });
 
@@ -215,7 +215,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    const selectors = '.ant-drawer-section .ant-drawer-close .cp-test-close-icon';
+    const selectors = '.sue-drawer-section .sue-drawer-close .cp-test-close-icon';
     expect(document.querySelector<HTMLSpanElement>(selectors)).toBeTruthy();
     expect(document.querySelector('*[aria-label="Close Btn"]')).toBeTruthy();
   });
@@ -231,7 +231,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(document.querySelector('.ant-drawer-section')).toHaveStyle(
+    expect(document.querySelector('.sue-drawer-section')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px;',
     );
   });
@@ -317,7 +317,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    const element = container.querySelector<HTMLElement>('.ant-cascader');
+    const element = container.querySelector<HTMLElement>('.sue-cascader');
     expect(element).toHaveClass('cp-cascader');
     expect(element).toHaveStyle({ backgroundColor: 'rgba(255, 0, 0, 1)' });
   });
@@ -340,7 +340,7 @@ describe('ConfigProvider support style and className props', () => {
         <Collapse items={items} />
       </ConfigProvider>,
     );
-    expect(container.querySelector('.ant-collapse')).toHaveClass('test-class');
+    expect(container.querySelector('.sue-collapse')).toHaveClass('test-class');
     expect(container.querySelector<HTMLSpanElement>('.cp-test-icon')).toBeTruthy();
   });
 
@@ -362,7 +362,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-collapse')).toHaveStyle(
+    expect(container.querySelector('.sue-collapse')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px;',
     );
   });
@@ -378,7 +378,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-skeleton')).toHaveClass('test-class');
+    expect(container.querySelector('.sue-skeleton')).toHaveClass('test-class');
   });
 
   it('Should Skeleton style works', () => {
@@ -392,7 +392,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-skeleton')).toHaveStyle(
+    expect(container.querySelector('.sue-skeleton')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px;',
     );
   });
@@ -429,27 +429,27 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    const rootElement = container.querySelector('.ant-skeleton');
+    const rootElement = container.querySelector('.sue-skeleton');
     expect(rootElement).toHaveStyle(rootStyle);
     expect(rootElement).toHaveClass(customClassNames.root);
 
-    const headerElement = container.querySelector('.ant-skeleton-header');
+    const headerElement = container.querySelector('.sue-skeleton-header');
     expect(headerElement).toHaveStyle(headerStyle);
     expect(headerElement).toHaveClass(customClassNames.header);
 
-    const sectionElement = container.querySelector('.ant-skeleton-section');
+    const sectionElement = container.querySelector('.sue-skeleton-section');
     expect(sectionElement).toHaveStyle(sectionStyle);
     expect(sectionElement).toHaveClass(customClassNames.section);
 
-    const avatarElement = container.querySelector('.ant-skeleton-avatar');
+    const avatarElement = container.querySelector('.sue-skeleton-avatar');
     expect(avatarElement).toHaveStyle(avatarStyle);
     expect(avatarElement).toHaveClass(customClassNames.avatar);
 
-    const titleElement = container.querySelector('.ant-skeleton-title');
+    const titleElement = container.querySelector('.sue-skeleton-title');
     expect(titleElement).toHaveStyle(titleStyle);
     expect(titleElement).toHaveClass(customClassNames.title);
 
-    const paragraphElement = container.querySelector('.ant-skeleton-paragraph');
+    const paragraphElement = container.querySelector('.sue-skeleton-paragraph');
     expect(paragraphElement).toHaveStyle(paragraphStyle);
     expect(paragraphElement).toHaveClass(customClassNames.paragraph);
   });
@@ -462,7 +462,7 @@ describe('ConfigProvider support style and className props', () => {
         <Spin />
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLDivElement>('.ant-spin');
+    const element = container.querySelector<HTMLDivElement>('.sue-spin');
     expect(element).toHaveClass('config-provider-spin');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
   });
@@ -478,7 +478,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-statistic')).toHaveClass('test-class');
+    expect(container.querySelector('.sue-statistic')).toHaveClass('test-class');
   });
 
   it('Should Statistic style works', () => {
@@ -492,7 +492,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-statistic')).toHaveStyle(
+    expect(container.querySelector('.sue-statistic')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px;',
     );
   });
@@ -508,7 +508,7 @@ describe('ConfigProvider support style and className props', () => {
         <Segmented options={['Daily', 'Weekly', 'Monthly', 'Quarterly', 'Yearly']} />
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLDivElement>('.ant-segmented');
+    const element = container.querySelector<HTMLDivElement>('.sue-segmented');
     expect(element).toHaveClass('config-provider-segmented');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
   });
@@ -526,7 +526,7 @@ describe('ConfigProvider support style and className props', () => {
         />
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLDivElement>('.ant-select');
+    const element = container.querySelector<HTMLDivElement>('.sue-select');
     expect(element).toHaveClass('cp-select');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
   });
@@ -542,7 +542,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    const element = container.querySelector<HTMLDivElement>('.ant-form');
+    const element = container.querySelector<HTMLDivElement>('.sue-form');
     expect(element).toHaveClass('cp-form');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
   });
@@ -559,12 +559,12 @@ describe('ConfigProvider support style and className props', () => {
         <Image src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png" />
       </ConfigProvider>,
     );
-    const element = container?.querySelector<HTMLImageElement>('.ant-image img');
+    const element = container?.querySelector<HTMLImageElement>('.sue-image img');
     expect(element).toHaveClass('config-provider-image');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
-    fireEvent.click(container.querySelector<HTMLDivElement>('.ant-image')!);
+    fireEvent.click(container.querySelector<HTMLDivElement>('.sue-image')!);
     expect(
-      baseElement.querySelector<HTMLSpanElement>('.ant-image-preview-close .cp-test-closeIcon'),
+      baseElement.querySelector<HTMLSpanElement>('.sue-image-preview-close .cp-test-closeIcon'),
     ).toBeTruthy();
   });
 
@@ -601,21 +601,21 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    const wrapperElement = container.querySelector<HTMLSpanElement>('.ant-input-affix-wrapper');
+    const wrapperElement = container.querySelector<HTMLSpanElement>('.sue-input-affix-wrapper');
     expect(wrapperElement).toHaveClass('cp-input');
     expect(wrapperElement).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
 
-    const prefixElement = container.querySelector<HTMLDivElement>('.ant-input-prefix');
+    const prefixElement = container.querySelector<HTMLDivElement>('.sue-input-prefix');
     expect(prefixElement).toHaveClass('cp-classNames-prefix');
     expect(prefixElement).toHaveStyle({ color: 'rgb(0, 0, 0)' });
 
-    const inputElement = container.querySelector<HTMLDivElement>('.ant-input');
+    const inputElement = container.querySelector<HTMLDivElement>('.sue-input');
     expect(inputElement).toHaveClass('cp-classNames-input');
     expect(inputElement).toHaveStyle({ color: 'rgb(0, 0, 255)' });
     expect(inputElement?.getAttribute('autocomplete')).toBe('test-autocomplete');
     expect(inputElement?.getAttribute('autocomplete')).not.toBe('test-cp-autocomplete');
     expect(
-      container?.querySelector<HTMLSpanElement>('.ant-input-affix-wrapper .cp-test-icon'),
+      container?.querySelector<HTMLSpanElement>('.sue-input-affix-wrapper .cp-test-icon'),
     ).toBeTruthy();
   });
 
@@ -652,24 +652,24 @@ describe('ConfigProvider support style and className props', () => {
         />
       </ConfigProvider>,
     );
-    const wrapperElement = container.querySelector<HTMLSpanElement>('.ant-input-affix-wrapper');
+    const wrapperElement = container.querySelector<HTMLSpanElement>('.sue-input-affix-wrapper');
     expect(wrapperElement).toHaveClass('cp-textArea');
     expect(wrapperElement).toHaveStyle({ backgroundColor: 'rgb(255, 255, 0)' });
 
-    const inputElement = container.querySelector<HTMLTextAreaElement>('.ant-input');
+    const inputElement = container.querySelector<HTMLTextAreaElement>('.sue-input');
     expect(inputElement).toHaveClass('cp-classNames-textArea');
     expect(inputElement).toHaveStyle({ color: 'rgb(0, 0, 255)' });
     expect(inputElement?.getAttribute('autocomplete')).toBe('test-autocomplete');
     expect(inputElement?.getAttribute('autocomplete')).not.toBe('test-cp-autocomplete');
 
     const countElement = container.querySelector<HTMLSpanElement>(
-      '.ant-input-affix-wrapper .ant-input-data-count',
+      '.sue-input-affix-wrapper .sue-input-data-count',
     );
     expect(countElement).toHaveClass('cp-classNames-count');
     expect(countElement).toHaveStyle({ color: 'rgb(255, 0, 0)' });
 
     expect(
-      container?.querySelector<HTMLSpanElement>('.ant-input-affix-wrapper .cp-test-icon'),
+      container?.querySelector<HTMLSpanElement>('.sue-input-affix-wrapper .cp-test-icon'),
     ).toBeTruthy();
   });
 
@@ -691,7 +691,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    const element = baseElement.querySelector<HTMLDivElement>('.ant-layout');
+    const element = baseElement.querySelector<HTMLDivElement>('.sue-layout');
     expect(element).toHaveClass('cp-layout');
     expect(element).toHaveStyle({ background: 'rgb(255, 0, 0)' });
   });
@@ -751,13 +751,13 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>
     );
     const { container, rerender } = render(<App />);
-    expect(container.querySelector<HTMLElement>('.ant-menu')).toHaveClass('test-class');
+    expect(container.querySelector<HTMLElement>('.sue-menu')).toHaveClass('test-class');
     rerender(<App expand={<span className="test-cp-icon">test-cp-icon</span>} />);
-    expect(container.querySelector<HTMLSpanElement>('.ant-menu .test-cp-icon')).toBeTruthy();
+    expect(container.querySelector<HTMLSpanElement>('.sue-menu .test-cp-icon')).toBeTruthy();
     rerender(<App expand={null} />);
-    expect(container.querySelector<HTMLElement>('.ant-menu-submenu-arrow')).toBeFalsy();
+    expect(container.querySelector<HTMLElement>('.sue-menu-submenu-arrow')).toBeFalsy();
     rerender(<App expand={false} />);
-    expect(container.querySelector<HTMLElement>('.ant-menu-submenu-arrow')).toBeFalsy();
+    expect(container.querySelector<HTMLElement>('.sue-menu-submenu-arrow')).toBeFalsy();
   });
 
   it('Should Menu style works', () => {
@@ -777,7 +777,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-menu')).toHaveStyle(
+    expect(container.querySelector('.sue-menu')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px;',
     );
   });
@@ -812,8 +812,8 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-mentions')).toHaveClass('cp-className');
-    expect(container.querySelector('.ant-mentions')).toHaveStyle({ background: 'rgb(255, 0, 0)' });
+    expect(container.querySelector('.sue-mentions')).toHaveClass('cp-className');
+    expect(container.querySelector('.sue-mentions')).toHaveStyle({ background: 'rgb(255, 0, 0)' });
   });
 
   it('Should Modal className & style & closeIcon works', () => {
@@ -828,8 +828,8 @@ describe('ConfigProvider support style and className props', () => {
         <Modal open>test</Modal>
       </ConfigProvider>,
     );
-    const selectors = '.ant-modal-container .ant-modal-close .cp-test-closeIcon';
-    const element = baseElement.querySelector<HTMLDivElement>('.ant-modal');
+    const selectors = '.sue-modal-container .sue-modal-close .cp-test-closeIcon';
+    const element = baseElement.querySelector<HTMLDivElement>('.sue-modal');
     expect(element).toHaveClass('cp-modal');
     expect(element).toHaveStyle({ background: 'rgb(255, 0, 0)' });
     expect(element?.querySelector<HTMLSpanElement>(selectors)).toBeTruthy();
@@ -849,8 +849,8 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-radio-wrapper')).toHaveClass('cp-className');
-    expect(container.querySelector('.ant-radio-wrapper')).toHaveStyle({
+    expect(container.querySelector('.sue-radio-wrapper')).toHaveClass('cp-className');
+    expect(container.querySelector('.sue-radio-wrapper')).toHaveStyle({
       background: 'rgb(255, 0, 0)',
     });
   });
@@ -863,7 +863,7 @@ describe('ConfigProvider support style and className props', () => {
         <Slider />
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLDivElement>('.ant-slider');
+    const element = container.querySelector<HTMLDivElement>('.sue-slider');
     expect(element).toHaveClass('cp-slider');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
   });
@@ -880,8 +880,8 @@ describe('ConfigProvider support style and className props', () => {
         <Alert title="Test Message" />
       </ConfigProvider>,
     );
-    expect(container.querySelector<HTMLDivElement>('.ant-alert')).toHaveClass('test-class');
-    expect(container.querySelector<HTMLSpanElement>('.ant-alert .cp-test-icon')).toBeTruthy();
+    expect(container.querySelector<HTMLDivElement>('.sue-alert')).toHaveClass('test-class');
+    expect(container.querySelector<HTMLSpanElement>('.sue-alert .cp-test-icon')).toBeTruthy();
     expect(container.querySelectorAll('*[aria-label="close"]')).toBeTruthy();
     rerender(
       <ConfigProvider
@@ -897,8 +897,8 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector<HTMLDivElement>('.ant-alert')).toHaveClass('test-class');
-    expect(container.querySelector<HTMLSpanElement>('.ant-alert .cp-test-icon')).toBeTruthy();
+    expect(container.querySelector<HTMLDivElement>('.sue-alert')).toHaveClass('test-class');
+    expect(container.querySelector<HTMLSpanElement>('.sue-alert .cp-test-icon')).toBeTruthy();
     expect(container.querySelectorAll('*[aria-label="close"]')).toBeTruthy();
   });
 
@@ -909,7 +909,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-alert')).toHaveStyle(
+    expect(container.querySelector('.sue-alert')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px;',
     );
   });
@@ -941,8 +941,8 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-anchor-wrapper')).toHaveClass('cp-className');
-    expect(container.querySelector('.ant-anchor-wrapper')).toHaveStyle({
+    expect(container.querySelector('.sue-anchor-wrapper')).toHaveClass('cp-className');
+    expect(container.querySelector('.sue-anchor-wrapper')).toHaveStyle({
       background: 'rgb(255, 0, 0)',
     });
   });
@@ -955,7 +955,7 @@ describe('ConfigProvider support style and className props', () => {
         <Breadcrumb />
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLElement>('.ant-breadcrumb');
+    const element = container.querySelector<HTMLElement>('.sue-breadcrumb');
     expect(element).toHaveClass('cp-breadcrumb');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
   });
@@ -974,8 +974,8 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-checkbox-wrapper')).toHaveClass('cp-checkbox');
-    expect(container.querySelector('.ant-checkbox-wrapper')).toHaveStyle({
+    expect(container.querySelector('.sue-checkbox-wrapper')).toHaveClass('cp-checkbox');
+    expect(container.querySelector('.sue-checkbox-wrapper')).toHaveStyle({
       background: 'rgb(255, 0, 0)',
     });
   });
@@ -988,7 +988,7 @@ describe('ConfigProvider support style and className props', () => {
         <Pagination />
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLUListElement>('.ant-pagination');
+    const element = container.querySelector<HTMLUListElement>('.sue-pagination');
     expect(element).toHaveClass('cp-pagination');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(0, 0, 255)' });
   });
@@ -1004,7 +1004,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-progress')).toHaveClass('test-class');
+    expect(container.querySelector('.sue-progress')).toHaveClass('test-class');
   });
 
   it('Should Progress style works', () => {
@@ -1018,7 +1018,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-progress')).toHaveStyle(
+    expect(container.querySelector('.sue-progress')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px;',
     );
   });
@@ -1039,8 +1039,8 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-descriptions')).toHaveClass('cp-className');
-    expect(container.querySelector('.ant-descriptions')).toHaveStyle({
+    expect(container.querySelector('.sue-descriptions')).toHaveClass('cp-className');
+    expect(container.querySelector('.sue-descriptions')).toHaveStyle({
       background: 'rgb(255, 0, 0)',
     });
   });
@@ -1059,8 +1059,8 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-empty')).toHaveClass('cp-className');
-    expect(container.querySelector('.ant-empty')).toHaveStyle({ background: 'rgb(255, 0, 0)' });
+    expect(container.querySelector('.sue-empty')).toHaveClass('cp-className');
+    expect(container.querySelector('.sue-empty')).toHaveStyle({ background: 'rgb(255, 0, 0)' });
   });
 
   it('Should Badge className & style & classNames works', () => {
@@ -1084,7 +1084,7 @@ describe('ConfigProvider support style and className props', () => {
         <Badge count={10}>test</Badge>
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLSpanElement>('.ant-badge');
+    const element = container.querySelector<HTMLSpanElement>('.sue-badge');
 
     // test className
     expect(element).toHaveClass('cp-badge');
@@ -1105,7 +1105,7 @@ describe('ConfigProvider support style and className props', () => {
         <Rate />
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLUListElement>('.ant-rate');
+    const element = container.querySelector<HTMLUListElement>('.sue-rate');
     expect(element).toHaveClass('cp-rate');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(0, 0, 255)' });
   });
@@ -1118,7 +1118,7 @@ describe('ConfigProvider support style and className props', () => {
         <Switch />
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLButtonElement>('.ant-switch');
+    const element = container.querySelector<HTMLButtonElement>('.sue-switch');
     expect(element).toHaveClass('cp-switch');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(0, 0, 255)' });
   });
@@ -1131,7 +1131,7 @@ describe('ConfigProvider support style and className props', () => {
         <Avatar />
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLSpanElement>('.ant-avatar');
+    const element = container.querySelector<HTMLSpanElement>('.sue-avatar');
     expect(element).toHaveClass('cp-avatar');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(0, 0, 255)' });
   });
@@ -1149,11 +1149,11 @@ describe('ConfigProvider support style and className props', () => {
         <Tag.CheckableTag checked>CheckableTag</Tag.CheckableTag>
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLSpanElement>('.ant-tag');
+    const element = container.querySelector<HTMLSpanElement>('.sue-tag');
     expect(element).toHaveClass('cp-tag');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(0, 0, 255)' });
 
-    const checkableElement = container.querySelector<HTMLSpanElement>('.ant-tag-checkable');
+    const checkableElement = container.querySelector<HTMLSpanElement>('.sue-tag-checkable');
     expect(checkableElement).toHaveClass('cp-tag');
     expect(checkableElement).toHaveStyle({ backgroundColor: 'rgb(0, 0, 255)' });
     expect(element?.querySelector<HTMLSpanElement>('.cp-test-closeIcon')).toBeTruthy();
@@ -1173,9 +1173,9 @@ describe('ConfigProvider support style and className props', () => {
         <Tag.CheckableTag checked>CheckableTag</Tag.CheckableTag>
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLSpanElement>('.ant-tag');
-    expect(element?.querySelector('.ant-tag-close-icon')).toBeTruthy();
-    expect(element?.querySelector('.ant-tag-close-icon')?.getAttribute('aria-label')).toBe(
+    const element = container.querySelector<HTMLSpanElement>('.sue-tag');
+    expect(element?.querySelector('.sue-tag-close-icon')).toBeTruthy();
+    expect(element?.querySelector('.sue-tag-close-icon')?.getAttribute('aria-label')).toBe(
       'Close Tag',
     );
     expect(element?.querySelector('.cp-test-closeIcon')).toBeTruthy();
@@ -1192,8 +1192,8 @@ describe('ConfigProvider support style and className props', () => {
         <Tag.CheckableTag checked>CheckableTag</Tag.CheckableTag>
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLSpanElement>('.ant-tag');
-    expect(element?.querySelector('.ant-tag-close-icon')).toBeFalsy();
+    const element = container.querySelector<HTMLSpanElement>('.sue-tag');
+    expect(element?.querySelector('.sue-tag-close-icon')).toBeFalsy();
   });
 
   it('Should Tag show default closeIcon when closeIcon=true', () => {
@@ -1207,8 +1207,8 @@ describe('ConfigProvider support style and className props', () => {
         <Tag.CheckableTag checked>CheckableTag</Tag.CheckableTag>
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLSpanElement>('.ant-tag');
-    expect(element?.querySelector('.ant-tag-close-icon')).toBeTruthy();
+    const element = container.querySelector<HTMLSpanElement>('.sue-tag');
+    expect(element?.querySelector('.sue-tag-close-icon')).toBeTruthy();
     expect(element?.querySelector('.lucide-x')).toBeTruthy();
   });
 
@@ -1227,10 +1227,10 @@ describe('ConfigProvider support style and className props', () => {
         />
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLDivElement>('.ant-table-wrapper');
+    const element = container.querySelector<HTMLDivElement>('.sue-table-wrapper');
     expect(element).toHaveClass('cp-table');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(0, 0, 255)' });
-    expect(container.querySelector<HTMLSpanElement>('.ant-table-tbody .cp-test-icon')).toBeTruthy();
+    expect(container.querySelector<HTMLSpanElement>('.sue-table-tbody .cp-test-icon')).toBeTruthy();
   });
 
   it('Should Table classNames & styles works', () => {
@@ -1271,28 +1271,28 @@ describe('ConfigProvider support style and className props', () => {
     );
 
     // Check header classNames & styles
-    const headerWrapper = container.querySelector<HTMLElement>('.ant-table-thead');
+    const headerWrapper = container.querySelector<HTMLElement>('.sue-table-thead');
     expect(headerWrapper).toHaveClass('cp-header-wrapper');
     expect(headerWrapper).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
 
-    const headerRow = container.querySelector<HTMLElement>('.ant-table-thead tr');
+    const headerRow = container.querySelector<HTMLElement>('.sue-table-thead tr');
     expect(headerRow).toHaveClass('cp-header-row');
     expect(headerRow).toHaveStyle({ backgroundColor: 'rgb(0, 255, 0)' });
 
-    const headerCell = container.querySelector<HTMLElement>('.ant-table-thead th');
+    const headerCell = container.querySelector<HTMLElement>('.sue-table-thead th');
     expect(headerCell).toHaveClass('cp-header-cell');
     expect(headerCell).toHaveStyle({ color: 'rgb(0, 0, 255)' });
 
     // Check body classNames & styles
-    const bodyWrapper = container.querySelector<HTMLElement>('.ant-table-tbody');
+    const bodyWrapper = container.querySelector<HTMLElement>('.sue-table-tbody');
     expect(bodyWrapper).toHaveClass('cp-body-wrapper');
     expect(bodyWrapper).toHaveStyle({ backgroundColor: 'rgb(255, 255, 0)' });
 
-    const bodyRow = container.querySelector<HTMLElement>('.ant-table-tbody tr');
+    const bodyRow = container.querySelector<HTMLElement>('.sue-table-tbody tr');
     expect(bodyRow).toHaveClass('cp-body-row');
     expect(bodyRow).toHaveStyle({ backgroundColor: 'rgb(255, 0, 255)' });
 
-    const bodyCell = container.querySelector<HTMLElement>('.ant-table-tbody td');
+    const bodyCell = container.querySelector<HTMLElement>('.sue-table-tbody td');
     expect(bodyCell).toHaveClass('cp-body-cell');
     expect(bodyCell).toHaveStyle({ color: 'rgb(0, 255, 255)' });
   });
@@ -1308,7 +1308,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-picker-calendar')).toHaveClass('test-class');
+    expect(container.querySelector('.sue-picker-calendar')).toHaveClass('test-class');
   });
 
   it('Should Calendar style works', () => {
@@ -1322,7 +1322,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-picker-calendar')).toHaveStyle(
+    expect(container.querySelector('.sue-picker-calendar')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px;',
     );
   });
@@ -1340,10 +1340,10 @@ describe('ConfigProvider support style and className props', () => {
         <Card>test</Card>
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLDivElement>('.ant-card');
+    const element = container.querySelector<HTMLDivElement>('.sue-card');
     expect(element).toHaveClass('cp-card');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(0, 0, 255)' });
-    const head = container.querySelector<HTMLDivElement>('.ant-card-body');
+    const head = container.querySelector<HTMLDivElement>('.sue-card-body');
     expect(head).toHaveClass('custom-body');
     expect(head).toHaveStyle({ color: 'rgb(255, 0, 0)' });
   });
@@ -1365,7 +1365,7 @@ describe('ConfigProvider support style and className props', () => {
         />
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLDivElement>('.ant-tabs');
+    const element = container.querySelector<HTMLDivElement>('.sue-tabs');
     expect(element).toHaveClass('cp-tabs');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
     expect(element?.querySelector<HTMLSpanElement>('.cp-test-addIcon')).toBeTruthy();
@@ -1384,7 +1384,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-picker')).toHaveClass('test-class');
+    expect(container.querySelector('.sue-picker')).toHaveClass('test-class');
   });
 
   it('Should TimePicker style works', () => {
@@ -1398,7 +1398,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-picker')).toHaveStyle(
+    expect(container.querySelector('.sue-picker')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px;',
     );
   });
@@ -1414,7 +1414,7 @@ describe('ConfigProvider support style and className props', () => {
         <RangePicker />
       </ConfigProvider>,
     );
-    expect(container.querySelector('.ant-picker')).toHaveClass('test-class');
+    expect(container.querySelector('.sue-picker')).toHaveClass('test-class');
   });
 
   it('Should RangePicker style works', () => {
@@ -1428,7 +1428,7 @@ describe('ConfigProvider support style and className props', () => {
         <RangePicker style={{ fontSize: '16px' }} />
       </ConfigProvider>,
     );
-    expect(container.querySelector('.ant-picker')).toHaveStyle(
+    expect(container.querySelector('.sue-picker')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px;',
     );
   });
@@ -1448,8 +1448,8 @@ describe('ConfigProvider support style and className props', () => {
     const { container } = render(<Demo />);
     fireEvent.click(container.querySelector<HTMLButtonElement>('button')!);
     const element = document
-      ?.querySelector<HTMLDivElement>('.ant-message')
-      ?.querySelector<HTMLDivElement>('.ant-message-notice');
+      ?.querySelector<HTMLDivElement>('.sue-message')
+      ?.querySelector<HTMLDivElement>('.sue-message-notice');
     expect(element).toHaveClass('cp-message');
     expect(element).toHaveStyle({ color: 'rgb(0, 0, 255)' });
   });
@@ -1460,9 +1460,9 @@ describe('ConfigProvider support style and className props', () => {
         <Upload type="drag">upload</Upload>
       </ConfigProvider>,
     );
-    const element = container?.querySelector<HTMLSpanElement>('.ant-upload-wrapper');
+    const element = container?.querySelector<HTMLSpanElement>('.sue-upload-wrapper');
     expect(element).toHaveClass('cp-upload');
-    expect(element?.querySelector<HTMLDivElement>('.ant-upload')).toHaveStyle({
+    expect(element?.querySelector<HTMLDivElement>('.sue-upload')).toHaveStyle({
       color: 'rgb(0, 0, 255)',
     });
   });
@@ -1488,11 +1488,11 @@ describe('ConfigProvider support style and className props', () => {
     const { container } = render(<Demo />);
     fireEvent.click(container.querySelector<HTMLButtonElement>('button')!);
     const element = document
-      ?.querySelector<HTMLDivElement>('.ant-notification')
-      ?.querySelector<HTMLDivElement>('.ant-notification-notice');
+      ?.querySelector<HTMLDivElement>('.sue-notification')
+      ?.querySelector<HTMLDivElement>('.sue-notification-notice');
     expect(element).toHaveClass('cp-notification');
     expect(element).toHaveStyle({ color: 'rgb(0, 0, 255)' });
-    expect(element?.querySelector<HTMLSpanElement>('.ant-notification .cp-test-icon')).toBeTruthy();
+    expect(element?.querySelector<HTMLSpanElement>('.sue-notification .cp-test-icon')).toBeTruthy();
   });
 
   it('Should Timeline className works', () => {
@@ -1513,7 +1513,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-timeline')).toHaveClass('test-class');
+    expect(container.querySelector('.sue-timeline')).toHaveClass('test-class');
   });
 
   it('Should Timeline style works', () => {
@@ -1534,7 +1534,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-timeline')).toHaveStyle(
+    expect(container.querySelector('.sue-timeline')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px;',
     );
   });
@@ -1559,7 +1559,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-transfer')).toHaveClass('test-class');
+    expect(container.querySelector('.sue-transfer')).toHaveClass('test-class');
     expect(container.querySelector<HTMLSpanElement>('.cp-test-selectionsIcon')).toBeTruthy();
   });
 
@@ -1584,7 +1584,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-transfer')).toHaveStyle(
+    expect(container.querySelector('.sue-transfer')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px;',
     );
   });
@@ -1607,7 +1607,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-tree')).toHaveClass('test-class');
+    expect(container.querySelector('.sue-tree')).toHaveClass('test-class');
   });
 
   it('Should Tree style works', () => {
@@ -1628,7 +1628,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-tree-list')).toHaveStyle(
+    expect(container.querySelector('.sue-tree-list')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px; position: relative;',
     );
   });
@@ -1641,7 +1641,7 @@ describe('ConfigProvider support style and className props', () => {
         <ColorPicker />
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLDivElement>('.ant-color-picker-trigger');
+    const element = container.querySelector<HTMLDivElement>('.sue-color-picker-trigger');
     expect(element).toHaveClass('cp-colorPicker');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
   });
@@ -1657,7 +1657,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-picker')).toHaveClass('test-class');
+    expect(container.querySelector('.sue-picker')).toHaveClass('test-class');
   });
 
   it('Should DatePicker style works', () => {
@@ -1671,7 +1671,7 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.ant-picker')).toHaveStyle(
+    expect(container.querySelector('.sue-picker')).toHaveStyle(
       'color: rgb(255, 0, 0); font-size: 16px;',
     );
   });
@@ -1682,7 +1682,7 @@ describe('ConfigProvider support style and className props', () => {
         <Flex>test</Flex>
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLDivElement>('.ant-flex');
+    const element = container.querySelector<HTMLDivElement>('.sue-flex');
     expect(element).toHaveClass('cp-flex');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(0, 0, 255)' });
   });
@@ -1697,7 +1697,7 @@ describe('ConfigProvider support style and className props', () => {
         </Dropdown>
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLDivElement>('.ant-dropdown');
+    const element = container.querySelector<HTMLDivElement>('.sue-dropdown');
     expect(element).toHaveClass('cp-dropdown');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
   });
@@ -1710,7 +1710,7 @@ describe('ConfigProvider support style and className props', () => {
         <Splitter>test</Splitter>
       </ConfigProvider>,
     );
-    const element = container.querySelector<HTMLDivElement>('.ant-splitter');
+    const element = container.querySelector<HTMLDivElement>('.sue-splitter');
     expect(element).toHaveClass('cp-splitter');
     expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 255, 0)' });
   });
@@ -1723,7 +1723,7 @@ describe('ConfigProvider support style and className props', () => {
         <Tour steps={[{ title: 'test' }]} open />
       </ConfigProvider>,
     );
-    const selectors = '.ant-tour .ant-tour-section .ant-tour-close .cp-test-closeIcon';
+    const selectors = '.sue-tour .sue-tour-section .sue-tour-close .cp-test-closeIcon';
     const element = container.querySelector<HTMLSpanElement>(selectors);
     expect(element).toBeTruthy();
   });
@@ -1769,15 +1769,15 @@ describe('ConfigProvider support style and className props', () => {
       </ConfigProvider>,
     );
 
-    expect(container.querySelector('.input-variant')).toHaveClass('ant-input-filled');
-    expect(container.querySelector('.input-number-variant')).toHaveClass('ant-input-number-filled');
-    expect(container.querySelector('.textarea-variant')).toHaveClass('ant-input-filled');
-    expect(container.querySelector('.mentions-variant')).toHaveClass('ant-mentions-borderless');
-    expect(container.querySelector('.select-variant')).toHaveClass('ant-select-filled');
-    expect(container.querySelector('.cascader-variant')).toHaveClass('ant-select-outlined');
-    expect(container.querySelector('.tree-select-variant')).toHaveClass('ant-select-borderless');
-    expect(container.querySelector('.date-picker-variant')).toHaveClass('ant-picker-filled');
-    expect(container.querySelector('.range-picker-variant')).toHaveClass('ant-picker-filled');
-    expect(container.querySelector('.time-picker-variant')).toHaveClass('ant-picker-borderless');
+    expect(container.querySelector('.input-variant')).toHaveClass('sue-input-filled');
+    expect(container.querySelector('.input-number-variant')).toHaveClass('sue-input-number-filled');
+    expect(container.querySelector('.textarea-variant')).toHaveClass('sue-input-filled');
+    expect(container.querySelector('.mentions-variant')).toHaveClass('sue-mentions-borderless');
+    expect(container.querySelector('.select-variant')).toHaveClass('sue-select-filled');
+    expect(container.querySelector('.cascader-variant')).toHaveClass('sue-select-outlined');
+    expect(container.querySelector('.tree-select-variant')).toHaveClass('sue-select-borderless');
+    expect(container.querySelector('.date-picker-variant')).toHaveClass('sue-picker-filled');
+    expect(container.querySelector('.range-picker-variant')).toHaveClass('sue-picker-filled');
+    expect(container.querySelector('.time-picker-variant')).toHaveClass('sue-picker-borderless');
   });
 });

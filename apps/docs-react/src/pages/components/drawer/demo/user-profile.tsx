@@ -74,9 +74,9 @@ const App: React.FC = () => {
           >
             <List.Item.Meta
               avatar={
-                <Avatar src="https://gw.alipayobjects.com/zos/rmsportal/BiazfanxmamNRoxxVxka.png" />
+                <Avatar src="/demo/avatar.svg" />
               }
-              title={<a href="https://ant.design/index-cn">{item.name}</a>}
+              title={<a href="#">{item.name}</a>}
               description="Progresser XTech"
             />
           </List.Item>
@@ -161,11 +161,11 @@ const App: React.FC = () => {
               title="GitHub"
               content={
                 <a
-                  href="https://github.com/ant-design/ant-design"
+                  href="#"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  github.com/ant-design/ant-design
+                  git.internal.example/design-web
                 </a>
               }
             />

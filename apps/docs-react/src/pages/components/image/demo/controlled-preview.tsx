@@ -25,11 +25,11 @@ const App: React.FC = () => {
         width={200}
         style={{ display: 'none' }}
         alt="basic image"
-        src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+        src="/demo/placeholder.svg"
         preview={{
           open,
           scaleStep,
-          src: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+          src: '/demo/placeholder.svg',
           onOpenChange: (value) => {
             setOpen(value);
           },

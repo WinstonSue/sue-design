@@ -60,11 +60,11 @@ const items: MenuItemType[] = [
     label: h(
       'a',
       {
-        href: 'https://ant.design',
+        href: '#',
         target: '_blank',
         rel: 'noopener noreferrer',
       },
-      'Antdv Next',
+      'Sue Design',
     ),
   },
 ]

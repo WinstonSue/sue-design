@@ -84,7 +84,7 @@ const App: React.FC = () => {
   };
 
   const sharedCardMetaProps: CardMetaProps = {
-    avatar: <Avatar src="https://api.dicebear.com/10.x/lorelei/svg?seed=1" />,
+    avatar: <Avatar src="/demo/avatar.svg" />,
     description: 'This is the description',
   };
 

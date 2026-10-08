@@ -71,7 +71,6 @@ const ActionButton: React.FC<ActionButtonProps> = (props) => {
         clickedRef.current = false;
       },
       (e: Error) => {
-        // See: https://github.com/ant-design/ant-design/issues/6183
         setLoading(false, true);
         clickedRef.current = false;
 
@@ -104,7 +103,6 @@ const ActionButton: React.FC<ActionButtonProps> = (props) => {
       }
     } else if (actionFn.length) {
       returnValueOfOnOk = actionFn(close);
-      // https://github.com/ant-design/ant-design/issues/23358
       clickedRef.current = false;
     } else {
       returnValueOfOnOk = actionFn();

@@ -774,7 +774,6 @@ Custom menu, external selection panel.
 import { ChevronDown } from '@lucide/vue'
 import type { MenuItemType } from '@sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { ChevronDown } from '@sue/design-web-vue'
 import dayjs from 'dayjs'
 import { computed, h, ref, resolveComponent } from 'vue'
 
@@ -1176,7 +1175,6 @@ Custom `prefix` and `suffixIcon`.
 <script setup lang="ts">
 import { Smile } from '@lucide/vue'
 import type { Dayjs } from 'dayjs'
-import { Smile } from '@sue/design-web-vue'
 import { h } from 'vue'
 
 const smileIcon = h(Smile)

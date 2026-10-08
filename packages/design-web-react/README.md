@@ -21,16 +21,53 @@ extended 另含 Sue 扩展：`EditableText`, `EditableParagraph`, `ButtonGroup.C
 
 **不对外导出**（相对上游 antd）：`Grid`（公开 API 是 `Row` / `Col` / `useBreakpoint`）。`List` / `Result` 已移除；`Steps` 仅作为 Timeline 内部实现；`Typography` 仅作为 EditableText 内部实现。
 
+## 安装
+
+```bash
+npm install @sue/design-web-react @sue/design-spec --save
+```
+
+pnpm / yarn / bun 同样需要同时安装 `@sue/design-spec`，以便按官方路径引入 `reset.css`。
+
 ## 样式接入
+
+运行时 CSS-in-JS 是默认来源，覆盖全部组件（含 DatePicker、TimePicker、Calendar）。`dist/sue.css` 是另一份静态抽取，发布时已经包在 `@layer sue` 里，`hashed` 为 false，并且不含日期、时间、日历（Node 下 `@rc-component/picker` 的 ESM 导出会断）。
 
 ```ts
 import '@sue/design-spec/reset.css'
-// zeroRuntime 时额外引入：
+```
+
+三种接法：
+
+- 只跑运行时：不要引入 `sue.css`。日期、时间、日历都有样式。
+- `zeroRuntime: true` 时再引入 `sue.css`。运行时不再注入，日期、时间、日历没有样式。
+- 两份一起加载（True North 当前如此）：不是 zeroRuntime。日期、时间、日历只靠运行时，其余组件静态文件和运行时各有一份。未开 `StyleProvider layer` 时，未分层的运行时样式权重大于 `@layer sue`，`sue.css` 盖不住已挂载组件，也补不上这三个组件。开了 `layer` 之后两边都在 `sue` 里，同优先级时后出现的规则生效，非日期组件仍然是重复 CSS。
+
+```ts
+import { ConfigProvider, StyleProvider } from '@sue/design-web-react'
 import '@sue/design-web-react/dist/sue.css'
 ```
 
+与 Tailwind v4 一起用时，先声明层顺序，再引入。`sue.css` 不要再加 `layer()`，否则会嵌套成 `sue.sue`：
+
+```css
+@layer theme, base, reset, sue, components, utilities;
+
+@import "tailwindcss";
+@import "@sue/design-spec/reset.css" layer(reset);
+@import "@sue/design-web-react/dist/sue.css";
+```
+
+```tsx
+<StyleProvider layer>
+  <ConfigProvider>{children}</ConfigProvider>
+</StyleProvider>
+```
+
+`layer` 是布尔开关，层名固定为 `sue`。子树里必须有 `ConfigProvider`，图标重置样式才会进同一层。这段 `@layer` 顺序要出现在任何 `@layer sue` 之前，包括 SSR 注入的运行时样式。
+
 - `reset` / seed token SSOT：`@sue/design-spec`
-- 全量组件 CSS：`pnpm run build:style` → `dist/sue.css`（vitest 抽取；不含 date/time/calendar，因 Node 下 `@rc-component/picker` ESM 限制）
+- 静态组件 CSS：`pnpm run build:style` → `dist/sue.css`
 - 不再提供 `dist/reset.css`
 - 详见 [docs/style-architecture.md](../../docs/style-architecture.md)
 

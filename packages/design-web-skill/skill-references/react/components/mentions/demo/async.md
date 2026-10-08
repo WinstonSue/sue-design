@@ -22,6 +22,22 @@ const useStyles = createStyles((props) => {
   };
 });
 
+const MOCK_USERS = [
+  { login: 'alice', avatar_url: '/demo/avatar.svg' },
+  { login: 'bob', avatar_url: '/demo/avatar-2.svg' },
+  { login: 'carol', avatar_url: '/demo/avatar-3.svg' },
+  { login: 'david', avatar_url: '/demo/avatar.svg' },
+  { login: 'ellen', avatar_url: '/demo/avatar-2.svg' },
+];
+
+const searchUsers = (key: string) =>
+  new Promise<{ login: string; avatar_url: string }[]>((resolve) => {
+    window.setTimeout(() => {
+      const keyword = key.toLowerCase();
+      resolve(MOCK_USERS.filter((user) => user.login.includes(keyword)));
+    }, 240);
+  });
+
 const App: React.FC = () => {
   const { styles } = useStyles();
 
@@ -29,24 +45,22 @@ const App: React.FC = () => {
   const [users, setUsers] = useState<{ login: string; avatar_url: string }[]>([]);
   const ref = useRef<string>(null);
 
-  const loadGithubUsers = (key: string) => {
+  const loadUsers = (key: string) => {
     if (!key) {
       setUsers([]);
       return;
     }
 
-    fetch(`https://api.github.com/search/users?q=${key}`)
-      .then((res) => res.json())
-      .then(({ items = [] }) => {
-        if (ref.current !== key) {
-          return;
-        }
-        setLoading(false);
-        setUsers(items.slice(0, 10));
-      });
+    searchUsers(key).then((items) => {
+      if (ref.current !== key) {
+        return;
+      }
+      setLoading(false);
+      setUsers(items);
+    });
   };
 
-  const debounceLoadGithubUsers = useCallback(debounce(loadGithubUsers, 800), []);
+  const debounceLoadUsers = useCallback(debounce(loadUsers, 800), []);
 
   const onSearch = (search: string) => {
     console.log('Search:', search);
@@ -54,7 +68,7 @@ const App: React.FC = () => {
     setLoading(!!search);
     setUsers([]);
 
-    debounceLoadGithubUsers(search);
+    debounceLoadUsers(search);
   };
 
   return (

@@ -2,13 +2,13 @@
 
 exports[`Upload List handle error 1`] = `
 <span
-  class="ant-upload-wrapper css-var-root"
+  class="sue-upload-wrapper css-var-root"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -24,21 +24,21 @@ exports[`Upload List handle error 1`] = `
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
       style=""
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-error"
+        class="sue-upload-list-item sue-upload-list-item-error"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="paper-clip"
-            class="anticon anticon-paper-clip"
+            class="sue-icon sue-icon-paper-clip"
             role="img"
           >
             <svg
@@ -57,7 +57,7 @@ exports[`Upload List handle error 1`] = `
           </span>
         </div>
         <span
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           role="button"
           tabindex="0"
           title="foo.png"
@@ -65,19 +65,19 @@ exports[`Upload List handle error 1`] = `
           foo.png
         </span>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -106,10 +106,10 @@ exports[`Upload List handle error 1`] = `
 
 exports[`Upload List itemRender 1`] = `
 <div
-  class="ant-upload-list ant-upload-list-text"
+  class="sue-upload-list sue-upload-list-text"
 >
   <div
-    class="ant-upload-list-item-container"
+    class="sue-upload-list-item-container"
   >
     <div
       class="custom-item-render"
@@ -135,7 +135,7 @@ exports[`Upload List itemRender 1`] = `
     </div>
   </div>
   <div
-    class="ant-upload-list-item-container"
+    class="sue-upload-list-item-container"
   >
     <div
       class="custom-item-render"
@@ -165,13 +165,13 @@ exports[`Upload List itemRender 1`] = `
 
 exports[`Upload List should be uploading when upload a file 1`] = `
 <span
-  class="ant-upload-wrapper css-var-root"
+  class="sue-upload-wrapper css-var-root"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -187,21 +187,21 @@ exports[`Upload List should be uploading when upload a file 1`] = `
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   >
     <div
-      class="ant-upload-list-item-container ant-upload-animate-appear ant-upload-animate-appear-start ant-upload-animate"
+      class="sue-upload-list-item-container sue-upload-animate-appear sue-upload-animate-appear-start sue-upload-animate"
       style="height: 0px; opacity: 0;"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-uploading"
+        class="sue-upload-list-item sue-upload-list-item-uploading"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="loading"
-            class="anticon anticon-loading anticon-spin"
+            class="sue-icon sue-icon-loading sue-icon-spin"
             role="img"
           >
             <svg
@@ -220,7 +220,7 @@ exports[`Upload List should be uploading when upload a file 1`] = `
           </span>
         </div>
         <span
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           role="button"
           tabindex="0"
           title="foo.png"
@@ -228,19 +228,19 @@ exports[`Upload List should be uploading when upload a file 1`] = `
           foo.png
         </span>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -269,13 +269,13 @@ exports[`Upload List should be uploading when upload a file 1`] = `
 
 exports[`Upload List should non-image format file preview 1`] = `
 <span
-  class="ant-upload-wrapper css-var-root"
+  class="sue-upload-wrapper css-var-root"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -291,23 +291,23 @@ exports[`Upload List should non-image format file preview 1`] = `
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-picture"
+    class="sue-upload-list sue-upload-list-picture"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail ant-upload-list-item-file"
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
           href="https://cdn.xxx.com/aaa.zip"
           rel="noopener noreferrer"
           target="_blank"
         >
           <span
             aria-label="file"
-            class="anticon anticon-file"
+            class="sue-icon sue-icon-file"
             role="img"
           >
             <svg
@@ -326,7 +326,7 @@ exports[`Upload List should non-image format file preview 1`] = `
           </span>
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/aaa.zip"
           rel="noopener noreferrer"
           target="_blank"
@@ -335,19 +335,19 @@ exports[`Upload List should non-image format file preview 1`] = `
           not-image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -371,25 +371,25 @@ exports[`Upload List should non-image format file preview 1`] = `
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://cdn.xxx.com/aaa"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
@@ -398,19 +398,19 @@ exports[`Upload List should non-image format file preview 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -434,20 +434,20 @@ exports[`Upload List should non-image format file preview 1`] = `
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail ant-upload-list-item-file"
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
           href="https://cdn.xxx.com/aaa.xx"
           rel="noopener noreferrer"
           target="_blank"
         >
           <span
             aria-label="file"
-            class="anticon anticon-file"
+            class="sue-icon sue-icon-file"
             role="img"
           >
             <svg
@@ -466,7 +466,7 @@ exports[`Upload List should non-image format file preview 1`] = `
           </span>
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/aaa.xx"
           rel="noopener noreferrer"
           target="_blank"
@@ -475,19 +475,19 @@ exports[`Upload List should non-image format file preview 1`] = `
           not-image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -511,20 +511,20 @@ exports[`Upload List should non-image format file preview 1`] = `
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail ant-upload-list-item-file"
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
           href="https://cdn.xxx.com/aaa.png/xx.xx"
           rel="noopener noreferrer"
           target="_blank"
         >
           <span
             aria-label="file"
-            class="anticon anticon-file"
+            class="sue-icon sue-icon-file"
             role="img"
           >
             <svg
@@ -543,7 +543,7 @@ exports[`Upload List should non-image format file preview 1`] = `
           </span>
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/aaa.png/xx.xx"
           rel="noopener noreferrer"
           target="_blank"
@@ -552,19 +552,19 @@ exports[`Upload List should non-image format file preview 1`] = `
           not-image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -588,25 +588,25 @@ exports[`Upload List should non-image format file preview 1`] = `
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://cdn.xxx.com/xx.xx/aaa.png"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://cdn.xxx.com/xx.xx/aaa.png"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/xx.xx/aaa.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -615,19 +615,19 @@ exports[`Upload List should non-image format file preview 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -651,25 +651,25 @@ exports[`Upload List should non-image format file preview 1`] = `
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://cdn.xxx.com/xx.xx/aaa.png"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="data:image/png;base64,UEsDBAoAAAAAADYZYkwAAAAAAAAAAAAAAAAdAAk"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/xx.xx/aaa.png"
           rel="noopener noreferrer"
           target="_blank"
@@ -678,19 +678,19 @@ exports[`Upload List should non-image format file preview 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -714,25 +714,25 @@ exports[`Upload List should non-image format file preview 1`] = `
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://cdn.xxx.com/xx.xx/aaa.png?query=123"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://cdn.xxx.com/xx.xx/aaa.png?query=123"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/xx.xx/aaa.png?query=123"
           rel="noopener noreferrer"
           target="_blank"
@@ -741,19 +741,19 @@ exports[`Upload List should non-image format file preview 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -777,25 +777,25 @@ exports[`Upload List should non-image format file preview 1`] = `
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://cdn.xxx.com/xx.xx/aaa.png#anchor"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://cdn.xxx.com/xx.xx/aaa.png#anchor"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/xx.xx/aaa.png#anchor"
           rel="noopener noreferrer"
           target="_blank"
@@ -804,19 +804,19 @@ exports[`Upload List should non-image format file preview 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -840,25 +840,25 @@ exports[`Upload List should non-image format file preview 1`] = `
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://cdn.xxx.com/xx.xx/aaa.png?query=some.query.with.dot"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://cdn.xxx.com/xx.xx/aaa.png?query=some.query.with.dot"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/xx.xx/aaa.png?query=some.query.with.dot"
           rel="noopener noreferrer"
           target="_blank"
@@ -867,19 +867,19 @@ exports[`Upload List should non-image format file preview 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -903,25 +903,25 @@ exports[`Upload List should non-image format file preview 1`] = `
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://publish-pic-cpu.baidu.com/1296beb3-50d9-4276-885f-52645cbb378e.jpeg@w_228%2ch_152"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://publish-pic-cpu.baidu.com/1296beb3-50d9-4276-885f-52645cbb378e.jpeg@w_228%2ch_152"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://publish-pic-cpu.baidu.com/1296beb3-50d9-4276-885f-52645cbb378e.jpeg@w_228%2ch_152"
           rel="noopener noreferrer"
           target="_blank"
@@ -930,19 +930,19 @@ exports[`Upload List should non-image format file preview 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <span
                 aria-label="delete"
-                class="anticon anticon-delete"
+                class="sue-icon sue-icon-delete"
                 role="img"
                 tabindex="-1"
               >
@@ -971,13 +971,13 @@ exports[`Upload List should non-image format file preview 1`] = `
 
 exports[`Upload List should support removeIcon and downloadIcon 1`] = `
 <span
-  class="ant-upload-wrapper css-var-root"
+  class="sue-upload-wrapper css-var-root"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -993,20 +993,20 @@ exports[`Upload List should support removeIcon and downloadIcon 1`] = `
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-picture"
+    class="sue-upload-list sue-upload-list-picture"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-uploading"
+        class="sue-upload-list-item sue-upload-list-item-uploading"
       >
         <div
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
         >
           <span
             aria-label="loading"
-            class="anticon anticon-loading anticon-spin"
+            class="sue-icon sue-icon-loading sue-icon-spin"
             role="img"
           >
             <svg
@@ -1025,7 +1025,7 @@ exports[`Upload List should support removeIcon and downloadIcon 1`] = `
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
@@ -1034,15 +1034,15 @@ exports[`Upload List should support removeIcon and downloadIcon 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <i>
                 RM
@@ -1053,25 +1053,25 @@ exports[`Upload List should support removeIcon and downloadIcon 1`] = `
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://cdn.xxx.com/aaa"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
@@ -1080,15 +1080,15 @@ exports[`Upload List should support removeIcon and downloadIcon 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Download file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <i>
                 DL
@@ -1096,12 +1096,12 @@ exports[`Upload List should support removeIcon and downloadIcon 1`] = `
             </span>
           </button>
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <i>
                 RM
@@ -1117,13 +1117,13 @@ exports[`Upload List should support removeIcon and downloadIcon 1`] = `
 
 exports[`Upload List should support removeIcon and downloadIcon 2`] = `
 <span
-  class="ant-upload-wrapper css-var-root"
+  class="sue-upload-wrapper css-var-root"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -1139,20 +1139,20 @@ exports[`Upload List should support removeIcon and downloadIcon 2`] = `
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-picture"
+    class="sue-upload-list sue-upload-list-picture"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-uploading"
+        class="sue-upload-list-item sue-upload-list-item-uploading"
       >
         <div
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
         >
           <span
             aria-label="loading"
-            class="anticon anticon-loading anticon-spin"
+            class="sue-icon sue-icon-loading sue-icon-spin"
             role="img"
           >
             <svg
@@ -1171,7 +1171,7 @@ exports[`Upload List should support removeIcon and downloadIcon 2`] = `
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
@@ -1180,15 +1180,15 @@ exports[`Upload List should support removeIcon and downloadIcon 2`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <i>
                 RM
@@ -1199,25 +1199,25 @@ exports[`Upload List should support removeIcon and downloadIcon 2`] = `
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://cdn.xxx.com/aaa"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
@@ -1226,15 +1226,15 @@ exports[`Upload List should support removeIcon and downloadIcon 2`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Download file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <i>
                 DL
@@ -1242,12 +1242,12 @@ exports[`Upload List should support removeIcon and downloadIcon 2`] = `
             </span>
           </button>
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <i>
                 RM
@@ -1263,13 +1263,13 @@ exports[`Upload List should support removeIcon and downloadIcon 2`] = `
 
 exports[`Upload List should support showRemoveIcon and showPreviewIcon 1`] = `
 <span
-  class="ant-upload-wrapper css-var-root"
+  class="sue-upload-wrapper css-var-root"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -1285,20 +1285,20 @@ exports[`Upload List should support showRemoveIcon and showPreviewIcon 1`] = `
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-picture"
+    class="sue-upload-list sue-upload-list-picture"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-uploading"
+        class="sue-upload-list-item sue-upload-list-item-uploading"
       >
         <div
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
         >
           <span
             aria-label="loading"
-            class="anticon anticon-loading anticon-spin"
+            class="sue-icon sue-icon-loading sue-icon-spin"
             role="img"
           >
             <svg
@@ -1317,7 +1317,7 @@ exports[`Upload List should support showRemoveIcon and showPreviewIcon 1`] = `
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
@@ -1326,30 +1326,30 @@ exports[`Upload List should support showRemoveIcon and showPreviewIcon 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         />
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <a
-          class="ant-upload-list-item-thumbnail"
+          class="sue-upload-list-item-thumbnail"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
         >
           <img
             alt="image"
-            class="ant-upload-list-item-image"
+            class="sue-upload-list-item-image"
             src="https://cdn.xxx.com/aaa"
           />
         </a>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
@@ -1358,7 +1358,7 @@ exports[`Upload List should support showRemoveIcon and showPreviewIcon 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions picture"
+          class="sue-upload-list-item-actions picture"
         />
       </div>
     </div>
@@ -1368,13 +1368,13 @@ exports[`Upload List should support showRemoveIcon and showPreviewIcon 1`] = `
 
 exports[`Upload List should support showXxxIcon functions 1`] = `
 <span
-  class="ant-upload-wrapper css-var-root"
+  class="sue-upload-wrapper css-var-root"
 >
   <div
-    class="ant-upload ant-upload-select"
+    class="sue-upload sue-upload-select"
   >
     <span
-      class="ant-upload"
+      class="sue-upload"
     >
       <input
         accept=""
@@ -1390,20 +1390,20 @@ exports[`Upload List should support showXxxIcon functions 1`] = `
     </span>
   </div>
   <div
-    class="ant-upload-list ant-upload-list-text"
+    class="sue-upload-list sue-upload-list-text"
   >
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-uploading"
+        class="sue-upload-list-item sue-upload-list-item-uploading"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="loading"
-            class="anticon anticon-loading anticon-spin"
+            class="sue-icon sue-icon-loading sue-icon-spin"
             role="img"
           >
             <svg
@@ -1422,7 +1422,7 @@ exports[`Upload List should support showXxxIcon functions 1`] = `
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
@@ -1431,15 +1431,15 @@ exports[`Upload List should support showXxxIcon functions 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <i>
                 RM
@@ -1450,17 +1450,17 @@ exports[`Upload List should support showXxxIcon functions 1`] = `
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="paper-clip"
-            class="anticon anticon-paper-clip"
+            class="sue-icon sue-icon-paper-clip"
             role="img"
           >
             <svg
@@ -1479,7 +1479,7 @@ exports[`Upload List should support showXxxIcon functions 1`] = `
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
@@ -1488,22 +1488,22 @@ exports[`Upload List should support showXxxIcon functions 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         />
       </div>
     </div>
     <div
-      class="ant-upload-list-item-container"
+      class="sue-upload-list-item-container"
     >
       <div
-        class="ant-upload-list-item ant-upload-list-item-done"
+        class="sue-upload-list-item sue-upload-list-item-done"
       >
         <div
-          class="ant-upload-icon"
+          class="sue-upload-icon"
         >
           <span
             aria-label="paper-clip"
-            class="anticon anticon-paper-clip"
+            class="sue-icon sue-icon-paper-clip"
             role="img"
           >
             <svg
@@ -1522,7 +1522,7 @@ exports[`Upload List should support showXxxIcon functions 1`] = `
           </span>
         </div>
         <a
-          class="ant-upload-list-item-name"
+          class="sue-upload-list-item-name"
           href="https://cdn.xxx.com/aaa"
           rel="noopener noreferrer"
           target="_blank"
@@ -1531,15 +1531,15 @@ exports[`Upload List should support showXxxIcon functions 1`] = `
           image
         </a>
         <span
-          class="ant-upload-list-item-actions"
+          class="sue-upload-list-item-actions"
         >
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Download file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <i>
                 DL
@@ -1547,12 +1547,12 @@ exports[`Upload List should support showXxxIcon functions 1`] = `
             </span>
           </button>
           <button
-            class="ant-btn css-var-root ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-sm ant-btn-icon-only ant-upload-list-item-action"
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
             title="Remove file"
             type="button"
           >
             <span
-              class="ant-btn-icon"
+              class="sue-btn-icon"
             >
               <i>
                 RM

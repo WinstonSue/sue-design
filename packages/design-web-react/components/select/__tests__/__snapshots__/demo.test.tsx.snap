@@ -2,23 +2,23 @@
 
 exports[`renders components/select/demo/automatic-tokenization.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
   style="width:100%"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-content-item ant-select-content-item-prefix"
+      class="sue-select-content-item sue-select-content-item-prefix"
       style="opacity:1"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       />
     </div>
     <div
-      class="ant-select-content-item ant-select-content-item-suffix"
+      class="sue-select-content-item sue-select-content-item-suffix"
       style="opacity:1"
     >
       <input
@@ -26,7 +26,7 @@ exports[`renders components/select/demo/automatic-tokenization.tsx correctly 1`]
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -35,11 +35,11 @@ exports[`renders components/select/demo/automatic-tokenization.tsx correctly 1`]
     </div>
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -62,18 +62,18 @@ exports[`renders components/select/demo/automatic-tokenization.tsx correctly 1`]
 
 exports[`renders components/select/demo/basic.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   style="flex-wrap:wrap"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="width:120px"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Lucy"
       >
         Lucy
@@ -82,7 +82,7 @@ exports[`renders components/select/demo/basic.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -91,11 +91,11 @@ exports[`renders components/select/demo/basic.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -116,14 +116,14 @@ exports[`renders components/select/demo/basic.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled"
       style="width:120px"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Lucy"
       >
         Lucy
@@ -132,7 +132,7 @@ exports[`renders components/select/demo/basic.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           disabled=""
           id="test-id"
           readonly=""
@@ -142,11 +142,11 @@ exports[`renders components/select/demo/basic.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -167,14 +167,14 @@ exports[`renders components/select/demo/basic.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-loading"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-loading"
       style="width:120px"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Lucy"
       >
         Lucy
@@ -183,7 +183,7 @@ exports[`renders components/select/demo/basic.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -192,11 +192,11 @@ exports[`renders components/select/demo/basic.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix ant-select-suffix-loading"
+        class="sue-select-suffix sue-select-suffix-loading"
       >
         <span
           aria-label="loading"
-          class="anticon anticon-loading anticon-spin"
+          class="sue-icon sue-icon-loading sue-icon-spin"
           role="img"
         >
           <svg
@@ -217,14 +217,14 @@ exports[`renders components/select/demo/basic.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-allow-clear ant-select-show-arrow"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-allow-clear sue-select-show-arrow"
       style="width:120px"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Lucy"
       >
         Lucy
@@ -233,7 +233,7 @@ exports[`renders components/select/demo/basic.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -242,11 +242,11 @@ exports[`renders components/select/demo/basic.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -265,11 +265,11 @@ exports[`renders components/select/demo/basic.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-select-clear"
+        class="sue-select-clear"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -296,56 +296,56 @@ exports[`renders components/select/demo/basic.tsx correctly 1`] = `
 exports[`renders components/select/demo/big-data.tsx correctly 1`] = `
 Array [
   <h4
-    class="ant-typography css-var-test-id"
+    class="sue-typography css-var-test-id"
   >
     100000
     <!-- -->
      Items
   </h4>,
   <div
-    class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+    class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
     style="width:100%"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-content-item"
+        class="sue-select-content-item"
         style="opacity:1"
       >
         <span
-          class="ant-select-selection-item ant-select-selection-item-disabled"
+          class="sue-select-selection-item sue-select-selection-item-disabled"
           title="a10"
         >
           <span
-            class="ant-select-selection-item-content"
+            class="sue-select-selection-item-content"
           >
             a10
           </span>
         </span>
       </div>
       <div
-        class="ant-select-content-item"
+        class="sue-select-content-item"
         style="opacity:1"
       >
         <span
-          class="ant-select-selection-item"
+          class="sue-select-selection-item"
           title="c12"
         >
           <span
-            class="ant-select-selection-item-content"
+            class="sue-select-selection-item-content"
           >
             c12
           </span>
           <span
             aria-hidden="true"
-            class="ant-select-selection-item-remove"
+            class="sue-select-selection-item-remove"
             style="user-select:none;-webkit-user-select:none"
             unselectable="on"
           >
             <span
               aria-label="close"
-              class="anticon anticon-close"
+              class="sue-icon sue-icon-close"
               role="img"
             >
               <svg
@@ -367,7 +367,7 @@ Array [
         </span>
       </div>
       <div
-        class="ant-select-content-item ant-select-content-item-suffix"
+        class="sue-select-content-item sue-select-content-item-suffix"
         style="opacity:1"
       >
         <input
@@ -375,7 +375,7 @@ Array [
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -384,11 +384,11 @@ Array [
       </div>
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -412,18 +412,18 @@ Array [
 
 exports[`renders components/select/demo/coordinate.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   style="flex-wrap:wrap"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="width:120px"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Zhejiang"
       >
         Zhejiang
@@ -432,7 +432,7 @@ exports[`renders components/select/demo/coordinate.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -441,11 +441,11 @@ exports[`renders components/select/demo/coordinate.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -466,14 +466,14 @@ exports[`renders components/select/demo/coordinate.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="width:120px"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Hangzhou"
       >
         Hangzhou
@@ -482,7 +482,7 @@ exports[`renders components/select/demo/coordinate.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -491,11 +491,11 @@ exports[`renders components/select/demo/coordinate.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -520,14 +520,14 @@ exports[`renders components/select/demo/coordinate.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/custom-dropdown-menu.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
   style="width:300px"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     >
       custom dropdown render
@@ -537,7 +537,7 @@ exports[`renders components/select/demo/custom-dropdown-menu.tsx correctly 1`] =
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -546,11 +546,11 @@ exports[`renders components/select/demo/custom-dropdown-menu.tsx correctly 1`] =
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -573,11 +573,11 @@ exports[`renders components/select/demo/custom-dropdown-menu.tsx correctly 1`] =
 
 exports[`renders components/select/demo/custom-label-render.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
   style="width:100%"
 >
   <div
-    class="ant-select-content ant-select-content-has-value"
+    class="sue-select-content sue-select-content-has-value"
   >
     <span>
       No option match
@@ -587,7 +587,7 @@ exports[`renders components/select/demo/custom-label-render.tsx correctly 1`] = 
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -596,11 +596,11 @@ exports[`renders components/select/demo/custom-label-render.tsx correctly 1`] = 
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -623,25 +623,25 @@ exports[`renders components/select/demo/custom-label-render.tsx correctly 1`] = 
 
 exports[`renders components/select/demo/custom-tag-render.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
   style="width:100%"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-content-item"
+      class="sue-select-content-item"
       style="opacity:1"
     >
       <span>
         <span
-          class="ant-tag ant-tag-filled ant-tag-gold css-var-test-id"
+          class="sue-tag sue-tag-filled sue-tag-gold css-var-test-id"
           style="margin-inline-end:4px"
         >
           gold
           <span
             aria-label="Close"
-            class="anticon anticon-close ant-tag-close-icon"
+            class="sue-icon sue-icon-close sue-tag-close-icon"
             role="button"
             tabindex="0"
           >
@@ -664,18 +664,18 @@ exports[`renders components/select/demo/custom-tag-render.tsx correctly 1`] = `
       </span>
     </div>
     <div
-      class="ant-select-content-item"
+      class="sue-select-content-item"
       style="opacity:1"
     >
       <span>
         <span
-          class="ant-tag ant-tag-filled ant-tag-cyan css-var-test-id"
+          class="sue-tag sue-tag-filled sue-tag-cyan css-var-test-id"
           style="margin-inline-end:4px"
         >
           cyan
           <span
             aria-label="Close"
-            class="anticon anticon-close ant-tag-close-icon"
+            class="sue-icon sue-icon-close sue-tag-close-icon"
             role="button"
             tabindex="0"
           >
@@ -698,7 +698,7 @@ exports[`renders components/select/demo/custom-tag-render.tsx correctly 1`] = `
       </span>
     </div>
     <div
-      class="ant-select-content-item ant-select-content-item-suffix"
+      class="sue-select-content-item sue-select-content-item-suffix"
       style="opacity:1"
     >
       <input
@@ -706,7 +706,7 @@ exports[`renders components/select/demo/custom-tag-render.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -715,11 +715,11 @@ exports[`renders components/select/demo/custom-tag-render.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -742,25 +742,25 @@ exports[`renders components/select/demo/custom-tag-render.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/custom-tokenization.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
   style="width:100%"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-content-item ant-select-content-item-prefix"
+      class="sue-select-content-item sue-select-content-item-prefix"
       style="opacity:1"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Try paste: "San Francisco, CA", New York
       </div>
     </div>
     <div
-      class="ant-select-content-item ant-select-content-item-suffix"
+      class="sue-select-content-item sue-select-content-item-suffix"
       style="opacity:1"
     >
       <input
@@ -768,7 +768,7 @@ exports[`renders components/select/demo/custom-tokenization.tsx correctly 1`] = 
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -777,11 +777,11 @@ exports[`renders components/select/demo/custom-tokenization.tsx correctly 1`] = 
     </div>
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -804,34 +804,34 @@ exports[`renders components/select/demo/custom-tokenization.tsx correctly 1`] = 
 
 exports[`renders components/select/demo/debug.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="flex-wrap:wrap;width:500px;position:relative;z-index:1;border:1px solid red;background-color:#fff"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <input
-        class="ant-input ant-input-outlined css-var-test-id ant-input-css-var"
+        class="sue-input sue-input-outlined css-var-test-id sue-input-css-var"
         style="width:100px"
         type="text"
         value="222"
       />
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
         style="width:120px"
       >
         <div
-          class="ant-select-content"
+          class="sue-select-content"
         >
           <div
-            class="ant-select-placeholder"
+            class="sue-select-placeholder"
             style="visibility:visible"
           >
             233
@@ -841,7 +841,7 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -849,11 +849,11 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -874,37 +874,37 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
         style="width:120px"
       >
         <div
-          class="ant-select-content"
+          class="sue-select-content"
         >
           <div
-            class="ant-select-content-item"
+            class="sue-select-content-item"
             style="opacity:1"
           >
             <span
-              class="ant-select-selection-item"
+              class="sue-select-selection-item"
               title="Lucy"
             >
               <span
-                class="ant-select-selection-item-content"
+                class="sue-select-selection-item-content"
               >
                 Lucy
               </span>
               <span
                 aria-hidden="true"
-                class="ant-select-selection-item-remove"
+                class="sue-select-selection-item-remove"
                 style="user-select:none;-webkit-user-select:none"
                 unselectable="on"
               >
                 <span
                   aria-label="close"
-                  class="anticon anticon-close"
+                  class="sue-icon sue-icon-close"
                   role="img"
                 >
                   <svg
@@ -926,7 +926,7 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
             </span>
           </div>
           <div
-            class="ant-select-content-item ant-select-content-item-suffix"
+            class="sue-select-content-item sue-select-content-item-suffix"
             style="opacity:1"
           >
             <input
@@ -934,7 +934,7 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
               aria-expanded="false"
               aria-haspopup="listbox"
               autocomplete="new-password"
-              class="ant-select-input"
+              class="sue-select-input"
               id="test-id"
               role="combobox"
               type="text"
@@ -943,11 +943,11 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
           </div>
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -968,7 +968,7 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <span
         class="debug-align"
@@ -977,10 +977,10 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
       </span>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -989,14 +989,14 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+        class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
         style="width:120px"
       >
         <div
-          class="ant-select-content"
+          class="sue-select-content"
           title=" "
         >
           <input
@@ -1004,7 +1004,7 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             readonly=""
             role="combobox"
@@ -1013,11 +1013,11 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -1042,34 +1042,34 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
     style="width:200px"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
       style="width:100%"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈
             </span>
             <span
               aria-hidden="true"
-              class="ant-select-selection-item-remove"
+              class="sue-select-selection-item-remove"
               style="user-select:none;-webkit-user-select:none"
               unselectable="on"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -1091,7 +1091,7 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -1099,7 +1099,7 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -1108,11 +1108,11 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -1133,10 +1133,10 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+    class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
       title=""
     >
       <input
@@ -1144,7 +1144,7 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -1153,11 +1153,11 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -1181,14 +1181,14 @@ exports[`renders components/select/demo/debug.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/debug-flip-shift.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
   style="width:120px;margin-top:50vh"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     />
     <input
@@ -1196,7 +1196,7 @@ exports[`renders components/select/demo/debug-flip-shift.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -1205,11 +1205,11 @@ exports[`renders components/select/demo/debug-flip-shift.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -1232,19 +1232,19 @@ exports[`renders components/select/demo/debug-flip-shift.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
   style="gap:12px"
 >
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
     style="gap:8px"
   >
     <div
-      class="ant-select ant-select-filled css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled"
+      class="sue-select sue-select-filled css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled"
       style="flex:1 1 50%;min-width:0"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Lucy"
       >
         Lucy
@@ -1253,7 +1253,7 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           disabled=""
           id="test-id"
           readonly=""
@@ -1263,11 +1263,11 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -1287,29 +1287,29 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-select ant-select-filled css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-disabled ant-select-show-search"
+      class="sue-select sue-select-filled css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-disabled sue-select-show-search"
       style="flex:1 1 50%;min-width:0"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="Lucy"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               Lucy
             </span>
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -1317,7 +1317,7 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             disabled=""
             id="test-id"
             role="combobox"
@@ -1327,11 +1327,11 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -1352,15 +1352,15 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
     style="gap:8px"
   >
     <div
-      class="ant-select ant-select-filled ant-select-status-error css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-filled sue-select-status-error css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="flex:1 1 50%;min-width:0"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Lucy"
       >
         Lucy
@@ -1369,7 +1369,7 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -1378,11 +1378,11 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -1402,34 +1402,34 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-select ant-select-filled ant-select-status-error css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-filled sue-select-status-error css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
       style="flex:1 1 50%;min-width:0"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="Lucy"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               Lucy
             </span>
             <span
               aria-hidden="true"
-              class="ant-select-selection-item-remove"
+              class="sue-select-selection-item-remove"
               style="user-select:none;-webkit-user-select:none"
               unselectable="on"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -1451,7 +1451,7 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -1459,7 +1459,7 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -1468,11 +1468,11 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -1493,15 +1493,15 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
     style="gap:8px"
   >
     <div
-      class="ant-select ant-select-filled ant-select-status-error css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled"
+      class="sue-select sue-select-filled sue-select-status-error css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled"
       style="flex:1 1 50%;min-width:0"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Lucy"
       >
         Lucy
@@ -1510,7 +1510,7 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           disabled=""
           id="test-id"
           readonly=""
@@ -1520,11 +1520,11 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -1544,29 +1544,29 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-select ant-select-filled ant-select-status-error css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-disabled ant-select-show-search"
+      class="sue-select sue-select-filled sue-select-status-error css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-disabled sue-select-show-search"
       style="flex:1 1 50%;min-width:0"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="Lucy"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               Lucy
             </span>
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -1574,7 +1574,7 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             disabled=""
             id="test-id"
             role="combobox"
@@ -1584,11 +1584,11 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -1613,25 +1613,25 @@ exports[`renders components/select/demo/filled-debug.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/hide-selected.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
   style="width:100%"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-content-item ant-select-content-item-prefix"
+      class="sue-select-content-item sue-select-content-item-prefix"
       style="opacity:1"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Inserted are removed
       </div>
     </div>
     <div
-      class="ant-select-content-item ant-select-content-item-suffix"
+      class="sue-select-content-item sue-select-content-item-suffix"
       style="opacity:1"
     >
       <input
@@ -1639,7 +1639,7 @@ exports[`renders components/select/demo/hide-selected.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -1648,11 +1648,11 @@ exports[`renders components/select/demo/hide-selected.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -1675,11 +1675,11 @@ exports[`renders components/select/demo/hide-selected.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/label-in-value.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
   style="width:120px"
 >
   <div
-    class="ant-select-content ant-select-content-has-value"
+    class="sue-select-content sue-select-content-has-value"
     title="Lucy (101)"
   >
     Lucy (101)
@@ -1688,7 +1688,7 @@ exports[`renders components/select/demo/label-in-value.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -1697,11 +1697,11 @@ exports[`renders components/select/demo/label-in-value.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -1724,34 +1724,34 @@ exports[`renders components/select/demo/label-in-value.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/maxCount.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
   style="width:100%"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-content-item"
+      class="sue-select-content-item"
       style="opacity:1"
     >
       <span
-        class="ant-select-selection-item"
+        class="sue-select-selection-item"
         title="Ava Swift"
       >
         <span
-          class="ant-select-selection-item-content"
+          class="sue-select-selection-item-content"
         >
           Ava Swift
         </span>
         <span
           aria-hidden="true"
-          class="ant-select-selection-item-remove"
+          class="sue-select-selection-item-remove"
           style="user-select:none;-webkit-user-select:none"
           unselectable="on"
         >
           <span
             aria-label="close"
-            class="anticon anticon-close"
+            class="sue-icon sue-icon-close"
             role="img"
           >
             <svg
@@ -1773,7 +1773,7 @@ exports[`renders components/select/demo/maxCount.tsx correctly 1`] = `
       </span>
     </div>
     <div
-      class="ant-select-content-item ant-select-content-item-suffix"
+      class="sue-select-content-item sue-select-content-item-suffix"
       style="opacity:1"
     >
       <input
@@ -1781,7 +1781,7 @@ exports[`renders components/select/demo/maxCount.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -1790,7 +1790,7 @@ exports[`renders components/select/demo/maxCount.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span>
       1
@@ -1801,7 +1801,7 @@ exports[`renders components/select/demo/maxCount.tsx correctly 1`] = `
     </span>
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -1824,41 +1824,41 @@ exports[`renders components/select/demo/maxCount.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/multiple.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   style="width:100%"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-allow-clear sue-select-show-arrow sue-select-show-search"
       style="width:100%"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="a10"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               a10
             </span>
             <span
               aria-hidden="true"
-              class="ant-select-selection-item-remove"
+              class="sue-select-selection-item-remove"
               style="user-select:none;-webkit-user-select:none"
               unselectable="on"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -1880,27 +1880,27 @@ exports[`renders components/select/demo/multiple.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="c12"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               c12
             </span>
             <span
               aria-hidden="true"
-              class="ant-select-selection-item-remove"
+              class="sue-select-selection-item-remove"
               style="user-select:none;-webkit-user-select:none"
               unselectable="on"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -1922,7 +1922,7 @@ exports[`renders components/select/demo/multiple.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -1930,7 +1930,7 @@ exports[`renders components/select/demo/multiple.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -1939,11 +1939,11 @@ exports[`renders components/select/demo/multiple.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -1962,11 +1962,11 @@ exports[`renders components/select/demo/multiple.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-select-clear"
+        class="sue-select-clear"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -1988,47 +1988,47 @@ exports[`renders components/select/demo/multiple.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-disabled ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-disabled sue-select-show-search"
       style="width:100%"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="a10"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               a10
             </span>
           </span>
         </div>
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="c12"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               c12
             </span>
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -2036,7 +2036,7 @@ exports[`renders components/select/demo/multiple.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             disabled=""
             id="test-id"
             role="combobox"
@@ -2046,11 +2046,11 @@ exports[`renders components/select/demo/multiple.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -2075,11 +2075,11 @@ exports[`renders components/select/demo/multiple.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/optgroup.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
   style="width:200px"
 >
   <div
-    class="ant-select-content ant-select-content-has-value"
+    class="sue-select-content sue-select-content-has-value"
     title="lucy"
   >
     lucy
@@ -2088,7 +2088,7 @@ exports[`renders components/select/demo/optgroup.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       readonly=""
       role="combobox"
@@ -2097,11 +2097,11 @@ exports[`renders components/select/demo/optgroup.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -2125,18 +2125,18 @@ exports[`renders components/select/demo/optgroup.tsx correctly 1`] = `
 exports[`renders components/select/demo/option-label-center.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="flex-wrap:wrap"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-allow-clear ant-select-show-arrow"
+        class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-allow-clear sue-select-show-arrow"
         style="width:120px"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="long, long, long piece of text"
         >
           long, long, long piece of text
@@ -2145,7 +2145,7 @@ Array [
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             readonly=""
             role="combobox"
@@ -2154,11 +2154,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2177,11 +2177,11 @@ Array [
           </span>
         </div>
         <div
-          class="ant-select-clear"
+          class="sue-select-clear"
         >
           <span
             aria-label="close-circle"
-            class="anticon anticon-close-circle"
+            class="sue-icon sue-icon-close-circle"
             role="img"
           >
             <svg
@@ -2203,17 +2203,17 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+        class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
         style="width:120px;height:60px"
       >
         <div
-          class="ant-select-content"
+          class="sue-select-content"
         >
           <div
-            class="ant-select-placeholder"
+            class="sue-select-placeholder"
             style="visibility:visible"
           >
             Select a option
@@ -2223,7 +2223,7 @@ Array [
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             readonly=""
             role="combobox"
@@ -2232,11 +2232,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2257,14 +2257,14 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-allow-clear ant-select-show-arrow"
+        class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-allow-clear sue-select-show-arrow"
         style="width:120px"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
         >
           <div>
             normal
@@ -2274,7 +2274,7 @@ Array [
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             readonly=""
             role="combobox"
@@ -2283,11 +2283,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2306,11 +2306,11 @@ Array [
           </span>
         </div>
         <div
-          class="ant-select-clear"
+          class="sue-select-clear"
         >
           <span
             aria-label="close-circle"
-            class="anticon anticon-close-circle"
+            class="sue-icon sue-icon-close-circle"
             role="img"
           >
             <svg
@@ -2332,24 +2332,24 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-allow-clear sue-select-show-arrow sue-select-show-search"
         style="width:120px"
       >
         <div
-          class="ant-select-content"
+          class="sue-select-content"
         >
           <div
-            class="ant-select-content-item"
+            class="sue-select-content-item"
             style="opacity:1"
           >
             <span
-              class="ant-select-selection-item"
+              class="sue-select-selection-item"
             >
               <span
-                class="ant-select-selection-item-content"
+                class="sue-select-selection-item-content"
               >
                 <div>
                   normal
@@ -2357,13 +2357,13 @@ Array [
               </span>
               <span
                 aria-hidden="true"
-                class="ant-select-selection-item-remove"
+                class="sue-select-selection-item-remove"
                 style="user-select:none;-webkit-user-select:none"
                 unselectable="on"
               >
                 <span
                   aria-label="close"
-                  class="anticon anticon-close"
+                  class="sue-icon sue-icon-close"
                   role="img"
                 >
                   <svg
@@ -2385,7 +2385,7 @@ Array [
             </span>
           </div>
           <div
-            class="ant-select-content-item ant-select-content-item-suffix"
+            class="sue-select-content-item sue-select-content-item-suffix"
             style="opacity:1"
           >
             <input
@@ -2393,7 +2393,7 @@ Array [
               aria-expanded="false"
               aria-haspopup="listbox"
               autocomplete="new-password"
-              class="ant-select-input"
+              class="sue-select-input"
               id="test-id"
               role="combobox"
               type="text"
@@ -2402,11 +2402,11 @@ Array [
           </div>
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2425,11 +2425,11 @@ Array [
           </span>
         </div>
         <div
-          class="ant-select-clear"
+          class="sue-select-clear"
         >
           <span
             aria-label="close-circle"
-            class="anticon anticon-close-circle"
+            class="sue-icon sue-icon-close-circle"
             role="img"
           >
             <svg
@@ -2451,28 +2451,28 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
         style="width:120px;height:60px"
       >
         <div
-          class="ant-select-content"
+          class="sue-select-content"
         >
           <div
-            class="ant-select-content-item ant-select-content-item-prefix"
+            class="sue-select-content-item sue-select-content-item-prefix"
             style="opacity:1"
           >
             <div
-              class="ant-select-placeholder"
+              class="sue-select-placeholder"
               style="visibility:visible"
             >
               Select a option
             </div>
           </div>
           <div
-            class="ant-select-content-item ant-select-content-item-suffix"
+            class="sue-select-content-item sue-select-content-item-suffix"
             style="opacity:1"
           >
             <input
@@ -2480,7 +2480,7 @@ Array [
               aria-expanded="false"
               aria-haspopup="listbox"
               autocomplete="new-password"
-              class="ant-select-input"
+              class="sue-select-input"
               id="test-id"
               role="combobox"
               type="text"
@@ -2489,11 +2489,11 @@ Array [
           </div>
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2514,17 +2514,17 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-cascader ant-select-outlined ant-select-css-var ant-cascader-css-var css-var-test-id ant-select-single ant-select-show-arrow"
+        class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
         style="width:120px;height:60px"
       >
         <div
-          class="ant-select-content"
+          class="sue-select-content"
         >
           <div
-            class="ant-select-placeholder"
+            class="sue-select-placeholder"
             style="visibility:visible"
           >
             Select a option
@@ -2534,7 +2534,7 @@ Array [
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             readonly=""
             role="combobox"
@@ -2543,11 +2543,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2568,17 +2568,17 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-tree-select ant-select-outlined css-var-test-id ant-select-css-var ant-tree-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
         style="width:120px;height:60px"
       >
         <div
-          class="ant-select-content"
+          class="sue-select-content"
         >
           <div
-            class="ant-select-placeholder"
+            class="sue-select-placeholder"
             style="visibility:visible"
           >
             Please select
@@ -2588,7 +2588,7 @@ Array [
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -2596,11 +2596,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2621,45 +2621,45 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-allow-clear sue-select-show-arrow sue-select-show-search"
         style="min-width:200px;height:200px"
       >
         <div
-          class="ant-select-prefix"
+          class="sue-select-prefix"
         >
           Hello World
         </div>
         <div
-          class="ant-select-content"
+          class="sue-select-content"
         >
           <div
-            class="ant-select-content-item"
+            class="sue-select-content-item"
             style="opacity:1"
           >
             <span
-              class="ant-select-selection-item"
+              class="sue-select-selection-item"
             >
               <span
-                class="ant-select-selection-item-content"
+                class="sue-select-selection-item-content"
               >
                 <article
-                  class="ant-typography css-var-test-id"
+                  class="sue-typography css-var-test-id"
                 >
                   long, long, long piece of text
                 </article>
               </span>
               <span
                 aria-hidden="true"
-                class="ant-select-selection-item-remove"
+                class="sue-select-selection-item-remove"
                 style="user-select:none;-webkit-user-select:none"
                 unselectable="on"
               >
                 <span
                   aria-label="close"
-                  class="anticon anticon-close"
+                  class="sue-icon sue-icon-close"
                   role="img"
                 >
                   <svg
@@ -2681,7 +2681,7 @@ Array [
             </span>
           </div>
           <div
-            class="ant-select-content-item ant-select-content-item-suffix"
+            class="sue-select-content-item sue-select-content-item-suffix"
             style="opacity:1"
           >
             <input
@@ -2689,7 +2689,7 @@ Array [
               aria-expanded="false"
               aria-haspopup="listbox"
               autocomplete="new-password"
-              class="ant-select-input"
+              class="sue-select-input"
               id="test-id"
               role="combobox"
               type="text"
@@ -2698,11 +2698,11 @@ Array [
           </div>
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2721,11 +2721,11 @@ Array [
           </span>
         </div>
         <div
-          class="ant-select-clear"
+          class="sue-select-clear"
         >
           <span
             aria-label="close-circle"
-            class="anticon anticon-close-circle"
+            class="sue-icon sue-icon-close-circle"
             role="img"
           >
             <svg
@@ -2747,33 +2747,33 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
         style="width:200px"
       >
         <div
-          class="ant-select-prefix"
+          class="sue-select-prefix"
         >
           城市
         </div>
         <div
-          class="ant-select-content"
+          class="sue-select-content"
         >
           <div
-            class="ant-select-content-item ant-select-content-item-prefix"
+            class="sue-select-content-item sue-select-content-item-prefix"
             style="opacity:1;order:-1"
           >
             <div
-              class="ant-select-placeholder"
+              class="sue-select-placeholder"
               style="visibility:visible"
             >
               请选择
             </div>
           </div>
           <div
-            class="ant-select-content-item ant-select-content-item-suffix"
+            class="sue-select-content-item sue-select-content-item-suffix"
             style="opacity:1;order:0"
           >
             <input
@@ -2781,7 +2781,7 @@ Array [
               aria-expanded="false"
               aria-haspopup="listbox"
               autocomplete="new-password"
-              class="ant-select-input"
+              class="sue-select-input"
               id="test-id"
               role="combobox"
               type="text"
@@ -2790,11 +2790,11 @@ Array [
           </div>
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2815,22 +2815,22 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined ant-select-status-error css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined sue-select-status-error css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
         style="width:200px"
       >
         <div
-          class="ant-select-prefix"
+          class="sue-select-prefix"
         >
           城市
         </div>
         <div
-          class="ant-select-content"
+          class="sue-select-content"
         >
           <div
-            class="ant-select-placeholder"
+            class="sue-select-placeholder"
             style="visibility:visible"
           >
             请选择
@@ -2840,7 +2840,7 @@ Array [
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -2848,11 +2848,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2873,19 +2873,19 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-filled ant-select-status-warning css-var-test-id ant-select-css-var ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-filled sue-select-status-warning css-var-test-id sue-select-css-var sue-select-single sue-select-allow-clear sue-select-show-arrow sue-select-show-search"
         style="width:100px"
       >
         <div
-          class="ant-select-prefix"
+          class="sue-select-prefix"
         >
           Hi
         </div>
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="Bamboo"
         >
           Bamboo
@@ -2894,7 +2894,7 @@ Array [
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -2902,11 +2902,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2925,11 +2925,11 @@ Array [
           </span>
         </div>
         <div
-          class="ant-select-clear"
+          class="sue-select-clear"
         >
           <span
             aria-label="close-circle"
-            class="anticon anticon-close-circle"
+            class="sue-icon sue-icon-close-circle"
             role="img"
           >
             <svg
@@ -2951,19 +2951,19 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-borderless ant-select-status-error css-var-test-id ant-select-css-var ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-borderless sue-select-status-error css-var-test-id sue-select-css-var sue-select-single sue-select-allow-clear sue-select-show-arrow sue-select-show-search"
         style="width:100px"
       >
         <div
-          class="ant-select-prefix"
+          class="sue-select-prefix"
         >
           Hi
         </div>
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="Bamboo"
         >
           Bamboo
@@ -2972,7 +2972,7 @@ Array [
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -2980,11 +2980,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -3003,11 +3003,11 @@ Array [
           </span>
         </div>
         <div
-          class="ant-select-clear"
+          class="sue-select-clear"
         >
           <span
             aria-label="close-circle"
-            class="anticon anticon-close-circle"
+            class="sue-icon sue-icon-close-circle"
             role="img"
           >
             <svg
@@ -3029,21 +3029,21 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <form
-        class="ant-form ant-form-vertical css-var-test-id ant-form-css-var"
+        class="sue-form sue-form-vertical css-var-test-id sue-form-css-var"
         style="width:200px"
       >
         <div
-          class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-vertical"
+          class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-vertical"
           style="box-shadow:0 0 0 1px red"
         >
           <div
-            class="ant-row ant-form-item-row css-var-test-id"
+            class="sue-row sue-form-item-row css-var-test-id"
           >
             <div
-              class="ant-col ant-form-item-label css-var-test-id"
+              class="sue-col sue-form-item-label css-var-test-id"
             >
               <label
                 class=""
@@ -3054,19 +3054,19 @@ Array [
               </label>
             </div>
             <div
-              class="ant-col ant-form-item-control css-var-test-id"
+              class="sue-col sue-form-item-control css-var-test-id"
             >
               <div
-                class="ant-form-item-control-input"
+                class="sue-form-item-control-input"
               >
                 <div
-                  class="ant-form-item-control-input-content"
+                  class="sue-form-item-control-input-content"
                 >
                   <div
-                    class="ant-select ant-select-outlined ant-select-in-form-item css-var-test-id ant-select-css-var ant-select-single ant-select-allow-clear ant-select-show-arrow"
+                    class="sue-select sue-select-outlined sue-select-in-form-item css-var-test-id sue-select-css-var sue-select-single sue-select-allow-clear sue-select-show-arrow"
                   >
                     <div
-                      class="ant-select-content ant-select-content-has-value"
+                      class="sue-select-content sue-select-content-has-value"
                       title="Bamboo"
                     >
                       Bamboo
@@ -3075,7 +3075,7 @@ Array [
                         aria-expanded="false"
                         aria-haspopup="listbox"
                         autocomplete="new-password"
-                        class="ant-select-input"
+                        class="sue-select-input"
                         id="bamboo"
                         readonly=""
                         role="combobox"
@@ -3084,11 +3084,11 @@ Array [
                       />
                     </div>
                     <div
-                      class="ant-select-suffix"
+                      class="sue-select-suffix"
                     >
                       <span
                         aria-label="down"
-                        class="anticon anticon-down"
+                        class="sue-icon sue-icon-down"
                         role="img"
                       >
                         <svg
@@ -3107,11 +3107,11 @@ Array [
                       </span>
                     </div>
                     <div
-                      class="ant-select-clear"
+                      class="sue-select-clear"
                     >
                       <span
                         aria-label="close-circle"
-                        class="anticon anticon-close-circle"
+                        class="sue-icon sue-icon-close-circle"
                         role="img"
                       >
                         <svg
@@ -3137,14 +3137,14 @@ Array [
           </div>
         </div>
         <div
-          class="ant-form-item css-var-test-id ant-form-css-var ant-form-item-vertical"
+          class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-vertical"
           style="box-shadow:0 0 0 1px red"
         >
           <div
-            class="ant-row ant-form-item-row css-var-test-id"
+            class="sue-row sue-form-item-row css-var-test-id"
           >
             <div
-              class="ant-col ant-form-item-label css-var-test-id"
+              class="sue-col sue-form-item-label css-var-test-id"
             >
               <label
                 class=""
@@ -3155,19 +3155,19 @@ Array [
               </label>
             </div>
             <div
-              class="ant-col ant-form-item-control css-var-test-id"
+              class="sue-col sue-form-item-control css-var-test-id"
             >
               <div
-                class="ant-form-item-control-input"
+                class="sue-form-item-control-input"
               >
                 <div
-                  class="ant-form-item-control-input-content"
+                  class="sue-form-item-control-input-content"
                 >
                   <div
-                    class="ant-select ant-select-outlined ant-select-in-form-item ant-select-auto-complete css-var-test-id ant-select-css-var ant-select-single ant-select-allow-clear ant-select-show-search"
+                    class="sue-select sue-select-outlined sue-select-in-form-item sue-select-auto-complete css-var-test-id sue-select-css-var sue-select-single sue-select-allow-clear sue-select-show-search"
                   >
                     <div
-                      class="ant-select-content ant-select-content-has-value ant-select-content-has-search-value"
+                      class="sue-select-content sue-select-content-has-value sue-select-content-has-search-value"
                       title="Bamboo"
                     >
                       Bamboo
@@ -3176,7 +3176,7 @@ Array [
                         aria-expanded="false"
                         aria-haspopup="listbox"
                         autocomplete="new-password"
-                        class="ant-select-input"
+                        class="sue-select-input"
                         id="bamboo"
                         role="combobox"
                         type="text"
@@ -3184,11 +3184,11 @@ Array [
                       />
                     </div>
                     <div
-                      class="ant-select-clear"
+                      class="sue-select-clear"
                     >
                       <span
                         aria-label="close-circle"
-                        class="anticon anticon-close-circle"
+                        class="sue-icon sue-icon-close-circle"
                         role="img"
                       >
                         <svg
@@ -3217,33 +3217,33 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+    class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
     style="width:200px"
   >
     <span
-      class="ant-input-affix-wrapper ant-input-outlined css-var-test-id ant-input-css-var"
+      class="sue-input-affix-wrapper sue-input-outlined css-var-test-id sue-input-css-var"
     >
       <span
-        class="ant-input-prefix"
+        class="sue-input-prefix"
       >
         Hi
       </span>
       <input
-        class="ant-input"
+        class="sue-input"
         placeholder="Input"
         type="text"
         value=""
       />
       <span
-        class="ant-input-suffix"
+        class="sue-input-suffix"
       >
         <button
-          class="ant-input-clear-icon ant-input-clear-icon-hidden"
+          class="sue-input-clear-icon sue-input-clear-icon-hidden"
           type="button"
         >
           <span
             aria-label="close-circle"
-            class="anticon anticon-close-circle"
+            class="sue-icon sue-icon-close-circle"
             role="img"
           >
             <svg
@@ -3265,18 +3265,18 @@ Array [
       </span>
     </span>
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
     >
       <div
-        class="ant-select-prefix"
+        class="sue-select-prefix"
       >
         Hi
       </div>
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility:visible"
         >
           Single
@@ -3286,7 +3286,7 @@ Array [
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -3294,11 +3294,11 @@ Array [
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -3318,15 +3318,15 @@ Array [
       </div>
     </div>
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-allow-clear sue-select-show-arrow sue-select-show-search"
     >
       <div
-        class="ant-select-prefix"
+        class="sue-select-prefix"
       >
         Hi
       </div>
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Bamboo"
       >
         Bamboo
@@ -3335,7 +3335,7 @@ Array [
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -3343,11 +3343,11 @@ Array [
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -3366,11 +3366,11 @@ Array [
         </span>
       </div>
       <div
-        class="ant-select-clear"
+        class="sue-select-clear"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -3391,24 +3391,24 @@ Array [
       </div>
     </div>
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item ant-select-content-item-prefix"
+          class="sue-select-content-item sue-select-content-item-prefix"
           style="opacity:1"
         >
           <div
-            class="ant-select-placeholder"
+            class="sue-select-placeholder"
             style="visibility:visible"
           >
             Multiple
           </div>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -3416,7 +3416,7 @@ Array [
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -3425,11 +3425,11 @@ Array [
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -3449,29 +3449,29 @@ Array [
       </div>
     </div>
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
     >
       <div
-        class="ant-select-prefix"
+        class="sue-select-prefix"
       >
         Hi
       </div>
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item ant-select-content-item-prefix"
+          class="sue-select-content-item sue-select-content-item-prefix"
           style="opacity:1"
         >
           <div
-            class="ant-select-placeholder"
+            class="sue-select-placeholder"
             style="visibility:visible"
           >
             Multiple
           </div>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -3479,7 +3479,7 @@ Array [
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -3488,11 +3488,11 @@ Array [
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -3512,38 +3512,38 @@ Array [
       </div>
     </div>
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-allow-clear sue-select-show-arrow sue-select-show-search"
     >
       <div
-        class="ant-select-prefix"
+        class="sue-select-prefix"
       >
         Hi
       </div>
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="Bamboo"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               Bamboo
             </span>
             <span
               aria-hidden="true"
-              class="ant-select-selection-item-remove"
+              class="sue-select-selection-item-remove"
               style="user-select:none;-webkit-user-select:none"
               unselectable="on"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -3565,7 +3565,7 @@ Array [
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -3573,7 +3573,7 @@ Array [
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -3582,11 +3582,11 @@ Array [
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -3605,11 +3605,11 @@ Array [
         </span>
       </div>
       <div
-        class="ant-select-clear"
+        class="sue-select-clear"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -3630,33 +3630,33 @@ Array [
       </div>
     </div>
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-allow-clear sue-select-show-arrow sue-select-show-search"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="Bamboo"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               Bamboo
             </span>
             <span
               aria-hidden="true"
-              class="ant-select-selection-item-remove"
+              class="sue-select-selection-item-remove"
               style="user-select:none;-webkit-user-select:none"
               unselectable="on"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -3678,7 +3678,7 @@ Array [
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -3686,7 +3686,7 @@ Array [
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -3695,11 +3695,11 @@ Array [
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -3718,11 +3718,11 @@ Array [
         </span>
       </div>
       <div
-        class="ant-select-clear"
+        class="sue-select-clear"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -3748,34 +3748,34 @@ Array [
 
 exports[`renders components/select/demo/option-render.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
   style="width:100%"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-content-item"
+      class="sue-select-content-item"
       style="opacity:1"
     >
       <span
-        class="ant-select-selection-item"
+        class="sue-select-selection-item"
         title="Happy"
       >
         <span
-          class="ant-select-selection-item-content"
+          class="sue-select-selection-item-content"
         >
           Happy
         </span>
         <span
           aria-hidden="true"
-          class="ant-select-selection-item-remove"
+          class="sue-select-selection-item-remove"
           style="user-select:none;-webkit-user-select:none"
           unselectable="on"
         >
           <span
             aria-label="close"
-            class="anticon anticon-close"
+            class="sue-icon sue-icon-close"
             role="img"
           >
             <svg
@@ -3797,7 +3797,7 @@ exports[`renders components/select/demo/option-render.tsx correctly 1`] = `
       </span>
     </div>
     <div
-      class="ant-select-content-item ant-select-content-item-suffix"
+      class="sue-select-content-item sue-select-content-item-suffix"
       style="opacity:1"
     >
       <input
@@ -3805,7 +3805,7 @@ exports[`renders components/select/demo/option-render.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -3814,11 +3814,11 @@ exports[`renders components/select/demo/option-render.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -3842,82 +3842,82 @@ exports[`renders components/select/demo/option-render.tsx correctly 1`] = `
 exports[`renders components/select/demo/placement.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-radio-group ant-radio-group-outline css-var-test-id ant-radio-css-var"
+    class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
     role="radiogroup"
   >
     <label
-      class="ant-radio-button-wrapper ant-radio-button-wrapper-checked css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper sue-radio-button-wrapper-checked css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button ant-radio-button-checked"
+        class="sue-radio-button sue-radio-button-checked"
       >
         <input
           checked=""
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="topLeft"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         topLeft
       </span>
     </label>
     <label
-      class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button"
+        class="sue-radio-button"
       >
         <input
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="topRight"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         topRight
       </span>
     </label>
     <label
-      class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button"
+        class="sue-radio-button"
       >
         <input
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="bottomLeft"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         bottomLeft
       </span>
     </label>
     <label
-      class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button"
+        class="sue-radio-button"
       >
         <input
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="bottomRight"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         bottomRight
       </span>
@@ -3926,11 +3926,11 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+    class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
     style="width:120px"
   >
     <div
-      class="ant-select-content ant-select-content-has-value"
+      class="sue-select-content sue-select-content-has-value"
       title="HangZhou #310000"
     >
       HangZhou #310000
@@ -3939,7 +3939,7 @@ Array [
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -3948,11 +3948,11 @@ Array [
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -3979,89 +3979,89 @@ exports[`renders components/select/demo/placement-debug.tsx correctly 1`] = `
   style="height:100%;min-height:500px;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative"
 >
   <div
-    class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="position:absolute;top:0;inset-inline-start:50%;transform:translateX(-50%)"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-radio-group ant-radio-group-outline css-var-test-id ant-radio-css-var"
+        class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
         role="radiogroup"
       >
         <label
-          class="ant-radio-button-wrapper ant-radio-button-wrapper-checked css-var-test-id ant-radio-css-var"
+          class="sue-radio-button-wrapper sue-radio-button-wrapper-checked css-var-test-id sue-radio-css-var"
         >
           <span
-            class="ant-radio-button ant-radio-button-checked"
+            class="sue-radio-button sue-radio-button-checked"
           >
             <input
               checked=""
-              class="ant-radio-button-input"
+              class="sue-radio-button-input"
               name="test-id"
               type="radio"
               value="topLeft"
             />
           </span>
           <span
-            class="ant-radio-button-label"
+            class="sue-radio-button-label"
           >
             TL
           </span>
         </label>
         <label
-          class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+          class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
         >
           <span
-            class="ant-radio-button"
+            class="sue-radio-button"
           >
             <input
-              class="ant-radio-button-input"
+              class="sue-radio-button-input"
               name="test-id"
               type="radio"
               value="topRight"
             />
           </span>
           <span
-            class="ant-radio-button-label"
+            class="sue-radio-button-label"
           >
             TR
           </span>
         </label>
         <label
-          class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+          class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
         >
           <span
-            class="ant-radio-button"
+            class="sue-radio-button"
           >
             <input
-              class="ant-radio-button-input"
+              class="sue-radio-button-input"
               name="test-id"
               type="radio"
               value="bottomLeft"
             />
           </span>
           <span
-            class="ant-radio-button-label"
+            class="sue-radio-button-label"
           >
             BL
           </span>
         </label>
         <label
-          class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+          class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
         >
           <span
-            class="ant-radio-button"
+            class="sue-radio-button"
           >
             <input
-              class="ant-radio-button-input"
+              class="sue-radio-button-input"
               name="test-id"
               type="radio"
               value="bottomRight"
             />
           </span>
           <span
-            class="ant-radio-button-label"
+            class="sue-radio-button-label"
           >
             BR
           </span>
@@ -4069,34 +4069,34 @@ exports[`renders components/select/demo/placement-debug.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
         aria-checked="false"
-        class="ant-switch css-var-test-id"
+        class="sue-switch css-var-test-id"
         role="switch"
         type="button"
       >
         <div
-          class="ant-switch-handle"
+          class="sue-switch-handle"
         />
         <span
-          class="ant-switch-inner"
+          class="sue-switch-inner"
         >
           <span
-            class="ant-switch-inner-checked"
+            class="sue-switch-inner-checked"
           />
           <span
-            class="ant-switch-inner-unchecked"
+            class="sue-switch-inner-unchecked"
           />
         </span>
       </button>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
         type="button"
       >
         <span>
@@ -4106,14 +4106,14 @@ exports[`renders components/select/demo/placement-debug.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+    class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
     style="width:120px"
   >
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       />
       <input
@@ -4121,7 +4121,7 @@ exports[`renders components/select/demo/placement-debug.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -4130,11 +4130,11 @@ exports[`renders components/select/demo/placement-debug.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -4158,37 +4158,37 @@ exports[`renders components/select/demo/placement-debug.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/responsive.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   style="width:100%"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
       style="width:100%"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
           aria-hidden="true"
-          class="ant-select-content-item ant-select-content-item-rest"
+          class="sue-select-content-item sue-select-content-item-rest"
           style="opacity:0;height:0;overflow-y:hidden;order:9007199254740991;pointer-events:none;position:absolute"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="+ 4 ..."
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               + 4 ...
             </span>
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1;order:0"
         >
           <input
@@ -4196,7 +4196,7 @@ exports[`renders components/select/demo/responsive.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -4205,11 +4205,11 @@ exports[`renders components/select/demo/responsive.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -4230,28 +4230,28 @@ exports[`renders components/select/demo/responsive.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-disabled ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-disabled sue-select-show-search"
       style="width:100%"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item ant-select-content-item-prefix"
+          class="sue-select-content-item sue-select-content-item-prefix"
           style="opacity:1;order:-1"
         >
           <div
-            class="ant-select-placeholder"
+            class="sue-select-placeholder"
             style="visibility:visible"
           >
             Select Item...
           </div>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1;order:0"
         >
           <input
@@ -4259,7 +4259,7 @@ exports[`renders components/select/demo/responsive.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             disabled=""
             id="test-id"
             role="combobox"
@@ -4269,11 +4269,11 @@ exports[`renders components/select/demo/responsive.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -4294,25 +4294,25 @@ exports[`renders components/select/demo/responsive.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
       style="width:100%"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
           aria-hidden="true"
-          class="ant-select-content-item ant-select-content-item-rest"
+          class="sue-select-content-item sue-select-content-item-rest"
           style="opacity:0;height:0;overflow-y:hidden;order:9007199254740991;pointer-events:none;position:absolute"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               <span>
                 Hover Me
@@ -4321,7 +4321,7 @@ exports[`renders components/select/demo/responsive.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1;order:0"
         >
           <input
@@ -4329,7 +4329,7 @@ exports[`renders components/select/demo/responsive.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -4338,11 +4338,11 @@ exports[`renders components/select/demo/responsive.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -4367,13 +4367,13 @@ exports[`renders components/select/demo/responsive.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/search.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     >
       Select a person
@@ -4383,7 +4383,7 @@ exports[`renders components/select/demo/search.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       role="combobox"
       type="text"
@@ -4391,11 +4391,11 @@ exports[`renders components/select/demo/search.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -4418,13 +4418,13 @@ exports[`renders components/select/demo/search.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/search-filter-option.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     >
       Select a person
@@ -4434,7 +4434,7 @@ exports[`renders components/select/demo/search-filter-option.tsx correctly 1`] =
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       role="combobox"
       type="text"
@@ -4442,11 +4442,11 @@ exports[`renders components/select/demo/search-filter-option.tsx correctly 1`] =
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -4469,13 +4469,13 @@ exports[`renders components/select/demo/search-filter-option.tsx correctly 1`] =
 
 exports[`renders components/select/demo/search-multi-field.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     >
       Select an option
@@ -4485,7 +4485,7 @@ exports[`renders components/select/demo/search-multi-field.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       role="combobox"
       type="text"
@@ -4493,11 +4493,11 @@ exports[`renders components/select/demo/search-multi-field.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -4520,14 +4520,14 @@ exports[`renders components/select/demo/search-multi-field.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/search-sort.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
   style="width:200px"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility:visible"
     >
       Search to Select
@@ -4537,7 +4537,7 @@ exports[`renders components/select/demo/search-sort.tsx correctly 1`] = `
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       role="combobox"
       type="text"
@@ -4545,11 +4545,11 @@ exports[`renders components/select/demo/search-sort.tsx correctly 1`] = `
     />
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -4572,25 +4572,25 @@ exports[`renders components/select/demo/search-sort.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/select-users.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
   style="width:100%"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-content-item ant-select-content-item-prefix"
+      class="sue-select-content-item sue-select-content-item-prefix"
       style="opacity:1"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Select users
       </div>
     </div>
     <div
-      class="ant-select-content-item ant-select-content-item-suffix"
+      class="sue-select-content-item sue-select-content-item-suffix"
       style="opacity:1"
     >
       <input
@@ -4598,7 +4598,7 @@ exports[`renders components/select/demo/select-users.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -4607,11 +4607,11 @@ exports[`renders components/select/demo/select-users.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -4635,63 +4635,63 @@ exports[`renders components/select/demo/select-users.tsx correctly 1`] = `
 exports[`renders components/select/demo/size.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-radio-group ant-radio-group-outline css-var-test-id ant-radio-css-var"
+    class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
     role="radiogroup"
   >
     <label
-      class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button"
+        class="sue-radio-button"
       >
         <input
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="large"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         Large
       </span>
     </label>
     <label
-      class="ant-radio-button-wrapper ant-radio-button-wrapper-checked css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper sue-radio-button-wrapper-checked css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button ant-radio-button-checked"
+        class="sue-radio-button sue-radio-button-checked"
       >
         <input
           checked=""
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="medium"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         Medium
       </span>
     </label>
     <label
-      class="ant-radio-button-wrapper css-var-test-id ant-radio-css-var"
+      class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
     >
       <span
-        class="ant-radio-button"
+        class="sue-radio-button"
       >
         <input
-          class="ant-radio-button-input"
+          class="sue-radio-button-input"
           name="test-id"
           type="radio"
           value="small"
         />
       </span>
       <span
-        class="ant-radio-button-label"
+        class="sue-radio-button-label"
       >
         Small
       </span>
@@ -4700,18 +4700,18 @@ Array [
   <br />,
   <br />,
   <div
-    class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+    class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="width:100%"
   >
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+        class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
         style="width:200px"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="a1"
         >
           a1
@@ -4720,7 +4720,7 @@ Array [
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             readonly=""
             role="combobox"
@@ -4729,11 +4729,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -4754,37 +4754,37 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
         style="width:100%"
       >
         <div
-          class="ant-select-content"
+          class="sue-select-content"
         >
           <div
-            class="ant-select-content-item"
+            class="sue-select-content-item"
             style="opacity:1"
           >
             <span
-              class="ant-select-selection-item"
+              class="sue-select-selection-item"
               title="a10"
             >
               <span
-                class="ant-select-selection-item-content"
+                class="sue-select-selection-item-content"
               >
                 a10
               </span>
               <span
                 aria-hidden="true"
-                class="ant-select-selection-item-remove"
+                class="sue-select-selection-item-remove"
                 style="user-select:none;-webkit-user-select:none"
                 unselectable="on"
               >
                 <span
                   aria-label="close"
-                  class="anticon anticon-close"
+                  class="sue-icon sue-icon-close"
                   role="img"
                 >
                   <svg
@@ -4806,27 +4806,27 @@ Array [
             </span>
           </div>
           <div
-            class="ant-select-content-item"
+            class="sue-select-content-item"
             style="opacity:1"
           >
             <span
-              class="ant-select-selection-item"
+              class="sue-select-selection-item"
               title="c12"
             >
               <span
-                class="ant-select-selection-item-content"
+                class="sue-select-selection-item-content"
               >
                 c12
               </span>
               <span
                 aria-hidden="true"
-                class="ant-select-selection-item-remove"
+                class="sue-select-selection-item-remove"
                 style="user-select:none;-webkit-user-select:none"
                 unselectable="on"
               >
                 <span
                   aria-label="close"
-                  class="anticon anticon-close"
+                  class="sue-icon sue-icon-close"
                   role="img"
                 >
                   <svg
@@ -4848,7 +4848,7 @@ Array [
             </span>
           </div>
           <div
-            class="ant-select-content-item ant-select-content-item-suffix"
+            class="sue-select-content-item sue-select-content-item-suffix"
             style="opacity:1"
           >
             <input
@@ -4856,7 +4856,7 @@ Array [
               aria-expanded="false"
               aria-haspopup="listbox"
               autocomplete="new-password"
-              class="ant-select-input"
+              class="sue-select-input"
               id="test-id"
               role="combobox"
               type="text"
@@ -4865,11 +4865,11 @@ Array [
           </div>
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -4890,37 +4890,37 @@ Array [
       </div>
     </div>
     <div
-      class="ant-space-item"
+      class="sue-space-item"
     >
       <div
-        class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
         style="width:100%"
       >
         <div
-          class="ant-select-content"
+          class="sue-select-content"
         >
           <div
-            class="ant-select-content-item"
+            class="sue-select-content-item"
             style="opacity:1"
           >
             <span
-              class="ant-select-selection-item"
+              class="sue-select-selection-item"
               title="a10"
             >
               <span
-                class="ant-select-selection-item-content"
+                class="sue-select-selection-item-content"
               >
                 a10
               </span>
               <span
                 aria-hidden="true"
-                class="ant-select-selection-item-remove"
+                class="sue-select-selection-item-remove"
                 style="user-select:none;-webkit-user-select:none"
                 unselectable="on"
               >
                 <span
                   aria-label="close"
-                  class="anticon anticon-close"
+                  class="sue-icon sue-icon-close"
                   role="img"
                 >
                   <svg
@@ -4942,27 +4942,27 @@ Array [
             </span>
           </div>
           <div
-            class="ant-select-content-item"
+            class="sue-select-content-item"
             style="opacity:1"
           >
             <span
-              class="ant-select-selection-item"
+              class="sue-select-selection-item"
               title="c12"
             >
               <span
-                class="ant-select-selection-item-content"
+                class="sue-select-selection-item-content"
               >
                 c12
               </span>
               <span
                 aria-hidden="true"
-                class="ant-select-selection-item-remove"
+                class="sue-select-selection-item-remove"
                 style="user-select:none;-webkit-user-select:none"
                 unselectable="on"
               >
                 <span
                   aria-label="close"
-                  class="anticon anticon-close"
+                  class="sue-icon sue-icon-close"
                   role="img"
                 >
                   <svg
@@ -4984,7 +4984,7 @@ Array [
             </span>
           </div>
           <div
-            class="ant-select-content-item ant-select-content-item-suffix"
+            class="sue-select-content-item sue-select-content-item-suffix"
             style="opacity:1"
           >
             <input
@@ -4992,7 +4992,7 @@ Array [
               aria-expanded="false"
               aria-haspopup="listbox"
               autocomplete="new-password"
-              class="ant-select-input"
+              class="sue-select-input"
               id="test-id"
               role="combobox"
               type="text"
@@ -5001,11 +5001,11 @@ Array [
           </div>
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -5031,21 +5031,21 @@ Array [
 
 exports[`renders components/select/demo/status.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   style="width:100%"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined ant-select-status-error css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-outlined sue-select-status-error css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="width:100%"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility:visible"
         />
         <input
@@ -5053,7 +5053,7 @@ exports[`renders components/select/demo/status.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -5062,11 +5062,11 @@ exports[`renders components/select/demo/status.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -5087,17 +5087,17 @@ exports[`renders components/select/demo/status.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined ant-select-status-warning css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-outlined sue-select-status-warning css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="width:100%"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility:visible"
         />
         <input
@@ -5105,7 +5105,7 @@ exports[`renders components/select/demo/status.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -5114,11 +5114,11 @@ exports[`renders components/select/demo/status.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -5143,18 +5143,18 @@ exports[`renders components/select/demo/status.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/style-class.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-select ant-select-outlined acss-xqfhlq css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+    class="sue-select sue-select-outlined acss-xqfhlq css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-prefix"
+      class="sue-select-prefix"
       style="color:#1890ff"
     >
       <span
         aria-label="meh"
-        class="anticon anticon-meh"
+        class="sue-icon sue-icon-meh"
         role="img"
       >
         <svg
@@ -5173,10 +5173,10 @@ exports[`renders components/select/demo/style-class.tsx correctly 1`] = `
       </span>
     </div>
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Object
@@ -5186,7 +5186,7 @@ exports[`renders components/select/demo/style-class.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -5195,12 +5195,12 @@ exports[`renders components/select/demo/style-class.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
       style="color:#1890ff"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -5220,15 +5220,15 @@ exports[`renders components/select/demo/style-class.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select ant-select-filled acss-xqfhlq css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+    class="sue-select sue-select-filled acss-xqfhlq css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
   >
     <div
-      class="ant-select-prefix"
+      class="sue-select-prefix"
       style="color:#722ed1"
     >
       <span
         aria-label="meh"
-        class="anticon anticon-meh"
+        class="sue-icon sue-icon-meh"
         role="img"
       >
         <svg
@@ -5247,10 +5247,10 @@ exports[`renders components/select/demo/style-class.tsx correctly 1`] = `
       </span>
     </div>
     <div
-      class="ant-select-content"
+      class="sue-select-content"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Function
@@ -5260,7 +5260,7 @@ exports[`renders components/select/demo/style-class.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         readonly=""
         role="combobox"
@@ -5269,12 +5269,12 @@ exports[`renders components/select/demo/style-class.tsx correctly 1`] = `
       />
     </div>
     <div
-      class="ant-select-suffix"
+      class="sue-select-suffix"
       style="color:#722ed1"
     >
       <span
         aria-label="down"
-        class="anticon anticon-down"
+        class="sue-icon sue-icon-down"
         role="img"
       >
         <svg
@@ -5298,23 +5298,23 @@ exports[`renders components/select/demo/style-class.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
 <div
-  class="ant-space ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-test-id"
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   style="flex-wrap:wrap"
 >
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-allow-clear sue-select-show-arrow sue-select-show-search"
       style="width:200px"
     >
       <div
-        class="ant-select-prefix"
+        class="sue-select-prefix"
       >
         User
       </div>
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Lucy"
       >
         Lucy
@@ -5323,7 +5323,7 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -5331,11 +5331,11 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -5354,11 +5354,11 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
         </span>
       </div>
       <div
-        class="ant-select-clear"
+        class="sue-select-clear"
       >
         <span
           aria-label="close-circle"
-          class="anticon anticon-close-circle"
+          class="sue-icon sue-icon-close-circle"
           role="img"
         >
           <svg
@@ -5380,14 +5380,14 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="width:120px"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Lucy"
       >
         Lucy
@@ -5396,7 +5396,7 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -5405,11 +5405,11 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="smile"
-          class="anticon anticon-smile"
+          class="sue-icon sue-icon-smile"
           role="img"
         >
           <svg
@@ -5430,14 +5430,14 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled"
       style="width:120px"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="Lucy"
       >
         Lucy
@@ -5446,7 +5446,7 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           disabled=""
           id="test-id"
           readonly=""
@@ -5456,11 +5456,11 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="meh"
-          class="anticon anticon-meh"
+          class="sue-icon sue-icon-meh"
           role="img"
         >
           <svg
@@ -5481,47 +5481,47 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <br />
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
       style="width:200px"
     >
       <div
-        class="ant-select-prefix"
+        class="sue-select-prefix"
       >
         User
       </div>
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="Lucy"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               Lucy
             </span>
             <span
               aria-hidden="true"
-              class="ant-select-selection-item-remove"
+              class="sue-select-selection-item-remove"
               style="user-select:none;-webkit-user-select:none"
               unselectable="on"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -5543,7 +5543,7 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -5551,7 +5551,7 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -5560,11 +5560,11 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -5585,37 +5585,37 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
       style="width:120px"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="Lucy"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               Lucy
             </span>
             <span
               aria-hidden="true"
-              class="ant-select-selection-item-remove"
+              class="sue-select-selection-item-remove"
               style="user-select:none;-webkit-user-select:none"
               unselectable="on"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -5637,7 +5637,7 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -5645,7 +5645,7 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -5654,11 +5654,11 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="smile"
-          class="anticon anticon-smile"
+          class="sue-icon sue-icon-smile"
           role="img"
         >
           <svg
@@ -5679,32 +5679,32 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-space-item"
+    class="sue-space-item"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-disabled ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-disabled sue-select-show-search"
       style="width:120px"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="Lucy"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               Lucy
             </span>
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -5712,7 +5712,7 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             disabled=""
             id="test-id"
             role="combobox"
@@ -5722,11 +5722,11 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="meh"
-          class="anticon anticon-meh"
+          class="sue-icon sue-icon-meh"
           role="img"
         >
           <svg
@@ -5751,25 +5751,25 @@ exports[`renders components/select/demo/suffix.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/tags.tsx correctly 1`] = `
 <div
-  class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+  class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
   style="width:100%"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-content-item ant-select-content-item-prefix"
+      class="sue-select-content-item sue-select-content-item-prefix"
       style="opacity:1"
     >
       <div
-        class="ant-select-placeholder"
+        class="sue-select-placeholder"
         style="visibility:visible"
       >
         Tags Mode
       </div>
     </div>
     <div
-      class="ant-select-content-item ant-select-content-item-suffix"
+      class="sue-select-content-item sue-select-content-item-suffix"
       style="opacity:1"
     >
       <input
@@ -5777,7 +5777,7 @@ exports[`renders components/select/demo/tags.tsx correctly 1`] = `
         aria-expanded="false"
         aria-haspopup="listbox"
         autocomplete="new-password"
-        class="ant-select-input"
+        class="sue-select-input"
         id="test-id"
         role="combobox"
         type="text"
@@ -5786,11 +5786,11 @@ exports[`renders components/select/demo/tags.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-select-suffix"
+    class="sue-select-suffix"
   >
     <span
       aria-label="down"
-      class="anticon anticon-down"
+      class="sue-icon sue-icon-down"
       role="img"
     >
       <svg
@@ -5813,22 +5813,22 @@ exports[`renders components/select/demo/tags.tsx correctly 1`] = `
 
 exports[`renders components/select/demo/variant.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
   style="gap:12px"
 >
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
     style="gap:8px"
   >
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="flex:1"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility:visible"
         >
           Outlined
@@ -5838,7 +5838,7 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -5847,11 +5847,11 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -5871,34 +5871,34 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-select ant-select-outlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
       style="flex:1"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="Lucy"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               Lucy
             </span>
             <span
               aria-hidden="true"
-              class="ant-select-selection-item-remove"
+              class="sue-select-selection-item-remove"
               style="user-select:none;-webkit-user-select:none"
               unselectable="on"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -5920,7 +5920,7 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -5928,7 +5928,7 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -5937,11 +5937,11 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -5962,18 +5962,18 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
     style="gap:8px"
   >
     <div
-      class="ant-select ant-select-filled css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-filled css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="flex:1"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility:visible"
         >
           Filled
@@ -5983,7 +5983,7 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -5992,11 +5992,11 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -6016,34 +6016,34 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-select ant-select-filled css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-filled css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
       style="flex:1"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="Lucy"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               Lucy
             </span>
             <span
               aria-hidden="true"
-              class="ant-select-selection-item-remove"
+              class="sue-select-selection-item-remove"
               style="user-select:none;-webkit-user-select:none"
               unselectable="on"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -6065,7 +6065,7 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -6073,7 +6073,7 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -6082,11 +6082,11 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -6107,18 +6107,18 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
     style="gap:8px"
   >
     <div
-      class="ant-select ant-select-borderless css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-borderless css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="flex:1"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility:visible"
         >
           Borderless
@@ -6128,7 +6128,7 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -6137,11 +6137,11 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -6161,34 +6161,34 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-select ant-select-borderless css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-borderless css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
       style="flex:1"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="Lucy"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               Lucy
             </span>
             <span
               aria-hidden="true"
-              class="ant-select-selection-item-remove"
+              class="sue-select-selection-item-remove"
               style="user-select:none;-webkit-user-select:none"
               unselectable="on"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -6210,7 +6210,7 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -6218,7 +6218,7 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -6227,11 +6227,11 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -6252,18 +6252,18 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-flex css-var-test-id"
+    class="sue-flex css-var-test-id"
     style="gap:8px"
   >
     <div
-      class="ant-select ant-select-underlined css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow"
+      class="sue-select sue-select-underlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
       style="flex:1"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-placeholder"
+          class="sue-select-placeholder"
           style="visibility:visible"
         >
           Underlined
@@ -6273,7 +6273,7 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
           aria-expanded="false"
           aria-haspopup="listbox"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           readonly=""
           role="combobox"
@@ -6282,11 +6282,11 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -6306,34 +6306,34 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-select ant-select-underlined css-var-test-id ant-select-css-var ant-select-multiple ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-underlined css-var-test-id sue-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
       style="flex:1"
     >
       <div
-        class="ant-select-content"
+        class="sue-select-content"
       >
         <div
-          class="ant-select-content-item"
+          class="sue-select-content-item"
           style="opacity:1"
         >
           <span
-            class="ant-select-selection-item"
+            class="sue-select-selection-item"
             title="Lucy"
           >
             <span
-              class="ant-select-selection-item-content"
+              class="sue-select-selection-item-content"
             >
               Lucy
             </span>
             <span
               aria-hidden="true"
-              class="ant-select-selection-item-remove"
+              class="sue-select-selection-item-remove"
               style="user-select:none;-webkit-user-select:none"
               unselectable="on"
             >
               <span
                 aria-label="close"
-                class="anticon anticon-close"
+                class="sue-icon sue-icon-close"
                 role="img"
               >
                 <svg
@@ -6355,7 +6355,7 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
           </span>
         </div>
         <div
-          class="ant-select-content-item ant-select-content-item-suffix"
+          class="sue-select-content-item sue-select-content-item-suffix"
           style="opacity:1"
         >
           <input
@@ -6363,7 +6363,7 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
             aria-expanded="false"
             aria-haspopup="listbox"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -6372,11 +6372,11 @@ exports[`renders components/select/demo/variant.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg

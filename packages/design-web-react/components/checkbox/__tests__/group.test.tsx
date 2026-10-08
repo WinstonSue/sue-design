@@ -18,13 +18,13 @@ describe('CheckboxGroup', () => {
     const { container } = render(
       <Checkbox.Group options={['Apple', 'Pear', 'Orange']} onChange={onChange} />,
     );
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[0]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[0]);
     expect(onChange).toHaveBeenCalledWith(['Apple']);
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[1]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[1]);
     expect(onChange).toHaveBeenCalledWith(['Apple', 'Pear']);
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[2]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[2]);
     expect(onChange).toHaveBeenCalledWith(['Apple', 'Pear', 'Orange']);
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[1]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[1]);
     expect(onChange).toHaveBeenCalledWith(['Apple', 'Orange']);
   });
 
@@ -39,9 +39,9 @@ describe('CheckboxGroup', () => {
     const { container } = render(
       <Checkbox.Group options={options} onChange={onChangeGroup} disabled />,
     );
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[0]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[0]);
     expect(onChangeGroup).not.toHaveBeenCalled();
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[1]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[1]);
     expect(onChangeGroup).not.toHaveBeenCalled();
   });
 
@@ -54,9 +54,9 @@ describe('CheckboxGroup', () => {
     ];
 
     const { container } = render(<Checkbox.Group options={options} onChange={onChangeGroup} />);
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[0]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[0]);
     expect(onChangeGroup).toHaveBeenCalledWith(['Apple']);
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[1]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[1]);
     expect(onChangeGroup).toHaveBeenCalledWith(['Apple']);
   });
 
@@ -87,12 +87,11 @@ describe('CheckboxGroup', () => {
     ];
     const renderCheckbox = (props: CheckboxGroupProps) => <Checkbox.Group {...props} />;
     const { container, rerender } = render(renderCheckbox({ options }));
-    expect(container.querySelectorAll('.ant-checkbox-checked').length).toBe(0);
+    expect(container.querySelectorAll('.sue-checkbox-checked').length).toBe(0);
     rerender(renderCheckbox({ options, value: 'Apple' as any }));
-    expect(container.querySelectorAll('.ant-checkbox-checked').length).toBe(1);
+    expect(container.querySelectorAll('.sue-checkbox-checked').length).toBe(1);
   });
 
-  // https://github.com/ant-design/ant-design/issues/12642
   it('should trigger onChange in sub Checkbox', () => {
     const onChange = jest.fn();
     const { container } = render(
@@ -100,12 +99,11 @@ describe('CheckboxGroup', () => {
         <Checkbox value="my" onChange={onChange} />
       </Checkbox.Group>,
     );
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[0]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[0]);
     expect(onChange).toHaveBeenCalled();
     expect(onChange.mock.calls[0][0].target.value).toBe('my');
   });
 
-  // https://github.com/ant-design/ant-design/issues/16376
   it('onChange should filter removed value', () => {
     const onChange = jest.fn();
     const { container, rerender } = render(
@@ -120,7 +118,7 @@ describe('CheckboxGroup', () => {
         <Checkbox key={2} value={2} />
       </Checkbox.Group>,
     );
-    fireEvent.click(container.querySelector('.ant-checkbox-input')!);
+    fireEvent.click(container.querySelector('.sue-checkbox-input')!);
 
     expect(onChange).toHaveBeenCalledWith([2]);
   });
@@ -139,10 +137,9 @@ describe('CheckboxGroup', () => {
       </Checkbox.Group>,
     );
 
-    expect(container.querySelector('.ant-checkbox-input')).toHaveAttribute('checked');
+    expect(container.querySelector('.sue-checkbox-input')).toHaveAttribute('checked');
   });
 
-  // https://github.com/ant-design/ant-design/issues/17297
   it('onChange should keep the order of the original values', () => {
     const onChange = jest.fn();
     const { container } = render(
@@ -153,17 +150,16 @@ describe('CheckboxGroup', () => {
         <Checkbox key={4} value={4} />
       </Checkbox.Group>,
     );
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[0]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[0]);
     expect(onChange).toHaveBeenCalledWith([1]);
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[1]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[1]);
     expect(onChange).toHaveBeenCalledWith([1, 2]);
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[0]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[0]);
     expect(onChange).toHaveBeenCalledWith([2]);
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[0]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[0]);
     expect(onChange).toHaveBeenCalledWith([1, 2]);
   });
 
-  // https://github.com/ant-design/ant-design/issues/21134
   it('should work when checkbox is wrapped by other components', () => {
     const { container } = render(
       <Checkbox.Group>
@@ -185,12 +181,12 @@ describe('CheckboxGroup', () => {
     );
 
     fireEvent.click(
-      container.querySelector('.ant-collapse-item')?.querySelector('.ant-collapse-header')!,
+      container.querySelector('.sue-collapse-item')?.querySelector('.sue-collapse-header')!,
     );
-    fireEvent.click(container.querySelector('.ant-checkbox-input')!);
-    expect(container.querySelectorAll('.ant-checkbox-checked').length).toBe(1);
-    fireEvent.click(container.querySelector('.ant-checkbox-input')!);
-    expect(container.querySelectorAll('.ant-checkbox-checked').length).toBe(0);
+    fireEvent.click(container.querySelector('.sue-checkbox-input')!);
+    expect(container.querySelectorAll('.sue-checkbox-checked').length).toBe(1);
+    fireEvent.click(container.querySelector('.sue-checkbox-input')!);
+    expect(container.querySelectorAll('.sue-checkbox-checked').length).toBe(0);
   });
 
   it('skipGroup', () => {
@@ -201,7 +197,7 @@ describe('CheckboxGroup', () => {
         <Checkbox value={2} skipGroup />
       </Checkbox.Group>,
     );
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[1]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[1]);
     expect(onChange).not.toHaveBeenCalled();
   });
 
@@ -216,7 +212,7 @@ describe('CheckboxGroup', () => {
         />
       </Checkbox.Group>,
     );
-    fireEvent.click(container.querySelectorAll('.ant-checkbox-input')[1]);
+    fireEvent.click(container.querySelectorAll('.sue-checkbox-input')[1]);
     expect(onChange).not.toHaveBeenCalled();
   });
 
@@ -233,7 +229,7 @@ describe('CheckboxGroup', () => {
       <Checkbox.Group options={[1, 'Pear', 'Orange']} onChange={onChange} />,
     );
 
-    fireEvent.click(container.querySelector('.ant-checkbox-input')!);
+    fireEvent.click(container.querySelector('.sue-checkbox-input')!);
     expect(onChange).toHaveBeenCalledWith([1]);
   });
 
@@ -260,12 +256,12 @@ describe('CheckboxGroup', () => {
     };
 
     const { container } = render(<Demo />);
-    fireEvent.click(container.querySelector('.ant-checkbox-input')!);
+    fireEvent.click(container.querySelector('.sue-checkbox-input')!);
     expect(onChange).toHaveBeenCalledWith([]);
-    fireEvent.click(container.querySelector('.ant-checkbox-input')!);
+    fireEvent.click(container.querySelector('.sue-checkbox-input')!);
     expect(onChange).toHaveBeenCalledWith(['length1']);
-    fireEvent.change(container.querySelector('.ant-input')!, { target: { value: '' } });
-    fireEvent.click(container.querySelector('.ant-checkbox-input')!);
+    fireEvent.change(container.querySelector('.sue-input')!, { target: { value: '' } });
+    fireEvent.click(container.querySelector('.sue-checkbox-input')!);
     expect(onChange).toHaveBeenCalledWith(['A']);
   });
 

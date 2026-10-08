@@ -218,7 +218,7 @@ demo:
 
 ### 为何有时 Chrome 点击 Upload 无法弹出文件选择框？ {#faq-chrome-file-picker}
 
-与 `antd` 无关，原生上传也会失败。请重启 `Chrome` 浏览器，让其完成升级工作。
+与 `Sue Design` 无关，原生上传也会失败。请重启 `Chrome` 浏览器，让其完成升级工作。
 
 <img alt="点击 Chrome 重启启动按钮" src="" width="800" />
 

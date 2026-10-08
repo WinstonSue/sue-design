@@ -51,8 +51,8 @@ const items: MenuItem[] = [
     key: 'link',
     icon: <LinkIcon  />,
     label: (
-      <a href="https://ant.design" target="_blank" rel="noopener noreferrer">
-        Ant Design
+      <a href="#" target="_blank" rel="noopener noreferrer">
+        Sue Design
       </a>
     ),
   },

@@ -2,25 +2,25 @@
 
 exports[`Form Form item hidden noStyle should not work when hidden 1`] = `
 <form
-  class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
+  class="sue-form sue-form-horizontal css-var-root sue-form-css-var"
 >
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-hidden ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-hidden sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-form-item-control css-var-root"
+        class="sue-col sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <input
-              class="ant-input ant-input-outlined css-var-root ant-input-css-var"
+              class="sue-input sue-input-outlined css-var-root sue-input-css-var"
               id="light"
               type="text"
               value=""
@@ -35,25 +35,25 @@ exports[`Form Form item hidden noStyle should not work when hidden 1`] = `
 
 exports[`Form Form item hidden should work 1`] = `
 <form
-  class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
+  class="sue-form sue-form-horizontal css-var-root sue-form-css-var"
 >
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-hidden ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-hidden sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-form-item-control css-var-root"
+        class="sue-col sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <input
-              class="ant-input ant-input-outlined css-var-root ant-input-css-var"
+              class="sue-input sue-input-outlined css-var-root sue-input-css-var"
               id="light"
               type="text"
               value=""
@@ -68,25 +68,25 @@ exports[`Form Form item hidden should work 1`] = `
 
 exports[`Form Form.Item should support data-*、aria-* and custom attribute 1`] = `
 <form
-  class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
+  class="sue-form sue-form-horizontal css-var-root sue-form-css-var"
 >
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
       aria-hidden="true"
       cccc="bbbb"
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
       data-text="123"
     >
       <div
-        class="ant-col ant-form-item-control css-var-root"
+        class="sue-col sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             text
           </div>
@@ -99,16 +99,16 @@ exports[`Form Form.Item should support data-*、aria-* and custom attribute 1`] 
 
 exports[`Form form should support disabled 1`] = `
 <form
-  class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
+  class="sue-form sue-form-horizontal css-var-root sue-form-css-var"
 >
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -119,29 +119,29 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <label
-              class="ant-checkbox-wrapper ant-checkbox-wrapper-disabled ant-checkbox-wrapper-in-form-item css-var-root ant-checkbox-css-var"
+              class="sue-checkbox-wrapper sue-checkbox-wrapper-disabled sue-checkbox-wrapper-in-form-item css-var-root sue-checkbox-css-var"
             >
               <span
-                class="ant-checkbox ant-wave-target ant-checkbox-disabled"
+                class="sue-checkbox sue-wave-target sue-checkbox-disabled"
               >
                 <input
-                  class="ant-checkbox-input"
+                  class="sue-checkbox-input"
                   disabled=""
                   id="disabled"
                   type="checkbox"
                 />
               </span>
               <span
-                class="ant-checkbox-label"
+                class="sue-checkbox-label"
               >
                 disabled
               </span>
@@ -152,13 +152,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -168,26 +168,26 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-radio-group ant-radio-group-outline css-var-root ant-radio-css-var"
+              class="sue-radio-group sue-radio-group-outline css-var-root sue-radio-css-var"
               role="radiogroup"
             >
               <label
-                class="ant-radio-wrapper ant-radio-wrapper-disabled ant-radio-wrapper-in-form-item css-var-root ant-radio-css-var"
+                class="sue-radio-wrapper sue-radio-wrapper-disabled sue-radio-wrapper-in-form-item css-var-root sue-radio-css-var"
               >
                 <span
-                  class="ant-radio ant-wave-target ant-radio-disabled"
+                  class="sue-radio sue-wave-target sue-radio-disabled"
                 >
                   <input
-                    class="ant-radio-input"
+                    class="sue-radio-input"
                     disabled=""
                     name="test-id"
                     type="radio"
@@ -195,19 +195,19 @@ exports[`Form form should support disabled 1`] = `
                   />
                 </span>
                 <span
-                  class="ant-radio-label"
+                  class="sue-radio-label"
                 >
                   Apple
                 </span>
               </label>
               <label
-                class="ant-radio-wrapper ant-radio-wrapper-disabled ant-radio-wrapper-in-form-item css-var-root ant-radio-css-var"
+                class="sue-radio-wrapper sue-radio-wrapper-disabled sue-radio-wrapper-in-form-item css-var-root sue-radio-css-var"
               >
                 <span
-                  class="ant-radio ant-wave-target ant-radio-disabled"
+                  class="sue-radio sue-wave-target sue-radio-disabled"
                 >
                   <input
-                    class="ant-radio-input"
+                    class="sue-radio-input"
                     disabled=""
                     name="test-id"
                     type="radio"
@@ -215,7 +215,7 @@ exports[`Form form should support disabled 1`] = `
                   />
                 </span>
                 <span
-                  class="ant-radio-label"
+                  class="sue-radio-label"
                 >
                   Pear
                 </span>
@@ -227,13 +227,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -243,16 +243,16 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <input
-              class="ant-input ant-input-disabled ant-input-outlined css-var-root ant-input-css-var"
+              class="sue-input sue-input-disabled sue-input-outlined css-var-root sue-input-css-var"
               disabled=""
               type="text"
               value=""
@@ -263,13 +263,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -279,22 +279,22 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-select ant-select-outlined ant-select-in-form-item css-var-root ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled"
+              class="sue-select sue-select-outlined sue-select-in-form-item css-var-root sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled"
             >
               <div
-                class="ant-select-content"
+                class="sue-select-content"
               >
                 <div
-                  class="ant-select-placeholder"
+                  class="sue-select-placeholder"
                   style="visibility: visible;"
                 />
                 <input
@@ -302,7 +302,7 @@ exports[`Form form should support disabled 1`] = `
                   aria-expanded="false"
                   aria-haspopup="listbox"
                   autocomplete="new-password"
-                  class="ant-select-input"
+                  class="sue-select-input"
                   disabled=""
                   id="test-id"
                   readonly=""
@@ -312,11 +312,11 @@ exports[`Form form should support disabled 1`] = `
                 />
               </div>
               <div
-                class="ant-select-suffix"
+                class="sue-select-suffix"
               >
                 <span
                   aria-label="down"
-                  class="anticon anticon-down"
+                  class="sue-icon sue-icon-down"
                   role="img"
                 >
                   <svg
@@ -341,13 +341,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -357,22 +357,22 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-select ant-tree-select ant-select-outlined ant-select-in-form-item css-var-root ant-select-css-var ant-tree-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled"
+              class="sue-select sue-tree-select sue-select-outlined sue-select-in-form-item css-var-root sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled"
             >
               <div
-                class="ant-select-content"
+                class="sue-select-content"
               >
                 <div
-                  class="ant-select-placeholder"
+                  class="sue-select-placeholder"
                   style="visibility: visible;"
                 />
                 <input
@@ -380,7 +380,7 @@ exports[`Form form should support disabled 1`] = `
                   aria-expanded="false"
                   aria-haspopup="listbox"
                   autocomplete="new-password"
-                  class="ant-select-input"
+                  class="sue-select-input"
                   disabled=""
                   id="test-id"
                   readonly=""
@@ -390,11 +390,11 @@ exports[`Form form should support disabled 1`] = `
                 />
               </div>
               <div
-                class="ant-select-suffix"
+                class="sue-select-suffix"
               >
                 <span
                   aria-label="down"
-                  class="anticon anticon-down"
+                  class="sue-icon sue-icon-down"
                   role="img"
                 >
                   <svg
@@ -419,13 +419,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -435,22 +435,22 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-select ant-cascader ant-select-outlined ant-select-in-form-item ant-select-css-var ant-cascader-css-var css-var-root ant-select-single ant-select-show-arrow ant-select-disabled"
+              class="sue-select sue-cascader sue-select-outlined sue-select-in-form-item sue-select-css-var sue-cascader-css-var css-var-root sue-select-single sue-select-show-arrow sue-select-disabled"
             >
               <div
-                class="ant-select-content"
+                class="sue-select-content"
               >
                 <div
-                  class="ant-select-placeholder"
+                  class="sue-select-placeholder"
                   style="visibility: visible;"
                 />
                 <input
@@ -458,7 +458,7 @@ exports[`Form form should support disabled 1`] = `
                   aria-expanded="false"
                   aria-haspopup="listbox"
                   autocomplete="new-password"
-                  class="ant-select-input"
+                  class="sue-select-input"
                   disabled=""
                   id="test-id"
                   readonly=""
@@ -468,11 +468,11 @@ exports[`Form form should support disabled 1`] = `
                 />
               </div>
               <div
-                class="ant-select-suffix"
+                class="sue-select-suffix"
               >
                 <span
                   aria-label="down"
-                  class="anticon anticon-down"
+                  class="sue-icon sue-icon-down"
                   role="img"
                 >
                   <svg
@@ -497,13 +497,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -513,19 +513,19 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-picker ant-picker-disabled ant-picker-outlined css-var-root ant-picker-css-var"
+              class="sue-picker sue-picker-disabled sue-picker-outlined css-var-root sue-picker-css-var"
             >
               <div
-                class="ant-picker-input"
+                class="sue-picker-input"
               >
                 <input
                   aria-invalid="false"
@@ -536,12 +536,12 @@ exports[`Form form should support disabled 1`] = `
                   value=""
                 />
                 <span
-                  class="ant-picker-suffix"
+                  class="sue-picker-suffix"
                 >
                   <span
                     aria-hidden="true"
                     aria-label="calendar"
-                    class="anticon anticon-calendar"
+                    class="sue-icon sue-icon-calendar"
                     role="img"
                   >
                     <svg
@@ -567,13 +567,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -583,19 +583,19 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-picker ant-picker-range ant-picker-disabled ant-picker-outlined css-var-root ant-picker-css-var"
+              class="sue-picker sue-picker-range sue-picker-disabled sue-picker-outlined css-var-root sue-picker-css-var"
             >
               <div
-                class="ant-picker-input ant-picker-input-start"
+                class="sue-picker-input sue-picker-input-start"
               >
                 <input
                   aria-invalid="false"
@@ -608,15 +608,15 @@ exports[`Form form should support disabled 1`] = `
                 />
               </div>
               <div
-                class="ant-picker-range-separator"
+                class="sue-picker-range-separator"
               >
                 <span
                   aria-label="to"
-                  class="ant-picker-separator"
+                  class="sue-picker-separator"
                 >
                   <span
                     aria-label="swap-right"
-                    class="anticon anticon-swap-right"
+                    class="sue-icon sue-icon-swap-right"
                     role="img"
                   >
                     <svg
@@ -636,7 +636,7 @@ exports[`Form form should support disabled 1`] = `
                 </span>
               </div>
               <div
-                class="ant-picker-input ant-picker-input-end"
+                class="sue-picker-input sue-picker-input-end"
               >
                 <input
                   aria-invalid="false"
@@ -649,16 +649,16 @@ exports[`Form form should support disabled 1`] = `
                 />
               </div>
               <div
-                class="ant-picker-active-bar"
+                class="sue-picker-active-bar"
                 style="position: absolute; width: 0px;"
               />
               <span
-                class="ant-picker-suffix"
+                class="sue-picker-suffix"
               >
                 <span
                   aria-hidden="true"
                   aria-label="calendar"
-                  class="anticon anticon-calendar"
+                  class="sue-icon sue-icon-calendar"
                   role="img"
                 >
                   <svg
@@ -683,13 +683,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -699,20 +699,20 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-input-number ant-input-number-mode-input css-var-root ant-input-number-css-var ant-input-number-outlined ant-input-number-in-form-item ant-input-number-without-controls ant-input-number-disabled"
+              class="sue-input-number sue-input-number-mode-input css-var-root sue-input-number-css-var sue-input-number-outlined sue-input-number-in-form-item sue-input-number-without-controls sue-input-number-disabled"
             >
               <input
                 autocomplete="off"
-                class="ant-input-number-input"
+                class="sue-input-number-input"
                 disabled=""
                 role="spinbutton"
                 step="1"
@@ -725,13 +725,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -741,16 +741,16 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <textarea
-              class="ant-input ant-input-outlined css-var-root ant-input-css-var ant-input-disabled"
+              class="sue-input sue-input-outlined css-var-root sue-input-css-var sue-input-disabled"
               disabled=""
               rows="4"
             />
@@ -760,13 +760,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -776,32 +776,32 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <button
               aria-checked="false"
-              class="ant-switch css-var-root ant-switch-disabled"
+              class="sue-switch css-var-root sue-switch-disabled"
               disabled=""
               role="switch"
               type="button"
             >
               <div
-                class="ant-switch-handle"
+                class="sue-switch-handle"
               />
               <span
-                class="ant-switch-inner"
+                class="sue-switch-inner"
               >
                 <span
-                  class="ant-switch-inner-checked"
+                  class="sue-switch-inner-checked"
                 />
                 <span
-                  class="ant-switch-inner-unchecked"
+                  class="sue-switch-inner-unchecked"
                 />
               </span>
             </button>
@@ -811,13 +811,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -827,22 +827,22 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <span
-              class="ant-upload-wrapper css-var-root"
+              class="sue-upload-wrapper css-var-root"
             >
               <div
-                class="ant-upload ant-upload-select ant-upload-disabled ant-upload-hidden"
+                class="sue-upload sue-upload-select sue-upload-disabled sue-upload-hidden"
               >
                 <span
-                  class="ant-upload ant-upload-disabled"
+                  class="sue-upload sue-upload-disabled"
                 >
                   <input
                     accept=""
@@ -854,7 +854,7 @@ exports[`Form form should support disabled 1`] = `
                 </span>
               </div>
               <div
-                class="ant-upload-list ant-upload-list-text"
+                class="sue-upload-list sue-upload-list-text"
               />
             </span>
           </div>
@@ -863,13 +863,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -879,16 +879,16 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <button
-              class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"
+              class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
               disabled=""
               type="button"
             >
@@ -902,13 +902,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -918,26 +918,26 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-slider css-var-root ant-slider-disabled ant-slider-horizontal"
+              class="sue-slider css-var-root sue-slider-disabled sue-slider-horizontal"
             >
               <div
-                class="ant-slider-rail"
+                class="sue-slider-rail"
               />
               <div
-                class="ant-slider-track"
+                class="sue-slider-track"
                 style="left: 0%; width: 0%;"
               />
               <div
-                class="ant-slider-step"
+                class="sue-slider-step"
               />
               <div
                 aria-disabled="true"
@@ -945,7 +945,7 @@ exports[`Form form should support disabled 1`] = `
                 aria-valuemax="100"
                 aria-valuemin="0"
                 aria-valuenow="0"
-                class="ant-slider-handle ant-slider-handle-disabled"
+                class="sue-slider-handle sue-slider-handle-disabled"
                 role="slider"
                 style="left: 0%; transform: translateX(-50%);"
               />
@@ -956,13 +956,13 @@ exports[`Form form should support disabled 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -972,20 +972,20 @@ exports[`Form form should support disabled 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <div
-              class="ant-color-picker-trigger css-var-root ant-color-picker-css-var ant-color-picker-trigger-disabled"
+              class="sue-color-picker-trigger css-var-root sue-color-picker-css-var sue-color-picker-trigger-disabled"
             >
               <div
                 aria-label="Clear color"
-                class="ant-color-picker-clear"
+                class="sue-color-picker-clear"
                 role="button"
                 tabindex="0"
               />
@@ -1000,16 +1000,16 @@ exports[`Form form should support disabled 1`] = `
 
 exports[`Form form.item should support layout 1`] = `
 <form
-  class="ant-form ant-form-horizontal css-var-root ant-form-css-var"
+  class="sue-form sue-form-horizontal css-var-root sue-form-css-var"
 >
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-form-item-label css-var-root"
+        class="sue-col sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -1020,16 +1020,16 @@ exports[`Form form.item should support layout 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control css-var-root"
+        class="sue-col sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <input
-              class="ant-input ant-input-outlined css-var-root ant-input-css-var"
+              class="sue-input sue-input-outlined css-var-root sue-input-css-var"
               id="name"
               type="text"
               value=""
@@ -1040,13 +1040,13 @@ exports[`Form form.item should support layout 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-col-4 ant-form-item-label css-var-root"
+        class="sue-col sue-col-4 sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -1057,16 +1057,16 @@ exports[`Form form.item should support layout 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-col-14 ant-form-item-control css-var-root"
+        class="sue-col sue-col-14 sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <input
-              class="ant-input ant-input-outlined css-var-root ant-input-css-var"
+              class="sue-input sue-input-outlined css-var-root sue-input-css-var"
               id="horizontal"
               type="text"
               value=""
@@ -1077,13 +1077,13 @@ exports[`Form form.item should support layout 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-vertical"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-vertical"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-form-item-label css-var-root"
+        class="sue-col sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -1094,16 +1094,16 @@ exports[`Form form.item should support layout 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control css-var-root"
+        class="sue-col sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <input
-              class="ant-input ant-input-outlined css-var-root ant-input-css-var"
+              class="sue-input sue-input-outlined css-var-root sue-input-css-var"
               id="vertical"
               type="text"
               value=""
@@ -1114,13 +1114,13 @@ exports[`Form form.item should support layout 1`] = `
     </div>
   </div>
   <div
-    class="ant-form-item css-var-root ant-form-css-var ant-form-item-vertical"
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-vertical"
   >
     <div
-      class="ant-row ant-form-item-row css-var-root"
+      class="sue-row sue-form-item-row css-var-root"
     >
       <div
-        class="ant-col ant-form-item-label css-var-root"
+        class="sue-col sue-form-item-label css-var-root"
       >
         <label
           class=""
@@ -1131,16 +1131,16 @@ exports[`Form form.item should support layout 1`] = `
         </label>
       </div>
       <div
-        class="ant-col ant-form-item-control css-var-root"
+        class="sue-col sue-form-item-control css-var-root"
       >
         <div
-          class="ant-form-item-control-input"
+          class="sue-form-item-control-input"
         >
           <div
-            class="ant-form-item-control-input-content"
+            class="sue-form-item-control-input-content"
           >
             <input
-              class="ant-input ant-input-outlined css-var-root ant-input-css-var"
+              class="sue-input sue-input-outlined css-var-root sue-input-css-var"
               id="vertical2"
               type="text"
               value=""
@@ -1155,25 +1155,25 @@ exports[`Form form.item should support layout 1`] = `
 
 exports[`Form rtl render component should be rendered correctly in RTL direction 1`] = `
 <form
-  class="ant-form ant-form-horizontal ant-form-rtl css-var-root ant-form-css-var"
+  class="sue-form sue-form-horizontal sue-form-rtl css-var-root sue-form-css-var"
 />
 `;
 
 exports[`Form rtl render component should be rendered correctly in RTL direction 2`] = `
 <div
-  class="ant-form-item css-var-root ant-form-css-var ant-form-item-horizontal"
+  class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
 >
   <div
-    class="ant-row ant-row-rtl ant-form-item-row css-var-root"
+    class="sue-row sue-row-rtl sue-form-item-row css-var-root"
   >
     <div
-      class="ant-col ant-form-item-control ant-col-rtl css-var-root"
+      class="sue-col sue-form-item-control sue-col-rtl css-var-root"
     >
       <div
-        class="ant-form-item-control-input"
+        class="sue-form-item-control-input"
       >
         <div
-          class="ant-form-item-control-input-content"
+          class="sue-form-item-control-input-content"
         />
       </div>
     </div>

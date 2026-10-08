@@ -47,15 +47,15 @@ describe('message', () => {
 
     await awaitPromise();
 
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(2);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(2);
 
     hide1();
     await triggerMotionEnd();
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(1);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(1);
 
     hide2();
     await triggerMotionEnd();
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(0);
   });
 
   it('should be able to remove manually with a unique key', async () => {
@@ -67,15 +67,15 @@ describe('message', () => {
 
     await awaitPromise();
 
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(2);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(2);
 
     message.destroy(key1);
     await triggerMotionEnd();
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(1);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(1);
 
     message.destroy(key2);
     await triggerMotionEnd();
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(0);
   });
 
   it('should be able to destroy globally', async () => {
@@ -84,14 +84,14 @@ describe('message', () => {
 
     await awaitPromise();
 
-    expect(document.querySelectorAll('.ant-message')).toHaveLength(1);
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(2);
+    expect(document.querySelectorAll('.sue-message')).toHaveLength(1);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(2);
 
     message.destroy();
     await triggerMotionEnd();
 
-    expect(document.querySelectorAll('.ant-message')).toHaveLength(0);
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-message')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(0);
   });
 
   it('should not need to use duration argument when using the onClose arguments', async () => {
@@ -116,12 +116,12 @@ describe('message', () => {
       jest.advanceTimersByTime(2500);
     });
 
-    expect(document.querySelector('.ant-message-fade-leave')).toBeFalsy();
+    expect(document.querySelector('.sue-message-fade-leave')).toBeFalsy();
 
     act(() => {
       jest.advanceTimersByTime(1000);
     });
-    expect(document.querySelector('.ant-message-fade-leave')).toBeTruthy();
+    expect(document.querySelector('.sue-message-fade-leave')).toBeTruthy();
   });
 
   it('trigger onClick method', async () => {
@@ -134,8 +134,8 @@ describe('message', () => {
 
     await awaitPromise();
 
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(1);
-    fireEvent.click(document.querySelector('.ant-message-notice')!);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(1);
+    fireEvent.click(document.querySelector('.sue-message-notice')!);
 
     expect(onClick).toHaveBeenCalled();
   });
@@ -157,16 +157,15 @@ describe('message', () => {
     expect(onClose).toHaveBeenCalled();
   });
 
-  // https://github.com/ant-design/ant-design/issues/8201
   it('should hide message correctly', async () => {
     const hide = message.loading('Action in progress..', 0);
     await awaitPromise();
 
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(1);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(1);
 
     hide!();
     await triggerMotionEnd();
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(0);
   });
 
   it('should allow custom icon', async () => {
@@ -180,27 +179,26 @@ describe('message', () => {
     message.open({ content: 'Message', icon: <span /> });
 
     await awaitPromise();
-    expect(document.querySelector('.ant-message-notice .sue-icon')).toBeFalsy();
+    expect(document.querySelector('.sue-message-notice .sue-icon')).toBeFalsy();
   });
 
   it('should have no icon when not pass icon props', async () => {
     message.open({ content: 'Message' });
 
     await awaitPromise();
-    expect(document.querySelector('.ant-message-notice .sue-icon')).toBeFalsy();
+    expect(document.querySelector('.sue-message-notice .sue-icon')).toBeFalsy();
   });
 
-  // https://github.com/ant-design/ant-design/issues/8201
   it('should destroy messages correctly', async () => {
     message.loading('Action in progress1..', 0);
     message.loading('Action in progress2..', 0);
     setTimeout(() => message.destroy(), 1000);
     await awaitPromise();
 
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(2);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(2);
 
     await triggerMotionEnd();
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(0);
   });
 
   it('should support update message content with a unique key', async () => {
@@ -212,16 +210,16 @@ describe('message', () => {
     setTimeout(() => message.destroy(), 3000);
     await awaitPromise();
 
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(1);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(1);
     act(() => {
       jest.advanceTimersByTime(1500);
     });
 
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(1);
-    expect(document.querySelector('.ant-message-fade-leave')).toBeFalsy();
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(1);
+    expect(document.querySelector('.sue-message-fade-leave')).toBeFalsy();
 
     await triggerMotionEnd();
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(0);
   });
 
   it('update message content with a unique key and cancel manually', async () => {
@@ -236,12 +234,12 @@ describe('message', () => {
       });
     }, 1000);
 
-    expect(document.querySelectorAll('.ant-message-notice')).toHaveLength(1);
+    expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(1);
 
     act(() => {
       jest.advanceTimersByTime(1500);
     });
-    expect(document.querySelectorAll('.ant-message-fade-leave')).toHaveLength(1);
+    expect(document.querySelectorAll('.sue-message-fade-leave')).toHaveLength(1);
   });
 
   it('should not throw error when pass null', async () => {

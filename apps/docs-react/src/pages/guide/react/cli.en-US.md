@@ -11,7 +11,7 @@ This guide explains how to use `@sue-design/cli` to query Sue Design component k
 
 ## What is Sue Design CLI?
 
-[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) is an official command-line tool that brings Sue Design knowledge to your terminal. It ships all metadata locally — every prop, token, demo, and changelog entry for the current version and historical releases — queryable in milliseconds, fully offline.
+`@sue-design/cli` is an official command-line tool that brings Sue Design knowledge to your terminal. It ships all metadata locally — every prop, token, demo, and changelog entry for the current version and historical releases — queryable in milliseconds, fully offline.
 
 ## Highlights
 
@@ -43,7 +43,7 @@ antd semantic Table                 # classNames / styles structure
 antd changelog 4.24.0 5.0.0 Select  # API diff across versions
 antd doctor                         # Diagnose project issues
 antd env                            # Collect env info for bug reports
-antd usage ./src                    # Analyze antd imports in project
+antd usage ./src                    # Analyze Sue Design imports in project
 antd lint ./src                     # Check deprecated APIs & best practices
 antd mcp                            # Start MCP server for IDE integration
 antd setup --client claude          # Set up MCP/Skill for AI agents
@@ -67,7 +67,7 @@ antd upgrade                        # Upgrade CLI to latest version
 
 #### antd design.md {#design-md}
 
-`antd design.md` outputs the design language description file for Sue Design, conformant with the [google-labs-code/design.md](https://github.com/google-labs-code/design.md) specification. This file is intended for AI design tools (Figma Make, Google Stitch, etc.) so they can generate UI that follows Sue Design's visual language.
+`antd design.md` outputs the design language description file for Sue Design, conformant with the google-labs-code/design.md specification. This file is intended for AI design tools (Figma Make, Google Stitch, etc.) so they can generate UI that follows Sue Design's visual language.
 
 ```bash
 antd design.md                # Output the full design.md content
@@ -87,14 +87,14 @@ The file includes:
 - **Components** — Style descriptions for core component archetypes and states
 - **Do's and Don'ts** — Design guidance rules
 
-The file is also published at [ant.design/design.md](https://ant.design/design.md) and can be read directly by AI tools via URL.
+The file is also published at the local design.md document and can be read directly by AI tools via URL.
 
 ### Project Analysis
 
 | Command | Description |
 | --- | --- |
 | `antd doctor` | 10 diagnostic checks: React compat, duplicates, peer deps, SSR, babel plugins |
-| `antd env [dir]` | Collect all antd-related environment information for bug reports or AI diagnosis |
+| `antd env [dir]` | Collect all Sue Design-related environment information for bug reports or AI diagnosis |
 | `antd usage [dir]` | Import stats, sub-component breakdown (`Form.Item`), non-component exports |
 | `antd lint [target]` | Deprecated APIs, accessibility gaps, performance issues, best practices |
 
@@ -102,8 +102,8 @@ The file is also published at [ant.design/design.md](https://ant.design/design.m
 
 | Command        | Description                                   |
 | -------------- | --------------------------------------------- |
-| `antd bug`     | Submit a bug to the sue-design repository     |
-| `antd bug-cli` | Submit a bug to the sue-design-cli repository |
+| `Sue Design bug`     | Submit a bug to the sue-design repository     |
+| `Sue Design bug-cli` | Submit a bug to the sue-design-cli repository |
 
 ### CLI Management
 
@@ -131,12 +131,12 @@ antd setup --client claude --check
 | Flag                            | Description                         | Default     |
 | ------------------------------- | ----------------------------------- | ----------- |
 | `--format json\|text\|markdown` | Output format                       | `text`      |
-| `--version <v>`                 | Target antd version (e.g. `5.20.0`) | auto-detect |
+| `--version <v>`                 | Target Sue Design version (e.g. `5.20.0`) | auto-detect |
 | `--lang en\|zh`                 | Output language                     | `en`        |
 | `--detail`                      | Include extended information        | `false`     |
 | `-V, --cli-version`             | Print the CLI version               | -           |
 
-Version auto-detection order: `--version` flag, `node_modules/antd`, `package.json` dependencies, then fallback.
+Version auto-detection order: `--version` flag, `node_modules/Sue Design`, `package.json` dependencies, then fallback.
 
 ### Environment Variables
 
@@ -148,7 +148,7 @@ Version auto-detection order: `--version` flag, `node_modules/antd`, `package.js
 
 ## Usage with AI Tools
 
-The CLI ships with a built-in [skill file](https://github.com/sue-design/sue-design-cli/blob/main/skills/antd/SKILL.md) that teaches code agents when and how to use each command:
+The CLI ships with a built-in skill file that teaches code agents when and how to use each command:
 
 ```bash
 npx skills add sue-design/sue-design-cli
@@ -156,16 +156,16 @@ npx skills add sue-design/sue-design-cli
 
 | Tool | Description |
 | --- | --- |
-| **Claude Code** | Install as agent skill or use `antd` commands directly in terminal. [Documentation](https://docs.anthropic.com/en/docs/claude-code) |
+| **Claude Code** | Install as agent skill or use `Sue Design` commands directly in terminal. [Documentation](https://docs.anthropic.com/en/docs/claude-code) |
 | **Cursor** | Install skill, the agent will call CLI commands automatically. [Documentation](https://docs.cursor.com/context/@-symbols/@-docs) |
-| **Codex** | Install skill to enable agent access. [Documentation](https://github.com/openai/codex) |
-| **Gemini CLI** | Install skill for automatic command invocation. [Documentation](https://github.com/google-gemini/gemini-cli) |
+| **Codex** | Install skill to enable agent access. Documentation |
+| **Gemini CLI** | Install skill for automatic command invocation. Documentation |
 
-Works with any agent supporting the [skills](https://github.com/nicepkg/agent-skills) protocol.
+Works with any agent supporting the skills protocol.
 
 ## Learn More
 
-- [@sue-design/cli on GitHub](https://github.com/sue-design/sue-design-cli)
+- @sue-design/cli on GitHub
 - [@sue-design/cli on npm](https://www.npmjs.com/package/@sue-design/cli)
 - [Sue Design LLMs.txt Guide](/docs/react/llms)
 - [Sue Design MCP Server](/docs/react/mcp)

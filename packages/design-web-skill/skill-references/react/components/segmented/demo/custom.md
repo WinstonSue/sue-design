@@ -15,7 +15,7 @@ const App: React.FC = () => (
         {
           label: (
             <div style={{ padding: 4 }}>
-              <Avatar src="https://api.dicebear.com/10.x/lorelei/svg?seed=8" alt="User 1" />
+              <Avatar src="/demo/avatar.svg" alt="User 1" />
               <div>User 1</div>
             </div>
           ),

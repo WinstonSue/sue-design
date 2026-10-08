@@ -156,9 +156,9 @@ function getSiderMenuUrl(key: string) {
             </template>
           </sue-button>
           <router-link class="inline-flex items-center h-(--sue-doc-header-height) line-height-[var(--sue-doc-header-height)] text-18px font-bold sue-color-text hover:sue-color-text of-hidden" :class="[isMobile ? 'pl-4px' : 'pl-40px']" to="/">
-            <img src="../../assets/antdv-next.svg" class="w-36px h-36px inline-block align-middle" draggable="false" alt="logo">
+            <img src="../../assets/sue-design.svg" class="w-36px h-36px inline-block align-middle" draggable="false" alt="logo">
             <span class="ml-2 c-text">
-              Antdv Next
+              Sue Design
             </span>
           </router-link>
         </h1>
@@ -245,8 +245,8 @@ function getSiderMenuUrl(key: string) {
     >
       <template #title>
         <router-link class="inline-flex items-center text-16px font-bold sue-color-text hover:sue-color-text" to="/" @click="drawerVisible = false">
-          <img src="../../assets/antdv-next.svg" class="w-28px h-28px inline-block align-middle" draggable="false" alt="logo">
-          <span class="ml-2 c-text">Antdv Next</span>
+          <img src="../../assets/sue-design.svg" class="w-28px h-28px inline-block align-middle" draggable="false" alt="logo">
+          <span class="ml-2 c-text">Sue Design</span>
         </router-link>
       </template>
       <div class="px-12px pb-12px">

@@ -20,8 +20,8 @@ const fileList: UploadFile[] = [
     uid: '-1',
     name: 'yyy.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
-    thumbUrl: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
+    thumbUrl: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
@@ -32,7 +32,7 @@ const fileList: UploadFile[] = [
 
 const App: React.FC = () => (
   <Upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     listType="picture"
     defaultFileList={fileList}
   >

@@ -5,7 +5,7 @@ title: Segmented
 description: Display multiple options and allow users to select a single option.
 ---
 
-This component is available since `antd@4.20.0`.
+This component is available since `Sue Design@4.20.0`.
 
 ## When To Use
 
@@ -31,7 +31,7 @@ This component is available since `antd@4.20.0`.
 
 Common props ref：[Common props](/docs/react/common-props)
 
-> This component is available since `antd@4.20.0`
+> This component is available since `Sue Design@4.20.0`
 
 ### Segmented
 

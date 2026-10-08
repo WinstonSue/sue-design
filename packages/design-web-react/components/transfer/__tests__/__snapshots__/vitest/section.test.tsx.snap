@@ -2,26 +2,26 @@
 
 exports[`Transfer.List > should render correctly 1`] = `
 <div
-  class="ant-transfer-section"
+  class="sue-transfer-section"
 >
   <div
-    class="ant-transfer-list-header"
+    class="sue-transfer-list-header"
   >
     <label
-      class="ant-checkbox-wrapper ant-transfer-list-checkbox css-var-root ant-checkbox-css-var"
+      class="sue-checkbox-wrapper sue-transfer-list-checkbox css-var-root sue-checkbox-css-var"
     >
       <span
-        class="ant-checkbox ant-checkbox-indeterminate ant-wave-target"
+        class="sue-checkbox sue-checkbox-indeterminate sue-wave-target"
       >
         <input
-          class="ant-checkbox-input"
+          class="sue-checkbox-input"
           type="checkbox"
         />
       </span>
     </label>
     <span
       aria-label="down"
-      class="anticon anticon-down ant-dropdown-trigger"
+      class="sue-icon sue-icon-down sue-dropdown-trigger"
       role="img"
     >
       <svg
@@ -39,80 +39,80 @@ exports[`Transfer.List > should render correctly 1`] = `
       </svg>
     </span>
     <span
-      class="ant-transfer-list-header-selected"
+      class="sue-transfer-list-header-selected"
     >
       1/3
     </span>
     <span
-      class="ant-transfer-list-header-title"
+      class="sue-transfer-list-header-title"
     />
   </div>
   <div
-    class="ant-transfer-list-body"
+    class="sue-transfer-list-body"
   >
     <ul
-      class="ant-transfer-list-content"
+      class="sue-transfer-list-content"
     >
       <li
-        class="ant-transfer-list-content-item ant-transfer-list-content-item-checked"
+        class="sue-transfer-list-content-item sue-transfer-list-content-item-checked"
         title="a"
       >
         <label
-          class="ant-checkbox-wrapper ant-checkbox-wrapper-checked ant-transfer-list-checkbox css-var-root ant-checkbox-css-var"
+          class="sue-checkbox-wrapper sue-checkbox-wrapper-checked sue-transfer-list-checkbox css-var-root sue-checkbox-css-var"
         >
           <span
-            class="ant-checkbox ant-wave-target ant-checkbox-checked"
+            class="sue-checkbox sue-wave-target sue-checkbox-checked"
           >
             <input
               checked=""
-              class="ant-checkbox-input"
+              class="sue-checkbox-input"
               type="checkbox"
             />
           </span>
         </label>
         <span
-          class="ant-transfer-list-content-item-text"
+          class="sue-transfer-list-content-item-text"
         />
       </li>
       <li
-        class="ant-transfer-list-content-item"
+        class="sue-transfer-list-content-item"
         title="b"
       >
         <label
-          class="ant-checkbox-wrapper ant-transfer-list-checkbox css-var-root ant-checkbox-css-var"
+          class="sue-checkbox-wrapper sue-transfer-list-checkbox css-var-root sue-checkbox-css-var"
         >
           <span
-            class="ant-checkbox ant-wave-target"
+            class="sue-checkbox sue-wave-target"
           >
             <input
-              class="ant-checkbox-input"
+              class="sue-checkbox-input"
               type="checkbox"
             />
           </span>
         </label>
         <span
-          class="ant-transfer-list-content-item-text"
+          class="sue-transfer-list-content-item-text"
         />
       </li>
       <li
-        class="ant-transfer-list-content-item ant-transfer-list-content-item-disabled"
+        class="sue-transfer-list-content-item sue-transfer-list-content-item-disabled"
         title="c"
       >
         <label
-          class="ant-checkbox-wrapper ant-checkbox-wrapper-disabled ant-transfer-list-checkbox css-var-root ant-checkbox-css-var"
+          class="sue-checkbox-wrapper sue-checkbox-wrapper-disabled sue-transfer-list-checkbox css-var-root sue-checkbox-css-var"
         >
           <span
-            class="ant-checkbox ant-wave-target ant-checkbox-disabled"
+            class="sue-checkbox sue-wave-target sue-checkbox-disabled"
           >
             <input
-              class="ant-checkbox-input"
+              class="sue-checkbox-input"
               disabled=""
               type="checkbox"
             />
           </span>
         </label>
         <span
-          class="ant-transfer-list-content-item-text"
+          class="sue-transfer-list-content-item-text"
         />
       </li>
     </ul>

@@ -101,7 +101,7 @@ const genSharedDividerStyle: GenerateStyle<DividerToken, CSSObject> = (token) =>
         display: 'flex',
         clear: 'both',
         width: '100%',
-        minWidth: '100%', // Fix https://github.com/ant-design/ant-design/issues/10914
+ minWidth: '100%', // Fix
         margin: `${unit(token.marginLG)} 0`,
       },
 

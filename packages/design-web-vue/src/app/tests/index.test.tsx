@@ -266,7 +266,7 @@ describe('app', () => {
       ))
 
       expect(errorSpy).toHaveBeenCalledWith(
-        'Warning: [antd: App] When using cssVar, ensure `component` is assigned a valid Vue component string.',
+        'Warning: [sue: App] When using cssVar, ensure `component` is assigned a valid Vue component string.',
       )
       wrapper.unmount()
     })

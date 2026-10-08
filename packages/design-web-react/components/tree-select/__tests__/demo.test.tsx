@@ -8,6 +8,6 @@ demoTest('tree-select', {
 });
 
 rootPropsTest('tree-select', (TreeSelect, props) => <TreeSelect {...props} />, {
-  findRootElements: () => document.querySelectorAll('.ant-select, .ant-select-dropdown'),
+  findRootElements: () => document.querySelectorAll('.sue-select, .sue-select-dropdown'),
   expectCount: 2,
 });

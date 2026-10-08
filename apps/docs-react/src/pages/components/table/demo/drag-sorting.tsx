@@ -80,7 +80,7 @@ const App: React.FC = () => {
   const sensors = useSensors(
     useSensor(PointerSensor, {
       activationConstraint: {
-        // https://docs.dndkit.com/api-documentation/sensors/pointer#activation-constraints
+        // 
         distance: 1,
       },
     }),

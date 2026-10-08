@@ -29,8 +29,8 @@ const items: MenuItemType[] = [
 ]
 
 const href: Record<string, string> = {
-  0: 'https://www.antgroup.com',
-  1: 'https://www.aliyun.com',
+  0: '#',
+  1: '#',
 }
 </script>
 

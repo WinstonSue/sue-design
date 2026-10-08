@@ -1,5 +1,5 @@
 <docs lang="zh-CN">
-上传文件为图片，可展示本地缩略图。`IE8/9` 不支持浏览器本地缩略图展示（[Ref](https://developer.mozilla.org/en-US/docs/Web/API/FileReader/readAsDataURL)），可以写 `thumbUrl` 属性来代替。
+上传文件为图片，可展示本地缩略图。`IE8/9` 不支持浏览器本地缩略图展示，可以写 `thumbUrl` 属性来代替。
 </docs>
 
 <docs lang="en-US">
@@ -21,8 +21,8 @@ const defaultFileList: UploadFile[] = [
     uid: '-1',
     name: 'yyy.png',
     status: 'done',
-    url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
-    thumbUrl: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+    url: '/demo/placeholder.svg',
+    thumbUrl: '/demo/placeholder.svg',
   },
   {
     uid: '-2',
@@ -34,7 +34,7 @@ const defaultFileList: UploadFile[] = [
 
 <template>
   <sue-upload
-    action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+    action="/upload"
     list-type="picture"
     :default-file-list="defaultFileList"
   >

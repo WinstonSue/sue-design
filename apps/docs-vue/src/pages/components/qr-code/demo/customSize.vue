@@ -56,7 +56,7 @@ function decline() {
     error-level="H"
     :size="size"
     :icon-size="size / 4"
-    value="https://antdv-next.com/"
-    icon="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+    value="https://design.example"
+    icon="/demo/logo.svg"
   />
 </template>

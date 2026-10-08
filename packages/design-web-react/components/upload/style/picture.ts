@@ -2,7 +2,7 @@ import type { CSSObject } from '@ant-design/cssinjs';
 import { unit } from '@ant-design/cssinjs';
 
 import type { UploadToken } from '.';
-import { clearFix, textEllipsis } from '../../style';
+import { clearFix, resetLucideSvg, textEllipsis } from '../../style';
 import type { GenerateStyle } from '../../theme/internal';
 
 const genPictureStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {
@@ -41,6 +41,12 @@ const genPictureStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {
             flex: 'none',
 
             [iconCls]: {
+              fontSize: token.fontSizeHeading2,
+              color: token.colorPrimary,
+            },
+
+            svg: {
+              ...resetLucideSvg(),
               fontSize: token.fontSizeHeading2,
               color: token.colorPrimary,
             },
@@ -202,6 +208,20 @@ const genPictureCardStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {
           `]: {
             zIndex: 10,
             width: fontSizeLG,
+            margin: `0 ${unit(token.marginXXS)}`,
+            fontSize: fontSizeLG,
+            cursor: 'pointer',
+            transition: `all ${token.motionDurationSlow}`,
+            color: colorTextLightSolid,
+
+            '&:hover': {
+              color: colorTextLightSolid,
+            },
+          },
+
+          svg: {
+            ...resetLucideSvg(),
+            zIndex: 10,
             margin: `0 ${unit(token.marginXXS)}`,
             fontSize: fontSizeLG,
             cursor: 'pointer',

@@ -33,18 +33,18 @@ We provide comprehensive design guidelines, best practices, resources, and tools
 [React](https://react.dev/) is used to encapsulate a library of components which embody our design language. We welcome the community to implement [our design system](/docs/spec/introduce) in other front-end frameworks of their choice.
 
 - [Sue Design of React](/docs/react/introduce) (official implementation)
-- [NG-ZORRO - Sue Design of Angular](http://ng.ant.design) (community implementation)
-- [NG-ZORRO-MOBILE - Sue Design Mobile of Angular](http://ng.mobile.ant.design) (community implementation)
+- NG-ZORRO - Sue Design of Angular (community implementation)
+- NG-ZORRO-MOBILE - Sue Design Mobile of Angular (community implementation)
 - [Sue Design of Vue](http://antdv.com) (community implementation)
-- [Sue Design Vue Next](https://www.antdv-next.com) (community implementation)
+- [Sue Design Vue Next](https://www.design.example) (community implementation)
 - [Sue Design Blazor](https://antblazor.com/) (community implementation)
 - [San UI Toolkit for Sue Design](https://ecomfe.github.io/santd) (community implementation)
-- [antizer (ClojureScript)](https://github.com/priornix/antizer) (community implementation)
-- [AtomUI - Sue Design of Avalonia/.NET](https://github.com/atomui/atomui) (community implementation)
+- antizer (ClojureScript) (community implementation)
+- AtomUI - Sue Design of Avalonia/.NET (community implementation)
 
 ## Who's using Sue Design
 
-- [Ant Financial](http://www.antgroup.com/index.htm?locale=en_US)
+- Ant Financial
 - [Alibaba](http://www.alibaba.com/)
 - [Tencent](http://www.tencent.com)
 - [Baidu](http://www.baidu.com)
@@ -52,9 +52,9 @@ We provide comprehensive design guidelines, best practices, resources, and tools
 - [Meituan](http://www.meituan.com)
 - [Didi](http://www.xiaojukeji.com/)
 - [Eleme](https://www.ele.me/)
-- [Other Users](https://github.com/sue-design/sue-design/issues/477)
+- Other Users
 
-> If your company or products use Sue Design, and you'd like to be added to this growing list, click [here](https://github.com/sue-design/sue-design/issues/477) to leave us a message.
+> If your company or products use Sue Design, and you'd like to be added to this growing list, click here to leave us a message.
 
 ## Words From Community
 
@@ -65,4 +65,4 @@ We provide comprehensive design guidelines, best practices, resources, and tools
 
 ## How to Contribute
 
-Contributions to Sue Design on GitHub are welcomed! Whether you have questions, concerns, or suggestions for improving Sue Design - please don't hesitate to reach out to us [here](https://github.com/sue-design/sue-design/issues).
+Contributions to Sue Design on GitHub are welcomed! Whether you have questions, concerns, or suggestions for improving Sue Design - please don't hesitate to reach out to us here.

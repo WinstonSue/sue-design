@@ -2,22 +2,22 @@
 
 exports[`DropdownButton rtl render component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-space-compact ant-space-compact-rtl ant-space-compact-block ant-dropdown-button"
+  class="sue-space-compact sue-space-compact-rtl sue-space-compact-block sue-dropdown-button"
 >
   <button
-    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-rtl ant-btn-compact-item ant-btn-compact-first-item ant-btn-compact-item-rtl"
+    class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-rtl sue-btn-compact-item sue-btn-compact-first-item sue-btn-compact-item-rtl"
     type="button"
   />
   <button
-    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-rtl ant-btn-compact-item ant-btn-compact-last-item ant-btn-compact-item-rtl ant-dropdown-trigger ant-dropdown-rtl"
+    class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-rtl sue-btn-compact-item sue-btn-compact-last-item sue-btn-compact-item-rtl sue-dropdown-trigger sue-dropdown-rtl"
     type="button"
   >
     <span
-      class="ant-btn-icon"
+      class="sue-btn-icon"
     >
       <span
         aria-label="ellipsis"
-        class="anticon anticon-ellipsis"
+        class="sue-icon sue-icon-ellipsis"
         role="img"
       >
         <svg
@@ -41,24 +41,24 @@ exports[`DropdownButton rtl render component should be rendered correctly in RTL
 
 exports[`DropdownButton should support href like Button 1`] = `
 <div
-  class="ant-space-compact ant-space-compact-block ant-dropdown-button"
+  class="sue-space-compact sue-space-compact-block sue-dropdown-button"
 >
   <a
     aria-disabled="false"
-    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-compact-item ant-btn-compact-first-item"
+    class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-compact-item sue-btn-compact-first-item"
     href="https://ant.design"
     tabindex="0"
   />
   <button
-    class="ant-btn css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-icon-only ant-btn-compact-item ant-btn-compact-last-item ant-dropdown-trigger"
+    class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item sue-dropdown-trigger"
     type="button"
   >
     <span
-      class="ant-btn-icon"
+      class="sue-btn-icon"
     >
       <span
         aria-label="ellipsis"
-        class="anticon anticon-ellipsis"
+        class="sue-icon sue-icon-ellipsis"
         role="img"
       >
         <svg

@@ -54,7 +54,7 @@ describe('ConfigProvider.Icon', () => {
 
     expect(
       Array.from(document.querySelectorAll('style')).some(
-        (style) => style.innerHTML.includes('@layer antd') && style.innerHTML.includes('.sue-icon'),
+        (style) => style.innerHTML.includes('@layer sue') && style.innerHTML.includes('.sue-icon'),
       ),
     ).toBeTruthy();
   });

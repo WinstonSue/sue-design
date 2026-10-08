@@ -1,6 +1,6 @@
 import type { VueNode } from '../../_util/core'
 /**
- * ColumnType which applied in antd: https://ant.design/components/table-cn/#Column
+ * ColumnType which applied in Sue Design: /components/table-cn/#Column
  * - defaultSortOrder
  * - filterDropdown
  * - filterDropdownVisible
@@ -82,7 +82,7 @@ export interface RenderedCell<RecordType> {
 
 export type Direction = 'ltr' | 'rtl'
 
-// SpecialString will be removed in antd@6
+// SpecialString will be removed in Sue Design@6
 export type SpecialString<T> = T | (string & NonNullable<unknown>)
 
 export type DataIndex<T = any>

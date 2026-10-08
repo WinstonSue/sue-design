@@ -76,8 +76,8 @@ Common props ref：[Common props](/docs/vue/common-props)
 | labelCol | Label layout, like `Col` component. Set `span` `offset` value like `{span: 3, offset: 12}` or `sm: {span: 3, offset: 12}` | ColProps | - | - |
 | wrapperCol | The layout for input controls, same as `labelCol` | ColProps | - | - |
 | feedbackIcons | Can be passed custom icons while `Form.Item` element has `hasFeedback` | FeedbackIcons | - | - |
-| size | Set field component size (antd components only) | SizeType | - | - |
-| disabled | Set form component disable, only available for antd components | boolean | false | - |
+| size | Set field component size (Sue Design components only) | SizeType | - | - |
+| disabled | Set form component disable, only available for Sue Design components | boolean | false | - |
 | scrollToFirstError | Auto scroll to first failed field when submit | ScrollFocusOptions \| boolean | false | - |
 | requiredMark | Required mark style. Can use required mark or optional mark. You can not config to single Form.Item since this is a Form level config | RequiredMark | true | - |
 | variant | Variant of components inside form | Variant | `outlined` | - |

@@ -103,7 +103,7 @@ export default defineComponent({
 
       return h('div', {
         ...restAttrs,
-        class: ['antdv-pro-scrollbar', semanticClasses.value.root, attrClass],
+        class: ['sue-pro-scrollbar', semanticClasses.value.root, attrClass],
         style: mergeStyle({
           position: 'relative',
           overflow: 'hidden',
@@ -113,7 +113,7 @@ export default defineComponent({
       }, [
         h('div', {
           ref: containerRef,
-          class: ['antdv-pro-scrollbar-container', semanticClasses.value.container],
+          class: ['sue-pro-scrollbar-container', semanticClasses.value.container],
           style: mergeStyle({
             width: '100%',
             height: '100%',
@@ -129,7 +129,7 @@ export default defineComponent({
         }, slots.default?.()),
         !props.native && showX
           ? h('div', {
-              class: ['antdv-pro-scrollbar-track', 'antdv-pro-scrollbar-track-x', semanticClasses.value.track, semanticClasses.value.trackX],
+              class: ['sue-pro-scrollbar-track', 'sue-pro-scrollbar-track-x', semanticClasses.value.track, semanticClasses.value.trackX],
               style: mergeStyle({
                 position: 'absolute',
                 insetInline: '10px',
@@ -141,7 +141,7 @@ export default defineComponent({
               }, semanticStyles.value.track, semanticStyles.value.trackX),
             }, [
               h('div', {
-                class: ['antdv-pro-scrollbar-thumb', 'antdv-pro-scrollbar-thumb-x', semanticClasses.value.thumb, semanticClasses.value.thumbX],
+                class: ['sue-pro-scrollbar-thumb', 'sue-pro-scrollbar-thumb-x', semanticClasses.value.thumb, semanticClasses.value.thumbX],
                 style: mergeStyle({
                   width: '34%',
                   height: '100%',
@@ -153,7 +153,7 @@ export default defineComponent({
           : null,
         !props.native && showY
           ? h('div', {
-              class: ['antdv-pro-scrollbar-track', 'antdv-pro-scrollbar-track-y', semanticClasses.value.track, semanticClasses.value.trackY],
+              class: ['sue-pro-scrollbar-track', 'sue-pro-scrollbar-track-y', semanticClasses.value.track, semanticClasses.value.trackY],
               style: mergeStyle({
                 position: 'absolute',
                 insetBlock: '10px',
@@ -165,7 +165,7 @@ export default defineComponent({
               }, semanticStyles.value.track, semanticStyles.value.trackY),
             }, [
               h('div', {
-                class: ['antdv-pro-scrollbar-thumb', 'antdv-pro-scrollbar-thumb-y', semanticClasses.value.thumb, semanticClasses.value.thumbY],
+                class: ['sue-pro-scrollbar-thumb', 'sue-pro-scrollbar-thumb-y', semanticClasses.value.thumb, semanticClasses.value.thumbY],
                 style: mergeStyle({
                   width: '100%',
                   height: '34%',

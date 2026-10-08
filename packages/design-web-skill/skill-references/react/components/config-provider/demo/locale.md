@@ -113,14 +113,14 @@ const Page: React.FC = () => {
       uid: '-1',
       name: 'image.png',
       status: 'done',
-      url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      url: '/demo/placeholder.svg',
     },
     {
       uid: '-2',
       percent: 50,
       name: 'image.png',
       status: 'uploading',
-      url: 'https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png',
+      url: '/demo/placeholder.svg',
     },
     {
       uid: '-3',
@@ -197,13 +197,13 @@ const Page: React.FC = () => {
       </Modal>
       <Space wrap size={80}>
         <QRCode
-          value="https://ant.design/"
+          value="https://design.example"
           status="expired"
           onRefresh={() => console.log('refresh')}
         />
         <Image
           width={160}
-          src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+          src="/demo/placeholder.svg"
         />
       </Space>
       <Upload listType="picture-card" fileList={fileList} />

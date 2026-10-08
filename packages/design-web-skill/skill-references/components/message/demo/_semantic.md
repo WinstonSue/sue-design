@@ -37,7 +37,7 @@ const semantics = computed(() => [
 const items = computed(() => [
   {
     key: 'semantic-message-1',
-    content: 'Hello, Antdv Next!',
+    content: 'Hello, Sue Design!',
     type: 'success' as const,
     duration: false as const,
   },

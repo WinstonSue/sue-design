@@ -260,7 +260,6 @@ const Anchor: React.FC<AnchorProps> = (props) => {
       return;
     }
 
-    // https://github.com/ant-design/ant-design/issues/30584
     const newLink = isFunction(getCurrentAnchor) ? getCurrentAnchor(link) : link;
     setActiveLink(newLink);
     activeLinkRef.current = newLink;

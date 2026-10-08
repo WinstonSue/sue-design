@@ -2,7 +2,7 @@
 title: Getting Started
 ---
 
-Antdv Next is dedicated to providing a **good development experience** for programmers.
+Sue Design is dedicated to providing a **good development experience** for programmers.
 
 > Before starting, it is recommended to learn [Vue](https://vuejs.dev) first, and correctly install and configure [Node.js](https://nodejs.org/) v20 or above. The official guide assumes that you have intermediate knowledge about HTML, CSS, and JavaScript, and have fully mastered the correct development approach with the Vue ecosystem. If you are just starting to learn front-end or Vue, it may not be the best idea to use the UI framework as your first step.
 
@@ -10,13 +10,13 @@ Antdv Next is dedicated to providing a **good development experience** for progr
 
 ## Your First Example
 
-Here is a simple online stackblitz demo of an Antdv Next component to show the usage of Antdv Next.
+Here is a simple online stackblitz demo of an Sue Design component to show the usage of Sue Design.
 
 <iframe src="https://stackblitz.com/edit/vitejs-vite-stk21cho?embed=1&file=src%2FApp.vue&hideExplorer=1&hideNavigation=1" width="100%" height="500px" frameborder="0"></iframe>
 
 ### 1. Create a stackblitz
 
-Visit [Antdv Next Start Template](https://stackblitz.com/edit/vitejs-vite-stk21cho?file=src%2FApp.vue) to create an online stackblitz example -- don't forget to save to create a new instance.
+Visit [Sue Design Start Template](https://stackblitz.com/edit/vitejs-vite-stk21cho?file=src%2FApp.vue) to create an online stackblitz example -- don't forget to save to create a new instance.
 
 ### 2. Use a Component
 
@@ -66,14 +66,14 @@ We provide a library adapter `@sue/design-web-vue/auto-import-resolver`.
 > This section only introduces usage with Vite. For more details, please refer to [@sue/design-web-vue/auto-import-resolver](https://www.npmjs.com/package/@sue/design-web-vue/auto-import-resolver).
 
 ```ts
-import { AntdvNextResolver } from '@sue/design-web-vue/auto-import-resolver'
+import { SueDesignResolver } from '@sue/design-web-vue/auto-import-resolver'
 // vite.config.ts
 import Components from 'unplugin-vue-components/vite'
 
 export default defineConfig({
   plugins: [
     Components({
-      resolvers: [AntdvNextResolver],
+      resolvers: [SueDesignResolver],
     }),
   ],
 })

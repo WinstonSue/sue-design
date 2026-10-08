@@ -1,7 +1,7 @@
 import type { ButtonProps, ConfigProviderProps } from '@sue/design-web-vue'
-import raf from 'antdv-next/_util/core/raf'
+import raf from '@sue/design-web-vue/_util/core/raf'
 import { theme } from '@sue/design-web-vue'
-import { createStyles, cx } from 'antdv-style'
+import { createStyles, cx } from '@sue/design-web-style'
 import { computed } from 'vue'
 
 type WaveShowEffect = NonNullable<ConfigProviderProps['wave']>['showEffect']

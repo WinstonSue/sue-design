@@ -6,10 +6,10 @@ exports[`MonthPicker and WeekPicker > render WeekPicker 1`] = `undefined`;
 
 exports[`Picker format by locale > date 1`] = `
 <div
-  class="ant-picker ant-picker-outlined css-var-root ant-picker-css-var"
+  class="sue-picker sue-picker-outlined css-var-root sue-picker-css-var"
 >
   <div
-    class="ant-picker-input"
+    class="sue-picker-input"
   >
     <input
       aria-invalid="false"
@@ -19,12 +19,12 @@ exports[`Picker format by locale > date 1`] = `
       value="2000-01-01"
     />
     <span
-      class="ant-picker-suffix"
+      class="sue-picker-suffix"
     >
       <span
         aria-hidden="true"
         aria-label="calendar"
-        class="anticon anticon-calendar"
+        class="sue-icon sue-icon-calendar"
         role="img"
       >
         <svg
@@ -44,12 +44,12 @@ exports[`Picker format by locale > date 1`] = `
     </span>
     <button
       aria-label="清除"
-      class="ant-picker-clear"
+      class="sue-picker-clear"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -74,10 +74,10 @@ exports[`Picker format by locale > date 1`] = `
 
 exports[`Picker format by locale > dateTime 1`] = `
 <div
-  class="ant-picker ant-picker-outlined css-var-root ant-picker-css-var"
+  class="sue-picker sue-picker-outlined css-var-root sue-picker-css-var"
 >
   <div
-    class="ant-picker-input"
+    class="sue-picker-input"
   >
     <input
       aria-invalid="false"
@@ -87,12 +87,12 @@ exports[`Picker format by locale > dateTime 1`] = `
       value="2000-01-01 00:00:00"
     />
     <span
-      class="ant-picker-suffix"
+      class="sue-picker-suffix"
     >
       <span
         aria-hidden="true"
         aria-label="calendar"
-        class="anticon anticon-calendar"
+        class="sue-icon sue-icon-calendar"
         role="img"
       >
         <svg
@@ -112,12 +112,12 @@ exports[`Picker format by locale > dateTime 1`] = `
     </span>
     <button
       aria-label="清除"
-      class="ant-picker-clear"
+      class="sue-picker-clear"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -142,10 +142,10 @@ exports[`Picker format by locale > dateTime 1`] = `
 
 exports[`Picker format by locale > month 1`] = `
 <div
-  class="ant-picker ant-picker-outlined css-var-root ant-picker-css-var"
+  class="sue-picker sue-picker-outlined css-var-root sue-picker-css-var"
 >
   <div
-    class="ant-picker-input"
+    class="sue-picker-input"
   >
     <input
       aria-invalid="false"
@@ -155,12 +155,12 @@ exports[`Picker format by locale > month 1`] = `
       value="2000-01"
     />
     <span
-      class="ant-picker-suffix"
+      class="sue-picker-suffix"
     >
       <span
         aria-hidden="true"
         aria-label="calendar"
-        class="anticon anticon-calendar"
+        class="sue-icon sue-icon-calendar"
         role="img"
       >
         <svg
@@ -180,12 +180,12 @@ exports[`Picker format by locale > month 1`] = `
     </span>
     <button
       aria-label="清除"
-      class="ant-picker-clear"
+      class="sue-picker-clear"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg
@@ -210,10 +210,10 @@ exports[`Picker format by locale > month 1`] = `
 
 exports[`Picker format by locale > week 1`] = `
 <div
-  class="ant-picker ant-picker-outlined css-var-root ant-picker-css-var"
+  class="sue-picker sue-picker-outlined css-var-root sue-picker-css-var"
 >
   <div
-    class="ant-picker-input"
+    class="sue-picker-input"
   >
     <input
       aria-invalid="false"
@@ -223,12 +223,12 @@ exports[`Picker format by locale > week 1`] = `
       value="1999-52周"
     />
     <span
-      class="ant-picker-suffix"
+      class="sue-picker-suffix"
     >
       <span
         aria-hidden="true"
         aria-label="calendar"
-        class="anticon anticon-calendar"
+        class="sue-icon sue-icon-calendar"
         role="img"
       >
         <svg
@@ -248,12 +248,12 @@ exports[`Picker format by locale > week 1`] = `
     </span>
     <button
       aria-label="清除"
-      class="ant-picker-clear"
+      class="sue-picker-clear"
       type="button"
     >
       <span
         aria-label="close-circle"
-        class="anticon anticon-close-circle"
+        class="sue-icon sue-icon-close-circle"
         role="img"
       >
         <svg

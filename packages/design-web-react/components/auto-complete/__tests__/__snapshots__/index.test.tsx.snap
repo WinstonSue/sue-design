@@ -2,13 +2,13 @@
 
 exports[`AutoComplete rtl render component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-select ant-select-rtl ant-select-outlined ant-select-auto-complete css-var-root ant-select-css-var ant-select-single ant-select-show-search"
+  class="sue-select sue-select-rtl sue-select-outlined sue-select-auto-complete css-var-root sue-select-css-var sue-select-single sue-select-show-search"
 >
   <div
-    class="ant-select-content"
+    class="sue-select-content"
   >
     <div
-      class="ant-select-placeholder"
+      class="sue-select-placeholder"
       style="visibility: visible;"
     />
     <input
@@ -16,7 +16,7 @@ exports[`AutoComplete rtl render component should be rendered correctly in RTL d
       aria-expanded="false"
       aria-haspopup="listbox"
       autocomplete="new-password"
-      class="ant-select-input"
+      class="sue-select-input"
       id="test-id"
       role="combobox"
       type="text"

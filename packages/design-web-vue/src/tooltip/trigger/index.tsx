@@ -476,7 +476,6 @@ export function generateTrigger(PortalComponent: any = Portal) {
 
       // We will trigger align when motion is in prepare
       const onPrepare = (element?: Element) => {
-        // https://github.com/antdv-next/antdv-next/issues/623
         // On the first open the motion runs as an *appear*, whose before-hook
         // fires during the popup's beforeMount — before the popup's function ref
         // (`setPopupRef`) has assigned `popupEle`. On vue 3.5.39 the post-flush
@@ -793,7 +792,6 @@ export function generateTrigger(PortalComponent: any = Portal) {
                   target={targetEle.value as any}
                   onMouseEnter={onPopupMouseEnter}
                   onMouseLeave={onPopupMouseLeave}
-                  // https://github.com/ant-design/ant-design/issues/43924
                   onPointerEnter={onPopupMouseEnter}
                   zIndex={zIndex}
                   // Open

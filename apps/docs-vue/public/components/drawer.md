@@ -260,7 +260,7 @@ function showLoading() {
 </template>
 ```
 ### Extra Actions
-Extra actions should be placed at corner of drawer in Antdv Next, you can use `extra` prop for that.
+Extra actions should be placed at corner of drawer in Sue Design, you can use `extra` prop for that.
 ```vue
 <script setup lang="ts">
 import type { DrawerProps } from '@sue/design-web-vue'
@@ -617,11 +617,11 @@ const DescriptionItem = defineComponent({
   <ul class="user-list">
     <li v-for="item in users" :key="item.id" class="user-list-item">
       <div class="user-meta">
-        <sue-avatar src="https://gw.alipayobjects.com/zos/rmsportal/BiazfanxmamNRoxxVxka.png" />
+        <sue-avatar src="/demo/avatar.svg" />
         <div>
-          <a href="https://ant.design/index-cn">
+          <a href="#">
             {{ item.name }}
-          </a>
+          </a> 
           <div class="user-desc">
             {{ item.description }}
           </div>
@@ -715,9 +715,9 @@ const DescriptionItem = defineComponent({
       </sue-col>
       <sue-col :span="12">
         <DescriptionItem title="Supervisor">
-          <a href="https://ant.design">
+          <a href="#">
             Lin
-          </a>
+          </a> 
         </DescriptionItem>
       </sue-col>
     </sue-row>

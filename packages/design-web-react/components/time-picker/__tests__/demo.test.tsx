@@ -8,6 +8,6 @@ demoTest('time-picker', {
 });
 
 rootPropsTest('time-picker', (TimePicker, props) => <TimePicker {...props} value={dayjs()} />, {
-  findRootElements: () => document.querySelectorAll('.ant-picker, .ant-picker-dropdown'),
+  findRootElements: () => document.querySelectorAll('.sue-picker, .sue-picker-dropdown'),
   expectCount: 2,
 });

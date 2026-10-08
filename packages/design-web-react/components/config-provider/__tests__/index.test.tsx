@@ -38,7 +38,7 @@ describe('ConfigProvider', () => {
         <Table />
       </ConfigProvider>,
     );
-    expect(container.querySelector('.ant-table-placeholder')?.querySelector('div')?.innerHTML).toBe(
+    expect(container.querySelector('.sue-table-placeholder')?.querySelector('div')?.innerHTML).toBe(
       text,
     );
   });
@@ -89,7 +89,6 @@ describe('ConfigProvider', () => {
     expect(container.querySelector('.sue-icon')).toBeTruthy();
   });
 
-  // https://github.com/ant-design/ant-design/issues/52412
   it('should keep spin animation styles when multiple icon prefixes coexist', () => {
     const cache = createCache();
 
@@ -127,7 +126,7 @@ describe('ConfigProvider', () => {
         <Select />
       </ConfigProvider>,
     );
-    expect(container.querySelectorAll('.ant-select-show-search').length).toBe(1);
+    expect(container.querySelectorAll('.sue-select-show-search').length).toBe(1);
   });
 
   it('render empty', () => {
@@ -191,12 +190,12 @@ describe('ConfigProvider', () => {
       </>,
     );
 
-    expect(container.querySelector('#variant-input-1')).toHaveClass('ant-input-filled');
-    expect(container.querySelector('#variant-input-2')).toHaveClass('ant-input-outlined');
-    expect(container.querySelector('#variant-input-3')).toHaveClass('ant-input-borderless');
-    expect(container.querySelector('#variant-input-4')).toHaveClass('ant-input-filled');
-    expect(container.querySelector('#variant-input-5')).toHaveClass('ant-input-filled');
-    expect(container.querySelector('#variant-input-6')).toHaveClass('ant-input-outlined');
+    expect(container.querySelector('#variant-input-1')).toHaveClass('sue-input-filled');
+    expect(container.querySelector('#variant-input-2')).toHaveClass('sue-input-outlined');
+    expect(container.querySelector('#variant-input-3')).toHaveClass('sue-input-borderless');
+    expect(container.querySelector('#variant-input-4')).toHaveClass('sue-input-filled');
+    expect(container.querySelector('#variant-input-5')).toHaveClass('sue-input-filled');
+    expect(container.querySelector('#variant-input-6')).toHaveClass('sue-input-outlined');
   });
 
   it('motion config should not trigger re-mount', () => {

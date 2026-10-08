@@ -29,8 +29,8 @@ describe('Pagination.Semantic', () => {
         }}
       />,
     );
-    const root = container.querySelector('.ant-pagination');
-    const item = container.querySelector('.ant-pagination-item');
+    const root = container.querySelector('.sue-pagination');
+    const item = container.querySelector('.sue-pagination-item');
     expect(root).toHaveClass('custom-root');
     expect(item).toHaveClass('custom-item');
     expect(root).toHaveStyle('color: rgb(255, 0, 0)');
@@ -68,8 +68,8 @@ describe('Pagination.Semantic', () => {
       />,
     );
 
-    const root = container.querySelector('.ant-pagination');
-    const item = container.querySelector('.ant-pagination-item');
+    const root = container.querySelector('.sue-pagination');
+    const item = container.querySelector('.sue-pagination-item');
     expect(root).toHaveClass('dynamic-root-small');
     expect(item).toHaveClass('enabled-item');
     expect(root).toHaveStyle('background-color: rgb(230, 247, 255)');
@@ -86,8 +86,8 @@ describe('Pagination.Semantic', () => {
       />,
     );
 
-    const disabledRoot = container.querySelector('.ant-pagination');
-    const disabledItem = container.querySelector('.ant-pagination-item');
+    const disabledRoot = container.querySelector('.sue-pagination');
+    const disabledItem = container.querySelector('.sue-pagination-item');
     expect(disabledRoot).toHaveClass('dynamic-root-default');
     expect(disabledItem).toHaveClass('disabled-item');
     expect(disabledRoot).toHaveStyle('background-color: rgb(246, 255, 237)');
@@ -109,6 +109,6 @@ describe('Pagination.Semantic', () => {
       </ConfigProvider>,
     );
 
-    expectSemanticRootStylePriority(container.querySelector('.ant-pagination'));
+    expectSemanticRootStylePriority(container.querySelector('.sue-pagination'));
   });
 });

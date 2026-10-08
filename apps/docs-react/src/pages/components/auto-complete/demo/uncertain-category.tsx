@@ -22,7 +22,7 @@ const searchResult = (query: string) =>
             <span>
               Found {query} on{' '}
               <a
-                href={`https://s.taobao.com/search?q=${query}`}
+                href={`#`}
                 target="_blank"
                 rel="noopener noreferrer"
               >

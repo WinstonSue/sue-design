@@ -7,9 +7,7 @@ import { Upload as UploadIcon } from 'lucide-react'
 import React, { useState } from 'react';
 ;
 import { Button, message, Upload } from '@sue/design-web-react';
-import type { GetProp, UploadFile, UploadProps } from '@sue/design-web-react';
-
-type FileType = Parameters<GetProp<UploadProps, 'beforeUpload'>>[0];
+import type { UploadFile, UploadProps } from '@sue/design-web-react';
 
 const App: React.FC = () => {
   const [messageApi, contextHolder] = message.useMessage();
@@ -17,17 +15,10 @@ const App: React.FC = () => {
   const [uploading, setUploading] = useState(false);
 
   const handleUpload = () => {
-    const formData = new FormData();
-    fileList.forEach((file) => {
-      formData.append('files[]', file as FileType);
-    });
     setUploading(true);
-    // You can use any AJAX library you like
-    fetch('https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload', {
-      method: 'POST',
-      body: formData,
+    new Promise((resolve) => {
+      window.setTimeout(resolve, 240);
     })
-      .then((res) => res.json())
       .then(() => {
         setFileList([]);
         messageApi.success('upload successfully.');

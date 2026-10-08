@@ -18,10 +18,10 @@ const App: React.FC = () => (
     <Tag>Tag 1</Tag>
     <Tag>
       <a
-        href="https://github.com/ant-design/ant-design/issues/1862"
+        href="#"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Ant Design issue"
+        aria-label="Sue Design issue"
       >
         Link
       </a>

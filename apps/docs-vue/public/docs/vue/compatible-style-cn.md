@@ -2,7 +2,7 @@
 
 ## 默认样式兼容性说明
 
-Antdv Next 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q=defaults)。默认情况下，我们使用了一些现代 CSS 特性来提高样式的可维护性和可扩展性，这些特性在旧版浏览器中可能不被支持，好在我们可以通过一些降级兼容方案来解决。
+Sue Design 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q=defaults)。默认情况下，我们使用了一些现代 CSS 特性来提高样式的可维护性和可扩展性，这些特性在旧版浏览器中可能不被支持，好在我们可以通过一些降级兼容方案来解决。
 
 | 特性 | @sue/design-web-vue 版本 | 兼容性 | 最低 Chrome 版本 | 降级兼容方案 |
 | --- |---------------| --- | --- | --- |
@@ -19,7 +19,7 @@ Antdv Next 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q
 - Chrome 最低支持版本：88
 - 默认启用：是
 
-Antdv Next 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优先级，以减少用户升级时额外调整自定义样式的成本，不过 `:where` 语法的[兼容性](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)在低版本浏览器比较差。在某些场景下你如果需要支持旧版浏览器，你可以使用 `@sue/cssinjs` 取消默认的降权操作（请注意版本保持与 antd 一致）：
+Sue Design 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优先级，以减少用户升级时额外调整自定义样式的成本，不过 `:where` 语法的[兼容性](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)在低版本浏览器比较差。在某些场景下你如果需要支持旧版浏览器，你可以使用 `@sue/cssinjs` 取消默认的降权操作（请注意版本保持与 Sue Design 一致）：
 
 ```vue
 <template>
@@ -63,7 +63,7 @@ Antdv Next 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优�
 - Chrome 最低支持版本：89
 - 默认启用：是
 
-为了统一 LTR 和 RTL 样式，Antdv Next 使用了 CSS 逻辑属性。例如原 `margin-left` 使用 `margin-inline-start` 代替，使其在 LTR 和 RTL 下都为起始位置间距。如果你需要兼容旧版浏览器（如 360 浏览器、QQ 浏览器 等等），可以通过 `@sue/cssinjs` 的 `StyleProvider` 配置 `transformers` 将其转换：
+为了统一 LTR 和 RTL 样式，Sue Design 使用了 CSS 逻辑属性。例如原 `margin-left` 使用 `margin-inline-start` 代替，使其在 LTR 和 RTL 下都为起始位置间距。如果你需要兼容旧版浏览器（如 360 浏览器、QQ 浏览器 等等），可以通过 `@sue/cssinjs` 的 `StyleProvider` 配置 `transformers` 将其转换：
 
 ```vue
 <script lang="ts" setup>
@@ -130,7 +130,7 @@ import { autoPrefixTransformer } from '@sue/cssinjs'
 - Chrome 最低支持版本：99
 - 默认启用：否
 
-Antdv Next 从 `1.0.0` 起支持配置 `layer` 进行统一降权。经过降权后，antd 的样式将始终低于默认的 CSS 选择器优先级，以便于用户进行样式覆盖（请务必注意检查 `@layer` 浏览器兼容性）。StyleProvider 开启 `layer` 时，子元素**必须**包裹 ConfigProvider 以更新图标相关样式：
+Sue Design 从 `1.0.0` 起支持配置 `layer` 进行统一降权。经过降权后，Sue Design 的样式将始终低于默认的 CSS 选择器优先级，以便于用户进行样式覆盖（请务必注意检查 `@layer` 浏览器兼容性）。StyleProvider 开启 `layer` 时，子元素**必须**包裹 ConfigProvider 以更新图标相关样式：
 
 ```vue
 <template>
@@ -142,35 +142,21 @@ Antdv Next 从 `1.0.0` 起支持配置 `layer` 进行统一降权。经过降权
 </template>
 ```
 
-antd 的样式会被封装在 `@layer` 中，以降低优先级：
+Sue Design 的样式会被封装在 `@layer` 中，以降低优先级：
 
 ```diff
-++  @layer antd {
+++  @layer sue {
       :where(.css-bAMboO).sue-btn {
         color: #fff;
       }
 ++  }
 ```
 
-⚠️ zeroRuntime 场景注意事项
+⚠️ `sue.css` 与运行时样式
 
-当你开启 `zeroRuntime` 时，antd 的样式会通过预构建方式产出为 `sue.css`。如果你同时启用了 `@layer` 降权机制，请务必确保 `sue.css` 也被放入同一 layer（例如 `layer(sue)`），否则其权重会高于 StyleProvider 注入的样式，导致降权失效或覆盖顺序异常。
+`dist/sue.css` 在发布时已经包进 `@layer sue`，并且包含全部组件样式（不含 hashed class）。运行时样式只有在 StyleProvider 打开 `layer` 时才进入同名的 `@layer sue`。`zeroRuntime: true` 时引入这份文件，运行时不再注入。
 
-```css
-/* global.css / app.css */
-@layer theme, base, antd, components, utilities;
-
-/* zeroRuntime 输出的 sue.css 需要手动指定 layer */
-@import url(sue.css) layer(sue);
-```
-
-如果无法使用 `@import ... layer` 语法，也可以在构建阶段将其包裹：
-
-```css
-@layer antd {
-  /* sue.css 内容 */
-}
-```
+不要再写 `@import ".../sue.css" layer(sue)`，否则会嵌套成 `sue.sue`。层顺序必须写在任何 `@layer sue` 之前，含 SSR 注入的样式。与 Tailwind 搭配的写法见下文。
 
 ## rem 适配
 
@@ -246,9 +232,9 @@ render(
 
 ## 兼容三方样式库
 
-在某些情况下，你可能需要 antd 与其他样式库共存，比如 `Tailwind CSS`、`Emotion`、`styled-components` 等。不同于传统 CSS 方案，这些三方库往往不太容易通过提升 CSS 选择器优先级的方式覆盖 antd 的样式。你可以通过为 antd 配置 `@layer` 降低其 CSS 选择器权重，同时通过合理安排 `@layer` 顺序来解决样式覆盖问题：
+在某些情况下，你可能需要 Sue Design 与其他样式库共存，比如 `Tailwind CSS`、`Emotion`、`styled-components` 等。不同于传统 CSS 方案，这些三方库往往不太容易通过提升 CSS 选择器优先级的方式覆盖 Sue Design 的样式。你可以通过为 Sue Design 配置 `@layer` 降低其 CSS 选择器权重，同时通过合理安排 `@layer` 顺序来解决样式覆盖问题：
 
-### antd 配置 `@layer`
+### Sue Design 配置 `@layer`
 
 如前所述，使用 StyleProvider 时必须包裹 ConfigProvider 以更新图标相关样式：
 
@@ -268,10 +254,10 @@ render(
 
 #### TailwindCSS v3
 
-在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序。让 `tailwind-base` 置于 `antd` 之前：
+在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序。让 `tailwind-base` 置于 `sue` 之前：
 
 ```less
-@layer tailwind-base, antd;
+@layer tailwind-base, sue;
 
 @layer tailwind-base {
   @tailwind base;
@@ -282,38 +268,31 @@ render(
 
 #### TailwindCSS v4
 
-在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序，让 `antd` 置于恰当位置：
+先声明层顺序，再引入 Tailwind。`sue` 放在 `base` 之后、`utilities` 之前，工具类才能盖过组件。这段顺序必须出现在任何 `@layer sue`（包括 SSR 注入的运行时样式）之前。
 
-```less
-@layer theme, base, antd, components, utilities;
+```css
+@layer theme, base, reset, sue, components, utilities;
 
-@import 'tailwindcss';
+@import "tailwindcss";
+@import "@sue/design-spec/reset.css" layer(reset);
+@import "@sue/design-web-vue/dist/sue.css";
 ```
+
+`reset.css` 放进 `layer(reset)`，否则未分层的 reset 会压过 `@layer sue`。`sue.css` 发布时已经在 `@layer sue` 里，不要再加 `layer(sue)`。不使用静态文件时，去掉最后一行即可。
 
 ### reset.css 和 sue.css
 
-如果你使用了 antd 的 `reset.css` 样式，你需要为其指定 `@layer` 以防止将 antd 降权的样式覆盖。同理，在 `zeroRuntime` 场景下如果你单独引入 `sue.css`，也必须为其添加 `layer(sue)` 以保持层级一致：
+`reset.css` 使用 `layer(reset)`。`sue.css` 不要写成 `@import ... layer(sue)`。
 
-```css
-/* reset.css 和 sue.css 都需要指定 layer */
-@layer reset, antd;
+这样可以确保：
 
-/* reset 样式 */
-@import url(@sue/design-spec/reset.css) layer(reset);
-
-/* antd 样式 */
-@import url(sue.css) layer(sue);
-```
-
-这样写可以确保：
-
-- `reset.css` 不会覆盖被降权的 antd 样式
-- `sue.css`（zeroRuntime 场景）与 StyleProvider layer 的注入层保持一致
-- 三方样式库 / Tailwind / Emotion 等的层级策略依旧生效
+- `reset.css` 不会覆盖已经降权的 Sue Design 样式
+- `sue.css` 与 StyleProvider 注入的层都是 `sue`
+- Tailwind 的 `utilities` 仍在 `sue` 之后
 
 ### 其他 CSS-in-JS 库
 
-当你为 antd 配置完 `@layer` 后，你不需要为其他的 CSS-in-JS 库做任何额外的配置。你的 CSS-in-JS 已经可以完全覆盖 antd 的样式了。
+当你为 Sue Design 配置完 `@layer` 后，你不需要为其他的 CSS-in-JS 库做任何额外的配置。你的 CSS-in-JS 已经可以完全覆盖 Sue Design 的样式了。
 
 ### SSR 场景
 
@@ -325,16 +304,16 @@ render(
 <head>
   <!-- SSR 注入样式 -->
   <style>
-    @layer antd {
+    @layer sue {
       /** ... */
     }
   </style>
 
-  <!-- css 文件中包含 @layer xxx, antd; -->
+  <!-- css 文件中包含 @layer xxx, sue; -->
   <link rel="stylesheet" href="/b9a0m0b9o0o3.css" />
-  <!-- or 直接书写 @layer xxx, antd; 在 html 中 -->
+  <!-- or 直接书写 @layer xxx, sue; 在 html 中 -->
   <style>
-    @layer xxx, antd;
+    @layer xxx, sue;
   </style>
 </head>
 ```
@@ -343,16 +322,16 @@ render(
 
 ```html
 <head>
-  <!-- css 文件中包含 @layer xxx, antd; -->
+  <!-- css 文件中包含 @layer xxx, sue; -->
   <link rel="stylesheet" href="/b9a0m0b9o0o3.css" />
-  <!-- or 直接书写 @layer xxx, antd; 在 html 中 -->
+  <!-- or 直接书写 @layer xxx, sue; 在 html 中 -->
   <style>
-    @layer xxx, antd;
+    @layer xxx, sue;
   </style>
 
   <!-- SSR 注入样式 -->
   <style>
-    @layer antd {
+    @layer sue {
       /** ... */
     }
   </style>

@@ -6,7 +6,7 @@ import { EditableParagraph, EditableText } from '@sue/design-web-react';
 const App: React.FC = () => (
   <>
     <EditableParagraph copyable>This is a copyable text.</EditableParagraph>
-    <EditableParagraph copyable={{ text: 'Hello, Antdv Next!' }}>
+    <EditableParagraph copyable={{ text: 'Hello, Sue Design!' }}>
       Replace copy text.
     </EditableParagraph>
     <EditableParagraph

@@ -31,16 +31,16 @@ exports[`renders components/float-button/demo/back-top.tsx correctly 1`] = `
 exports[`renders components/float-button/demo/badge.tsx correctly 1`] = `
 Array [
   <button
-    class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+    class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
     style="inset-inline-end:164px"
     type="button"
   >
     <span
-      class="ant-btn-icon ant-float-btn-icon"
+      class="sue-btn-icon sue-float-btn-icon"
     >
       <span
         aria-label="file-text"
-        class="anticon anticon-file-text"
+        class="sue-icon sue-icon-file-text"
         role="img"
       >
         <svg
@@ -59,33 +59,33 @@ Array [
       </span>
     </span>
     <span
-      class="ant-badge ant-badge-not-a-wrapper ant-float-btn-badge ant-float-btn-badge-dot ant-float-btn-content css-var-test-id"
+      class="sue-badge sue-badge-not-a-wrapper sue-float-btn-badge sue-float-btn-badge-dot sue-float-btn-content css-var-test-id"
     >
       <sup
-        class="ant-scroll-number ant-badge-dot"
+        class="sue-scroll-number sue-badge-dot"
         data-show="true"
       />
     </span>
   </button>,
   <div
-    class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-group-individual"
+    class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-group-individual"
     style="inset-inline-end:94px"
   >
     <div
-      class="ant-float-btn-group-list ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+      class="sue-float-btn-group-list sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
     >
       <a
         aria-disabled="false"
-        class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
         href="https://ant.design/index-cn"
         tabindex="0"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="file-text"
-            class="anticon anticon-file-text"
+            class="sue-icon sue-icon-file-text"
             role="img"
           >
             <svg
@@ -104,20 +104,20 @@ Array [
           </span>
         </span>
         <span
-          class="ant-badge ant-badge-not-a-wrapper ant-float-btn-badge ant-float-btn-content css-var-test-id"
+          class="sue-badge sue-badge-not-a-wrapper sue-float-btn-badge sue-float-btn-content css-var-test-id"
         >
           <sup
-            class="ant-scroll-number ant-badge-count ant-badge-color-blue"
+            class="sue-scroll-number sue-badge-count sue-badge-color-blue"
             data-show="true"
             title="5"
           >
             <bdi>
               <span
-                class="ant-scroll-number-only"
+                class="sue-scroll-number-only"
                 style="transition:none"
               >
                 <span
-                  class="ant-scroll-number-only-unit current"
+                  class="sue-scroll-number-only-unit current"
                 >
                   5
                 </span>
@@ -127,15 +127,15 @@ Array [
         </span>
       </a>
       <button
-        class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="file-text"
-            class="anticon anticon-file-text"
+            class="sue-icon sue-icon-file-text"
             role="img"
           >
             <svg
@@ -154,20 +154,20 @@ Array [
           </span>
         </span>
         <span
-          class="ant-badge ant-badge-not-a-wrapper ant-float-btn-badge ant-float-btn-content css-var-test-id"
+          class="sue-badge sue-badge-not-a-wrapper sue-float-btn-badge sue-float-btn-content css-var-test-id"
         >
           <sup
-            class="ant-scroll-number ant-badge-count"
+            class="sue-scroll-number sue-badge-count"
             data-show="true"
             title="5"
           >
             <bdi>
               <span
-                class="ant-scroll-number-only"
+                class="sue-scroll-number-only"
                 style="transition:none"
               >
                 <span
-                  class="ant-scroll-number-only-unit current"
+                  class="sue-scroll-number-only-unit current"
                 >
                   5
                 </span>
@@ -179,21 +179,21 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-group-individual"
+    class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-group-individual"
   >
     <div
-      class="ant-float-btn-group-list ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+      class="sue-float-btn-group-list sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="question-circle"
-            class="anticon anticon-question-circle"
+            class="sue-icon sue-icon-question-circle"
             role="img"
           >
             <svg
@@ -215,30 +215,30 @@ Array [
           </span>
         </span>
         <span
-          class="ant-badge ant-badge-not-a-wrapper ant-float-btn-badge ant-float-btn-content css-var-test-id"
+          class="sue-badge sue-badge-not-a-wrapper sue-float-btn-badge sue-float-btn-content css-var-test-id"
         >
           <sup
-            class="ant-scroll-number ant-badge-count ant-badge-multiple-words"
+            class="sue-scroll-number sue-badge-count sue-badge-multiple-words"
             data-show="true"
             title="12"
           >
             <bdi>
               <span
-                class="ant-scroll-number-only"
+                class="sue-scroll-number-only"
                 style="transition:none"
               >
                 <span
-                  class="ant-scroll-number-only-unit current"
+                  class="sue-scroll-number-only-unit current"
                 >
                   1
                 </span>
               </span>
               <span
-                class="ant-scroll-number-only"
+                class="sue-scroll-number-only"
                 style="transition:none"
               >
                 <span
-                  class="ant-scroll-number-only-unit current"
+                  class="sue-scroll-number-only-unit current"
                 >
                   2
                 </span>
@@ -248,15 +248,15 @@ Array [
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="file-text"
-            class="anticon anticon-file-text"
+            class="sue-icon sue-icon-file-text"
             role="img"
           >
             <svg
@@ -275,40 +275,40 @@ Array [
           </span>
         </span>
         <span
-          class="ant-badge ant-badge-not-a-wrapper ant-float-btn-badge ant-float-btn-content css-var-test-id"
+          class="sue-badge sue-badge-not-a-wrapper sue-float-btn-badge sue-float-btn-content css-var-test-id"
         >
           <sup
-            class="ant-scroll-number ant-badge-count ant-badge-multiple-words"
+            class="sue-scroll-number sue-badge-count sue-badge-multiple-words"
             data-show="true"
             title="123"
           >
             <bdi>
               <span
-                class="ant-scroll-number-only"
+                class="sue-scroll-number-only"
                 style="transition:none"
               >
                 <span
-                  class="ant-scroll-number-only-unit current"
+                  class="sue-scroll-number-only-unit current"
                 >
                   1
                 </span>
               </span>
               <span
-                class="ant-scroll-number-only"
+                class="sue-scroll-number-only"
                 style="transition:none"
               >
                 <span
-                  class="ant-scroll-number-only-unit current"
+                  class="sue-scroll-number-only-unit current"
                 >
                   2
                 </span>
               </span>
               <span
-                class="ant-scroll-number-only"
+                class="sue-scroll-number-only"
                 style="transition:none"
               >
                 <span
-                  class="ant-scroll-number-only-unit current"
+                  class="sue-scroll-number-only-unit current"
                 >
                   3
                 </span>
@@ -325,18 +325,18 @@ Array [
 exports[`renders components/float-button/demo/badge-debug.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-slider css-var-test-id ant-slider-horizontal"
+    class="sue-slider css-var-test-id sue-slider-horizontal"
     style="margin:16px"
   >
     <div
-      class="ant-slider-rail"
+      class="sue-slider-rail"
     />
     <div
-      class="ant-slider-track"
+      class="sue-slider-track"
       style="left:0%;width:0%"
     />
     <div
-      class="ant-slider-step"
+      class="sue-slider-step"
     />
     <div
       aria-disabled="false"
@@ -344,22 +344,22 @@ Array [
       aria-valuemax="20"
       aria-valuemin="0"
       aria-valuenow="0"
-      class="ant-slider-handle"
+      class="sue-slider-handle"
       role="slider"
       style="left:0%;transform:translateX(-50%)"
       tabindex="0"
     />
   </div>,
   <button
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-square ant-float-btn-individual ant-float-btn-icon-only"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-square sue-float-btn-individual sue-float-btn-icon-only"
     type="button"
   >
     <span
-      class="ant-btn-icon ant-float-btn-icon"
+      class="sue-btn-icon sue-float-btn-icon"
     >
       <span
         aria-label="file-text"
-        class="anticon anticon-file-text"
+        class="sue-icon sue-icon-file-text"
         role="img"
       >
         <svg
@@ -378,10 +378,10 @@ Array [
       </span>
     </span>
     <span
-      class="ant-badge ant-badge-not-a-wrapper ant-float-btn-badge ant-float-btn-badge-dot ant-float-btn-content css-var-test-id"
+      class="sue-badge sue-badge-not-a-wrapper sue-float-btn-badge sue-float-btn-badge-dot sue-float-btn-content css-var-test-id"
     >
       <sup
-        class="ant-scroll-number ant-badge-dot"
+        class="sue-scroll-number sue-badge-dot"
         data-show="true"
       />
     </span>
@@ -391,15 +391,15 @@ Array [
 
 exports[`renders components/float-button/demo/basic.tsx correctly 1`] = `
 <button
-  class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+  class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
   type="button"
 >
   <span
-    class="ant-btn-icon ant-float-btn-icon"
+    class="sue-btn-icon sue-float-btn-icon"
   >
     <span
       aria-label="file-text"
-      class="anticon anticon-file-text"
+      class="sue-icon sue-icon-file-text"
       role="img"
     >
       <svg
@@ -423,16 +423,16 @@ exports[`renders components/float-button/demo/basic.tsx correctly 1`] = `
 exports[`renders components/float-button/demo/content.tsx correctly 1`] = `
 Array [
   <button
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-square ant-float-btn-individual"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-square sue-float-btn-individual"
     style="inset-inline-end:24px"
     type="button"
   >
     <span
-      class="ant-btn-icon ant-float-btn-icon"
+      class="sue-btn-icon sue-float-btn-icon"
     >
       <span
         aria-label="file-text"
-        class="anticon anticon-file-text"
+        class="sue-icon sue-icon-file-text"
         role="img"
       >
         <svg
@@ -451,33 +451,33 @@ Array [
       </span>
     </span>
     <span
-      class="ant-float-btn-content"
+      class="sue-float-btn-content"
     >
       HELP INFO
     </span>
   </button>,
   <button
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-square ant-float-btn-individual"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-square sue-float-btn-individual"
     style="inset-inline-end:94px"
     type="button"
   >
     <span
-      class="ant-float-btn-content"
+      class="sue-float-btn-content"
     >
       HELP INFO
     </span>
   </button>,
   <button
-    class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-square ant-float-btn-individual"
+    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-square sue-float-btn-individual"
     style="inset-inline-end:164px"
     type="button"
   >
     <span
-      class="ant-btn-icon ant-float-btn-icon"
+      class="sue-btn-icon sue-float-btn-icon"
     >
       <span
         aria-label="file-text"
-        class="anticon anticon-file-text"
+        class="sue-icon sue-icon-file-text"
         role="img"
       >
         <svg
@@ -496,7 +496,7 @@ Array [
       </span>
     </span>
     <span
-      class="ant-float-btn-content"
+      class="sue-float-btn-content"
     >
       HELP
     </span>
@@ -508,39 +508,39 @@ exports[`renders components/float-button/demo/controlled.tsx correctly 1`] = `
 Array [
   <button
     aria-checked="true"
-    class="ant-switch css-var-test-id ant-switch-checked"
+    class="sue-switch css-var-test-id sue-switch-checked"
     role="switch"
     style="margin:16px"
     type="button"
   >
     <div
-      class="ant-switch-handle"
+      class="sue-switch-handle"
     />
     <span
-      class="ant-switch-inner"
+      class="sue-switch-inner"
     >
       <span
-        class="ant-switch-inner-checked"
+        class="sue-switch-inner-checked"
       />
       <span
-        class="ant-switch-inner-unchecked"
+        class="sue-switch-inner-unchecked"
       />
     </span>
   </button>,
   <div
-    class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-group-individual ant-float-btn-group-top ant-float-btn-group-menu-mode"
+    class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-group-individual sue-float-btn-group-top sue-float-btn-group-menu-mode"
     style="inset-inline-end:24px"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-group-trigger ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+      class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-group-trigger sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
       type="button"
     >
       <span
-        class="ant-btn-icon ant-float-btn-icon"
+        class="sue-btn-icon sue-float-btn-icon"
       >
         <span
           aria-label="close"
-          class="anticon anticon-close"
+          class="sue-icon sue-icon-close"
           role="img"
         >
           <svg
@@ -562,19 +562,19 @@ Array [
     </button>
   </div>,
   <div
-    class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-group-top ant-float-btn-group-menu-mode"
+    class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-group-top sue-float-btn-group-menu-mode"
     style="inset-inline-end:88px"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-group-trigger ant-float-btn-default ant-float-btn-square ant-float-btn-individual ant-float-btn-icon-only"
+      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-group-trigger sue-float-btn-default sue-float-btn-square sue-float-btn-individual sue-float-btn-icon-only"
       type="button"
     >
       <span
-        class="ant-btn-icon ant-float-btn-icon"
+        class="sue-btn-icon sue-float-btn-icon"
       >
         <span
           aria-label="close"
-          class="anticon anticon-close"
+          class="sue-icon sue-icon-close"
           role="img"
         >
           <svg
@@ -603,18 +603,18 @@ exports[`renders components/float-button/demo/draggable.tsx correctly 1`] = `
   aria-describedby="float-button-draggable"
   aria-disabled="false"
   aria-roledescription="draggable"
-  class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+  class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
   role="button"
   style="transform:translate3d(0px, 0px, 0);cursor:grab;touch-action:none"
   tabindex="0"
   type="button"
 >
   <span
-    class="ant-btn-icon ant-float-btn-icon"
+    class="sue-btn-icon sue-float-btn-icon"
   >
     <span
       aria-label="file-text"
-      class="anticon anticon-file-text"
+      class="sue-icon sue-icon-file-text"
       role="img"
     >
       <svg
@@ -638,22 +638,22 @@ exports[`renders components/float-button/demo/draggable.tsx correctly 1`] = `
 exports[`renders components/float-button/demo/group.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-group-individual"
+    class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-group-individual"
     style="inset-inline-end:24px"
   >
     <div
-      class="ant-float-btn-group-list ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+      class="sue-float-btn-group-list sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="question-circle"
-            class="anticon anticon-question-circle"
+            class="sue-icon sue-icon-question-circle"
             role="img"
           >
             <svg
@@ -676,15 +676,15 @@ Array [
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="file-text"
-            class="anticon anticon-file-text"
+            class="sue-icon sue-icon-file-text"
             role="img"
           >
             <svg
@@ -706,22 +706,22 @@ Array [
     </div>
   </div>,
   <div
-    class="ant-float-btn-group css-var-test-id ant-float-btn-css-var"
+    class="sue-float-btn-group css-var-test-id sue-float-btn-css-var"
     style="inset-inline-end:94px"
   >
     <div
-      class="ant-space-compact ant-space-compact-vertical ant-float-btn-group-list"
+      class="sue-space-compact sue-space-compact-vertical sue-float-btn-group-list"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg ant-btn-compact-vertical-item ant-btn-compact-vertical-first-item css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-square ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg sue-btn-compact-vertical-item sue-btn-compact-vertical-first-item css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-square sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="question-circle"
-            class="anticon anticon-question-circle"
+            class="sue-icon sue-icon-question-circle"
             role="img"
           >
             <svg
@@ -744,15 +744,15 @@ Array [
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg ant-btn-compact-vertical-item css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-square ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg sue-btn-compact-vertical-item css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-square sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="file-text"
-            class="anticon anticon-file-text"
+            class="sue-icon sue-icon-file-text"
             role="img"
           >
             <svg
@@ -772,15 +772,15 @@ Array [
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg ant-btn-compact-vertical-item css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-square ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg sue-btn-compact-vertical-item css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-square sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="sync"
-            class="anticon anticon-sync"
+            class="sue-icon sue-icon-sync"
             role="img"
           >
             <svg
@@ -807,19 +807,19 @@ Array [
 exports[`renders components/float-button/demo/group-menu.tsx correctly 1`] = `
 Array [
   <div
-    class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-group-individual ant-float-btn-group-top ant-float-btn-group-menu-mode"
+    class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-group-individual sue-float-btn-group-top sue-float-btn-group-menu-mode"
     style="inset-inline-end:24px"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-circle ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-group-trigger ant-float-btn-primary ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+      class="sue-btn css-var-test-id sue-btn-circle sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-group-trigger sue-float-btn-primary sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
       type="button"
     >
       <span
-        class="ant-btn-icon ant-float-btn-icon"
+        class="sue-btn-icon sue-float-btn-icon"
       >
         <span
           aria-label="customer-service"
-          class="anticon anticon-customer-service"
+          class="sue-icon sue-icon-customer-service"
           role="img"
         >
           <svg
@@ -840,19 +840,19 @@ Array [
     </button>
   </div>,
   <div
-    class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-group-individual ant-float-btn-group-top ant-float-btn-group-menu-mode"
+    class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-group-individual sue-float-btn-group-top sue-float-btn-group-menu-mode"
     style="inset-inline-end:94px"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-circle ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-group-trigger ant-float-btn-primary ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+      class="sue-btn css-var-test-id sue-btn-circle sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-group-trigger sue-float-btn-primary sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
       type="button"
     >
       <span
-        class="ant-btn-icon ant-float-btn-icon"
+        class="sue-btn-icon sue-float-btn-icon"
       >
         <span
           aria-label="customer-service"
-          class="anticon anticon-customer-service"
+          class="sue-icon sue-icon-customer-service"
           role="img"
         >
           <svg
@@ -877,26 +877,26 @@ Array [
 
 exports[`renders components/float-button/demo/placement.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-center ant-flex-justify-space-evenly"
+  class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-evenly"
   style="width:100%;height:100vh;overflow:hidden;position:relative"
 >
   <div
     style="width:100px;height:100px;position:relative"
   >
     <div
-      class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-group-individual ant-float-btn-group-top ant-float-btn-group-menu-mode"
+      class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-group-individual sue-float-btn-group-top sue-float-btn-group-menu-mode"
       style="position:absolute;inset-inline-end:30px;bottom:80px"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-group-trigger ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-group-trigger sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="up"
-            class="anticon anticon-up"
+            class="sue-icon sue-icon-up"
             role="img"
           >
             <svg
@@ -917,19 +917,19 @@ exports[`renders components/float-button/demo/placement.tsx correctly 1`] = `
       </button>
     </div>
     <div
-      class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-group-individual ant-float-btn-group-right ant-float-btn-group-menu-mode"
+      class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-group-individual sue-float-btn-group-right sue-float-btn-group-menu-mode"
       style="position:absolute;inset-inline-end:-20px;bottom:30px"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-group-trigger ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-group-trigger sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="right"
-            class="anticon anticon-right"
+            class="sue-icon sue-icon-right"
             role="img"
           >
             <svg
@@ -950,19 +950,19 @@ exports[`renders components/float-button/demo/placement.tsx correctly 1`] = `
       </button>
     </div>
     <div
-      class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-group-individual ant-float-btn-group-bottom ant-float-btn-group-menu-mode"
+      class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-group-individual sue-float-btn-group-bottom sue-float-btn-group-menu-mode"
       style="position:absolute;inset-inline-end:30px;bottom:-20px"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-group-trigger ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-group-trigger sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -983,19 +983,19 @@ exports[`renders components/float-button/demo/placement.tsx correctly 1`] = `
       </button>
     </div>
     <div
-      class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-group-individual ant-float-btn-group-left ant-float-btn-group-menu-mode"
+      class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-group-individual sue-float-btn-group-left sue-float-btn-group-menu-mode"
       style="position:absolute;inset-inline-end:80px;bottom:30px"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-group-trigger ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-group-trigger sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="left"
-            class="anticon anticon-left"
+            class="sue-icon sue-icon-left"
             role="img"
           >
             <svg
@@ -1024,15 +1024,15 @@ exports[`renders components/float-button/demo/render-panel.tsx correctly 1`] = `
   style="display:flex;column-gap:16px;align-items:center"
 >
   <button
-    class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-pure ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+    class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-pure sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
     type="button"
   >
     <span
-      class="ant-btn-icon ant-float-btn-icon"
+      class="sue-btn-icon sue-float-btn-icon"
     >
       <span
         aria-label="customer-service"
-        class="anticon anticon-customer-service"
+        class="sue-icon sue-icon-customer-service"
         role="img"
       >
         <svg
@@ -1052,15 +1052,15 @@ exports[`renders components/float-button/demo/render-panel.tsx correctly 1`] = `
     </span>
   </button>
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-pure ant-float-btn-primary ant-float-btn-square ant-float-btn-individual"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-pure sue-float-btn-primary sue-float-btn-square sue-float-btn-individual"
     type="button"
   >
     <span
-      class="ant-btn-icon ant-float-btn-icon"
+      class="sue-btn-icon sue-float-btn-icon"
     >
       <span
         aria-label="question-circle"
-        class="anticon anticon-question-circle"
+        class="sue-icon sue-icon-question-circle"
         role="img"
       >
         <svg
@@ -1082,27 +1082,27 @@ exports[`renders components/float-button/demo/render-panel.tsx correctly 1`] = `
       </span>
     </span>
     <span
-      class="ant-float-btn-content"
+      class="sue-float-btn-content"
     >
       HELP
     </span>
   </button>
   <div
-    class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-pure"
+    class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-pure"
   >
     <div
-      class="ant-space-compact ant-space-compact-vertical ant-float-btn-group-list"
+      class="sue-space-compact sue-space-compact-vertical sue-float-btn-group-list"
     >
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg ant-btn-compact-vertical-item ant-btn-compact-vertical-first-item css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-square ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg sue-btn-compact-vertical-item sue-btn-compact-vertical-first-item css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-square sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="question-circle"
-            class="anticon anticon-question-circle"
+            class="sue-icon sue-icon-question-circle"
             role="img"
           >
             <svg
@@ -1125,15 +1125,15 @@ exports[`renders components/float-button/demo/render-panel.tsx correctly 1`] = `
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg ant-btn-compact-vertical-item css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-square ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg sue-btn-compact-vertical-item css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-square sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="customer-service"
-            class="anticon anticon-customer-service"
+            class="sue-icon sue-icon-customer-service"
             role="img"
           >
             <svg
@@ -1153,15 +1153,15 @@ exports[`renders components/float-button/demo/render-panel.tsx correctly 1`] = `
         </span>
       </button>
       <button
-        class="ant-btn css-var-test-id ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg ant-btn-compact-vertical-item ant-btn-compact-vertical-last-item css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-square ant-float-btn-icon-only"
+        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg sue-btn-compact-vertical-item sue-btn-compact-vertical-last-item css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-square sue-float-btn-icon-only"
         type="button"
       >
         <span
-          class="ant-btn-icon ant-float-btn-icon"
+          class="sue-btn-icon sue-float-btn-icon"
         >
           <span
             aria-label="sync"
-            class="anticon anticon-sync"
+            class="sue-icon sue-icon-sync"
             role="img"
           >
             <svg
@@ -1183,18 +1183,18 @@ exports[`renders components/float-button/demo/render-panel.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-pure ant-float-btn-group-individual ant-float-btn-group-top ant-float-btn-group-menu-mode"
+    class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-pure sue-float-btn-group-individual sue-float-btn-group-top sue-float-btn-group-menu-mode"
   >
     <button
-      class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-group-trigger ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+      class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-group-trigger sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
       type="button"
     >
       <span
-        class="ant-btn-icon ant-float-btn-icon"
+        class="sue-btn-icon sue-float-btn-icon"
       >
         <span
           aria-label="close"
-          class="anticon anticon-close"
+          class="sue-icon sue-icon-close"
           role="img"
         >
           <svg
@@ -1221,16 +1221,16 @@ exports[`renders components/float-button/demo/render-panel.tsx correctly 1`] = `
 exports[`renders components/float-button/demo/shape.tsx correctly 1`] = `
 Array [
   <button
-    class="ant-btn css-var-test-id ant-btn-circle ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-primary ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+    class="sue-btn css-var-test-id sue-btn-circle sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-primary sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
     style="inset-inline-end:94px"
     type="button"
   >
     <span
-      class="ant-btn-icon ant-float-btn-icon"
+      class="sue-btn-icon sue-float-btn-icon"
     >
       <span
         aria-label="customer-service"
-        class="anticon anticon-customer-service"
+        class="sue-icon sue-icon-customer-service"
         role="img"
       >
         <svg
@@ -1250,16 +1250,16 @@ Array [
     </span>
   </button>,
   <button
-    class="ant-btn css-var-test-id ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-primary ant-float-btn-square ant-float-btn-individual ant-float-btn-icon-only"
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-primary sue-float-btn-square sue-float-btn-individual sue-float-btn-icon-only"
     style="inset-inline-end:24px"
     type="button"
   >
     <span
-      class="ant-btn-icon ant-float-btn-icon"
+      class="sue-btn-icon sue-float-btn-icon"
     >
       <span
         aria-label="customer-service"
-        class="anticon anticon-customer-service"
+        class="sue-icon sue-icon-customer-service"
         role="img"
       >
         <svg
@@ -1283,25 +1283,25 @@ Array [
 
 exports[`renders components/float-button/demo/style-class.tsx correctly 1`] = `
 <div
-  class="ant-float-btn-group css-var-test-id ant-float-btn-css-var ant-float-btn-group-individual"
+  class="sue-float-btn-group css-var-test-id sue-float-btn-css-var sue-float-btn-group-individual"
   style="inset-inline-end:94px"
 >
   <div
-    class="ant-float-btn-group-list ant-flex css-var-test-id ant-flex-align-stretch ant-flex-vertical"
+    class="sue-float-btn-group-list sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
   >
     <a
       aria-disabled="false"
-      class="ant-btn css-var-test-id ant-btn-circle ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-primary ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only acss-nfftpo"
+      class="sue-btn css-var-test-id sue-btn-circle sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-primary sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only acss-nfftpo"
       href="https://ant.design/index-cn"
       style="background-color:#171717"
       tabindex="0"
     >
       <span
-        class="ant-btn-icon ant-float-btn-icon"
+        class="sue-btn-icon sue-float-btn-icon"
       >
         <span
           aria-label="file-text"
-          class="anticon anticon-file-text"
+          class="sue-icon sue-icon-file-text"
           role="img"
         >
           <svg
@@ -1321,16 +1321,16 @@ exports[`renders components/float-button/demo/style-class.tsx correctly 1`] = `
       </span>
     </a>
     <button
-      class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only acss-nfftpo"
+      class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only acss-nfftpo"
       style="box-shadow:0 1px 2px 0 rgba(0,0,0,0.05)"
       type="button"
     >
       <span
-        class="ant-btn-icon ant-float-btn-icon"
+        class="sue-btn-icon sue-float-btn-icon"
       >
         <span
           aria-label="question-circle"
-          class="anticon anticon-question-circle"
+          class="sue-icon sue-icon-question-circle"
           role="img"
         >
           <svg
@@ -1359,16 +1359,16 @@ exports[`renders components/float-button/demo/style-class.tsx correctly 1`] = `
 exports[`renders components/float-button/demo/tooltip.tsx correctly 1`] = `
 Array [
   <button
-    class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+    class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
     style="inset-block-end:108px"
     type="button"
   >
     <span
-      class="ant-btn-icon ant-float-btn-icon"
+      class="sue-btn-icon sue-float-btn-icon"
     >
       <span
         aria-label="file-text"
-        class="anticon anticon-file-text"
+        class="sue-icon sue-icon-file-text"
         role="img"
       >
         <svg
@@ -1388,15 +1388,15 @@ Array [
     </span>
   </button>,
   <button
-    class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+    class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
     type="button"
   >
     <span
-      class="ant-btn-icon ant-float-btn-icon"
+      class="sue-btn-icon sue-float-btn-icon"
     >
       <span
         aria-label="file-text"
-        class="anticon anticon-file-text"
+        class="sue-icon sue-icon-file-text"
         role="img"
       >
         <svg
@@ -1421,16 +1421,16 @@ Array [
 exports[`renders components/float-button/demo/type.tsx correctly 1`] = `
 Array [
   <button
-    class="ant-btn css-var-test-id ant-btn-circle ant-btn-primary ant-btn-color-primary ant-btn-variant-solid ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-primary ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+    class="sue-btn css-var-test-id sue-btn-circle sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-primary sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
     style="inset-inline-end:24px"
     type="button"
   >
     <span
-      class="ant-btn-icon ant-float-btn-icon"
+      class="sue-btn-icon sue-float-btn-icon"
     >
       <span
         aria-label="question-circle"
-        class="anticon anticon-question-circle"
+        class="sue-icon sue-icon-question-circle"
         role="img"
       >
         <svg
@@ -1453,16 +1453,16 @@ Array [
     </span>
   </button>,
   <button
-    class="ant-btn css-var-test-id ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-test-id ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+    class="sue-btn css-var-test-id sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-test-id sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
     style="inset-inline-end:94px"
     type="button"
   >
     <span
-      class="ant-btn-icon ant-float-btn-icon"
+      class="sue-btn-icon sue-float-btn-icon"
     >
       <span
         aria-label="question-circle"
-        class="anticon anticon-question-circle"
+        class="sue-icon sue-icon-question-circle"
         role="img"
       >
         <svg

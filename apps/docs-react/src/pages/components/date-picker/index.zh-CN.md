@@ -54,9 +54,9 @@ description: 输入或选择日期的控件。
 
 ### 国际化配置
 
-默认配置为 en-US，如果你需要设置其他语言，推荐在入口处使用我们提供的国际化组件，详见：[ConfigProvider 国际化](https://ant.design/components/config-provider-cn/)。
+默认配置为 en-US，如果你需要设置其他语言，推荐在入口处使用我们提供的国际化组件，详见：ConfigProvider 国际化。
 
-如有特殊需求（仅修改单一组件的语言），请使用 locale 参数，参考：[默认配置](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json)。
+如有特殊需求（仅修改单一组件的语言），请使用 locale 参数，参考：默认配置。
 
 ```jsx
 // 默认语言为 en-US，如果你需要设置其他语言，推荐在入口文件全局设置 locale
@@ -97,7 +97,7 @@ dayjs.locale('zh-cn');
 | preserveInvalidOnBlur | 失去焦点是否要清空输入框内无效内容 | boolean | false | 5.14.0 | × |
 | getPopupContainer | 定义浮层的容器，默认为 body 上新建 div | function(trigger) | - |  | × |
 | inputReadOnly | 设置输入框为只读（避免在移动设备上打开虚拟键盘） | boolean | false |  | × |
-| locale | 国际化配置 | object | [默认配置](https://github.com/sue-design/sue-design/blob/master/components/date-picker/locale/example.json) |  | × |
+| locale | 国际化配置 | object | 默认配置 |  | × |
 | minDate | 最小日期，同样会限制面板的切换范围 | dayjs | - | 5.14.0 | × |
 | maxDate | 最大日期，同样会限制面板的切换范围 | dayjs | - | 5.14.0 | × |
 | mode | 日期面板的状态（[设置后无法选择年份/月份？](/docs/react/faq#当我指定了-datepickerrangepicker-的-mode-属性后点击后无法选择年份月份)） | `time` \| `date` \| `month` \| `year` \| `decade` | - |  | × |
@@ -276,7 +276,7 @@ export type FormatType =
 
 ### 如何修改周的起始日？ {#faq-week-start-day}
 
-请使用正确的[语言包](/docs/react/i18n-cn)（[#5605](https://github.com/sue-design/sue-design/issues/5605)），或者修改 dayjs 的 `locale` 配置：<https://codesandbox.io/s/dayjs-day-of-week-x9tuj2?file=/demo.tsx>
+请使用正确的[语言包](/docs/react/i18n-cn)（#5605），或者修改 dayjs 的 `locale` 配置：<https://codesandbox.io/s/dayjs-day-of-week-x9tuj2?file=/demo.tsx>
 
 ```js
 import dayjs from 'dayjs';
@@ -293,7 +293,7 @@ dayjs.updateLocale('zh-cn', {
 
 ### 为何使用 `panelRender` 时，原来面板无法切换？ {#faq-panel-render-switch}
 
-当你通过 `panelRender` 动态改变层级结构时，会使得原本的 Panel 被当做新的节点删除并创建。这使得其原本的状态会被重置，保持结构稳定即可。详情请参考 [#27263](https://github.com/sue-design/sue-design/issues/27263)。
+当你通过 `panelRender` 动态改变层级结构时，会使得原本的 Panel 被当做新的节点删除并创建。这使得其原本的状态会被重置，保持结构稳定即可。详情请参考 #27263。
 
 ### 如何理解禁用时间日期？ {#faq-disabled-date-time}
 

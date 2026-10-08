@@ -22,9 +22,9 @@ describe('Transfer.Dropdown', () => {
     const items = Array.from(
       container
         // Menu
-        .querySelector('.ant-dropdown-menu')!
+        .querySelector('.sue-dropdown-menu')!
         // Items
-        .querySelectorAll('li.ant-dropdown-menu-item'),
+        .querySelectorAll('li.sue-dropdown-menu-item'),
     );
     fireEvent.click(items[index]);
   }
@@ -35,7 +35,7 @@ describe('Transfer.Dropdown', () => {
     const onSelectChange = jest.fn();
     const { container } = render(<Transfer {...listProps} onSelectChange={onSelectChange} />);
 
-    fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
     act(() => {
       jest.runAllTimers();
     });
@@ -51,7 +51,7 @@ describe('Transfer.Dropdown', () => {
 
     const onSelectChange = jest.fn();
     const { container } = render(<Transfer {...listProps} onSelectChange={onSelectChange} />);
-    fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+    fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
     act(() => {
       jest.runAllTimers();
     });
@@ -64,9 +64,9 @@ describe('Transfer.Dropdown', () => {
 
   it('should hide checkbox and dropdown icon when showSelectAll={false}', () => {
     const { container } = render(<Transfer {...listProps} showSelectAll={false} />);
-    expect(container.querySelector('.ant-dropdown-trigger')).toBeFalsy();
+    expect(container.querySelector('.sue-dropdown-trigger')).toBeFalsy();
     expect(
-      container.querySelector('.ant-transfer-list-header .ant-transfer-list-checkbox'),
+      container.querySelector('.sue-transfer-list-header .sue-transfer-list-checkbox'),
     ).toBeFalsy();
   });
 
@@ -78,7 +78,7 @@ describe('Transfer.Dropdown', () => {
       const { container } = render(
         <Transfer {...listProps} selectedKeys={undefined} onSelectChange={onSelectChange} />,
       );
-      fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+      fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
       act(() => {
         jest.runAllTimers();
       });
@@ -86,7 +86,7 @@ describe('Transfer.Dropdown', () => {
       clickItem(container, 0);
       expect(onSelectChange).toHaveBeenCalledWith(['b', 'c', 'd', 'e'], []);
 
-      fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+      fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
       act(() => {
         jest.runAllTimers();
       });
@@ -104,7 +104,7 @@ describe('Transfer.Dropdown', () => {
       const { container } = render(
         <Transfer {...listProps} pagination={null as any} onSelectChange={onSelectChange} />,
       );
-      fireEvent.mouseEnter(container.querySelector('.ant-dropdown-trigger')!);
+      fireEvent.mouseEnter(container.querySelector('.sue-dropdown-trigger')!);
       act(() => {
         jest.runAllTimers();
       });
@@ -130,7 +130,7 @@ describe('Transfer.Dropdown', () => {
         );
 
         // Right dropdown
-        fireEvent.mouseEnter(container.querySelectorAll('.ant-dropdown-trigger')[1]!);
+        fireEvent.mouseEnter(container.querySelectorAll('.sue-dropdown-trigger')[1]!);
         act(() => {
           jest.runAllTimers();
         });

@@ -156,7 +156,7 @@ const titleRef = shallowRef<HTMLElement>()
 
 function handleStackBlitz() {
   if (activeSourceCode.value) {
-    const title = `${titleRef.value?.textContent || 'Antdv Next Demo'} - @sue/design-web-vue@${antdvPkg.version}`
+    const title = `${titleRef.value?.textContent || 'Sue Design Demo'} - @sue/design-web-vue@${antdvPkg.version}`
     openStackBlitz(title, activeSourceCode.value)
   }
 }
@@ -228,8 +228,8 @@ const cls = computed(() => {
           <a ref="titleRef" :href="`#${id}`" @click="handleScroll">
             <slot />
           </a>
-          <a target="_blank" rel="noopener norreferrer" class="ml-xs">
-            <Pencil class="color-text-tertiary" />
+          <a target="_blank" rel="noopener norreferrer" class="ml-xs sue-doc-demo-box-title-edit">
+            <Pencil class="color-text-tertiary" size="1em" />
           </a>
         </div>
         <div v-if="description" class="pt-18px pb-24px px-12px sue-doc-demo-box-meta-description">
@@ -238,7 +238,7 @@ const cls = computed(() => {
         <sue-flex class="sue-doc-demo-box-actions " wrap gap="middle">
           <a class="sue-doc-demo-box-code-action" @click="handleStackBlitz">
             <sue-tooltip :title="t('ui.codeDemo.action.stackblitz')">
-              <Zap  />
+              <Zap size="1em" />
             </sue-tooltip>
           </a>
           <a class="sue-doc-demo-box-code-action" :href="`/~demos/${id}`" target="_blank" rel="noopener norreferrer">
@@ -268,8 +268,8 @@ const cls = computed(() => {
         <div class="sue-doc-demo-box-code">
           <sue-tooltip :title="t(`ui.codeDemo.action.${copied ? 'copied' : 'copy'}`)">
             <div class="sue-doc-demo-box-code-copy" :class="copied ? 'sue-doc-demo-box-code-copied' : ''" @click="copy()">
-              <CopyIcon v-if="!copied" />
-              <Check v-else />
+              <CopyIcon v-if="!copied" size="1em" />
+              <Check v-else size="1em" />
             </div>
           </sue-tooltip>
           <SandpackProvider
@@ -375,6 +375,17 @@ const cls = computed(() => {
     a {
       @apply color-text! decoration-none! font-500! text-16px!;
     }
+
+    &-edit {
+      font-size: 16px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    :deep(svg) {
+      width: 1em;
+      height: 1em;
+    }
   }
 
   &-actions {
@@ -389,11 +400,18 @@ const cls = computed(() => {
       position: relative;
       display: flex;
       align-items: center;
+      justify-content: center;
       width: 16px;
       height: 16px;
+      font-size: 16px;
       @apply color-text-secondary;
       cursor: pointer;
       transition: 0.24s;
+
+      :deep(svg) {
+        width: 1em;
+        height: 1em;
+      }
     }
   }
 
@@ -475,9 +493,15 @@ const cls = computed(() => {
       position: absolute;
       right: 10px;
       top: 10px;
+      font-size: 16px;
       cursor: pointer;
       color: var(--sue-color-icon);
       z-index: 10;
+
+      :deep(svg) {
+        width: 1em;
+        height: 1em;
+      }
     }
 
     &-copied {

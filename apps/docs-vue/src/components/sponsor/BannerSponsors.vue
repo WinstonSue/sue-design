@@ -14,10 +14,10 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
 </script>
 
 <template>
-  <div v-if="homeSponsors.length" class="antdv-home-banner-sponsors">
-    <span v-if="!isMobile" class="antdv-home-banner-sponsors-label">Sponsors</span>
+  <div v-if="homeSponsors.length" class="sue-home-banner-sponsors">
+    <span v-if="!isMobile" class="sue-home-banner-sponsors-label">Sponsors</span>
     <template v-for="(sponsor, index) in homeSponsors" :key="sponsor.name">
-      <div v-if="index > 0" class="antdv-home-banner-sponsors-divider" />
+      <div v-if="index > 0" class="sue-home-banner-sponsors-divider" />
       <sue-popover
         placement="top"
         :trigger="popoverTrigger"
@@ -30,20 +30,20 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
         <button
           v-if="isMobile"
           type="button"
-          class="antdv-home-banner-sponsor-item antdv-home-banner-sponsor-button"
+          class="sue-home-banner-sponsor-item sue-home-banner-sponsor-button"
           :aria-label="sponsor.name"
         >
-          <img :src="sponsor.logo" :alt="sponsor.name" class="antdv-home-banner-sponsor-logo">
+          <img :src="sponsor.logo" :alt="sponsor.name" class="sue-home-banner-sponsor-logo">
         </button>
         <a
           v-else
           :href="getSponsorUrl(sponsor, sponsorLocale)"
           target="_blank"
           rel="noreferrer"
-          class="antdv-home-banner-sponsor-item"
+          class="sue-home-banner-sponsor-item"
         >
-          <img :src="sponsor.logo" :alt="sponsor.name" class="antdv-home-banner-sponsor-logo">
-          <span class="antdv-home-banner-sponsor-name">{{ sponsor.name }}</span>
+          <img :src="sponsor.logo" :alt="sponsor.name" class="sue-home-banner-sponsor-logo">
+          <span class="sue-home-banner-sponsor-name">{{ sponsor.name }}</span>
         </a>
       </sue-popover>
     </template>
@@ -51,7 +51,7 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
 </template>
 
 <style scoped>
-.antdv-home-banner-sponsors {
+.sue-home-banner-sponsors {
   position: relative;
   z-index: 1;
   display: flex;
@@ -65,7 +65,7 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
   border-top: 1px solid var(--sue-color-border-secondary);
 }
 
-.antdv-home-banner-sponsors-label {
+.sue-home-banner-sponsors-label {
   margin-inline-end: 16px;
   color: var(--sue-color-text-quaternary);
   font-size: 11px;
@@ -74,7 +74,7 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
   white-space: nowrap;
 }
 
-.antdv-home-banner-sponsor-item {
+.sue-home-banner-sponsor-item {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -85,7 +85,7 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
   transition: background-color var(--sue-motion-duration-fast);
 }
 
-.antdv-home-banner-sponsor-button {
+.sue-home-banner-sponsor-button {
   border: 0;
   background: transparent;
   appearance: none;
@@ -93,11 +93,11 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
   font: inherit;
 }
 
-.antdv-home-banner-sponsor-item:hover {
+.sue-home-banner-sponsor-item:hover {
   background: var(--sue-color-fill-secondary);
 }
 
-.antdv-home-banner-sponsor-logo {
+.sue-home-banner-sponsor-logo {
   width: 22px;
   height: 22px;
   border: 1px solid var(--sue-color-border-secondary);
@@ -106,13 +106,13 @@ const popoverTrigger = computed(() => isMobile.value ? ['click'] : ['hover', 'fo
   object-fit: contain;
 }
 
-.antdv-home-banner-sponsor-name {
+.sue-home-banner-sponsor-name {
   color: var(--sue-color-text-secondary);
   font-size: 13px;
   font-weight: 500;
 }
 
-.antdv-home-banner-sponsors-divider {
+.sue-home-banner-sponsors-divider {
   width: 1px;
   height: 16px;
   margin: 0 4px;

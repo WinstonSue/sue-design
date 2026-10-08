@@ -487,7 +487,7 @@ watch(
             >
               <div class="sue-doc-search-panel-item-inner">
                 <div class="sue-doc-search-panel-icon">
-                  <component :is="resolveSectionIcon(item.section)" />
+                  <component :is="resolveSectionIcon(item.section)" size="1em" />
                 </div>
                 <div class="sue-doc-search-panel-content">
                   <div class="sue-doc-search-panel-title">
@@ -605,6 +605,12 @@ watch(
   color: var(--sue-color-text-secondary);
   background: var(--sue-color-fill-quaternary);
   flex-shrink: 0;
+  font-size: 16px;
+}
+
+.sue-doc-search-panel-icon :deep(svg) {
+  width: 1em;
+  height: 1em;
 }
 
 .sue-doc-search-panel-content {

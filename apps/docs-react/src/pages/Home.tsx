@@ -10,7 +10,7 @@ export default function Home() {
       <h1>Sue Design React</h1>
       <p>
         {isZh
-          ? '公司内部 React 组件库文档，与 Vue 文档站并列，组件行为对齐 ant-design。'
+          ? '公司内部 React 组件库文档，与 Vue 文档站并列，组件行为对齐 @sue/design-web-vue。'
           : 'Internal React component library docs, paired with the Vue docs site.'}
       </p>
       <Space size="middle">

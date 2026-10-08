@@ -10,7 +10,7 @@ import type { UploadProps } from '@sue/design-web-react';
 import { Button, Upload } from '@sue/design-web-react';
 
 const props: UploadProps = {
-  action: 'https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload',
+  action: '/upload',
   listType: 'picture',
   beforeUpload(file) {
     return new Promise((resolve) => {
@@ -28,7 +28,7 @@ const props: UploadProps = {
           ctx.fillStyle = 'red';
           ctx.textBaseline = 'middle';
           ctx.font = '33px Arial';
-          ctx.fillText('Ant Design', 20, 20);
+          ctx.fillText('Sue Design', 20, 20);
           canvas.toBlob((result) => resolve(result as Blob));
         };
       };

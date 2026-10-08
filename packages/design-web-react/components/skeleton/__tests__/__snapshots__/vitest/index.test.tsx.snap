@@ -2,24 +2,24 @@
 
 exports[`Skeleton > avatar > shape 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-with-avatar css-var-root"
+  class="sue-skeleton sue-skeleton-with-avatar css-var-root"
 >
   <div
-    class="ant-skeleton-header"
+    class="sue-skeleton-header"
   >
     <span
-      class="ant-skeleton-avatar ant-skeleton-avatar-lg ant-skeleton-avatar-circle"
+      class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-circle"
     />
   </div>
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 50%;"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -30,24 +30,24 @@ exports[`Skeleton > avatar > shape 1`] = `
 
 exports[`Skeleton > avatar > shape 2`] = `
 <div
-  class="ant-skeleton ant-skeleton-with-avatar css-var-root"
+  class="sue-skeleton sue-skeleton-with-avatar css-var-root"
 >
   <div
-    class="ant-skeleton-header"
+    class="sue-skeleton-header"
   >
     <span
-      class="ant-skeleton-avatar ant-skeleton-avatar-lg ant-skeleton-avatar-square"
+      class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-square"
     />
   </div>
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 50%;"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -58,24 +58,24 @@ exports[`Skeleton > avatar > shape 2`] = `
 
 exports[`Skeleton > avatar > size 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-with-avatar css-var-root"
+  class="sue-skeleton sue-skeleton-with-avatar css-var-root"
 >
   <div
-    class="ant-skeleton-header"
+    class="sue-skeleton-header"
   >
     <span
-      class="ant-skeleton-avatar ant-skeleton-avatar-sm ant-skeleton-avatar-circle"
+      class="sue-skeleton-avatar sue-skeleton-avatar-sm sue-skeleton-avatar-circle"
     />
   </div>
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 50%;"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -86,24 +86,24 @@ exports[`Skeleton > avatar > size 1`] = `
 
 exports[`Skeleton > avatar > size 2`] = `
 <div
-  class="ant-skeleton ant-skeleton-with-avatar css-var-root"
+  class="sue-skeleton sue-skeleton-with-avatar css-var-root"
 >
   <div
-    class="ant-skeleton-header"
+    class="sue-skeleton-header"
   >
     <span
-      class="ant-skeleton-avatar ant-skeleton-avatar-circle"
+      class="sue-skeleton-avatar sue-skeleton-avatar-circle"
     />
   </div>
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 50%;"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -114,24 +114,24 @@ exports[`Skeleton > avatar > size 2`] = `
 
 exports[`Skeleton > avatar > size 3`] = `
 <div
-  class="ant-skeleton ant-skeleton-with-avatar css-var-root"
+  class="sue-skeleton sue-skeleton-with-avatar css-var-root"
 >
   <div
-    class="ant-skeleton-header"
+    class="sue-skeleton-header"
   >
     <span
-      class="ant-skeleton-avatar ant-skeleton-avatar-lg ant-skeleton-avatar-circle"
+      class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-circle"
     />
   </div>
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 50%;"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -142,25 +142,25 @@ exports[`Skeleton > avatar > size 3`] = `
 
 exports[`Skeleton > avatar > size 4`] = `
 <div
-  class="ant-skeleton ant-skeleton-with-avatar css-var-root"
+  class="sue-skeleton sue-skeleton-with-avatar css-var-root"
 >
   <div
-    class="ant-skeleton-header"
+    class="sue-skeleton-header"
   >
     <span
-      class="ant-skeleton-avatar ant-skeleton-avatar-circle"
+      class="sue-skeleton-avatar sue-skeleton-avatar-circle"
       style="width: 20px; height: 20px; line-height: 20px;"
     />
   </div>
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 50%;"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -171,70 +171,70 @@ exports[`Skeleton > avatar > size 4`] = `
 
 exports[`Skeleton > avatar element > active 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
+  class="sue-skeleton sue-skeleton-element sue-skeleton-active css-var-root"
 >
   <span
-    class="ant-skeleton-avatar ant-skeleton-avatar-circle"
+    class="sue-skeleton-avatar sue-skeleton-avatar-circle"
   />
 </div>
 `;
 
 exports[`Skeleton > avatar element > shape 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-avatar ant-skeleton-avatar-circle"
+    class="sue-skeleton-avatar sue-skeleton-avatar-circle"
   />
 </div>
 `;
 
 exports[`Skeleton > avatar element > shape 2`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-avatar ant-skeleton-avatar-square"
+    class="sue-skeleton-avatar sue-skeleton-avatar-square"
   />
 </div>
 `;
 
 exports[`Skeleton > avatar element > size 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-avatar ant-skeleton-avatar-sm ant-skeleton-avatar-circle"
+    class="sue-skeleton-avatar sue-skeleton-avatar-sm sue-skeleton-avatar-circle"
   />
 </div>
 `;
 
 exports[`Skeleton > avatar element > size 2`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-avatar ant-skeleton-avatar-circle"
+    class="sue-skeleton-avatar sue-skeleton-avatar-circle"
   />
 </div>
 `;
 
 exports[`Skeleton > avatar element > size 3`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-avatar ant-skeleton-avatar-lg ant-skeleton-avatar-circle"
+    class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-circle"
   />
 </div>
 `;
 
 exports[`Skeleton > avatar element > size 4`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-avatar ant-skeleton-avatar-circle"
+    class="sue-skeleton-avatar sue-skeleton-avatar-circle"
     style="width: 20px; height: 20px; line-height: 20px;"
   />
 </div>
@@ -242,100 +242,100 @@ exports[`Skeleton > avatar element > size 4`] = `
 
 exports[`Skeleton > button element > active 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
+  class="sue-skeleton sue-skeleton-element sue-skeleton-active css-var-root"
 >
   <span
-    class="ant-skeleton-button"
+    class="sue-skeleton-button"
   />
 </div>
 `;
 
 exports[`Skeleton > button element > block 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-element ant-skeleton-block css-var-root"
+  class="sue-skeleton sue-skeleton-element sue-skeleton-block css-var-root"
 >
   <span
-    class="ant-skeleton-button"
+    class="sue-skeleton-button"
   />
 </div>
 `;
 
 exports[`Skeleton > button element > shape 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-button"
+    class="sue-skeleton-button"
   />
 </div>
 `;
 
 exports[`Skeleton > button element > shape 2`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-button ant-skeleton-button-round"
+    class="sue-skeleton-button sue-skeleton-button-round"
   />
 </div>
 `;
 
 exports[`Skeleton > button element > shape 3`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-button ant-skeleton-button-circle"
+    class="sue-skeleton-button sue-skeleton-button-circle"
   />
 </div>
 `;
 
 exports[`Skeleton > button element > size 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-button"
+    class="sue-skeleton-button"
   />
 </div>
 `;
 
 exports[`Skeleton > button element > size 2`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-button ant-skeleton-button-lg"
+    class="sue-skeleton-button sue-skeleton-button-lg"
   />
 </div>
 `;
 
 exports[`Skeleton > button element > size 3`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-button ant-skeleton-button-sm"
+    class="sue-skeleton-button sue-skeleton-button-sm"
   />
 </div>
 `;
 
 exports[`Skeleton > custom node element > should render normal 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <div
-    class="ant-skeleton-node"
+    class="sue-skeleton-node"
   />
 </div>
 `;
 
 exports[`Skeleton > custom node element > should render normal 2`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <div
-    class="ant-skeleton-node"
+    class="sue-skeleton-node"
   >
     <span>
       Custom Content Node
@@ -346,13 +346,13 @@ exports[`Skeleton > custom node element > should render normal 2`] = `
 
 exports[`Skeleton > image element > should render normal 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <div
-    class="ant-skeleton-image"
+    class="sue-skeleton-image"
   >
     <svg
-      class="ant-skeleton-image-svg"
+      class="sue-skeleton-image-svg"
       viewBox="0 0 1098 1024"
       xmlns="http://www.w3.org/2000/svg"
     >
@@ -360,7 +360,7 @@ exports[`Skeleton > image element > should render normal 1`] = `
         Image placeholder
       </title>
       <path
-        class="ant-skeleton-image-path"
+        class="sue-skeleton-image-path"
         d="M365.7 329.1q0 45.8-32 77.7t-77.7 32-77.7-32-32-77.7 32-77.6 77.7-32 77.7 32 32 77.6M951 548.6v256H146.3V694.9L329 512l91.5 91.4L713 311zm54.8-402.3H91.4q-7.4 0-12.8 5.4T73 164.6v694.8q0 7.5 5.5 12.9t12.8 5.4h914.3q7.5 0 12.9-5.4t5.4-12.9V164.6q0-7.5-5.4-12.9t-12.9-5.4m91.4 18.3v694.8q0 37.8-26.8 64.6t-64.6 26.9H91.4q-37.7 0-64.6-26.9T0 859.4V164.6q0-37.8 26.8-64.6T91.4 73h914.3q37.8 0 64.6 26.9t26.8 64.6"
       />
     </svg>
@@ -370,57 +370,57 @@ exports[`Skeleton > image element > should render normal 1`] = `
 
 exports[`Skeleton > input element > active 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-element ant-skeleton-active css-var-root"
+  class="sue-skeleton sue-skeleton-element sue-skeleton-active css-var-root"
 >
   <span
-    class="ant-skeleton-input"
+    class="sue-skeleton-input"
   />
 </div>
 `;
 
 exports[`Skeleton > input element > size 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-input ant-skeleton-input-sm"
+    class="sue-skeleton-input sue-skeleton-input-sm"
   />
 </div>
 `;
 
 exports[`Skeleton > input element > size 2`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-input"
+    class="sue-skeleton-input"
   />
 </div>
 `;
 
 exports[`Skeleton > input element > size 3`] = `
 <div
-  class="ant-skeleton ant-skeleton-element css-var-root"
+  class="sue-skeleton sue-skeleton-element css-var-root"
 >
   <span
-    class="ant-skeleton-input ant-skeleton-input-lg"
+    class="sue-skeleton-input sue-skeleton-input-lg"
   />
 </div>
 `;
 
 exports[`Skeleton > paragraph > rows 1`] = `
 <div
-  class="ant-skeleton css-var-root"
+  class="sue-skeleton css-var-root"
 >
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 38%;"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -436,17 +436,17 @@ exports[`Skeleton > paragraph > rows 1`] = `
 
 exports[`Skeleton > paragraph > width 1`] = `
 <div
-  class="ant-skeleton css-var-root"
+  class="sue-skeleton css-var-root"
 >
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 38%;"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -460,17 +460,17 @@ exports[`Skeleton > paragraph > width 1`] = `
 
 exports[`Skeleton > paragraph > width 2`] = `
 <div
-  class="ant-skeleton css-var-root"
+  class="sue-skeleton css-var-root"
 >
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 38%;"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li
         style="width: 28%;"
@@ -486,17 +486,17 @@ exports[`Skeleton > paragraph > width 2`] = `
 
 exports[`Skeleton > rtl render > component should be rendered correctly in RTL direction 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-rtl css-var-root"
+  class="sue-skeleton sue-skeleton-rtl css-var-root"
 >
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 38%;"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -512,17 +512,17 @@ exports[`Skeleton > should display without children and falsy loading props 1`] 
 
 exports[`Skeleton > should round title and paragraph 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-round css-var-root"
+  class="sue-skeleton sue-skeleton-round css-var-root"
 >
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 38%;"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -536,20 +536,20 @@ exports[`Skeleton > should round title and paragraph 1`] = `
 
 exports[`Skeleton > should square avatar 1`] = `
 <div
-  class="ant-skeleton ant-skeleton-with-avatar css-var-root"
+  class="sue-skeleton sue-skeleton-with-avatar css-var-root"
 >
   <div
-    class="ant-skeleton-header"
+    class="sue-skeleton-header"
   >
     <span
-      class="ant-skeleton-avatar ant-skeleton-avatar-lg ant-skeleton-avatar-square"
+      class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-square"
     />
   </div>
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
     />
   </div>
 </div>
@@ -557,18 +557,18 @@ exports[`Skeleton > should square avatar 1`] = `
 
 exports[`Skeleton > should support style 1`] = `
 <div
-  class="ant-skeleton css-var-root"
+  class="sue-skeleton css-var-root"
   style="background: blue;"
 >
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 38%;"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />
@@ -582,13 +582,13 @@ exports[`Skeleton > should support style 1`] = `
 
 exports[`Skeleton > should without avatar and paragraph 1`] = `
 <div
-  class="ant-skeleton css-var-root"
+  class="sue-skeleton css-var-root"
 >
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
     />
   </div>
 </div>
@@ -596,17 +596,17 @@ exports[`Skeleton > should without avatar and paragraph 1`] = `
 
 exports[`Skeleton > title > width 1`] = `
 <div
-  class="ant-skeleton css-var-root"
+  class="sue-skeleton css-var-root"
 >
   <div
-    class="ant-skeleton-section"
+    class="sue-skeleton-section"
   >
     <h3
-      class="ant-skeleton-title"
+      class="sue-skeleton-title"
       style="width: 93%;"
     />
     <ul
-      class="ant-skeleton-paragraph"
+      class="sue-skeleton-paragraph"
     >
       <li />
       <li />

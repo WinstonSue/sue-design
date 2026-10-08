@@ -14,7 +14,7 @@ This page provides a ready-to-use prompt that lets any AI coding agent work with
 Copy into your agent conversation or automation runner.
 
 ```text
-This version may contain breaking changes. The component APIs, conventions, and file structure may differ from what is included in your training data. Before writing any code, please read https://ant.design/docs/react/for-agents.md and https://raw.githubusercontent.com/sue-design/sue-design-cli/main/skills/antd/SKILL.md, pay attention to deprecation warnings, and follow the instructions to use Sue Design.
+This version may contain breaking changes. The component APIs, conventions, and file structure may differ from what is included in your training data. Before writing any code, please read /docs/react/for-agents.md and /demo/logo.svg pay attention to deprecation warnings, and follow the instructions to use Sue Design.
 
 If you can install skills, run:
 npx skills add sue-design/sue-design-cli
@@ -24,7 +24,7 @@ npx skills add sue-design/sue-design-cli
 
 ### CLI — offline knowledge and project tools
 
-[`@sue-design/cli`](https://github.com/sue-design/sue-design-cli) ships all metadata locally — every prop, token, demo, and changelog entry for antd v3 / v4 / v5 / v6 — queryable in milliseconds, fully offline.
+`@sue-design/cli` ships all metadata locally — every prop, token, demo, and changelog entry for Sue Design v3 / v4 / v5 / v6 — queryable in milliseconds, fully offline.
 
 ```bash
 npm install -g @sue-design/cli
@@ -41,7 +41,7 @@ antd semantic Table                 # classNames / styles structure
 antd changelog 4.24.0 5.0.0 Select  # API diff across versions
 antd doctor                         # Diagnose project issues
 antd env                            # Collect env info for bug reports
-antd usage ./src                    # Analyze antd imports in project
+antd usage ./src                    # Analyze Sue Design imports in project
 antd lint ./src                     # Check deprecated APIs & best practices
 antd mcp                            # Start MCP server for IDE integration
 antd setup --client claude          # Set up MCP/Skill for AI agents
@@ -52,7 +52,7 @@ Full reference: [CLI](/docs/react/cli)
 
 ### design.md — design-language context
 
-[design.md](https://ant.design/design.md) is built for AI design tools. It describes the visual language, component archetypes, and theme tokens of Sue Design's default light theme.
+design.md is built for AI design tools. It describes the visual language, component archetypes, and theme tokens of Sue Design's default light theme.
 
 Full reference: [design.md](/docs/react/design-md)
 
@@ -63,7 +63,7 @@ The CLI also runs as an MCP server with 8 tools and 2 prompts for IDE integratio
 ```json
 {
   "mcpServers": {
-    "antd": {
+    "Sue Design": {
       "command": "npx",
       "args": ["-y", "@sue-design/cli", "mcp"]
     }
@@ -79,11 +79,11 @@ Feed complete component documentation directly into AI context:
 
 | File | Description |
 | --- | --- |
-| [llms.txt](https://ant.design/llms.txt) | Navigation file with links to all docs and components |
-| [design.md](https://ant.design/design.md) | Design-language description for AI design tools |
-| [llms-full.txt](https://ant.design/llms-full.txt) | Full component documentation (English) |
-| [llms-full-cn.txt](https://ant.design/llms-full-cn.txt) | Full component documentation (Chinese) |
+| llms.txt | Navigation file with links to all docs and components |
+| design.md | Design-language description for AI design tools |
+| llms-full.txt | Full component documentation (English) |
+| llms-full-cn.txt | Full component documentation (Chinese) |
 
-Single component docs are also available at `https://ant.design/components/<name>.md`.
+Single component docs are also available at `/components/<name>.md`.
 
 Full reference: [LLMs.txt](/docs/react/llms), [design.md](/docs/react/design-md)

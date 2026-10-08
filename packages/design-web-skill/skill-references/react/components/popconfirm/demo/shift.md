@@ -21,7 +21,7 @@ const App: React.FC = () => {
   }, []);
   return (
     <div style={style}>
-      <Popconfirm title="Thanks for using antd. Have a nice day !" open>
+      <Popconfirm title="Thanks for using Sue Design. Have a nice day !" open>
         <Button type="primary">Scroll The Window</Button>
       </Popconfirm>
     </div>

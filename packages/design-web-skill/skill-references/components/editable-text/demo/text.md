@@ -9,42 +9,42 @@ Provides multiple text styles.
 ```vue
 <template>
   <sue-space vertical>
-    <sue-editable-text>Antdv Next (default)</sue-editable-text>
+    <sue-editable-text>Sue Design (default)</sue-editable-text>
     <sue-editable-text type="secondary">
-      Antdv Next (secondary)
+      Sue Design (secondary)
     </sue-editable-text>
     <sue-editable-text type="success">
-      Antdv Next (success)
+      Sue Design (success)
     </sue-editable-text>
     <sue-editable-text type="warning">
-      Antdv Next (warning)
+      Sue Design (warning)
     </sue-editable-text>
     <sue-editable-text type="danger">
-      Antdv Next (danger)
+      Sue Design (danger)
     </sue-editable-text>
     <sue-editable-text disabled>
-      Antdv Next (disabled)
+      Sue Design (disabled)
     </sue-editable-text>
     <sue-editable-text mark>
-      Antdv Next (mark)
+      Sue Design (mark)
     </sue-editable-text>
     <sue-editable-text code>
-      Antdv Next (code)
+      Sue Design (code)
     </sue-editable-text>
     <sue-editable-text keyboard>
-      Antdv Next (keyboard)
+      Sue Design (keyboard)
     </sue-editable-text>
     <sue-editable-text underline>
-      Antdv Next (underline)
+      Sue Design (underline)
     </sue-editable-text>
     <sue-editable-text delete>
-      Antdv Next (delete)
+      Sue Design (delete)
     </sue-editable-text>
     <sue-editable-text strong>
-      Antdv Next (strong)
+      Sue Design (strong)
     </sue-editable-text>
     <sue-editable-text italic>
-      Antdv Next (italic)
+      Sue Design (italic)
     </sue-editable-text>
   </sue-space>
 </template>

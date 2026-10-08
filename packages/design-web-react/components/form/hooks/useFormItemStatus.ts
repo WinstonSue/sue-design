@@ -1,5 +1,5 @@
 import * as React from 'react';
-import type { ValidateStatus } from 'antd/es/form/FormItem';
+import type { ValidateStatus } from '@sue/design-web-react/es/form/FormItem';
 
 import { useDevWarning } from '../../_util/warning';
 import { FormItemInputContext } from '../context';
@@ -19,7 +19,7 @@ const useFormItemStatus: UseFormItemStatus = () => {
     warning(
       status !== undefined,
       'usage',
-      'Form.Item.useStatus should be used under Form.Item component. For more information: https://u.ant.design/form-item-usestatus',
+      'Form.Item.useStatus should be used under Form.Item component.',
     );
   }
 

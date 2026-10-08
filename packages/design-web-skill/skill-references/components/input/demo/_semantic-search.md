@@ -32,7 +32,7 @@ const semantics = computed(() => [
     <template #default="{ classes }">
       <div style="width: 100%">
         <sue-input-search
-          default-value="Hello, Antdv-Next"
+          default-value="Hello, Sue Design"
           enter-button="Searching..."
           loading
           show-count

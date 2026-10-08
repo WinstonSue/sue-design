@@ -3,22 +3,22 @@
 exports[`renders components/pagination/demo/align.tsx correctly 1`] = `
 Array [
   <ul
-    class="ant-pagination ant-pagination-start css-var-test-id"
+    class="sue-pagination sue-pagination-start css-var-test-id"
   >
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -38,7 +38,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       tabindex="0"
       title="1"
     >
@@ -49,7 +49,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -60,7 +60,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -71,7 +71,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -82,7 +82,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5"
+      class="sue-pagination-item sue-pagination-item-5"
       tabindex="0"
       title="5"
     >
@@ -94,18 +94,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -127,22 +127,22 @@ Array [
   </ul>,
   <br />,
   <ul
-    class="ant-pagination ant-pagination-center css-var-test-id"
+    class="sue-pagination sue-pagination-center css-var-test-id"
   >
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -162,7 +162,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       tabindex="0"
       title="1"
     >
@@ -173,7 +173,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -184,7 +184,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -195,7 +195,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -206,7 +206,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5"
+      class="sue-pagination-item sue-pagination-item-5"
       tabindex="0"
       title="5"
     >
@@ -218,18 +218,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -251,22 +251,22 @@ Array [
   </ul>,
   <br />,
   <ul
-    class="ant-pagination ant-pagination-end css-var-test-id"
+    class="sue-pagination sue-pagination-end css-var-test-id"
   >
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -286,7 +286,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       tabindex="0"
       title="1"
     >
@@ -297,7 +297,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -308,7 +308,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -319,7 +319,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -330,7 +330,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5"
+      class="sue-pagination-item sue-pagination-item-5"
       tabindex="0"
       title="5"
     >
@@ -342,18 +342,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -378,27 +378,27 @@ Array [
 
 exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
 <ul
-  class="ant-pagination css-var-test-id"
+  class="sue-pagination css-var-test-id"
 >
   <li
-    class="ant-pagination-total-text"
+    class="sue-pagination-total-text"
   >
     Total 85 items
   </li>
   <li
     aria-disabled="true"
-    class="ant-pagination-prev ant-pagination-disabled"
+    class="sue-pagination-prev sue-pagination-disabled"
     title="Previous Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       disabled=""
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="left"
-        class="anticon anticon-left"
+        class="sue-icon sue-icon-left"
         role="img"
       >
         <svg
@@ -418,7 +418,7 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
     </button>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+    class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
     tabindex="0"
     title="1"
   >
@@ -429,7 +429,7 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-2"
+    class="sue-pagination-item sue-pagination-item-2"
     tabindex="0"
     title="2"
   >
@@ -440,7 +440,7 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-3"
+    class="sue-pagination-item sue-pagination-item-3"
     tabindex="0"
     title="3"
   >
@@ -451,7 +451,7 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-4"
+    class="sue-pagination-item sue-pagination-item-4"
     tabindex="0"
     title="4"
   >
@@ -462,7 +462,7 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-5 ant-pagination-item-before-jump-next"
+    class="sue-pagination-item sue-pagination-item-5 sue-pagination-item-before-jump-next"
     tabindex="0"
     title="5"
   >
@@ -473,19 +473,19 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-jump-next ant-pagination-jump-next-custom-icon"
+    class="sue-pagination-jump-next sue-pagination-jump-next-custom-icon"
     tabindex="0"
     title="Next 5 Pages"
   >
     <a
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
     >
       <div
-        class="ant-pagination-item-container"
+        class="sue-pagination-item-container"
       >
         <span
           aria-label="double-right"
-          class="anticon anticon-double-right ant-pagination-item-link-icon"
+          class="sue-icon sue-icon-double-right sue-pagination-item-link-icon"
           role="img"
         >
           <svg
@@ -503,11 +503,11 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-pagination-item-ellipsis"
+          class="sue-pagination-item-ellipsis"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -529,7 +529,7 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-9"
+    class="sue-pagination-item sue-pagination-item-9"
     tabindex="0"
     title="9"
   >
@@ -541,18 +541,18 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
   </li>
   <li
     aria-disabled="false"
-    class="ant-pagination-next"
+    class="sue-pagination-next"
     tabindex="0"
     title="Next Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="right"
-        class="anticon anticon-right"
+        class="sue-icon sue-icon-right"
         role="img"
       >
         <svg
@@ -572,13 +572,13 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
     </button>
   </li>
   <li
-    class="ant-pagination-options"
+    class="sue-pagination-options"
   >
     <div
-      class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="10 / page"
       >
         10 / page
@@ -588,7 +588,7 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
           aria-haspopup="listbox"
           aria-label="Page Size"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -596,11 +596,11 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -620,7 +620,7 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
       </div>
     </div>
     <div
-      class="ant-pagination-options-quick-jumper"
+      class="sue-pagination-options-quick-jumper"
     >
       Go to
       <input
@@ -636,22 +636,22 @@ exports[`renders components/pagination/demo/all.tsx correctly 1`] = `
 
 exports[`renders components/pagination/demo/basic.tsx correctly 1`] = `
 <ul
-  class="ant-pagination css-var-test-id"
+  class="sue-pagination css-var-test-id"
 >
   <li
     aria-disabled="true"
-    class="ant-pagination-prev ant-pagination-disabled"
+    class="sue-pagination-prev sue-pagination-disabled"
     title="Previous Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       disabled=""
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="left"
-        class="anticon anticon-left"
+        class="sue-icon sue-icon-left"
         role="img"
       >
         <svg
@@ -671,7 +671,7 @@ exports[`renders components/pagination/demo/basic.tsx correctly 1`] = `
     </button>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+    class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
     tabindex="0"
     title="1"
   >
@@ -682,7 +682,7 @@ exports[`renders components/pagination/demo/basic.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-2"
+    class="sue-pagination-item sue-pagination-item-2"
     tabindex="0"
     title="2"
   >
@@ -693,7 +693,7 @@ exports[`renders components/pagination/demo/basic.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-3"
+    class="sue-pagination-item sue-pagination-item-3"
     tabindex="0"
     title="3"
   >
@@ -704,7 +704,7 @@ exports[`renders components/pagination/demo/basic.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-4"
+    class="sue-pagination-item sue-pagination-item-4"
     tabindex="0"
     title="4"
   >
@@ -715,7 +715,7 @@ exports[`renders components/pagination/demo/basic.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-5"
+    class="sue-pagination-item sue-pagination-item-5"
     tabindex="0"
     title="5"
   >
@@ -727,18 +727,18 @@ exports[`renders components/pagination/demo/basic.tsx correctly 1`] = `
   </li>
   <li
     aria-disabled="false"
-    class="ant-pagination-next"
+    class="sue-pagination-next"
     tabindex="0"
     title="Next Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="right"
-        class="anticon anticon-right"
+        class="sue-icon sue-icon-right"
         role="img"
       >
         <svg
@@ -763,22 +763,22 @@ exports[`renders components/pagination/demo/basic.tsx correctly 1`] = `
 exports[`renders components/pagination/demo/changer.tsx correctly 1`] = `
 Array [
   <ul
-    class="ant-pagination css-var-test-id"
+    class="sue-pagination css-var-test-id"
   >
     <li
       aria-disabled="false"
-      class="ant-pagination-prev"
+      class="sue-pagination-prev"
       tabindex="0"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -798,7 +798,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1"
+      class="sue-pagination-item sue-pagination-item-1"
       tabindex="0"
       title="1"
     >
@@ -809,7 +809,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -820,7 +820,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-3 sue-pagination-item-active"
       tabindex="0"
       title="3"
     >
@@ -831,7 +831,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -842,7 +842,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5 ant-pagination-item-before-jump-next"
+      class="sue-pagination-item sue-pagination-item-5 sue-pagination-item-before-jump-next"
       tabindex="0"
       title="5"
     >
@@ -853,19 +853,19 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-jump-next ant-pagination-jump-next-custom-icon"
+      class="sue-pagination-jump-next sue-pagination-jump-next-custom-icon"
       tabindex="0"
       title="Next 5 Pages"
     >
       <a
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
       >
         <div
-          class="ant-pagination-item-container"
+          class="sue-pagination-item-container"
         >
           <span
             aria-label="double-right"
-            class="anticon anticon-double-right ant-pagination-item-link-icon"
+            class="sue-icon sue-icon-double-right sue-pagination-item-link-icon"
             role="img"
           >
             <svg
@@ -883,11 +883,11 @@ Array [
             </svg>
           </span>
           <span
-            class="ant-pagination-item-ellipsis"
+            class="sue-pagination-item-ellipsis"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -909,7 +909,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-50"
+      class="sue-pagination-item sue-pagination-item-50"
       tabindex="0"
       title="50"
     >
@@ -921,18 +921,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -952,13 +952,13 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -968,7 +968,7 @@ Array [
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -976,11 +976,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -1003,22 +1003,22 @@ Array [
   </ul>,
   <br />,
   <ul
-    class="ant-pagination css-var-test-id ant-pagination-disabled"
+    class="sue-pagination css-var-test-id sue-pagination-disabled"
   >
     <li
       aria-disabled="false"
-      class="ant-pagination-prev"
+      class="sue-pagination-prev"
       tabindex="0"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -1038,7 +1038,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1"
+      class="sue-pagination-item sue-pagination-item-1"
       tabindex="0"
       title="1"
     >
@@ -1049,7 +1049,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -1060,7 +1060,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-3 sue-pagination-item-active"
       tabindex="0"
       title="3"
     >
@@ -1071,7 +1071,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -1082,7 +1082,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5 ant-pagination-item-before-jump-next"
+      class="sue-pagination-item sue-pagination-item-5 sue-pagination-item-before-jump-next"
       tabindex="0"
       title="5"
     >
@@ -1093,19 +1093,19 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-jump-next ant-pagination-jump-next-custom-icon"
+      class="sue-pagination-jump-next sue-pagination-jump-next-custom-icon"
       tabindex="0"
       title="Next 5 Pages"
     >
       <a
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
       >
         <div
-          class="ant-pagination-item-container"
+          class="sue-pagination-item-container"
         >
           <span
             aria-label="double-right"
-            class="anticon anticon-double-right ant-pagination-item-link-icon"
+            class="sue-icon sue-icon-double-right sue-pagination-item-link-icon"
             role="img"
           >
             <svg
@@ -1123,11 +1123,11 @@ Array [
             </svg>
           </span>
           <span
-            class="ant-pagination-item-ellipsis"
+            class="sue-pagination-item-ellipsis"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -1149,7 +1149,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-50"
+      class="sue-pagination-item sue-pagination-item-50"
       tabindex="0"
       title="50"
     >
@@ -1161,18 +1161,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -1192,13 +1192,13 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled ant-select-show-search"
+        class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -1208,7 +1208,7 @@ Array [
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             disabled=""
             id="test-id"
             role="combobox"
@@ -1217,11 +1217,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -1248,16 +1248,16 @@ Array [
 exports[`renders components/pagination/demo/component-token.tsx correctly 1`] = `
 Array [
   <ul
-    class="ant-pagination css-var-test-id"
+    class="sue-pagination css-var-test-id"
   >
     <li
-      class="ant-pagination-total-text"
+      class="sue-pagination-total-text"
     >
       Total 500 items
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-prev"
+      class="sue-pagination-prev"
       tabindex="0"
       title="Previous Page"
     >
@@ -1266,7 +1266,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1"
+      class="sue-pagination-item sue-pagination-item-1"
       tabindex="0"
       title="1"
     >
@@ -1277,7 +1277,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -1288,7 +1288,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-3 sue-pagination-item-active"
       tabindex="0"
       title="3"
     >
@@ -1299,7 +1299,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -1310,7 +1310,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5 ant-pagination-item-before-jump-next"
+      class="sue-pagination-item sue-pagination-item-5 sue-pagination-item-before-jump-next"
       tabindex="0"
       title="5"
     >
@@ -1321,19 +1321,19 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-jump-next ant-pagination-jump-next-custom-icon"
+      class="sue-pagination-jump-next sue-pagination-jump-next-custom-icon"
       tabindex="0"
       title="Next 5 Pages"
     >
       <a
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
       >
         <div
-          class="ant-pagination-item-container"
+          class="sue-pagination-item-container"
         >
           <span
             aria-label="double-right"
-            class="anticon anticon-double-right ant-pagination-item-link-icon"
+            class="sue-icon sue-icon-double-right sue-pagination-item-link-icon"
             role="img"
           >
             <svg
@@ -1351,11 +1351,11 @@ Array [
             </svg>
           </span>
           <span
-            class="ant-pagination-item-ellipsis"
+            class="sue-pagination-item-ellipsis"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -1377,7 +1377,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-50"
+      class="sue-pagination-item sue-pagination-item-50"
       tabindex="0"
       title="50"
     >
@@ -1389,7 +1389,7 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
@@ -1398,13 +1398,13 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -1414,7 +1414,7 @@ Array [
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -1422,11 +1422,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -1446,7 +1446,7 @@ Array [
         </div>
       </div>
       <div
-        class="ant-pagination-options-quick-jumper"
+        class="sue-pagination-options-quick-jumper"
       >
         Go to
         <input
@@ -1460,22 +1460,22 @@ Array [
   </ul>,
   <br />,
   <ul
-    class="ant-pagination css-var-test-id ant-pagination-disabled"
+    class="sue-pagination css-var-test-id sue-pagination-disabled"
   >
     <li
       aria-disabled="false"
-      class="ant-pagination-prev"
+      class="sue-pagination-prev"
       tabindex="0"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -1495,7 +1495,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1"
+      class="sue-pagination-item sue-pagination-item-1"
       tabindex="0"
       title="1"
     >
@@ -1506,7 +1506,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -1517,7 +1517,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-3 sue-pagination-item-active"
       tabindex="0"
       title="3"
     >
@@ -1528,7 +1528,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -1539,7 +1539,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5 ant-pagination-item-before-jump-next"
+      class="sue-pagination-item sue-pagination-item-5 sue-pagination-item-before-jump-next"
       tabindex="0"
       title="5"
     >
@@ -1550,19 +1550,19 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-jump-next ant-pagination-jump-next-custom-icon"
+      class="sue-pagination-jump-next sue-pagination-jump-next-custom-icon"
       tabindex="0"
       title="Next 5 Pages"
     >
       <a
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
       >
         <div
-          class="ant-pagination-item-container"
+          class="sue-pagination-item-container"
         >
           <span
             aria-label="double-right"
-            class="anticon anticon-double-right ant-pagination-item-link-icon"
+            class="sue-icon sue-icon-double-right sue-pagination-item-link-icon"
             role="img"
           >
             <svg
@@ -1580,11 +1580,11 @@ Array [
             </svg>
           </span>
           <span
-            class="ant-pagination-item-ellipsis"
+            class="sue-pagination-item-ellipsis"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -1606,7 +1606,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-50"
+      class="sue-pagination-item sue-pagination-item-50"
       tabindex="0"
       title="50"
     >
@@ -1618,18 +1618,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -1649,13 +1649,13 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled ant-select-show-search"
+        class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -1665,7 +1665,7 @@ Array [
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             disabled=""
             id="test-id"
             role="combobox"
@@ -1674,11 +1674,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -1704,22 +1704,22 @@ Array [
 
 exports[`renders components/pagination/demo/controlled.tsx correctly 1`] = `
 <ul
-  class="ant-pagination css-var-test-id"
+  class="sue-pagination css-var-test-id"
 >
   <li
     aria-disabled="false"
-    class="ant-pagination-prev"
+    class="sue-pagination-prev"
     tabindex="0"
     title="Previous Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="left"
-        class="anticon anticon-left"
+        class="sue-icon sue-icon-left"
         role="img"
       >
         <svg
@@ -1739,7 +1739,7 @@ exports[`renders components/pagination/demo/controlled.tsx correctly 1`] = `
     </button>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-1"
+    class="sue-pagination-item sue-pagination-item-1"
     tabindex="0"
     title="1"
   >
@@ -1750,7 +1750,7 @@ exports[`renders components/pagination/demo/controlled.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-2"
+    class="sue-pagination-item sue-pagination-item-2"
     tabindex="0"
     title="2"
   >
@@ -1761,7 +1761,7 @@ exports[`renders components/pagination/demo/controlled.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-3 ant-pagination-item-active"
+    class="sue-pagination-item sue-pagination-item-3 sue-pagination-item-active"
     tabindex="0"
     title="3"
   >
@@ -1772,7 +1772,7 @@ exports[`renders components/pagination/demo/controlled.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-4"
+    class="sue-pagination-item sue-pagination-item-4"
     tabindex="0"
     title="4"
   >
@@ -1783,7 +1783,7 @@ exports[`renders components/pagination/demo/controlled.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-5"
+    class="sue-pagination-item sue-pagination-item-5"
     tabindex="0"
     title="5"
   >
@@ -1795,18 +1795,18 @@ exports[`renders components/pagination/demo/controlled.tsx correctly 1`] = `
   </li>
   <li
     aria-disabled="false"
-    class="ant-pagination-next"
+    class="sue-pagination-next"
     tabindex="0"
     title="Next Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="right"
-        class="anticon anticon-right"
+        class="sue-icon sue-icon-right"
         role="img"
       >
         <svg
@@ -1830,11 +1830,11 @@ exports[`renders components/pagination/demo/controlled.tsx correctly 1`] = `
 
 exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
 <ul
-  class="ant-pagination css-var-test-id"
+  class="sue-pagination css-var-test-id"
 >
   <li
     aria-disabled="true"
-    class="ant-pagination-prev ant-pagination-disabled"
+    class="sue-pagination-prev sue-pagination-disabled"
     title="Previous Page"
   >
     <a
@@ -1844,7 +1844,7 @@ exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+    class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
     tabindex="0"
     title="1"
   >
@@ -1855,7 +1855,7 @@ exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-2"
+    class="sue-pagination-item sue-pagination-item-2"
     tabindex="0"
     title="2"
   >
@@ -1866,7 +1866,7 @@ exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-3"
+    class="sue-pagination-item sue-pagination-item-3"
     tabindex="0"
     title="3"
   >
@@ -1877,7 +1877,7 @@ exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-4"
+    class="sue-pagination-item sue-pagination-item-4"
     tabindex="0"
     title="4"
   >
@@ -1888,7 +1888,7 @@ exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-5 ant-pagination-item-before-jump-next"
+    class="sue-pagination-item sue-pagination-item-5 sue-pagination-item-before-jump-next"
     tabindex="0"
     title="5"
   >
@@ -1899,19 +1899,19 @@ exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-jump-next ant-pagination-jump-next-custom-icon"
+    class="sue-pagination-jump-next sue-pagination-jump-next-custom-icon"
     tabindex="0"
     title="Next 5 Pages"
   >
     <a
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
     >
       <div
-        class="ant-pagination-item-container"
+        class="sue-pagination-item-container"
       >
         <span
           aria-label="double-right"
-          class="anticon anticon-double-right ant-pagination-item-link-icon"
+          class="sue-icon sue-icon-double-right sue-pagination-item-link-icon"
           role="img"
         >
           <svg
@@ -1929,11 +1929,11 @@ exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-pagination-item-ellipsis"
+          class="sue-pagination-item-ellipsis"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -1955,7 +1955,7 @@ exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-50"
+    class="sue-pagination-item sue-pagination-item-50"
     tabindex="0"
     title="50"
   >
@@ -1967,7 +1967,7 @@ exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
   </li>
   <li
     aria-disabled="false"
-    class="ant-pagination-next"
+    class="sue-pagination-next"
     tabindex="0"
     title="Next Page"
   >
@@ -1976,13 +1976,13 @@ exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-options"
+    class="sue-pagination-options"
   >
     <div
-      class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="10 / page"
       >
         10 / page
@@ -1992,7 +1992,7 @@ exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
           aria-haspopup="listbox"
           aria-label="Page Size"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -2000,11 +2000,11 @@ exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -2030,22 +2030,22 @@ exports[`renders components/pagination/demo/itemRender.tsx correctly 1`] = `
 exports[`renders components/pagination/demo/jump.tsx correctly 1`] = `
 Array [
   <ul
-    class="ant-pagination css-var-test-id"
+    class="sue-pagination css-var-test-id"
   >
     <li
       aria-disabled="false"
-      class="ant-pagination-prev"
+      class="sue-pagination-prev"
       tabindex="0"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -2065,7 +2065,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1"
+      class="sue-pagination-item sue-pagination-item-1"
       tabindex="0"
       title="1"
     >
@@ -2076,7 +2076,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-2 sue-pagination-item-active"
       tabindex="0"
       title="2"
     >
@@ -2087,7 +2087,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -2098,7 +2098,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -2109,7 +2109,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5 ant-pagination-item-before-jump-next"
+      class="sue-pagination-item sue-pagination-item-5 sue-pagination-item-before-jump-next"
       tabindex="0"
       title="5"
     >
@@ -2120,19 +2120,19 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-jump-next ant-pagination-jump-next-custom-icon"
+      class="sue-pagination-jump-next sue-pagination-jump-next-custom-icon"
       tabindex="0"
       title="Next 5 Pages"
     >
       <a
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
       >
         <div
-          class="ant-pagination-item-container"
+          class="sue-pagination-item-container"
         >
           <span
             aria-label="double-right"
-            class="anticon anticon-double-right ant-pagination-item-link-icon"
+            class="sue-icon sue-icon-double-right sue-pagination-item-link-icon"
             role="img"
           >
             <svg
@@ -2150,11 +2150,11 @@ Array [
             </svg>
           </span>
           <span
-            class="ant-pagination-item-ellipsis"
+            class="sue-pagination-item-ellipsis"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -2176,7 +2176,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-50"
+      class="sue-pagination-item sue-pagination-item-50"
       tabindex="0"
       title="50"
     >
@@ -2188,18 +2188,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -2219,13 +2219,13 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -2235,7 +2235,7 @@ Array [
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -2243,11 +2243,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2267,7 +2267,7 @@ Array [
         </div>
       </div>
       <div
-        class="ant-pagination-options-quick-jumper"
+        class="sue-pagination-options-quick-jumper"
       >
         Go to
         <input
@@ -2281,22 +2281,22 @@ Array [
   </ul>,
   <br />,
   <ul
-    class="ant-pagination css-var-test-id ant-pagination-disabled"
+    class="sue-pagination css-var-test-id sue-pagination-disabled"
   >
     <li
       aria-disabled="false"
-      class="ant-pagination-prev"
+      class="sue-pagination-prev"
       tabindex="0"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -2316,7 +2316,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1"
+      class="sue-pagination-item sue-pagination-item-1"
       tabindex="0"
       title="1"
     >
@@ -2327,7 +2327,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-2 sue-pagination-item-active"
       tabindex="0"
       title="2"
     >
@@ -2338,7 +2338,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -2349,7 +2349,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -2360,7 +2360,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5 ant-pagination-item-before-jump-next"
+      class="sue-pagination-item sue-pagination-item-5 sue-pagination-item-before-jump-next"
       tabindex="0"
       title="5"
     >
@@ -2371,19 +2371,19 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-jump-next ant-pagination-jump-next-custom-icon"
+      class="sue-pagination-jump-next sue-pagination-jump-next-custom-icon"
       tabindex="0"
       title="Next 5 Pages"
     >
       <a
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
       >
         <div
-          class="ant-pagination-item-container"
+          class="sue-pagination-item-container"
         >
           <span
             aria-label="double-right"
-            class="anticon anticon-double-right ant-pagination-item-link-icon"
+            class="sue-icon sue-icon-double-right sue-pagination-item-link-icon"
             role="img"
           >
             <svg
@@ -2401,11 +2401,11 @@ Array [
             </svg>
           </span>
           <span
-            class="ant-pagination-item-ellipsis"
+            class="sue-pagination-item-ellipsis"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -2427,7 +2427,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-50"
+      class="sue-pagination-item sue-pagination-item-50"
       tabindex="0"
       title="50"
     >
@@ -2439,18 +2439,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -2470,13 +2470,13 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled ant-select-show-search"
+        class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -2486,7 +2486,7 @@ Array [
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             disabled=""
             id="test-id"
             role="combobox"
@@ -2495,11 +2495,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2519,7 +2519,7 @@ Array [
         </div>
       </div>
       <div
-        class="ant-pagination-options-quick-jumper"
+        class="sue-pagination-options-quick-jumper"
       >
         Go to
         <input
@@ -2537,41 +2537,41 @@ Array [
 
 exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Small
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>
   <ul
-    class="ant-pagination ant-pagination-small ant-pagination-mini css-var-test-id"
+    class="sue-pagination sue-pagination-small sue-pagination-mini css-var-test-id"
   >
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -2591,7 +2591,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       tabindex="0"
       title="1"
     >
@@ -2602,7 +2602,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -2613,7 +2613,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -2624,7 +2624,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -2635,7 +2635,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5"
+      class="sue-pagination-item sue-pagination-item-5"
       tabindex="0"
       title="5"
     >
@@ -2647,18 +2647,18 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -2679,22 +2679,22 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
   </ul>
   <ul
-    class="ant-pagination ant-pagination-small ant-pagination-mini css-var-test-id"
+    class="sue-pagination sue-pagination-small sue-pagination-mini css-var-test-id"
   >
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -2714,7 +2714,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       tabindex="0"
       title="1"
     >
@@ -2725,7 +2725,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -2736,7 +2736,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -2747,7 +2747,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -2758,7 +2758,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5"
+      class="sue-pagination-item sue-pagination-item-5"
       tabindex="0"
       title="5"
     >
@@ -2770,18 +2770,18 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -2801,13 +2801,13 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-sm sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -2817,7 +2817,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -2825,11 +2825,11 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -2849,7 +2849,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-pagination-options-quick-jumper"
+        class="sue-pagination-options-quick-jumper"
       >
         Go to
         <input
@@ -2862,27 +2862,27 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
   </ul>
   <ul
-    class="ant-pagination ant-pagination-small ant-pagination-mini css-var-test-id"
+    class="sue-pagination sue-pagination-small sue-pagination-mini css-var-test-id"
   >
     <li
-      class="ant-pagination-total-text"
+      class="sue-pagination-total-text"
     >
       Total 50 items
     </li>
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -2902,7 +2902,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       tabindex="0"
       title="1"
     >
@@ -2913,7 +2913,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -2924,7 +2924,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -2935,7 +2935,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -2946,7 +2946,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5"
+      class="sue-pagination-item sue-pagination-item-5"
       tabindex="0"
       title="5"
     >
@@ -2958,18 +2958,18 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -2990,27 +2990,27 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
   </ul>
   <ul
-    class="ant-pagination ant-pagination-small ant-pagination-mini css-var-test-id ant-pagination-disabled"
+    class="sue-pagination sue-pagination-small sue-pagination-mini css-var-test-id sue-pagination-disabled"
   >
     <li
-      class="ant-pagination-total-text"
+      class="sue-pagination-total-text"
     >
       Total 50 items
     </li>
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -3030,7 +3030,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       tabindex="0"
       title="1"
     >
@@ -3041,7 +3041,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -3052,7 +3052,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -3063,7 +3063,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -3074,7 +3074,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5"
+      class="sue-pagination-item sue-pagination-item-5"
       tabindex="0"
       title="5"
     >
@@ -3086,18 +3086,18 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -3117,13 +3117,13 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled ant-select-show-search"
+        class="sue-select sue-select-sm sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -3133,7 +3133,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             disabled=""
             id="test-id"
             role="combobox"
@@ -3142,11 +3142,11 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -3166,7 +3166,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-pagination-options-quick-jumper"
+        class="sue-pagination-options-quick-jumper"
       >
         Go to
         <input
@@ -3180,38 +3180,38 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
   </ul>
   <div
-    class="ant-divider css-var-test-id ant-divider-horizontal ant-divider-with-text ant-divider-with-text-start"
+    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
   >
     <div
-      class="ant-divider-rail ant-divider-rail-start"
+      class="sue-divider-rail sue-divider-rail-start"
     />
     <span
-      class="ant-divider-inner-text"
+      class="sue-divider-inner-text"
     >
       Large
     </span>
     <div
-      class="ant-divider-rail ant-divider-rail-end"
+      class="sue-divider-rail sue-divider-rail-end"
     />
   </div>
   <ul
-    class="ant-pagination ant-pagination-large css-var-test-id"
+    class="sue-pagination sue-pagination-large css-var-test-id"
   >
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -3231,7 +3231,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       tabindex="0"
       title="1"
     >
@@ -3242,7 +3242,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -3253,7 +3253,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -3264,7 +3264,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -3275,7 +3275,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5"
+      class="sue-pagination-item sue-pagination-item-5"
       tabindex="0"
       title="5"
     >
@@ -3287,18 +3287,18 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -3319,22 +3319,22 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
   </ul>
   <ul
-    class="ant-pagination ant-pagination-large css-var-test-id"
+    class="sue-pagination sue-pagination-large css-var-test-id"
   >
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -3354,7 +3354,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       tabindex="0"
       title="1"
     >
@@ -3365,7 +3365,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -3376,7 +3376,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -3387,7 +3387,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -3398,7 +3398,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5"
+      class="sue-pagination-item sue-pagination-item-5"
       tabindex="0"
       title="5"
     >
@@ -3410,18 +3410,18 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -3441,13 +3441,13 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-lg ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-lg sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -3457,7 +3457,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -3465,11 +3465,11 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -3489,7 +3489,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-pagination-options-quick-jumper"
+        class="sue-pagination-options-quick-jumper"
       >
         Go to
         <input
@@ -3502,27 +3502,27 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
   </ul>
   <ul
-    class="ant-pagination ant-pagination-large css-var-test-id"
+    class="sue-pagination sue-pagination-large css-var-test-id"
   >
     <li
-      class="ant-pagination-total-text"
+      class="sue-pagination-total-text"
     >
       Total 50 items
     </li>
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -3542,7 +3542,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       tabindex="0"
       title="1"
     >
@@ -3553,7 +3553,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -3564,7 +3564,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -3575,7 +3575,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -3586,7 +3586,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5"
+      class="sue-pagination-item sue-pagination-item-5"
       tabindex="0"
       title="5"
     >
@@ -3598,18 +3598,18 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -3630,27 +3630,27 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
   </ul>
   <ul
-    class="ant-pagination ant-pagination-large css-var-test-id ant-pagination-disabled"
+    class="sue-pagination sue-pagination-large css-var-test-id sue-pagination-disabled"
   >
     <li
-      class="ant-pagination-total-text"
+      class="sue-pagination-total-text"
     >
       Total 50 items
     </li>
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -3670,7 +3670,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       tabindex="0"
       title="1"
     >
@@ -3681,7 +3681,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -3692,7 +3692,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -3703,7 +3703,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -3714,7 +3714,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5"
+      class="sue-pagination-item sue-pagination-item-5"
       tabindex="0"
       title="5"
     >
@@ -3726,18 +3726,18 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -3757,13 +3757,13 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-lg ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled ant-select-show-search"
+        class="sue-select sue-select-lg sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -3773,7 +3773,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             disabled=""
             id="test-id"
             role="combobox"
@@ -3782,11 +3782,11 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -3806,7 +3806,7 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
         </div>
       </div>
       <div
-        class="ant-pagination-options-quick-jumper"
+        class="sue-pagination-options-quick-jumper"
       >
         Go to
         <input
@@ -3824,22 +3824,22 @@ exports[`renders components/pagination/demo/mini.tsx correctly 1`] = `
 
 exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
 <ul
-  class="ant-pagination css-var-test-id"
+  class="sue-pagination css-var-test-id"
 >
   <li
     aria-disabled="false"
-    class="ant-pagination-prev"
+    class="sue-pagination-prev"
     tabindex="0"
     title="Previous Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="left"
-        class="anticon anticon-left"
+        class="sue-icon sue-icon-left"
         role="img"
       >
         <svg
@@ -3859,7 +3859,7 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
     </button>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-1"
+    class="sue-pagination-item sue-pagination-item-1"
     tabindex="0"
     title="1"
   >
@@ -3870,19 +3870,19 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-jump-prev ant-pagination-jump-prev-custom-icon"
+    class="sue-pagination-jump-prev sue-pagination-jump-prev-custom-icon"
     tabindex="0"
     title="Previous 5 Pages"
   >
     <a
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
     >
       <div
-        class="ant-pagination-item-container"
+        class="sue-pagination-item-container"
       >
         <span
           aria-label="double-left"
-          class="anticon anticon-double-left ant-pagination-item-link-icon"
+          class="sue-icon sue-icon-double-left sue-pagination-item-link-icon"
           role="img"
         >
           <svg
@@ -3900,11 +3900,11 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-pagination-item-ellipsis"
+          class="sue-pagination-item-ellipsis"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -3926,7 +3926,7 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-5 ant-pagination-item-after-jump-prev"
+    class="sue-pagination-item sue-pagination-item-5 sue-pagination-item-after-jump-prev"
     tabindex="0"
     title="5"
   >
@@ -3937,7 +3937,7 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-6 ant-pagination-item-active"
+    class="sue-pagination-item sue-pagination-item-6 sue-pagination-item-active"
     tabindex="0"
     title="6"
   >
@@ -3948,7 +3948,7 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-7 ant-pagination-item-before-jump-next"
+    class="sue-pagination-item sue-pagination-item-7 sue-pagination-item-before-jump-next"
     tabindex="0"
     title="7"
   >
@@ -3959,19 +3959,19 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-jump-next ant-pagination-jump-next-custom-icon"
+    class="sue-pagination-jump-next sue-pagination-jump-next-custom-icon"
     tabindex="0"
     title="Next 5 Pages"
   >
     <a
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
     >
       <div
-        class="ant-pagination-item-container"
+        class="sue-pagination-item-container"
       >
         <span
           aria-label="double-right"
-          class="anticon anticon-double-right ant-pagination-item-link-icon"
+          class="sue-icon sue-icon-double-right sue-pagination-item-link-icon"
           role="img"
         >
           <svg
@@ -3989,11 +3989,11 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
           </svg>
         </span>
         <span
-          class="ant-pagination-item-ellipsis"
+          class="sue-pagination-item-ellipsis"
         >
           <span
             aria-label="ellipsis"
-            class="anticon anticon-ellipsis"
+            class="sue-icon sue-icon-ellipsis"
             role="img"
           >
             <svg
@@ -4015,7 +4015,7 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
     </a>
   </li>
   <li
-    class="ant-pagination-item ant-pagination-item-50"
+    class="sue-pagination-item sue-pagination-item-50"
     tabindex="0"
     title="50"
   >
@@ -4027,18 +4027,18 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
   </li>
   <li
     aria-disabled="false"
-    class="ant-pagination-next"
+    class="sue-pagination-next"
     tabindex="0"
     title="Next Page"
   >
     <button
-      class="ant-pagination-item-link"
+      class="sue-pagination-item-link"
       tabindex="-1"
       type="button"
     >
       <span
         aria-label="right"
-        class="anticon anticon-right"
+        class="sue-icon sue-icon-right"
         role="img"
       >
         <svg
@@ -4058,13 +4058,13 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
     </button>
   </li>
   <li
-    class="ant-pagination-options"
+    class="sue-pagination-options"
   >
     <div
-      class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+      class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
     >
       <div
-        class="ant-select-content ant-select-content-has-value"
+        class="sue-select-content sue-select-content-has-value"
         title="10 / page"
       >
         10 / page
@@ -4074,7 +4074,7 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
           aria-haspopup="listbox"
           aria-label="Page Size"
           autocomplete="new-password"
-          class="ant-select-input"
+          class="sue-select-input"
           id="test-id"
           role="combobox"
           type="text"
@@ -4082,11 +4082,11 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
         />
       </div>
       <div
-        class="ant-select-suffix"
+        class="sue-select-suffix"
       >
         <span
           aria-label="down"
-          class="anticon anticon-down"
+          class="sue-icon sue-icon-down"
           role="img"
         >
           <svg
@@ -4112,22 +4112,22 @@ exports[`renders components/pagination/demo/more.tsx correctly 1`] = `
 exports[`renders components/pagination/demo/simple.tsx correctly 1`] = `
 Array [
   <ul
-    class="ant-pagination css-var-test-id ant-pagination-simple"
+    class="sue-pagination css-var-test-id sue-pagination-simple"
   >
     <li
       aria-disabled="false"
-      class="ant-pagination-prev"
+      class="sue-pagination-prev"
       tabindex="0"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -4147,7 +4147,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-simple-pager"
+      class="sue-pagination-simple-pager"
       title="2/5"
     >
       <input
@@ -4157,7 +4157,7 @@ Array [
         value="2"
       />
       <span
-        class="ant-pagination-slash"
+        class="sue-pagination-slash"
       >
         /
       </span>
@@ -4165,18 +4165,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -4198,22 +4198,22 @@ Array [
   </ul>,
   <br />,
   <ul
-    class="ant-pagination css-var-test-id ant-pagination-simple"
+    class="sue-pagination css-var-test-id sue-pagination-simple"
   >
     <li
       aria-disabled="false"
-      class="ant-pagination-prev"
+      class="sue-pagination-prev"
       tabindex="0"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -4233,12 +4233,12 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-simple-pager"
+      class="sue-pagination-simple-pager"
       title="2/5"
     >
       2
       <span
-        class="ant-pagination-slash"
+        class="sue-pagination-slash"
       >
         /
       </span>
@@ -4246,18 +4246,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -4279,22 +4279,22 @@ Array [
   </ul>,
   <br />,
   <ul
-    class="ant-pagination css-var-test-id ant-pagination-simple ant-pagination-disabled"
+    class="sue-pagination css-var-test-id sue-pagination-simple sue-pagination-disabled"
   >
     <li
       aria-disabled="false"
-      class="ant-pagination-prev"
+      class="sue-pagination-prev"
       tabindex="0"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -4314,7 +4314,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-simple-pager"
+      class="sue-pagination-simple-pager"
       title="2/5"
     >
       <input
@@ -4325,7 +4325,7 @@ Array [
         value="2"
       />
       <span
-        class="ant-pagination-slash"
+        class="sue-pagination-slash"
       >
         /
       </span>
@@ -4333,18 +4333,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -4369,26 +4369,26 @@ Array [
 
 exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-medium ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <ul
-    class="ant-pagination acss-8de2dl css-var-test-id"
+    class="sue-pagination acss-8de2dl css-var-test-id"
   >
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       style="border-radius:999px"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -4408,7 +4408,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       style="border-radius:999px"
       tabindex="0"
       title="1"
@@ -4420,7 +4420,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       style="border-radius:999px"
       tabindex="0"
       title="2"
@@ -4432,7 +4432,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       style="border-radius:999px"
       tabindex="0"
       title="3"
@@ -4444,7 +4444,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       style="border-radius:999px"
       tabindex="0"
       title="4"
@@ -4456,7 +4456,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5 ant-pagination-item-before-jump-next"
+      class="sue-pagination-item sue-pagination-item-5 sue-pagination-item-before-jump-next"
       style="border-radius:999px"
       tabindex="0"
       title="5"
@@ -4468,19 +4468,19 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-jump-next ant-pagination-jump-next-custom-icon"
+      class="sue-pagination-jump-next sue-pagination-jump-next-custom-icon"
       tabindex="0"
       title="Next 5 Pages"
     >
       <a
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
       >
         <div
-          class="ant-pagination-item-container"
+          class="sue-pagination-item-container"
         >
           <span
             aria-label="double-right"
-            class="anticon anticon-double-right ant-pagination-item-link-icon"
+            class="sue-icon sue-icon-double-right sue-pagination-item-link-icon"
             role="img"
           >
             <svg
@@ -4498,11 +4498,11 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
             </svg>
           </span>
           <span
-            class="ant-pagination-item-ellipsis"
+            class="sue-pagination-item-ellipsis"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -4524,7 +4524,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-50"
+      class="sue-pagination-item sue-pagination-item-50"
       style="border-radius:999px"
       tabindex="0"
       title="50"
@@ -4537,19 +4537,19 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       style="border-radius:999px"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -4569,13 +4569,13 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -4585,7 +4585,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -4593,11 +4593,11 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -4619,23 +4619,23 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
     </li>
   </ul>
   <ul
-    class="ant-pagination ant-pagination-small ant-pagination-mini acss-8de2dl css-var-test-id"
+    class="sue-pagination sue-pagination-small sue-pagination-mini acss-8de2dl css-var-test-id"
   >
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       style="background-color:rgba(200, 200, 200, 0.3);margin-inline-end:4px"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -4655,7 +4655,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       style="background-color:rgba(200, 200, 200, 0.3);margin-inline-end:4px"
       tabindex="0"
       title="1"
@@ -4667,7 +4667,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       style="background-color:rgba(200, 200, 200, 0.3);margin-inline-end:4px"
       tabindex="0"
       title="2"
@@ -4679,7 +4679,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       style="background-color:rgba(200, 200, 200, 0.3);margin-inline-end:4px"
       tabindex="0"
       title="3"
@@ -4691,7 +4691,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       style="background-color:rgba(200, 200, 200, 0.3);margin-inline-end:4px"
       tabindex="0"
       title="4"
@@ -4703,7 +4703,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5 ant-pagination-item-before-jump-next"
+      class="sue-pagination-item sue-pagination-item-5 sue-pagination-item-before-jump-next"
       style="background-color:rgba(200, 200, 200, 0.3);margin-inline-end:4px"
       tabindex="0"
       title="5"
@@ -4715,19 +4715,19 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-jump-next ant-pagination-jump-next-custom-icon"
+      class="sue-pagination-jump-next sue-pagination-jump-next-custom-icon"
       tabindex="0"
       title="Next 5 Pages"
     >
       <a
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
       >
         <div
-          class="ant-pagination-item-container"
+          class="sue-pagination-item-container"
         >
           <span
             aria-label="double-right"
-            class="anticon anticon-double-right ant-pagination-item-link-icon"
+            class="sue-icon sue-icon-double-right sue-pagination-item-link-icon"
             role="img"
           >
             <svg
@@ -4745,11 +4745,11 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
             </svg>
           </span>
           <span
-            class="ant-pagination-item-ellipsis"
+            class="sue-pagination-item-ellipsis"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -4771,7 +4771,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-50"
+      class="sue-pagination-item sue-pagination-item-50"
       style="background-color:rgba(200, 200, 200, 0.3);margin-inline-end:4px"
       tabindex="0"
       title="50"
@@ -4784,19 +4784,19 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       style="background-color:rgba(200, 200, 200, 0.3);margin-inline-end:4px"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -4816,13 +4816,13 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-sm sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -4832,7 +4832,7 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -4840,11 +4840,11 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -4871,27 +4871,27 @@ exports[`renders components/pagination/demo/style-class.tsx correctly 1`] = `
 exports[`renders components/pagination/demo/total.tsx correctly 1`] = `
 Array [
   <ul
-    class="ant-pagination css-var-test-id"
+    class="sue-pagination css-var-test-id"
   >
     <li
-      class="ant-pagination-total-text"
+      class="sue-pagination-total-text"
     >
       Total 85 items
     </li>
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -4911,7 +4911,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       tabindex="0"
       title="1"
     >
@@ -4922,7 +4922,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -4933,7 +4933,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -4944,7 +4944,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -4955,7 +4955,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5"
+      class="sue-pagination-item sue-pagination-item-5"
       tabindex="0"
       title="5"
     >
@@ -4967,18 +4967,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -4998,13 +4998,13 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="20 / page"
         >
           20 / page
@@ -5014,7 +5014,7 @@ Array [
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -5022,11 +5022,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -5049,27 +5049,27 @@ Array [
   </ul>,
   <br />,
   <ul
-    class="ant-pagination css-var-test-id"
+    class="sue-pagination css-var-test-id"
   >
     <li
-      class="ant-pagination-total-text"
+      class="sue-pagination-total-text"
     >
       1-20 of 85 items
     </li>
     <li
       aria-disabled="true"
-      class="ant-pagination-prev ant-pagination-disabled"
+      class="sue-pagination-prev sue-pagination-disabled"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -5089,7 +5089,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
       tabindex="0"
       title="1"
     >
@@ -5100,7 +5100,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -5111,7 +5111,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3"
+      class="sue-pagination-item sue-pagination-item-3"
       tabindex="0"
       title="3"
     >
@@ -5122,7 +5122,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -5133,7 +5133,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5"
+      class="sue-pagination-item sue-pagination-item-5"
       tabindex="0"
       title="5"
     >
@@ -5145,18 +5145,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -5176,13 +5176,13 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="20 / page"
         >
           20 / page
@@ -5192,7 +5192,7 @@ Array [
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -5200,11 +5200,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -5230,35 +5230,35 @@ Array [
 
 exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
 <div
-  class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-middle ant-flex-vertical"
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-middle sue-flex-vertical"
 >
   <div
-    class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+    class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
   >
     <span
-      class="ant-typography css-var-test-id"
+      class="sue-typography css-var-test-id"
     >
       <code>
         outlined
       </code>
     </span>
     <ul
-      class="ant-pagination css-var-test-id"
+      class="sue-pagination css-var-test-id"
     >
       <li
         aria-disabled="false"
-        class="ant-pagination-prev"
+        class="sue-pagination-prev"
         tabindex="0"
         title="Previous Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="left"
-            class="anticon anticon-left"
+            class="sue-icon sue-icon-left"
             role="img"
           >
             <svg
@@ -5278,7 +5278,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </button>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-1"
+        class="sue-pagination-item sue-pagination-item-1"
         tabindex="0"
         title="1"
       >
@@ -5289,7 +5289,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-2 ant-pagination-item-active"
+        class="sue-pagination-item sue-pagination-item-2 sue-pagination-item-active"
         tabindex="0"
         title="2"
       >
@@ -5300,7 +5300,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-3"
+        class="sue-pagination-item sue-pagination-item-3"
         tabindex="0"
         title="3"
       >
@@ -5311,7 +5311,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-4"
+        class="sue-pagination-item sue-pagination-item-4"
         tabindex="0"
         title="4"
       >
@@ -5322,7 +5322,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-5"
+        class="sue-pagination-item sue-pagination-item-5"
         tabindex="0"
         title="5"
       >
@@ -5334,18 +5334,18 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
       </li>
       <li
         aria-disabled="false"
-        class="ant-pagination-next"
+        class="sue-pagination-next"
         tabindex="0"
         title="Next Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="right"
-            class="anticon anticon-right"
+            class="sue-icon sue-icon-right"
             role="img"
           >
             <svg
@@ -5365,10 +5365,10 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </button>
       </li>
       <li
-        class="ant-pagination-options"
+        class="sue-pagination-options"
       >
         <div
-          class="ant-pagination-options-quick-jumper"
+          class="sue-pagination-options-quick-jumper"
         >
           Go to
           <input
@@ -5381,22 +5381,22 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
       </li>
     </ul>
     <ul
-      class="ant-pagination css-var-test-id ant-pagination-simple"
+      class="sue-pagination css-var-test-id sue-pagination-simple"
     >
       <li
         aria-disabled="false"
-        class="ant-pagination-prev"
+        class="sue-pagination-prev"
         tabindex="0"
         title="Previous Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="left"
-            class="anticon anticon-left"
+            class="sue-icon sue-icon-left"
             role="img"
           >
             <svg
@@ -5416,7 +5416,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </button>
       </li>
       <li
-        class="ant-pagination-simple-pager"
+        class="sue-pagination-simple-pager"
         title="2/5"
       >
         <input
@@ -5426,7 +5426,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
           value="2"
         />
         <span
-          class="ant-pagination-slash"
+          class="sue-pagination-slash"
         >
           /
         </span>
@@ -5434,18 +5434,18 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
       </li>
       <li
         aria-disabled="false"
-        class="ant-pagination-next"
+        class="sue-pagination-next"
         tabindex="0"
         title="Next Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="right"
-            class="anticon anticon-right"
+            class="sue-icon sue-icon-right"
             role="img"
           >
             <svg
@@ -5467,32 +5467,32 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
     </ul>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+    class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
   >
     <span
-      class="ant-typography css-var-test-id"
+      class="sue-typography css-var-test-id"
     >
       <code>
         filled
       </code>
     </span>
     <ul
-      class="ant-pagination ant-pagination-filled css-var-test-id"
+      class="sue-pagination sue-pagination-filled css-var-test-id"
     >
       <li
         aria-disabled="false"
-        class="ant-pagination-prev"
+        class="sue-pagination-prev"
         tabindex="0"
         title="Previous Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="left"
-            class="anticon anticon-left"
+            class="sue-icon sue-icon-left"
             role="img"
           >
             <svg
@@ -5512,7 +5512,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </button>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-1"
+        class="sue-pagination-item sue-pagination-item-1"
         tabindex="0"
         title="1"
       >
@@ -5523,7 +5523,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-2 ant-pagination-item-active"
+        class="sue-pagination-item sue-pagination-item-2 sue-pagination-item-active"
         tabindex="0"
         title="2"
       >
@@ -5534,7 +5534,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-3"
+        class="sue-pagination-item sue-pagination-item-3"
         tabindex="0"
         title="3"
       >
@@ -5545,7 +5545,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-4"
+        class="sue-pagination-item sue-pagination-item-4"
         tabindex="0"
         title="4"
       >
@@ -5556,7 +5556,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-5"
+        class="sue-pagination-item sue-pagination-item-5"
         tabindex="0"
         title="5"
       >
@@ -5568,18 +5568,18 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
       </li>
       <li
         aria-disabled="false"
-        class="ant-pagination-next"
+        class="sue-pagination-next"
         tabindex="0"
         title="Next Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="right"
-            class="anticon anticon-right"
+            class="sue-icon sue-icon-right"
             role="img"
           >
             <svg
@@ -5599,10 +5599,10 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </button>
       </li>
       <li
-        class="ant-pagination-options"
+        class="sue-pagination-options"
       >
         <div
-          class="ant-pagination-options-quick-jumper"
+          class="sue-pagination-options-quick-jumper"
         >
           Go to
           <input
@@ -5615,22 +5615,22 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
       </li>
     </ul>
     <ul
-      class="ant-pagination ant-pagination-filled css-var-test-id ant-pagination-simple"
+      class="sue-pagination sue-pagination-filled css-var-test-id sue-pagination-simple"
     >
       <li
         aria-disabled="false"
-        class="ant-pagination-prev"
+        class="sue-pagination-prev"
         tabindex="0"
         title="Previous Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="left"
-            class="anticon anticon-left"
+            class="sue-icon sue-icon-left"
             role="img"
           >
             <svg
@@ -5650,7 +5650,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </button>
       </li>
       <li
-        class="ant-pagination-simple-pager"
+        class="sue-pagination-simple-pager"
         title="2/5"
       >
         <input
@@ -5660,7 +5660,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
           value="2"
         />
         <span
-          class="ant-pagination-slash"
+          class="sue-pagination-slash"
         >
           /
         </span>
@@ -5668,18 +5668,18 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
       </li>
       <li
         aria-disabled="false"
-        class="ant-pagination-next"
+        class="sue-pagination-next"
         tabindex="0"
         title="Next Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="right"
-            class="anticon anticon-right"
+            class="sue-icon sue-icon-right"
             role="img"
           >
             <svg
@@ -5701,32 +5701,32 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
     </ul>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+    class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
   >
     <span
-      class="ant-typography css-var-test-id"
+      class="sue-typography css-var-test-id"
     >
       <code>
         borderless
       </code>
     </span>
     <ul
-      class="ant-pagination ant-pagination-borderless css-var-test-id"
+      class="sue-pagination sue-pagination-borderless css-var-test-id"
     >
       <li
         aria-disabled="false"
-        class="ant-pagination-prev"
+        class="sue-pagination-prev"
         tabindex="0"
         title="Previous Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="left"
-            class="anticon anticon-left"
+            class="sue-icon sue-icon-left"
             role="img"
           >
             <svg
@@ -5746,7 +5746,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </button>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-1"
+        class="sue-pagination-item sue-pagination-item-1"
         tabindex="0"
         title="1"
       >
@@ -5757,7 +5757,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-2 ant-pagination-item-active"
+        class="sue-pagination-item sue-pagination-item-2 sue-pagination-item-active"
         tabindex="0"
         title="2"
       >
@@ -5768,7 +5768,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-3"
+        class="sue-pagination-item sue-pagination-item-3"
         tabindex="0"
         title="3"
       >
@@ -5779,7 +5779,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-4"
+        class="sue-pagination-item sue-pagination-item-4"
         tabindex="0"
         title="4"
       >
@@ -5790,7 +5790,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-5"
+        class="sue-pagination-item sue-pagination-item-5"
         tabindex="0"
         title="5"
       >
@@ -5802,18 +5802,18 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
       </li>
       <li
         aria-disabled="false"
-        class="ant-pagination-next"
+        class="sue-pagination-next"
         tabindex="0"
         title="Next Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="right"
-            class="anticon anticon-right"
+            class="sue-icon sue-icon-right"
             role="img"
           >
             <svg
@@ -5833,10 +5833,10 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </button>
       </li>
       <li
-        class="ant-pagination-options"
+        class="sue-pagination-options"
       >
         <div
-          class="ant-pagination-options-quick-jumper"
+          class="sue-pagination-options-quick-jumper"
         >
           Go to
           <input
@@ -5849,22 +5849,22 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
       </li>
     </ul>
     <ul
-      class="ant-pagination ant-pagination-borderless css-var-test-id ant-pagination-simple"
+      class="sue-pagination sue-pagination-borderless css-var-test-id sue-pagination-simple"
     >
       <li
         aria-disabled="false"
-        class="ant-pagination-prev"
+        class="sue-pagination-prev"
         tabindex="0"
         title="Previous Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="left"
-            class="anticon anticon-left"
+            class="sue-icon sue-icon-left"
             role="img"
           >
             <svg
@@ -5884,7 +5884,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </button>
       </li>
       <li
-        class="ant-pagination-simple-pager"
+        class="sue-pagination-simple-pager"
         title="2/5"
       >
         <input
@@ -5894,7 +5894,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
           value="2"
         />
         <span
-          class="ant-pagination-slash"
+          class="sue-pagination-slash"
         >
           /
         </span>
@@ -5902,18 +5902,18 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
       </li>
       <li
         aria-disabled="false"
-        class="ant-pagination-next"
+        class="sue-pagination-next"
         tabindex="0"
         title="Next Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="right"
-            class="anticon anticon-right"
+            class="sue-icon sue-icon-right"
             role="img"
           >
             <svg
@@ -5935,32 +5935,32 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
     </ul>
   </div>
   <div
-    class="ant-flex css-var-test-id ant-flex-align-stretch ant-flex-gap-small ant-flex-vertical"
+    class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
   >
     <span
-      class="ant-typography css-var-test-id"
+      class="sue-typography css-var-test-id"
     >
       <code>
         underlined
       </code>
     </span>
     <ul
-      class="ant-pagination ant-pagination-underlined css-var-test-id"
+      class="sue-pagination sue-pagination-underlined css-var-test-id"
     >
       <li
         aria-disabled="false"
-        class="ant-pagination-prev"
+        class="sue-pagination-prev"
         tabindex="0"
         title="Previous Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="left"
-            class="anticon anticon-left"
+            class="sue-icon sue-icon-left"
             role="img"
           >
             <svg
@@ -5980,7 +5980,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </button>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-1"
+        class="sue-pagination-item sue-pagination-item-1"
         tabindex="0"
         title="1"
       >
@@ -5991,7 +5991,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-2 ant-pagination-item-active"
+        class="sue-pagination-item sue-pagination-item-2 sue-pagination-item-active"
         tabindex="0"
         title="2"
       >
@@ -6002,7 +6002,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-3"
+        class="sue-pagination-item sue-pagination-item-3"
         tabindex="0"
         title="3"
       >
@@ -6013,7 +6013,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-4"
+        class="sue-pagination-item sue-pagination-item-4"
         tabindex="0"
         title="4"
       >
@@ -6024,7 +6024,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </a>
       </li>
       <li
-        class="ant-pagination-item ant-pagination-item-5"
+        class="sue-pagination-item sue-pagination-item-5"
         tabindex="0"
         title="5"
       >
@@ -6036,18 +6036,18 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
       </li>
       <li
         aria-disabled="false"
-        class="ant-pagination-next"
+        class="sue-pagination-next"
         tabindex="0"
         title="Next Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="right"
-            class="anticon anticon-right"
+            class="sue-icon sue-icon-right"
             role="img"
           >
             <svg
@@ -6067,10 +6067,10 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </button>
       </li>
       <li
-        class="ant-pagination-options"
+        class="sue-pagination-options"
       >
         <div
-          class="ant-pagination-options-quick-jumper"
+          class="sue-pagination-options-quick-jumper"
         >
           Go to
           <input
@@ -6083,22 +6083,22 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
       </li>
     </ul>
     <ul
-      class="ant-pagination ant-pagination-underlined css-var-test-id ant-pagination-simple"
+      class="sue-pagination sue-pagination-underlined css-var-test-id sue-pagination-simple"
     >
       <li
         aria-disabled="false"
-        class="ant-pagination-prev"
+        class="sue-pagination-prev"
         tabindex="0"
         title="Previous Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="left"
-            class="anticon anticon-left"
+            class="sue-icon sue-icon-left"
             role="img"
           >
             <svg
@@ -6118,7 +6118,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
         </button>
       </li>
       <li
-        class="ant-pagination-simple-pager"
+        class="sue-pagination-simple-pager"
         title="2/5"
       >
         <input
@@ -6128,7 +6128,7 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
           value="2"
         />
         <span
-          class="ant-pagination-slash"
+          class="sue-pagination-slash"
         >
           /
         </span>
@@ -6136,18 +6136,18 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
       </li>
       <li
         aria-disabled="false"
-        class="ant-pagination-next"
+        class="sue-pagination-next"
         tabindex="0"
         title="Next Page"
       >
         <button
-          class="ant-pagination-item-link"
+          class="sue-pagination-item-link"
           tabindex="-1"
           type="button"
         >
           <span
             aria-label="right"
-            class="anticon anticon-right"
+            class="sue-icon sue-icon-right"
             role="img"
           >
             <svg
@@ -6174,22 +6174,22 @@ exports[`renders components/pagination/demo/variant-debug.tsx correctly 1`] = `
 exports[`renders components/pagination/demo/wireframe.tsx correctly 1`] = `
 Array [
   <ul
-    class="ant-pagination ant-pagination-bordered css-var-test-id"
+    class="sue-pagination sue-pagination-bordered css-var-test-id"
   >
     <li
       aria-disabled="false"
-      class="ant-pagination-prev"
+      class="sue-pagination-prev"
       tabindex="0"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -6209,7 +6209,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1"
+      class="sue-pagination-item sue-pagination-item-1"
       tabindex="0"
       title="1"
     >
@@ -6220,7 +6220,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -6231,7 +6231,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-3 sue-pagination-item-active"
       tabindex="0"
       title="3"
     >
@@ -6242,7 +6242,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -6253,7 +6253,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5 ant-pagination-item-before-jump-next"
+      class="sue-pagination-item sue-pagination-item-5 sue-pagination-item-before-jump-next"
       tabindex="0"
       title="5"
     >
@@ -6264,19 +6264,19 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-jump-next ant-pagination-jump-next-custom-icon"
+      class="sue-pagination-jump-next sue-pagination-jump-next-custom-icon"
       tabindex="0"
       title="Next 5 Pages"
     >
       <a
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
       >
         <div
-          class="ant-pagination-item-container"
+          class="sue-pagination-item-container"
         >
           <span
             aria-label="double-right"
-            class="anticon anticon-double-right ant-pagination-item-link-icon"
+            class="sue-icon sue-icon-double-right sue-pagination-item-link-icon"
             role="img"
           >
             <svg
@@ -6294,11 +6294,11 @@ Array [
             </svg>
           </span>
           <span
-            class="ant-pagination-item-ellipsis"
+            class="sue-pagination-item-ellipsis"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -6320,7 +6320,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-50"
+      class="sue-pagination-item sue-pagination-item-50"
       tabindex="0"
       title="50"
     >
@@ -6332,18 +6332,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -6363,13 +6363,13 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -6379,7 +6379,7 @@ Array [
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -6387,11 +6387,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -6414,22 +6414,22 @@ Array [
   </ul>,
   <br />,
   <ul
-    class="ant-pagination ant-pagination-bordered css-var-test-id ant-pagination-disabled"
+    class="sue-pagination sue-pagination-bordered css-var-test-id sue-pagination-disabled"
   >
     <li
       aria-disabled="false"
-      class="ant-pagination-prev"
+      class="sue-pagination-prev"
       tabindex="0"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -6449,7 +6449,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1"
+      class="sue-pagination-item sue-pagination-item-1"
       tabindex="0"
       title="1"
     >
@@ -6460,7 +6460,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-2"
+      class="sue-pagination-item sue-pagination-item-2"
       tabindex="0"
       title="2"
     >
@@ -6471,7 +6471,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-3 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-3 sue-pagination-item-active"
       tabindex="0"
       title="3"
     >
@@ -6482,7 +6482,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-4"
+      class="sue-pagination-item sue-pagination-item-4"
       tabindex="0"
       title="4"
     >
@@ -6493,7 +6493,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-5 ant-pagination-item-before-jump-next"
+      class="sue-pagination-item sue-pagination-item-5 sue-pagination-item-before-jump-next"
       tabindex="0"
       title="5"
     >
@@ -6504,19 +6504,19 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-jump-next ant-pagination-jump-next-custom-icon"
+      class="sue-pagination-jump-next sue-pagination-jump-next-custom-icon"
       tabindex="0"
       title="Next 5 Pages"
     >
       <a
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
       >
         <div
-          class="ant-pagination-item-container"
+          class="sue-pagination-item-container"
         >
           <span
             aria-label="double-right"
-            class="anticon anticon-double-right ant-pagination-item-link-icon"
+            class="sue-icon sue-icon-double-right sue-pagination-item-link-icon"
             role="img"
           >
             <svg
@@ -6534,11 +6534,11 @@ Array [
             </svg>
           </span>
           <span
-            class="ant-pagination-item-ellipsis"
+            class="sue-pagination-item-ellipsis"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -6560,7 +6560,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-50"
+      class="sue-pagination-item sue-pagination-item-50"
       tabindex="0"
       title="50"
     >
@@ -6572,18 +6572,18 @@ Array [
     </li>
     <li
       aria-disabled="false"
-      class="ant-pagination-next"
+      class="sue-pagination-next"
       tabindex="0"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -6603,13 +6603,13 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled ant-select-show-search"
+        class="sue-select sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -6619,7 +6619,7 @@ Array [
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             disabled=""
             id="test-id"
             role="combobox"
@@ -6628,11 +6628,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -6655,22 +6655,22 @@ Array [
   </ul>,
   <br />,
   <ul
-    class="ant-pagination ant-pagination-small ant-pagination-mini ant-pagination-bordered css-var-test-id"
+    class="sue-pagination sue-pagination-small sue-pagination-mini sue-pagination-bordered css-var-test-id"
   >
     <li
       aria-disabled="false"
-      class="ant-pagination-prev"
+      class="sue-pagination-prev"
       tabindex="0"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -6690,7 +6690,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1"
+      class="sue-pagination-item sue-pagination-item-1"
       tabindex="0"
       title="1"
     >
@@ -6701,19 +6701,19 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-jump-prev ant-pagination-jump-prev-custom-icon"
+      class="sue-pagination-jump-prev sue-pagination-jump-prev-custom-icon"
       tabindex="0"
       title="Previous 5 Pages"
     >
       <a
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
       >
         <div
-          class="ant-pagination-item-container"
+          class="sue-pagination-item-container"
         >
           <span
             aria-label="double-left"
-            class="anticon anticon-double-left ant-pagination-item-link-icon"
+            class="sue-icon sue-icon-double-left sue-pagination-item-link-icon"
             role="img"
           >
             <svg
@@ -6731,11 +6731,11 @@ Array [
             </svg>
           </span>
           <span
-            class="ant-pagination-item-ellipsis"
+            class="sue-pagination-item-ellipsis"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -6757,7 +6757,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-46 ant-pagination-item-after-jump-prev"
+      class="sue-pagination-item sue-pagination-item-46 sue-pagination-item-after-jump-prev"
       tabindex="0"
       title="46"
     >
@@ -6768,7 +6768,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-47"
+      class="sue-pagination-item sue-pagination-item-47"
       tabindex="0"
       title="47"
     >
@@ -6779,7 +6779,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-48"
+      class="sue-pagination-item sue-pagination-item-48"
       tabindex="0"
       title="48"
     >
@@ -6790,7 +6790,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-49"
+      class="sue-pagination-item sue-pagination-item-49"
       tabindex="0"
       title="49"
     >
@@ -6801,7 +6801,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-50 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-50 sue-pagination-item-active"
       tabindex="0"
       title="50"
     >
@@ -6813,18 +6813,18 @@ Array [
     </li>
     <li
       aria-disabled="true"
-      class="ant-pagination-next ant-pagination-disabled"
+      class="sue-pagination-next sue-pagination-disabled"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -6844,13 +6844,13 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-show-search"
+        class="sue-select sue-select-sm sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -6860,7 +6860,7 @@ Array [
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             id="test-id"
             role="combobox"
             type="text"
@@ -6868,11 +6868,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg
@@ -6895,22 +6895,22 @@ Array [
   </ul>,
   <br />,
   <ul
-    class="ant-pagination ant-pagination-small ant-pagination-mini ant-pagination-bordered css-var-test-id ant-pagination-disabled"
+    class="sue-pagination sue-pagination-small sue-pagination-mini sue-pagination-bordered css-var-test-id sue-pagination-disabled"
   >
     <li
       aria-disabled="false"
-      class="ant-pagination-prev"
+      class="sue-pagination-prev"
       tabindex="0"
       title="Previous Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="left"
-          class="anticon anticon-left"
+          class="sue-icon sue-icon-left"
           role="img"
         >
           <svg
@@ -6930,7 +6930,7 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-1"
+      class="sue-pagination-item sue-pagination-item-1"
       tabindex="0"
       title="1"
     >
@@ -6941,19 +6941,19 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-jump-prev ant-pagination-jump-prev-custom-icon"
+      class="sue-pagination-jump-prev sue-pagination-jump-prev-custom-icon"
       tabindex="0"
       title="Previous 5 Pages"
     >
       <a
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
       >
         <div
-          class="ant-pagination-item-container"
+          class="sue-pagination-item-container"
         >
           <span
             aria-label="double-left"
-            class="anticon anticon-double-left ant-pagination-item-link-icon"
+            class="sue-icon sue-icon-double-left sue-pagination-item-link-icon"
             role="img"
           >
             <svg
@@ -6971,11 +6971,11 @@ Array [
             </svg>
           </span>
           <span
-            class="ant-pagination-item-ellipsis"
+            class="sue-pagination-item-ellipsis"
           >
             <span
               aria-label="ellipsis"
-              class="anticon anticon-ellipsis"
+              class="sue-icon sue-icon-ellipsis"
               role="img"
             >
               <svg
@@ -6997,7 +6997,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-46 ant-pagination-item-after-jump-prev"
+      class="sue-pagination-item sue-pagination-item-46 sue-pagination-item-after-jump-prev"
       tabindex="0"
       title="46"
     >
@@ -7008,7 +7008,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-47"
+      class="sue-pagination-item sue-pagination-item-47"
       tabindex="0"
       title="47"
     >
@@ -7019,7 +7019,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-48"
+      class="sue-pagination-item sue-pagination-item-48"
       tabindex="0"
       title="48"
     >
@@ -7030,7 +7030,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-49"
+      class="sue-pagination-item sue-pagination-item-49"
       tabindex="0"
       title="49"
     >
@@ -7041,7 +7041,7 @@ Array [
       </a>
     </li>
     <li
-      class="ant-pagination-item ant-pagination-item-50 ant-pagination-item-active"
+      class="sue-pagination-item sue-pagination-item-50 sue-pagination-item-active"
       tabindex="0"
       title="50"
     >
@@ -7053,18 +7053,18 @@ Array [
     </li>
     <li
       aria-disabled="true"
-      class="ant-pagination-next ant-pagination-disabled"
+      class="sue-pagination-next sue-pagination-disabled"
       title="Next Page"
     >
       <button
-        class="ant-pagination-item-link"
+        class="sue-pagination-item-link"
         disabled=""
         tabindex="-1"
         type="button"
       >
         <span
           aria-label="right"
-          class="anticon anticon-right"
+          class="sue-icon sue-icon-right"
           role="img"
         >
           <svg
@@ -7084,13 +7084,13 @@ Array [
       </button>
     </li>
     <li
-      class="ant-pagination-options"
+      class="sue-pagination-options"
     >
       <div
-        class="ant-select ant-select-sm ant-select-outlined ant-pagination-options-size-changer-select ant-pagination-options-size-changer css-var-test-id ant-select-css-var ant-select-single ant-select-show-arrow ant-select-disabled ant-select-show-search"
+        class="sue-select sue-select-sm sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow sue-select-disabled sue-select-show-search"
       >
         <div
-          class="ant-select-content ant-select-content-has-value"
+          class="sue-select-content sue-select-content-has-value"
           title="10 / page"
         >
           10 / page
@@ -7100,7 +7100,7 @@ Array [
             aria-haspopup="listbox"
             aria-label="Page Size"
             autocomplete="new-password"
-            class="ant-select-input"
+            class="sue-select-input"
             disabled=""
             id="test-id"
             role="combobox"
@@ -7109,11 +7109,11 @@ Array [
           />
         </div>
         <div
-          class="ant-select-suffix"
+          class="sue-select-suffix"
         >
           <span
             aria-label="down"
-            class="anticon anticon-down"
+            class="sue-icon sue-icon-down"
             role="img"
           >
             <svg

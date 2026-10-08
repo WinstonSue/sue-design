@@ -25,7 +25,7 @@ const App: React.FC = () => {
         }}
         copyable
       >
-        {'Antdv Next, a design language for background applications, is refined by Ant UED Team.'.repeat(
+        {'Sue Design, a design language for background applications, is refined by Sue Design.'.repeat(
           20,
         )}
       </EditableParagraph>

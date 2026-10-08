@@ -18,7 +18,7 @@ describe('FloatButton', () => {
     expect(container.querySelector('button')).toBeTruthy();
   });
   it('should render <a> when href exist', () => {
-    const url = 'https://ant.design/index-cn';
+    const url = '/index-cn';
     const target = '_blank';
     const { container } = render(<FloatButton href={url} target={target} />);
     expect(container.querySelector('a')).toBeTruthy();
@@ -28,16 +28,16 @@ describe('FloatButton', () => {
   it('support type', () => {
     const [defaultType, primaryType] = ['default', 'primary'] as const;
     const { container, rerender } = render(<FloatButton type={defaultType} />);
-    expect(container.querySelector(`.ant-float-btn-${defaultType}`)).toBeTruthy();
+    expect(container.querySelector(`.sue-float-btn-${defaultType}`)).toBeTruthy();
     rerender(<FloatButton type={primaryType} />);
-    expect(container.querySelector(`.ant-float-btn-${primaryType}`)).toBeTruthy();
+    expect(container.querySelector(`.sue-float-btn-${primaryType}`)).toBeTruthy();
   });
   it('support shape', () => {
     const [defaultShape, squareShape] = ['circle', 'square'] as const;
     const { container, rerender } = render(<FloatButton shape={defaultShape} />);
-    expect(container.querySelector(`.ant-float-btn-${defaultShape}`)).toBeTruthy();
+    expect(container.querySelector(`.sue-float-btn-${defaultShape}`)).toBeTruthy();
     rerender(<FloatButton shape={squareShape} />);
-    expect(container.querySelector(`.ant-float-btn-${squareShape}`)).toBeTruthy();
+    expect(container.querySelector(`.sue-float-btn-${squareShape}`)).toBeTruthy();
   });
   it('support disabled', () => {
     const { container, rerender } = render(<FloatButton />);
@@ -57,7 +57,7 @@ describe('FloatButton', () => {
     const { container } = render(
       <FloatButton onClick={onClick} onMouseEnter={onMouseEnter} onMouseLeave={onMouseLeave} />,
     );
-    const element = container.querySelector('.ant-float-btn')!;
+    const element = container.querySelector('.sue-float-btn')!;
     fireEvent.click(element);
     expect(onClick).toHaveBeenCalled();
     fireEvent.mouseEnter(element);
@@ -69,7 +69,7 @@ describe('FloatButton', () => {
     const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
     render(<FloatButton content="test" shape="circle" />);
     expect(errSpy).toHaveBeenCalledWith(
-      'Warning: [antd: FloatButton] supported only when `shape` is `square`. Due to narrow space for text, short sentence is recommended.',
+      'Warning: [sue: FloatButton] supported only when `shape` is `square`. Due to narrow space for text, short sentence is recommended.',
     );
     errSpy.mockRestore();
   });
@@ -78,11 +78,11 @@ describe('FloatButton', () => {
     it('tooltip should support number `0`', async () => {
       jest.useFakeTimers();
       const { container } = render(<FloatButton tooltip={0} />);
-      fireEvent.mouseEnter(container.querySelector<HTMLDivElement>('.ant-float-btn')!);
+      fireEvent.mouseEnter(container.querySelector<HTMLDivElement>('.sue-float-btn')!);
       await waitFakeTimer();
       const element = container
-        .querySelector('.ant-tooltip')
-        ?.querySelector('.ant-tooltip-container');
+        .querySelector('.sue-tooltip')
+        ?.querySelector('.sue-tooltip-container');
       expect(element?.textContent).toBe('0');
       jest.clearAllTimers();
       jest.useRealTimers();
@@ -90,11 +90,11 @@ describe('FloatButton', () => {
     it('tooltip should support tooltipProps', async () => {
       jest.useFakeTimers();
       const { container } = render(<FloatButton tooltip={{ title: 'hi' }} />);
-      fireEvent.mouseEnter(container.querySelector<HTMLDivElement>('.ant-float-btn')!);
+      fireEvent.mouseEnter(container.querySelector<HTMLDivElement>('.sue-float-btn')!);
       await waitFakeTimer();
       const element = container
-        .querySelector('.ant-tooltip')
-        ?.querySelector('.ant-tooltip-container');
+        .querySelector('.sue-tooltip')
+        ?.querySelector('.sue-tooltip-container');
       expect(element?.textContent).toBe('hi');
       jest.clearAllTimers();
       jest.useRealTimers();
@@ -110,20 +110,20 @@ describe('FloatButton', () => {
 
   it('support badge number', () => {
     const { container } = render(<FloatButton badge={{ count: 10 }} />);
-    const badgeElement = container?.querySelector<HTMLSpanElement>('.ant-float-btn .ant-badge');
-    expect(badgeElement?.querySelector<HTMLElement>('.ant-badge-count')).toBeTruthy();
+    const badgeElement = container?.querySelector<HTMLSpanElement>('.sue-float-btn .sue-badge');
+    expect(badgeElement?.querySelector<HTMLElement>('.sue-badge-count')).toBeTruthy();
   });
 
   it('support badge dot', () => {
     const { container } = render(<FloatButton badge={{ dot: true }} />);
-    const badgeElement = container?.querySelector<HTMLSpanElement>('.ant-float-btn .ant-badge');
-    expect(badgeElement?.querySelector<HTMLElement>('.ant-badge-dot')).toBeTruthy();
+    const badgeElement = container?.querySelector<HTMLSpanElement>('.sue-float-btn .sue-badge');
+    expect(badgeElement?.querySelector<HTMLElement>('.sue-badge-dot')).toBeTruthy();
   });
 
   it('support button htmlType', () => {
     const type = 'submit';
     const { container } = render(<FloatButton htmlType={type} />);
-    const element = container?.querySelector<HTMLButtonElement>('.ant-float-btn');
+    const element = container?.querySelector<HTMLButtonElement>('.sue-float-btn');
     expect(element?.type).toBe(type);
   });
 });

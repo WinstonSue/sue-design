@@ -3,21 +3,21 @@
 exports[`Switch rtl render component should be rendered correctly in RTL direction 1`] = `
 <button
   aria-checked="false"
-  class="ant-switch ant-switch-rtl css-var-root"
+  class="sue-switch sue-switch-rtl css-var-root"
   role="switch"
   type="button"
 >
   <div
-    class="ant-switch-handle"
+    class="sue-switch-handle"
   />
   <span
-    class="ant-switch-inner"
+    class="sue-switch-inner"
   >
     <span
-      class="ant-switch-inner-checked"
+      class="sue-switch-inner-checked"
     />
     <span
-      class="ant-switch-inner-unchecked"
+      class="sue-switch-inner-unchecked"
     />
   </span>
 </button>

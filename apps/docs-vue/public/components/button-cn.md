@@ -4,7 +4,7 @@
 
 标记了一个（或封装一组）操作命令，响应用户点击行为，触发相应的业务逻辑。
 
-在 Antdv Next 中我们提供了五种按钮。
+在 Sue Design 中我们提供了五种按钮。
 
 - 🔵 主按钮：用于主行动点，一个操作区域只能有一个主按钮。
 - ⚪️ 默认按钮：用于没有主次之分的一组行动点。
@@ -242,7 +242,7 @@ import { Search as SearchIcon } from '@lucide/vue'
         </template>
         Search
       </sue-button>
-      <sue-button href="https://www.google.com" target="_blank">
+      <sue-button href="#" target="_blank">
         <template #icon>
           <SearchIcon  />
         </template>
@@ -336,7 +336,7 @@ const position = ref<'start' | 'end'>('end')
         Search
       </sue-button>
       <sue-button
-        href="https://www.google.com"
+        href="#"
         target="_blank"
         :icon-placement="position"
       >
@@ -395,10 +395,10 @@ const position = ref<'start' | 'end'>('end')
       </sue-button>
     </sue-flex>
     <sue-flex gap="small">
-      <sue-button type="primary" href="https://antdv-next.com/index-cn">
+      <sue-button type="primary" href="#">
         Href Primary
       </sue-button>
-      <sue-button type="primary" href="https://antdv-next.com/index-cn" disabled>
+      <sue-button type="primary" href="#" disabled>
         Href Primary(disabled)
       </sue-button>
     </sue-flex>

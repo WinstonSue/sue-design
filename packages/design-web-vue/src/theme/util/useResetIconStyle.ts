@@ -18,7 +18,7 @@ function useResetIconStyle(iconPrefixCls: Ref<string>, csp?: Ref<CSPConfig | und
       path: ['sue-design-icons', iconPrefixCls.value],
       nonce: () => csp?.value?.nonce ?? '',
       layer: {
-        name: 'antd',
+        name: 'sue',
       },
     })),
     () => genIconStyle(iconPrefixCls.value),

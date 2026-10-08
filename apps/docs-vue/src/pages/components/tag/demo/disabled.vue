@@ -26,9 +26,9 @@ function handleClose(tagName: string) {
         Basic Tag
       </sue-tag>
       <sue-tag disabled>
-        <a href="https://ant.design">Link Tag</a>
+        <a href="#">Link Tag</a>
       </sue-tag>
-      <sue-tag disabled href="https://ant.design">
+      <sue-tag disabled href="#">
         Href Tag
       </sue-tag>
       <sue-tag disabled color="success">

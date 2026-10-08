@@ -10,7 +10,7 @@ Watch form values with Vue reactivity.
 import { computed, reactive, watch } from 'vue'
 
 const model = reactive({
-  username: 'Antdv Next',
+  username: 'Sue Design',
   age: 18,
 })
 

@@ -45,11 +45,11 @@ describe('Tree.Semantic', () => {
       />,
     );
 
-    const root = container.querySelector('.ant-tree');
+    const root = container.querySelector('.sue-tree');
     expect(root).toHaveClass(testClassNames.root!);
     expect(root).toHaveStyle({ color: 'rgb(255, 0, 0)' });
 
-    const switcher = container.querySelector('.ant-tree-switcher');
+    const switcher = container.querySelector('.sue-tree-switcher');
     expect(switcher).toHaveClass('custom-tree-item-switcher');
     expect(switcher).toHaveStyle({ width: '32px' });
   });
@@ -89,7 +89,7 @@ describe('Tree.Semantic', () => {
       />,
     );
 
-    let root = container.querySelector('.ant-tree');
+    let root = container.querySelector('.sue-tree');
     expect(root).toHaveClass('dynamic-tree-root', 'with-icon');
     expect(root).toHaveStyle({
       backgroundColor: 'rgb(255, 255, 255)',
@@ -108,7 +108,7 @@ describe('Tree.Semantic', () => {
       />,
     );
 
-    root = container.querySelector('.ant-tree');
+    root = container.querySelector('.sue-tree');
     expect(root).toHaveStyle({
       backgroundColor: 'rgb(245, 245, 245)',
       border: '1px solid rgb(217, 217, 217)',

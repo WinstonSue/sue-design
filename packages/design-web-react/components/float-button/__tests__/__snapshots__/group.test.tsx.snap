@@ -2,21 +2,21 @@
 
 exports[`FloatButtonGroup should correct render 1`] = `
 <div
-  class="ant-float-btn-group css-var-root ant-float-btn-css-var ant-float-btn-group-individual"
+  class="sue-float-btn-group css-var-root sue-float-btn-css-var sue-float-btn-group-individual"
 >
   <div
-    class="ant-float-btn-group-list ant-flex css-var-root ant-flex-align-stretch ant-flex-vertical"
+    class="sue-float-btn-group-list sue-flex css-var-root sue-flex-align-stretch sue-flex-vertical"
   >
     <button
-      class="ant-btn css-var-root ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-root ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+      class="sue-btn css-var-root sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-root sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
       type="button"
     >
       <span
-        class="ant-btn-icon ant-float-btn-icon"
+        class="sue-btn-icon sue-float-btn-icon"
       >
         <span
           aria-label="file-text"
-          class="anticon anticon-file-text"
+          class="sue-icon sue-icon-file-text"
           role="img"
         >
           <svg
@@ -36,15 +36,15 @@ exports[`FloatButtonGroup should correct render 1`] = `
       </span>
     </button>
     <button
-      class="ant-btn css-var-root ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-root ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+      class="sue-btn css-var-root sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-root sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
       type="button"
     >
       <span
-        class="ant-btn-icon ant-float-btn-icon"
+        class="sue-btn-icon sue-float-btn-icon"
       >
         <span
           aria-label="file-text"
-          class="anticon anticon-file-text"
+          class="sue-icon sue-icon-file-text"
           role="img"
         >
           <svg
@@ -64,15 +64,15 @@ exports[`FloatButtonGroup should correct render 1`] = `
       </span>
     </button>
     <button
-      class="ant-btn css-var-root ant-btn-circle ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-btn-lg css-var-root ant-float-btn-css-var ant-float-btn ant-float-btn-default ant-float-btn-circle ant-float-btn-individual ant-float-btn-icon-only"
+      class="sue-btn css-var-root sue-btn-circle sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-lg css-var-root sue-float-btn-css-var sue-float-btn sue-float-btn-default sue-float-btn-circle sue-float-btn-individual sue-float-btn-icon-only"
       type="button"
     >
       <span
-        class="ant-btn-icon ant-float-btn-icon"
+        class="sue-btn-icon sue-float-btn-icon"
       >
         <span
           aria-label="file-text"
-          class="anticon anticon-file-text"
+          class="sue-icon sue-icon-file-text"
           role="img"
         >
           <svg

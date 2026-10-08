@@ -34,9 +34,9 @@ const items: MenuItemType[] = [
   },
 ]
 const href: Record<string, string> = {
-  1: 'https://www.antgroup.com',
-  2: 'https://www.aliyun.com',
-  3: 'https://www.luohanacademy.com',
+  1: '#',
+  2: '#',
+  3: '#',
 }
 </script>
 

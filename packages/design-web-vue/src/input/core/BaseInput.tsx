@@ -89,7 +89,6 @@ const BaseInput = defineComponent<
                 onClear?.()
               }}
               // Do not trigger onBlur when clear input
-              // https://github.com/ant-design/ant-design/issues/31200
               onMousedown={e => e.preventDefault()}
               class={clsx(clearIconCls, classNames?.clear, {
                 [`${clearIconCls}-hidden`]: !needClear,

@@ -51,10 +51,10 @@
 | defaultFileList | 默认已经上传的文件列表 | object\[] | - |  | × |
 | directory | 支持上传文件夹（[caniuse](https://caniuse.com/#feat=input-file-directory)） | boolean | false |  | × |
 | disabled | 是否禁用。对于自定义 Upload children 时，请同时将 `disabled` 属性传给 child node，以确保禁用状态的渲染效果保持一致 | boolean | false |  | × |
-| fileList | 已经上传的文件列表（受控），使用此参数时，如果遇到 `onChange` 只调用一次的问题，请参考 [#2423](https://github.com/sue-design/sue-design/issues/2423) | [UploadFile](#uploadfile)\[] | - |  | × |
+| fileList | 已经上传的文件列表（受控），使用此参数时，如果遇到 `onChange` 只调用一次的问题，请参考 #2423 | [UploadFile](#uploadfile)\[] | - |  | × |
 | headers | 设置上传的请求头部，IE10 以上有效 | object | - |  | × |
 | iconRender | 自定义显示 icon | (file: UploadFile, listType?: UploadListType) => ReactNode | - |  | × |
-| isImageUrl | 自定义缩略图是否使用 &lt;img /> 标签进行显示 | (file: UploadFile) => boolean | [(内部实现)](https://github.com/sue-design/sue-design/blob/4ad5830eecfb87471cd8ac588c5d992862b70770/components/upload/utils.tsx#L47-L68) |  | × |
+| isImageUrl | 自定义缩略图是否使用 &lt;img /> 标签进行显示 | (file: UploadFile) => boolean | (内部实现) |  | × |
 | itemRender | 自定义上传列表项 | (originNode: ReactElement, file: UploadFile, fileList: object\[], actions: { download: function, preview: function, remove: function }) => React.ReactNode | - | 4.16.0 | × |
 | listType | 上传列表的内建样式，支持四种基本样式 `text`, `picture`, `picture-card` 和 `picture-circle` | string | `text` | `picture-circle`(5.2.0+) | × |
 | maxCount | 限制上传数量。当为 1 时，始终用最新上传的文件代替当前文件 | number | - | 4.10.0 | × |
@@ -172,7 +172,7 @@
 
 ### 服务端如何实现？ {#faq-server-implement}
 
-- 服务端上传接口实现可以参考 [jQuery-File-Upload](https://github.com/blueimp/jQuery-File-Upload/wiki#server-side)。
+- 服务端上传接口实现可以参考 jQuery-File-Upload。
 - 如果要做本地 mock 可以参考这个 [express 的例子](https://github.com/react-component/upload/blob/211979fdaa2c7896b6496df7061a0cfc0fc5434e/server.js)。
 
 ### 如何显示下载链接？ {#faq-show-download-link}
@@ -193,16 +193,16 @@
 
 ### 为何有时 Chrome 点击 Upload 无法弹出文件选择框？ {#faq-chrome-file-picker}
 
-与 `antd` 无关，原生上传也会失败。请重启 `Chrome` 浏览器，让其完成升级工作。
+与 `Sue Design` 无关，原生上传也会失败。请重启 `Chrome` 浏览器，让其完成升级工作。
 
-<img alt="点击 Chrome 重启启动按钮" src="https://github.com/sue-design/sue-design/assets/507615/1509b25f-4cd3-41b2-9415-90394ad08273" width="800" />
+<img alt="点击 Chrome 重启启动按钮" src="" width="800" />
 
 相关 `issue`：
 
-- [#48007](https://github.com/sue-design/sue-design/issues/48007)
-- [#32672](https://github.com/sue-design/sue-design/issues/32672)
-- [#32913](https://github.com/sue-design/sue-design/issues/32913)
-- [#33988](https://github.com/sue-design/sue-design/issues/33988)
+- #48007
+- #32672
+- #32913
+- #33988
 
 ### 文件夹上传在 Safari 仍然可以选中文件? {#faq-safari-folder-upload}
 

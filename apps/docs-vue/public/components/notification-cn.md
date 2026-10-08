@@ -20,7 +20,7 @@ import { notification } from '@sue/design-web-vue'
 import { defineComponent, h, inject, provide, reactive } from 'vue'
 
 const ContextKey = Symbol('notification-context')
-const contextValue = reactive({ name: 'Antdv Next' })
+const contextValue = reactive({ name: 'Sue Design' })
 
 provide(ContextKey, contextValue)
 

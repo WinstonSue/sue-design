@@ -42,21 +42,21 @@ const defaultFileList: UploadFile[] = [
     uid: '1',
     name: 'xxx.png',
     status: 'uploading',
-    url: 'http://www.baidu.com/xxx.png',
+    url: '/demo/placeholder.svg',
     percent: 33,
   },
   {
     uid: '2',
     name: 'yyy.png',
     status: 'done',
-    url: 'http://www.baidu.com/yyy.png',
+    url: '/demo/cover.svg',
   },
   {
     uid: '3',
     name: 'zzz.png',
     status: 'error',
     response: 'Server Error 500',
-    url: 'http://www.baidu.com/zzz.png',
+    url: '/demo/logo.svg',
   },
 ]
 
@@ -70,7 +70,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 <template>
   <sue-flex gap="large" vertical>
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :classes="classes"
       :default-file-list="defaultFileList"
       :styles="stylesObject"
@@ -84,7 +84,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
       </sue-button>
     </sue-upload>
     <sue-upload
-      action="https://660d2bd96ddfa2943b33731c.mockapi.io/api/upload"
+      action="/upload"
       :classes="classes"
       :default-file-list="defaultFileList"
       :styles="stylesFn"

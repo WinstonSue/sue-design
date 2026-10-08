@@ -22,7 +22,7 @@ describe('Calendar.Semantic', () => {
       />,
     );
 
-    const dateContent = container.querySelector('.ant-picker-calendar-date-content');
+    const dateContent = container.querySelector('.sue-picker-calendar-date-content');
     expect(dateContent).toHaveClass('custom-item-content');
     expect(dateContent).toHaveStyle({ height: '50px', overflow: 'hidden' });
   });
@@ -45,7 +45,7 @@ describe('Calendar.Semantic', () => {
       />,
     );
 
-    const dateContent = container.querySelector('.ant-picker-calendar-date-content');
+    const dateContent = container.querySelector('.sue-picker-calendar-date-content');
     expect(dateContent).toHaveClass('custom-item-content-year');
     expect(dateContent).toHaveStyle({ height: '80px', overflow: 'auto' });
   });
@@ -78,11 +78,11 @@ describe('Calendar.Semantic', () => {
       />,
     );
 
-    const root = container.querySelector('.ant-picker-calendar');
-    const header = container.querySelector('.ant-picker-calendar-header');
-    const body = container.querySelector('.ant-picker-body');
-    const content = container.querySelector('.ant-picker-content');
-    const item = container.querySelector('.ant-picker-cell');
+    const root = container.querySelector('.sue-picker-calendar');
+    const header = container.querySelector('.sue-picker-calendar-header');
+    const body = container.querySelector('.sue-picker-body');
+    const content = container.querySelector('.sue-picker-content');
+    const item = container.querySelector('.sue-picker-cell');
 
     expect(root).toHaveClass('mini-calendar');
     expect(header).toHaveClass('calendar-header-year');

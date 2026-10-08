@@ -13,7 +13,7 @@ describe('BorderBeam', () => {
 
   const [varName] = genCssVar(defaultPrefixCls, 'border-beam');
   const getBeamElement = (container: HTMLElement) =>
-    container.querySelector<HTMLElement>('.ant-border-beam')!;
+    container.querySelector<HTMLElement>('.sue-border-beam')!;
 
   it('should inject the beam effect into the child host', async () => {
     const { container } = render(
@@ -30,7 +30,7 @@ describe('BorderBeam', () => {
 
       expect(beamElement).toHaveClass('beam-root');
       expect(beamElement.parentElement).toBe(childElement);
-      expect(childElement).not.toHaveClass('ant-border-beam');
+      expect(childElement).not.toHaveClass('sue-border-beam');
       expect(beamElement).toHaveAttribute('aria-hidden', 'true');
     });
   });
@@ -46,7 +46,7 @@ describe('BorderBeam', () => {
       const beamElement = getBeamElement(container);
       const childElement = container.querySelector<HTMLElement>('.beam-child')!;
 
-      expect(beamElement).toHaveClass('ant-border-beam');
+      expect(beamElement).toHaveClass('sue-border-beam');
       expect(beamElement.parentElement).toBe(childElement);
     });
   });
@@ -55,7 +55,7 @@ describe('BorderBeam', () => {
     const { container } = render(<BorderBeam>content</BorderBeam>);
 
     expect(container).toHaveTextContent('content');
-    expect(container.querySelector('.ant-border-beam')).toBeFalsy();
+    expect(container.querySelector('.sue-border-beam')).toBeFalsy();
   });
 
   it('should skip decoration when the child cannot hold a DOM ref', () => {
@@ -68,7 +68,7 @@ describe('BorderBeam', () => {
     );
 
     expect(container.querySelector('.beam-child')).toBeTruthy();
-    expect(container.querySelector('.ant-border-beam')).toBeFalsy();
+    expect(container.querySelector('.sue-border-beam')).toBeFalsy();
   });
 
   it('should skip decoration when the resolved host is not HTMLElement', async () => {
@@ -80,7 +80,7 @@ describe('BorderBeam', () => {
 
     await waitFor(() => {
       expect(container.querySelector('[data-testid="beam-svg"]')).toBeTruthy();
-      expect(container.querySelector('.ant-border-beam')).toBeFalsy();
+      expect(container.querySelector('.sue-border-beam')).toBeFalsy();
     });
   });
 

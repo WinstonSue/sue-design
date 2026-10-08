@@ -33,7 +33,7 @@ const stylesFn: BreadcrumbProps['styles'] = (info) => {
 }
 
 const items = [
-  { title: 'Antdv Next' },
+  { title: 'Sue Design' },
   { title: 'Component' },
   { title: 'Breadcrumb' },
 ]
