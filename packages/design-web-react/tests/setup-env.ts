@@ -41,7 +41,14 @@ const jestCompat = {
   advanceTimersByTime: vi.advanceTimersByTime.bind(vi),
   runAllTimers: vi.runAllTimers.bind(vi),
   runOnlyPendingTimers: vi.runOnlyPendingTimers.bind(vi),
-  clearAllTimers: vi.clearAllTimers.bind(vi),
+  clearAllTimers() {
+    if (vi.isFakeTimers()) vi.clearAllTimers();
+  },
+  createMockFromModule() {
+    const fn = vi.fn();
+    fn.default = fn;
+    return fn;
+  },
   setSystemTime: vi.setSystemTime.bind(vi),
   resetModules() {
     vi.resetModules();

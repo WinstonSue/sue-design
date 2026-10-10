@@ -1,6 +1,6 @@
-vi.mock('../_util/getReactMajorVersion', () => {
-  return () => 17;
-});
+vi.mock('../_util/getReactMajorVersion', () => ({
+  default: () => 17,
+}));
 
 describe('antd legacy', () => {
   it('should warn when React version is below 18', async () => {

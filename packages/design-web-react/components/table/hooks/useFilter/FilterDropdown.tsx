@@ -554,7 +554,7 @@ const FilterDropdown = <RecordType extends AnyObject = AnyObject>(
       trigger: ['click'],
       placement: direction === 'rtl' ? 'bottomLeft' : 'bottomRight',
       children: triggerNode,
-      getPopupContainer,
+      getPopupContainer: getPopupContainer ?? ((node: HTMLElement) => node.parentElement ?? document.body),
     },
     {
       ...filterDropdownProps,

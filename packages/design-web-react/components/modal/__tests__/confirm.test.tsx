@@ -35,7 +35,8 @@ vi.mock('react-dom', async () => {
 
 vi.mock('../../_util/ActionButton', async () => {
   const ActionButton = (await vi.importActual('../../_util/ActionButton')).default;
-  return (props: any) => {
+  return {
+    default: (props: any) => {
     const { actionFn } = props;
     let mockActionFn: any = actionFn;
     if (actionFn && (global as any).injectPromise) {
@@ -66,6 +67,7 @@ vi.mock('../../_util/ActionButton', async () => {
       };
     }
     return <ActionButton {...props} actionFn={mockActionFn} />;
+    },
   };
 });
 

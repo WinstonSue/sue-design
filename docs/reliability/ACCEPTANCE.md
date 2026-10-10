@@ -6,7 +6,8 @@
 
 验证：
 
-- `pnpm exec vitest run --config vitest.unit.config.ts`（`packages/design-web-react`）第二次结果：**失败**。236 个文件里 82 个失败；3178 条用例里 363 失败、2813 通过、当时还有 2 条 `it.skip`。失败主要是组件断言和 jsdom 布局，不是缺测试工具。这两条 skip 已改成正式用例，没有再跑完整单测。
+- `pnpm exec vitest run --config vitest.unit.config.ts`（`packages/design-web-react`）最近一次：**失败**。991 个文件里 71 个有失败；3792 条用例里 413 失败、3379 通过、0 pending。比早先的 363 失败 / 2813 通过多跑出了原先在收集阶段就崩溃的文件。仍失败的主要是快照、弹层不在 `container` 里、以及 jsdom 读不到的样式，不是缺测试工具。
+- 单测辅助：`accessibilityTest` 会实际渲染组件；`excludeWarning` 补回了 Cascader 用的 console 过滤；`vi.mock` 工厂改为返回模块对象；`waitFakeTimer` 在测试已切回真实时钟时不再抛 “Timers are not mocked”。Menu 把 `children` 交给 rc-menu。表格筛选弹层默认挂到触发器父节点，筛选用例从 56 失败降到 7。
 - 清单：`node scripts/inventory-react-tests.mjs` 写出 598 个 `__tests__` 文件。起点 595 个；删除 `components/__tests__/blog.test.ts`（包内没有 `docs/blog`）；React Compiler 的 Babel 检查改成源码约束。新增回归也记在表里。
 - Playwright：Chromium、Firefox、WebKit 已安装。`CI=1 pnpm exec playwright test tests/browser/keyboard.spec.ts tests/browser/a11y.spec.ts` **通过**，9 条。视觉基线只生成了 Sider 页的 Chromium 截图。62 个遗留 `image.test.ts` 没有逐个进 Playwright 截图。
 
@@ -18,7 +19,9 @@
 
 - `@sue/design-web-vue` 与 `@sue/cssinjs`、`@sue/design-web-react` 的 `tsdown` **通过**。Vue `dist/date-picker/generate/*.js` 和 `dist/time-picker/locale/*.js` 已生成。Day.js 插件路径带 `.js`。
 - `@sue/design-spec` 删除 `dist` 后再次 `pnpm --filter @sue/design-spec run build` **通过**，得到 `dist/index.js` 和 `dist/index.d.ts`。
-- `node scripts/acceptance/consume-tarballs.mjs`：四个 tarball 能装进临时工程，安装 **通过**。接着的原生 ESM `import` **失败**。React 的 `tsdown` 以 `preserveModules` 把 picker 拆到 `dist/node_modules`，产物里仍有无扩展名的相对导入、目录导入，以及 `@rc-component/overflow` 这类没有随包安装的依赖。`skipLibCheck: false` 因此没有跑到。
+- `node scripts/acceptance/consume-tarballs.mjs`：四个 tarball 安装 **通过**。原生 ESM **通过**（Node 24.18.1）：根入口、`date-picker`、`date-picker/generatePicker`、`date-picker/locale/en_US`、`time-picker`、`time-picker/locale/en_US`、`calendar`、`pagination`。`Grid` 不在根入口。`renderToString` 渲染 Button 和 Pagination **通过**。
+- 第二次 `rm -rf dist && pnpm run build:esm`（`packages/design-web-react`）**通过**，不依赖上一次留在 `dist` 里的文件。picker 和 pagination 的 `es` 产物复制到 `dist/vendor`，相对导入写成明确文件。`react` / `react-dom` 仍是外部依赖。`@rc-component/overflow` 是直接依赖，所以内联 picker 里的裸导入能解析。`node --input-type=module -e "import './dist/date-picker/index.js'; import './dist/pagination/index.js'"` **通过**。`date-picker`、`time-picker`、`calendar`、`pagination` 和它们的 locale / `generatePicker` 是明确的 export 目标。
+- 同一条消费命令里的 `tsc -p tsconfig.json`（`skipLibCheck: false`、`strict: true`）**失败**，171 条。Vue 声明 141 条，主要是 `*Emits` 接口不满足 `EmitsOptions`。React 声明 28 条，包括没有扩展名的深层类型路径，以及 `ComponentProps` / namespace 对不上。`@rc-component/picker` 和 `@rc-component/image` 各 1 条上游声明错误。Node 18、20、22 仍未安装。
 
 ## 阶段 3：样式与缺陷
 

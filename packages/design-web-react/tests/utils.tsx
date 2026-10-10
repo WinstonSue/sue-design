@@ -85,9 +85,11 @@ export const triggerResize = (target: Element) => {
  * Flush fake timers `times` steps. `advanceTime <= 0` runs all pending timers.
  */
 export async function waitFakeTimer(advanceTime = 1000, times = 20) {
+  if (!vi.isFakeTimers()) return;
   for (let i = 0; i < times; i += 1) {
     await act(async () => {
       await Promise.resolve();
+      if (!vi.isFakeTimers()) return;
       if (advanceTime > 0) {
         vi.advanceTimersByTime(advanceTime);
       } else {

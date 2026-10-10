@@ -161,7 +161,7 @@ const InternalMenu = forwardRef<RcMenuRef, InternalMenuProps>((props, ref) => {
 
   const rootPrefixCls = getPrefixCls();
 
-  const passedProps = omit(restProps, ['collapsedWidth', 'children']);
+  const passedProps = omit(restProps, ['collapsedWidth']);
 
   // ======================== Warning ==========================
   if (process.env.NODE_ENV !== 'production') {
