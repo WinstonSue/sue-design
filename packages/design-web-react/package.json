@@ -57,19 +57,60 @@
     "./dist/design-web-react.esm.js": "./dist/design-web-react.esm.js",
     "./dist/design-web-react.js": "./dist/design-web-react.js",
     "./package.json": "./package.json",
+    "./date-picker": {
+      "types": "./dist/date-picker/index.d.ts",
+      "import": "./dist/date-picker/index.js",
+      "default": "./dist/date-picker/index.js"
+    },
+    "./date-picker/generatePicker": {
+      "types": "./dist/date-picker/generatePicker/index.d.ts",
+      "import": "./dist/date-picker/generatePicker/index.js",
+      "default": "./dist/date-picker/generatePicker/index.js"
+    },
+    "./date-picker/locale/*": {
+      "types": "./dist/date-picker/locale/*.d.ts",
+      "import": "./dist/date-picker/locale/*.js",
+      "default": "./dist/date-picker/locale/*.js"
+    },
     "./date-picker/*": {
-      "types": [
-        "./dist/date-picker/*.d.ts",
-        "./dist/date-picker/*/index.d.ts"
-      ],
-      "import": [
-        "./dist/date-picker/*.js",
-        "./dist/date-picker/*/index.js"
-      ],
-      "default": [
-        "./dist/date-picker/*.js",
-        "./dist/date-picker/*/index.js"
-      ]
+      "types": "./dist/date-picker/*.d.ts",
+      "import": "./dist/date-picker/*.js",
+      "default": "./dist/date-picker/*.js"
+    },
+    "./time-picker": {
+      "types": "./dist/time-picker/index.d.ts",
+      "import": "./dist/time-picker/index.js",
+      "default": "./dist/time-picker/index.js"
+    },
+    "./time-picker/locale/*": {
+      "types": "./dist/time-picker/locale/*.d.ts",
+      "import": "./dist/time-picker/locale/*.js",
+      "default": "./dist/time-picker/locale/*.js"
+    },
+    "./time-picker/*": {
+      "types": "./dist/time-picker/*.d.ts",
+      "import": "./dist/time-picker/*.js",
+      "default": "./dist/time-picker/*.js"
+    },
+    "./calendar": {
+      "types": "./dist/calendar/index.d.ts",
+      "import": "./dist/calendar/index.js",
+      "default": "./dist/calendar/index.js"
+    },
+    "./calendar/*": {
+      "types": "./dist/calendar/*.d.ts",
+      "import": "./dist/calendar/*.js",
+      "default": "./dist/calendar/*.js"
+    },
+    "./pagination": {
+      "types": "./dist/pagination/index.d.ts",
+      "import": "./dist/pagination/index.js",
+      "default": "./dist/pagination/index.js"
+    },
+    "./pagination/*": {
+      "types": "./dist/pagination/*.d.ts",
+      "import": "./dist/pagination/*.js",
+      "default": "./dist/pagination/*.js"
     },
     "./config-provider/context": {
       "types": "./dist/config-provider/context.d.ts",
