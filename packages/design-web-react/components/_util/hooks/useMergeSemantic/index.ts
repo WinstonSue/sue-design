@@ -88,6 +88,8 @@ export const resolveStyleOrClass = <T = any>(
 
 type MaybeFn<T, P> = T | ((info: { props: P }) => T) | undefined;
 
+type UnwrapSemanticFn<T> = T extends (...args: any[]) => infer R ? UnwrapSemanticFn<R> : T;
+
 /**
  * @desc Merge classNames and styles from multiple sources. When `schema` is provided, it **must** provide the nest object structure.
  * @descZH 合并来自多个来源的 classNames 和 styles，当提供了 `schema` 时，必须提供嵌套的对象结构。
@@ -123,7 +125,7 @@ export const useMergeSemantic = <
     }
     return [fillObjectBySchema(mergedClassNames, schema), fillObjectBySchema(mergedStyles, schema)];
   }, [mergedClassNames, mergedStyles, schema]) as [
-    Required<RemoveClassNamesString<NonNullable<ClassNamesType>>>,
-    Required<NonNullable<StylesType>>,
+    Required<RemoveClassNamesString<NonNullable<UnwrapSemanticFn<ClassNamesType>>>>,
+    Required<NonNullable<UnwrapSemanticFn<StylesType>>>,
   ];
 };

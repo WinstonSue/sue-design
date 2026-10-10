@@ -806,7 +806,6 @@ export const prepareComponentToken: GetDefaultToken<'Menu'> = (token) => {
     colorTextDescription,
     colorBgContainer,
     colorFillAlter,
-    colorFillContent,
     lineWidth,
     lineWidthBold,
     controlItemBgActive,

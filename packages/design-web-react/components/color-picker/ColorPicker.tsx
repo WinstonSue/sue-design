@@ -26,11 +26,7 @@ import type { ColorFormatType, ColorPickerProps, ModeType, TriggerPlacement } fr
 import useStyle from './style';
 import { genAlphaColor, generateColor, getColorAlpha } from './util';
 
-type CompoundedComponent = React.FC<ColorPickerProps> & {
-  _InternalPanelDoNotUseOrYouWillBeFired: typeof PurePanel;
-};
-
-const ColorPicker: CompoundedComponent = (props) => {
+const ColorPicker: React.FC<ColorPickerProps> = (props) => {
   const {
     mode,
     value,
@@ -328,7 +324,7 @@ if (process.env.NODE_ENV !== 'production') {
 const PurePanel = genPurePanel(
   ColorPicker,
   undefined,
-  (props: ColorPickerProps) => ({
+  (props: ColorPickerProps): ColorPickerProps => ({
     ...props,
     placement: 'bottom' as TriggerPlacement,
     autoAdjustOverflow: false,
@@ -338,6 +334,6 @@ const PurePanel = genPurePanel(
   (prefixCls) => prefixCls,
 );
 
-ColorPicker._InternalPanelDoNotUseOrYouWillBeFired = PurePanel;
-
-export default ColorPicker;
+export default Object.assign(ColorPicker, {
+  _InternalPanelDoNotUseOrYouWillBeFired: PurePanel,
+});

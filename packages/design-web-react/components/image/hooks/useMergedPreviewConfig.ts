@@ -8,14 +8,14 @@ import { getTransitionName } from '../../_util/motion';
 import type { GroupPreviewConfig } from '../PreviewGroup';
 
 const useMergedPreviewConfig = <T extends PreviewConfig | GroupPreviewConfig>(
-  previewConfig: T,
-  contextPreviewConfig: T,
+  previewConfig: T | null,
+  contextPreviewConfig: T | null,
   prefixCls: string,
   mergedRootClassName: string,
   getContextPopupContainer: PreviewConfig['getContainer'],
   icons: PreviewConfig['icons'],
   defaultCover?: React.ReactNode,
-): T & { blurClassName?: string; maskClosable?: boolean } => {
+): (T & { blurClassName?: string; maskClosable?: boolean }) | null => {
   const [zIndex] = useZIndex('ImagePreview', previewConfig?.zIndex);
   const [mergedPreviewMask, blurClassName, mergedMaskClosable] = useMergedMask(
     previewConfig?.mask as MaskType,

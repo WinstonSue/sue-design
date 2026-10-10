@@ -45,7 +45,7 @@ export interface ComponentToken {
 
 interface CarouselToken extends FullToken<'Carousel'> {}
 
-export const DotDuration = '--dot-duration';
+export const DotDuration = '--dot-duration' as const;
 
 const genCarouselStyle: GenerateStyle<CarouselToken, CSSObject> = (token) => {
   const { componentCls, antCls } = token;

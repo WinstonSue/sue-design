@@ -141,7 +141,7 @@ const Carousel = React.forwardRef<CarouselRef, CarouselProps>((props, ref) => {
 
   const mergedShowDuration = autoplay && (isPlainObject(autoplay) ? autoplay.dotDuration : false);
 
-  const dotDurationStyle: React.CSSProperties = mergedShowDuration
+  const dotDurationStyle: React.CSSProperties & Record<`--${string}`, string> = mergedShowDuration
     ? { [DotDuration]: `${autoplaySpeed}ms` }
     : {};
 

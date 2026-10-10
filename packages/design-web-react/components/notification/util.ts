@@ -10,14 +10,14 @@ export function getPlacementOffsetStyle(
   top?: number | string,
   bottom?: number | string,
 ): React.CSSProperties {
-  return {
-    ...(isNonNullable(top) && {
-      '--notification-top': unit(top),
-    }),
-    ...(isNonNullable(bottom) && {
-      '--notification-bottom': unit(bottom),
-    }),
-  };
+  const style: React.CSSProperties & Record<`--${string}`, string | number> = {};
+  if (isNonNullable(top)) {
+    style['--notification-top'] = unit(top);
+  }
+  if (isNonNullable(bottom)) {
+    style['--notification-bottom'] = unit(bottom);
+  }
+  return style;
 }
 
 export function getMotion(prefixCls: string): CSSMotionProps {

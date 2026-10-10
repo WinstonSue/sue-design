@@ -102,7 +102,6 @@ const Drawer: React.FC<DrawerProps> & {
     ...rest
   } = props;
 
-  const { placement } = rest;
   const id = useId();
   const ariaId = rest.title ? id : undefined;
 

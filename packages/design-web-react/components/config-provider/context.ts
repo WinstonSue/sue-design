@@ -239,6 +239,7 @@ export type AnchorStyleConfig = ComponentStyleConfig & Pick<AnchorProps, 'classN
 
 export type AlertConfig = ComponentStyleConfig &
   Pick<AlertProps, 'variant' | 'closable' | 'classNames' | 'styles'> & {
+    closeIcon?: React.ReactNode;
     successIcon?: React.ReactNode;
     infoIcon?: React.ReactNode;
     warningIcon?: React.ReactNode;

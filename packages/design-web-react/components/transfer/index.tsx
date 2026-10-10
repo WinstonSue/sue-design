@@ -1,4 +1,4 @@
-import type { ChangeEvent, CSSProperties } from 'react';
+import type { ChangeEvent } from 'react';
 import React, { useCallback, useContext } from 'react';
 import { pickAttrs } from '@rc-component/util';
 import { clsx } from 'clsx';

@@ -135,6 +135,8 @@ interface CoverableDropdownProps
     | 'onVisibleChange'
   > {
   onOpenChange?: (open: boolean) => void;
+  /** @deprecated Please use `popupRender` instead */
+  dropdownRender?: (originNode: React.ReactNode) => React.ReactNode;
 }
 
 export interface ColumnType<RecordType = AnyObject>

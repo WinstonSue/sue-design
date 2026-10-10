@@ -1,9 +1,10 @@
-import type { DeclarationReflection } from 'typedoc'
 import path from 'node:path'
+import fs from 'node:fs'
 import { fileURLToPath } from 'node:url'
-import fs from 'fs-extra'
-import { Application, TSConfigReader, TypeDocReader } from 'typedoc'
 import { normalizePath } from 'vite'
+
+import type { DeclarationReflection } from 'typedoc'
+import { Application, TSConfigReader, TypeDocReader } from 'typedoc'
 
 interface TokenMeta {
   seed: ReturnType<typeof getTokenList>
@@ -179,8 +180,8 @@ async function main() {
       return acc
     }, {})
 
-    fs.ensureDirSync(path.dirname(output))
-    fs.writeJsonSync(output, finalMeta, 'utf8')
+    fs.mkdirSync(path.dirname(output), { recursive: true })
+    fs.writeFileSync(output, JSON.stringify(finalMeta))
     console.log(`Token meta has been written to ${output}`)
   }
 }

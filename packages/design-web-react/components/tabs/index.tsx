@@ -218,7 +218,10 @@ const InternalTabs = React.forwardRef<TabsRef, TabsProps>((props, ref) => {
         ...mergedClassNames,
         popup: clsx(hashId, cssVarCls, rootCls, mergedClassNames.popup?.root),
       }}
-      styles={mergedStyles}
+      styles={{
+        ...mergedStyles,
+        popup: mergedStyles.popup?.root,
+      }}
       style={mergedStyles.root}
       editable={editable}
       more={{

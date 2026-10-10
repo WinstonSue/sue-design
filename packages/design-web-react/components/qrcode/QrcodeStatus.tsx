@@ -1,6 +1,5 @@
 import { SueIcon } from '../_util/icon'
 import { RotateCw } from 'lucide-react'
-import React from 'react';
 
 import Button from '../button/Button';
 import type { Locale } from '../locale';

@@ -160,7 +160,7 @@ export function reactDocsDir(slug: string): string | null {
 function flattenMenuKeys(): string[] {
   const keys: string[] = []
   for (const item of VUE_COMPONENT_MENU) {
-    if ('children' in item && item.children) {
+    if ('children' in item) {
       for (const child of item.children)
         keys.push(child.replace('/components/', ''))
     }
@@ -208,7 +208,7 @@ async function main() {
   }> = []
 
   for (const item of VUE_COMPONENT_MENU) {
-    if ('children' in item && item.children) {
+    if ('children' in item) {
       const group = item.group
       for (const child of item.children) {
         const slug = child.replace('/components/', '')

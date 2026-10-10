@@ -19,7 +19,7 @@ const OTPInput = React.forwardRef<InputRef, OTPInputProps>((props, ref) => {
   const { className, value, onChange, onActiveChange, index, mask, onFocus, ...restProps } = props;
   const { getPrefixCls } = React.useContext(ConfigContext);
   const prefixCls = getPrefixCls('otp');
-  const maskValue = typeof mask === 'string' ? mask : value;
+  const maskValue = typeof mask === 'string' ? mask : value == null ? '' : String(value);
 
   // ========================== Ref ===========================
   const inputRef = React.useRef<InputRef>(null);

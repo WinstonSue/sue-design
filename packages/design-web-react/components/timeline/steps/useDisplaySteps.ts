@@ -1,4 +1,3 @@
-import { SueIcon } from '../../_util/icon'
 import { Ellipsis } from 'lucide-react'
 import * as React from 'react';
 

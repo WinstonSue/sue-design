@@ -17,7 +17,6 @@ import type { AdjustOverflow, PlacementsConfig } from '../_util/placements';
 import getPlacements from '../_util/placements';
 import { cloneElement, isFragment } from '../_util/reactNode';
 import type { LiteralUnion } from '../_util/type';
-import { devUseWarning } from '../_util/warning';
 import ZIndexContext from '../_util/zindexContext';
 import { useComponentConfig } from '../config-provider/context';
 import useCSSVarCls from '../config-provider/hooks/useCSSVarCls';
@@ -119,6 +118,12 @@ export interface AbstractTooltipProps extends LegacyTooltipProps {
    * @since 5.25.0
    */
   destroyOnHidden?: boolean;
+  /** @deprecated Please use `classNames.root` instead */
+  overlayClassName?: string;
+  /** @deprecated Please use `styles.root` instead */
+  overlayStyle?: React.CSSProperties;
+  /** @deprecated Please use `styles.container` instead */
+  overlayInnerStyle?: React.CSSProperties;
 }
 
 export interface TooltipProps extends AbstractTooltipProps {
@@ -197,8 +202,6 @@ const InternalTooltip = React.forwardRef<TooltipRef, InternalTooltipProps>((prop
   const inTableMeasureRow = React.useContext(TableMeasureRowContext);
 
   // ============================== Ref ===============================
-  const warning = devUseWarning('Tooltip');
-
   const tooltipRef = React.useRef<RcTooltipRef>(null);
 
   const forceAlign = () => {

@@ -5,7 +5,11 @@ interface LocaleModule {
   default: Locale
 }
 
-const localeModules = import.meta.glob<LocaleModule>('./locale/*_*.ts', {
+const localeModules = (
+  import.meta as ImportMeta & {
+    glob<T>(pattern: string, options: { eager: true }): Record<string, T>
+  }
+).glob<LocaleModule>('./locale/*_*.ts', {
   eager: true,
 })
 

@@ -25,7 +25,6 @@ export default function useIcons({
   hasFeedback,
   showSuffixIcon,
   feedbackIcon,
-  componentName,
 }: {
   suffixIcon?: React.ReactNode;
   contextSuffixIcon?: React.ReactNode;

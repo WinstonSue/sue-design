@@ -1,11 +1,15 @@
 import { useContext } from 'react';
+import type { ComponentTokenKey, TokenMapKey } from '@ant-design/cssinjs-utils';
 import { genStyleUtils } from '@ant-design/cssinjs-utils';
-import type { GetCompUnitless } from '@ant-design/cssinjs-utils';
 
 import { ConfigContext, defaultIconPrefixCls } from '../../config-provider/context';
 import { genCommonStyle, genIconStyle, genLinkStyle } from '../../style';
 import type { AliasToken, ComponentTokenMap, SeedToken } from '../interface';
 import useLocalToken, { unitless } from '../useToken';
+
+type GetCompUnitless = <C extends TokenMapKey<ComponentTokenMap>>(
+  component: C | [C, string],
+) => Partial<Record<ComponentTokenKey<ComponentTokenMap, AliasToken, C>, boolean>>;
 
 export const { genStyleHooks, genComponentStyleHook, genSubStyleComponent } = genStyleUtils<
   ComponentTokenMap,
@@ -39,7 +43,7 @@ export const { genStyleHooks, genComponentStyleHook, genSubStyleComponent } = ge
     ];
   },
   getCommonStyle: genCommonStyle,
-  getCompUnitless: (() => unitless) as GetCompUnitless<ComponentTokenMap, AliasToken>,
+  getCompUnitless: (() => unitless) as GetCompUnitless,
   layer: { name: 'sue' },
 });
 

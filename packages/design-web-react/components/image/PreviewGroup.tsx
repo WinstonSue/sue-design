@@ -5,7 +5,7 @@ import * as React from 'react';
 import RcImage from '@rc-component/image';
 import { clsx } from 'clsx';
 
-import type { ImageProps, ImageSemanticAllType, PreviewConfig } from '.';
+import type { ImageProps, ImageSemanticAllType } from '.';
 import type { MaskType } from '../_util/hooks';
 import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
 import type { PreviewGroupProps as RcPreviewGroupProps } from '@rc-component/image/lib/PreviewGroup';
@@ -134,7 +134,7 @@ const InternalPreviewGroup: React.FC<PreviewGroupProps> = ({
 
   return (
     <RcImage.PreviewGroup
-      preview={mergedPreview}
+      preview={mergedPreview || false}
       previewPrefixCls={previewPrefixCls}
       icons={memoizedIcons}
       {...otherProps}

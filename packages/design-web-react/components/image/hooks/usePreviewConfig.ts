@@ -27,7 +27,10 @@ export default function usePreviewConfig<T extends PreviewConfig | GroupPreviewC
       return rawPreviewConfig;
     }
 
-    const { cover, mask, ...restPreviewConfig } = rawPreviewConfig;
+    const { cover, mask, ...restPreviewConfig } = rawPreviewConfig as T & {
+      cover?: PreviewConfig['cover'];
+      mask?: PreviewConfig['mask'];
+    };
 
     return {
       ...restPreviewConfig,

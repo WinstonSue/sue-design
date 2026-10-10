@@ -38,7 +38,7 @@ export interface ComponentToken {
   circleIconFontSize: string;
 }
 
-export const LineStrokeColorVar = '--progress-line-stroke-color';
+export const LineStrokeColorVar = '--progress-line-stroke-color' as const;
 
 /**
  * @desc Progress 组件的 Token

@@ -211,13 +211,19 @@ const generatePicker = <DateType extends AnyObject = AnyObject>(
             )}
             style={{ ...contextPickerConfig?.style, ...style }}
             // Semantic Style
-            classNames={mergedClassNames}
+            classNames={{
+              ...mergedClassNames,
+              popup:
+                mergedClassNames.popup && typeof mergedClassNames.popup === 'object'
+                  ? mergedClassNames.popup
+                  : { root: mergedClassNames.popup },
+            }}
             styles={{
               ...mergedStyles,
               popup: {
                 ...mergedStyles.popup,
                 root: {
-                  ...mergedStyles.popup.root,
+                  ...mergedStyles.popup?.root,
                   zIndex,
                 },
               },

@@ -584,7 +584,7 @@ const useSelection = <RecordType extends AnyObject = AnyObject>(
                     recordKeys.some((key) => derivedSelectedKeySet.has(key));
 
                   if (shiftKey && checkStrictly && isMultiple) {
-                    const changedKeys = multipleSelect(currentSelectedIndex, recordKeys, keySet);
+                    multipleSelect(currentSelectedIndex, recordKeys, keySet);
                     const keys = Array.from(keySet);
 
                     setSelectedKeys(keys, 'multiple');

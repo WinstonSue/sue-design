@@ -146,7 +146,7 @@ const Image: CompositionImage<ImageProps> = (props) => {
   // =========== Merged Props for Semantic ===========
   const mergedProps: ImageProps = {
     ...props,
-    preview: mergedPreviewConfig,
+    preview: mergedPreviewConfig ?? undefined,
   };
 
   // ============================= Semantic =============================

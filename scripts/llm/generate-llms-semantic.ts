@@ -86,7 +86,6 @@ function extractFlatSemantics(localeContent: string) {
   const matches = localeContent.matchAll(/['"]?([^'":\s]+)['"]?\s*:\s*['"]([^'"]+)['"],?/g)
   for (const match of matches) {
     const [, key, value] = match
-    // @ts-expect-error this
     flat[key] = value
   }
   return flat

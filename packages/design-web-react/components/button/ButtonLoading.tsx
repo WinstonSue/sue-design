@@ -8,7 +8,7 @@ function isThenable(value: unknown): value is PromiseLike<unknown> {
 }
 
 export interface ButtonLoadingProps extends Omit<ButtonProps, 'loading' | 'onClick'> {
-  onClick?: (event: React.MouseEvent<HTMLButtonElement | HTMLAnchorElement>) => unknown;
+  onClick?: (event: React.MouseEvent<HTMLElement>) => unknown;
 }
 
 const ButtonLoading: React.FC<ButtonLoadingProps> = (props) => {

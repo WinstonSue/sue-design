@@ -2,6 +2,7 @@ import type { CSSProperties } from 'react';
 import { unit } from '@ant-design/cssinjs';
 import type { CSSObject } from '@ant-design/cssinjs';
 
+import type { AliasToken } from '../../theme/interface';
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal';
 import { genStyleHooks } from '../../theme/internal';
 
@@ -172,7 +173,9 @@ const genLayoutStyle: GenerateStyle<LayoutToken, CSSObject> = (token) => {
 };
 
 /** @deprecated empty map kept for Sider style hook parity with ant-design */
-export const DEPRECATED_TOKENS: [keyof ComponentToken, string][] = [];
+type LayoutDeprecatedToken = keyof AliasToken | keyof ComponentToken;
+
+export const DEPRECATED_TOKENS: [LayoutDeprecatedToken, LayoutDeprecatedToken][] = [];
 
 export const prepareComponentToken: GetDefaultToken<'Layout'> = (token) => {
   const {

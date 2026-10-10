@@ -1,4 +1,3 @@
-import { SueIcon } from '../../_util/icon'
 import { CircleAlert, CircleCheck, CircleX, Loader2 } from 'lucide-react'
 import * as React from 'react';
 

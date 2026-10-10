@@ -57,10 +57,12 @@ export const sortGradient = (gradients: StringGradients) => {
  *     "100%": "#ffffff"
  *   }
  */
+type CssVarStyle = React.CSSProperties & Record<`--${string}`, string | undefined>;
+
 export const handleGradient = (
   strokeColor: ProgressGradient,
   directionConfig?: DirectionType,
-): React.CSSProperties => {
+): CssVarStyle => {
   const {
     from = presetPrimaryColors.blue,
     to = presetPrimaryColors.blue,
@@ -111,7 +113,7 @@ const Line: React.FC<LineProps> = (props) => {
   // ======================== Tracks ========================
   const trackCls = `${prefixCls}-track`;
 
-  const backgroundProps =
+  const backgroundProps: CssVarStyle =
     strokeColor && typeof strokeColor !== 'string'
       ? handleGradient(strokeColor, directionConfig)
       : { [LineStrokeColorVar]: strokeColor, background: strokeColor };
