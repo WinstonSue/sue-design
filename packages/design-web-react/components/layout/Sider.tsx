@@ -188,6 +188,21 @@ const Sider = React.forwardRef<HTMLDivElement, SiderProps>((props, ref) => {
     handleSetCollapsed(!collapsed, 'clickTrigger');
   };
 
+  const onTriggerKeyDown = (event: React.KeyboardEvent<HTMLElement>) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      toggle();
+    }
+  };
+
+  const triggerA11y = {
+    role: 'button' as const,
+    tabIndex: 0,
+    'aria-expanded': !collapsed,
+    'aria-label': collapsed ? 'Expand sidebar' : 'Collapse sidebar',
+    onKeyDown: onTriggerKeyDown,
+  };
+
   const divProps = omit(otherProps, ['collapsed']);
   const rawWidth = collapsed ? collapsedWidth : width;
   // use "px" as fallback unit for width
@@ -196,6 +211,7 @@ const Sider = React.forwardRef<HTMLDivElement, SiderProps>((props, ref) => {
   const zeroWidthTrigger =
     Number.parseFloat(String(collapsedWidth || 0)) === 0 ? (
       <span
+        {...triggerA11y}
         onClick={toggle}
         className={clsx(
           `${prefixCls}-zero-width-trigger`,
@@ -219,7 +235,12 @@ const Sider = React.forwardRef<HTMLDivElement, SiderProps>((props, ref) => {
   const triggerDom =
     trigger !== null
       ? zeroWidthTrigger || (
-          <div className={`${prefixCls}-trigger`} onClick={toggle} style={{ width: siderWidth }}>
+          <div
+            {...triggerA11y}
+            className={`${prefixCls}-trigger`}
+            onClick={toggle}
+            style={{ width: siderWidth }}
+          >
             {trigger || defaultTrigger}
           </div>
         )

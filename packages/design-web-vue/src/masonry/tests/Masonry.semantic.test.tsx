@@ -47,10 +47,6 @@ describe('masonry.semantic', () => {
     vi.restoreAllMocks()
   })
 
-  // Note: In the Masonry component, mergedClassNames is used for both root and item,
-  // but mergedStyles is only used for item (root style only uses contextStyles).
-  // Tests are written to match the actual component behavior.
-
   it('should support classNames and styles as functions', async () => {
     const classNamesFn = vi.fn((info: { props: MasonryProps }) => {
       if (info.props.columns === 2) {
@@ -61,9 +57,9 @@ describe('masonry.semantic', () => {
 
     const stylesFn = vi.fn((info: { props: MasonryProps }) => {
       if (info.props.columns === 2) {
-        return { item: { color: 'rgb(255, 0, 0)' } }
+        return { root: { backgroundColor: 'rgb(1, 2, 3)' }, item: { color: 'rgb(255, 0, 0)' } }
       }
-      return { item: { color: 'rgb(0, 0, 255)' } }
+      return { root: { backgroundColor: 'rgb(4, 5, 6)' }, item: { color: 'rgb(0, 0, 255)' } }
     })
 
     const wrapper = mountMasonry({
@@ -78,6 +74,7 @@ describe('masonry.semantic', () => {
 
     const root = wrapper.find('.sue-masonry')
     expect(root.classes()).toContain('two-col-root')
+    expect(root.attributes('style')).toContain('background-color: rgb(1, 2, 3)')
 
     const item = wrapper.find('.sue-masonry-item')
     expect(item.classes()).toContain('two-col-item')
@@ -99,14 +96,15 @@ describe('masonry.semantic', () => {
     const wrapper = mountMasonry({
       classes: { root: 'custom-root', item: 'custom-item' },
       styles: {
+        root: { backgroundColor: 'rgb(7, 8, 9)' },
         item: { margin: '5px' },
       },
     })
     await resizeMasonry()
 
-    // root - classes only (mergedStyles.root not used on root element)
     const root = wrapper.find('.sue-masonry')
     expect(root.classes()).toContain('custom-root')
+    expect(root.attributes('style')).toContain('background-color: rgb(7, 8, 9)')
 
     // item - both classes and styles
     const item = wrapper.find('.sue-masonry-item')

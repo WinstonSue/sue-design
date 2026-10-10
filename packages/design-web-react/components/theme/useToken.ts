@@ -21,6 +21,7 @@ export const unitless: {
   lineHeightHeading3: true,
   lineHeightHeading4: true,
   lineHeightHeading5: true,
+  lineHeightHeading6: true,
   opacityLoading: true,
   fontWeightStrong: true,
   zIndexPopupBase: true,

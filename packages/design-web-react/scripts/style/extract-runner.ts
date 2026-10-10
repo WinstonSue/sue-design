@@ -5,6 +5,8 @@ import * as antd from './extract-entry'
 
 const blackList = new Set(['ConfigProvider'])
 
+export const requiredExtractComponents = ['DatePicker', 'TimePicker', 'Calendar'] as const
+
 type RenderFn = (component: any) => React.ReactNode
 
 const ComponentCustomizeRender: Record<string, RenderFn> = {
@@ -49,6 +51,23 @@ const ComponentCustomizeRender: Record<string, RenderFn> = {
     return Pure ? createElement(Pure) : null
   },
   Layout: () => createElement(antd.Layout, null, 'content'),
+  DatePicker: (DatePicker: any) => {
+    const Panel = DatePicker._InternalPanelDoNotUseOrYouWillBeFired
+    const Range = DatePicker._InternalRangePanelDoNotUseOrYouWillBeFired
+    return createElement(Fragment, null,
+      createElement(DatePicker),
+      Panel ? createElement(Panel) : null,
+      Range ? createElement(Range) : null,
+    )
+  },
+  TimePicker: (TimePicker: any) => {
+    const Panel = TimePicker._InternalPanelDoNotUseOrYouWillBeFired
+    return createElement(Fragment, null,
+      createElement(TimePicker),
+      Panel ? createElement(Panel) : null,
+    )
+  },
+  Calendar: (Calendar: any) => createElement(Calendar),
 }
 
 function isRenderable(name: string, component: any) {
@@ -80,14 +99,21 @@ export async function extractStyleText() {
     }
     catch (error) {
       const message = error instanceof Error ? error.message : String(error)
-      console.warn(`[design-web-react/build-style] skip ${name}: ${message.split('\n')[0]}`)
-      failed.push(name)
+      failed.push(`${name}: ${message.split('\n')[0]}`)
     }
   }
 
+  const missing = requiredExtractComponents.filter(name => !ok.includes(name))
+  if (missing.length) {
+    throw new Error(
+      `[design-web-react/build-style] required style extract failed. missing=${missing.join(', ')}; failed=${failed.join('; ') || 'none'}`,
+    )
+  }
+  if (failed.length) {
+    console.warn(`[design-web-react/build-style] non-required extract failures: ${failed.join('; ')}`)
+  }
+
   const css = extractStyle(cache, { plain: true, types: 'style' })
-  console.log(`[design-web-react/build-style] extracted ${ok.length} components, skipped ${failed.length}`)
-  if (failed.length)
-    console.log(`[design-web-react/build-style] skipped: ${failed.join(', ')}`)
+  console.log(`[design-web-react/build-style] extracted ${ok.length} components`)
   return css
 }

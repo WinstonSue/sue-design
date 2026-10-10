@@ -32,11 +32,11 @@ const EditableText = React.forwardRef<HTMLElement, EditableTextProps>((props, re
   const mergedClassName = clsx(contextClassName, className);
   const mergedStyle = { ...contextStyle, ...style };
 
-  if (level !== undefined && level >= 1 && level <= 5) {
+  if (level !== undefined && level >= 1 && level <= 6) {
     return (
       <Title
         ref={ref}
-        level={level as 1 | 2 | 3 | 4 | 5}
+        level={level as 1 | 2 | 3 | 4 | 5 | 6}
         className={mergedClassName}
         style={mergedStyle}
         {...(rest as any)}

@@ -143,6 +143,29 @@ const SplitBar: React.FC<SplitBarProps> = (props) => {
     }
   };
 
+  const onDraggerKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    if (!resizable) {
+      return;
+    }
+    const step = (e.shiftKey ? 0.1 : 0.01) * (containerSize || 0);
+    let delta = 0;
+    if (vertical) {
+      if (e.key === 'ArrowUp') delta = -step;
+      if (e.key === 'ArrowDown') delta = step;
+    } else {
+      if (e.key === 'ArrowLeft') delta = -step;
+      if (e.key === 'ArrowRight') delta = step;
+    }
+    if (!delta) {
+      return;
+    }
+    e.preventDefault();
+    const constrained = getConstrainedOffset(delta);
+    onOffsetStart(index);
+    onOffsetUpdate(index, vertical ? 0 : constrained, vertical ? constrained : 0);
+    onOffsetEnd();
+  };
+
   const getVisibilityClass = (mode: ShowCollapsibleIconMode): string => {
     switch (mode) {
       case true:
@@ -267,7 +290,9 @@ const SplitBar: React.FC<SplitBarProps> = (props) => {
         )}
         onMouseDown={onMouseDown}
         onTouchStart={onTouchStart}
+        onKeyDown={onDraggerKeyDown}
         onDoubleClick={() => onDraggerDoubleClick?.(index)}
+        tabIndex={resizable ? 0 : -1}
         role="separator"
         aria-disabled={!resizable}
         aria-orientation={vertical ? 'horizontal' : 'vertical'}

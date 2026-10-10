@@ -31,52 +31,60 @@ export default function open(config: DrawerOpenProps): DrawerInstance {
   }
 
   const container = document.createElement('div');
-  document.body.appendChild(container);
 
   const drawerRef = React.createRef<HookDrawerRef>();
   let currentConfig = { ...config } as DrawerOpenProps;
-  let destroyed = false;
+  let cancelled = false;
+  let mounted = false;
+  let removed = false;
   let timeoutId: ReturnType<typeof setTimeout>;
-  let actionQueue: VoidFunction[] = [];
 
-  function destroyDOM() {
-    if (destroyed) {
+  function removeContainer() {
+    if (removed) {
       return;
     }
-    destroyed = true;
+    removed = true;
+    container.parentNode?.removeChild(container);
+  }
+
+  function destroyDOM() {
     clearTimeout(timeoutId);
-    unmount(container).then(() => {
-      container.parentNode?.removeChild(container);
-    });
-  }
-
-  function getDrawerConfig() {
-    return currentConfig;
-  }
-
-  function flushActionQueue() {
-    if (actionQueue.length && drawerRef.current) {
-      const queue = [...actionQueue];
-      actionQueue = [];
-      queue.forEach((action) => action());
+    if (!mounted) {
+      removeContainer();
+      return;
     }
+    mounted = false;
+    unmount(container).then(() => {
+      removeContainer();
+    });
   }
 
   function scheduleRender() {
     clearTimeout(timeoutId);
+    if (cancelled) {
+      return;
+    }
 
     /**
      *
      * Sync render blocks React event. Let's make this async.
      */
     timeoutId = setTimeout(() => {
+      if (cancelled) {
+        removeContainer();
+        return;
+      }
+      if (!container.parentNode) {
+        document.body.appendChild(container);
+      }
+      mounted = true;
+
       const rootPrefixCls = global.getRootPrefixCls();
       const iconPrefixCls = global.getIconPrefixCls();
       const theme = global.getTheme();
-
       const dom = (
         <HookDrawer
-          config={getDrawerConfig()}
+          config={currentConfig}
           ref={drawerRef}
           afterClose={destroyDOM}
         />
@@ -88,35 +96,34 @@ export default function open(config: DrawerOpenProps): DrawerInstance {
         </ConfigProvider>,
         container,
       );
-
-      flushActionQueue();
     });
   }
 
   function update(configUpdate: DrawerConfigUpdate) {
+    if (cancelled) {
+      return;
+    }
     currentConfig =
       typeof configUpdate === 'function'
         ? configUpdate(currentConfig)
         : { ...currentConfig, ...configUpdate };
-
-    const updateAction = () => drawerRef.current?.update(getDrawerConfig());
-    if (drawerRef.current) {
-      updateAction();
-    } else {
-      actionQueue = [...actionQueue, updateAction];
-    }
+    drawerRef.current?.update(currentConfig);
   }
 
   scheduleRender();
 
   return {
     destroy: () => {
-      const destroyAction = () => drawerRef.current?.destroy();
-      if (drawerRef.current) {
-        destroyAction();
-      } else {
-        actionQueue = [...actionQueue, destroyAction];
+      if (cancelled) {
+        return;
       }
+      cancelled = true;
+      clearTimeout(timeoutId);
+      if (drawerRef.current) {
+        drawerRef.current.destroy();
+        return;
+      }
+      destroyDOM();
     },
     update,
   };

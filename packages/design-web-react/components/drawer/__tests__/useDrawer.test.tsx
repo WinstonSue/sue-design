@@ -274,4 +274,52 @@ describe('drawer.useDrawer', () => {
   it('exposes open on Drawer component', () => {
     expect(typeof Drawer.open).toBe('function');
   });
+
+  it('cancels a drawer destroyed before it mounts', async () => {
+    let instance!: ReturnType<typeof Drawer.open>;
+    act(() => {
+      instance = Drawer.open({ title: 'Early', content: 'gone' });
+      instance.destroy();
+    });
+    await waitDrawerRender();
+    expect(document.querySelector('.sue-drawer')).toBeNull();
+    expect(document.querySelector('.sue-drawer-mask')).toBeNull();
+    expect(document.body.querySelectorAll('div').length).toBe(0);
+    act(() => {
+      instance.destroy();
+      instance.update({ title: 'Reopen' });
+    });
+    await waitDrawerRender();
+    expect(document.querySelector('.sue-drawer')).toBeNull();
+  });
+
+  it('keeps the latest config when updated before mount', async () => {
+    let instance!: ReturnType<typeof Drawer.open>;
+    act(() => {
+      instance = Drawer.open({ title: 'First', content: 'old' });
+      instance.update({ title: 'Latest', content: 'new' });
+    });
+    await waitDrawerRender();
+    expect(document.querySelector('.sue-drawer-title')?.textContent).toBe('Latest');
+    expect(document.body.textContent).toContain('new');
+    act(() => {
+      instance.destroy();
+    });
+    triggerMotion();
+    await waitFakeTimer();
+  });
+
+  it('ignores hook updates after an early destroy', async () => {
+    const { wrapper, getApi } = mountDrawerHook();
+    let instance!: ReturnType<DrawerHookAPI['open']>;
+    act(() => {
+      instance = getApi().open({ title: 'Hook early', content: 'x' });
+      instance.destroy();
+      instance.update({ title: 'Should not open' });
+      instance.destroy();
+    });
+    await waitDrawerRender();
+    expect(document.querySelector('.sue-drawer')).toBeNull();
+    wrapper.unmount();
+  });
 });

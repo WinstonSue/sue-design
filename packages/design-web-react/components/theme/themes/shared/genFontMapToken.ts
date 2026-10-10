@@ -24,6 +24,7 @@ const genFontMapToken = (fontSize: number): FontMapToken => {
     fontSizeHeading3: fontSizes[4],
     fontSizeHeading4: fontSizes[3],
     fontSizeHeading5: fontSizes[2],
+    fontSizeHeading6: fontSizes[1],
 
     lineHeight,
     lineHeightLG,
@@ -38,6 +39,7 @@ const genFontMapToken = (fontSize: number): FontMapToken => {
     lineHeightHeading3: lineHeights[4],
     lineHeightHeading4: lineHeights[3],
     lineHeightHeading5: lineHeights[2],
+    lineHeightHeading6: lineHeights[1],
   };
 };
 

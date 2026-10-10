@@ -294,7 +294,7 @@ const Masonry = defineComponent<
             )}
             style={{
               height: `${totalHeight.value}px`,
-              ...contextStyles.value.root,
+              ...mergedStyles.value?.root,
               ...contextStyle.value,
               ...style,
             }}

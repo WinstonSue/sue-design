@@ -90,11 +90,13 @@ const CheckableTagGroup = defineComponent<
   const _mergedValue = shallowRef<CheckableTagDefaultValue | null | CheckableTagDefaultValue[]>(props.defaultValue ?? props.value ?? null)
   const mergedValue = computed({
     set(value: CheckableTagDefaultValue | null | CheckableTagDefaultValue[]) {
-      _mergedValue.value = value
+      if (props.value === undefined) {
+        _mergedValue.value = value
+      }
       emit('update:value', value)
     },
     get() {
-      return props.value ?? _mergedValue.value
+      return props.value !== undefined ? props.value : _mergedValue.value
     },
   })
   const handleChange = (checked: boolean, option: CheckableTagOption) => {

@@ -33,7 +33,7 @@ const getTitleStyle = (
 };
 
 export const getTitleStyles: GenerateStyle<TypographyToken, CSSObject> = (token) => {
-  const headings = [1, 2, 3, 4, 5] as const;
+  const headings = [1, 2, 3, 4, 5, 6] as const;
 
   const styles: CSSObject = {};
   headings.forEach((headingLevel) => {

@@ -827,6 +827,21 @@ describe('checkable-tag-group', () => {
     expect(onUpdateValue).toHaveBeenCalledWith('a')
   })
 
+  it('treats null as a controlled clear and undefined as uncontrolled', async () => {
+    const controlled = mount(CheckableTagGroup, {
+      props: { options, value: null },
+    })
+    expect(controlled.find(`.${prefixCls}-checkable-checked`).exists()).toBe(false)
+    await controlled.findAll(`.${prefixCls}-checkable`)[0]!.trigger('click')
+    expect(controlled.find(`.${prefixCls}-checkable-checked`).exists()).toBe(false)
+
+    const uncontrolled = mount(CheckableTagGroup, {
+      props: { options },
+    })
+    await uncontrolled.findAll(`.${prefixCls}-checkable`)[1]!.trigger('click')
+    expect(uncontrolled.findAll(`.${prefixCls}-checkable`)[1]!.classes()).toContain(`${prefixCls}-checkable-checked`)
+  })
+
   // ===================== semantic classes/styles =====================
 
   it('should apply semantic classes and styles', () => {

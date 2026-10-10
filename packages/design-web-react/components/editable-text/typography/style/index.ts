@@ -70,13 +70,13 @@ const genTypographyStyle: GenerateStyle<TypographyToken, CSSObject> = (token) =>
 
       ...getTitleStyles(token),
 
-      [`& + h1${componentCls}, & + h2${componentCls}, & + h3${componentCls}, & + h4${componentCls}, & + h5${componentCls}`]:
+      [`& + h1${componentCls}, & + h2${componentCls}, & + h3${componentCls}, & + h4${componentCls}, & + h5${componentCls}, & + h6${componentCls}`]:
         {
           marginTop: titleMarginTop,
         },
 
-      'div, ul, li, p, h1, h2, h3, h4, h5': {
-        '+ h1, + h2, + h3, + h4, + h5': {
+      'div, ul, li, p, h1, h2, h3, h4, h5, h6': {
+        '+ h1, + h2, + h3, + h4, + h5, + h6': {
           marginTop: titleMarginTop,
         },
       },

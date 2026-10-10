@@ -48,36 +48,52 @@ export default function useDrawer(): readonly [DrawerHookAPI, React.ReactElement
     () => ({
       open(config) {
         uuid += 1;
+        const key = `drawer-${uuid}`;
         const drawerRef = React.createRef<HookDrawerRef>();
+        let latestConfig = config;
         let closePatch: VoidFunction | undefined;
+        let cancelled = false;
+        let mounted = false;
 
-        const drawer = (
-          <HookDrawer
-            key={`drawer-${uuid}`}
-            config={config}
-            ref={drawerRef}
-            afterClose={() => closePatch?.()}
-          />
-        );
+        const mount = () => {
+          if (cancelled) {
+            return;
+          }
+          mounted = true;
+          const drawer = (
+            <HookDrawer
+              key={key}
+              config={latestConfig}
+              ref={drawerRef}
+              afterClose={() => closePatch?.()}
+            />
+          );
+          closePatch = holderRef.current?.patchElement(drawer);
+        };
 
-        closePatch = holderRef.current?.patchElement(drawer);
+        setActionQueue((queue) => [...queue, mount]);
 
         const instance: DrawerInstance = {
           destroy: () => {
-            const destroyAction = () => drawerRef.current?.destroy();
+            if (cancelled) {
+              return;
+            }
+            cancelled = true;
             if (drawerRef.current) {
-              destroyAction();
-            } else {
-              setActionQueue((queue) => [...queue, destroyAction]);
+              drawerRef.current.destroy();
+              return;
+            }
+            if (mounted) {
+              setActionQueue((queue) => [...queue, () => drawerRef.current?.destroy()]);
             }
           },
           update: (newConfig) => {
-            const updateAction = () => drawerRef.current?.update(newConfig);
-            if (drawerRef.current) {
-              updateAction();
-            } else {
-              setActionQueue((queue) => [...queue, updateAction]);
+            if (cancelled) {
+              return;
             }
+            latestConfig =
+              typeof newConfig === 'function' ? newConfig(latestConfig) : { ...latestConfig, ...newConfig };
+            drawerRef.current?.update(latestConfig);
           },
         };
 

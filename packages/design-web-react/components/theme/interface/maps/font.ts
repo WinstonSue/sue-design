@@ -61,6 +61,14 @@ export interface FontMapToken {
    * @default 16
    */
   fontSizeHeading5: number | string;
+  /**
+   * @nameZH 六级标题字号
+   * @nameEN Font size of heading level 6
+   * @desc h6 标签使用的字号
+   * @descEN Font size of h6 tag.
+   * @default 14
+   */
+  fontSizeHeading6: number | string;
 
   // LineHeight
   /**
@@ -136,4 +144,12 @@ export interface FontMapToken {
    * @default 1.2
    */
   lineHeightHeading5: number;
+  /**
+   * @nameZH 六级标题行高
+   * @nameEN Line height of heading level 6
+   * @desc h6 标签所使用的行高
+   * @descEN Line height of h6 tag.
+   * @default 1.5714285714285714
+   */
+  lineHeightHeading6: number;
 }

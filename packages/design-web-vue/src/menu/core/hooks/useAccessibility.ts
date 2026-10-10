@@ -192,7 +192,7 @@ export default function useAccessibility(
   originOnKeyDown?: (e: KeyboardEvent) => void,
 ): (e: KeyboardEvent) => void {
   const rafRef = shallowRef<number>()
-  const activeRef = shallowRef<string>()
+  let focusTask = 0
 
   const cleanRaf = () => {
     if (rafRef.value !== undefined) {
@@ -205,9 +205,7 @@ export default function useAccessibility(
   })
 
   return (e: KeyboardEvent) => {
-    activeRef.value = activeKey.value
-
-    const { which } = e as any
+    const which = (e as any).which || (e as any).keyCode
 
     if ([...ArrowKeys, ENTER, ESC, HOME, END].includes(which)) {
       const keys = getKeys()
@@ -250,13 +248,16 @@ export default function useAccessibility(
           /**
            * Do not use immediate here since `tryFocus` may trigger async
            * which makes Vue sync update the `activeKey`
-           * that force render before `ref` set the next activeKey
+           * that force render before `ref` set the next activeKey.
+           * A newer keystroke increments `focusTask` and cancels this frame.
            */
+          const task = ++focusTask
           cleanRaf()
           rafRef.value = requestAnimationFrame(() => {
-            if (activeRef.value === targetKey) {
-              focusTargetElement.focus()
+            if (task !== focusTask) {
+              return
             }
+            focusTargetElement.focus()
           })
         }
       }
@@ -302,8 +303,12 @@ export default function useAccessibility(
       else if (offsetObj!.offset! > 0) {
         triggerAccessibilityOpen(focusMenuKey!, true)
 
+        const task = ++focusTask
         cleanRaf()
         rafRef.value = requestAnimationFrame(() => {
+          if (task !== focusTask) {
+            return
+          }
           // Async should resync elements
           refreshedElements = refreshElements(keys, id)
 
