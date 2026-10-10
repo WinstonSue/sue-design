@@ -55,9 +55,9 @@ export interface AnchorSemanticStyles {
   indicator?: CSSProperties
 }
 
-export type AnchorClassNamesType = SemanticClassNamesType<AnchorProps, AnchorSemanticClassNames>
+export type AnchorClassNamesType = SemanticClassNamesType<Omit<AnchorProps, 'classes' | 'styles'>, AnchorSemanticClassNames>
 
-export type AnchorStylesType = SemanticStylesType<AnchorProps, AnchorSemanticStyles>
+export type AnchorStylesType = SemanticStylesType<Omit<AnchorProps, 'classes' | 'styles'>, AnchorSemanticStyles>
 
 export interface AnchorProps extends ComponentBaseProps,
   /* @vue-ignore */

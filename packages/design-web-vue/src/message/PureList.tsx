@@ -41,7 +41,7 @@ const PureList = defineComponent<
   SlotsType<PureListSlots>
 >(
   (props) => {
-    const { getPrefixCls } = useComponentBaseConfig('message', props)
+    const { getPrefixCls } = useComponentBaseConfig('message')
     const prefixCls = computed(() => getPrefixCls('message'))
     const rootCls = useCSSVarCls(prefixCls)
     const [hashId, cssVarCls] = useStyle(prefixCls, rootCls)

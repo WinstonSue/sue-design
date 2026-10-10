@@ -108,6 +108,12 @@ export interface SelectProps extends Omit<BaseSelectPropsWithoutPrivate, 'showSe
    * In TreeSelect, `false` will highlight match item.
    * It's by design.
    */
+  searchValue?: string
+  autoClearSearchValue?: boolean
+  onSearch?: (value: string) => void
+  filterOption?: boolean | FilterFunc
+  filterSort?: SearchConfig['filterSort']
+  optionFilterProp?: string
   optionLabelProp?: string
   options?: DefaultOptionType[]
   optionRender?: (oriOption: FlattenOptionData, info: { index: number }) => any

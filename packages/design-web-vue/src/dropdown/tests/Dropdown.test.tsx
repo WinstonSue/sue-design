@@ -1,4 +1,3 @@
-import { ChevronLeft, ChevronRight } from '@lucide/vue'
 import type { DropdownProps } from '..'
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { h, nextTick, ref } from 'vue'

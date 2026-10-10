@@ -40,7 +40,6 @@ export class AggregationColor {
         color: new AggregationColor(c),
         percent,
       }))
-      // @ts-expect-error this is fine
       this.metaColor = new VcColor(this?.colors[0].color.metaColor)
     }
     else {

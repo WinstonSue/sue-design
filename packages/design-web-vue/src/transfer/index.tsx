@@ -28,7 +28,7 @@ export type {
   TransferStylesType,
 } from './interface'
 export type { TransferSearchEmits, TransferSearchProps, TransferSearchSlots } from './search'
-export type TransferProps = InternalTransferProps
+export type TransferProps<RecordType = any> = InternalTransferProps & { __recordType?: RecordType }
 
 const InternalTransfer = Transfer as typeof Transfer & {
   install: (app: App) => void

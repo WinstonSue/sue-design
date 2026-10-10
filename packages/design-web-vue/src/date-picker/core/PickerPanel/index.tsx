@@ -1,10 +1,8 @@
-import type { VueNode } from '../../../_util/core/type'
 import type { CSSProperties, HTMLAttributes } from 'vue'
 import type {
   CellRender,
   Components,
   InternalMode,
-  Locale,
   OnPanelChange,
   PanelMode,
   PanelSemanticName,

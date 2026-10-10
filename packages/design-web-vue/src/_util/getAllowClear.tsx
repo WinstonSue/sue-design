@@ -1,4 +1,3 @@
-// @ts-expect-error this is type
 import { SueIcon } from '../_util/icon'
 import { CircleX } from '@lucide/vue'
 import type { BaseInputProps } from '../input/core/interface'

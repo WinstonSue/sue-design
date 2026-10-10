@@ -179,6 +179,7 @@ export interface TableRowSelection<T = AnyObject> {
   onChange?: (selectedRowKeys: Key[], selectedRows: T[], info: { type: RowSelectMethod }) => void
   getCheckboxProps?: (record: T) => Partial<Omit<CheckboxProps, 'checked' | 'defaultChecked'>>
   onSelect?: SelectionSelectFn<T>
+  onSelectAll?: (selected: boolean, selectedRows: T[], changeRows: T[]) => void
   selections?: INTERNAL_SELECTION_ITEM[] | boolean
   hideSelectAll?: boolean
   fixed?: FixedType

@@ -5,7 +5,7 @@ import type {
   SemanticStylesType,
 } from '../_util/hooks'
 import type { InputStatus } from '../_util/statusUtils'
-import type { AnyObject, VueNode } from '../_util/type'
+import type { AnyObject } from '../_util/type'
 import type {
   PickerProps,
   RangePickerProps,

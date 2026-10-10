@@ -65,9 +65,9 @@ export interface RadioSemanticStyles {
   label?: CSSProperties
 }
 
-export type RadioClassNamesType = SemanticClassNamesType<RadioProps, RadioSemanticClassNames>
+export type RadioClassNamesType = SemanticClassNamesType<Omit<RadioProps, 'classes' | 'styles'>, RadioSemanticClassNames>
 
-export type RadioStylesType = SemanticStylesType<RadioProps, RadioSemanticStyles>
+export type RadioStylesType = SemanticStylesType<Omit<RadioProps, 'classes' | 'styles'>, RadioSemanticStyles>
 
 export interface RadioProps extends AbstractCheckboxProps {
   /**

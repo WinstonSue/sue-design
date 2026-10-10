@@ -51,12 +51,6 @@ describe('editable-text.Ellipsis', () => {
     await waitFakeTimer(0, 50)
   }
 
-  function visibleText(element: Element) {
-    const clone = element.cloneNode(true) as Element
-    clone.querySelectorAll('[aria-hidden]').forEach(node => node.remove())
-    return clone.textContent || ''
-  }
-
   const originGetComputedStyle = window.getComputedStyle
   const originOffsetWidth = Object.getOwnPropertyDescriptor(HTMLElement.prototype, 'offsetWidth')
   const originScrollWidth = Object.getOwnPropertyDescriptor(HTMLElement.prototype, 'scrollWidth')

@@ -8,7 +8,7 @@ import { vi } from 'vitest'
 type MountSource = Component | (() => VNode | VNode[] | string | null)
 
 export function mount(source: MountSource, options: MountingOptions<any> = {}) {
-  return vueMount(source as any, options)
+  return vueMount(source as any, options as any)
 }
 
 export async function flushPromises() {

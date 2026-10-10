@@ -42,11 +42,11 @@ export interface StatisticSemanticStyles {
 }
 
 export type StatisticClassNamesType = SemanticClassNamesType<
-  StatisticProps,
+  Omit<StatisticProps, 'classes' | 'styles'>,
   StatisticSemanticClassNames
 >
 
-export type StatisticStylesType = SemanticStylesType<StatisticProps, StatisticSemanticStyles>
+export type StatisticStylesType = SemanticStylesType<Omit<StatisticProps, 'classes' | 'styles'>, StatisticSemanticStyles>
 
 type StatisticRectProps = FormatConfig & ComponentBaseProps & {
   value?: valueType
@@ -58,6 +58,7 @@ type StatisticRectProps = FormatConfig & ComponentBaseProps & {
   loading?: boolean
   classes?: StatisticClassNamesType
   styles?: StatisticStylesType
+  role?: string
 }
 
 export type StatisticProps = StatisticRectProps

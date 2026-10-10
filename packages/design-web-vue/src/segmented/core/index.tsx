@@ -14,7 +14,7 @@ export type SegmentedRawOption = SegmentedValue
 export interface SegmentedLabeledOption<ValueType = SegmentedRawOption> {
   class?: string
   disabled?: boolean
-  label: VueNode
+  label?: VueNode
   value: ValueType
   /**
    * html `title` property for label

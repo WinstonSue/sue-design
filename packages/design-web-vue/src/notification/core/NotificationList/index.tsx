@@ -52,6 +52,7 @@ export interface NotificationListConfig extends Omit<NotificationProps, 'prefixC
   key: Key
   placement?: Placement
   times?: number
+  onClose?: () => void
 }
 
 export interface NotificationClassNames extends NoticeClassNames {

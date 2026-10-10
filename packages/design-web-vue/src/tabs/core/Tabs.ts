@@ -3,7 +3,7 @@ import { unref as _unref, mergeProps as _mergeProps, createVNode as _createVNode
 
 const _hoisted_1 = ["id"]
 
-import type { TabsProps } from './interface'
+import type { Tab } from './interface'
 import { clsx } from '../../_util/core'
 import useMergedState from '../../_util/core/hooks/useMergedState'
 import isMobile from '../../_util/core/isMobile'
@@ -84,7 +84,7 @@ const restProps = computed(() => {
   ])
 })
 
-const tabs = computed(() => (items.value || []).filter(item => item && typeof item === 'object' && 'key' in item))
+const tabs = computed(() => ((items.value || []) as Tab[]).filter((item): item is Tab => !!item && typeof item === 'object' && item.key != null))
 
 const rtl = computed(() => direction.value === 'rtl')
 
@@ -100,7 +100,6 @@ onMounted(() => {
 const defaultKey = computed(() => defaultActiveKey.value ?? tabs.value[0]?.key)
 const [mergedActiveKey, setMergedActiveKey] = useMergedState('', {
   defaultValue: activeKey.value ?? defaultKey.value,
-  // @ts-expect-error: `toRef`
   value: activeKey,
 })
 
@@ -121,7 +120,6 @@ watch([tabKeyStr, mergedActiveKey, activeIndex], async () => {
 
 // ===================== Accessibility ====================
 const [mergedId, setMergedId] = useMergedState(null as string | null, {
-  // @ts-expect-error: `toRef`
   value: id.value,
 })
 

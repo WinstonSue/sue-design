@@ -80,12 +80,12 @@ const genTimelineStyle: GenerateStyle<TimelineToken, CSSObject> = (token) => {
         ...resetComponent(token),
 
         [varName('dot-size')]: unit(dotSize ?? itemHeadSize),
-        [varName('dot-border-width')]: unit(dotBorderWidth),
+        [varName('dot-border-width')]: unit(dotBorderWidth ?? 0),
         [varName('dot-bg')]: dotBg ?? colorBgContainer,
         [varName('item-icon-dot-color')]: colorPrimary,
-        [varName('item-padding-bottom')]: unit(itemPaddingBottom),
+        [varName('item-padding-bottom')]: unit(itemPaddingBottom ?? 0),
         [varName('tail-color')]: tailColor,
-        [varName('tail-width')]: unit(tailWidth),
+        [varName('tail-width')]: unit(tailWidth ?? 0),
 
         [itemCls]: {
           position: 'relative',

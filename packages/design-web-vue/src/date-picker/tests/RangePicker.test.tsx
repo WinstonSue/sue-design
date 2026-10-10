@@ -96,7 +96,7 @@ describe('range-picker', () => {
 
   it('should support allowClear and custom clearIcon', async () => {
     const open = ref(true)
-    const value = [dayjs('2023-08-01'), dayjs('2023-08-02')]
+    const value: [ReturnType<typeof dayjs>, ReturnType<typeof dayjs>] = [dayjs('2023-08-01'), dayjs('2023-08-02')]
     const wrapper = mount({
       render: () => (
         <RangePicker

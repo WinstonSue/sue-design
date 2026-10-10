@@ -45,11 +45,11 @@ export interface SkeletonSemanticStyles {
 }
 
 export type SkeletonClassNamesType = SemanticClassNamesType<
-  SkeletonProps,
+  Omit<SkeletonProps, 'classes' | 'styles'>,
   SkeletonSemanticClassNames
 >
 
-export type SkeletonStylesType = SemanticStylesType<SkeletonProps, SkeletonSemanticStyles>
+export type SkeletonStylesType = SemanticStylesType<Omit<SkeletonProps, 'classes' | 'styles'>, SkeletonSemanticStyles>
 
 export interface SkeletonProps extends ComponentBaseProps {
   active?: boolean

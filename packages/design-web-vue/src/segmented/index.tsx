@@ -57,11 +57,11 @@ export type SegmentedLabeledOption<ValueType = RcSegmentedValue>
 export type SegmentedOptions<T = SegmentedRawOption> = (T | SegmentedLabeledOption<T>)[]
 
 export type SegmentedClassNamesType = SemanticClassNamesType<
-  SegmentedProps,
+  Omit<SegmentedProps, 'classes' | 'styles'>,
   SegmentedSemanticClassNames
 >
 
-export type SegmentedStylesType = SemanticStylesType<SegmentedProps, SegmentedSemanticStyles>
+export type SegmentedStylesType = SemanticStylesType<Omit<SegmentedProps, 'classes' | 'styles'>, SegmentedSemanticStyles>
 
 export interface SegmentedProps extends Omit<RCSegmentedProps, 'size' | 'options' | 'itemRender' | 'styles' | 'classNames' | 'onChange'>,
   /* @vue-ignore */

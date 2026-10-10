@@ -57,7 +57,7 @@ describe('transfer.Semantic', () => {
         dataSource: mockData,
         selectedKeys: [],
         targetKeys: [3, 9],
-        render: item => item.title,
+        render: (item: any) => item.title,
         classes,
         styles,
         footer: () => <div style={{ padding: '8px' }}>Custom Footer</div>,

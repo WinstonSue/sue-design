@@ -1,4 +1,3 @@
-import { SueIcon } from '../../_util/icon'
 import { CircleAlert, CircleCheck, CircleX, Loader2 } from '@lucide/vue'
 import type { FeedbackIcons, ValidateStatus } from '.'
 import type { FormItemStatusContextProps } from '../context'

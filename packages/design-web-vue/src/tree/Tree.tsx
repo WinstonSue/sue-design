@@ -138,9 +138,9 @@ export interface TreeSemanticStyles {
   itemSwitcher?: CSSProperties
 }
 
-export type TreeClassNamesType = SemanticClassNamesType<TreeProps, TreeSemanticClassNames>
+export type TreeClassNamesType = SemanticClassNamesType<Omit<TreeProps, 'classes' | 'styles'>, TreeSemanticClassNames>
 
-export type TreeStylesType = SemanticStylesType<TreeProps, TreeSemanticStyles>
+export type TreeStylesType = SemanticStylesType<Omit<TreeProps, 'classes' | 'styles'>, TreeSemanticStyles>
 
 export interface TreeProps<T extends BasicDataNode = DataNode>
   extends Omit<

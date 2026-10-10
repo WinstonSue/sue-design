@@ -1,4 +1,4 @@
-import type { CSSProperties, PropType, SlotsType } from 'vue'
+import type { PropType, SlotsType } from 'vue'
 import type { OnStartMove } from '../interface'
 import { defineComponent, ref, shallowRef } from 'vue'
 import { getIndex } from '../util'

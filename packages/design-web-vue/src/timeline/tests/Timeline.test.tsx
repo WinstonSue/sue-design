@@ -1,4 +1,3 @@
-import { Loader2 } from '@lucide/vue'
 import { describe, expect, it } from 'vitest'
 import { h, nextTick, ref } from 'vue'
 import Timeline from '..'

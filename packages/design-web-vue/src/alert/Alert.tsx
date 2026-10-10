@@ -53,6 +53,8 @@ export interface AlertProps extends ComponentBaseProps,
   closable?: ClosableType
   /** Content of Alert */
   title?: VueNode
+  /** @deprecated Use `title` instead */
+  message?: VueNode
   /** Additional content of Alert */
   description?: VueNode
   /** Trigger when animation ending of Alert */
@@ -234,7 +236,7 @@ const Alert = defineComponent<
         return !!contextClosable.value
       }
       const isClosable = isClosableFn()
-      const title = getSlotPropsFnRun(slots, props, 'title')
+      const title = getSlotPropsFnRun(slots, props, 'title') ?? props.message
       const message = title
       const description = getSlotPropsFnRun(slots, props, 'description')
       const action = getSlotPropsFnRun(slots, props, 'action')

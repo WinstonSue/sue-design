@@ -8,9 +8,17 @@ export type { CardEmits, CardProps, CardSize, CardSlots, CardTabListType } from 
 export type { CardGridProps } from './CardGrid'
 export type { CardMetaProps } from './CardMeta'
 
-(Card as any).Grid = CardGrid;
-(Card as any).Meta = CardMeta;
-(Card as any).install = (app: App) => {
+type CompoundedCard = typeof Card & {
+  Grid: typeof CardGrid
+  Meta: typeof CardMeta
+  install: (app: App) => void
+}
+
+const ExportCard = Card as CompoundedCard
+
+ExportCard.Grid = CardGrid
+ExportCard.Meta = CardMeta
+ExportCard.install = (app: App) => {
   app.component(Card.name, Card)
   app.component(CardGrid.name, CardGrid)
   app.component(CardMeta.name, CardMeta)
@@ -20,4 +28,4 @@ export {
   CardGrid,
   CardMeta,
 }
-export default Card
+export default ExportCard

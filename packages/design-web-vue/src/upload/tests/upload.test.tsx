@@ -116,7 +116,7 @@ describe('upload', () => {
           }, 100)
         }),
       data,
-      onChange: ({ file }: { file: File & { status: string } }) => {
+      onChange: ({ file }: { file: any }) => {
         if (file.status !== 'uploading') {
           expect(data).toHaveBeenCalled()
           expect(file.name).toEqual('test.png')

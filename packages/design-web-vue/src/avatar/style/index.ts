@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'vue'
 import type { CSSObject } from '@sue/cssinjs'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 

@@ -51,12 +51,12 @@ export interface DescriptionsSemanticStyles {
 }
 
 export type DescriptionsClassNamesType = SemanticClassNamesType<
-  DescriptionsProps,
+  Omit<DescriptionsProps, 'classes' | 'styles'>,
   DescriptionsSemanticClassNames
 >
 
 export type DescriptionsStylesType = SemanticStylesType<
-  DescriptionsProps,
+  Omit<DescriptionsProps, 'classes' | 'styles'>,
   DescriptionsSemanticStyles
 >
 export interface InternalDescriptionsItemType extends Omit<DescriptionsItemProps, 'span'> {

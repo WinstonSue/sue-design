@@ -158,7 +158,7 @@ export interface ThemeConfig {
    * @default false
    * @since 5.12.0
    */
-  cssVar?: {
+  cssVar?: boolean | {
     /**
      * @descCN css 变量的前缀
      * @descEN Prefix for css variable.
@@ -195,8 +195,6 @@ export interface ThemeConfig {
 export interface ComponentStyleConfig {
   class?: string
   style?: CSSProperties
-  classes?: any
-  styles?: any
 }
 
 export type PopupOverflow = 'viewport' | 'scroll'
@@ -236,7 +234,7 @@ export type ButtonConfig = ComponentStyleConfig
 
 export type FlexConfig = ComponentStyleConfig & Pick<FlexProps, 'vertical'>
 
-export type AlertConfig = ComponentStyleConfig & Pick<AlertProps, 'closable' | 'closeIcon' | 'classes' | 'styles'> & {
+export type AlertConfig = ComponentStyleConfig & Pick<AlertProps, 'closable' | 'closeIcon' | 'classes' | 'styles' | 'variant'> & {
   successIcon?: VueNode
   infoIcon?: VueNode
   warningIcon?: VueNode
@@ -502,7 +500,10 @@ export interface ConfigComponentProps {
   switch?: SwitchStyleConfig
   transfer?: TransferConfig
   avatar?: ComponentStyleConfig
-  message?: ComponentStyleConfig
+  message?: ComponentStyleConfig & {
+    classes?: Record<string, string | undefined>
+    styles?: Record<string, CSSProperties | undefined>
+  }
   tag?: TagConfig
   table?: TableConfig
   card?: CardConfig
@@ -631,7 +632,7 @@ export function useComponentBaseConfig<
 >(propName: T, props?: ComponentBaseProps, keys?: readonly K[], suffixCls?: string) {
   const context = useConfig()
   const propValue = computed(() => {
-    return context.value[propName] as { classes?: any, styles?: any } & ConfigComponentProps[T]
+    return (context.value as any)[propName] as { classes?: any, styles?: any } & ConfigComponentProps[T]
   })
   const toRefs = <TValue>(propValues: Ref<TValue>) => {
     const result: any = {

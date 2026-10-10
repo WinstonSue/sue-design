@@ -24,7 +24,7 @@ describe('menu keyboard focus', () => {
       attachTo: document.body,
     })
     const menuItems = () => wrapper.findAll('.sue-menu-item')
-    menuItems()[0]!.element.focus()
+    ;(menuItems()[0]!.element as HTMLElement).focus()
 
     await menuItems()[0]!.trigger('keydown', { keyCode: 40, key: 'ArrowDown' })
     await flushFocus()
@@ -50,7 +50,7 @@ describe('menu keyboard focus', () => {
       attachTo: document.body,
     })
     const menuItems = wrapper.findAll('.sue-menu-item')
-    menuItems[0]!.element.focus()
+    ;(menuItems[0]!.element as HTMLElement).focus()
     await menuItems[0]!.trigger('keydown', { keyCode: 40, key: 'ArrowDown' })
     await menuItems[1]!.trigger('keydown', { keyCode: 40, key: 'ArrowDown' })
     await flushFocus()

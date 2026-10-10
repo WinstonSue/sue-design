@@ -4,6 +4,7 @@ import type { App, AriaAttributes, CSSProperties, SlotsType } from 'vue'
 import type { SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
 import type { EmptyEmit } from '../_util/type'
 import type { ComponentBaseProps } from '../config-provider/context'
+import { FastColor } from '../color-picker/fast-color'
 import { computed, defineComponent } from 'vue'
 import {
   getAttrStyleAndClass,
@@ -39,11 +40,11 @@ export interface ProgressSemanticStyles {
 }
 
 export type ProgressClassNamesType = SemanticClassNamesType<
-  ProgressProps,
+  Omit<ProgressProps, 'classes' | 'styles'>,
   ProgressSemanticClassNames
 >
 
-export type ProgressStylesType = SemanticStylesType<ProgressProps, ProgressSemanticStyles>
+export type ProgressStylesType = SemanticStylesType<Omit<ProgressProps, 'classes' | 'styles'>, ProgressSemanticStyles>
 
 export const ProgressTypes = ['line', 'circle', 'dashboard'] as const
 export type ProgressType = (typeof ProgressTypes)[number]

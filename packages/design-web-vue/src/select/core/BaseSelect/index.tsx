@@ -2,6 +2,7 @@ import type { AlignType, BuildInPlacements } from '../../../tooltip/trigger'
 import type { VueNode } from '../../../_util/core/type'
 import type { ScrollConfig, ScrollTo } from '../../../tree/virtual-list'
 import type { CSSProperties } from 'vue'
+import { toCssProperties } from '../../../_util/core/props-util'
 import type { ComponentsConfig } from '../hooks'
 import type {
   DisplayInfoType,
@@ -720,7 +721,7 @@ export const BaseSelect = defineComponent<
       // Only works in `combobox`
       const customizeInputElement = (mode.value === 'combobox' && typeof getInputElement.value === 'function' && getInputElement.value()) || null
       // Used for raw custom input trigger
-      let onTriggerVisibleChange: null | ((newOpen: boolean) => void) = null
+      let onTriggerVisibleChange: ((newOpen: boolean) => void) | undefined
       if (mergedComponents.value?.root) {
         onTriggerVisibleChange = (newOpen: boolean) => {
           triggerOpen(newOpen)
@@ -765,6 +766,7 @@ export const BaseSelect = defineComponent<
         <SelectInput
           {...attrs}
           {...omit(props, omitKeys)}
+          style={toCssProperties(attrs.style ?? props.style)}
           // Ref
           ref={containerRef}
           // Style

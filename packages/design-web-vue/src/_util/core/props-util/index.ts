@@ -1,4 +1,4 @@
-import type { Ref, VNode, VNodeNormalizedChildren } from 'vue'
+import type { CSSProperties, Ref, VNode, VNodeNormalizedChildren } from 'vue'
 import { Comment, Fragment, isVNode, Text, toRef } from 'vue'
 import isValid from '../isValid'
 import omit from '../omit'
@@ -121,6 +121,13 @@ export function getAttrStyleAndClass(
   } as { className: any, style: any, restAttrs: Record<string, any> }
 }
 
+export function toCssProperties(style: unknown): CSSProperties | undefined {
+  if (style && typeof style === 'object' && !Array.isArray(style)) {
+    return style as CSSProperties
+  }
+  return undefined
+}
+
 export function getStylePxValue(value: number | string | undefined | null) {
   if (typeof value === 'number') {
     return `${value}px`
@@ -134,5 +141,5 @@ export function getStylePxValue(value: number | string | undefined | null) {
       return `${Number(trimed)}px`
     }
   }
-  return value
+  return undefined
 }

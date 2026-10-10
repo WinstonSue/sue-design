@@ -74,7 +74,7 @@ const omitKeys = [
   'autoplay',
   'autoplaySpeed',
   'rtl',
-] as string[]
+] as const
 
 const dotsClass = 'slick-dots'
 

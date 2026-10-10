@@ -188,7 +188,7 @@ describe('transfer', () => {
       props: {
         ...listCommonProps,
         onSelectChange: handleSelectChange,
-        render: item => item.title,
+        render: (item: any) => item.title,
       },
     })
 
@@ -203,7 +203,7 @@ describe('transfer', () => {
       props: {
         ...listCommonProps,
         onSelectChange: handleSelectChange,
-        render: item => item.title,
+        render: (item: any) => item.title,
       },
     })
 
@@ -222,7 +222,7 @@ describe('transfer', () => {
           selectedKeys={state.value.selectedKeys}
           render={item => item.title}
           {...{
-            'onUpdate:selectedKeys': (keys: string[]) => {
+            'onUpdate:selectedKeys': (keys: any) => {
               state.value.selectedKeys = keys
             },
           }}
@@ -258,7 +258,7 @@ describe('transfer', () => {
           { key: 'c', title: 'c' },
         ],
         onSelectChange: handleSelectChange,
-        render: item => item.title,
+        render: (item: any) => item.title,
       },
     })
 
@@ -283,7 +283,7 @@ describe('transfer', () => {
         ],
         targetKeys: ['a', 'b', 'c'],
         onSelectChange: handleSelectChange,
-        render: item => item.title,
+        render: (item: any) => item.title,
       },
     })
 
@@ -308,7 +308,7 @@ describe('transfer', () => {
           { key: 'd', title: 'd' },
         ],
         onSelectChange: handleSelectChange,
-        render: item => item.title,
+        render: (item: any) => item.title,
       },
     })
 
@@ -335,7 +335,7 @@ describe('transfer', () => {
         ...listCommonProps,
         disabled: true,
         onSelectChange: handleSelectChange,
-        render: item => item.title,
+        render: (item: any) => item.title,
       },
     })
 
@@ -350,7 +350,7 @@ describe('transfer', () => {
       props: {
         ...listCommonProps,
         onSelectChange: handleSelectChange,
-        render: item => item.title,
+        render: (item: any) => item.title,
       },
     })
 
@@ -398,7 +398,7 @@ describe('transfer', () => {
   })
 
   it('should call `filterOption` when use input in search box', async () => {
-    const filterOption: TransferProps<any>['filterOption'] = (inputValue, option) =>
+    const filterOption: TransferProps<any>['filterOption'] = (inputValue: any, option: any) =>
       inputValue === option.title
 
     const wrapper = mount(Transfer, {
@@ -406,7 +406,7 @@ describe('transfer', () => {
         ...listCommonProps,
         showSearch: true,
         filterOption,
-        render: item => item.title,
+        render: (item: any) => item.title,
       },
     })
 
@@ -420,7 +420,7 @@ describe('transfer', () => {
   })
 
   it('should display the correct count of items when filter by input', async () => {
-    const filterOption: TransferProps<any>['filterOption'] = (inputValue, option) =>
+    const filterOption: TransferProps<any>['filterOption'] = (inputValue: any, option: any) =>
       option.description.includes(inputValue)
 
     const wrapper = mount(Transfer, {
@@ -428,7 +428,7 @@ describe('transfer', () => {
         ...searchTransferProps,
         showSearch: true,
         filterOption,
-        render: item => item.title,
+        render: (item: any) => item.title,
       },
     })
 
@@ -528,7 +528,7 @@ describe('transfer', () => {
   })
 
   it('should just check the filtered item when click on check all after search by input', async () => {
-    const filterOption: TransferProps<any>['filterOption'] = (inputValue, option) =>
+    const filterOption: TransferProps<any>['filterOption'] = (inputValue: any, option: any) =>
       option.description.includes(inputValue)
 
     const handleSelectChange = vi.fn()
@@ -537,7 +537,7 @@ describe('transfer', () => {
         ...searchTransferProps,
         showSearch: true,
         filterOption,
-        render: item => item.title,
+        render: (item: any) => item.title,
         onSelectChange: handleSelectChange,
       },
     })
@@ -552,7 +552,7 @@ describe('transfer', () => {
   })
 
   it('should transfer just the filtered item after search by input', async () => {
-    const filterOption: TransferProps<any>['filterOption'] = (inputValue, option) =>
+    const filterOption: TransferProps<any>['filterOption'] = (inputValue: any, option: any) =>
       option.description.includes(inputValue)
 
     const handleChange = vi.fn()
@@ -603,7 +603,7 @@ describe('transfer', () => {
         ...newProps,
         showSearch: true,
         onSelectChange: handleSelectChange,
-        render: item => item.title,
+        render: (item: any) => item.title,
       },
     })
 
@@ -690,7 +690,7 @@ describe('transfer', () => {
         ...listCommonProps,
         classes: customClasses,
         styles: customStyles,
-        render: item => item.title,
+        render: (item: any) => item.title,
       },
     })
 
@@ -735,7 +735,7 @@ describe('transfer', () => {
         disabled: true,
         classes: classesFn,
         styles: stylesFn,
-        render: item => item.title,
+        render: (item: any) => item.title,
       },
     })
 
@@ -804,7 +804,7 @@ describe('transfer', () => {
     const wrapper = mount(Transfer, {
       props: {
         dataSource: [{ key: 'a', title: 'title' }],
-        render: record => ({
+        render: (record: any) => ({
           value: `${record.title} value`,
           label: 'label',
         }),
@@ -1207,7 +1207,7 @@ describe('transfer immutable data', () => {
 
     const wrapper = mount(Transfer, {
       props: {
-        rowKey: item => item.id,
+        rowKey: (item: any) => item.id,
         dataSource: mockData,
       },
     })

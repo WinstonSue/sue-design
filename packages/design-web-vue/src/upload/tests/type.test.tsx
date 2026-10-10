@@ -60,7 +60,7 @@ describe('upload.typescript', () => {
 
     const wrapper = mount({
       render: () => (
-        <Upload {...uploadProps} onChange={({ file }: { file: UploadFile<File>[] }) => file}>
+        <Upload {...uploadProps} onChange={(info: any) => info.file}>
           <span>click to upload</span>
         </Upload>
       ),

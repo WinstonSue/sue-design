@@ -33,8 +33,8 @@ describe('date-picker.typescript', () => {
   })
 
   it('should support popupClassName on DatePicker and RangePicker', () => {
-    const datePicker = <DatePicker popupClassName="popupClassName" />
-    const rangePicker = <DatePicker.RangePicker popupClassName="popupClassName" />
+    const datePicker = <DatePicker classes={{ popup: { root: 'popupClassName' } }} />
+    const rangePicker = <DatePicker.RangePicker classes={{ popup: { root: 'popupClassName' } }} />
 
     expect(datePicker).toBeTruthy()
     expect(rangePicker).toBeTruthy()
@@ -94,7 +94,7 @@ describe('date-picker.typescript', () => {
   it('should type RangePicker props', () => {
     const props: RangePickerProps = {
       value: [dayjs(), dayjs()],
-      popupClassName: 'popupClassName',
+      classes: { popup: { root: 'popupClassName' } },
     }
 
     const node = <DatePicker.RangePicker {...props} />

@@ -1059,9 +1059,9 @@ describe('splitter', () => {
         expected: string,
       ]
     > = [
-      [['vertical', undefined, undefined], 'vertical'],
-      [['horizontal', true, undefined], 'horizontal'],
-      [[undefined, true, undefined], 'vertical'],
+      [['vertical', undefined], 'vertical'],
+      [['horizontal', true], 'horizontal'],
+      [[undefined, true], 'vertical'],
     ]
 
     it.each(testCases)('with args %j should have %s node', (params, expected) => {

@@ -18,7 +18,6 @@ const AsyncValidator: any = RawAsyncValidator
  *   `I'm ${name}` + { name: 'bamboo' } = I'm bamboo
  */
 function replaceMessage(template: string, kv: Record<string, string>): string {
-  // @ts-expect-error this is fine
   return template.replace(/\\?\$\{\w+\}/g, (str: string) => {
     if (str.startsWith('\\')) {
       return str.slice(1)

@@ -306,8 +306,8 @@ describe('cascader', () => {
     const wrapper = mount(Cascader, {
       props: { options },
     })
-    expect(typeof wrapper.vm.focus).toBe('function')
-    expect(typeof wrapper.vm.blur).toBe('function')
+    expect(typeof (wrapper.vm as any).focus).toBe('function')
+    expect(typeof (wrapper.vm as any).blur).toBe('function')
   })
 
   // ============ CascaderPanel tests ============

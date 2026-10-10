@@ -1,5 +1,6 @@
 import type { AjaxUploaderExpose, UploadProps, VcFile } from './interface'
 import { computed, defineComponent, ref } from 'vue'
+import { toCssProperties } from '../../_util/core/props-util'
 import AjaxUpload from './AjaxUploader'
 
 function empty() {}
@@ -35,7 +36,7 @@ const Upload = defineComponent<UploadProps>(
     }))
 
     return () => (
-      <AjaxUpload ref={uploaderRef} {...mergedProps.value} {...attrs}>
+      <AjaxUpload ref={uploaderRef} {...mergedProps.value} {...attrs} style={toCssProperties(attrs.style) ?? mergedProps.value.style}>
         {slots.default?.()}
       </AjaxUpload>
     )

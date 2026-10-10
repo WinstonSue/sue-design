@@ -1,10 +1,10 @@
 import type { Ref } from 'vue'
 import type { DataNode, FieldNames } from '../interface'
-import type { TreeSelectProps } from '../TreeSelect'
+import type { SearchConfig } from '../TreeSelect'
 import { computed } from 'vue'
 import { fillLegacyProps } from '../utils/legacyUtil'
 
-type FilterFn = NonNullable<TreeSelectProps['filterTreeNode']>
+type FilterFn = (inputValue: string, treeNode: DataNode) => boolean
 
 export default function useFilterTreeData(
   treeData: Ref<DataNode[]>,
@@ -12,7 +12,7 @@ export default function useFilterTreeData(
   options: {
     fieldNames: Ref<FieldNames>
     treeNodeFilterProp: Ref<string>
-    filterTreeNode: Ref<TreeSelectProps['filterTreeNode']>
+    filterTreeNode: Ref<SearchConfig['filterTreeNode']>
   },
 ): Ref<DataNode[]> {
   return computed(() => {
@@ -26,7 +26,7 @@ export default function useFilterTreeData(
     const filterOptionFunc: FilterFn
       = typeof options.filterTreeNode.value === 'function'
         ? options.filterTreeNode.value
-        : (_, dataNode) =>
+        : (_input: string, dataNode: DataNode) =>
             String(dataNode[options.treeNodeFilterProp.value]).toUpperCase().includes(mergedSearchValue.toUpperCase())
 
     const filterTreeNodes = (nodes: DataNode[], keepAll = false): DataNode[] =>

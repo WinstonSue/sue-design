@@ -1,14 +1,12 @@
-export default function omit<T extends object, K extends keyof T>(
+export default function omit<T extends object, K extends PropertyKey>(
   obj: T,
-  fields: K[] | readonly K[],
-): Omit<T, K> {
-  const clone = { ...obj }
+  fields: readonly K[],
+): Omit<T, Extract<K, keyof T>> {
+  const clone: Partial<T> = { ...obj }
 
-  if (Array.isArray(fields)) {
-    fields.forEach((key) => {
-      delete clone[key]
-    })
-  }
+  fields.forEach((key) => {
+    delete clone[key as unknown as keyof T]
+  })
 
-  return clone
+  return clone as Omit<T, Extract<K, keyof T>>
 }

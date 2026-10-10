@@ -12,6 +12,7 @@ import type { CSSProperties } from 'vue'
 import type {
   SHOW_CHILD,
 } from './utils/commonUtil'
+import { toCssProperties } from '../../_util/core/props-util'
 import { BaseSelect } from '../../select/core'
 import { useId, useMergedState } from '../../_util/core'
 import useEvent from '../../_util/core/hooks/useEvent'
@@ -457,6 +458,7 @@ const Cascader = defineComponent<CascaderProps>(
         <BaseSelect
           {...attrs}
           {...restProps}
+          style={toCssProperties((restProps as { style?: unknown }).style ?? attrs.style)}
           // MISC
           ref={(el: any) => {
             baseSelectRef.value = el

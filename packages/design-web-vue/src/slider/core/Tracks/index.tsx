@@ -3,7 +3,6 @@ import type { OnStartMove } from '../interface'
 import { classNames as cls } from '../../../_util/core'
 import { computed, defineComponent } from 'vue'
 import { useInjectSlider } from '../context'
-import { getIndex } from '../util'
 import Track from './Track'
 
 export interface TrackProps {

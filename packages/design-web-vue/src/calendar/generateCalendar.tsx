@@ -48,12 +48,12 @@ export interface CalendarSemanticStyles {
 }
 
 export type CalendarClassNamesType<DateType> = SemanticClassNamesType<
-  CalendarProps<DateType>,
+  Omit<CalendarProps<DateType>, 'classes' | 'styles'>,
   CalendarSemanticClassNames
 >
 
 export type CalendarStylesType<DateType> = SemanticStylesType<
-  CalendarProps<DateType>,
+  Omit<CalendarProps<DateType>, 'classes' | 'styles'>,
   CalendarSemanticStyles
 >
 

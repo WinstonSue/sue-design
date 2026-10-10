@@ -38,8 +38,8 @@ function getIcon(props: AntdTreeNodeAttribute) {
   return expanded ? <SueIcon icon={FolderOpen} /> : <SueIcon icon={Folder} />
 }
 
-function getTreeData({ treeData, children }: DirectoryTreeProps & { children: any[] }) {
-  return treeData || convertTreeToData(children)
+function getTreeData({ treeData, children }: { treeData?: BasicDataNode[], children?: any }): DataNode[] {
+  return (treeData as DataNode[] | undefined) || convertTreeToData(children)
 }
 
 const DirectoryTree = defineComponent<
@@ -200,7 +200,7 @@ const DirectoryTree = defineComponent<
       const onAttrs: Partial<DirectoryTreeEmitsType> = {
         onCheck(checked, info) {
           emit('check', checked, info)
-          emit('update:checkedKeys', checked)
+          emit('update:checkedKeys', Array.isArray(checked) ? checked : checked.checked)
         },
         onClick(...args) {
           emit('click', ...args)

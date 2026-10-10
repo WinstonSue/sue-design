@@ -6,7 +6,6 @@ export function resetWarned() {
   rcResetWarned()
 }
 
-// @ts-expect-error this is node
 export const isDev = process.env.NODE_ENV !== 'production'
 
 type Warning = (valid: boolean, component: string, message?: string) => void
@@ -44,7 +43,7 @@ type TypeWarning = BaseTypeWarning
 export const devUseWarning: (component: string) => TypeWarning
   = isDev
     ? (component) => {
-        const typeWarning: TypeWarning = (valid, type, message) => {
+        const typeWarning: TypeWarning = (valid, _type, message) => {
           if (!valid) {
             warning(valid, component, message)
           }

@@ -1,4 +1,3 @@
-import { ChevronRight } from '@lucide/vue'
 import type { CollapseItemType } from '../Collapse'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { h, nextTick, ref } from 'vue'
@@ -258,7 +257,7 @@ describe('collapse', () => {
     const wrapper = mount(Collapse, {
       props: {
         items: [{ key: '1', label: 'Original', content: h('p', 'body') }],
-        labelRender: ({ item }) => h('strong', `Custom: ${item.label}`),
+        labelRender: ({ item }: { item: any }) => h('strong', `Custom: ${item.label}`),
       },
     })
     expect(wrapper.find('strong').text()).toBe('Custom: Original')

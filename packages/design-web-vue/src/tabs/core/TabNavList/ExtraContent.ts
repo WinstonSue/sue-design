@@ -2,7 +2,7 @@ import { defineComponent as _defineComponent } from 'vue'
 import { unref as _unref, createVNode as _createVNode, normalizeClass as _normalizeClass, openBlock as _openBlock, createElementBlock as _createElementBlock, createCommentVNode as _createCommentVNode } from "vue"
 
 import type { VNodeArrayChildren } from 'vue'
-import type { ExtraContentProps, TabBarExtraMap } from '../interface'
+import type { TabBarExtraMap } from '../interface'
 import RenderComponent from '../../../_util/core/RenderComponent'
 import { ensureValidVNode } from '../../../_util/core/vnode'
 import { computed, isVNode, ref, toRefs } from 'vue'

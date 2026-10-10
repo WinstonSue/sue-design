@@ -29,6 +29,7 @@ export interface DesignTokenProviderProps {
   override: { override: Partial<AliasToken> } & ComponentsToken
   hashed?: string | boolean
   cssVar?: { prefix?: string, key?: string }
+  csp?: { nonce?: string }
   /**
    * @descCN 开启零运行时模式，不会在运行时产生样式，需要手动引入 CSS 文件。`dist/sue.css` 已包在 `@layer sue` 中，引入时不要再加 `layer(sue)`。
    * @descEN Enable zero-runtime mode, which will not generate style at runtime, need to import additional CSS file. `dist/sue.css` is already wrapped in `@layer sue`; do not add `layer(sue)` on import.

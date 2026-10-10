@@ -63,7 +63,7 @@ describe('form item slots', () => {
     expect(wrapper.text()).not.toContain('Prop Extra')
     expect(wrapper.text()).not.toContain('Prop Help')
     expect(tooltipSlot).toHaveBeenCalled()
-    expect(tooltipSlot.mock.calls[0]?.[0]).toEqual(expect.objectContaining({ title: 'Prop Tooltip' }))
+    expect((tooltipSlot.mock.calls as any[])[0]?.[0]).toEqual(expect.objectContaining({ title: 'Prop Tooltip' }))
     expect(wrapper.find('.prop-tooltip-icon').exists()).toBe(true)
 
     wrapper.unmount()

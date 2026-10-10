@@ -7,7 +7,7 @@ import { renderComposable } from '/@tests/utils'
 function getSizesResult(items: PanelProps[], containerSize = 1000) {
   const itemsRef = ref(items)
   const containerSizeRef = ref(containerSize)
-  return renderComposable(() => useSizes(itemsRef, containerSizeRef)).result.value
+  return renderComposable(() => useSizes(itemsRef, containerSizeRef)).result.value as any
 }
 
 describe('useSizes', () => {

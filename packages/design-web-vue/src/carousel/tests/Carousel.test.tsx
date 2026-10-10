@@ -208,22 +208,22 @@ describe('carousel', () => {
     const wrapper = mount(Carousel, {
       slots: { default: () => createSlides() },
     })
-    expect(typeof wrapper.vm.goTo).toBe('function')
+    expect(typeof (wrapper.vm as any).goTo).toBe('function')
   })
 
   it('should expose next and prev methods', () => {
     const wrapper = mount(Carousel, {
       slots: { default: () => createSlides() },
     })
-    expect(typeof wrapper.vm.next).toBe('function')
-    expect(typeof wrapper.vm.prev).toBe('function')
+    expect(typeof (wrapper.vm as any).next).toBe('function')
+    expect(typeof (wrapper.vm as any).prev).toBe('function')
   })
 
   it('should expose autoPlay method', () => {
     const wrapper = mount(Carousel, {
       slots: { default: () => createSlides() },
     })
-    expect(typeof wrapper.vm.autoPlay).toBe('function')
+    expect(typeof (wrapper.vm as any).autoPlay).toBe('function')
   })
 
   // ============ Snapshots ============

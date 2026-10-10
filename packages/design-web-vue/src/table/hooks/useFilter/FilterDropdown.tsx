@@ -208,9 +208,10 @@ const FilterDropdown = defineComponent<
     }
 
     const onCheck = (
-      keys: string[],
+      checkedKeys: Key[] | { checked: Key[], halfChecked: Key[] },
       { node, checked }: { node: EventDataNode<FilterTreeDataNode>, checked: boolean },
     ) => {
+      const keys = (Array.isArray(checkedKeys) ? checkedKeys : checkedKeys.checked).map(key => String(key))
       if (!props.filterMultiple) {
         onSelectKeys({ selectedKeys: checked && node.key ? [node.key as string] : [] })
       }

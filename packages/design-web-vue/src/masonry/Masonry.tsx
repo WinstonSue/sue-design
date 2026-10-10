@@ -51,6 +51,8 @@ export interface MasonryProps<T = any> extends ComponentBaseProps,
   MasonryEmitsProps {
   classes?: MasonryClassNamesType
   styles?: MasonryStylesType
+  class?: any
+  style?: CSSProperties
   /** Spacing between items */
   gutter?: RowProps['gutter']
 

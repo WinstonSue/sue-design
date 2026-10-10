@@ -143,8 +143,8 @@ const Rate = defineComponent<
           onMouseLeave={(e) => {
             emit('mouseleave', e)
           }}
-          onHoverChange={(...args) => {
-            emit('hoverChange', ...args)
+          onHoverChange={(value) => {
+            emit('hoverChange', value ?? 0)
           }}
         />
       )

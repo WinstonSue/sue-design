@@ -1,7 +1,6 @@
 import type { ImageProps as VcImageProps } from './core'
 import type { App, CSSProperties, SlotsType } from 'vue'
 import type { MaskType, SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
-import type { VueNode } from '../_util/type'
 import type { PreviewGroupProps } from './PreviewGroup'
 import VcImage from './core'
 import { clsx } from '../_util/core'

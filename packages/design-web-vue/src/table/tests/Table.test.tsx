@@ -324,7 +324,7 @@ describe('table', () => {
 
   it('should pass style to wrapper', () => {
     const wrapper = mount(() => (
-      <Table columns={columns} dataSource={data} style={{ marginTop: '10px' }} />
+      <Table columns={columns} dataSource={data} {...{ style: { marginTop: '10px' } }} />
     ))
     expect(wrapper.find('.sue-table-wrapper').attributes('style')).toContain('margin-top: 10px')
   })
@@ -338,7 +338,7 @@ describe('table', () => {
         dataSource={data}
         pagination={false}
         scroll={{ x: 1000 }}
-        custom="123"
+        {...{ custom: '123' }}
       />
     ))
 

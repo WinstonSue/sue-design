@@ -1,4 +1,3 @@
-import { Search as SearchIcon } from '@lucide/vue'
 import { describe, expect, it } from 'vitest'
 import { h } from 'vue'
 import Input from '..'

@@ -34,7 +34,7 @@ export interface RateProps extends Pick<StarProps, 'count' | 'character' | 'char
   'direction'?: Direction
   'tabIndex'?: number | string
   'autoFocus'?: boolean
-  'onHoverChange'?: (value: number) => void
+  'onHoverChange'?: (value?: number) => void
   'onChange'?: (value: number) => void
   'onFocus'?: () => void
   'onBlur'?: () => void
@@ -51,13 +51,13 @@ export default defineComponent<RateProps>(
 
     const triggerFocus = () => {
       if (!props.disabled) {
-        rateRef.value.focus()
+        rateRef.value?.focus()
       }
     }
 
     const triggerBlur = () => {
       if (!props.disabled) {
-        rateRef.value.blur()
+        rateRef.value?.blur()
       }
     }
 
@@ -108,7 +108,7 @@ export default defineComponent<RateProps>(
     }
 
     // =========================== Hover ============================
-    const hoverValue = ref<number>(null)
+    const hoverValue = ref<number | null>(null)
 
     const onHover = (event: MouseEvent, index: number) => {
       const nextHoverValue = getStarValue(index, event.pageX)
@@ -145,8 +145,9 @@ export default defineComponent<RateProps>(
 
     const onInternalKeyDown: KeyboardEventHandler = (event) => {
       const { keyCode } = event
-      const value = state.value
-      const { keyboard, count, direction, allowHalf } = props
+      const value = state.value ?? 0
+      const { keyboard, direction, allowHalf } = props
+      const count = props.count ?? defaults.count ?? 5
       const reverse = direction === 'rtl'
       const step = allowHalf ? 0.5 : 1
 
@@ -181,7 +182,7 @@ export default defineComponent<RateProps>(
 
     return () => {
       const {
-        count,
+        count = defaults.count ?? 5,
         allowHalf,
         disabled,
         prefixCls,
@@ -224,9 +225,9 @@ export default defineComponent<RateProps>(
           style={style}
           onMouseleave={onMouseLeaveCallback}
           tabindex={disabled ? -1 : tabIndex}
-          onFocus={disabled ? null : onInternalFocus}
-          onBlur={disabled ? null : onInternalBlur}
-          onKeydown={disabled ? null : onInternalKeyDown}
+          onFocus={disabled ? undefined : onInternalFocus}
+          onBlur={disabled ? undefined : onInternalBlur}
+          onKeydown={disabled ? undefined : onInternalKeyDown}
           ref={rateRef}
           {...pickAttrs(restAttrs, { aria: true, data: true, attr: true })}
         >

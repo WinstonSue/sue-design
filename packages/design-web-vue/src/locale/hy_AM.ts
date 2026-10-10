@@ -21,7 +21,6 @@ const datePickerLocale: PickerLocale = {
     yearSelect: 'Ընտրեք տարին',
     decadeSelect: 'Ընտրեք տասնամյակը',
     yearFormat: 'YYYY',
-    dayFormat: 'DD',
     monthBeforeYear: true,
     previousMonth: 'Անցած ամիս (PageUp)',
     nextMonth: 'Մյուս ամիս (PageDown)',

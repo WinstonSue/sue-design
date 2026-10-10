@@ -317,7 +317,7 @@ const InternalFloatButtonGroup = defineComponent<
             )
           : (
               <SpaceCompact
-                direction={vertical ? 'vertical' : 'horizontal'}
+                orientation={vertical ? 'vertical' : 'horizontal'}
                 class={sharedClass}
                 style={sharedStyle}
               >

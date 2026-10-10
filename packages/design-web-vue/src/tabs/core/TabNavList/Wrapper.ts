@@ -1,7 +1,6 @@
 import { defineComponent as _defineComponent } from 'vue'
 import { unref as _unref, openBlock as _openBlock, createBlock as _createBlock } from "vue"
 
-import type { TabNavListWrapperProps } from '../interface'
 import RenderComponent from '../../../_util/core/RenderComponent'
 import { computed, h } from 'vue'
 import TabNavList from './index'

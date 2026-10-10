@@ -5,7 +5,7 @@ import type { TooltipPlacement, TriggerCommonApi } from '../tooltip'
 import VcSlider from './core'
 import { clsx } from '../_util/core'
 import raf from '../_util/core/raf'
-import { omit } from 'es-toolkit'
+import omit from '../_util/core/omit'
 import { cloneVNode, computed, defineComponent, onMounted, onUnmounted, shallowRef } from 'vue'
 import {
   getAttrStyleAndClass,
@@ -44,11 +44,11 @@ export interface SliderSemanticStyles {
 }
 
 export type SliderClassNamesType = SemanticClassNamesType<
-  SliderBaseProps,
+  Omit<SliderBaseProps, 'classes' | 'styles'>,
   SliderSemanticClassNames
 >
 
-export type SliderStylesType = SemanticStylesType<SliderBaseProps, SliderSemanticStyles>
+export type SliderStylesType = SemanticStylesType<Omit<SliderBaseProps, 'classes' | 'styles'>, SliderSemanticStyles>
 
 export interface SliderProps extends Omit<VcSliderProps, 'styles' | 'classNames'> {
   classes?: SliderClassNamesType

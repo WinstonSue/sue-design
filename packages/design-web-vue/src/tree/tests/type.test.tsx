@@ -44,7 +44,7 @@ describe('tree.TypeScript', () => {
       ],
     }
 
-    const wrapper = mount(Tree, { props })
+    const wrapper = mount(Tree as any, { props })
     expect(wrapper.exists()).toBeTruthy()
   })
 
@@ -67,7 +67,7 @@ describe('tree.TypeScript', () => {
       ],
     }
 
-    const wrapper = mount(DirectoryTree, { props })
+    const wrapper = mount(DirectoryTree as any, { props })
     expect(wrapper.exists()).toBeTruthy()
   })
 
@@ -90,7 +90,7 @@ describe('tree.TypeScript', () => {
       switcherIcon: (props: AntTreeNodeProps) => (props.isLeaf ? 1 : 0),
     }
 
-    const wrapper = mount(Tree, { props })
+    const wrapper = mount(Tree as any, { props })
     expect(wrapper.exists()).toBeTruthy()
   })
 })

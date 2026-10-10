@@ -39,13 +39,13 @@ export interface SplitterSemanticDraggerClassNames {
 }
 
 export type SplitterClassNamesType = SemanticClassNamesType<
-  SplitterProps,
+  Omit<SplitterProps, 'classes' | 'styles'>,
   SplitterSemanticClassNames,
   { dragger?: string | DraggerSemanticClassNames }
 >
 
 export type SplitterStylesType = SemanticStylesType<
-  SplitterProps,
+  Omit<SplitterProps, 'classes' | 'styles'>,
   SplitterSemanticStyles,
   { dragger?: CSSProperties | DraggerSemanticStyles }
 >

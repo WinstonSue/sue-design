@@ -295,14 +295,12 @@ describe('form list mode', () => {
     await flushForm()
 
     expect(onValuesChange).toHaveBeenCalled()
-    // @ts-expect-error test
     const [changedValues, allValues] = onValuesChange.mock.calls.at(-1)!
     expect(Array.isArray(changedValues.list)).toBe(true)
     expect(changedValues.list[1]).toBe('changed')
     expect(allValues.list).toEqual(['', 'changed'])
 
     expect(onFieldsChange).toHaveBeenCalled()
-    // @ts-expect-error test
     const [changedFields] = onFieldsChange.mock.calls.at(-1)!
     expect(changedFields[0].name).toEqual(['list', 1])
     expect(changedFields[0].value).toBe('changed')

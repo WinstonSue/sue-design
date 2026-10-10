@@ -64,11 +64,11 @@ export interface DropdownSemanticStyles {
 }
 
 export type DropdownClassNamesType = SemanticClassNamesType<
-  DropdownProps,
+  Omit<DropdownProps, 'classes' | 'styles'>,
   DropdownSemanticClassNames
 >
 
-export type DropdownStylesType = SemanticStylesType<DropdownProps, DropdownSemanticStyles>
+export type DropdownStylesType = SemanticStylesType<Omit<DropdownProps, 'classes' | 'styles'>, DropdownSemanticStyles>
 
 export interface DropdownProps extends ComponentBaseProps,
   /* @vue-ignore */

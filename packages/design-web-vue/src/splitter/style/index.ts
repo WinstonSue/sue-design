@@ -21,6 +21,11 @@ export interface ComponentToken {
    * @descEN Drag and drop trigger area size
    */
   splitTriggerSize: number
+  /**
+   * @desc 拖拽加载图标大小
+   * @descEN Drag loading icon size
+   */
+  resizeSpinnerSize?: number
 }
 
 interface SplitterToken extends FullToken<'Splitter'> {}

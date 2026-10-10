@@ -16,7 +16,11 @@ export interface ColorPresetsProps {
 }
 
 export function isBright(value: AggregationColor, bgColorToken: string) {
-  const { r, g, b, a } = value.toRgb()
+  const rgb = value.toRgb()
+  const r = Number(rgb.r)
+  const g = Number(rgb.g)
+  const b = Number(rgb.b)
+  const a = Number(rgb.a)
   const hsv = new VcColor(value.toRgbString()).onBackground(bgColorToken).toHsv()
   if (a <= 0.5) {
     // Adapted to dark mode

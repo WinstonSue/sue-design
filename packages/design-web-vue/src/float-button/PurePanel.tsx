@@ -2,6 +2,7 @@ import type { FloatButtonProps } from './FloatButton'
 import type { FloatButtonGroupProps } from './FloatButtonGroup'
 import { clsx } from '../_util/core'
 import { omit } from 'es-toolkit'
+import { toCssProperties } from '../_util/core/props-util'
 import { computed, defineComponent } from 'vue'
 import { pureAttrs } from '../_util/hooks'
 import { useConfig } from '../config-provider/context'
@@ -33,6 +34,7 @@ const PureFloatButton = defineComponent<PureFloatButtonProps>(
           <BackTop
             {...attrs}
             {...omit(props, ['backTop'])}
+            style={toCssProperties(attrs.style) ?? props.style}
             visibilityHeight={0}
             v-slots={slots}
           />
@@ -43,6 +45,7 @@ const PureFloatButton = defineComponent<PureFloatButtonProps>(
           {...omit(props, ['backTop'])}
           v-slots={slots}
           {...attrs}
+          style={toCssProperties(attrs.style) ?? props.style}
         />
       )
     }

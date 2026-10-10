@@ -54,7 +54,6 @@ describe('color-picker gradient', () => {
     await flushColorPickerTimer()
 
     expect(onChange).toHaveBeenCalled()
-    // @ts-expect-error esnext
     const cssValue = onChange.mock.calls.at(-1)?.[1]
     expect(String(cssValue)).toContain('linear-gradient')
   })
@@ -81,7 +80,6 @@ describe('color-picker gradient', () => {
     await flushColorPickerTimer()
 
     expect(onChange).toHaveBeenCalled()
-    // @ts-expect-error esnext
     const cssValue = onChange.mock.calls.at(-1)?.[1]
     expect(cssValue).toBe('rgb(255,0,0)')
   })
@@ -109,7 +107,6 @@ describe('color-picker gradient', () => {
     await flushColorPickerTimer()
 
     expect(onChange).toHaveBeenCalled()
-    // @ts-expect-error esnext
     const cssValue = String(onChange.mock.calls.at(-1)?.[1] ?? '')
     expect(cssValue).toContain('linear-gradient')
     expect(cssValue).toContain('rgb(0,255,0)')

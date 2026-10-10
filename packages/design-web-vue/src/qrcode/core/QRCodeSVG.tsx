@@ -8,7 +8,6 @@ import {
   DEFAULT_FRONT_COLOR,
   DEFAULT_LEVEL,
   DEFAULT_MINVERSION,
-  DEFAULT_NEED_MARGIN,
   DEFAULT_SIZE,
   excavateModules,
   generatePath,

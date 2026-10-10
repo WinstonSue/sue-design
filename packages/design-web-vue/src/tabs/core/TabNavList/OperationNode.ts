@@ -3,8 +3,9 @@ import { unref as _unref, createVNode as _createVNode, normalizeClass as _normal
 
 const _hoisted_1 = ["id", "aria-controls", "aria-expanded"]
 
-import type { CSSProperties, VNodeChild } from 'vue'
-import type { MoreProps, OperationNodeProps } from '../interface'
+import type { Component, CSSProperties, VNodeChild } from 'vue'
+import type { VueNode } from '../../../_util/core/type'
+import type { MoreProps } from '../interface'
 import DropDown from '../../../dropdown/core'
 import Menu from '../../../menu/core'
 import { clsx } from '../../../_util/core'
@@ -63,7 +64,7 @@ function onRemoveTab(event: MouseEvent | KeyboardEvent, key: string) {
 }
 
 const menuNode = computed(() => {
-  return h(Menu, {
+  return h(Menu as Component, {
     'prefixCls': `${dropdownPrefix.value}-menu`,
     'id': popupId.value,
     'tabIndex': -1,
@@ -76,7 +77,7 @@ const menuNode = computed(() => {
       open.value = false
     },
   }, {
-    default: () => props.tabs.map((tab) => {
+    default: () => props.tabs.map((tab: { closable?: boolean, closeIcon?: VueNode, disabled?: boolean, key: string, label?: VNodeChild }) => {
       const { closable, closeIcon, disabled, key, label } = tab
       const removable = getRemovable(closable, closeIcon, editable.value, disabled)
       return h(MenuItem, {
@@ -129,8 +130,8 @@ const moreStyle = computed(() => {
 })
 
 function selectOffset(offset: -1 | 1) {
-  const enabledTabs = props.tabs.filter(tab => !tab.disabled)
-  let selectedIndex = enabledTabs.findIndex(tab => tab.key === selectedKey.value) || 0
+  const enabledTabs = props.tabs.filter((tab: { disabled?: boolean, key?: string }) => !tab.disabled)
+  let selectedIndex = enabledTabs.findIndex((tab: { key?: string }) => tab.key === selectedKey.value) || 0
   const len = enabledTabs.length
 
   for (let i = 0; i < len; i += 1) {

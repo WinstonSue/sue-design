@@ -315,7 +315,7 @@ const InternalTable = defineComponent<
     const rootCls = useCSSVarCls(prefixCls)
     const [hashId, cssVarCls] = useStyle(prefixCls, rootCls)
 
-    const rawColumns = computed(() => {
+    const rawColumns = computed((): ColumnsType<AnyObject> => {
       if (props.columns) {
         return props.columns
       }
@@ -325,7 +325,7 @@ const InternalTable = defineComponent<
 
     const baseColumns = useFilledColumns(
       rawColumns,
-      computed(() => (props.column ?? (contextColumn as any)?.value) as any),
+      computed(() => ((props as { column?: Partial<ColumnType<AnyObject>> }).column ?? (contextColumn as any)?.value) as Partial<ColumnType<AnyObject>> | undefined),
     )
 
     const needResponsive = computed(() => baseColumns.value.some((col: any) => col.responsive))
@@ -708,15 +708,6 @@ const InternalTable = defineComponent<
           ),
         )
       }
-      const expandType = (() => {
-        if (rawData.value.some(item => item?.[childrenColumnName.value])) {
-          return 'nest'
-        }
-        if (renderExpandedRow || mergedExpandable.value.expandedRowRender) {
-          return 'row'
-        }
-        return null
-      })()
       const mergedExpandableConfig = (() => {
         const expandable = { ...mergedExpandable.value }
         ;(expandable as any).__PARENT_RENDER_ICON__ = expandable.expandIcon

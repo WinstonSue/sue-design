@@ -3,7 +3,6 @@ import { unref as _unref, createVNode as _createVNode, normalizeClass as _normal
 
 const _hoisted_1 = ["aria-label"]
 
-import type { AddButtonProps } from '../interface'
 import { RenderComponent } from '../../../_util/core'
 import { ref, toRefs } from 'vue'
 

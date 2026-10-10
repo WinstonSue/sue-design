@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'vue'
 import type { Locale } from '../locale'
 import type { ColumnType } from '../table'
 import type {
@@ -144,7 +145,10 @@ export interface ConfigProviderProps {
   switch?: SwitchStyleConfig
   transfer?: TransferConfig
   avatar?: ComponentStyleConfig
-  message?: ComponentStyleConfig
+  message?: ComponentStyleConfig & {
+    classes?: Record<string, string | undefined>
+    styles?: Record<string, CSSProperties | undefined>
+  }
   tag?: TagConfig
   table?: TableConfig
   card?: CardConfig

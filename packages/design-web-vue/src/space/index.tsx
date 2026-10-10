@@ -16,7 +16,7 @@ import { useSpaceContextProvider } from './context.ts'
 import Item from './Item.tsx'
 import useStyle from './style'
 
-export type SpaceSize = SizeType | number
+export type SpaceSize = SizeType | 'middle' | number
 
 export type SpaceSemanticName = keyof SpaceSemanticClassNames & keyof SpaceSemanticStyles
 

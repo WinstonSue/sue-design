@@ -13,7 +13,7 @@ export default function rtlTest(source: RtlSource) {
       const wrapper = mount(ConfigProvider, {
         props: { direction: 'rtl' },
         slots: {
-          default: () => (typeof source === 'function' ? source() : h(source)),
+          default: () => (typeof source === 'function' ? (source as () => any)() : h(source as Component)),
         },
       })
 

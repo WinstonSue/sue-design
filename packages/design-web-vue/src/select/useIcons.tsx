@@ -18,7 +18,6 @@ export default function useIcons({
   showSuffixIcon,
   feedbackIcon,
   showArrow,
-  componentName,
 }: {
   suffixIcon?: VueNode
   clearIcon?: RenderNode

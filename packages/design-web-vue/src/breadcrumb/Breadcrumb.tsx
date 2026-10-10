@@ -63,12 +63,12 @@ export interface BreadcrumbSemanticStyles {
 }
 
 export type BreadcrumbClassNamesType<T extends AnyObject = AnyObject> = SemanticClassNamesType<
-  BreadcrumbProps<T>,
+  Omit<BreadcrumbProps<T>, 'classes' | 'styles'>,
   BreadcrumbSemanticClassNames
 >
 
 export type BreadcrumbStylesType<T extends AnyObject = AnyObject> = SemanticStylesType<
-  BreadcrumbProps<T>,
+  Omit<BreadcrumbProps<T>, 'classes' | 'styles'>,
   BreadcrumbSemanticStyles
 >
 

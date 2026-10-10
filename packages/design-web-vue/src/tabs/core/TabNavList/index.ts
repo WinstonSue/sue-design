@@ -4,7 +4,7 @@ import { unref as _unref, createVNode as _createVNode, normalizeStyle as _normal
 const _hoisted_1 = ["aria-orientation"]
 
 import type { CSSProperties, Ref } from 'vue'
-import type { SizeInfo, Tab, TabNavListProps } from '../interface'
+import type { SizeInfo, Tab } from '../interface'
 import ResizeObserver from '../../../splitter/resize-observer'
 import RenderComponent from '../../../_util/core/RenderComponent'
 import { computed, Fragment, h, nextTick, onUnmounted, ref, shallowRef, toRefs, useSlots, watch } from 'vue'
@@ -642,11 +642,11 @@ return (_ctx: any,_cache: any) => {
                   removeAriaLabel: _unref(locale)?.removeAriaLabel,
                   tabCount: tabs.value.filter(t => !t.disabled).length,
                   currentPosition: i + 1,
-                  onClick: (e) => onItemClick(tab.key, e),
+                  onClick: (e: MouseEvent) => onItemClick(tab.key, e),
                   onKeyDown: handleKeyDown,
                   onFocus: () => onTabFocus(tab.key),
                   onBlur: () => onItemBlur(),
-                  onMouseDown: (e) => handleMouseDown(tab.key, e),
+                  onMouseDown: (e: MouseEvent) => handleMouseDown(tab.key, e),
                   onMouseUp: () => { isMouse.value = false },
                 }))
                     }, null, 8 /* PROPS */, ["render"]),

@@ -227,7 +227,7 @@ const Card = defineComponent<
                   },
                 }
               }
-              items={tabList}
+              items={tabList.map(item => ({ ...item, label: item.label ?? String(item.key) }))}
               v-slots={tabsSlots}
             />
           )

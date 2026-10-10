@@ -27,22 +27,21 @@ function cloneCharacterNode(node: any): any {
 export default defineComponent<StarProps>(
   (props) => {
     const onHover = (e: MouseEvent) => {
-      const { index } = props
-      props?.onHover?.(e, index)
+      props?.onHover?.(e, props.index ?? 0)
     }
     const onClick = (e: MouseEvent) => {
-      const { index } = props
-      props?.onClick?.(e, index)
+      props?.onClick?.(e, props.index ?? 0)
     }
     const onKeyDown = (e: KeyboardEvent) => {
-      const { index } = props
       if (e.keyCode === KeyCode.ENTER) {
-        props?.onClick?.(e, index)
+        props?.onClick?.(e, props.index ?? 0)
       }
     }
 
     const cls = computed(() => {
-      const { prefixCls, index, value, allowHalf, focused } = props
+      const { prefixCls, allowHalf, focused } = props
+      const index = props.index ?? 0
+      const value = props.value ?? 0
       const starValue = index + 1
       let className = prefixCls
       if (value === 0 && index === 0 && focused) {
@@ -92,12 +91,12 @@ export default defineComponent<StarProps>(
       let star = (
         <li class={cls.value}>
           <div
-            onClick={disabled ? null : onClick}
-            onKeydown={disabled ? null : onKeyDown}
-            onMousemove={disabled ? null : onHover}
+            onClick={disabled ? undefined : onClick}
+            onKeydown={disabled ? undefined : onKeyDown}
+            onMousemove={disabled ? undefined : onHover}
             role="radio"
-            aria-checked={value > index ? 'true' : 'false'}
-            aria-posinset={index + 1}
+            aria-checked={(value ?? 0) > (index ?? 0) ? 'true' : 'false'}
+            aria-posinset={(index ?? 0) + 1}
             aria-setsize={count}
             tabindex={disabled ? -1 : 0}
           >

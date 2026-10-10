@@ -1,4 +1,4 @@
-import { CircleHelp, FileText, Headset } from '@lucide/vue'
+import { CircleHelp, Headset } from '@lucide/vue'
 import { describe, expect, it, vi } from 'vitest'
 import { h, nextTick } from 'vue'
 import FloatButton, { BackTop, FloatButtonGroup } from '..'

@@ -52,7 +52,7 @@ describe('transfer.Search', () => {
         dataSource,
         selectedKeys: [],
         targetKeys: [],
-        render: item => item.title,
+        render: (item: any) => item.title,
         onSearch,
         showSearch: true,
       },

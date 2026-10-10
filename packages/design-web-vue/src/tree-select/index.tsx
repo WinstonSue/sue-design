@@ -12,7 +12,7 @@ import VcTreeSelect, { SHOW_ALL, SHOW_CHILD, SHOW_PARENT, TreeNode } from './cor
 import { clsx } from '../_util/core'
 import { getAttrStyleAndClass } from '../_util/core/props-util'
 import { getTransitionName } from '../_util/core/utils/transition'
-import { omit } from 'es-toolkit'
+import omit from '../_util/core/omit'
 import { computed, defineComponent, shallowRef } from 'vue'
 import {
   useMergeSemantic,
@@ -140,6 +140,8 @@ export interface TreeSelectProps<ValueType = any, OptionType extends DataNode = 
   styles?: TreeSelectStylesType
   classes?: TreeSelectClassNamesType
   suffixIcon?: VueNode
+  clearIcon?: VueNode
+  removeIcon?: VueNode
   size?: SizeType
   disabled?: boolean
   placement?: SelectCommonPlacement
@@ -229,7 +231,7 @@ const omitKeys = [
   'treeCheckStrictly',
   'styles',
   'classes',
-]
+] as const
 
 const InternalTreeSelect = defineComponent<
   TreeSelectProps,
@@ -458,7 +460,7 @@ const InternalTreeSelect = defineComponent<
         onPopupScroll(e) {
           emit('popupScroll', e)
         },
-        onSearch(value) {
+        onSearch(value: string) {
           emit('search', value)
         },
       }
@@ -473,7 +475,7 @@ const InternalTreeSelect = defineComponent<
         'styles',
         // #209，事件重复传递
         ...Object.keys(onAttrs),
-      ])
+      ] as (keyof typeof restProps)[])
 
       const mergedClassName = clsx(
         !customizePrefixCls.value && treeSelectPrefixCls.value,

@@ -106,7 +106,7 @@ describe('popover.Semantic', () => {
   })
 
   it('supports function-based classes', async () => {
-    const classes: PopoverProps['classes'] = (info) => {
+    const classes: PopoverProps['classes'] = (info: any) => {
       if (info.props.placement === 'bottom') {
         return { root: 'bottom-popover', title: 'bottom-title' }
       }
@@ -138,7 +138,7 @@ describe('popover.Semantic', () => {
   })
 
   it('supports function-based styles', async () => {
-    const styles: PopoverProps['styles'] = (info) => {
+    const styles: PopoverProps['styles'] = (info: any) => {
       if (info.props.placement === 'top') {
         return { content: { padding: '8px' } }
       }

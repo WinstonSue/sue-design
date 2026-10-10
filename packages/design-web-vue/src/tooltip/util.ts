@@ -18,7 +18,7 @@ export function parseColor(rootPrefixCls: string, prefixCls: string, color?: str
   const overlayStyle: CSSProperties = {}
   const arrowStyle: CSSProperties = {}
   const rgb = generateColor(color as ColorGenInput).toRgb()
-  const luminance = (0.299 * rgb.r + 0.587 * rgb.g + 0.114 * rgb.b) / 255
+  const luminance = (0.299 * Number(rgb.r) + 0.587 * Number(rgb.g) + 0.114 * Number(rgb.b)) / 255
   const textColor = luminance < 0.5 ? '#FFF' : '#000'
   if (color && !isInternalColor) {
     overlayStyle.background = color

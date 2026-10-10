@@ -1,7 +1,6 @@
 import { defineComponent as _defineComponent } from 'vue'
 import { unref as _unref, openBlock as _openBlock, createBlock as _createBlock } from "vue"
 
-import type { TabNodeProps } from '../interface'
 import { isEmptyElement } from '../../../_util/core/props-util'
 import RenderComponent from '../../../_util/core/RenderComponent'
 import { computed, h, onMounted, ref, toRefs, watch } from 'vue'

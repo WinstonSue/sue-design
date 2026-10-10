@@ -90,7 +90,6 @@ const ErrorList = defineComponent<
         })
         return fullKeyList.map((entity, index) => ({
           ...entity,
-          // @ts-expect-error this key generation is fine
           key: keysCount[entity.key] > 1 ? `${entity.key}-fallback-${index}` : entity.key,
         }))
       }

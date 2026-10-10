@@ -1,7 +1,7 @@
 import type { TooltipClassNamesType, TooltipProps, TooltipStylesType } from '.'
 import { Popup } from './core'
 import { clsx } from '../_util/core'
-import { omit } from 'es-toolkit'
+import omit from '../_util/core/omit'
 import { computed, defineComponent } from 'vue'
 import { useMergeSemantic, useToArr, useToProps } from '../_util/hooks'
 import { getSlotPropsFnRun, toPropsRefs } from '../_util/tools.ts'

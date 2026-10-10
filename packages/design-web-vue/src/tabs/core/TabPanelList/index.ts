@@ -1,25 +1,12 @@
 import { defineComponent as _defineComponent } from 'vue'
 import { unref as _unref, renderList as _renderList, Fragment as _Fragment, openBlock as _openBlock, createElementBlock as _createElementBlock, createVNode as _createVNode, vShow as _vShow, normalizeStyle as _normalizeStyle, withCtx as _withCtx, withDirectives as _withDirectives, createBlock as _createBlock, createCommentVNode as _createCommentVNode, Transition as _Transition, mergeProps as _mergeProps, normalizeClass as _normalizeClass, createElementVNode as _createElementVNode } from "vue"
 
-import type { CSSProperties } from 'vue'
-import type { AnimatedConfig, Tab, TabPosition } from '../interface'
+import type { Tab } from '../interface'
 import RenderComponent from '../../../_util/core/RenderComponent'
 import { getTransitionProps } from '../../../_util/core/utils/transition'
 import { computed, reactive, toRefs, watch } from 'vue'
 import { useTabContext } from '../TabContext'
 import TabPane from './TabPane'
-
-interface TabPanelListProps {
-  activeKey: string
-  id: string | null
-  animated?: AnimatedConfig
-  tabPosition?: TabPosition
-  destroyOnHidden?: boolean
-  bodyStyle?: CSSProperties
-  bodyClassName?: string
-  contentStyle?: CSSProperties
-  contentClassName?: string
-}
 
 export default /*@__PURE__*/_defineComponent({
   __name: 'index',

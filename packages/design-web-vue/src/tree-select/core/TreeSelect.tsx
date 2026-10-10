@@ -53,6 +53,7 @@ export interface TreeSelectProps<ValueType = any, OptionType extends DataNode = 
 
   // >>> Search
   showSearch?: boolean | SearchConfig
+  onSearch?: (value: string) => void
 
   // >>> Select
   onSelect?: (value: ValueType, option: OptionType) => void
@@ -242,6 +243,7 @@ const TreeSelect = defineComponent<TreeSelectProps>({
     const onInternalSearch = (searchText: string) => {
       setSearchValue(searchText)
       searchConfig.value.onSearch?.(searchText)
+      props.onSearch?.(searchText)
     }
 
     // ============================ Data ============================
@@ -462,7 +464,7 @@ const TreeSelect = defineComponent<TreeSelectProps>({
       (
         newRawValues: SafeKey[],
         extra: { triggerValue?: SafeKey, selected?: boolean },
-        source: SelectSource,
+        _source: SelectSource,
       ) => {
         const formattedKeyList = formatStrategyValues(
           newRawValues,

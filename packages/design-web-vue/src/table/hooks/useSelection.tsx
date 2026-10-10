@@ -523,7 +523,7 @@ export default function useSelection<RecordType extends AnyObject = AnyObject>(
                     && recordKeys.some(key => derivedSelectedKeySet.value.has(key))
 
                 if (shiftKey && checkStrictly.value && isMultiple) {
-                  const changedKeys = multipleSelect(currentSelectedIndex, recordKeys, keySet)
+                  multipleSelect(currentSelectedIndex, recordKeys, keySet)
                   const keys = Array.from(keySet)
 
                   setSelectedKeys(keys, 'multiple')

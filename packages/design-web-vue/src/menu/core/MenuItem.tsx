@@ -4,6 +4,7 @@ import Overflow from '../overflow'
 import { clsx, warning } from '../../_util/core'
 import KeyCode from '../../_util/core/KeyCode'
 import omit from '../../_util/core/omit'
+import { toCssProperties } from '../../_util/core/props-util'
 import { toPropsRefs } from '../../_util/core/props-util'
 import { computed, defineComponent, shallowRef, watch } from 'vue'
 import { useMenuId } from './context/IdContext.tsx'
@@ -48,9 +49,11 @@ const LegacyMenuItem = defineComponent<{
 
       return (
         <Overflow.Item
-          title={typeof title === 'string' ? title : undefined}
-          {...passedProps}
-          ref={elementRef}
+          {...{
+            ...passedProps,
+            title: typeof title === 'string' ? title : undefined,
+            ref: elementRef,
+          } as any}
         >
           {slots?.default?.()}
         </Overflow.Item>
@@ -255,7 +258,13 @@ const MenuItem = defineComponent<MenuItemProps>(
         return null
       }
       // ======================== Render ========================
-      return <InternalMenuItem {...{ ...attrs, ...props }} v-slots={slots} />
+      const { class: _class, style: attrStyle, ...restAttrs } = attrs
+      return (
+        <InternalMenuItem
+          {...{ ...restAttrs, ...props, style: props.style ?? toCssProperties(attrStyle) }}
+          v-slots={slots}
+        />
+      )
     }
   },
   {

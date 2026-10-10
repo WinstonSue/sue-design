@@ -34,9 +34,9 @@ export interface DividerSemanticStyles {
   content?: CSSProperties
 }
 
-export type DividerClassNamesType = SemanticClassNamesType<DividerProps, DividerSemanticClassNames>
+export type DividerClassNamesType = SemanticClassNamesType<Omit<DividerProps, 'classes' | 'styles'>, DividerSemanticClassNames>
 
-export type DividerStylesType = SemanticStylesType<DividerProps, DividerSemanticStyles>
+export type DividerStylesType = SemanticStylesType<Omit<DividerProps, 'classes' | 'styles'>, DividerSemanticStyles>
 
 export interface DividerProps extends ComponentBaseProps {
   /**

@@ -116,7 +116,7 @@ interface CardToken extends FullToken<'Card'> {
 
 // ============================== Head ==============================
 const genCardHeadStyle: GenerateStyle<CardToken, CSSObject> = (token) => {
-  const { antCls, componentCls, headerHeight, headerPadding, tabsMarginBottom } = token
+  const { antCls, headerHeight, headerPadding, tabsMarginBottom } = token
 
   return {
     display: 'flex',

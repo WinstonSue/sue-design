@@ -128,7 +128,7 @@ const Spin = defineComponent<
     const mergedProps = computed(() => {
       return {
         ...props,
-        size: mergedSize.value,
+        size: mergedSize.value as SpinProps['size'],
         spinning: spinning.value,
         fullscreen: props.fullscreen,
         percent: mergedPercent.value,

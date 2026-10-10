@@ -31,9 +31,12 @@ export const SueIcon: FunctionalComponent<SueIconProps> = (props, { attrs }) => 
     _class,
     props.class,
   )
+  const size = props.size
+  const numericSize = typeof size === 'number' ? size : undefined
   const style: CSSProperties = {
     ...(typeof _style === 'object' && _style ? _style as CSSProperties : {}),
     ...(props.style ?? {}),
+    ...(typeof size === 'string' ? { width: size, height: size } : {}),
     ...(props.rotate != null ? { transform: `rotate(${props.rotate}deg)` } : {}),
   }
 
@@ -42,13 +45,17 @@ export const SueIcon: FunctionalComponent<SueIconProps> = (props, { attrs }) => 
       {...restAttrs}
       class={className}
       style={style}
-      size={props.size ?? '1em'}
-      color={props.color ?? 'currentColor'}
-      stroke-width={filled ? 0 : (props.strokeWidth ?? props['stroke-width'] ?? 2)}
+      size={numericSize}
+      color={typeof props.color === 'string' ? props.color : 'currentColor'}
+      stroke-width={filled ? 0 : Number(props.strokeWidth ?? props['stroke-width'] ?? 2)}
       fill={filled ? 'currentColor' : 'none'}
-      role={role ?? (decorative ? undefined : 'img')}
-      aria-hidden={ariaHidden ?? decorative}
-      aria-label={ariaLabel}
+      role={typeof role === 'string' ? role : (decorative ? undefined : 'img')}
+      aria-hidden={
+        typeof ariaHidden === 'boolean' || ariaHidden === 'true' || ariaHidden === 'false'
+          ? ariaHidden
+          : decorative
+      }
+      aria-label={typeof ariaLabel === 'string' ? ariaLabel : undefined}
     />
   )
 }

@@ -215,7 +215,7 @@ describe('color-picker', () => {
       attachTo: document.body,
       props: {
         open: true,
-        panelRender: ({ panel }) => <div class="custom-panel">{panel}</div>,
+        panelRender: ({ panel }: { panel: any }) => <div class="custom-panel">{panel}</div>,
       },
     })
     await flushColorPickerTimer()
@@ -229,7 +229,7 @@ describe('color-picker', () => {
       attachTo: document.body,
       props: {
         open: true,
-        panelRender: ({ extra }) => (
+        panelRender: ({ extra }: { extra: any }) => (
           <div class="custom-panel-components">
             <extra.components.Picker />
             <extra.components.Presets />

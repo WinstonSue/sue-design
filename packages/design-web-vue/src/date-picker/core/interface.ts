@@ -1,6 +1,6 @@
 import type { AlignType, BuildInPlacements } from '../../tooltip/trigger'
 import type { VueNode } from '../../_util/core/type'
-import type { CSSProperties, DefineComponent, HTMLAttributes, InputHTMLAttributes, VNode } from 'vue'
+import type { CSSProperties, DefineComponent, HTMLAttributes, VNode } from 'vue'
 import type { GenerateConfig } from './generate'
 
 export type NullableDateType<DateType> = DateType | null | undefined

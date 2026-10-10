@@ -1,5 +1,3 @@
-import { SueIcon } from '../_util/icon'
-import { X } from '@lucide/vue'
 import type { LiteralUnion } from '../_util/core/type'
 import type { App, CSSProperties, SlotsType } from 'vue'
 import type { PresetColorType, PresetStatusColorType } from '../_util/colors.ts'

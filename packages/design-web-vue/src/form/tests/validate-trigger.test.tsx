@@ -67,17 +67,6 @@ async function selectFirstOption() {
   await flushForm()
 }
 
-async function selectOptionByIndex(index: number) {
-  await nextTick()
-  const options = document.querySelectorAll('.sue-select-item-option')
-  const option = options[index] as HTMLElement | undefined
-  if (!option) {
-    throw new Error(`select option at index ${index} not found`)
-  }
-  option.click()
-  await flushForm()
-}
-
 describe('form validate trigger', () => {
   it('falls back to change when neither field nor rule config validateTrigger', async () => {
     const { wrapper, formRef } = createInputForm({

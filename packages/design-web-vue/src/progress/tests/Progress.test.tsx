@@ -1,4 +1,3 @@
-import { CircleCheck } from '@lucide/vue'
 import { describe, expect, it } from 'vitest'
 import Progress from '..'
 import { mount } from '/@tests/utils'

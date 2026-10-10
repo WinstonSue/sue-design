@@ -1,4 +1,3 @@
-import { X } from '@lucide/vue'
 import type { NotificationInstance } from '../interface'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { defineComponent, h, nextTick } from 'vue'

@@ -117,7 +117,7 @@ export interface TextAreaSlots {
   default?: () => any
 }
 
-const omitKeys: string[] = [
+const omitKeys = [
   'classes',
   'styles',
   'rootClass',
@@ -128,7 +128,7 @@ const omitKeys: string[] = [
   'prefixCls',
   'allowClear',
   'onKeydown',
-]
+] as const
 
 const InternalTextArea = defineComponent<
   TextAreaProps,

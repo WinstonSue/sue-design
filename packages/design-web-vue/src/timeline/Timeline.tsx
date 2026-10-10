@@ -81,6 +81,8 @@ export interface TimelineItemType {
   // Data
   key?: string | number
   title?: VueNode
+  /** @deprecated Use `title` instead */
+  label?: VueNode
   subTitle?: VueNode
   content?: VueNode
   children?: VueNode
@@ -90,7 +92,7 @@ export interface TimelineItemType {
 }
 
 export type TimelineClassNamesType = SemanticClassNamesType<
-  TimelineProps,
+  Omit<TimelineProps, 'classes' | 'styles'>,
   TimelineSemanticClassNames
 >
 
@@ -110,7 +112,7 @@ export interface TimelineProps extends ComponentBaseProps {
   titleSpan?: string | number
 }
 
-export type TimelineStylesType = SemanticStylesType<TimelineProps, TimelineSemanticStyles>
+export type TimelineStylesType = SemanticStylesType<Omit<TimelineProps, 'classes' | 'styles'>, TimelineSemanticStyles>
 
 export interface TimelineSlots {
   dotRender?: (params: { item: TimelineItemType, index: number }) => void
@@ -133,7 +135,7 @@ const Timeline = defineComponent<
   string,
   SlotsType<TimelineSlots>
 >(
-  (props = defaults, { slots, attrs }) => {
+  (props = defaults, { attrs }) => {
     const orientation = computed(() => props.orientation || 'vertical')
 
     const {

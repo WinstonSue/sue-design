@@ -8,7 +8,7 @@ import type { ComponentBaseProps } from '../config-provider/context'
 import type { SizeType } from '../config-provider/SizeContext.tsx'
 import VcSwitch from './core'
 import { clsx } from '../_util/core'
-import { omit } from 'es-toolkit'
+import omit from '../_util/core/omit'
 import { computed, defineComponent, shallowRef, watch } from 'vue'
 import { getAttrStyleAndClass, useMergeSemantic, useToArr, useToProps } from '../_util/hooks'
 import { isValueEqual } from '../_util/isEqual'
@@ -113,7 +113,7 @@ const keys = [
   'classes',
   'checkedChildren',
   'unCheckedChildren',
-]
+] as const
 
 const Switch = defineComponent<
   SwitchProps,

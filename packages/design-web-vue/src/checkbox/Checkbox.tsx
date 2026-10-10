@@ -93,11 +93,11 @@ export interface CheckboxSemanticStyles {
 }
 
 export type CheckboxClassNamesType = SemanticClassNamesType<
-  CheckboxProps,
+  Omit<CheckboxProps, 'classes' | 'styles'>,
   CheckboxSemanticClassNames
 >
 
-export type CheckboxStylesType = SemanticStylesType<CheckboxProps, CheckboxSemanticStyles>
+export type CheckboxStylesType = SemanticStylesType<Omit<CheckboxProps, 'classes' | 'styles'>, CheckboxSemanticStyles>
 
 export interface CheckboxProps extends AbstractCheckboxProps,
   /* @vue-ignore */
