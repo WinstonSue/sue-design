@@ -55,4 +55,4 @@
 
 - 没有 `npm publish` / `pnpm publish`。
 - 没有在本机跑 Node 18/20/22 的消费检查。CI 工作流 `.github/workflows/check.yml` 写了 22、24 的全量检查，以及 18/20/22/24 的 tarball 消费，但没有在 GitHub 上跑。
-- `artifacts/tarballs/` 是本地 pack 结果，不能当作原生 ESM 验收通过的产物。
+- `artifacts/tarballs/` 是本地 pack 结果。Node 24 上的原生 ESM 和 SSR 已通过；`skipLibCheck: false` 仍失败，所以还不能当作完整消费验收通过。
