@@ -23,7 +23,6 @@ export default defineConfig({
   },
   clean: true,
   skipNodeModulesBundle: true,
-  noExternal: [/^@rc-component\/picker(?:\/|$)/, /^@rc-component\/pagination(?:\/|$)/],
   external: [
     'react',
     'react-dom',
@@ -32,7 +31,7 @@ export default defineConfig({
     '@ant-design/cssinjs',
     '@ant-design/cssinjs-utils',
     'lucide-react',
-    /^@rc-component\/(?!picker(?:\/|$)|pagination(?:\/|$))/,
+    /^@rc-component\//,
     /^@ant-design\//,
     'dayjs',
     'clsx',
