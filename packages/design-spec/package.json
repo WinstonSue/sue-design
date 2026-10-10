@@ -1,13 +1,13 @@
 {
   "name": "@sue/design-spec",
-  "version": "0.0.6",
+  "version": "0.1.0",
   "description": "Sue Design 规范资产包：中立设计规范、语义组件与 token 资产",
   "type": "module",
   "exports": {
     ".": {
-      "types": "./src/index.ts",
-      "import": "./src/index.ts",
-      "default": "./src/index.ts"
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
     },
     "./reset.css": "./spec-assets/reset.css",
     "./spec-assets/reset.css": "./spec-assets/reset.css",
@@ -15,20 +15,22 @@
     "./spec-assets/tokens.css": "./spec-assets/tokens.css"
   },
   "scripts": {
-    "build": "tsc --noEmit",
+    "build": "tsdown",
     "generate:web-seed": "node scripts/generate-web-seed.mjs",
     "design-spec:validate": "node scripts/validate-design-spec-assets.mjs && node scripts/generate-web-seed.mjs --check",
     "typecheck": "tsc --noEmit"
   },
   "files": [
-    "src",
-    "spec-assets"
+    "dist",
+    "spec-assets/tokens.css",
+    "spec-assets/reset.css"
   ],
   "sideEffects": [
     "./spec-assets/reset.css",
     "./spec-assets/tokens.css"
   ],
   "devDependencies": {
+    "tsdown": "0.15.12",
     "tsx": "^4.19.2",
     "typescript": "^5.4.5"
   }

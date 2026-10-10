@@ -1,7 +1,7 @@
 {
   "name": "@sue/design-web-vue",
   "type": "module",
-  "version": "0.0.6",
+  "version": "0.1.0",
   "description": "Sue Design Vue3 Component Library",
   "author": {
     "email": "aibayanyu@gamil.com",
@@ -79,28 +79,34 @@
       ]
     },
     "./time-picker/locale/*": {
-      "types": "./dist/date-picker/locale/*.d.ts",
-      "import": "./dist/date-picker/locale/*.js",
-      "default": "./dist/date-picker/locale/*.js"
+      "types": "./dist/time-picker/locale/*.d.ts",
+      "import": "./dist/time-picker/locale/*.js",
+      "default": "./dist/time-picker/locale/*.js"
     },
     "./date-picker/generate": {
       "types": "./dist/date-picker/generate/index.d.ts",
       "import": "./dist/date-picker/generate/index.js",
       "default": "./dist/date-picker/generate/index.js"
     },
-    "./date-picker/generate/*": {
-      "types": [
-        "./dist/date-picker/generate/*.d.ts",
-        "./dist/date-picker/generate/*/index.d.ts"
-      ],
-      "import": [
-        "./dist/date-picker/generate/*.js",
-        "./dist/date-picker/generate/*/index.js"
-      ],
-      "default": [
-        "./dist/date-picker/generate/*.js",
-        "./dist/date-picker/generate/*/index.js"
-      ]
+    "./date-picker/generate/dayjs": {
+      "types": "./dist/date-picker/generate/dayjs.d.ts",
+      "import": "./dist/date-picker/generate/dayjs.js",
+      "default": "./dist/date-picker/generate/dayjs.js"
+    },
+    "./date-picker/generate/moment": {
+      "types": "./dist/date-picker/generate/moment.d.ts",
+      "import": "./dist/date-picker/generate/moment.js",
+      "default": "./dist/date-picker/generate/moment.js"
+    },
+    "./date-picker/generate/date-fns": {
+      "types": "./dist/date-picker/generate/date-fns.d.ts",
+      "import": "./dist/date-picker/generate/date-fns.js",
+      "default": "./dist/date-picker/generate/date-fns.js"
+    },
+    "./date-picker/generate/luxon": {
+      "types": "./dist/date-picker/generate/luxon.d.ts",
+      "import": "./dist/date-picker/generate/luxon.js",
+      "default": "./dist/date-picker/generate/luxon.js"
     },
     "./global.d.ts": "./global.d.ts",
     "./global": "./global.d.ts",
@@ -158,6 +164,7 @@
     "package.json"
   ],
   "scripts": {
+    "typecheck": "tsc -p tsconfig.src.json --noEmit && tsc -p tsconfig.tests.json --noEmit",
     "test": "vitest run",
     "build": "pnpm run build:esm && pnpm run build:vite:parallel && pnpm run build:p",
     "build:p": "pnpm run build:style",
@@ -227,6 +234,7 @@
     "vue": "^3.5.38"
   },
   "peerDependencies": {
+    "vue": "^3.5.0",
     "date-fns": ">= 2.x",
     "luxon": ">= 3.x",
     "moment": ">= 2.x"

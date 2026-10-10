@@ -40,7 +40,7 @@ export default defineConfig({
     }
   },
   // minify: true,
-  clean: false,
+  clean: true,
   skipNodeModulesBundle: true,
   external: [
     'vue',

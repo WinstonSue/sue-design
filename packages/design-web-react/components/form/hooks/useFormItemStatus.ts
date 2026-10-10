@@ -1,5 +1,5 @@
 import * as React from 'react';
-import type { ValidateStatus } from '@sue/design-web-react/es/form/FormItem';
+import type { ValidateStatus } from '../FormItem';
 
 import { useDevWarning } from '../../_util/warning';
 import { FormItemInputContext } from '../context';

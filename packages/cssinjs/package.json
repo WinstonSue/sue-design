@@ -28,6 +28,7 @@
     "package.json"
   ],
   "scripts": {
+    "typecheck": "tsc -p tsconfig.src.json --noEmit && tsc -p tsconfig.tests.json --noEmit",
     "test": "vitest run",
     "test:watch": "vitest watch",
     "test:ui": "vitest --ui",

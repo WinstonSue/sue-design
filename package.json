@@ -5,7 +5,7 @@
   "description": "Sue Design skill workspace：设计规范、设计稿生成与 Vue3 TSX / React 页面代码生成",
   "type": "module",
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12.0"
   },
   "packageManager": "pnpm@9.7.0",
   "scripts": {
@@ -16,9 +16,12 @@
     "design-web-scenarios:validate": "pnpm --filter @sue/design-web-scenarios run skill:validate",
     "skill:generate:react": "pnpm --filter @sue/design-web-skill run skill:generate:react",
     "skill:aggregate": "pnpm --filter @sue/design-ui-skill --filter @sue/design-web-skill --filter @sue/design-web-scenarios run skill:aggregate",
-    "skill:validate": "pnpm run design-spec:validate && pnpm run design-ui-skill:validate && pnpm run design-web-skill:validate && pnpm run design-web-scenarios:validate",
+    "skill:validate": "pnpm run design-spec:validate && pnpm run design-ui-skill:validate && pnpm run design-web-skill:validate && pnpm run design-web-scenarios:validate && node scripts/check-example-paths.mjs",
     "typecheck": "pnpm -r --if-present run typecheck",
     "test": "vitest run",
+    "test:browser": "pnpm --filter @sue/design-web-react exec playwright test",
+    "check": "pnpm run typecheck && pnpm run test && pnpm run test:browser && pnpm run skill:validate && pnpm run build && pnpm run acceptance:consume",
+    "acceptance:consume": "node scripts/acceptance/consume-tarballs.mjs",
     "test:watch": "vitest",
     "icon:validate": "node scripts/validate-icon-system.mjs",
     "docs-vue:dev": "pnpm --filter @sue/design-web-vue run build:style && pnpm --filter docs-vue dev",
