@@ -11,7 +11,7 @@
 - 清单：`node scripts/inventory-react-tests.mjs` 写出 598 个 `__tests__` 文件。起点 595 个；删除 `components/__tests__/blog.test.ts`（包内没有 `docs/blog`）；React Compiler 的 Babel 检查改成源码约束。新增回归也记在表里。
 - Playwright：Chromium、Firefox、WebKit 已安装。`CI=1 pnpm exec playwright test tests/browser/keyboard.spec.ts tests/browser/a11y.spec.ts` **通过**，9 条。视觉基线只生成了 Sider 页的 Chromium 截图。62 个遗留 `image.test.ts` 没有逐个进 Playwright 截图。
 
-未通过：全量 React 单测、demo/semantic/node 项目、Vue/cssinjs 全量。根 `check` 会跑这些命令，当前不能当绿。根 `tsc` 后来已通过，见阶段 4。
+当时未通过：按 `vitest.unit.config.ts` 单跑的全量 React 单测、以及 demo/semantic/node 项目。根 `pnpm run check` 的后续结果见阶段 4。根 `tsc` 后来已通过，也见阶段 4。
 
 这一轮抽查（`vitest run --config vitest.unit.config.ts`，只跑下面三个文件）：ColorPicker 30/55 失败，Popconfirm 16/22 失败，Notification 8/26 失败。失败形态是 `container.querySelector` 得到 `null`，接着 `fireEvent` 报 “please provide a DOM element”。弹层不在测试容器里，jsdom 也没有真实布局。这是门户/动效和容器的测试环境差异，没有确认成新的产品缺陷，所以没有改断言，也没有 `it.skip`。早先全量 JSON（3506 条里 367 失败）里同一类还集中在 Menu、Table filter、Splitter、Dropdown。Menu 的 `children`、表格筛选的默认挂载点、以及假计时器在未 mock 时抛错，已经另有提交处理。这一轮没有改测试容器：ColorPicker、Popconfirm、Notification 直接从 `@testing-library/react` 取 `render`，弹层默认挂到 `document.body`。要让 `container.querySelector` 找到弹层，要么在产品里改默认挂载点，要么用 `ConfigProvider` 包住全部 `render`。后者会改主题和前缀，三个文件的快照会一起变，所以停在这里，没有改产品，也没有改断言。阶段 3 回归这一轮复跑通过：React `useDrawer.test.tsx` 13、`level-6.test.tsx` 1、`keyboard.test.tsx` 1、`sider-keyboard.test.tsx` 1；Vue `Menu.focus.test.tsx` 2、`Tag.test.tsx` 81、`Masonry.semantic.test.tsx` 4。
 
@@ -60,9 +60,12 @@
   - `pnpm --filter @sue/design-web-vue run typecheck` **通过**。它是 `tsc -p tsconfig.src.json --noEmit && tsc -p tsconfig.tests.json --noEmit`。源码 176 → 0 之后，测试项目从 306 条收到 0。
   - React 测试项目 `pnpm exec tsc -p tsconfig.tests.json --noEmit` 先有 412 条，现 **通过**。
   - 根 `pnpm run typecheck`（`pnpm -r --if-present run typecheck`）**通过**。cssinjs、design-spec、design-ui-skill、design-web-skill、design-web-scenarios、Vue、React 都过了。
-- `pnpm run check`（`typecheck && test && test:browser && skill:validate && build && acceptance:consume`）在第二步停下：`pnpm run test`（`vitest run`）**失败**。318 个文件里 29 个失败；3475 条里 46 失败、3429 通过，另有 2 个未捕获错误。失败在 Vue 单测（快照和个别交互），没有进入 `test:browser`。ColorPicker、Popconfirm、Notification 的 React 断言没有改。
+- 上一轮 `pnpm run check` 在第二步停下：`pnpm run test`（`vitest run`）**失败**。318 个文件里 29 个失败；3475 条里 46 失败、3429 通过，另有 2 个未捕获错误。失败在 Vue 单测，没有进入 `test:browser`。React 的 ColorPicker、Popconfirm、Notification 断言没有改。
+- 这一轮先修产品，再更新过时快照。产品：InputNumber 不再把已经重新绑定的 `onBlur`（以及 key / composition 事件）透传下去，`props.onBlur` 保持函数，不再在 blur 时抛 “is not a function”；Masonry 根节点使用组件自己的 `class` 和 `style`；Statistic 把 `role` 写到根节点；Tour 步骤上的 `classes` 与 `classNames` 合并，步骤类名不再被盖掉。`packages/design-spec/token-output.test.ts` 按测试文件定位 `shadowLayers.generated.ts` 和 `tokens.css`，从仓库根执行时不再去仓库外打开文件。快照按现有输出更新：SueIcon 默认尺寸是 `24` 而不是 `1em`；Alert 的 `message` 画进标题，不再变成 DOM 属性；TreeSelect 的 `clearIcon` 画出传入内容。Upload 列表快照原先在 `onChange` 里异步对不上，表现为未捕获错误，同样把图标尺寸记成 `24`。没有 `it.skip`，也没有删用例。React 的 ColorPicker、Popconfirm、Notification 断言没有改。Vue 的 Popconfirm、Notification 快照只改了图标宽高。
+- `pnpm run test`（`vitest run`）**通过**。318 个文件，3477 条通过。多出的 2 条是 design-spec 阴影用例，上一轮在收集阶段就抛错，没有计入 3475。
+- `pnpm run check`（`typecheck && test && test:browser && skill:validate && build && acceptance:consume`）**通过**。`typecheck` 通过。`test` 318 个文件、3477 条通过。`test:browser` 12 条里 10 通过、2 跳过（Chromium、Firefox、WebKit 上的 Sider / Splitter 键盘、Sider axe、Sider 视觉基线）。`skill:validate` 通过（design-spec 64 个组件、design-ui-skill、design-web-skill、design-web-scenarios、示例路径扫描 8084 个文件）。`build` 通过。`acceptance:consume` 通过（`root entries ok`、`ssr ok`、`consumer ok`）。Node 18、20、22 未安装，远程发布未做。
 
-未通过：根 `pnpm run check`，停在 `pnpm run test`。根 `pnpm run typecheck` 这一轮已通过。消费侧 `skipLibCheck: false` 仍通过。Node 18、20、22 未安装，远程发布未做。
+未通过：无。根 `pnpm run check` 这一轮通过。Node 18、20、22 未安装，远程发布未做。
 
 ## 版本
 
