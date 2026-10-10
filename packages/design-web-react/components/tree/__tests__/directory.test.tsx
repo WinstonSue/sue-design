@@ -10,7 +10,7 @@ import { act, fireEvent, render, waitFakeTimer } from '../../../tests/utils';
 
 const { DirectoryTree, TreeNode } = Tree;
 
-jest.mock('lodash/debounce');
+vi.mock('lodash/debounce');
 
 describe('Directory Tree', () => {
   mountTest(Tree);

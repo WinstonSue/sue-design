@@ -1,4 +1,84 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Input.OTP > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  class="sue-otp sue-otp-rtl css-var-root"
+  role="group"
+>
+  <span
+    class="sue-otp-input-wrapper"
+    role="presentation"
+  >
+    <input
+      aria-label="OTP Input 1"
+      class="sue-input sue-input-rtl sue-input-outlined sue-otp-input css-var-root sue-input-css-var"
+      size="1"
+      type="text"
+      value=""
+    />
+  </span>
+  <span
+    class="sue-otp-input-wrapper"
+    role="presentation"
+  >
+    <input
+      aria-label="OTP Input 2"
+      class="sue-input sue-input-rtl sue-input-outlined sue-otp-input css-var-root sue-input-css-var"
+      size="1"
+      type="text"
+      value=""
+    />
+  </span>
+  <span
+    class="sue-otp-input-wrapper"
+    role="presentation"
+  >
+    <input
+      aria-label="OTP Input 3"
+      class="sue-input sue-input-rtl sue-input-outlined sue-otp-input css-var-root sue-input-css-var"
+      size="1"
+      type="text"
+      value=""
+    />
+  </span>
+  <span
+    class="sue-otp-input-wrapper"
+    role="presentation"
+  >
+    <input
+      aria-label="OTP Input 4"
+      class="sue-input sue-input-rtl sue-input-outlined sue-otp-input css-var-root sue-input-css-var"
+      size="1"
+      type="text"
+      value=""
+    />
+  </span>
+  <span
+    class="sue-otp-input-wrapper"
+    role="presentation"
+  >
+    <input
+      aria-label="OTP Input 5"
+      class="sue-input sue-input-rtl sue-input-outlined sue-otp-input css-var-root sue-input-css-var"
+      size="1"
+      type="text"
+      value=""
+    />
+  </span>
+  <span
+    class="sue-otp-input-wrapper"
+    role="presentation"
+  >
+    <input
+      aria-label="OTP Input 6"
+      class="sue-input sue-input-rtl sue-input-outlined sue-otp-input css-var-root sue-input-css-var"
+      size="1"
+      type="text"
+      value=""
+    />
+  </span>
+</div>
+`;
 
 exports[`Input.OTP rtl render component should be rendered correctly in RTL direction 1`] = `
 <div

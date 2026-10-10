@@ -3,7 +3,7 @@ import React from 'react';
 import { Col, Row } from '..';
 import { render } from '../../../tests/utils';
 
-jest.mock('@rc-component/util/lib/Dom/canUseDom', () => () => false);
+vi.mock('@rc-component/util/lib/Dom/canUseDom', () => () => false);
 
 describe('Grid.Server', () => {
   it('use compatible gap logic', () => {

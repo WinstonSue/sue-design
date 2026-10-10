@@ -1,4 +1,307 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Collapse > Collapse.Panel usage 1`] = `
+<div
+  class="sue-collapse sue-collapse-icon-placement-start sue-collapse-borderless css-var-root"
+>
+  <div
+    class="sue-collapse-item"
+  >
+    <div
+      aria-disabled="false"
+      aria-expanded="false"
+      class="sue-collapse-header"
+      role="button"
+      tabindex="0"
+    >
+      <div
+        class="sue-collapse-expand-icon"
+      >
+        <svg
+          aria-hidden="false"
+          aria-label="collapsed"
+          class="lucide lucide-chevron-right sue-icon sue-collapse-arrow"
+          fill="none"
+          height="1em"
+          role="img"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m9 18 6-6-6-6"
+          />
+        </svg>
+      </div>
+      <span
+        class="sue-collapse-title"
+      >
+        test panel1
+      </span>
+    </div>
+  </div>
+  <div
+    class="sue-collapse-item"
+  >
+    <div
+      aria-disabled="false"
+      aria-expanded="false"
+      class="sue-collapse-header"
+      role="button"
+      tabindex="0"
+    >
+      <div
+        class="sue-collapse-expand-icon"
+      >
+        <svg
+          aria-hidden="false"
+          aria-label="collapsed"
+          class="lucide lucide-chevron-right sue-icon sue-collapse-arrow"
+          fill="none"
+          height="1em"
+          role="img"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m9 18 6-6-6-6"
+          />
+        </svg>
+      </div>
+      <span
+        class="sue-collapse-title"
+      >
+        test panel2
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Collapse > could override default openMotion 1`] = `
+<div
+  class="sue-collapse sue-collapse-icon-placement-start css-var-root"
+>
+  <div
+    class="sue-collapse-item sue-collapse-item-active"
+  >
+    <div
+      aria-disabled="false"
+      aria-expanded="true"
+      class="sue-collapse-header"
+      role="button"
+      tabindex="0"
+    >
+      <div
+        class="sue-collapse-expand-icon"
+      >
+        <svg
+          aria-hidden="false"
+          aria-label="expanded"
+          class="lucide lucide-chevron-right sue-icon sue-collapse-arrow"
+          fill="none"
+          height="1em"
+          role="img"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          style="transform: rotate(90deg);"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m9 18 6-6-6-6"
+          />
+        </svg>
+      </div>
+      <span
+        class="sue-collapse-title"
+      >
+        This is panel header 1
+      </span>
+    </div>
+    <div
+      class="sue-collapse-panel sue-collapse-panel-active"
+    >
+      <div
+        class="sue-collapse-body"
+      >
+        content
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Collapse > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  class="sue-collapse sue-collapse-icon-placement-start sue-collapse-rtl css-var-root"
+/>
+`;
+
+exports[`Collapse > rtl render > component should be rendered correctly in RTL direction 2`] = `
+<div
+  class="sue-collapse-item"
+>
+  <div
+    aria-disabled="false"
+    class="sue-collapse-header"
+    role="button"
+    tabindex="0"
+  >
+    <div
+      class="sue-collapse-expand-icon"
+    >
+      <i
+        class="arrow"
+      />
+    </div>
+    <span
+      class="sue-collapse-title"
+    />
+  </div>
+</div>
+`;
+
+exports[`Collapse > should render extra node of panel 1`] = `
+<div
+  class="sue-collapse sue-collapse-icon-placement-start css-var-root"
+>
+  <div
+    class="sue-collapse-item"
+  >
+    <div
+      aria-disabled="false"
+      aria-expanded="false"
+      class="sue-collapse-header"
+      role="button"
+      tabindex="0"
+    >
+      <div
+        class="sue-collapse-expand-icon"
+      >
+        <svg
+          aria-hidden="false"
+          aria-label="collapsed"
+          class="lucide lucide-chevron-right sue-icon sue-collapse-arrow"
+          fill="none"
+          height="1em"
+          role="img"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m9 18 6-6-6-6"
+          />
+        </svg>
+      </div>
+      <span
+        class="sue-collapse-title"
+      >
+        header
+      </span>
+      <div
+        class="sue-collapse-extra"
+      >
+        <button
+          type="button"
+        >
+          action
+        </button>
+      </div>
+    </div>
+  </div>
+  <div
+    class="sue-collapse-item"
+  >
+    <div
+      aria-disabled="false"
+      aria-expanded="false"
+      class="sue-collapse-header"
+      role="button"
+      tabindex="0"
+    >
+      <div
+        class="sue-collapse-expand-icon"
+      >
+        <svg
+          aria-hidden="false"
+          aria-label="collapsed"
+          class="lucide lucide-chevron-right sue-icon sue-collapse-arrow"
+          fill="none"
+          height="1em"
+          role="img"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m9 18 6-6-6-6"
+          />
+        </svg>
+      </div>
+      <span
+        class="sue-collapse-title"
+      >
+        header
+      </span>
+      <div
+        class="sue-collapse-extra"
+      >
+        <button
+          type="button"
+        >
+          action
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Collapse > should support remove expandIcon 1`] = `
+<div
+  class="sue-collapse sue-collapse-icon-placement-start css-var-root"
+>
+  <div
+    class="sue-collapse-item"
+  >
+    <div
+      aria-disabled="false"
+      aria-expanded="false"
+      class="sue-collapse-header"
+      role="button"
+      tabindex="0"
+    >
+      <span
+        class="sue-collapse-title"
+      >
+        header
+      </span>
+    </div>
+  </div>
+</div>
+`;
 
 exports[`Collapse Collapse.Panel usage 1`] = `
 <div

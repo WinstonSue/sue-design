@@ -1,4 +1,86 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Spin > if indicator set null should not be render default indicator 1`] = `
+<div
+  aria-busy="true"
+  aria-live="polite"
+  class="sue-spin sue-spin-spinning sue-spin-section css-var-root"
+>
+  <span
+    class="sue-spin-dot-holder"
+  >
+    <span
+      class="sue-spin-dot sue-spin-dot-spin"
+    >
+      <i
+        class="sue-spin-dot-item"
+      />
+      <i
+        class="sue-spin-dot-item"
+      />
+      <i
+        class="sue-spin-dot-item"
+      />
+      <i
+        class="sue-spin-dot-item"
+      />
+    </span>
+  </span>
+</div>
+`;
+
+exports[`Spin > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  aria-busy="true"
+  aria-live="polite"
+  class="sue-spin sue-spin-spinning sue-spin-rtl sue-spin-section css-var-root"
+>
+  <span
+    class="sue-spin-dot-holder"
+  >
+    <span
+      class="sue-spin-dot sue-spin-dot-spin"
+    >
+      <i
+        class="sue-spin-dot-item"
+      />
+      <i
+        class="sue-spin-dot-item"
+      />
+      <i
+        class="sue-spin-dot-item"
+      />
+      <i
+        class="sue-spin-dot-item"
+      />
+    </span>
+  </span>
+</div>
+`;
+
+exports[`Spin > should render custom indicator when it's set 1`] = `
+<div
+  aria-busy="true"
+  aria-live="polite"
+  class="sue-spin sue-spin-spinning sue-spin-section css-var-root"
+>
+  <div
+    class="custom-indicator sue-spin-dot"
+  />
+</div>
+`;
+
+exports[`Spin > should support static method Spin.setDefaultIndicator 1`] = `
+<div
+  aria-busy="true"
+  aria-live="polite"
+  class="sue-spin sue-spin-spinning sue-spin-section css-var-root"
+>
+  <em
+    class="custom-spinner sue-spin-dot"
+  />
+</div>
+`;
 
 exports[`Spin if indicator set null should not be render default indicator 1`] = `
 <div

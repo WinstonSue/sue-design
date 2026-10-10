@@ -1,4 +1,11 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`TimeLine > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<ol
+  class="sue-steps sue-steps-vertical sue-steps-title-horizontal sue-steps-outlined sue-steps-dot sue-steps-rtl sue-timeline css-var-root sue-timeline-rtl css-var-root"
+  style="--sue-cmp-steps-items-offset: 0;"
+/>
+`;
 
 exports[`TimeLine rtl render component should be rendered correctly in RTL direction 1`] = `
 <ol

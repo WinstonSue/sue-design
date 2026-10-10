@@ -1,4 +1,487 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Tabs > renderTabBar > custom-tab-bar 1`] = `
+<div
+  class="sue-tabs sue-tabs-top css-var-root sue-tabs-css-var"
+>
+  <div>
+    custom-tab-bar
+  </div>
+  <div
+    class="sue-tabs-body-holder"
+  >
+    <div
+      class="sue-tabs-body sue-tabs-body-top"
+    >
+      <div
+        aria-hidden="false"
+        aria-labelledby="rc-tabs-test-tab-1"
+        class="sue-tabs-content sue-tabs-content-active"
+        id="rc-tabs-test-panel-1"
+        role="tabpanel"
+        tabindex="0"
+      >
+        foo
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Tabs > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  class="sue-tabs sue-tabs-top sue-tabs-rtl css-var-root sue-tabs-css-var"
+>
+  <div
+    aria-orientation="horizontal"
+    class="sue-tabs-nav"
+    role="tablist"
+  >
+    <div
+      class="sue-tabs-nav-wrap"
+    >
+      <div
+        class="sue-tabs-nav-list"
+        style="transform: translate(0px, 0px);"
+      >
+        <div
+          class="sue-tabs-tab sue-tabs-tab-active"
+          data-node-key="xx"
+        >
+          <div
+            aria-controls="rc-tabs-test-panel-xx"
+            aria-selected="true"
+            class="sue-tabs-tab-btn"
+            id="rc-tabs-test-tab-xx"
+            role="tab"
+            tabindex="0"
+          >
+            xx
+          </div>
+        </div>
+        <div
+          class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
+        />
+      </div>
+    </div>
+    <div
+      class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
+    >
+      <button
+        aria-controls="rc-tabs-test-more-popup"
+        aria-expanded="false"
+        aria-haspopup="listbox"
+        class="sue-tabs-nav-more"
+        id="rc-tabs-test-more"
+        style="visibility: hidden; order: 1;"
+        type="button"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="12"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="19"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="5"
+            cy="12"
+            r="1"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div
+    class="sue-tabs-body-holder"
+  >
+    <div
+      class="sue-tabs-body sue-tabs-body-top"
+    >
+      <div
+        aria-hidden="false"
+        aria-labelledby="rc-tabs-test-tab-xx"
+        class="sue-tabs-content sue-tabs-content-active"
+        id="rc-tabs-test-panel-xx"
+        role="tabpanel"
+        tabindex="-1"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Tabs > tabBarGutter should work 1`] = `
+<div
+  class="sue-tabs sue-tabs-top css-var-root sue-tabs-css-var"
+>
+  <div
+    aria-orientation="horizontal"
+    class="sue-tabs-nav"
+    role="tablist"
+  >
+    <div
+      class="sue-tabs-nav-wrap"
+    >
+      <div
+        class="sue-tabs-nav-list"
+        style="transform: translate(0px, 0px);"
+      >
+        <div
+          class="sue-tabs-tab sue-tabs-tab-active"
+          data-node-key="1"
+        >
+          <div
+            aria-controls="rc-tabs-test-panel-1"
+            aria-selected="true"
+            class="sue-tabs-tab-btn"
+            id="rc-tabs-test-tab-1"
+            role="tab"
+            tabindex="0"
+          />
+        </div>
+        <div
+          class="sue-tabs-tab"
+          data-node-key="2"
+          style="margin-inline-start: 0;"
+        >
+          <div
+            aria-controls="rc-tabs-test-panel-2"
+            aria-selected="false"
+            class="sue-tabs-tab-btn"
+            id="rc-tabs-test-tab-2"
+            role="tab"
+            tabindex="-1"
+          />
+        </div>
+        <div
+          class="sue-tabs-tab"
+          data-node-key="3"
+          style="margin-inline-start: 0;"
+        >
+          <div
+            aria-controls="rc-tabs-test-panel-3"
+            aria-selected="false"
+            class="sue-tabs-tab-btn"
+            id="rc-tabs-test-tab-3"
+            role="tab"
+            tabindex="-1"
+          />
+        </div>
+        <div
+          class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
+        />
+      </div>
+    </div>
+    <div
+      class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
+    >
+      <button
+        aria-controls="rc-tabs-test-more-popup"
+        aria-expanded="false"
+        aria-haspopup="listbox"
+        class="sue-tabs-nav-more"
+        id="rc-tabs-test-more"
+        style="margin-inline-start: 0; visibility: hidden; order: 1;"
+        type="button"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="12"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="19"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="5"
+            cy="12"
+            r="1"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div
+    class="sue-tabs-body-holder"
+  >
+    <div
+      class="sue-tabs-body sue-tabs-body-top"
+    >
+      <div
+        aria-hidden="false"
+        aria-labelledby="rc-tabs-test-tab-1"
+        class="sue-tabs-content sue-tabs-content-active"
+        id="rc-tabs-test-panel-1"
+        role="tabpanel"
+        tabindex="-1"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Tabs > tabBarGutter should work 2`] = `
+<div
+  class="sue-tabs sue-tabs-left css-var-root sue-tabs-css-var"
+>
+  <div
+    aria-orientation="vertical"
+    class="sue-tabs-nav"
+    role="tablist"
+  >
+    <div
+      class="sue-tabs-nav-wrap"
+    >
+      <div
+        class="sue-tabs-nav-list"
+        style="transform: translate(0px, 0px);"
+      >
+        <div
+          class="sue-tabs-tab sue-tabs-tab-active"
+          data-node-key="1"
+        >
+          <div
+            aria-controls="rc-tabs-test-panel-1"
+            aria-selected="true"
+            class="sue-tabs-tab-btn"
+            id="rc-tabs-test-tab-1"
+            role="tab"
+            tabindex="0"
+          />
+        </div>
+        <div
+          class="sue-tabs-tab"
+          data-node-key="2"
+          style="margin-top: 0px;"
+        >
+          <div
+            aria-controls="rc-tabs-test-panel-2"
+            aria-selected="false"
+            class="sue-tabs-tab-btn"
+            id="rc-tabs-test-tab-2"
+            role="tab"
+            tabindex="-1"
+          />
+        </div>
+        <div
+          class="sue-tabs-tab"
+          data-node-key="3"
+          style="margin-top: 0px;"
+        >
+          <div
+            aria-controls="rc-tabs-test-panel-3"
+            aria-selected="false"
+            class="sue-tabs-tab-btn"
+            id="rc-tabs-test-tab-3"
+            role="tab"
+            tabindex="-1"
+          />
+        </div>
+        <div
+          class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
+        />
+      </div>
+    </div>
+    <div
+      class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
+    >
+      <button
+        aria-controls="rc-tabs-test-more-popup"
+        aria-expanded="false"
+        aria-haspopup="listbox"
+        class="sue-tabs-nav-more"
+        id="rc-tabs-test-more"
+        style="margin-inline-start: 0; visibility: hidden; order: 1;"
+        type="button"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="12"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="19"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="5"
+            cy="12"
+            r="1"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div
+    class="sue-tabs-body-holder"
+  >
+    <div
+      class="sue-tabs-body sue-tabs-body-left"
+    >
+      <div
+        aria-hidden="false"
+        aria-labelledby="rc-tabs-test-tab-1"
+        class="sue-tabs-content sue-tabs-content-active"
+        id="rc-tabs-test-panel-1"
+        role="tabpanel"
+        tabindex="-1"
+      />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Tabs > tabPlacement > remove card 1`] = `
+<div
+  class="sue-tabs sue-tabs-left css-var-root sue-tabs-css-var"
+>
+  <div
+    aria-orientation="vertical"
+    class="sue-tabs-nav"
+    role="tablist"
+  >
+    <div
+      class="sue-tabs-nav-wrap"
+    >
+      <div
+        class="sue-tabs-nav-list"
+        style="transform: translate(0px, 0px);"
+      >
+        <div
+          class="sue-tabs-tab sue-tabs-tab-active"
+          data-node-key="1"
+        >
+          <div
+            aria-controls="rc-tabs-test-panel-1"
+            aria-selected="true"
+            class="sue-tabs-tab-btn"
+            id="rc-tabs-test-tab-1"
+            role="tab"
+            tabindex="0"
+          >
+            foo
+          </div>
+        </div>
+        <div
+          class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
+        />
+      </div>
+    </div>
+    <div
+      class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
+    >
+      <button
+        aria-controls="rc-tabs-test-more-popup"
+        aria-expanded="false"
+        aria-haspopup="listbox"
+        class="sue-tabs-nav-more"
+        id="rc-tabs-test-more"
+        style="visibility: hidden; order: 1;"
+        type="button"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="12"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="19"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="5"
+            cy="12"
+            r="1"
+          />
+        </svg>
+      </button>
+    </div>
+    <div
+      class="sue-tabs-extra-content"
+    >
+      xxx
+    </div>
+  </div>
+  <div
+    class="sue-tabs-body-holder"
+  >
+    <div
+      class="sue-tabs-body sue-tabs-body-left"
+    >
+      <div
+        aria-hidden="false"
+        aria-labelledby="rc-tabs-test-tab-1"
+        class="sue-tabs-content sue-tabs-content-active"
+        id="rc-tabs-test-panel-1"
+        role="tabpanel"
+        tabindex="0"
+      >
+        foo
+      </div>
+    </div>
+  </div>
+</div>
+`;
 
 exports[`Tabs renderTabBar custom-tab-bar 1`] = `
 <div

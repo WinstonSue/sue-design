@@ -1,4 +1,104 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`DropdownButton > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  class="sue-space-compact sue-space-compact-rtl sue-space-compact-block sue-dropdown-button"
+>
+  <button
+    class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-rtl sue-btn-compact-item sue-btn-compact-first-item sue-btn-compact-item-rtl"
+    type="button"
+  />
+  <button
+    class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-rtl sue-btn-compact-item sue-btn-compact-last-item sue-btn-compact-item-rtl sue-dropdown-trigger sue-dropdown-rtl"
+    type="button"
+  >
+    <span
+      class="sue-btn-icon"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="1"
+        />
+        <circle
+          cx="19"
+          cy="12"
+          r="1"
+        />
+        <circle
+          cx="5"
+          cy="12"
+          r="1"
+        />
+      </svg>
+    </span>
+  </button>
+</div>
+`;
+
+exports[`DropdownButton > should support href like Button 1`] = `
+<div
+  class="sue-space-compact sue-space-compact-block sue-dropdown-button"
+>
+  <a
+    aria-disabled="false"
+    class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-compact-item sue-btn-compact-first-item"
+    href=""
+    tabindex="0"
+  />
+  <button
+    class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item sue-dropdown-trigger"
+    type="button"
+  >
+    <span
+      class="sue-btn-icon"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="1"
+        />
+        <circle
+          cx="19"
+          cy="12"
+          r="1"
+        />
+        <circle
+          cx="5"
+          cy="12"
+          r="1"
+        />
+      </svg>
+    </span>
+  </button>
+</div>
+`;
 
 exports[`DropdownButton rtl render component should be rendered correctly in RTL direction 1`] = `
 <div

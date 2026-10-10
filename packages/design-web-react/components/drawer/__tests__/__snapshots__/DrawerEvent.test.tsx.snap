@@ -1,4 +1,65 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Drawer > render correctly 1`] = `
+<div
+  class="sue-drawer sue-drawer-right css-var-root sue-drawer-inline"
+  tabindex="-1"
+>
+  <div
+    class="sue-drawer-mask sue-drawer-mask-motion-leave sue-drawer-mask-motion-leave-start sue-drawer-mask-motion"
+  />
+  <div
+    class="sue-drawer-content-wrapper sue-drawer-panel-motion-right-leave sue-drawer-panel-motion-right-leave-start sue-drawer-panel-motion-right"
+    style="width: 378px;"
+  >
+    <div
+      aria-modal="true"
+      class="sue-drawer-section"
+      role="dialog"
+    >
+      <div
+        class="sue-drawer-header sue-drawer-header-close-only"
+      >
+        <div
+          class="sue-drawer-header-title"
+        >
+          <button
+            aria-label="Close"
+            class="sue-drawer-close"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-x sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M18 6 6 18"
+              />
+              <path
+                d="m6 6 12 12"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div
+        class="sue-drawer-body"
+      >
+        Here is content of Drawer
+      </div>
+    </div>
+  </div>
+</div>
+`;
 
 exports[`Drawer render correctly 1`] = `
 <div

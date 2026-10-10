@@ -6,8 +6,8 @@ import SliderTooltip from '../SliderTooltip';
 
 let mockForceAlign: jest.Mock;
 
-jest.mock('../../tooltip', () => {
-  const ReactReal: typeof React = jest.requireActual('react');
+vi.mock('../../tooltip', async () => {
+  const ReactReal: typeof React = await vi.importActual('react');
   return {
     __esModule: true,
     default: ReactReal.forwardRef<Partial<TooltipRef>, React.HTMLAttributes<HTMLDivElement>>(

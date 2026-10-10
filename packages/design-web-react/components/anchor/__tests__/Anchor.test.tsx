@@ -20,7 +20,7 @@ function createDiv() {
 let idCounter = 0;
 const getHashUrl = () => `Anchor-API-${idCounter++}`;
 
-jest.mock('scroll-into-view-if-needed', () => jest.fn());
+vi.mock('scroll-into-view-if-needed', () => jest.fn());
 describe('Anchor Render', () => {
   mountTest(Anchor);
   rtlTest(Anchor);

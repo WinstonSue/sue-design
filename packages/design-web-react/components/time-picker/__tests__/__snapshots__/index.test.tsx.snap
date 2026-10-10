@@ -1,4 +1,244 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`TimePicker > not render clean icon when allowClear is false 1`] = `
+<div
+  class="sue-picker sue-picker-outlined css-var-root sue-picker-css-var"
+>
+  <div
+    class="sue-picker-input"
+  >
+    <input
+      aria-invalid="false"
+      autocomplete="off"
+      placeholder="Select time"
+      size="10"
+      value="00:00:00"
+    />
+    <span
+      class="sue-picker-suffix"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-clock sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="M12 6v6l4 2"
+        />
+      </svg>
+    </span>
+  </div>
+</div>
+`;
+
+exports[`TimePicker > prop locale should works 1`] = `
+[
+  <div
+    class="sue-picker sue-picker-outlined css-var-root sue-picker-css-var"
+  >
+    <div
+      class="sue-picker-input"
+    >
+      <input
+        aria-invalid="false"
+        autocomplete="off"
+        placeholder="Select time"
+        size="10"
+        value="00:00:00"
+      />
+      <span
+        class="sue-picker-suffix"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-clock sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
+      </span>
+      <button
+        aria-label="Clear"
+        class="sue-picker-clear"
+        type="button"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-circle-x lucide-x-circle sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="m15 9-6 6"
+          />
+          <path
+            d="m9 9 6 6"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>,
+]
+`;
+
+exports[`TimePicker > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  class="sue-picker sue-picker-rtl sue-picker-outlined css-var-root sue-picker-css-var"
+>
+  <div
+    class="sue-picker-input"
+  >
+    <input
+      aria-invalid="false"
+      autocomplete="off"
+      placeholder="Select time"
+      size="10"
+      value=""
+    />
+    <span
+      class="sue-picker-suffix"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-clock sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="M12 6v6l4 2"
+        />
+      </svg>
+    </span>
+  </div>
+</div>
+`;
+
+exports[`TimePicker > should support variant borderless 1`] = `
+<div
+  class="sue-picker sue-picker-borderless custom-class css-var-root sue-picker-css-var"
+>
+  <div
+    class="sue-picker-input"
+  >
+    <input
+      aria-invalid="false"
+      autocomplete="off"
+      placeholder="Select time"
+      size="10"
+      value="00:00:00"
+    />
+    <span
+      class="sue-picker-suffix"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-clock sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="M12 6v6l4 2"
+        />
+      </svg>
+    </span>
+    <button
+      aria-label="Clear"
+      class="sue-picker-clear"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </div>
+</div>
+`;
 
 exports[`TimePicker not render clean icon when allowClear is false 1`] = `
 <div

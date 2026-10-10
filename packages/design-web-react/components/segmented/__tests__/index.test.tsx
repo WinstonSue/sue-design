@@ -9,8 +9,8 @@ import rtlTest from '../../../tests/shared/rtlTest';
 import { fireEvent, render, waitFor } from '../../../tests/utils';
 
 // Make CSSMotion working without transition
-jest.mock('@rc-component/motion/lib/util/motion', () => ({
-  ...jest.requireActual('@rc-component/motion/lib/util/motion'),
+vi.mock('@rc-component/motion/lib/util/motion', async () => ({
+  ...await vi.importActual('@rc-component/motion/lib/util/motion'),
   supportTransition: false,
 }));
 

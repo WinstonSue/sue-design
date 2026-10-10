@@ -1,4 +1,21 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Tag > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<span
+  class="sue-tag sue-tag-filled sue-tag-rtl css-var-root"
+/>
+`;
+
+exports[`Tag > rtl render > component should be rendered correctly in RTL direction 2`] = `
+<span
+  aria-checked="false"
+  class="sue-tag sue-tag-checkable css-var-root"
+  role="checkbox"
+  tabindex="0"
+>
+  <span />
+</span>
+`;
 
 exports[`Tag rtl render component should be rendered correctly in RTL direction 1`] = `
 <span

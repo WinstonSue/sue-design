@@ -10,8 +10,8 @@ import ConfigProvider from '../../config-provider';
 
 (global as any).isVisible = true;
 
-jest.mock('@rc-component/util', () => {
-  const util = jest.requireActual('@rc-component/util');
+vi.mock('@rc-component/util', async () => {
+  const util = await vi.importActual('@rc-component/util');
   return {
     ...util,
     isVisible: () => (global as any).isVisible,

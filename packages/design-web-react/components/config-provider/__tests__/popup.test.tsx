@@ -14,19 +14,20 @@ import TreeSelect from '../../tree-select';
 
 dayjs.extend(customParseFormat);
 
-jest.mock('@rc-component/util/lib/Portal');
+vi.mock('@rc-component/util/lib/Portal');
 
 function triggerProps(): TriggerProps {
   return (global as any).triggerProps;
 }
 
-jest.mock('@rc-component/trigger', () => {
-  const R: typeof React = jest.requireActual('react');
-  const Trigger = jest.requireActual('@rc-component/trigger').default;
-  return R.forwardRef<TriggerRef, TriggerProps>((props, ref) => {
+vi.mock('@rc-component/trigger', async () => {
+  const R: typeof React = await vi.importActual('react');
+  const Trigger = (await vi.importActual('@rc-component/trigger')).default;
+  const MockTrigger = R.forwardRef<TriggerRef, TriggerProps>((props, ref) => {
     (global as any).triggerProps = props;
     return <Trigger {...props} ref={ref} />;
   });
+  return { default: MockTrigger };
 });
 
 describe('ConfigProvider.Popup', () => {

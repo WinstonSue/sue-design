@@ -1,53 +1,82 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import * as React from 'react';
-import { globSync } from 'glob';
 import { renderToString } from 'react-dom/server';
 
-import type { Options } from '../../tests/shared/demoTest';
+import type { DemoTestOptions } from '../../tests/shared/demoTest';
 
-(global as any).testConfig = {};
+const recorded: Record<string, DemoTestOptions> = {};
 
-jest.mock('../../tests/shared/demoTest', () => {
-  function fakeDemoTest(name: string, option: Options = {}) {
-    (global as any).testConfig[name] = option;
-  }
-
+vi.mock('../../tests/shared/demoTest', () => {
+  const fakeDemoTest = (name: string, option: DemoTestOptions = {}) => {
+    recorded[name] = option;
+  };
   fakeDemoTest.rootPropsTest = () => {};
-
-  return fakeDemoTest;
+  return {
+    default: fakeDemoTest,
+    rootPropsTest: () => {},
+    extendTest: () => {},
+    semanticDemoTest: () => {},
+  };
 });
 
-describe('node', () => {
+const packageRoot = path.resolve(__dirname, '../..');
+const docsRoot = path.resolve(packageRoot, '../../apps/docs-react/src/pages/components');
+
+function demoTestFiles() {
+  const componentsDir = path.join(packageRoot, 'components');
+  return fs.readdirSync(componentsDir, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name)
+    .flatMap((name) => {
+      const testsDir = path.join(componentsDir, name, '__tests__');
+      if (!fs.existsSync(testsDir)) return [];
+      return fs.readdirSync(testsDir)
+        .filter((file) => /^demo\.test\.tsx?$/.test(file))
+        .map((file) => ({ name, file: path.join(testsDir, file) }));
+    });
+}
+
+describe('node ssr demos', () => {
   beforeAll(() => {
-    jest.useFakeTimers().setSystemTime(new Date('2016-11-22').getTime());
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date('2016-11-22'));
   });
 
-  // Find the component exist demo test file
-  const files = globSync(`./components/*/__tests__/demo.test.@(j|t)s?(x)`);
+  afterAll(() => {
+    vi.useRealTimers();
+  });
 
-  files.forEach((componentTestFile) => {
-    const componentName = componentTestFile.match(/components\/([^/]*)\//)![1];
+  const files = demoTestFiles();
 
-    // Test for ssr
-    describe(componentName, () => {
-      const demoList = globSync(`./components/${componentName}/demo/*.tsx`).filter(
-        (file) => !file.includes('_semantic'),
-      );
+  it('discovers legacy demo test files', () => {
+    expect(files.length).toBeGreaterThan(0);
+  });
 
-      // Use mock to get config
-      jest.requireActual(`../../${componentTestFile}`);
-      const option = (global as any).testConfig?.[componentName];
+  for (const { name, file } of files) {
+    describe(name, () => {
+      const demoDir = path.join(docsRoot, name, 'demo');
+      const demos = fs.existsSync(demoDir)
+        ? fs.readdirSync(demoDir).filter((item) => item.endsWith('.tsx') && !item.includes('_semantic'))
+        : [];
 
-      demoList.forEach((demoFile) => {
-        const skip: string[] = option?.skip || [];
-        const test = skip.some((skipMarkdown) => demoFile.includes(skipMarkdown)) ? it.skip : it;
+      it('loads demo skip options', async () => {
+        await import(file);
+        expect(recorded[name] === undefined || typeof recorded[name] === 'object').toBe(true);
+      });
 
-        test(demoFile, () => {
-          const Demo = jest.requireActual(`../../${demoFile}`).default;
+      for (const demoFile of demos) {
+        const skip = () => recorded[name]?.skip;
+        const skipped = Array.isArray(skip()) && skip()!.some((item) => demoFile.includes(String(item)));
+        const runner = skipped ? it.skip : it;
+        runner(`ssr ${demoFile}`, async () => {
+          const mod = await import(path.join(demoDir, demoFile));
+          const Demo = mod.default as React.ComponentType;
           expect(() => {
             renderToString(<Demo />);
           }).not.toThrow();
         });
-      });
+      }
     });
-  });
+  }
 });

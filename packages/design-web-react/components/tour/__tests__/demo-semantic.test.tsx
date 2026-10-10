@@ -6,9 +6,9 @@ import { semanticDemoTest } from '../../../tests/shared/demoTest';
 
 // Mock Tour component to ensure it renders correctly in test environment
 // Similar to demo-extend.test.ts, but handle getPopupContainer issue
-jest.mock('../.', () => {
-  const OriReact: typeof React = jest.requireActual('react');
-  const OriTour = jest.requireActual('../.').default;
+vi.mock('../.', async () => {
+  const OriReact: typeof React = await vi.importActual('react');
+  const OriTour = (await vi.importActual('../.')).default;
 
   const ProxyTour = OriReact.forwardRef<any, TourProps>((props, ref) => {
     // Fix getPopupContainer: convert false to a function that returns body
@@ -30,7 +30,7 @@ jest.mock('../.', () => {
     });
   });
 
-  return ProxyTour;
+  return { default: ProxyTour };
 });
 
 // Mock getBoundingClientRect for Tour component to calculate target position

@@ -11,7 +11,7 @@ import Input from '../../input';
 import InputNumber from '../../input-number';
 import zhCN from '../../locale/zh_CN';
 
-jest.mock('scroll-into-view-if-needed');
+vi.mock('scroll-into-view-if-needed');
 
 describe('ConfigProvider.Form', () => {
   (scrollIntoView as any).mockImplementation(() => {});

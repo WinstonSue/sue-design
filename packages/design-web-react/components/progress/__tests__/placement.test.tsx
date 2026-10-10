@@ -6,10 +6,10 @@ import ConfigProvider from '../../config-provider';
 import Progress from '../progress';
 import type { GapPlacement } from '../progress';
 
-jest.mock('@rc-component/progress', () => {
-  const ActualCircle = jest.requireActual('@rc-component/progress').Circle;
+vi.mock('@rc-component/progress', async () => {
+  const ActualCircle = (await vi.importActual('@rc-component/progress')).Circle;
   return {
-    ...jest.requireActual('@rc-component/progress'),
+    ...await vi.importActual('@rc-component/progress'),
     Circle: jest.fn().mockImplementation((props) => {
       return <ActualCircle {...props} />;
     }),

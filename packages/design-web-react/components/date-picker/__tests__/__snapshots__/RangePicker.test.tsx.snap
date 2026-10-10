@@ -1,4 +1,183 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`RangePicker > customize separator 1`] = `
+<div
+  class="sue-picker sue-picker-range sue-picker-outlined css-var-root sue-picker-css-var"
+>
+  <div
+    class="sue-picker-input sue-picker-input-start"
+  >
+    <input
+      aria-invalid="false"
+      autocomplete="off"
+      date-range="start"
+      placeholder="Start date"
+      size="12"
+      value=""
+    />
+  </div>
+  <div
+    class="sue-picker-range-separator"
+  >
+    <span
+      aria-label="to"
+      class="sue-picker-separator"
+    >
+      test
+    </span>
+  </div>
+  <div
+    class="sue-picker-input sue-picker-input-end"
+  >
+    <input
+      aria-invalid="false"
+      autocomplete="off"
+      date-range="end"
+      placeholder="End date"
+      size="12"
+      value=""
+    />
+  </div>
+  <div
+    class="sue-picker-active-bar"
+    style="position: absolute; width: 0px;"
+  />
+  <span
+    class="sue-picker-suffix"
+  >
+    <svg
+      aria-hidden="true"
+      class="lucide lucide-calendar sue-icon"
+      fill="none"
+      height="1em"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M8 2v3"
+      />
+      <path
+        d="M16 2v3"
+      />
+      <rect
+        height="18"
+        rx="2"
+        width="18"
+        x="3"
+        y="3"
+      />
+      <path
+        d="M3 9h18"
+      />
+    </svg>
+  </span>
+</div>
+`;
+
+exports[`RangePicker > ranges > RangePicker support preset ranges with Tags 1`] = `
+[
+  <div
+    class="sue-picker sue-picker-range sue-picker-outlined css-var-root sue-picker-css-var"
+  >
+    <div
+      class="sue-picker-input sue-picker-input-active sue-picker-input-start"
+    >
+      <input
+        aria-invalid="false"
+        autocomplete="off"
+        date-range="start"
+        placeholder="Start date"
+        size="12"
+        value=""
+      />
+    </div>
+    <div
+      class="sue-picker-range-separator"
+    >
+      <span
+        aria-label="to"
+        class="sue-picker-separator"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-arrow-right sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M5 12h14"
+          />
+          <path
+            d="m12 5 7 7-7 7"
+          />
+        </svg>
+      </span>
+    </div>
+    <div
+      class="sue-picker-input sue-picker-input-end"
+    >
+      <input
+        aria-invalid="false"
+        autocomplete="off"
+        date-range="end"
+        placeholder="End date"
+        size="12"
+        value=""
+      />
+    </div>
+    <div
+      class="sue-picker-active-bar"
+      style="position: absolute; width: 0px; left: 0px;"
+    />
+    <span
+      class="sue-picker-suffix"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-calendar sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M8 2v3"
+        />
+        <path
+          d="M16 2v3"
+        />
+        <rect
+          height="18"
+          rx="2"
+          width="18"
+          x="3"
+          y="3"
+        />
+        <path
+          d="M3 9h18"
+        />
+      </svg>
+    </span>
+  </div>,
+]
+`;
 
 exports[`RangePicker customize separator 1`] = `
 <div

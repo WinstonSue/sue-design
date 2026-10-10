@@ -1,4 +1,10 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Splitter > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  class="sue-splitter sue-splitter-horizontal sue-splitter-rtl css-var-root sue-splitter-css-var"
+/>
+`;
 
 exports[`Splitter rtl render component should be rendered correctly in RTL direction 1`] = `
 <div

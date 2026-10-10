@@ -1,4 +1,228 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`InputNumber > renders correctly when controls has custom upIcon and downIcon 1`] = `
+<div
+  class="sue-input-number sue-input-number-mode-input css-var-root sue-input-number-css-var sue-input-number-outlined"
+>
+  <input
+    autocomplete="off"
+    class="sue-input-number-input"
+    role="spinbutton"
+    step="1"
+    value=""
+  />
+  <div
+    class="sue-input-number-actions"
+  >
+    <span
+      aria-disabled="false"
+      aria-label="Increase Value"
+      class="sue-input-number-action sue-input-number-action-up"
+      role="button"
+      unselectable="on"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-arrow-up"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m5 12 7-7 7 7"
+        />
+        <path
+          d="M12 19V5"
+        />
+      </svg>
+    </span>
+    <span
+      aria-disabled="false"
+      aria-label="Decrease Value"
+      class="sue-input-number-action sue-input-number-action-down"
+      role="button"
+      unselectable="on"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-arrow-down"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M12 5v14"
+        />
+        <path
+          d="m19 12-7 7-7-7"
+        />
+      </svg>
+    </span>
+  </div>
+</div>
+`;
+
+exports[`InputNumber > renders correctly when controls is {} 1`] = `
+<div
+  class="sue-input-number sue-input-number-mode-input css-var-root sue-input-number-css-var sue-input-number-outlined"
+>
+  <input
+    autocomplete="off"
+    class="sue-input-number-input"
+    role="spinbutton"
+    step="1"
+    value=""
+  />
+  <div
+    class="sue-input-number-actions"
+  >
+    <span
+      aria-disabled="false"
+      aria-label="Increase Value"
+      class="sue-input-number-action sue-input-number-action-up"
+      role="button"
+      unselectable="on"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-up sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m18 15-6-6-6 6"
+        />
+      </svg>
+    </span>
+    <span
+      aria-disabled="false"
+      aria-label="Decrease Value"
+      class="sue-input-number-action sue-input-number-action-down"
+      role="button"
+      unselectable="on"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
+    </span>
+  </div>
+</div>
+`;
+
+exports[`InputNumber > renders correctly when controls is boolean 1`] = `
+<div
+  class="sue-input-number sue-input-number-mode-input css-var-root sue-input-number-css-var sue-input-number-outlined sue-input-number-without-controls"
+>
+  <input
+    autocomplete="off"
+    class="sue-input-number-input"
+    role="spinbutton"
+    step="1"
+    value=""
+  />
+</div>
+`;
+
+exports[`InputNumber > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  class="sue-input-number sue-input-number-mode-input css-var-root sue-input-number-css-var sue-input-number-outlined sue-input-number-rtl"
+>
+  <input
+    autocomplete="off"
+    class="sue-input-number-input"
+    role="spinbutton"
+    step="1"
+    value=""
+  />
+  <div
+    class="sue-input-number-actions"
+  >
+    <span
+      aria-disabled="false"
+      aria-label="Increase Value"
+      class="sue-input-number-action sue-input-number-action-up"
+      role="button"
+      unselectable="on"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-up sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m18 15-6-6-6 6"
+        />
+      </svg>
+    </span>
+    <span
+      aria-disabled="false"
+      aria-label="Decrease Value"
+      class="sue-input-number-action sue-input-number-action-down"
+      role="button"
+      unselectable="on"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
+    </span>
+  </div>
+</div>
+`;
 
 exports[`InputNumber renders correctly when controls has custom upIcon and downIcon 1`] = `
 <div

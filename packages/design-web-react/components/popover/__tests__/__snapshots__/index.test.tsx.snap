@@ -1,4 +1,17 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Popover > should be rendered correctly in RTL direction 1`] = `
+[
+  <span
+    aria-describedby="test-id"
+    class="sue-popover-open"
+  >
+    show me your Rtl demo
+  </span>,
+]
+`;
+
+exports[`Popover > shows content for render functions 1`] = `"<div class="sue-popover-arrow" style="position: absolute; bottom: 0px; left: 0px;"><span class="sue-popover-arrow-content"></span></div><div id="test-id" class="sue-popover-container" role="tooltip"><div class="sue-popover-title">some-title</div><div class="sue-popover-content">some-content</div></div>"`;
 
 exports[`Popover should be rendered correctly in RTL direction 1`] = `
 Array [

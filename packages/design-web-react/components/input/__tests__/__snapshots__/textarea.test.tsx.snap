@@ -1,4 +1,407 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`TextArea > maxLength > should support maxLength 1`] = `
+<textarea
+  class="sue-input sue-input-outlined css-var-root sue-input-css-var"
+  maxlength="10"
+/>
+`;
+
+exports[`TextArea > should support disabled 1`] = `
+<textarea
+  class="sue-input sue-input-outlined css-var-root sue-input-css-var sue-input-disabled"
+  disabled=""
+/>
+`;
+
+exports[`TextArea > should support size 1`] = `
+<textarea
+  class="sue-input sue-input-lg sue-input-outlined css-var-root sue-input-css-var"
+/>
+`;
+
+exports[`TextArea allowClear > classNames and styles should work 1`] = `
+<div>
+  <textarea
+    class="sue-input custom-textarea sue-input-outlined css-var-root sue-input-css-var custom-class custom-root"
+    style="color: red; background: red;"
+  />
+  <span
+    class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-show-count sue-input-show-count sue-input-outlined css-var-root sue-input-css-var custom-class custom-root"
+    data-count="0"
+    style="color: red; background: red;"
+  >
+    <textarea
+      class="sue-input custom-textarea"
+      style="color: red;"
+    />
+    <span
+      class="sue-input-suffix"
+    >
+      <span
+        class="sue-input-data-count custom-count"
+        style="color: blue;"
+      >
+        0
+      </span>
+    </span>
+  </span>
+</div>
+`;
+
+exports[`TextArea allowClear > should change type when click 1`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
+>
+  <textarea
+    class="sue-input"
+  >
+    111
+  </textarea>
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`TextArea allowClear > should change type when click 2`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-affix-wrapper-focused sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
+>
+  <textarea
+    class="sue-input"
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`TextArea allowClear > should not show icon if defaultValue is undefined, null or empty string 1`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
+>
+  <textarea
+    class="sue-input"
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`TextArea allowClear > should not show icon if defaultValue is undefined, null or empty string 2`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
+>
+  <textarea
+    class="sue-input"
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`TextArea allowClear > should not show icon if defaultValue is undefined, null or empty string 3`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
+>
+  <textarea
+    class="sue-input"
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`TextArea allowClear > should not show icon if value is undefined, null or empty string 1`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
+>
+  <textarea
+    class="sue-input"
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`TextArea allowClear > should not show icon if value is undefined, null or empty string 2`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
+>
+  <textarea
+    class="sue-input"
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`TextArea allowClear > should not show icon if value is undefined, null or empty string 3`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-textarea-affix-wrapper sue-input-textarea-allow-clear sue-input-outlined css-var-root sue-input-css-var"
+>
+  <textarea
+    class="sue-input"
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
 
 exports[`TextArea allowClear classNames and styles should work 1`] = `
 <div>

@@ -1,4 +1,373 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Pagination > ConfigProvider > should be rendered correctly in RTL 1`] = `
+<ul
+  class="sue-pagination sue-pagination-rtl css-var-root"
+>
+  <li
+    aria-disabled="true"
+    class="sue-pagination-prev sue-pagination-disabled"
+    title="Previous Page"
+  >
+    <button
+      class="sue-pagination-item-link"
+      disabled=""
+      tabindex="-1"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-right sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m9 18 6-6-6-6"
+        />
+      </svg>
+    </button>
+  </li>
+  <li
+    class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
+    tabindex="0"
+    title="1"
+  >
+    <a
+      rel="nofollow"
+    >
+      1
+    </a>
+  </li>
+  <li
+    class="sue-pagination-item sue-pagination-item-2"
+    tabindex="0"
+    title="2"
+  >
+    <a
+      rel="nofollow"
+    >
+      2
+    </a>
+  </li>
+  <li
+    class="sue-pagination-item sue-pagination-item-3"
+    tabindex="0"
+    title="3"
+  >
+    <a
+      rel="nofollow"
+    >
+      3
+    </a>
+  </li>
+  <li
+    class="sue-pagination-item sue-pagination-item-4"
+    tabindex="0"
+    title="4"
+  >
+    <a
+      rel="nofollow"
+    >
+      4
+    </a>
+  </li>
+  <li
+    class="sue-pagination-item sue-pagination-item-5"
+    tabindex="0"
+    title="5"
+  >
+    <a
+      rel="nofollow"
+    >
+      5
+    </a>
+  </li>
+  <li
+    aria-disabled="false"
+    class="sue-pagination-next"
+    tabindex="0"
+    title="Next Page"
+  >
+    <button
+      class="sue-pagination-item-link"
+      tabindex="-1"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-left sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m15 18-6-6 6-6"
+        />
+      </svg>
+    </button>
+  </li>
+</ul>
+`;
+
+exports[`Pagination > ConfigProvider > should be rendered correctly when componentSize is large 1`] = `
+<ul
+  class="sue-pagination sue-pagination-large css-var-root"
+>
+  <li
+    aria-disabled="true"
+    class="sue-pagination-prev sue-pagination-disabled"
+    title="Previous Page"
+  >
+    <button
+      class="sue-pagination-item-link"
+      disabled=""
+      tabindex="-1"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-left sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m15 18-6-6 6-6"
+        />
+      </svg>
+    </button>
+  </li>
+  <li
+    class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
+    tabindex="0"
+    title="1"
+  >
+    <a
+      rel="nofollow"
+    >
+      1
+    </a>
+  </li>
+  <li
+    class="sue-pagination-item sue-pagination-item-2"
+    tabindex="0"
+    title="2"
+  >
+    <a
+      rel="nofollow"
+    >
+      2
+    </a>
+  </li>
+  <li
+    class="sue-pagination-item sue-pagination-item-3"
+    tabindex="0"
+    title="3"
+  >
+    <a
+      rel="nofollow"
+    >
+      3
+    </a>
+  </li>
+  <li
+    class="sue-pagination-item sue-pagination-item-4"
+    tabindex="0"
+    title="4"
+  >
+    <a
+      rel="nofollow"
+    >
+      4
+    </a>
+  </li>
+  <li
+    class="sue-pagination-item sue-pagination-item-5"
+    tabindex="0"
+    title="5"
+  >
+    <a
+      rel="nofollow"
+    >
+      5
+    </a>
+  </li>
+  <li
+    aria-disabled="false"
+    class="sue-pagination-next"
+    tabindex="0"
+    title="Next Page"
+  >
+    <button
+      class="sue-pagination-item-link"
+      tabindex="-1"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-right sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m9 18 6-6-6-6"
+        />
+      </svg>
+    </button>
+  </li>
+  <li
+    class="sue-pagination-options"
+  >
+    <div
+      class="sue-select sue-select-lg sue-select-outlined sue-pagination-options-size-changer-select sue-pagination-options-size-changer css-var-root sue-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
+    >
+      <div
+        class="sue-select-content sue-select-content-has-value"
+        title="10 / page"
+      >
+        10 / page
+        <input
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-haspopup="listbox"
+          aria-label="Page Size"
+          autocomplete="new-password"
+          class="sue-select-input"
+          id="test-id"
+          role="combobox"
+          type="text"
+          value=""
+        />
+      </div>
+      <div
+        class="sue-select-suffix"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
+      </div>
+    </div>
+  </li>
+</ul>
+`;
+
+exports[`Pagination > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<ul
+  class="sue-pagination sue-pagination-rtl css-var-root"
+>
+  <li
+    aria-disabled="true"
+    class="sue-pagination-prev sue-pagination-disabled"
+    title="Previous Page"
+  >
+    <button
+      class="sue-pagination-item-link"
+      disabled=""
+      tabindex="-1"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-right sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m9 18 6-6-6-6"
+        />
+      </svg>
+    </button>
+  </li>
+  <li
+    class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-disabled"
+    tabindex="0"
+    title="1"
+  >
+    <a
+      rel="nofollow"
+    >
+      1
+    </a>
+  </li>
+  <li
+    aria-disabled="true"
+    class="sue-pagination-next sue-pagination-disabled"
+    title="Next Page"
+  >
+    <button
+      class="sue-pagination-item-link"
+      disabled=""
+      tabindex="-1"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-left sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m15 18-6-6 6-6"
+        />
+      </svg>
+    </button>
+  </li>
+</ul>
+`;
 
 exports[`Pagination ConfigProvider should be rendered correctly in RTL 1`] = `
 <ul

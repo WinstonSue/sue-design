@@ -1,4 +1,267 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Modal > Both ways should be rendered normally on the page 1`] = `
+<div
+  class="first-origin"
+>
+  <button
+    class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
+    type="button"
+  >
+    <span>
+      Cancel
+    </span>
+  </button>
+  <button
+    class="sue-btn css-var-root sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+    type="button"
+  >
+    <span>
+      OK
+    </span>
+  </button>
+</div>
+`;
+
+exports[`Modal > Both ways should be rendered normally on the page 2`] = `
+<div
+  class="second-props-origin"
+>
+  <button
+    class="sue-btn css-var-root sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+    type="button"
+  >
+    <span>
+      OK
+    </span>
+  </button>
+  <button
+    class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
+    type="button"
+  >
+    <span>
+      Cancel
+    </span>
+  </button>
+</div>
+`;
+
+exports[`Modal > render correctly 1`] = `
+<div>
+  <div>
+    <div
+      class="sue-modal-root css-var-root sue-modal-css-var"
+    >
+      <div
+        class="sue-modal-mask sue-fade-appear sue-fade-appear-start sue-fade"
+      />
+      <div
+        class="sue-modal-wrap"
+      >
+        <div
+          aria-modal="true"
+          class="sue-modal sue-zoom-appear sue-zoom-appear-prepare sue-zoom"
+          role="dialog"
+          style="width: 520px;"
+          tabindex="-1"
+        >
+          <div
+            class="sue-modal-container"
+          >
+            <button
+              aria-label="Close"
+              class="sue-modal-close"
+              type="button"
+            >
+              <span
+                aria-label="Close"
+                class="sue-modal-close-x"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-x sue-icon sue-modal-close-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M18 6 6 18"
+                  />
+                  <path
+                    d="m6 6 12 12"
+                  />
+                </svg>
+              </span>
+            </button>
+            <div
+              class="sue-modal-body"
+            >
+              Here is content of Modal
+            </div>
+            <div
+              class="sue-modal-footer"
+            >
+              <button
+                class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
+                type="button"
+              >
+                <span>
+                  Cancel
+                </span>
+              </button>
+              <button
+                class="sue-btn css-var-root sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+                type="button"
+              >
+                <span>
+                  OK
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Modal > render without footer 1`] = `
+<div>
+  <div>
+    <div
+      class="sue-modal-root css-var-root sue-modal-css-var"
+    >
+      <div
+        class="sue-modal-mask sue-fade-appear sue-fade-appear-start sue-fade"
+      />
+      <div
+        class="sue-modal-wrap"
+      >
+        <div
+          aria-modal="true"
+          class="sue-modal sue-zoom-appear sue-zoom-appear-prepare sue-zoom"
+          role="dialog"
+          style="width: 520px;"
+          tabindex="-1"
+        >
+          <div
+            class="sue-modal-container"
+          >
+            <button
+              aria-label="Close"
+              class="sue-modal-close"
+              type="button"
+            >
+              <span
+                aria-label="Close"
+                class="sue-modal-close-x"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-x sue-icon sue-modal-close-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M18 6 6 18"
+                  />
+                  <path
+                    d="m6 6 12 12"
+                  />
+                </svg>
+              </span>
+            </button>
+            <div
+              class="sue-modal-body"
+            >
+              Here is content of Modal
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Modal > rtl render > component should be rendered correctly in RTL direction 1`] = `null`;
+
+exports[`Modal > support closeIcon 1`] = `
+<div
+  class="sue-modal-root css-var-root sue-modal-css-var"
+>
+  <div
+    class="sue-modal-mask sue-fade-appear sue-fade-appear-start sue-fade"
+  />
+  <div
+    class="sue-modal-wrap"
+  >
+    <div
+      aria-modal="true"
+      class="sue-modal sue-zoom-appear sue-zoom-appear-prepare sue-zoom"
+      role="dialog"
+      style="width: 520px;"
+      tabindex="-1"
+    >
+      <div
+        class="sue-modal-container"
+      >
+        <button
+          aria-label="Close"
+          class="sue-modal-close"
+          type="button"
+        >
+          <span
+            aria-label="Close"
+            class="sue-modal-close-x"
+          >
+            <a>
+              closeIcon
+            </a>
+          </span>
+        </button>
+        <div
+          class="sue-modal-body"
+        />
+        <div
+          class="sue-modal-footer"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
+            type="button"
+          >
+            <span>
+              Cancel
+            </span>
+          </button>
+          <button
+            class="sue-btn css-var-root sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+            type="button"
+          >
+            <span>
+              OK
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
 
 exports[`Modal Both ways should be rendered normally on the page 1`] = `
 <div

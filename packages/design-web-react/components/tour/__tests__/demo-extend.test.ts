@@ -3,13 +3,13 @@ import type React from 'react';
 import type { TourProps } from '../.';
 import { extendTest } from '../../../tests/shared/demoTest';
 
-jest.mock('../.', () => {
-  const OriReact: typeof React = jest.requireActual('react');
-  const OriTour = jest.requireActual('../.').default;
+vi.mock('../.', async () => {
+  const OriReact: typeof React = await vi.importActual('react');
+  const OriTour = (await vi.importActual('../.')).default;
   const ProxyTour = OriReact.forwardRef<any, TourProps>((props, ref) =>
     OriReact.createElement(OriTour, { ...props, open: true, ref }),
   );
-  return ProxyTour;
+  return { default: ProxyTour };
 });
 
 extendTest('tour', { skip: ['render-panel.tsx'] });

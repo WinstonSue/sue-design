@@ -40,7 +40,7 @@ import * as Util from '../util';
 const { RangePicker } = DatePicker;
 const { TextArea } = Input;
 
-jest.mock('scroll-into-view-if-needed');
+vi.mock('scroll-into-view-if-needed');
 
 describe('Form', () => {
   mountTest(Form);
@@ -1948,8 +1948,7 @@ describe('Form', () => {
     );
   });
 
-  // eslint-disable-next-line jest/no-disabled-tests
-  it.skip('should be set up correctly marginBottom', () => {
+  it('should be set up correctly marginBottom', () => {
     render(
       <Modal open>
         <Form>

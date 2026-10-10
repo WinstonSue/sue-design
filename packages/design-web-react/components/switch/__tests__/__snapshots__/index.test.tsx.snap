@@ -1,4 +1,27 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Switch > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<button
+  aria-checked="false"
+  class="sue-switch sue-switch-rtl css-var-root"
+  role="switch"
+  type="button"
+>
+  <div
+    class="sue-switch-handle"
+  />
+  <span
+    class="sue-switch-inner"
+  >
+    <span
+      class="sue-switch-inner-checked"
+    />
+    <span
+      class="sue-switch-inner-unchecked"
+    />
+  </span>
+</button>
+`;
 
 exports[`Switch rtl render component should be rendered correctly in RTL direction 1`] = `
 <button

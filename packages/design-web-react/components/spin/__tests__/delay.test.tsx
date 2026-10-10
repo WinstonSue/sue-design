@@ -5,10 +5,13 @@ import { debounce } from 'throttle-debounce';
 import Spin from '..';
 import { waitFakeTimer } from '../../../tests/utils';
 
-jest.mock('throttle-debounce');
-(debounce as jest.Mock).mockImplementation((...args: any[]) =>
-  jest.requireActual('throttle-debounce').debounce(...args),
-);
+vi.mock('throttle-debounce', async () => {
+  const actual = await vi.importActual<typeof import('throttle-debounce')>('throttle-debounce');
+  return {
+    ...actual,
+    debounce: vi.fn((...args: any[]) => actual.debounce(...args)),
+  };
+});
 
 describe('delay spinning', () => {
   it("should render with delay when it's mounted with spinning=true and delay", () => {

@@ -1,4 +1,51 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ConfigProvider.Form > form requiredMark > set requiredMark optional 1`] = `
+<form
+  class="sue-form sue-form-horizontal css-var-root sue-form-css-var"
+>
+  <div
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
+  >
+    <div
+      class="sue-row sue-form-item-row css-var-root"
+    >
+      <div
+        class="sue-col sue-form-item-label css-var-root"
+      >
+        <label
+          class="sue-form-item-required-mark-optional"
+          for="age"
+          title="年龄"
+        >
+          年龄
+          <span
+            class="sue-form-item-optional"
+          >
+            (optional)
+          </span>
+        </label>
+      </div>
+      <div
+        class="sue-col sue-form-item-control css-var-root"
+      >
+        <div
+          class="sue-form-item-control-input"
+        >
+          <div
+            class="sue-form-item-control-input-content"
+          >
+            <input
+              id="age"
+              value="18"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</form>
+`;
 
 exports[`ConfigProvider.Form form requiredMark set requiredMark optional 1`] = `
 <form

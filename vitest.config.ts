@@ -1,18 +1,12 @@
-import { fileURLToPath } from "node:url";
-import { defineConfig } from "vitest/config";
+import { defineConfig } from 'vitest/config';
 
-const resolveSrc = (p: string) => fileURLToPath(new URL(p, import.meta.url));
-
+/**
+ * Workspace members do not inherit this file's test environment.
+ * Keep it empty so a root run cannot force Node onto framework projects.
+ */
 export default defineConfig({
-  resolve: {
-    alias: {
-      "@sue/design-spec": resolveSrc("./packages/design-spec/src/index.ts"),
-      "@sue/design-ui-skill": resolveSrc("./packages/design-ui-skill/skill-assets/index.ts"),
-      "@sue/design-web-skill": resolveSrc("./packages/design-web-skill/skill-references/skill-assets/index.ts"),
-    },
-  },
   test: {
-    include: ["packages/**/*.test.ts", "tests/**/*.test.ts"],
-    environment: "node",
+    include: [],
+    passWithNoTests: true,
   },
 });

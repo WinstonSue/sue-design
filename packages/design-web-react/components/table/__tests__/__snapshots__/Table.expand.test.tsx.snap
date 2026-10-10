@@ -1,4 +1,166 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Table.expand > click to expand 1`] = `
+<div
+  class="css-var-root sue-table-css-var sue-table-wrapper"
+>
+  <div
+    aria-busy="false"
+    aria-live="polite"
+    class="sue-spin css-var-root"
+  >
+    <div
+      class="sue-spin-container"
+    >
+      <div
+        class="sue-table css-var-root sue-table-css-var"
+      >
+        <div
+          class="sue-table-container"
+        >
+          <div
+            class="sue-table-content"
+          >
+            <table
+              style="table-layout: auto;"
+            >
+              <thead
+                class="sue-table-thead"
+              >
+                <tr>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Name
+                  </th>
+                </tr>
+              </thead>
+              <tbody
+                class="sue-table-tbody"
+              >
+                <tr
+                  class="sue-table-row sue-table-row-level-0"
+                  data-row-key="1"
+                >
+                  <td
+                    class="sue-table-cell sue-table-cell-with-append"
+                  >
+                    <span
+                      class="sue-table-row-indent indent-level-0"
+                      style="padding-left: 0px;"
+                    />
+                    <button
+                      aria-expanded="true"
+                      aria-label="Collapse row"
+                      class="sue-table-row-expand-icon sue-table-row-expand-icon-expanded"
+                      type="button"
+                    />
+                  </td>
+                </tr>
+                <tr
+                  class="sue-table-row sue-table-row-level-1"
+                  data-row-key="2"
+                >
+                  <td
+                    class="sue-table-cell sue-table-cell-with-append"
+                  >
+                    <span
+                      class="sue-table-row-indent indent-level-1"
+                      style="padding-left: 15px;"
+                    />
+                    <button
+                      aria-expanded="false"
+                      aria-label="Expand row"
+                      class="sue-table-row-expand-icon sue-table-row-expand-icon-spaced"
+                      type="button"
+                    />
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <ul
+        class="sue-pagination sue-table-pagination sue-table-pagination-end css-var-root"
+      >
+        <li
+          aria-disabled="true"
+          class="sue-pagination-prev sue-pagination-disabled"
+          title="Previous Page"
+        >
+          <button
+            class="sue-pagination-item-link"
+            disabled=""
+            tabindex="-1"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-left sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m15 18-6-6 6-6"
+              />
+            </svg>
+          </button>
+        </li>
+        <li
+          class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
+          tabindex="0"
+          title="1"
+        >
+          <a
+            rel="nofollow"
+          >
+            1
+          </a>
+        </li>
+        <li
+          aria-disabled="true"
+          class="sue-pagination-next sue-pagination-disabled"
+          title="Next Page"
+        >
+          <button
+            class="sue-pagination-item-link"
+            disabled=""
+            tabindex="-1"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-right sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m9 18 6-6-6-6"
+              />
+            </svg>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+`;
 
 exports[`Table.expand click to expand 1`] = `
 <div

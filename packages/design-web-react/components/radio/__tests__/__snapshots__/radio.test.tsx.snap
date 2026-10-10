@@ -1,4 +1,61 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Radio > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<label
+  class="sue-radio-wrapper sue-radio-wrapper-rtl css-var-root sue-radio-css-var"
+>
+  <span
+    class="sue-radio sue-wave-target"
+  >
+    <input
+      class="sue-radio-input"
+      type="radio"
+    />
+  </span>
+</label>
+`;
+
+exports[`Radio > rtl render > component should be rendered correctly in RTL direction 2`] = `
+<div
+  class="sue-radio-group sue-radio-group-outline sue-radio-group-rtl css-var-root sue-radio-css-var"
+  role="radiogroup"
+/>
+`;
+
+exports[`Radio > rtl render > component should be rendered correctly in RTL direction 3`] = `
+<label
+  class="sue-radio-button-wrapper sue-radio-button-wrapper-rtl css-var-root sue-radio-css-var"
+>
+  <span
+    class="sue-radio-button"
+  >
+    <input
+      class="sue-radio-button-input"
+      type="radio"
+    />
+  </span>
+</label>
+`;
+
+exports[`Radio > should render correctly 1`] = `
+<label
+  class="sue-radio-wrapper customized css-var-root sue-radio-css-var"
+>
+  <span
+    class="sue-radio sue-wave-target"
+  >
+    <input
+      class="sue-radio-input"
+      type="radio"
+    />
+  </span>
+  <span
+    class="sue-radio-label"
+  >
+    Test
+  </span>
+</label>
+`;
 
 exports[`Radio rtl render component should be rendered correctly in RTL direction 1`] = `
 <label

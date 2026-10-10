@@ -6,7 +6,7 @@ import scrollTo from '../../_util/scrollTo';
 import { resetWarned } from '../../_util/warning';
 import { act, fireEvent, render } from '../../../tests/utils';
 
-jest.mock('../../_util/scrollTo');
+vi.mock('../../_util/scrollTo');
 
 describe('Table.pagination', () => {
   const columns = [

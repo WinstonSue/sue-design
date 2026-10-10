@@ -6,8 +6,10 @@ import rtlTest from '../../../tests/shared/rtlTest';
 import { act, fireEvent, render, waitFakeTimer } from '../../../tests/utils';
 import ConfigProvider from '../../config-provider';
 
+const collapseModule = await vi.importActual<typeof import('..')>('..');
+
 describe('Collapse', () => {
-  const Collapse = jest.requireActual('..').default;
+  const Collapse = collapseModule.default;
   const Panel = Collapse.Panel;
 
   mountTest(Collapse);

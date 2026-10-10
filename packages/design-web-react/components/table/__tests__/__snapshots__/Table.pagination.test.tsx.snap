@@ -1,4 +1,576 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Table.pagination > Accepts pagination as true 1`] = `
+<div
+  class="css-var-root sue-table-css-var sue-table-wrapper"
+>
+  <div
+    aria-busy="false"
+    aria-live="polite"
+    class="sue-spin css-var-root"
+  >
+    <div
+      class="sue-spin-container"
+    >
+      <div
+        class="sue-table css-var-root sue-table-css-var"
+      >
+        <div
+          class="sue-table-container"
+        >
+          <div
+            class="sue-table-content"
+          >
+            <table
+              style="table-layout: auto;"
+            >
+              <thead
+                class="sue-table-thead"
+              >
+                <tr>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Name
+                  </th>
+                </tr>
+              </thead>
+              <tbody
+                class="sue-table-tbody"
+              >
+                <tr
+                  class="sue-table-row sue-table-row-level-0"
+                  data-row-key="0"
+                >
+                  <td
+                    class="sue-table-cell"
+                  >
+                    Jack
+                  </td>
+                </tr>
+                <tr
+                  class="sue-table-row sue-table-row-level-0"
+                  data-row-key="1"
+                >
+                  <td
+                    class="sue-table-cell"
+                  >
+                    Lucy
+                  </td>
+                </tr>
+                <tr
+                  class="sue-table-row sue-table-row-level-0"
+                  data-row-key="2"
+                >
+                  <td
+                    class="sue-table-cell"
+                  >
+                    Tom
+                  </td>
+                </tr>
+                <tr
+                  class="sue-table-row sue-table-row-level-0"
+                  data-row-key="3"
+                >
+                  <td
+                    class="sue-table-cell"
+                  >
+                    Jerry
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <ul
+        class="sue-pagination sue-table-pagination sue-table-pagination-end css-var-root"
+      >
+        <li
+          aria-disabled="true"
+          class="sue-pagination-prev sue-pagination-disabled"
+          title="Previous Page"
+        >
+          <button
+            class="sue-pagination-item-link"
+            disabled=""
+            tabindex="-1"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-left sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m15 18-6-6 6-6"
+              />
+            </svg>
+          </button>
+        </li>
+        <li
+          class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
+          tabindex="0"
+          title="1"
+        >
+          <a
+            rel="nofollow"
+          >
+            1
+          </a>
+        </li>
+        <li
+          aria-disabled="true"
+          class="sue-pagination-next sue-pagination-disabled"
+          title="Next Page"
+        >
+          <button
+            class="sue-pagination-item-link"
+            disabled=""
+            tabindex="-1"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-right sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m9 18 6-6-6-6"
+              />
+            </svg>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Table.pagination > renders pagination correctly 1`] = `
+<div
+  class="css-var-root sue-table-css-var sue-table-wrapper"
+>
+  <div
+    aria-busy="false"
+    aria-live="polite"
+    class="sue-spin css-var-root"
+  >
+    <div
+      class="sue-spin-container"
+    >
+      <div
+        class="sue-table css-var-root sue-table-css-var"
+      >
+        <div
+          class="sue-table-container"
+        >
+          <div
+            class="sue-table-content"
+          >
+            <table
+              style="table-layout: auto;"
+            >
+              <thead
+                class="sue-table-thead"
+              >
+                <tr>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Name
+                  </th>
+                </tr>
+              </thead>
+              <tbody
+                class="sue-table-tbody"
+              >
+                <tr
+                  class="sue-table-row sue-table-row-level-0"
+                  data-row-key="0"
+                >
+                  <td
+                    class="sue-table-cell"
+                  >
+                    Jack
+                  </td>
+                </tr>
+                <tr
+                  class="sue-table-row sue-table-row-level-0"
+                  data-row-key="1"
+                >
+                  <td
+                    class="sue-table-cell"
+                  >
+                    Lucy
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <ul
+        class="sue-pagination sue-table-pagination sue-table-pagination-end my-page css-var-root"
+      >
+        <li
+          aria-disabled="true"
+          class="sue-pagination-prev sue-pagination-disabled"
+          title="Previous Page"
+        >
+          <button
+            class="sue-pagination-item-link"
+            disabled=""
+            tabindex="-1"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-left sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m15 18-6-6 6-6"
+              />
+            </svg>
+          </button>
+        </li>
+        <li
+          class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
+          tabindex="0"
+          title="1"
+        >
+          <a
+            rel="nofollow"
+          >
+            1
+          </a>
+        </li>
+        <li
+          class="sue-pagination-item sue-pagination-item-2"
+          tabindex="0"
+          title="2"
+        >
+          <a
+            rel="nofollow"
+          >
+            2
+          </a>
+        </li>
+        <li
+          aria-disabled="false"
+          class="sue-pagination-next"
+          tabindex="0"
+          title="Next Page"
+        >
+          <button
+            class="sue-pagination-item-link"
+            tabindex="-1"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-right sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m9 18 6-6-6-6"
+              />
+            </svg>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Table.pagination > renders pagination topLeft and bottomRight 1`] = `
+<div
+  class="css-var-root sue-table-css-var sue-table-wrapper"
+>
+  <div
+    aria-busy="false"
+    aria-live="polite"
+    class="sue-spin css-var-root"
+  >
+    <div
+      class="sue-spin-container"
+    >
+      <div
+        class="sue-table css-var-root sue-table-css-var"
+      >
+        <div
+          class="sue-table-container"
+        >
+          <div
+            class="sue-table-content"
+          >
+            <table
+              style="table-layout: auto;"
+            >
+              <thead
+                class="sue-table-thead"
+              >
+                <tr>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Name
+                  </th>
+                </tr>
+              </thead>
+              <tbody
+                class="sue-table-tbody"
+              >
+                <tr
+                  class="sue-table-row sue-table-row-level-0"
+                  data-row-key="0"
+                >
+                  <td
+                    class="sue-table-cell"
+                  >
+                    Jack
+                  </td>
+                </tr>
+                <tr
+                  class="sue-table-row sue-table-row-level-0"
+                  data-row-key="1"
+                >
+                  <td
+                    class="sue-table-cell"
+                  >
+                    Lucy
+                  </td>
+                </tr>
+                <tr
+                  class="sue-table-row sue-table-row-level-0"
+                  data-row-key="2"
+                >
+                  <td
+                    class="sue-table-cell"
+                  >
+                    Tom
+                  </td>
+                </tr>
+                <tr
+                  class="sue-table-row sue-table-row-level-0"
+                  data-row-key="3"
+                >
+                  <td
+                    class="sue-table-cell"
+                  >
+                    Jerry
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <ul
+        class="sue-pagination sue-table-pagination sue-table-pagination-end css-var-root"
+      >
+        <li
+          aria-disabled="true"
+          class="sue-pagination-prev sue-pagination-disabled"
+          title="Previous Page"
+        >
+          <button
+            class="sue-pagination-item-link"
+            disabled=""
+            tabindex="-1"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-left sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m15 18-6-6 6-6"
+              />
+            </svg>
+          </button>
+        </li>
+        <li
+          class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
+          tabindex="0"
+          title="1"
+        >
+          <a
+            rel="nofollow"
+          >
+            1
+          </a>
+        </li>
+        <li
+          aria-disabled="true"
+          class="sue-pagination-next sue-pagination-disabled"
+          title="Next Page"
+        >
+          <button
+            class="sue-pagination-item-link"
+            disabled=""
+            tabindex="-1"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-right sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m9 18 6-6-6-6"
+              />
+            </svg>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Table.pagination > should not crash when trigger onChange in render 1`] = `
+<div
+  class="css-var-root sue-table-css-var sue-table-wrapper"
+>
+  <div
+    aria-busy="false"
+    aria-live="polite"
+    class="sue-spin css-var-root"
+  >
+    <div
+      class="sue-spin-container"
+    >
+      <div
+        class="sue-table sue-table-empty css-var-root sue-table-css-var"
+      >
+        <div
+          class="sue-table-container"
+        >
+          <div
+            class="sue-table-content"
+          >
+            <table
+              style="table-layout: auto;"
+            >
+              <thead
+                class="sue-table-thead"
+              >
+                <tr>
+                  <th
+                    class="sue-table-cell"
+                  />
+                </tr>
+              </thead>
+              <tbody
+                class="sue-table-tbody"
+              >
+                <tr
+                  class="sue-table-placeholder"
+                >
+                  <td
+                    class="sue-table-cell"
+                  >
+                    <div
+                      class="css-var-root sue-empty sue-empty-normal"
+                    >
+                      <div
+                        class="sue-empty-image"
+                      >
+                        <svg
+                          aria-hidden="false"
+                          aria-label="No data"
+                          class="lucide lucide-inbox sue-icon"
+                          fill="none"
+                          height="40"
+                          role="img"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="1.5"
+                          viewBox="0 0 24 24"
+                          width="40"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <polyline
+                            points="22 12 16 12 14 15 10 15 8 12 2 12"
+                          />
+                          <path
+                            d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+                          />
+                        </svg>
+                      </div>
+                      <div
+                        class="sue-empty-description"
+                      >
+                        No data
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
 
 exports[`Table.pagination Accepts pagination as true 1`] = `
 <div

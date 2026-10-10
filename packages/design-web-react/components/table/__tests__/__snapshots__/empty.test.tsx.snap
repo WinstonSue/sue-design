@@ -1,4 +1,907 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Table > renders empty table 1`] = `
+<div
+  class="css-var-root sue-table-css-var sue-table-wrapper"
+>
+  <div
+    aria-busy="false"
+    aria-live="polite"
+    class="sue-spin css-var-root"
+  >
+    <div
+      class="sue-spin-container"
+    >
+      <div
+        class="sue-table sue-table-empty css-var-root sue-table-css-var"
+      >
+        <div
+          class="sue-table-container"
+        >
+          <div
+            class="sue-table-content"
+          >
+            <table
+              style="table-layout: auto;"
+            >
+              <thead
+                class="sue-table-thead"
+              >
+                <tr>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 1
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 2
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 3
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 4
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 5
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 6
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 7
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 8
+                  </th>
+                </tr>
+              </thead>
+              <tbody
+                class="sue-table-tbody"
+              >
+                <tr
+                  class="sue-table-placeholder"
+                >
+                  <td
+                    class="sue-table-cell"
+                    colspan="8"
+                  >
+                    <div
+                      class="css-var-root sue-empty sue-empty-normal"
+                    >
+                      <div
+                        class="sue-empty-image"
+                      >
+                        <svg
+                          aria-hidden="false"
+                          aria-label="No data"
+                          class="lucide lucide-inbox sue-icon"
+                          fill="none"
+                          height="40"
+                          role="img"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="1.5"
+                          viewBox="0 0 24 24"
+                          width="40"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <polyline
+                            points="22 12 16 12 14 15 10 15 8 12 2 12"
+                          />
+                          <path
+                            d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+                          />
+                        </svg>
+                      </div>
+                      <div
+                        class="sue-empty-description"
+                      >
+                        No data
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Table > renders empty table when emptyText is null 1`] = `
+<div
+  class="css-var-root sue-table-css-var sue-table-wrapper"
+>
+  <div
+    aria-busy="false"
+    aria-live="polite"
+    class="sue-spin css-var-root"
+  >
+    <div
+      class="sue-spin-container"
+    >
+      <div
+        class="sue-table sue-table-empty css-var-root sue-table-css-var"
+      >
+        <div
+          class="sue-table-container"
+        >
+          <div
+            class="sue-table-content"
+          >
+            <table
+              style="table-layout: auto;"
+            >
+              <thead
+                class="sue-table-thead"
+              >
+                <tr>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 1
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 2
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 3
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 4
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 5
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 6
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 7
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 8
+                  </th>
+                </tr>
+              </thead>
+              <tbody
+                class="sue-table-tbody"
+              >
+                <tr
+                  class="sue-table-placeholder"
+                >
+                  <td
+                    class="sue-table-cell"
+                    colspan="8"
+                  />
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Table > renders empty table with custom emptyText 1`] = `
+<div
+  class="css-var-root sue-table-css-var sue-table-wrapper"
+>
+  <div
+    aria-busy="false"
+    aria-live="polite"
+    class="sue-spin css-var-root"
+  >
+    <div
+      class="sue-spin-container"
+    >
+      <div
+        class="sue-table sue-table-empty css-var-root sue-table-css-var"
+      >
+        <div
+          class="sue-table-container"
+        >
+          <div
+            class="sue-table-content"
+          >
+            <table
+              style="table-layout: auto;"
+            >
+              <thead
+                class="sue-table-thead"
+              >
+                <tr>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 1
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 2
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 3
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 4
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 5
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 6
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 7
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 8
+                  </th>
+                </tr>
+              </thead>
+              <tbody
+                class="sue-table-tbody"
+              >
+                <tr
+                  class="sue-table-placeholder"
+                >
+                  <td
+                    class="sue-table-cell"
+                    colspan="8"
+                  >
+                    custom empty text
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Table > renders empty table with fixed columns > should work 1`] = `
+<div
+  class="css-var-root sue-table-css-var sue-table-wrapper"
+>
+  <div
+    aria-busy="false"
+    aria-live="polite"
+    class="sue-spin css-var-root"
+  >
+    <div
+      class="sue-spin-container"
+    >
+      <div
+        class="sue-table sue-table-empty css-var-root sue-table-css-var sue-table-fix-start-shadow sue-table-fix-end-shadow sue-table-fixed-column sue-table-scroll-horizontal sue-table-has-fix-start sue-table-has-fix-end"
+      >
+        <div
+          class="sue-table-container"
+        >
+          <div
+            class="sue-table-content"
+            style="overflow-x: auto; overflow-y: hidden;"
+          >
+            <table
+              style="width: 1px; min-width: 100%; table-layout: fixed;"
+            >
+              <colgroup>
+                <col
+                  style="width: 100px;"
+                />
+                <col
+                  style="width: 100px;"
+                />
+                <col />
+                <col />
+                <col />
+                <col />
+                <col />
+                <col />
+                <col />
+                <col />
+                <col
+                  style="width: 100px;"
+                />
+              </colgroup>
+              <thead
+                class="sue-table-thead"
+              >
+                <tr>
+                  <th
+                    class="sue-table-cell sue-table-cell-fix sue-table-cell-fix-start"
+                    scope="col"
+                    style="inset-inline-start: 0; --z-offset: 22; --z-offset-reverse: 11;"
+                  >
+                    Full Name
+                  </th>
+                  <th
+                    class="sue-table-cell sue-table-cell-fix sue-table-cell-fix-start sue-table-cell-fix-start-shadow"
+                    scope="col"
+                    style="inset-inline-start: 0; --z-offset: 21; --z-offset-reverse: 12;"
+                  >
+                    Age
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 1
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 2
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 3
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 4
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 5
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 6
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 7
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 8
+                  </th>
+                  <th
+                    class="sue-table-cell sue-table-cell-fix sue-table-cell-fix-end sue-table-cell-fix-end-shadow"
+                    scope="col"
+                    style="inset-inline-end: 0; --z-offset: 10; --z-offset-reverse: 1;"
+                  >
+                    Action
+                  </th>
+                </tr>
+              </thead>
+              <tbody
+                class="sue-table-tbody"
+              >
+                <tr
+                  aria-hidden="true"
+                  class="sue-table-measure-row"
+                  style="height: 0px;"
+                >
+                  <td
+                    style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
+                  >
+                    <div
+                      style="height: 0px; overflow: hidden; font-weight: bold;"
+                    >
+                      Full Name
+                    </div>
+                  </td>
+                  <td
+                    style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
+                  >
+                    <div
+                      style="height: 0px; overflow: hidden; font-weight: bold;"
+                    >
+                      Age
+                    </div>
+                  </td>
+                  <td
+                    style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
+                  >
+                    <div
+                      style="height: 0px; overflow: hidden; font-weight: bold;"
+                    >
+                      Column 1
+                    </div>
+                  </td>
+                  <td
+                    style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
+                  >
+                    <div
+                      style="height: 0px; overflow: hidden; font-weight: bold;"
+                    >
+                      Column 2
+                    </div>
+                  </td>
+                  <td
+                    style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
+                  >
+                    <div
+                      style="height: 0px; overflow: hidden; font-weight: bold;"
+                    >
+                      Column 3
+                    </div>
+                  </td>
+                  <td
+                    style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
+                  >
+                    <div
+                      style="height: 0px; overflow: hidden; font-weight: bold;"
+                    >
+                      Column 4
+                    </div>
+                  </td>
+                  <td
+                    style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
+                  >
+                    <div
+                      style="height: 0px; overflow: hidden; font-weight: bold;"
+                    >
+                      Column 5
+                    </div>
+                  </td>
+                  <td
+                    style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
+                  >
+                    <div
+                      style="height: 0px; overflow: hidden; font-weight: bold;"
+                    >
+                      Column 6
+                    </div>
+                  </td>
+                  <td
+                    style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
+                  >
+                    <div
+                      style="height: 0px; overflow: hidden; font-weight: bold;"
+                    >
+                      Column 7
+                    </div>
+                  </td>
+                  <td
+                    style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
+                  >
+                    <div
+                      style="height: 0px; overflow: hidden; font-weight: bold;"
+                    >
+                      Column 8
+                    </div>
+                  </td>
+                  <td
+                    style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
+                  >
+                    <div
+                      style="height: 0px; overflow: hidden; font-weight: bold;"
+                    >
+                      Action
+                    </div>
+                  </td>
+                </tr>
+                <tr
+                  class="sue-table-placeholder"
+                >
+                  <td
+                    class="sue-table-cell"
+                    colspan="11"
+                  >
+                    <div
+                      class="sue-table-expanded-row-fixed"
+                      style="width: 1000px; position: sticky; left: 0px; overflow: hidden;"
+                    >
+                      <div
+                        class="css-var-root sue-empty sue-empty-normal"
+                      >
+                        <div
+                          class="sue-empty-image"
+                        >
+                          <svg
+                            aria-hidden="false"
+                            aria-label="No data"
+                            class="lucide lucide-inbox sue-icon"
+                            fill="none"
+                            height="40"
+                            role="img"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.5"
+                            viewBox="0 0 24 24"
+                            width="40"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <polyline
+                              points="22 12 16 12 14 15 10 15 8 12 2 12"
+                            />
+                            <path
+                              d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+                            />
+                          </svg>
+                        </div>
+                        <div
+                          class="sue-empty-description"
+                        >
+                          No data
+                        </div>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Table > renders empty table without emptyText when loading 1`] = `
+<div
+  class="css-var-root sue-table-css-var sue-table-wrapper"
+>
+  <div
+    aria-busy="true"
+    aria-live="polite"
+    class="sue-spin sue-spin-spinning css-var-root"
+  >
+    <div
+      class="sue-spin-section"
+    >
+      <span
+        class="sue-spin-dot-holder"
+      >
+        <span
+          class="sue-spin-dot sue-spin-dot-spin"
+        >
+          <i
+            class="sue-spin-dot-item"
+          />
+          <i
+            class="sue-spin-dot-item"
+          />
+          <i
+            class="sue-spin-dot-item"
+          />
+          <i
+            class="sue-spin-dot-item"
+          />
+        </span>
+      </span>
+    </div>
+    <div
+      class="sue-spin-container"
+    >
+      <div
+        class="sue-table sue-table-empty css-var-root sue-table-css-var"
+      >
+        <div
+          class="sue-table-container"
+        >
+          <div
+            class="sue-table-content"
+          >
+            <table
+              style="table-layout: auto;"
+            >
+              <thead
+                class="sue-table-thead"
+              >
+                <tr>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 1
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 2
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 3
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 4
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 5
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 6
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 7
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 8
+                  </th>
+                </tr>
+              </thead>
+              <tbody
+                class="sue-table-tbody"
+              >
+                <tr
+                  class="sue-table-placeholder"
+                >
+                  <td
+                    class="sue-table-cell"
+                    colspan="8"
+                  >
+                    <div
+                      class="css-var-root sue-empty sue-empty-normal"
+                    >
+                      <div
+                        class="sue-empty-image"
+                      >
+                        <svg
+                          aria-hidden="false"
+                          aria-label="No data"
+                          class="lucide lucide-inbox sue-icon"
+                          fill="none"
+                          height="40"
+                          role="img"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="1.5"
+                          viewBox="0 0 24 24"
+                          width="40"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <polyline
+                            points="22 12 16 12 14 15 10 15 8 12 2 12"
+                          />
+                          <path
+                            d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+                          />
+                        </svg>
+                      </div>
+                      <div
+                        class="sue-empty-description"
+                      >
+                        No data
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Table > should not render empty when loading 1`] = `
+<div
+  class="css-var-root sue-table-css-var sue-table-wrapper"
+>
+  <div
+    aria-busy="true"
+    aria-live="polite"
+    class="sue-spin sue-spin-spinning css-var-root"
+  >
+    <div
+      class="sue-spin-section"
+    >
+      <span
+        class="sue-spin-dot-holder"
+      >
+        <span
+          class="sue-spin-dot sue-spin-dot-spin"
+        >
+          <i
+            class="sue-spin-dot-item"
+          />
+          <i
+            class="sue-spin-dot-item"
+          />
+          <i
+            class="sue-spin-dot-item"
+          />
+          <i
+            class="sue-spin-dot-item"
+          />
+        </span>
+      </span>
+    </div>
+    <div
+      class="sue-spin-container"
+    >
+      <div
+        class="sue-table sue-table-empty css-var-root sue-table-css-var"
+      >
+        <div
+          class="sue-table-container"
+        >
+          <div
+            class="sue-table-content"
+          >
+            <table
+              style="table-layout: auto;"
+            >
+              <thead
+                class="sue-table-thead"
+              >
+                <tr>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 1
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 2
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 3
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 4
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 5
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 6
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 7
+                  </th>
+                  <th
+                    class="sue-table-cell"
+                    scope="col"
+                  >
+                    Column 8
+                  </th>
+                </tr>
+              </thead>
+              <tbody
+                class="sue-table-tbody"
+              >
+                <tr
+                  class="sue-table-placeholder"
+                >
+                  <td
+                    class="sue-table-cell"
+                    colspan="8"
+                  />
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
 
 exports[`Table renders empty table 1`] = `
 <div

@@ -1,4 +1,8 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MonthPicker and WeekPicker > render MonthPicker 1`] = `undefined`;
+
+exports[`MonthPicker and WeekPicker > render WeekPicker 1`] = `undefined`;
 
 exports[`MonthPicker and WeekPicker render MonthPicker 1`] = `
 <div>
@@ -966,6 +970,338 @@ exports[`MonthPicker and WeekPicker render WeekPicker 1`] = `
         </div>
       </div>
     </div>
+  </div>
+</div>
+`;
+
+exports[`Picker format by locale > date 1`] = `
+<div
+  class="sue-picker sue-picker-outlined css-var-root sue-picker-css-var"
+>
+  <div
+    class="sue-picker-input"
+  >
+    <input
+      aria-invalid="false"
+      autocomplete="off"
+      placeholder="请选择日期"
+      size="12"
+      value="2000-01-01"
+    />
+    <span
+      class="sue-picker-suffix"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-calendar sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M8 2v3"
+        />
+        <path
+          d="M16 2v3"
+        />
+        <rect
+          height="18"
+          rx="2"
+          width="18"
+          x="3"
+          y="3"
+        />
+        <path
+          d="M3 9h18"
+        />
+      </svg>
+    </span>
+    <button
+      aria-label="清除"
+      class="sue-picker-clear"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Picker format by locale > dateTime 1`] = `
+<div
+  class="sue-picker sue-picker-outlined css-var-root sue-picker-css-var"
+>
+  <div
+    class="sue-picker-input"
+  >
+    <input
+      aria-invalid="false"
+      autocomplete="off"
+      placeholder="请选择日期"
+      size="21"
+      value="2000-01-01 00:00:00"
+    />
+    <span
+      class="sue-picker-suffix"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-calendar sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M8 2v3"
+        />
+        <path
+          d="M16 2v3"
+        />
+        <rect
+          height="18"
+          rx="2"
+          width="18"
+          x="3"
+          y="3"
+        />
+        <path
+          d="M3 9h18"
+        />
+      </svg>
+    </span>
+    <button
+      aria-label="清除"
+      class="sue-picker-clear"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Picker format by locale > month 1`] = `
+<div
+  class="sue-picker sue-picker-outlined css-var-root sue-picker-css-var"
+>
+  <div
+    class="sue-picker-input"
+  >
+    <input
+      aria-invalid="false"
+      autocomplete="off"
+      placeholder="请选择月份"
+      size="12"
+      value="2000-01"
+    />
+    <span
+      class="sue-picker-suffix"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-calendar sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M8 2v3"
+        />
+        <path
+          d="M16 2v3"
+        />
+        <rect
+          height="18"
+          rx="2"
+          width="18"
+          x="3"
+          y="3"
+        />
+        <path
+          d="M3 9h18"
+        />
+      </svg>
+    </span>
+    <button
+      aria-label="清除"
+      class="sue-picker-clear"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Picker format by locale > week 1`] = `
+<div
+  class="sue-picker sue-picker-outlined css-var-root sue-picker-css-var"
+>
+  <div
+    class="sue-picker-input"
+  >
+    <input
+      aria-invalid="false"
+      autocomplete="off"
+      placeholder="请选择周"
+      size="12"
+      value="1999-52周"
+    />
+    <span
+      class="sue-picker-suffix"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-calendar sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M8 2v3"
+        />
+        <path
+          d="M16 2v3"
+        />
+        <rect
+          height="18"
+          rx="2"
+          width="18"
+          x="3"
+          y="3"
+        />
+        <path
+          d="M3 9h18"
+        />
+      </svg>
+    </span>
+    <button
+      aria-label="清除"
+      class="sue-picker-clear"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
   </div>
 </div>
 `;

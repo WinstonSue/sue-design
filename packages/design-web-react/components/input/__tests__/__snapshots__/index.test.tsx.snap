@@ -1,4 +1,469 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Input > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<input
+  class="sue-input sue-input-rtl sue-input-outlined css-var-root sue-input-css-var"
+  type="text"
+  value=""
+/>
+`;
+
+exports[`Input > should support maxLength 1`] = `
+<input
+  class="sue-input sue-input-outlined css-var-root sue-input-css-var"
+  maxlength="3"
+  type="text"
+  value=""
+/>
+`;
+
+exports[`Input > should support size 1`] = `
+<input
+  class="sue-input sue-input-lg sue-input-outlined css-var-root sue-input-css-var"
+  type="text"
+  value=""
+/>
+`;
+
+exports[`Input > should support size in form 1`] = `
+<form
+  class="sue-form sue-form-horizontal sue-form-large css-var-root sue-form-css-var"
+>
+  <div
+    class="sue-form-item css-var-root sue-form-css-var sue-form-item-horizontal"
+  >
+    <div
+      class="sue-row sue-form-item-row css-var-root"
+    >
+      <div
+        class="sue-col sue-form-item-control css-var-root"
+      >
+        <div
+          class="sue-form-item-control-input"
+        >
+          <div
+            class="sue-form-item-control-input-content"
+          >
+            <input
+              class="sue-input sue-input-lg sue-input-outlined css-var-root sue-input-css-var"
+              type="text"
+              value=""
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</form>
+`;
+
+exports[`Input allowClear > semantic dom snapshot 1`] = `
+<div>
+  <span
+    class="sue-input-affix-wrapper sue-input-outlined custom-class css-var-root sue-input-css-var"
+    style="background-color: red;"
+  >
+    <span
+      class="sue-input-prefix custom-prefix"
+      style="color: blue;"
+    >
+      prefix
+    </span>
+    <input
+      class="sue-input custom-input"
+      style="color: red;"
+      type="text"
+      value="123"
+    />
+    <span
+      class="sue-input-suffix custom-suffix"
+      style="color: yellow;"
+    >
+      <span
+        class="sue-input-show-count-suffix sue-input-show-count-has-suffix custom-count"
+        style="color: green;"
+      >
+        3
+      </span>
+      suffix
+    </span>
+  </span>
+  <input
+    class="sue-input custom-input sue-input-outlined custom-class css-var-root sue-input-css-var"
+    style="color: red; background-color: red;"
+    type="text"
+    value="123"
+  />
+</div>
+`;
+
+exports[`Input allowClear > should change type when click 1`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
+>
+  <input
+    class="sue-input"
+    type="text"
+    value="111"
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`Input allowClear > should change type when click 2`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-affix-wrapper-focused sue-input-outlined css-var-root sue-input-css-var"
+>
+  <input
+    class="sue-input"
+    type="text"
+    value=""
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`Input allowClear > should not show icon if defaultValue is undefined, null or empty string 1`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
+>
+  <input
+    class="sue-input"
+    type="text"
+    value=""
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`Input allowClear > should not show icon if defaultValue is undefined, null or empty string 2`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
+>
+  <input
+    class="sue-input"
+    type="text"
+    value=""
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`Input allowClear > should not show icon if defaultValue is undefined, null or empty string 3`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
+>
+  <input
+    class="sue-input"
+    type="text"
+    value=""
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`Input allowClear > should not show icon if value is undefined, null or empty string 1`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
+>
+  <input
+    class="sue-input"
+    type="text"
+    value=""
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`Input allowClear > should not show icon if value is undefined, null or empty string 2`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
+>
+  <input
+    class="sue-input"
+    type="text"
+    value=""
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
+
+exports[`Input allowClear > should not show icon if value is undefined, null or empty string 3`] = `
+<span
+  class="sue-input-affix-wrapper sue-input-outlined css-var-root sue-input-css-var"
+>
+  <input
+    class="sue-input"
+    type="text"
+    value=""
+  />
+  <span
+    class="sue-input-suffix"
+  >
+    <button
+      class="sue-input-clear-icon sue-input-clear-icon-hidden"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
+    </button>
+  </span>
+</span>
+`;
 
 exports[`Input allowClear semantic dom snapshot 1`] = `
 <div>

@@ -60,7 +60,7 @@ import Upload from '../../upload';
 
 dayjs.extend(customParseFormat);
 
-jest.mock('@rc-component/util/lib/Portal');
+vi.mock('@rc-component/util/lib/Portal');
 
 describe('ConfigProvider', () => {
   describe('components', () => {

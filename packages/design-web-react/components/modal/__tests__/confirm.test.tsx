@@ -19,11 +19,11 @@ const { resetWarned } = warning;
 const { confirm } = Modal;
 
 // TODO: Remove this. Mock for React 19
-jest.mock('react-dom', () => {
-  const realReactDOM = jest.requireActual('react-dom');
+vi.mock('react-dom', async () => {
+  const realReactDOM = await vi.importActual('react-dom');
 
   if (realReactDOM.version.startsWith('19')) {
-    const realReactDOMClient = jest.requireActual('react-dom/client');
+    const realReactDOMClient = await vi.importActual('react-dom/client');
     realReactDOM.createRoot = realReactDOMClient.createRoot;
   }
 
@@ -33,8 +33,8 @@ jest.mock('react-dom', () => {
 (global as any).injectPromise = false;
 (global as any).rejectPromise = null;
 
-jest.mock('../../_util/ActionButton', () => {
-  const ActionButton = jest.requireActual('../../_util/ActionButton').default;
+vi.mock('../../_util/ActionButton', async () => {
+  const ActionButton = (await vi.importActual('../../_util/ActionButton')).default;
   return (props: any) => {
     const { actionFn } = props;
     let mockActionFn: any = actionFn;

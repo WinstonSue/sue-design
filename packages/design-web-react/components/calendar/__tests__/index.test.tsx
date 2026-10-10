@@ -29,8 +29,8 @@ const ref: {
   calendarHeaderProps?: CalendarHeaderProps<unknown>;
 } = {};
 
-jest.mock('../Header', () => {
-  const HeaderModule = jest.requireActual('../Header');
+vi.mock('../Header', async () => {
+  const HeaderModule = await vi.importActual('../Header');
   const HeaderComponent = HeaderModule.default;
   return (props: CalendarHeaderProps<any>) => {
     ref.calendarHeaderProps = props;
@@ -38,8 +38,8 @@ jest.mock('../Header', () => {
   };
 });
 
-jest.mock('@rc-component/picker', () => {
-  const RcPicker = jest.requireActual('@rc-component/picker');
+vi.mock('@rc-component/picker', async () => {
+  const RcPicker = await vi.importActual('@rc-component/picker');
   const PickerPanelComponent = RcPicker.PickerPanel;
   return {
     ...RcPicker,

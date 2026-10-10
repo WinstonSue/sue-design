@@ -1,4 +1,286 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Table.sorter > renders custom sort icon correctly 1`] = `
+<span
+  class="customize-icon"
+>
+  sortAscend
+</span>
+`;
+
+exports[`Table.sorter > renders custom sort icon correctly 2`] = `
+<span
+  class="customize-icon"
+>
+  sortDescend
+</span>
+`;
+
+exports[`Table.sorter > renders custom sort icon correctly 3`] = `
+<span
+  class="customize-icon"
+>
+  unsorted
+</span>
+`;
+
+exports[`Table.sorter > renders sorter icon correctly 1`] = `
+<thead
+  class="sue-table-thead"
+>
+  <tr>
+    <th
+      aria-description="sortable"
+      aria-label="Name"
+      class="sue-table-cell sue-table-column-has-sorters"
+      scope="col"
+      tabindex="0"
+    >
+      <div
+        class="sue-table-column-sorters"
+      >
+        <span
+          class="sue-table-column-title"
+        >
+          Name
+        </span>
+        <span
+          class="sue-table-column-sorter sue-table-column-sorter-full"
+        >
+          <span
+            aria-hidden="true"
+            class="sue-table-column-sorter-inner"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-up sue-icon sue-table-column-sorter-up"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m18 15-6-6-6 6"
+              />
+            </svg>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-down sue-icon sue-table-column-sorter-down"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m6 9 6 6 6-6"
+              />
+            </svg>
+          </span>
+        </span>
+      </div>
+    </th>
+  </tr>
+</thead>
+`;
+
+exports[`Table.sorter > should support defaultOrder in Column 1`] = `
+<div
+  class="css-var-root sue-table-css-var sue-table-wrapper"
+>
+  <div
+    aria-busy="false"
+    aria-live="polite"
+    class="sue-spin css-var-root"
+  >
+    <div
+      class="sue-spin-container"
+    >
+      <div
+        class="sue-table css-var-root sue-table-css-var"
+      >
+        <div
+          class="sue-table-container"
+        >
+          <div
+            class="sue-table-content"
+          >
+            <table
+              style="table-layout: auto;"
+            >
+              <thead
+                class="sue-table-thead"
+              >
+                <tr>
+                  <th
+                    aria-description="sortable"
+                    aria-label="Age"
+                    aria-sort="ascending"
+                    class="sue-table-cell sue-table-column-sort sue-table-column-has-sorters"
+                    scope="col"
+                    tabindex="0"
+                  >
+                    <div
+                      class="sue-table-column-sorters"
+                    >
+                      <span
+                        class="sue-table-column-title"
+                      >
+                        Age
+                      </span>
+                      <span
+                        class="sue-table-column-sorter sue-table-column-sorter-full"
+                      >
+                        <span
+                          aria-hidden="true"
+                          class="sue-table-column-sorter-inner"
+                        >
+                          <svg
+                            aria-hidden="true"
+                            class="lucide lucide-chevron-up sue-icon sue-table-column-sorter-up active"
+                            fill="none"
+                            height="1em"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                            viewBox="0 0 24 24"
+                            width="1em"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="m18 15-6-6-6 6"
+                            />
+                          </svg>
+                          <svg
+                            aria-hidden="true"
+                            class="lucide lucide-chevron-down sue-icon sue-table-column-sorter-down"
+                            fill="none"
+                            height="1em"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                            viewBox="0 0 24 24"
+                            width="1em"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="m6 9 6 6 6-6"
+                            />
+                          </svg>
+                        </span>
+                      </span>
+                    </div>
+                  </th>
+                </tr>
+              </thead>
+              <tbody
+                class="sue-table-tbody"
+              >
+                <tr
+                  class="sue-table-row sue-table-row-level-0"
+                  data-row-key="1"
+                >
+                  <td
+                    class="sue-table-cell sue-table-column-sort"
+                  >
+                    1
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <ul
+        class="sue-pagination sue-table-pagination sue-table-pagination-end css-var-root"
+      >
+        <li
+          aria-disabled="true"
+          class="sue-pagination-prev sue-pagination-disabled"
+          title="Previous Page"
+        >
+          <button
+            class="sue-pagination-item-link"
+            disabled=""
+            tabindex="-1"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-left sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m15 18-6-6 6-6"
+              />
+            </svg>
+          </button>
+        </li>
+        <li
+          class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
+          tabindex="0"
+          title="1"
+        >
+          <a
+            rel="nofollow"
+          >
+            1
+          </a>
+        </li>
+        <li
+          aria-disabled="true"
+          class="sue-pagination-next sue-pagination-disabled"
+          title="Next Page"
+        >
+          <button
+            class="sue-pagination-item-link"
+            disabled=""
+            tabindex="-1"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-right sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m9 18 6-6-6-6"
+              />
+            </svg>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+`;
 
 exports[`Table.sorter renders custom sort icon correctly 1`] = `
 <span

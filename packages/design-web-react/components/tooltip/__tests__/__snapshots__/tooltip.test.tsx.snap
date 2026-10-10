@@ -1,4 +1,60 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Tooltip > rtl render > component should be rendered correctly in RTL direction 1`] = `<span />`;
+
+exports[`Tooltip > should hide when mouse leave antd disabled component > Button 1`] = `
+<button
+  class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
+  disabled=""
+  type="button"
+/>
+`;
+
+exports[`Tooltip > should hide when mouse leave antd disabled component > Switch 1`] = `
+<button
+  aria-checked="false"
+  class="sue-switch css-var-root sue-switch-disabled"
+  disabled=""
+  role="switch"
+  type="button"
+>
+  <div
+    class="sue-switch-handle"
+  />
+  <span
+    class="sue-switch-inner"
+  >
+    <span
+      class="sue-switch-inner-checked"
+    />
+    <span
+      class="sue-switch-inner-unchecked"
+    />
+  </span>
+</button>
+`;
+
+exports[`Tooltip > support arrow props by default 1`] = `
+<div>
+  <div
+    aria-describedby="test-id"
+    class="target sue-tooltip-open"
+  >
+    target
+  </div>
+</div>
+`;
+
+exports[`Tooltip > support arrow props pass false to hide arrow 1`] = `
+<div>
+  <div
+    aria-describedby="test-id"
+    class="target sue-tooltip-open"
+  >
+    target
+  </div>
+</div>
+`;
 
 exports[`Tooltip rtl render component should be rendered correctly in RTL direction 1`] = `<span />`;
 

@@ -1,4 +1,40 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ColorPicker > Should disabled work 1`] = `
+<div>
+  <div
+    class="sue-color-picker-trigger css-var-root sue-color-picker-css-var sue-color-picker-trigger-disabled"
+  >
+    <div
+      aria-label="Clear color"
+      class="sue-color-picker-clear"
+      role="button"
+      tabindex="0"
+    />
+  </div>
+</div>
+`;
+
+exports[`ColorPicker > Should render trigger work 1`] = `
+<div>
+  <div
+    class="trigger"
+  />
+</div>
+`;
+
+exports[`ColorPicker > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  class="sue-color-picker-trigger css-var-root sue-color-picker-css-var sue-color-picker-rtl"
+>
+  <div
+    aria-label="Clear color"
+    class="sue-color-picker-clear"
+    role="button"
+    tabindex="0"
+  />
+</div>
+`;
 
 exports[`ColorPicker Should disabled work 1`] = `
 <div>

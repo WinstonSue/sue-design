@@ -1,4 +1,20 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Checkbox > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<label
+  class="sue-checkbox-wrapper sue-checkbox-rtl css-var-root sue-checkbox-css-var"
+>
+  <span
+    class="sue-checkbox sue-wave-target"
+  >
+    <input
+      class="sue-checkbox-input"
+      type="checkbox"
+      value=""
+    />
+  </span>
+</label>
+`;
 
 exports[`Checkbox rtl render component should be rendered correctly in RTL direction 1`] = `
 <label

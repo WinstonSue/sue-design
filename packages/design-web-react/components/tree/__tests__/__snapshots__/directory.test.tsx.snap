@@ -1,4 +1,2727 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Directory Tree > DirectoryTree should expend all when use treeData and defaultExpandAll is true 1`] = `
+<div
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
+>
+  <div
+    aria-hidden="true"
+    class="sue-tree-treenode"
+    style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
+  >
+    <div
+      class="sue-tree-indent"
+    >
+      <div
+        class="sue-tree-indent-unit"
+      />
+    </div>
+  </div>
+  <div
+    class="sue-tree-list"
+    role="tree"
+    style="position: relative;"
+    tabindex="0"
+  >
+    <div
+      class="sue-tree-list-holder"
+    >
+      <div>
+        <div
+          class="sue-tree-list-holder-inner"
+          style="display: flex; flex-direction: column;"
+        >
+          <div
+            aria-disabled="false"
+            aria-expanded="true"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
+            draggable="false"
+            id="test-id-0-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_open"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
+              title="Folder"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                Folder
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-expanded="true"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
+            draggable="false"
+            id="test-id-0-0-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher_open"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
+              title="Folder2"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                Folder2
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-0-2"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
+              />
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="File"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-file sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+                  />
+                  <path
+                    d="M14 2v5a1 1 0 0 0 1 1h5"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                File
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Directory Tree > defaultExpandAll 1`] = `
+<div
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
+>
+  <div
+    aria-hidden="true"
+    class="sue-tree-treenode"
+    style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
+  >
+    <div
+      class="sue-tree-indent"
+    >
+      <div
+        class="sue-tree-indent-unit"
+      />
+    </div>
+  </div>
+  <div
+    class="sue-tree-list"
+    role="tree"
+    style="position: relative;"
+    tabindex="0"
+  >
+    <div
+      class="sue-tree-list-holder"
+    >
+      <div>
+        <div
+          class="sue-tree-list-holder-inner"
+          style="display: flex; flex-direction: column;"
+        >
+          <div
+            aria-disabled="false"
+            aria-expanded="true"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open"
+            draggable="false"
+            id="test-id-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_open"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-0-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-expanded="true"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
+            draggable="false"
+            id="test-id-0-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_open"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-1-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-1-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Directory Tree > defaultExpandParent 1`] = `
+<div
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
+>
+  <div
+    aria-hidden="true"
+    class="sue-tree-treenode"
+    style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
+  >
+    <div
+      class="sue-tree-indent"
+    >
+      <div
+        class="sue-tree-indent-unit"
+      />
+    </div>
+  </div>
+  <div
+    class="sue-tree-list"
+    role="tree"
+    style="position: relative;"
+    tabindex="0"
+  >
+    <div
+      class="sue-tree-list-holder"
+    >
+      <div>
+        <div
+          class="sue-tree-list-holder-inner"
+          style="display: flex; flex-direction: column;"
+        >
+          <div
+            aria-disabled="false"
+            aria-expanded="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close"
+            draggable="false"
+            id="test-id-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_close"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-expanded="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last"
+            draggable="false"
+            id="test-id-0-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_close"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Directory Tree > defaultExpandParent with false 1`] = `
+<div
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
+>
+  <div
+    aria-hidden="true"
+    class="sue-tree-treenode"
+    style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
+  >
+    <div
+      class="sue-tree-indent"
+    >
+      <div
+        class="sue-tree-indent-unit"
+      />
+    </div>
+  </div>
+  <div
+    class="sue-tree-list"
+    role="tree"
+    style="position: relative;"
+    tabindex="0"
+  >
+    <div
+      class="sue-tree-list-holder"
+    >
+      <div>
+        <div
+          class="sue-tree-list-holder-inner"
+          style="display: flex; flex-direction: column;"
+        >
+          <div
+            aria-disabled="false"
+            aria-expanded="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close"
+            draggable="false"
+            id="test-id-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_close"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-expanded="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last"
+            draggable="false"
+            id="test-id-0-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_close"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Directory Tree > expand > with state control > click 1`] = `
+<div
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
+>
+  <div
+    aria-hidden="true"
+    class="sue-tree-treenode"
+    style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
+  >
+    <div
+      class="sue-tree-indent"
+    >
+      <div
+        class="sue-tree-indent-unit"
+      />
+    </div>
+  </div>
+  <div
+    class="sue-tree-list"
+    role="tree"
+    style="position: relative;"
+    tabindex="0"
+  >
+    <div
+      class="sue-tree-list-holder"
+    >
+      <div>
+        <div
+          class="sue-tree-list-holder-inner"
+          style="display: flex; flex-direction: column;"
+        >
+          <div
+            aria-disabled="false"
+            aria-expanded="true"
+            aria-selected="true"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf-last"
+            draggable="false"
+            id="test-id-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_open"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open sue-tree-node-selected"
+              title="parent"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                parent
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="children"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                children
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Directory Tree > expand > with state control > doubleClick 1`] = `
+<div
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
+>
+  <div
+    aria-hidden="true"
+    class="sue-tree-treenode"
+    style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
+  >
+    <div
+      class="sue-tree-indent"
+    >
+      <div
+        class="sue-tree-indent-unit"
+      />
+    </div>
+  </div>
+  <div
+    class="sue-tree-list"
+    role="tree"
+    style="position: relative;"
+    tabindex="0"
+  >
+    <div
+      class="sue-tree-list-holder"
+    >
+      <div>
+        <div
+          class="sue-tree-list-holder-inner"
+          style="display: flex; flex-direction: column;"
+        >
+          <div
+            aria-disabled="false"
+            aria-expanded="true"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
+            draggable="false"
+            id="test-id-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_open"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
+              title="parent"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                parent
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-start sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="children"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                children
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Directory Tree > expandedKeys update 1`] = `
+<div
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
+>
+  <div
+    aria-hidden="true"
+    class="sue-tree-treenode"
+    style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
+  >
+    <div
+      class="sue-tree-indent"
+    >
+      <div
+        class="sue-tree-indent-unit"
+      />
+    </div>
+  </div>
+  <div
+    class="sue-tree-list"
+    role="tree"
+    style="position: relative;"
+    tabindex="0"
+  >
+    <div
+      class="sue-tree-list-holder"
+    >
+      <div>
+        <div
+          class="sue-tree-list-holder-inner"
+          style="display: flex; flex-direction: column;"
+        >
+          <div
+            aria-disabled="false"
+            aria-expanded="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close"
+            draggable="false"
+            id="test-id-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_close"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-expanded="true"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
+            draggable="false"
+            id="test-id-0-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_open"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-1-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-1-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Directory Tree > group select 1`] = `
+<div
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
+>
+  <div
+    aria-hidden="true"
+    class="sue-tree-treenode"
+    style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
+  >
+    <div
+      class="sue-tree-indent"
+    >
+      <div
+        class="sue-tree-indent-unit"
+      />
+    </div>
+  </div>
+  <div
+    class="sue-tree-list"
+    role="tree"
+    style="position: relative;"
+    tabindex="0"
+  >
+    <div
+      class="sue-tree-list-holder"
+    >
+      <div>
+        <div
+          class="sue-tree-list-holder-inner"
+          style="display: flex; flex-direction: column;"
+        >
+          <div
+            aria-disabled="false"
+            aria-expanded="true"
+            aria-selected="true"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected"
+            draggable="false"
+            id="test-id-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_open"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open sue-tree-node-selected"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="true"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal sue-tree-node-selected"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-0-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-expanded="true"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
+            draggable="false"
+            id="test-id-0-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_open"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-1-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-1-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Directory Tree > group select 2`] = `
+<div
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
+>
+  <div
+    aria-hidden="true"
+    class="sue-tree-treenode"
+    style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
+  >
+    <div
+      class="sue-tree-indent"
+    >
+      <div
+        class="sue-tree-indent-unit"
+      />
+    </div>
+  </div>
+  <div
+    class="sue-tree-list"
+    role="tree"
+    style="position: relative;"
+    tabindex="0"
+  >
+    <div
+      class="sue-tree-list-holder"
+    >
+      <div>
+        <div
+          class="sue-tree-list-holder-inner"
+          style="display: flex; flex-direction: column;"
+        >
+          <div
+            aria-disabled="false"
+            aria-expanded="true"
+            aria-selected="true"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected"
+            draggable="false"
+            id="test-id-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_open"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open sue-tree-node-selected"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="true"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal sue-tree-node-selected"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="true"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-0-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal sue-tree-node-selected"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-expanded="true"
+            aria-selected="true"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf-last"
+            draggable="false"
+            id="test-id-0-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_open"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open sue-tree-node-selected"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="true"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-1-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal sue-tree-node-selected"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-1-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Directory Tree > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  class="sue-tree sue-tree-icon-hide sue-tree-rtl css-var-root"
+>
+  <div
+    aria-hidden="true"
+    class="sue-tree-treenode"
+    style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
+  >
+    <div
+      class="sue-tree-indent"
+    >
+      <div
+        class="sue-tree-indent-unit"
+      />
+    </div>
+  </div>
+  <div
+    class="sue-tree-list"
+    role="tree"
+    style="position: relative;"
+    tabindex="0"
+  >
+    <div
+      class="sue-tree-list-holder"
+    >
+      <div>
+        <div
+          class="sue-tree-list-holder-inner"
+          style="display: flex; flex-direction: column;"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Directory Tree > rtl render > component should be rendered correctly in RTL direction 2`] = `
+<div
+  class="sue-tree sue-tree-block-node sue-tree-rtl sue-tree-directory sue-tree-directory-rtl css-var-root"
+>
+  <div
+    aria-hidden="true"
+    class="sue-tree-treenode"
+    style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
+  >
+    <div
+      class="sue-tree-indent"
+    >
+      <div
+        class="sue-tree-indent-unit"
+      />
+    </div>
+  </div>
+  <div
+    class="sue-tree-list"
+    role="tree"
+    style="position: relative;"
+    tabindex="0"
+  >
+    <div
+      class="sue-tree-list-holder"
+    >
+      <div>
+        <div
+          class="sue-tree-list-holder-inner"
+          style="display: flex; flex-direction: column;"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Directory Tree > selectedKeys update 1`] = `
+<div
+  class="sue-tree sue-tree-block-node sue-tree-directory css-var-root"
+>
+  <div
+    aria-hidden="true"
+    class="sue-tree-treenode"
+    style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
+  >
+    <div
+      class="sue-tree-indent"
+    >
+      <div
+        class="sue-tree-indent-unit"
+      />
+    </div>
+  </div>
+  <div
+    class="sue-tree-list"
+    role="tree"
+    style="position: relative;"
+    tabindex="0"
+  >
+    <div
+      class="sue-tree-list-holder"
+    >
+      <div>
+        <div
+          class="sue-tree-list-holder-inner"
+          style="display: flex; flex-direction: column;"
+        >
+          <div
+            aria-disabled="false"
+            aria-expanded="true"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open"
+            draggable="false"
+            id="test-id-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_open"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-0-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-0-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-start"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-expanded="true"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last"
+            draggable="false"
+            id="test-id-0-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            />
+            <span
+              class="sue-tree-switcher sue-tree-switcher_open"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon sue-tree-switcher-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
+            </span>
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-open"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="true"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-selected sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-1-0"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal sue-tree-node-selected"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+          <div
+            aria-disabled="false"
+            aria-selected="false"
+            class="sue-tree-treenode sue-tree-treenode-switcher-open sue-tree-treenode-leaf-last sue-tree-treenode-leaf"
+            draggable="false"
+            id="test-id-0-1-1"
+            role="treeitem"
+          >
+            <span
+              aria-hidden="true"
+              class="sue-tree-indent"
+            >
+              <span
+                class="sue-tree-indent-unit sue-tree-indent-unit-end"
+              />
+            </span>
+            <span
+              class="sue-tree-switcher sue-tree-switcher-noop"
+            />
+            <span
+              class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-normal"
+              title="---"
+            >
+              <span
+                class="sue-tree-iconEle sue-tree-icon__customize"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-folder-open sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+              </span>
+              <span
+                class="sue-tree-title"
+              >
+                ---
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
 
 exports[`Directory Tree DirectoryTree should expend all when use treeData and defaultExpandAll is true 1`] = `
 <div

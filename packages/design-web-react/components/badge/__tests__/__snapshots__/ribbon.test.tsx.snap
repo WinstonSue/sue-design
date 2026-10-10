@@ -1,4 +1,21 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Ribbon > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  class="sue-ribbon-wrapper css-var-root"
+>
+  <div
+    class="sue-ribbon sue-ribbon-placement-end sue-ribbon-rtl"
+  >
+    <span
+      class="sue-ribbon-content"
+    />
+    <div
+      class="sue-ribbon-corner"
+    />
+  </div>
+</div>
+`;
 
 exports[`Ribbon rtl render component should be rendered correctly in RTL direction 1`] = `
 <div

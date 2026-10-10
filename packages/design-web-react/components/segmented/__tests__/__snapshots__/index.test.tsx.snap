@@ -1,4 +1,915 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Segmented > render empty segmented 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented css-var-root"
+  role="radiogroup"
+  tabindex="0"
+>
+  <div
+    class="sue-segmented-group"
+  />
+</div>
+`;
+
+exports[`Segmented > render label with ReactNode 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented css-var-root"
+  role="radiogroup"
+  tabindex="0"
+>
+  <div
+    class="sue-segmented-group"
+  >
+    <label
+      class="sue-segmented-item sue-segmented-item-selected"
+    >
+      <input
+        checked=""
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Daily"
+      >
+        Daily
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+      >
+        <div
+          id="weekly"
+        >
+          Weekly
+        </div>
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+      >
+        <div
+          class="little"
+        >
+          Monthly
+        </div>
+      </div>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Segmented > render segmented ok 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented css-var-root"
+  role="radiogroup"
+  tabindex="0"
+>
+  <div
+    class="sue-segmented-group"
+  >
+    <label
+      class="sue-segmented-item sue-segmented-item-selected"
+    >
+      <input
+        checked=""
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Daily"
+      >
+        Daily
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Weekly"
+      >
+        Weekly
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Monthly"
+      >
+        Monthly
+      </div>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Segmented > render segmented with \`block\` 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented sue-segmented-block css-var-root"
+  role="radiogroup"
+  tabindex="0"
+>
+  <div
+    class="sue-segmented-group"
+  >
+    <label
+      class="sue-segmented-item sue-segmented-item-selected"
+    >
+      <input
+        checked=""
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Daily"
+      >
+        Daily
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Weekly"
+      >
+        Weekly
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Monthly"
+      >
+        Monthly
+      </div>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Segmented > render segmented with \`size#large\` 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented sue-segmented-lg css-var-root"
+  role="radiogroup"
+  tabindex="0"
+>
+  <div
+    class="sue-segmented-group"
+  >
+    <label
+      class="sue-segmented-item sue-segmented-item-selected"
+    >
+      <input
+        checked=""
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Daily"
+      >
+        Daily
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Weekly"
+      >
+        Weekly
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Monthly"
+      >
+        Monthly
+      </div>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Segmented > render segmented with \`size#small\` 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented sue-segmented-sm css-var-root"
+  role="radiogroup"
+  tabindex="0"
+>
+  <div
+    class="sue-segmented-group"
+  >
+    <label
+      class="sue-segmented-item sue-segmented-item-selected"
+    >
+      <input
+        checked=""
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Daily"
+      >
+        Daily
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Weekly"
+      >
+        Weekly
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Monthly"
+      >
+        Monthly
+      </div>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Segmented > render segmented with mixed options 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented css-var-root"
+  role="radiogroup"
+  tabindex="0"
+>
+  <div
+    class="sue-segmented-group"
+  >
+    <label
+      class="sue-segmented-item sue-segmented-item-selected"
+    >
+      <input
+        checked=""
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Daily"
+      >
+        Daily
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Weekly"
+      >
+        Weekly
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Monthly"
+      >
+        Monthly
+      </div>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Segmented > render segmented with numeric options 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented css-var-root"
+  role="radiogroup"
+  tabindex="0"
+>
+  <div
+    class="sue-segmented-group"
+  >
+    <label
+      class="sue-segmented-item sue-segmented-item-selected"
+    >
+      <input
+        checked=""
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="1"
+      >
+        1
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="2"
+      >
+        2
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="3"
+      >
+        3
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="4"
+      >
+        4
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="5"
+      >
+        5
+      </div>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Segmented > render segmented with options null/undefined 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented sue-segmented-disabled css-var-root"
+  role="radiogroup"
+>
+  <div
+    class="sue-segmented-group"
+  >
+    <label
+      class="sue-segmented-item sue-segmented-item-selected sue-segmented-item-disabled"
+    >
+      <input
+        checked=""
+        class="sue-segmented-item-input"
+        disabled=""
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+      />
+    </label>
+    <label
+      class="sue-segmented-item sue-segmented-item-disabled"
+    >
+      <input
+        class="sue-segmented-item-input"
+        disabled=""
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+      />
+    </label>
+    <label
+      class="sue-segmented-item sue-segmented-item-disabled"
+    >
+      <input
+        class="sue-segmented-item-input"
+        disabled=""
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title=""
+      />
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Segmented > render segmented with options: disabled 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented css-var-root"
+  role="radiogroup"
+  tabindex="0"
+>
+  <div
+    class="sue-segmented-group"
+  >
+    <label
+      class="sue-segmented-item sue-segmented-item-selected"
+    >
+      <input
+        checked=""
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Daily"
+      >
+        Daily
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item sue-segmented-item-disabled"
+    >
+      <input
+        class="sue-segmented-item-input"
+        disabled=""
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Weekly"
+      >
+        Weekly
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Monthly"
+      >
+        Monthly
+      </div>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Segmented > render segmented with string options 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented css-var-root"
+  role="radiogroup"
+  tabindex="0"
+>
+  <div
+    class="sue-segmented-group"
+  >
+    <label
+      class="sue-segmented-item sue-segmented-item-selected"
+    >
+      <input
+        checked=""
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Daily"
+      >
+        Daily
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Weekly"
+      >
+        Weekly
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Monthly"
+      >
+        Monthly
+      </div>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Segmented > render segmented with thumb 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented css-var-root"
+  role="radiogroup"
+  tabindex="0"
+>
+  <div
+    class="sue-segmented-group"
+  >
+    <label
+      class="sue-segmented-item sue-segmented-item-selected"
+    >
+      <input
+        checked=""
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Map"
+      >
+        Map
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Transit"
+      >
+        Transit
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Satellite"
+      >
+        Satellite
+      </div>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Segmented > render segmented: disabled 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented sue-segmented-disabled css-var-root"
+  role="radiogroup"
+>
+  <div
+    class="sue-segmented-group"
+  >
+    <label
+      class="sue-segmented-item sue-segmented-item-selected sue-segmented-item-disabled"
+    >
+      <input
+        checked=""
+        class="sue-segmented-item-input"
+        disabled=""
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Daily"
+      >
+        Daily
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item sue-segmented-item-disabled"
+    >
+      <input
+        class="sue-segmented-item-input"
+        disabled=""
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Weekly"
+      >
+        Weekly
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item sue-segmented-item-disabled"
+    >
+      <input
+        class="sue-segmented-item-input"
+        disabled=""
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+        title="Monthly"
+      >
+        Monthly
+      </div>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Segmented > render with icons 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented css-var-root"
+  role="radiogroup"
+  tabindex="0"
+>
+  <div
+    class="sue-segmented-group"
+  >
+    <label
+      class="sue-segmented-item sue-segmented-item-selected"
+    >
+      <input
+        checked=""
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+      >
+        <span
+          class="sue-segmented-item-icon"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-menu"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4 5h16"
+            />
+            <path
+              d="M4 12h16"
+            />
+            <path
+              d="M4 19h16"
+            />
+          </svg>
+        </span>
+      </div>
+    </label>
+    <label
+      class="sue-segmented-item"
+    >
+      <input
+        class="sue-segmented-item-input"
+        name="test-id"
+        type="radio"
+      />
+      <div
+        class="sue-segmented-item-label"
+      >
+        <span
+          class="sue-segmented-item-icon"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-layout-grid"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect
+              height="7"
+              rx="1"
+              width="7"
+              x="3"
+              y="3"
+            />
+            <rect
+              height="7"
+              rx="1"
+              width="7"
+              x="14"
+              y="3"
+            />
+            <rect
+              height="7"
+              rx="1"
+              width="7"
+              x="14"
+              y="14"
+            />
+            <rect
+              height="7"
+              rx="1"
+              width="7"
+              x="3"
+              y="14"
+            />
+          </svg>
+        </span>
+        <span>
+          KanbanYes
+        </span>
+      </div>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Segmented > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  aria-label="segmented control"
+  aria-orientation="horizontal"
+  class="sue-segmented sue-segmented-rtl css-var-root"
+  role="radiogroup"
+  tabindex="0"
+>
+  <div
+    class="sue-segmented-group"
+  />
+</div>
+`;
 
 exports[`Segmented render empty segmented 1`] = `
 <div

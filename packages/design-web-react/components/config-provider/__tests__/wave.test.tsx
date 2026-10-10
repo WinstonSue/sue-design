@@ -5,8 +5,8 @@ import { fireEvent, render, waitFakeTimer } from '../../../tests/utils';
 import Button from '../../button';
 import { ConfigContext } from '../context';
 
-jest.mock('@rc-component/util', () => {
-  const util = jest.requireActual('@rc-component/util');
+vi.mock('@rc-component/util', async () => {
+  const util = await vi.importActual('@rc-component/util');
   return {
     ...util,
     isVisible: () => true,

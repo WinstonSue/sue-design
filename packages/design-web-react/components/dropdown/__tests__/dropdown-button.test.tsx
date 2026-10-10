@@ -8,10 +8,10 @@ import DropdownButton from '../dropdown-button';
 
 let dropdownProps: DropdownProps;
 
-jest.mock('../dropdown', () => {
-  const ActualDropdown = jest.requireActual('../dropdown');
+vi.mock('../dropdown', async () => {
+  const ActualDropdown = await vi.importActual('../dropdown');
   const ActualDropdownComponent = ActualDropdown.default;
-  const h: typeof React = jest.requireActual('react');
+  const h: typeof React = await vi.importActual('react');
 
   const MockedDropdown: React.FC<DropdownProps> = (props) => {
     const clone: Record<string, any> = {};

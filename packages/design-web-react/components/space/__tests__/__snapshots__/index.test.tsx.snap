@@ -1,4 +1,182 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Space > rtl render > component should be rendered correctly in RTL direction 1`] = `null`;
+
+exports[`Space > separator 1`] = `
+<div
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-root"
+>
+  <div
+    class="sue-space-item"
+  >
+    text1
+  </div>
+  <span
+    class="sue-space-item-separator"
+  >
+    -
+  </span>
+  <div
+    class="sue-space-item"
+  >
+    <span>
+      text1
+    </span>
+  </div>
+  <span
+    class="sue-space-item-separator"
+  >
+    -
+  </span>
+  <div
+    class="sue-space-item"
+  >
+    text3
+  </div>
+</div>
+`;
+
+exports[`Space > should render correct with children 1`] = `
+<div
+  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-root"
+>
+  <div
+    class="sue-space-item"
+  >
+    text1
+  </div>
+  <div
+    class="sue-space-item"
+  >
+    <span>
+      text1
+    </span>
+  </div>
+  <div
+    class="sue-space-item"
+  >
+    text3
+  </div>
+</div>
+`;
+
+exports[`Space > should render width ConfigProvider 1`] = `
+HTMLCollection [
+  <div
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-large sue-space-gap-col-large css-var-root"
+  >
+    <div
+      class="sue-space-item"
+    >
+      <span>
+        1
+      </span>
+    </div>
+    <div
+      class="sue-space-item"
+    >
+      <span>
+        2
+      </span>
+    </div>
+  </div>,
+  <div
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-medium sue-space-gap-col-medium css-var-root"
+  >
+    <div
+      class="sue-space-item"
+    >
+      <span>
+        1
+      </span>
+    </div>
+    <div
+      class="sue-space-item"
+    >
+      <span>
+        2
+      </span>
+    </div>
+  </div>,
+  <div
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-large sue-space-gap-col-large css-var-root"
+  >
+    <div
+      class="sue-space-item"
+    >
+      <span>
+        1
+      </span>
+    </div>
+    <div
+      class="sue-space-item"
+    >
+      <span>
+        2
+      </span>
+    </div>
+  </div>,
+]
+`;
+
+exports[`Space > should render width rtl 1`] = `
+HTMLCollection [
+  <div
+    class="sue-space sue-space-horizontal sue-space-rtl sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-root"
+  >
+    <div
+      class="sue-space-item"
+    >
+      <span>
+        1
+      </span>
+    </div>
+    <div
+      class="sue-space-item"
+    >
+      <span>
+        2
+      </span>
+    </div>
+  </div>,
+  <div
+    class="sue-space sue-space-horizontal sue-space-rtl sue-space-align-center sue-space-gap-row-medium sue-space-gap-col-medium css-var-root"
+  >
+    <div
+      class="sue-space-item"
+    >
+      <span>
+        1
+      </span>
+    </div>
+    <div
+      class="sue-space-item"
+    >
+      <span>
+        2
+      </span>
+    </div>
+  </div>,
+  <div
+    class="sue-space sue-space-horizontal sue-space-rtl sue-space-align-center sue-space-gap-row-large sue-space-gap-col-large css-var-root"
+  >
+    <div
+      class="sue-space-item"
+    >
+      <span>
+        1
+      </span>
+    </div>
+    <div
+      class="sue-space-item"
+    >
+      <span>
+        2
+      </span>
+    </div>
+  </div>,
+]
+`;
 
 exports[`Space rtl render component should be rendered correctly in RTL direction 1`] = `null`;
 

@@ -1,4 +1,364 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Card > correct pass tabList props 1`] = `
+<div
+  class="sue-card sue-card-bordered sue-card-contain-tabs css-var-root"
+>
+  <div
+    class="sue-card-head"
+  >
+    <div
+      class="sue-card-head-wrapper"
+    />
+    <div
+      class="sue-tabs sue-tabs-top sue-tabs-editable sue-tabs-large sue-tabs-card sue-tabs-editable-card sue-card-head-tabs css-var-root sue-tabs-css-var"
+    >
+      <div
+        aria-orientation="horizontal"
+        class="sue-tabs-nav"
+        role="tablist"
+      >
+        <div
+          class="sue-tabs-nav-wrap"
+        >
+          <div
+            class="sue-tabs-nav-list"
+            style="transform: translate(0px, 0px);"
+          >
+            <div
+              class="sue-tabs-tab sue-tabs-tab-with-remove sue-tabs-tab-active"
+              data-node-key="basic"
+            >
+              <div
+                aria-controls="rc-tabs-test-panel-basic"
+                aria-selected="true"
+                class="sue-tabs-tab-btn"
+                id="rc-tabs-test-tab-basic"
+                role="tab"
+                tabindex="0"
+              >
+                Basic
+              </div>
+              <button
+                aria-label="remove"
+                class="sue-tabs-tab-remove"
+                tabindex="0"
+                type="button"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-x sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M18 6 6 18"
+                  />
+                  <path
+                    d="m6 6 12 12"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div
+              class="sue-tabs-tab sue-tabs-tab-with-remove"
+              data-node-key="deprecated"
+            >
+              <div
+                aria-controls="rc-tabs-test-panel-deprecated"
+                aria-selected="false"
+                class="sue-tabs-tab-btn"
+                id="rc-tabs-test-tab-deprecated"
+                role="tab"
+                tabindex="-1"
+              />
+              <button
+                aria-label="remove"
+                class="sue-tabs-tab-remove"
+                tabindex="-1"
+                type="button"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-x sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M18 6 6 18"
+                  />
+                  <path
+                    d="m6 6 12 12"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div
+              class="sue-tabs-tab sue-tabs-tab-disabled"
+              data-node-key="disabled"
+            >
+              <div
+                aria-controls="rc-tabs-test-panel-disabled"
+                aria-disabled="true"
+                aria-selected="false"
+                class="sue-tabs-tab-btn"
+                id="rc-tabs-test-tab-disabled"
+                role="tab"
+              />
+            </div>
+            <div
+              class="sue-tabs-tab"
+              data-node-key="notClosable"
+            >
+              <div
+                aria-controls="rc-tabs-test-panel-notClosable"
+                aria-selected="false"
+                class="sue-tabs-tab-btn"
+                id="rc-tabs-test-tab-notClosable"
+                role="tab"
+                tabindex="-1"
+              />
+            </div>
+            <button
+              aria-label="Add tab"
+              class="sue-tabs-nav-add"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-plus sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5 12h14"
+                />
+                <path
+                  d="M12 5v14"
+                />
+              </svg>
+            </button>
+            <div
+              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
+            />
+          </div>
+        </div>
+        <div
+          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
+        >
+          <button
+            aria-controls="rc-tabs-test-more-popup"
+            aria-expanded="false"
+            aria-haspopup="listbox"
+            class="sue-tabs-nav-more"
+            id="rc-tabs-test-more"
+            style="visibility: hidden; order: 1;"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle
+                cx="12"
+                cy="12"
+                r="1"
+              />
+              <circle
+                cx="19"
+                cy="12"
+                r="1"
+              />
+              <circle
+                cx="5"
+                cy="12"
+                r="1"
+              />
+            </svg>
+          </button>
+          <button
+            aria-label="Add tab"
+            class="sue-tabs-nav-add"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-plus sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M5 12h14"
+              />
+              <path
+                d="M12 5v14"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div
+        class="sue-tabs-body-holder"
+      >
+        <div
+          class="sue-tabs-body sue-tabs-body-top"
+        >
+          <div
+            aria-hidden="false"
+            aria-labelledby="rc-tabs-test-tab-basic"
+            class="sue-tabs-content sue-tabs-content-active"
+            id="rc-tabs-test-panel-basic"
+            role="tabpanel"
+            tabindex="-1"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Card > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  class="sue-card sue-card-bordered sue-card-rtl css-var-root"
+/>
+`;
+
+exports[`Card > should still have padding when card which set padding to 0 is loading 1`] = `
+<div
+  class="sue-card sue-card-loading sue-card-bordered css-var-root"
+>
+  <div
+    class="sue-card-body"
+    style="padding: 0px;"
+  >
+    <div
+      class="sue-skeleton sue-skeleton-active css-var-root"
+    >
+      <div
+        class="sue-skeleton-section"
+      >
+        <ul
+          class="sue-skeleton-paragraph"
+        >
+          <li />
+          <li />
+          <li />
+          <li
+            style="width: 61%;"
+          />
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Card > should support left and right properties for tabBarExtraContent props 1`] = `
+<div>
+  <div
+    class="sue-card sue-card-bordered css-var-root"
+  >
+    <div
+      class="sue-card-head"
+    >
+      <div
+        class="sue-card-head-wrapper"
+      >
+        <div
+          class="sue-card-head-title"
+        >
+          Card title
+        </div>
+      </div>
+    </div>
+    <div
+      class="sue-card-body"
+    >
+      <p>
+        Card content
+      </p>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Card > title should be vertically aligned 1`] = `
+<div
+  class="sue-card sue-card-bordered css-var-root"
+  style="width: 300px;"
+>
+  <div
+    class="sue-card-head"
+  >
+    <div
+      class="sue-card-head-wrapper"
+    >
+      <div
+        class="sue-card-head-title"
+      >
+        Card title
+      </div>
+      <div
+        class="sue-card-extra"
+      >
+        <button
+          class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
+          type="button"
+        >
+          <span>
+            Button
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div
+    class="sue-card-body"
+  >
+    <p>
+      Card content
+    </p>
+  </div>
+</div>
+`;
 
 exports[`Card correct pass tabList props 1`] = `
 <div

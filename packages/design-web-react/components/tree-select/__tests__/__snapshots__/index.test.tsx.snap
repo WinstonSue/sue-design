@@ -1,4 +1,158 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`TreeSelect > TreeSelect Custom Icons > should support customized icons 1`] = `
+<div
+  class="sue-select sue-tree-select sue-select-outlined css-var-root sue-select-css-var sue-tree-select-css-var sue-select-multiple sue-select-allow-clear sue-select-show-arrow sue-select-show-search"
+>
+  <div
+    class="sue-select-content"
+  >
+    <div
+      class="sue-select-content-item"
+      style="opacity: 1;"
+    >
+      <span
+        class="sue-select-selection-item"
+        title="my leaf"
+      >
+        <span
+          class="sue-select-selection-item-content"
+        >
+          my leaf
+        </span>
+        <span
+          aria-hidden="true"
+          class="sue-select-selection-item-remove"
+          style="user-select: none;"
+          unselectable="on"
+        >
+          <span>
+            remove
+          </span>
+        </span>
+      </span>
+    </div>
+    <div
+      class="sue-select-content-item"
+      style="opacity: 1;"
+    >
+      <span
+        class="sue-select-selection-item"
+        title="your leaf"
+      >
+        <span
+          class="sue-select-selection-item-content"
+        >
+          your leaf
+        </span>
+        <span
+          aria-hidden="true"
+          class="sue-select-selection-item-remove"
+          style="user-select: none;"
+          unselectable="on"
+        >
+          <span>
+            remove
+          </span>
+        </span>
+      </span>
+    </div>
+    <div
+      class="sue-select-content-item sue-select-content-item-suffix"
+      style="opacity: 1;"
+    >
+      <input
+        aria-autocomplete="list"
+        aria-expanded="false"
+        aria-haspopup="listbox"
+        autocomplete="new-password"
+        class="sue-select-input"
+        id="test-id"
+        role="combobox"
+        style="--select-input-width: 0;"
+        type="text"
+        value=""
+      />
+    </div>
+  </div>
+  <div
+    class="sue-select-suffix"
+  >
+    <svg
+      aria-hidden="true"
+      class="lucide lucide-chevron-down sue-icon"
+      fill="none"
+      height="1em"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="m6 9 6 6 6-6"
+      />
+    </svg>
+  </div>
+  <div
+    class="sue-select-clear"
+  >
+    <span>
+      clear
+    </span>
+  </div>
+</div>
+`;
+
+exports[`TreeSelect > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  class="sue-select sue-tree-select sue-select-rtl sue-select-outlined css-var-root sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
+>
+  <div
+    class="sue-select-content"
+  >
+    <div
+      class="sue-select-placeholder"
+      style="visibility: visible;"
+    />
+    <input
+      aria-autocomplete="list"
+      aria-expanded="false"
+      aria-haspopup="listbox"
+      autocomplete="new-password"
+      class="sue-select-input"
+      id="test-id"
+      readonly=""
+      role="combobox"
+      type="text"
+      value=""
+    />
+  </div>
+  <div
+    class="sue-select-suffix"
+  >
+    <svg
+      aria-hidden="true"
+      class="lucide lucide-chevron-down sue-icon"
+      fill="none"
+      height="1em"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="m6 9 6 6 6-6"
+      />
+    </svg>
+  </div>
+</div>
+`;
 
 exports[`TreeSelect TreeSelect Custom Icons should support customized icons 1`] = `
 <div

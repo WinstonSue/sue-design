@@ -23,10 +23,10 @@ dayjs.extend(customParseFormat);
 
 let triggerProps: TriggerProps;
 
-jest.mock('@rc-component/trigger', () => {
-  let Trigger = jest.requireActual('@rc-component/trigger/lib/mock');
+vi.mock('@rc-component/trigger', async () => {
+  let Trigger = await vi.importActual('@rc-component/trigger/lib/mock');
   Trigger = Trigger.default || Trigger;
-  const h: typeof React = jest.requireActual('react');
+  const h: typeof React = await vi.importActual('react');
 
   return {
     default: h.forwardRef<HTMLElement, TriggerProps>((props, ref) => {
