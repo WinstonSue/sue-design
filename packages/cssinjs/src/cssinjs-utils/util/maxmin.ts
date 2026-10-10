@@ -1,5 +1,13 @@
 import { unit } from '../../util'
 
+function genMaxMin(type: 'js'): {
+  max: typeof Math.max
+  min: typeof Math.min
+}
+function genMaxMin(type: 'css'): {
+  max: (...args: (string | number)[]) => string
+  min: (...args: (string | number)[]) => string
+}
 function genMaxMin(type: 'css' | 'js') {
   if (type === 'js') {
     return {

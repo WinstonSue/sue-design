@@ -132,8 +132,8 @@ const DirectoryTree = React.forwardRef<RcTreeRef, DirectoryTreeProps>((oriProps,
     if (multiple && ctrlPick) {
       // Control click
       newSelectedKeys = keys;
-      lastSelectedKeyRef.current = key;
-      cachedSelectedKeysRef.current = newSelectedKeys;
+      (lastSelectedKeyRef as { current: typeof lastSelectedKeyRef.current }).current = key;
+      (cachedSelectedKeysRef as { current: typeof cachedSelectedKeysRef.current }).current = newSelectedKeys;
       newEvent.selectedNodes = convertDirectoryKeysToNodes(treeData, newSelectedKeys, fieldNames);
     } else if (multiple && shiftPick) {
       // Shift click
@@ -153,8 +153,8 @@ const DirectoryTree = React.forwardRef<RcTreeRef, DirectoryTreeProps>((oriProps,
     } else {
       // Single click
       newSelectedKeys = [key];
-      lastSelectedKeyRef.current = key;
-      cachedSelectedKeysRef.current = newSelectedKeys;
+      (lastSelectedKeyRef as { current: typeof lastSelectedKeyRef.current }).current = key;
+      (cachedSelectedKeysRef as { current: typeof cachedSelectedKeysRef.current }).current = newSelectedKeys;
       newEvent.selectedNodes = convertDirectoryKeysToNodes(treeData, newSelectedKeys, fieldNames);
     }
 

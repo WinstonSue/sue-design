@@ -174,7 +174,7 @@ const Timeline: React.FC<TimelineProps> = (props) => {
   );
 
   // ==================== Render ======================
-  const stepStyle: React.CSSProperties = { ...contextStyle, ...style };
+  const stepStyle: React.CSSProperties & Record<`--${string}`, string | number> = { ...contextStyle, ...style };
 
   if (isNonNullable(titleSpan) && mergedMode !== 'alternate') {
     if (isNumber(titleSpan)) {

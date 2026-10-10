@@ -6,6 +6,7 @@ import type {
   TokenMap,
   TokenMapKey,
 } from '../interface'
+import { isProduction } from '../../util/nodeEnv'
 import { warning } from '../../util/warning'
 
 function getComponentToken<
@@ -29,8 +30,7 @@ function getComponentToken<
 
   if (options?.deprecatedTokens) {
     options.deprecatedTokens.forEach(([oldKey, newKey]) => {
-      // @ts-expect-error this is fine
-      if (process.env.NODE_ENV !== 'production') {
+      if (!isProduction()) {
         warning(
           !customToken?.[oldKey],
           `Component Token \`${String(oldKey)}\` of ${String(component)} is deprecated. Please use \`${String(newKey)}\` instead.`,

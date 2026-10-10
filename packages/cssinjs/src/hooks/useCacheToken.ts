@@ -9,13 +9,13 @@ import { collectStyleText } from '../ssr/styleCollector'
 import { ATTR_MARK, ATTR_TOKEN, CSS_IN_JS_INSTANCE, useStyleContext } from '../StyleContext'
 import { flattenToken, injectCSPNonce, memoResult, token2key, toStyleStr } from '../util'
 import { transformToken } from '../util/css-variables'
+import { isProduction } from '../util/nodeEnv'
 import hash from '../util/resolveHash'
 import { useGlobalCache } from './useGlobalCache'
 
 const EMPTY_OVERRIDE = {}
 
-// @ts-expect-error fix this
-const hashPrefix = process.env.NODE_ENV !== 'production'
+const hashPrefix = !isProduction()
   ? 'css-dev-only-do-not-override'
   : 'css'
 
@@ -274,6 +274,8 @@ export default function useCacheToken<
         hash(`css-var-${themeKey}`),
         mergedCSSConfig,
       )
+      if (!style)
+        return
 
       ;(style as any)[CSS_IN_JS_INSTANCE] = styleContext.value.cache.instanceId
       // Used for `useCacheToken` to remove on batch when token removed

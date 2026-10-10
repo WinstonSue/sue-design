@@ -49,8 +49,8 @@ describe('theme and theme cache', () => {
 
   it('derives token with derivative chain', () => {
     const first = (token: { base: number }) => ({ a: token.base + 1 })
-    const second = (token: { base: number }, prev?: { a: number }) => ({
-      ...prev,
+    const second = (token: { base: number }, prev?: { a: number }): { a: number, b: number } => ({
+      a: prev?.a ?? 0,
       b: (prev?.a || 0) + token.base,
     })
 

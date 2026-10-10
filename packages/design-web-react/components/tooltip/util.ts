@@ -13,8 +13,8 @@ export const parseColor = (rootPrefixCls: string, prefixCls: string, color?: str
 
   const className = clsx({ [`${prefixCls}-${color}`]: color && isInternalColor });
 
-  const overlayStyle: React.CSSProperties = {};
-  const arrowStyle: React.CSSProperties = {};
+  const overlayStyle: React.CSSProperties & Record<`--${string}`, string | number> = {};
+  const arrowStyle: React.CSSProperties & Record<`--${string}`, string | number> = {};
   const rgb = generateColor(color as ColorGenInput).toRgb();
   const luminance = (0.299 * rgb.r + 0.587 * rgb.g + 0.114 * rgb.b) / 255;
   const textColor = luminance < 0.5 ? '#FFF' : '#000';

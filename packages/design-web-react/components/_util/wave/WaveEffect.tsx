@@ -41,7 +41,7 @@ const WaveEffect: React.FC<WaveEffectProps> = (props) => {
   const [height, setHeight] = React.useState(0);
   const [enabled, setEnabled] = React.useState(false);
 
-  const waveStyle: React.CSSProperties = {
+  const waveStyle: React.CSSProperties & Record<`--${string}`, string | number> = {
     left,
     top,
     width,

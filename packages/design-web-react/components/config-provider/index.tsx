@@ -161,10 +161,7 @@ export const configConsumerProps = [
 ];
 
 // These props is used by `useContext` directly in sub component
-const PASSED_PROPS: Exclude<
-  keyof ConfigConsumerProps,
-  'rootPrefixCls' | 'getPrefixCls' | 'warning'
->[] = [
+const PASSED_PROPS = [
   'getTargetContainer',
   'getPopupContainer',
   'renderEmpty',
@@ -173,7 +170,7 @@ const PASSED_PROPS: Exclude<
   'form',
   'select',
   'button',
-];
+] as const;
 
 export interface ConfigProviderProps {
   getTargetContainer?: () => HTMLElement | Window | ShadowRoot;

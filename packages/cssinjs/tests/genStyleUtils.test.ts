@@ -122,7 +122,7 @@ describe('genStyleUtils', () => {
     const TestComponent = defineComponent({
       name: 'TestStyleHook',
       setup() {
-        resultRef.value = useStyle('test-prefix')
+        resultRef.value = useStyle(ref('test-prefix'))
         return () => null
       },
     })

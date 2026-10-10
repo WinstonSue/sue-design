@@ -1,4 +1,5 @@
 import type { InjectionKey, PropType, Ref } from 'vue'
+import type Theme from '../src/theme/Theme'
 import hash from '@emotion/hash'
 import { beforeEach, describe, expect, it } from 'vitest'
 import {
@@ -571,7 +572,7 @@ describe('css variables', () => {
           name: 'CacheTokenNonceBox',
           setup() {
             useCacheToken<DerivativeToken, DesignToken>(
-              ref(theme),
+              ref(theme) as Ref<Theme<any, any>>,
               computed(() => [defaultDesignToken]),
               computed(() => ({
                 salt: '',
@@ -607,7 +608,7 @@ describe('css variables', () => {
           name: 'CSSVarNonceBox',
           setup() {
             const cacheToken = useCacheToken<DerivativeToken, DesignToken>(
-              ref(theme),
+              ref(theme) as Ref<Theme<any, any>>,
               computed(() => [defaultDesignToken]),
               computed(() => ({
                 salt: '',

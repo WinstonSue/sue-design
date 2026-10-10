@@ -53,7 +53,7 @@ const useWave = (
   const showDebounceWave: ShowWave = (event) => {
     raf.cancel(rafIdRef.current!);
 
-    rafIdRef.current = raf(() => {
+    (rafIdRef as { current: typeof rafIdRef.current }).current = raf(() => {
       showWave(event);
     });
   };

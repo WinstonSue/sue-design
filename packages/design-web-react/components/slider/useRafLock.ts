@@ -15,7 +15,7 @@ export default function useRafLock(): [state: boolean, setState: (nextState: boo
     if (nextState) {
       setState(nextState);
     } else {
-      rafRef.current = raf(() => {
+      (rafRef as { current: typeof rafRef.current }).current = raf(() => {
         setState(nextState);
       });
     }

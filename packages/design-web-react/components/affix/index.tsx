@@ -214,8 +214,8 @@ const Affix = React.forwardRef<AffixRef, InternalAffixProps>((props, ref) => {
       }
       listenerTarget?.addEventListener(eventName, lazyUpdatePosition);
     });
-    prevTargetRef.current = listenerTarget;
-    prevListenerRef.current = lazyUpdatePosition;
+    (prevTargetRef as { current: typeof prevTargetRef.current }).current = listenerTarget;
+    (prevListenerRef as { current: typeof prevListenerRef.current }).current = lazyUpdatePosition;
   };
 
   const removeListeners = () => {

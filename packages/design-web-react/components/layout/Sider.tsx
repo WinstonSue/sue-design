@@ -150,7 +150,7 @@ const Sider = React.forwardRef<HTMLDivElement, SiderProps>((props, ref) => {
 
   // ========================= Responsive =========================
   const responsiveHandlerRef = useRef<(mql: MediaQueryListEvent | MediaQueryList) => void>(null);
-  responsiveHandlerRef.current = (mql: MediaQueryListEvent | MediaQueryList) => {
+  (responsiveHandlerRef as { current: typeof responsiveHandlerRef.current }).current = (mql: MediaQueryListEvent | MediaQueryList) => {
     setBelow(mql.matches);
     onBreakpoint?.(mql.matches);
 

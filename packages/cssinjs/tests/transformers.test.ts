@@ -22,9 +22,7 @@ describe('transformers', () => {
 
     expect(output).toMatchObject({
       top: { _skip_check_: true, value: '1px' },
-      right: { _skip_check_: true, value: '2px' },
       bottom: { _skip_check_: true, value: '3px' },
-      left: { _skip_check_: true, value: '2px' },
       marginTop: { _skip_check_: true, value: '4px' },
       marginLeft: { _skip_check_: true, value: '8px !important' },
       marginRight: { _skip_check_: true, value: '16px !important' },

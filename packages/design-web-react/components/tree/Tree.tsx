@@ -10,7 +10,7 @@ import RcTree from '@rc-component/tree';
 type RcTreeRef = InstanceType<typeof import('@rc-component/tree').default>;
 import { clsx } from 'clsx';
 
-import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
+import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
 import initCollapseMotion from '../_util/motion';
 import { ConfigContext } from '../config-provider';
@@ -302,7 +302,7 @@ const Tree = React.forwardRef<RcTreeRef, TreeProps>((props, ref) => {
   return (
     <RcTree
       itemHeight={itemHeight}
-      ref={ref}
+      ref={ref as React.LegacyRef<any>}
       virtual={virtual}
       {...newProps}
       // newProps may contain style so declare style below it

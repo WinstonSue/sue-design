@@ -22,7 +22,7 @@ export function usePanelRef(panelSelector?: string) {
       const innerContentEle = panelSelector ? ele.querySelector<HTMLElement>(panelSelector) : ele;
       if (innerContentEle) {
         watermark.add(innerContentEle);
-        panelEleRef.current = innerContentEle;
+        (panelEleRef as { current: typeof panelEleRef.current }).current = innerContentEle;
       }
     } else {
       watermark.remove(panelEleRef.current!);

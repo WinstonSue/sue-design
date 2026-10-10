@@ -20,7 +20,7 @@ export default function usePercent(
     if (isAuto && spinning) {
       setMockPercent(0);
 
-      mockIntervalRef.current = setInterval(() => {
+      (mockIntervalRef as { current: typeof mockIntervalRef.current }).current = setInterval(() => {
         setMockPercent((prev) => {
           const restPTG = 100 - prev;
 
@@ -40,7 +40,7 @@ export default function usePercent(
     return () => {
       if (mockIntervalRef.current) {
         clearInterval(mockIntervalRef.current);
-        mockIntervalRef.current = null;
+        (mockIntervalRef as { current: ReturnType<typeof setInterval> | null }).current = null;
       }
     };
   }, [isAuto, spinning]);

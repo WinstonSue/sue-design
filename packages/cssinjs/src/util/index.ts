@@ -1,5 +1,6 @@
 import type { HashPriority } from '../StyleContext'
 import canUseDom from './canUseDom'
+import { isProduction } from './nodeEnv'
 import { removeCSS, updateCSS } from './dynamicCSS'
 import { ATTR_MARK, ATTR_TOKEN } from '../StyleContext'
 import { Theme } from '../theme'
@@ -95,8 +96,7 @@ function supportSelector(
     handleElement?.(ele)
     document.body.appendChild(ele)
 
-    // @ts-expect-error this is prototype
-    if (process.env.NODE_ENV !== 'production') {
+    if (!isProduction()) {
       ele.innerHTML = 'Test'
       ele.style.zIndex = '9999999'
     }

@@ -27,9 +27,10 @@ describe('cssinjs hydration', () => {
       updateCSS: updateCSSSpy,
     }))
 
-    const [{ ATTR_MARK, createCache, StyleProvider }, { default: useStyleRegister }] = await Promise.all([
+    const [{ createCache, StyleProvider }, { default: useStyleRegister }, { ATTR_MARK }] = await Promise.all([
       import('../src'),
       import('../src/hooks/useStyleRegister'),
+      import('../src/StyleContext'),
     ])
 
     const theme = {} as any

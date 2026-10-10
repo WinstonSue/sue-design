@@ -87,7 +87,7 @@ const Editable: React.FC<EditableProps> = (props) => {
     if (inCompositionRef.current) {
       return;
     }
-    lastKeyCodeRef.current = keyCode;
+    (lastKeyCodeRef as { current: typeof lastKeyCodeRef.current }).current = keyCode;
   };
 
   const confirmChange = () => {

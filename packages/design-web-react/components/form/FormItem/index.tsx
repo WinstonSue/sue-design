@@ -181,7 +181,7 @@ function InternalFormItem<Values = any>(props: FormItemProps<Values>): React.Rea
         if (keyInfo !== undefined) {
           const [fieldKey, restPath] = keyInfo;
           namePath = [fieldKey, ...restPath];
-          fieldKeyPathRef.current = namePath;
+          (fieldKeyPathRef as { current: typeof fieldKeyPathRef.current }).current = namePath;
         }
       } else {
         // Use origin cache data

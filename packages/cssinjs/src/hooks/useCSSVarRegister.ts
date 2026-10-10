@@ -131,6 +131,8 @@ export default function useCSSVarRegister<V, T extends Record<string, V>>(
       mergedCSSConfig = injectCSPNonce(mergedCSSConfig, config.value.nonce)
 
       const style = updateCSS(cssVarsStr, styleId, mergedCSSConfig)
+      if (!style)
+        return
 
       ;(style as any)[CSS_IN_JS_INSTANCE] = context.cache.instanceId
       // Used for `useCacheToken` to remove on batch when token removed

@@ -25,12 +25,12 @@ import {
   existPath,
   getStyleAndHash,
 } from '../util/cacheMapUtil'
+import { isProduction } from '../util/nodeEnv'
 import hash from '../util/resolveHash'
 import unitless from '../util/resolveUnitless'
 import { useGlobalCache } from './useGlobalCache'
 
-// @ts-expect-error // FIXME:
-const isDev = process.env.NODE_ENV !== 'production'
+const isDev = !isProduction()
 
 const SKIP_CHECK = '_skip_check_'
 const MULTI_VALUE = '_multi_value_'
@@ -288,8 +288,7 @@ export function parseStyle(
         else {
           function appendStyle(cssKey: string, cssValue: any) {
             if (
-            // @ts-expect-error this is a valid check
-              process.env.NODE_ENV !== 'production'
+              !isProduction()
               && (typeof value !== 'object' || !(value as any)?.[SKIP_CHECK])
             ) {
               [contentQuotesLinter, hashedAnimationLinter, ...linters].forEach(
@@ -518,10 +517,12 @@ export default function useStyleRegister(
       // Inject style
       const style = updateCSS(styleStr, styleId, mergedCSSConfig)
 
-      ;(style as any)[CSS_IN_JS_INSTANCE] = cache.instanceId
+      if (style) {
+        ;(style as any)[CSS_IN_JS_INSTANCE] = cache.instanceId
 
-      if (isDev) {
-        style.setAttribute(ATTR_CACHE_PATH, fullPath.value.join('|'))
+        if (isDev) {
+          style.setAttribute(ATTR_CACHE_PATH, fullPath.value.join('|'))
+        }
       }
 
       // ================ Inject Effect Style =================

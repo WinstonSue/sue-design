@@ -18,7 +18,7 @@ export default function useRafDebounce(callback: VoidFunction) {
     executeRef.current = true;
     wrapperCallback();
 
-    rafRef.current = raf(() => {
+    (rafRef as { current: typeof rafRef.current }).current = raf(() => {
       executeRef.current = false;
     });
   };

@@ -53,9 +53,10 @@
 - `pnpm run docs-react:build` 第一次 **失败**：`antd-style` 从别名后的 `antd` 取 `Grid`，根入口已经不再导出它。文档站增加 `src/antd-compat.ts`，只在文档构建里把 `Grid` 指回 `components/grid`，发布包根入口仍然没有 `Grid`。修好后 **通过**。
 - `pnpm run skill:validate` **通过**（design-spec 64 个组件、design-ui-skill、design-web-skill、design-web-scenarios、示例路径）。
 - `pnpm run build`（`packages/*`）**通过**。React 这次构建之后，`dist/vendor` 仍在，Button 和 Pagination 的 `renderToString` **通过**。
-- `pnpm run typecheck` **失败**，停在 `@sue/cssinjs`：`useCacheToken.ts`、`useCSSVarRegister.ts`、`useStyleRegister.ts` 里 `style` 可能为 `null`，`warning.ts` 找不到 `process`。这几条不是这次 Grid / token / 入口改动引进的。因此根 `pnpm run check` 不能当绿：它会先死在 typecheck，后面的全量测试、浏览器、已经通过的 skill/build，以及仍失败的 tarball `tsc` 都还没走到。
+- `pnpm --filter @sue/cssinjs run typecheck` **通过**。`updateCSS` 返回 `null` 时不再调用 `setAttribute`。`process.env.NODE_ENV` 改从 `globalThis.process` 读取，没有把 `@types/node` 加进源码配置，也没有放宽 `strict`。
+- `pnpm run typecheck` **失败**，没有进入 `pnpm run check` 后面的测试。`@sue/design-web-react` 的 `tsc -p tsconfig.src.json --noEmit` 仍有 68 条。第一条是 `components/alert/Alert.tsx(174,5)`：`ComponentReturnType<"alert">` 上没有 `closeIcon`。同一次里还有缺 `.dumi` 模块的 design 示例、未使用的导入，以及组件 props 对不上。`@sue/design-web-vue` 的 `tsc -p tsconfig.src.json --noEmit` 仍有 176 条，集中在 `src/rate/core/Rate.tsx`（`value` / `count` 可能为 `undefined`）和 `src/tree-select/index.tsx`。React 源码里只读 `ref.current` 赋值和 CSS 变量下标已经改掉。没有打开 `skipLibCheck`，也没有把 typecheck 指到更松的配置。
 
-未通过：根 `pnpm run check`、`pnpm run typecheck`。消费侧 `skipLibCheck: false` 这一轮已通过。
+未通过：根 `pnpm run check`、`pnpm run typecheck`。消费侧 `skipLibCheck: false` 这一轮已通过。下一步仍是根 typecheck，还没走到已知的 React 单测红。
 
 ## 版本
 
