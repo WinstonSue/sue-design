@@ -89,7 +89,7 @@ export interface InputProps extends ComponentBaseProps, BaseVcInputProps,
   styles?: InputStylesType
 }
 
-export interface InputEmits {
+export type InputEmits = {
   'pressEnter': NonNullable<VcInputProps['onPressEnter']>
   'clear': () => void
   'change': NonNullable<VcInputProps['onChange']>

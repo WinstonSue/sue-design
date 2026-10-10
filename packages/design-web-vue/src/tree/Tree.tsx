@@ -228,7 +228,7 @@ export interface TreeProps<T extends BasicDataNode = DataNode>
   tabindex?: number
 }
 
-export interface TreeEmits {
+export type TreeEmits = {
   'click': NonNullable<VcTreeProps['onClick']>
   'check': NonNullable<VcTreeProps['onCheck']>
   'expand': NonNullable<VcTreeProps['onExpand']>

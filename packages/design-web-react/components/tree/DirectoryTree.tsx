@@ -3,7 +3,6 @@ import { File, Folder, FolderOpen } from 'lucide-react'
 import * as React from 'react';
 
 import { conductExpandParent, convertDataToEntities, convertTreeToData } from '@rc-component/tree';
-import type RcTree from '@rc-component/tree';
 import type { BasicDataNode, DataNode, EventDataNode } from '@rc-component/tree';
 import { clsx } from 'clsx';
 
@@ -12,6 +11,8 @@ import type { AntdTreeNodeAttribute, TreeProps } from './Tree';
 import Tree from './Tree';
 import { calcRangeKeys, convertDirectoryKeysToNodes } from './utils/dictUtil';
 
+type RcTreeRef = InstanceType<typeof import('@rc-component/tree').default>;
+
 export type ExpandAction = false | 'click' | 'doubleClick';
 
 export interface DirectoryTreeProps<T extends BasicDataNode = DataNode> extends TreeProps<T> {
@@ -19,7 +20,7 @@ export interface DirectoryTreeProps<T extends BasicDataNode = DataNode> extends 
 }
 
 type DirectoryTreeCompoundedComponent = (<T extends BasicDataNode | DataNode = DataNode>(
-  props: React.PropsWithChildren<DirectoryTreeProps<T>> & React.RefAttributes<RcTree>,
+  props: React.PropsWithChildren<DirectoryTreeProps<T>> & React.RefAttributes<RcTreeRef>,
 ) => React.ReactElement) &
   Pick<React.FC, 'displayName'>;
 
@@ -40,7 +41,7 @@ function getTreeData({ treeData, children }: DirectoryTreeProps) {
   return treeData || convertTreeToData(children);
 }
 
-const DirectoryTree = React.forwardRef<RcTree, DirectoryTreeProps>((oriProps, ref) => {
+const DirectoryTree = React.forwardRef<RcTreeRef, DirectoryTreeProps>((oriProps, ref) => {
   const { defaultExpandAll, defaultExpandParent = true, defaultExpandedKeys, ...props } = oriProps;
 
   // Shift click usage

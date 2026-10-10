@@ -57,7 +57,7 @@ export interface OTPProps extends ComponentBaseProps,
   styles?: OTPStylesType
 }
 
-export interface OTPEmits {
+export type OTPEmits = {
   'change': (value: string) => void
   'input': (cells: string[]) => void
   'update:value': (value: string) => void

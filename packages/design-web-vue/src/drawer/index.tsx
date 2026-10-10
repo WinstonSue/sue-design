@@ -57,7 +57,7 @@ export interface DrawerProps
   focusable?: FocusableConfig
 }
 
-export interface DrawerEmits {
+export type DrawerEmits = {
   'update:open': (open: boolean) => void
   'afterOpenChange': (open: boolean) => void
   'close': (e: MouseEvent | KeyboardEvent) => void

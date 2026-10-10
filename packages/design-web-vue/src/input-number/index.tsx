@@ -63,11 +63,9 @@ export interface InputNumberStepContext {
   emitter: 'handler' | 'keyboard' | 'wheel'
 }
 
-export interface InputNumberProps
-  extends ComponentBaseProps,
-  Omit<VcInputNumberProps, 'class' | 'controls' | 'className' | 'style' | 'prefixCls' | 'classNames' | 'styles' | 'prefix' | 'suffix' | 'onChange' | 'onClick' | 'onInput' | 'onBeforeInput' | 'onBlur' | 'onCompositionEnd' | 'onCompositionStart' | 'onKeyDown' | 'onKeyUp' | 'onMouseDown' | 'onMouseEnter' | 'onPressEnter' | 'onMouseUp' | 'onMouseMove' | 'onFocus'>,
-  /* @vue-ignore */
-  InputNumberEmitsProps {
+export type InputNumberProps = ComponentBaseProps &
+  Omit<VcInputNumberProps, 'class' | 'controls' | 'className' | 'style' | 'prefixCls' | 'classNames' | 'styles' | 'prefix' | 'suffix' | 'onChange' | 'onClick' | 'onInput' | 'onBeforeInput' | 'onBlur' | 'onCompositionEnd' | 'onCompositionStart' | 'onKeyDown' | 'onKeyUp' | 'onMouseDown' | 'onMouseEnter' | 'onPressEnter' | 'onMouseUp' | 'onMouseMove' | 'onFocus' | 'onStep'> &
+  InputNumberEmitsProps & {
   size?: SizeType
   status?: InputStatus
   disabled?: boolean
@@ -86,7 +84,7 @@ export interface InputNumberProps
   type?: 'number' | 'text'
 }
 
-export interface InputNumberEmits {
+export type InputNumberEmits = {
   'change': (value: any) => void
   'update:value': (value: any) => void
   'input': (text: string) => void

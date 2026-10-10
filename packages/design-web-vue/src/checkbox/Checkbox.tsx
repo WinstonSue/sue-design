@@ -49,7 +49,7 @@ export interface AbstractCheckboxProps extends ComponentBaseProps {
   unCheckedValue?: CheckedValueType
 }
 
-export interface CheckboxEmits {
+export type CheckboxEmits = {
   'change': (checked: CheckboxChangeEvent) => void
   'update:checked': (checked: any) => void
   'update:value': (value: any) => void

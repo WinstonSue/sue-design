@@ -61,7 +61,7 @@ export type FormItemProps = BaseFormItemProps
     layout?: FormItemLayout
   }
 
-export interface FormItemEmits {
+export type FormItemEmits = {
 }
 export interface FormItemEmitsProps {
 }

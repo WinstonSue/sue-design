@@ -83,7 +83,7 @@ export interface SegmentedProps extends Omit<RCSegmentedProps, 'size' | 'options
   labelRender?: (option: SegmentedLabeledOption) => any
 }
 
-export interface SegmentedEmits {
+export type SegmentedEmits = {
   'change': (value: RcSegmentedValue) => void
   'update:value': (value: RcSegmentedValue) => void
 }

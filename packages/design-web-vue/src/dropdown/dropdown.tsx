@@ -99,7 +99,7 @@ export interface DropdownProps extends ComponentBaseProps,
   autoAdjustOverflow?: boolean | AdjustOverflow
 }
 
-export interface DropdownEmits {
+export type DropdownEmits = {
   'update:open': (open: boolean) => void
   'openChange': (open: boolean, info: { source: 'trigger' | 'menu' }) => void
   'menuClick': MenuEmits['click']

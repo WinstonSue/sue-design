@@ -23,7 +23,7 @@
 - `@sue/design-spec` 删除 `dist` 后再次 `pnpm --filter @sue/design-spec run build` **通过**，得到 `dist/index.js` 和 `dist/index.d.ts`。
 - `node scripts/acceptance/consume-tarballs.mjs`：四个 tarball 安装 **通过**。原生 ESM **通过**（Node 24.18.1）：根入口、`date-picker`、`date-picker/generatePicker`、`date-picker/locale/en_US`、`time-picker`、`time-picker/locale/en_US`、`calendar`、`pagination`。`Grid` 不在根入口。`renderToString` 渲染 Button 和 Pagination **通过**。
 - 第二次 `rm -rf dist && pnpm run build:esm`（`packages/design-web-react`）**通过**，不依赖上一次留在 `dist` 里的文件。picker 和 pagination 的 `es` 产物复制到 `dist/vendor`，相对导入写成明确文件。`react` / `react-dom` 仍是外部依赖。`@rc-component/overflow` 是直接依赖，所以内联 picker 里的裸导入能解析。`node --input-type=module -e "import './dist/date-picker/index.js'; import './dist/pagination/index.js'"` **通过**。`date-picker`、`time-picker`、`calendar`、`pagination` 和它们的 locale / `generatePicker` 是明确的 export 目标。
-- 同一条消费命令里的 `tsc -p tsconfig.json`（`skipLibCheck: false`、`strict: true`）**失败**，171 条。Vue 声明 141 条，主要是 `*Emits` 接口不满足 `EmitsOptions`。React 声明 28 条，包括没有扩展名的深层类型路径，以及 `ComponentProps` / namespace 对不上。`@rc-component/picker` 和 `@rc-component/image` 各 1 条上游声明错误。Node 18、20、22 仍未安装。
+- 同一条消费命令里的 `tsc -p tsconfig.json`（`skipLibCheck: false`、`strict: true`）**通过**。Vue 的 `*Emits` 改成了可赋给 `EmitsOptions` 的类型别名；冲突的 interface 继承改成交集。React 深层类型路径补了 `.js`，组件类型改为具名导出，不再把 CJS 默认导入当成组件。`@rc-component/picker` 和 `@rc-component/image` 的声明随包发布并补了上游不兼容处；tree 和 upload 的实例类型指向带 `"type": "module"` 的声明副本，避免 NodeNext 把默认导入看成模块命名空间。`react` / `react-dom` 仍是外部依赖。Node 18、20、22 仍未安装。
 
 ## 阶段 3：样式与缺陷
 
@@ -55,7 +55,7 @@
 - `pnpm run build`（`packages/*`）**通过**。React 这次构建之后，`dist/vendor` 仍在，Button 和 Pagination 的 `renderToString` **通过**。
 - `pnpm run typecheck` **失败**，停在 `@sue/cssinjs`：`useCacheToken.ts`、`useCSSVarRegister.ts`、`useStyleRegister.ts` 里 `style` 可能为 `null`，`warning.ts` 找不到 `process`。这几条不是这次 Grid / token / 入口改动引进的。因此根 `pnpm run check` 不能当绿：它会先死在 typecheck，后面的全量测试、浏览器、已经通过的 skill/build，以及仍失败的 tarball `tsc` 都还没走到。
 
-未通过：根 `pnpm run check`、`pnpm run typecheck`、消费侧 `skipLibCheck: false`。
+未通过：根 `pnpm run check`、`pnpm run typecheck`。消费侧 `skipLibCheck: false` 这一轮已通过。
 
 ## 版本
 
@@ -65,4 +65,4 @@
 
 - 没有 `npm publish` / `pnpm publish`。
 - 没有在本机跑 Node 18/20/22 的消费检查。CI 工作流 `.github/workflows/check.yml` 写了 22、24 的全量检查，以及 18/20/22/24 的 tarball 消费，但没有在 GitHub 上跑。
-- `artifacts/tarballs/` 是本地 pack 结果。Node 24 上的原生 ESM 和 SSR 已通过；`skipLibCheck: false` 仍失败，所以还不能当作完整消费验收通过。
+- `artifacts/tarballs/` 是本地 pack 结果。Node 24 上的原生 ESM、SSR 和 `skipLibCheck: false` 已通过。Node 18、20、22 仍未在本机执行。

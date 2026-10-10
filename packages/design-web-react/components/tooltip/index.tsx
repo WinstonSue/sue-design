@@ -1,5 +1,6 @@
 import * as React from 'react';
 import RcTooltip from '@rc-component/tooltip';
+import type { TooltipProps as RcTooltipProps, TooltipRef as RcTooltipRef } from '@rc-component/tooltip/lib/Tooltip';
 import type { BuildInPlacements } from '@rc-component/trigger';
 import { useControlledState } from '@rc-component/util';
 import { clsx } from 'clsx';
@@ -28,8 +29,6 @@ import useStyle from './style';
 import UniqueProvider from './UniqueProvider';
 import { parseColor } from './util';
 
-type RcTooltipProps = React.ComponentPropsWithoutRef<typeof RcTooltip>;
-type RcTooltipRef = React.ComponentRef<typeof RcTooltip>;
 type Placements = NonNullable<RcTooltipProps['builtinPlacements']>;
 
 export type { AdjustOverflow, PlacementsConfig };

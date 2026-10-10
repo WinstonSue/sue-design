@@ -21,7 +21,7 @@ export interface CopyBtnProps extends Omit<CopyConfig, 'onCopy'>,
   style?: CSSProperties
 }
 
-export interface CopyBtnEmits {
+export type CopyBtnEmits = {
   copy: (e: MouseEvent) => void
 }
 export interface CopyBtnEmitsProps {

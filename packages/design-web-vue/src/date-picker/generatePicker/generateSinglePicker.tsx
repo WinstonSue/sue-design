@@ -39,7 +39,7 @@ import {
 import SuffixIcon from './SuffixIcon'
 import useComponents from './useComponents'
 
-export interface DatePickerEmits<DateType = AnyObject> {
+export type DatePickerEmits<DateType = AnyObject> = {
   'change': (date: DateType | DateType[] | null, dateString: string | string[]) => void
   'update:value': (date: DateType | DateType[] | null) => void
   'calendarChange': (date: DateType | DateType[], dateString: string | string[], info: any) => void

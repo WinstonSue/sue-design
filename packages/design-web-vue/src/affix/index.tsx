@@ -36,7 +36,7 @@ export interface AffixProps extends ComponentBaseProps,
   target?: () => Window | HTMLElement | null
 }
 
-export interface AffixEmits {
+export type AffixEmits = {
   change: (affixed: boolean) => void
 }
 export interface AffixEmitsProps {

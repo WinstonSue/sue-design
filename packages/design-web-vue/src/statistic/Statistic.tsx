@@ -62,7 +62,7 @@ type StatisticRectProps = FormatConfig & ComponentBaseProps & {
 
 export type StatisticProps = StatisticRectProps
 
-export interface StatisticEmits {
+export type StatisticEmits = {
   mouseenter: (e: MouseEvent) => void
   mouseleave: (e: MouseEvent) => void
 }

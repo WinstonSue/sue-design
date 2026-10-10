@@ -101,7 +101,7 @@ export interface AutoCompleteProps extends
   popupRender?: (menu: VueNode) => any
 }
 
-export interface AutoCompleteEmits {
+export type AutoCompleteEmits = {
   'openChange': (open: boolean) => void
   'clear': NonNullable<VcSelectProps['onClear']>
   'keydown': NonNullable<VcSelectProps['onKeyDown']>
@@ -119,7 +119,7 @@ export interface AutoCompleteEmits {
   'focus': NonNullable<VcSelectProps['onFocus']>
   'popupScroll': NonNullable<VcSelectProps['onPopupScroll']>
   'select': NonNullable<VcSelectProps['onSelect']>
-  'search': NonNullable<VcSelectProps['onSearch']>
+  'search': (value: string) => void
 }
 export interface AutoCompleteEmitsProps {
   onOpenChange?: AutoCompleteEmits['openChange']

@@ -44,7 +44,7 @@ export interface CascaderPanelProps<
   /* @vue-ignore */
   CascaderPanelEmitsProps {}
 
-export interface CascaderPanelEmits {
+export type CascaderPanelEmits = {
   'change': NonNullable<VcCascaderProps['onChange']>
   'update:value': (value: any) => void
 }

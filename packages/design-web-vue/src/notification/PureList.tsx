@@ -1,4 +1,5 @@
-import type { CSSProperties, SlotsType, VueNode } from 'vue'
+import type { CSSProperties, SlotsType } from 'vue'
+import type { VueNode } from '../_util/type'
 import type { IconType, NotificationClassNamesType, NotificationPlacement } from './interface'
 import { NotificationList } from './core'
 import { clsx } from '../_util/core'

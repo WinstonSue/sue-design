@@ -1,4 +1,3 @@
-import type RcTree from '@rc-component/tree';
 import type { BasicDataNode, DataNode, EventDataNode } from '@rc-component/tree';
 import { TreeNode } from '@rc-component/tree';
 
@@ -24,8 +23,10 @@ export type {
 
 export type { BasicDataNode, DataNode, EventDataNode };
 
+type RcTreeRef = InstanceType<typeof import('@rc-component/tree').default>;
+
 type CompoundedComponent = (<T extends BasicDataNode | DataNode = DataNode>(
-  props: React.PropsWithChildren<TreeProps<T>> & React.RefAttributes<RcTree>,
+  props: React.PropsWithChildren<TreeProps<T>> & React.RefAttributes<RcTreeRef>,
 ) => React.ReactElement) & {
   TreeNode: typeof TreeNode;
   DirectoryTree: typeof DirectoryTree;

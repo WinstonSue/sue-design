@@ -70,7 +70,7 @@ export interface TagSlots {
   closeIcon?: () => any
 }
 
-export interface TagEmits {
+export type TagEmits = {
   close: (ev: MouseEvent) => void
 }
 export interface TagEmitsProps {

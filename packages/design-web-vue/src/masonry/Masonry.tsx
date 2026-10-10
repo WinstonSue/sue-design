@@ -69,7 +69,7 @@ export interface MasonryProps<T = any> extends ComponentBaseProps,
 
 }
 
-export interface MasonryEmits {
+export type MasonryEmits = {
   layoutChange: (sortInfo: { key: Key, column: number }[]) => void
 }
 export interface MasonryEmitsProps {

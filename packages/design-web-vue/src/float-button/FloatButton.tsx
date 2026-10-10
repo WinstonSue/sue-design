@@ -71,7 +71,7 @@ export interface FloatButtonSlots {
   tooltip?: () => any
 }
 
-export interface FloatButtonEmits {
+export type FloatButtonEmits = {
   click: (e: MouseEvent) => void
   mouseenter: (e: MouseEvent) => void
   mouseleave: (e: MouseEvent) => void

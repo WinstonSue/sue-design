@@ -36,9 +36,7 @@ export type PopoverClassNamesType = SemanticClassNamesType<PopoverProps, Popover
 
 export type PopoverStylesType = SemanticStylesType<PopoverProps, PopoverSemanticStyles>
 
-export interface PopoverProps extends TooltipProps,
-  /* @vue-ignore */
-  PopoverEmitsProps {
+export type PopoverProps = TooltipProps & PopoverEmitsProps & {
   title?: VueNode
   content?: VueNode
   classes?: PopoverClassNamesType
@@ -48,7 +46,7 @@ export interface PopoverProps extends TooltipProps,
 export interface PopoverRef extends TooltipRef {
 
 }
-export interface PopoverEmits extends TooltipEmits {
+export type PopoverEmits = TooltipEmits & {
   openChange: (open: boolean, e?: MouseEvent | KeyboardEvent) => void
 }
 export interface PopoverEmitsProps {

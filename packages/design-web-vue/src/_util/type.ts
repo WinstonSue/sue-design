@@ -14,8 +14,7 @@ export type EmitsArrToEvent<T extends Record<string, any>> = {
 
 export type EmitsType<T extends Record<string, any>> = EmitsArrToEvent<T>
 
-export interface EmptyEmit {
-}
+export type EmptyEmit = Record<string, ((...args: any[]) => any) | null>
 export type SlotsDefineType<T extends Record<string, any> = Record<string, any>> = {
   default?: () => any
 } & T

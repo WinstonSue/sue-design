@@ -109,7 +109,7 @@ export interface TooltipProps extends TriggerCommonApi,
   unique?: boolean
 }
 
-export interface TooltipEmits {
+export type TooltipEmits = {
   'openChange': (open: boolean) => void
   'update:open': (open: boolean) => void
 }

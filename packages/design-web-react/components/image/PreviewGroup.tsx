@@ -8,7 +8,7 @@ import { clsx } from 'clsx';
 import type { ImageProps, ImageSemanticAllType, PreviewConfig } from '.';
 import type { MaskType } from '../_util/hooks';
 import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
-import type { GetProps } from '../_util/type';
+import type { PreviewGroupProps as RcPreviewGroupProps } from '@rc-component/image/lib/PreviewGroup';
 import { useComponentConfig } from '../config-provider/context';
 import useCSSVarCls from '../config-provider/hooks/useCSSVarCls';
 import useMergedPreviewConfig from './hooks/useMergedPreviewConfig';
@@ -26,8 +26,6 @@ export const icons = {
   flipX: <SueIcon icon={ArrowLeftRight} />,
   flipY: <SueIcon icon={ArrowLeftRight} rotate={90} />,
 };
-
-type RcPreviewGroupProps = GetProps<typeof RcImage.PreviewGroup>;
 
 type OriginPreviewConfig = Omit<
   NonNullable<Exclude<RcPreviewGroupProps['preview'], boolean>>,

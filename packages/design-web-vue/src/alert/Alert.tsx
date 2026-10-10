@@ -79,7 +79,7 @@ export type AlertSlots = SlotsDefineType<{
   title?: () => any
 }>
 
-export interface AlertEmits {
+export type AlertEmits = {
   /** Callback when close Alert */
   close: (e: any) => any
   mouseenter: (e: any) => any

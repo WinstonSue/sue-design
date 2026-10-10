@@ -100,7 +100,7 @@ export interface FormProps extends ComponentBaseProps,
   tooltip?: FormTooltipProps
 }
 
-export interface FormEmits {
+export type FormEmits = {
   finish: (values: Record<string, any>) => void
   finishFailed: (errorInfo: ValidateErrorEntity) => void
   submit: (e: Event) => void

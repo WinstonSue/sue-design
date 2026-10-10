@@ -88,7 +88,7 @@ export interface TextAreaProps
   showCount?: InputProps['showCount']
 }
 
-export interface TextAreaEmits {
+export type TextAreaEmits = {
   'pressEnter': NonNullable<VcTextAreaProps['onPressEnter']>
   'change': NonNullable<VcTextAreaProps['onChange']>
   'focus': (e: FocusEvent) => void

@@ -122,7 +122,7 @@ export type ColorPickerProps
     'getPopupContainer' | 'autoAdjustOverflow' | 'destroyOnHidden'
   >
 
-export interface ColorPickerEmits {
+export type ColorPickerEmits = {
   'change': (value: AggregationColor, css: string) => void
   'clear': () => void
   'changeComplete': (value: AggregationColor) => void

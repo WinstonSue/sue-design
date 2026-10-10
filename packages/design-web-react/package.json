@@ -138,7 +138,7 @@
     "test:browser": "playwright test",
     "build": "pnpm run build:esm && pnpm run build:vite:parallel && pnpm run build:p",
     "build:p": "pnpm run build:style",
-    "build:esm": "tsdown --logLevel warn && node ./scripts/fix-inlined-esm.mjs",
+    "build:esm": "tsdown --logLevel warn && node ./scripts/fix-inlined-esm.mjs && node ./scripts/fix-published-types.mjs",
     "build:with-locales": "run-p --max-parallel 1 --print-name build:with-locales:esm build:with-locales:umd",
     "build:with-locales:esm": "cross-env WITH_LOCALES_FORMAT=es vite build --config ./vite.with-locales.config.ts",
     "build:with-locales:umd": "cross-env WITH_LOCALES_FORMAT=umd vite build --config ./vite.with-locales.config.ts",

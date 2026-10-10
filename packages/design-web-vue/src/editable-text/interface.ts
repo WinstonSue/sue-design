@@ -98,7 +98,7 @@ export interface EditableTextSlots {
   default?: () => any
 }
 
-export interface EditableTextBaseEmits {
+export type EditableTextBaseEmits = {
   'click': (e: MouseEvent) => void
   'expand': (expanded: boolean, e: MouseEvent) => void
   'copy': (e?: MouseEvent) => void

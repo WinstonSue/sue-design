@@ -172,7 +172,7 @@ type InternalMenuProps = MenuProps
     collapsedWidth?: string | number
   }
 
-export interface MenuEmits {
+export type MenuEmits = {
   'click': (info: MenuInfo) => void
   'select': (info: SelectInfo) => void
   'deselect': (info: SelectInfo) => void

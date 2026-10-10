@@ -81,7 +81,7 @@ export interface CollapseProps extends
   items?: CollapseItemType[]
 }
 
-export interface CollapseEmits {
+export type CollapseEmits = {
   change: (key: string[]) => void
 }
 export interface CollapseEmitsProps {

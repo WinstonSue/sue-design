@@ -76,7 +76,7 @@ export interface SearchProps extends Omit<BaseInputProps, 'class' | 'style' | 'r
   styles?: InputSearchStylesType
 }
 
-export interface SearchEmits extends BaseInputEmits {
+export type SearchEmits = BaseInputEmits & {
   search: (value: string, event?: Event | MouseEvent | KeyboardEvent, info?: { source?: 'clear' | 'input' }) => void
 }
 export interface SearchEmitsProps {

@@ -82,7 +82,7 @@ export interface FloatButtonGroupSlots {
   icon?: () => any
 }
 
-export interface FloatButtonGroupEmits {
+export type FloatButtonGroupEmits = {
   'openChange': (open: boolean) => void
   'update:open': (open: boolean) => void
   'click': (e: MouseEvent) => void

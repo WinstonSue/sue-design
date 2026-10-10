@@ -3,6 +3,7 @@ import { Star } from 'lucide-react'
 import * as React from 'react';
 
 import RcRate from '@rc-component/rate';
+import type { RateProps as RcRateProps, RateRef } from '@rc-component/rate/lib/Rate';
 import { clsx } from 'clsx';
 
 import { isPlainObject } from '../_util/is';
@@ -14,8 +15,6 @@ import Tooltip from '../tooltip';
 import type { TooltipProps } from '../tooltip';
 import useStyle from './style';
 
-type RateRef = React.ComponentRef<typeof RcRate>;
-type RcRateProps = React.ComponentPropsWithoutRef<typeof RcRate>;
 type RcCharacterRender = NonNullable<RcRateProps['characterRender']>;
 
 export interface RateProps extends RcRateProps {

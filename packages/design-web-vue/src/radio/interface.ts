@@ -23,7 +23,7 @@ export interface RadioGroupProps extends AbstractCheckboxGroupProps {
   'onUpdate:value'?: (value: any) => void
 }
 
-export interface RadioGroupEmits {
+export type RadioGroupEmits = {
   'change': (e: RadioChangeEvent) => void
   'mouseenter': (e: MouseEvent) => void
   'mouseleave': (e: MouseEvent) => void
@@ -81,7 +81,7 @@ export interface RadioProps extends AbstractCheckboxProps {
   styles?: RadioStylesType
 }
 
-export interface RadioEmits extends CheckboxEmits {
+export type RadioEmits = CheckboxEmits & {
 
 }
 

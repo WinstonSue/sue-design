@@ -21,7 +21,7 @@ export interface DirectoryTreeProps<T extends BasicDataNode = DataNode> extends 
   expandAction?: ExpandAction
 }
 
-export interface DirectoryTreeEmits extends TreeEmits {
+export type DirectoryTreeEmits = TreeEmits & {
 
 }
 export type DirectoryTreeEmitsProps = {

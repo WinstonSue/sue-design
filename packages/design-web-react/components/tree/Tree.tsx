@@ -6,6 +6,8 @@ import React from 'react';
 import type { CSSMotionProps } from '@rc-component/motion';
 import type { BasicDataNode, DataNode, TreeProps as RcTreeProps } from '@rc-component/tree';
 import RcTree from '@rc-component/tree';
+
+type RcTreeRef = InstanceType<typeof import('@rc-component/tree').default>;
 import { clsx } from 'clsx';
 
 import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
@@ -190,7 +192,7 @@ export interface TreeProps<T extends BasicDataNode = DataNode>
   blockNode?: boolean;
 }
 
-const Tree = React.forwardRef<RcTree, TreeProps>((props, ref) => {
+const Tree = React.forwardRef<RcTreeRef, TreeProps>((props, ref) => {
   const {
     getPrefixCls,
     direction,

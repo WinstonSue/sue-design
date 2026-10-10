@@ -98,7 +98,7 @@ export interface MentionProps extends
   disabled?: boolean
 }
 
-export interface MentionsEmits {
+export type MentionsEmits = {
   'focus': (event: FocusEvent) => void
   'blur': (event: FocusEvent) => void
   'change': (value: string) => void

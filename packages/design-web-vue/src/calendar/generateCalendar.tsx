@@ -105,7 +105,7 @@ export interface CalendarSlots {
   [key: string]: any
 }
 
-export interface CalendarEmits<DateType = AnyObject> {
+export type CalendarEmits<DateType = AnyObject> = {
   'change': (date: DateType) => void
   'update:value': (date: DateType) => void
   'panelChange': (date: DateType, mode: CalendarMode) => void

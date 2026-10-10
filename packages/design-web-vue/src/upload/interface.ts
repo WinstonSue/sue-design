@@ -168,7 +168,7 @@ export interface UploadProps<T = any> {
 // progress: VcUploadProps['onProgress']
 // mouseenter: VcUploadProps['onMouseEnter']
 // mouseleave: VcUploadProps['onMouseLeave']
-export interface UploadEmits<T = any> {
+export type UploadEmits<T = any> = {
   'change': (info: UploadChangeParam<UploadFile<T>>) => void
   'drop': (event: DragEvent) => void
   // 'preview': (file: UploadFile<T>) => void
@@ -226,7 +226,7 @@ export interface UploadListProps<T = any> {
   onDownload?: (file: UploadFile<T>) => void
 }
 
-export interface UploadListEmits {
+export type UploadListEmits = {
 }
 
 export interface UploadListSlots<T = any> {

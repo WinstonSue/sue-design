@@ -78,7 +78,7 @@ export interface SwitchProps extends ComponentBaseProps,
   styles?: SwitchStylesType
 }
 
-export interface SwitchEmits {
+export type SwitchEmits = {
   'change': SwitchChangeEventHandler
   'click': SwitchClickEventHandler
   'update:checked': (checked: CheckedValueType) => void

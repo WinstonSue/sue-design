@@ -62,7 +62,7 @@ export interface SiderProps extends
   theme?: SiderTheme
 }
 
-export interface SiderEmits {
+export type SiderEmits = {
   'collapse': (collapsed: boolean, type: CollapseType) => void
   'update:collapsed': (collapsed: boolean) => void
   'breakpoint': (broken: boolean) => void

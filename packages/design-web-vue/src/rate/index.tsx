@@ -34,7 +34,7 @@ export interface RateProps extends Omit<
   tooltips?: (TooltipProps | string)[]
 }
 
-export interface RateEmits {
+export type RateEmits = {
   'update:value': (value: number) => void
   'change': (value: number) => void
   'hoverChange': (value: number) => void

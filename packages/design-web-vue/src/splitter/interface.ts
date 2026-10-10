@@ -74,7 +74,7 @@ export interface SplitterProps extends ComponentBaseProps {
   lazy?: boolean
 }
 
-export interface SplitterEmits {
+export type SplitterEmits = {
   // 'resizeStart': (sizes: number[]) => void
   // 'resize': (sizes: number[]) => void
   // 'resizeEnd': (sizes: number[]) => void

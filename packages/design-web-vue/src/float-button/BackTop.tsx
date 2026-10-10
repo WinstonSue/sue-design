@@ -25,7 +25,7 @@ export interface BackTopProps extends Omit<FloatButtonProps, 'target'>, Componen
   duration?: number
 }
 
-export interface BackTopEmits {
+export type BackTopEmits = {
   click: (e: MouseEvent) => void
 }
 export interface BackTopEmitsProps {

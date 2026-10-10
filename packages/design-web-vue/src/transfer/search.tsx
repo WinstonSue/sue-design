@@ -14,7 +14,7 @@ export interface TransferSearchProps extends
   disabled?: boolean
 }
 
-export interface TransferSearchEmits {
+export type TransferSearchEmits = {
   change: (e: Event) => void
   clear: () => void
 }

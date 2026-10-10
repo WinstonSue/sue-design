@@ -24,7 +24,7 @@ export interface CheckableTagProps extends ComponentBaseProps,
   disabled?: boolean
 }
 
-export interface CheckableTagEmits {
+export type CheckableTagEmits = {
   'change': (checked: boolean) => void
   'update:checked': (checked: boolean) => void
   'click': (e: MouseEvent) => void

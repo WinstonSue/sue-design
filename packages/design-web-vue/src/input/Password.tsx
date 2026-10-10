@@ -27,7 +27,7 @@ export interface PasswordProps extends Omit<BaseInputProps, 'type'>,
   iconVisible?: boolean
 }
 
-export interface PasswordEmits extends BaseInputEmits {
+export type PasswordEmits = BaseInputEmits & {
   'update:iconVisible': (visible: boolean) => void
 }
 export interface PasswordEmitsProps {

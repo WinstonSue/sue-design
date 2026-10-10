@@ -78,7 +78,7 @@ export interface PaginationConfig extends Omit<PaginationProps, 'rootClass'> {
   position?: PaginationPosition
 }
 
-export interface PaginationEmits {
+export type PaginationEmits = {
   'change': (page: number, pageSize: number) => void
   'showSizeChange': (current: number, size: number) => void
   'update:current': (page: number) => void

@@ -157,7 +157,7 @@ export interface TreeSelectProps<ValueType = any, OptionType extends DataNode = 
   variant?: Variant
 }
 
-export interface TreeSelectEmits {
+export type TreeSelectEmits = {
   'focus': (e: FocusEvent) => void
   'blur': (e: FocusEvent) => void
   'openChange': (open: boolean) => void
@@ -168,7 +168,7 @@ export interface TreeSelectEmits {
   'update:value': (value: any) => void
   'deselect': NonNullable<VcTreeSelectProps['onDeselect']>
   'popupScroll': NonNullable<VcTreeSelectProps['onPopupScroll']>
-  'search': NonNullable<VcTreeSelectProps['onSearch']>
+  'search': (value: string) => void
 }
 export interface TreeSelectEmitsProps {
   onFocus?: TreeSelectEmits['focus']

@@ -51,6 +51,6 @@ export interface QRCodeSlots {
   statusRender?: (info: StatusRenderInfo) => any
 }
 
-export interface QRCodeEmits {
+export type QRCodeEmits = {
   refresh: () => void
 }

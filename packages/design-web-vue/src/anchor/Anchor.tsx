@@ -78,7 +78,7 @@ export interface AnchorProps extends ComponentBaseProps,
   replace?: boolean
 }
 
-export interface AnchorEmits {
+export type AnchorEmits = {
   click: (e: MouseEvent, link: { title: VNodeChild, href: string }) => any
   change: (currentActiveLink: string) => any
 }

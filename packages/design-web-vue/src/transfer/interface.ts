@@ -122,10 +122,21 @@ export interface TransferSemanticStyles {
 
 export type TransferClassNamesType = SemanticClassNamesType<
   TransferProps,
-  TransferSemanticClassNames
+  Omit<TransferSemanticClassNames, 'source' | 'target'>,
+  {
+    source?: TransferSectionSemanticClassNames
+    target?: TransferSectionSemanticClassNames
+  }
 >
 
-export type TransferStylesType = SemanticStylesType<TransferProps, TransferSemanticStyles>
+export type TransferStylesType = SemanticStylesType<
+  TransferProps,
+  Omit<TransferSemanticStyles, 'source' | 'target'>,
+  {
+    source?: TransferSectionSemanticStyles
+    target?: TransferSectionSemanticStyles
+  }
+>
 
 export interface TransferListProps<RecordType> extends TransferLocale {
   prefixCls: string
@@ -201,7 +212,7 @@ export interface TransferProps<RecordType = any> extends ComponentBaseProps {
   selectionsIcon?: VueNode
 }
 
-export interface TransferEmits {
+export type TransferEmits = {
   'change': (targetKeys: TransferKey[], direction: TransferDirection, moveKeys: TransferKey[]) => void
   'selectChange': (sourceSelectedKeys: TransferKey[], targetSelectedKeys: TransferKey[]) => void
   'search': (direction: TransferDirection, value: string) => void

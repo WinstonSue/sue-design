@@ -176,6 +176,6 @@ export interface ConfigProviderSlots {
   [key: string]: any
 }
 
-export interface ConfigProviderEmits {
+export type ConfigProviderEmits = {
   [key: string]: any
 }

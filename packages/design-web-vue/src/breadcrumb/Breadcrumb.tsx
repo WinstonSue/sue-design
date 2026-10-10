@@ -99,7 +99,7 @@ export interface BreadcrumbProps<T extends AnyObject = AnyObject> extends
   menuExtraRender?: (params: { item: ItemType, index: number, menu: MenuItem }) => any
 }
 
-export interface BreadcrumbEmits {
+export type BreadcrumbEmits = {
   clickItem: (item: ItemType, event: MouseEvent) => void
   [keys: string]: (...args: any[]) => any
 }

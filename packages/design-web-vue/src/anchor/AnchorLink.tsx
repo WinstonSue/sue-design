@@ -18,7 +18,7 @@ export interface AnchorLinkBaseProps extends ComponentBaseProps {
   targetOffset?: number
 }
 
-export interface AnchorLinkEmits {
+export type AnchorLinkEmits = {
   click: (e: MouseEvent, params: { title: any, href: any }) => any
 }
 

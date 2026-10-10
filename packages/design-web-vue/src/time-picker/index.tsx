@@ -89,7 +89,7 @@ export interface TimeRangePickerProps extends BaseTimeRangePickerProps,
   /* @vue-ignore */
   Omit<TimeRangePickerEmitsProps, keyof BaseTimeRangePickerProps> {}
 
-export interface TimeRangePickerEmits<DateType = AnyObject> {
+export type TimeRangePickerEmits<DateType = AnyObject> = {
   'change': (dates: DateType[] | null, dateStrings: [string, string]) => void
   'update:value': (dates: DateType[] | null) => void
   'calendarChange': (dates: DateType[], dateStrings: [string, string], info: any) => void
@@ -193,7 +193,7 @@ export interface TimePickerSlots {
   [key: string]: any
 }
 
-export interface TimePickerEmits<DateType = AnyObject> {
+export type TimePickerEmits<DateType = AnyObject> = {
   'change': (date: DateType | DateType[] | null, dateString: string | string[]) => void
   'update:value': (date: DateType | DateType[] | null) => void
   'calendarChange': (date: DateType | DateType[], dateString: string | string[], info: any) => void

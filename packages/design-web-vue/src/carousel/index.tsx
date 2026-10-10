@@ -35,7 +35,7 @@ export interface CarouselSlots {
   nextArrow: () => any
 }
 
-export interface CarouselEmits {
+export type CarouselEmits = {
   init: NonNullable<Settings['onInit']>
   reInit: NonNullable<Settings['onReInit']>
   edge: NonNullable<Settings['onEdge']>

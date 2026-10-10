@@ -59,7 +59,7 @@ export interface PortalWrapperProps {
   wrapperClassName?: string
   forceRender?: boolean
 }
-interface PortalWrapperEmits {
+type PortalWrapperEmits = {
   [key: string]: any
 }
 

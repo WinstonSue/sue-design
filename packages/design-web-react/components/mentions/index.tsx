@@ -1,6 +1,7 @@
 import * as React from 'react';
 import RcMentions from '@rc-component/mentions';
 import type { MentionsProps as RcMentionsProps } from '@rc-component/mentions';
+import type { MentionsRef as RcMentionsRef } from '@rc-component/mentions/lib/Mentions';
 import { composeRef } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -31,7 +32,6 @@ function loadingFilterOption() {
 export type MentionPlacement = 'top' | 'bottom';
 
 export type MentionsOptionProps = NonNullable<RcMentionsProps['options']>[number];
-type RcMentionsRef = React.ComponentRef<typeof RcMentions>;
 
 export type MentionSemanticType = {
   classNames?: {

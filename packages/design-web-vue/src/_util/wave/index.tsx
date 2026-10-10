@@ -17,7 +17,7 @@ export interface WaveProps extends
   colorSource?: WaveColorSource
 }
 
-export interface WaveEmits {
+export type WaveEmits = {
 }
 export interface WaveEmitsProps {
 }

@@ -51,7 +51,7 @@ import type { SpinProps } from '../spin'
 import type { SplitterProps } from '../splitter'
 import type { StatisticProps } from '../statistic'
 import type { SwitchProps } from '../switch'
-import type { TableProps } from '../table'
+import type { ColumnType, TableProps } from '../table'
 import type { TabsProps } from '../tabs'
 import type { TagProps } from '../tag'
 import type { AliasToken, MapToken, OverrideToken, SeedToken } from '../theme/interface'
@@ -351,7 +351,6 @@ export type TabsConfig = ComponentStyleConfig
   & Pick<
     TabsProps,
     | 'indicator'
-    | 'indicatorSize'
     | 'more'
     | 'moreIcon'
     | 'addIcon'
@@ -359,6 +358,9 @@ export type TabsConfig = ComponentStyleConfig
     | 'classes'
     | 'styles'
   >
+  & {
+    indicatorSize?: number | ((origin: number) => number)
+  }
 
 export type SelectConfig = ComponentStyleConfig
   & Pick<SelectProps, 'showSearch' | 'variant' | 'classes' | 'styles' | 'allowClear' | 'suffixIcon' | 'removeIcon'>
@@ -441,7 +443,7 @@ export interface TableConfig<RecordType extends AnyObject = AnyObject>
   bodyCell?: TableProps['bodyCell']
   headerCell?: TableProps['headerCell']
   /** Default props applied to every column (ant-design 6.4.0 #57545). */
-  column?: TableProps<RecordType>['column']
+  column?: Partial<ColumnType<RecordType>>
 }
 
 export type RibbonConfig = ComponentStyleConfig & Pick<RibbonProps, 'classes' | 'styles'>

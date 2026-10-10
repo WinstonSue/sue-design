@@ -84,7 +84,7 @@ export interface BaseTabsProps extends ComponentBaseProps {
   items?: Tab[]
 }
 
-export interface TabsEmits {
+export type TabsEmits = {
   'edit': (e: MouseEvent | KeyboardEvent | string, action: 'add' | 'remove') => void
   'change': NonNullable<VcTabsProps['onChange']>
   'tabClick': NonNullable<VcTabsProps['onTabClick']>

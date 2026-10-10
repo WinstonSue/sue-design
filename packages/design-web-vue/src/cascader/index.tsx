@@ -185,11 +185,11 @@ export interface CascaderSlots {
   default?: () => any
 }
 
-export interface CascaderEmits {
+export type CascaderEmits = {
   'openChange': (visible: boolean) => void
   'change': NonNullable<VcCascaderProps['onChange']>
   'update:value': (value: any) => void
-  'search': NonNullable<VcCascaderProps['onSearch']>
+  'search': (value: string) => void
 }
 export interface CascaderEmitsProps {
   onOpenChange?: CascaderEmits['openChange']

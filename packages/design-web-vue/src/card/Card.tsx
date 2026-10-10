@@ -74,7 +74,7 @@ export interface CardProps extends ComponentBaseProps,
   variant?: 'borderless' | 'outlined'
 }
 
-export interface CardEmits {
+export type CardEmits = {
   'tabChange': (key: string) => void
   'update:activeTabKey': (key: string) => void
 }

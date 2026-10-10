@@ -45,7 +45,7 @@ export interface CheckableTagGroupRef {
   nativeElement: HTMLDivElement
 }
 
-export interface CheckableTagGroupEmits<CheckableTagValue = CheckableTagDefaultValue> {
+export type CheckableTagGroupEmits<CheckableTagValue = CheckableTagDefaultValue> = {
   'change': (value: CheckableTagValue | CheckableTagValue[] | null) => void
   'update:value': (value: CheckableTagValue | CheckableTagValue[] | null) => void
 }
@@ -54,9 +54,7 @@ export interface CheckableTagGroupEmitsProps<CheckableTagValue = CheckableTagDef
   'onUpdate:value'?: CheckableTagGroupEmits<CheckableTagValue>['update:value']
 }
 
-interface InternalCheckableTagGroupProps extends CheckableTagGroupProps,
-  /* @vue-ignore */
-  CheckableTagGroupEmitsProps {}
+type InternalCheckableTagGroupProps = CheckableTagGroupProps & CheckableTagGroupEmitsProps
 
 const CheckableTagGroup = defineComponent<
   InternalCheckableTagGroupProps,

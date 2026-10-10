@@ -106,7 +106,7 @@ export interface ModalProps extends ModalCommonProps {
   focusable?: FocusableConfig
 }
 
-export interface ModalEmits {
+export type ModalEmits = {
   /** Specify a function that will be called when a user clicks mask, close button on top right, or presses Esc key */
   'cancel': (e: MouseEvent | KeyboardEvent) => void
   'update:open': (open: boolean) => void

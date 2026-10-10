@@ -73,7 +73,7 @@ export interface TourProps extends ComponentBaseProps, Omit<
   // style?: CSSProperties
 }
 
-export interface TourEmits {
+export type TourEmits = {
   'change': (current: number) => void
   'close': (current: number) => void
   'finish': () => void

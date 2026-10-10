@@ -195,7 +195,7 @@ export interface InternalTableProps<RecordType = AnyObject> extends TableProps<R
   _renderTimes: number
 }
 
-export interface TableEmits<RecordType = AnyObject> {
+export type TableEmits<RecordType = AnyObject> = {
   'change': (
     pagination: TablePaginationConfig,
     filters: Record<string, FilterValue | null>,

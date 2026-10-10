@@ -43,7 +43,7 @@ export interface AvatarProps extends ComponentBaseProps,
   onError?: () => boolean
 }
 
-export interface AvatarEmits {
+export type AvatarEmits = {
   click: (e: MouseEvent) => void
 
   // error: () => boolean

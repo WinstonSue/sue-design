@@ -31,9 +31,8 @@ export type PopconfirmClassNamesType = SemanticClassNamesType<
 
 export type PopconfirmStylesType = SemanticStylesType<PopconfirmProps, PopconfirmSemanticStyles>
 
-export interface PopconfirmProps extends Omit<PopoverProps, 'title' | 'content' | 'classes' | 'styles'>,
-  /* @vue-ignore */
-  PopconfirmEmitsProps {
+export type PopconfirmProps = Omit<PopoverProps, 'title' | 'content' | 'classes' | 'styles'> &
+  PopconfirmEmitsProps & {
   title?: VueNode
   description?: VueNode
   disabled?: boolean
@@ -51,7 +50,7 @@ export interface PopconfirmProps extends Omit<PopoverProps, 'title' | 'content' 
 
 export interface PopconfirmRef extends TooltipRef {}
 
-export interface PopconfirmEmits extends TooltipEmits {
+export type PopconfirmEmits = TooltipEmits & {
   openChange: (open: boolean, e?: MouseEvent | KeyboardEvent) => void
   confirm: (e?: MouseEvent) => void
   cancel: (e?: MouseEvent) => void

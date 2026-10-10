@@ -49,7 +49,7 @@ export type TabsSemanticType = {
 export type TabsSemanticAllType = GenerateSemantic<TabsSemanticType, TabsProps>;
 
 export interface TabsRef {
-  nativeElement: React.ComponentRef<typeof RcTabs> | null;
+  nativeElement: HTMLDivElement | null;
 }
 
 export interface TabsProps

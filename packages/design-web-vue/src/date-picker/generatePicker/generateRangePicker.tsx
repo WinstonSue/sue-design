@@ -29,7 +29,7 @@ import { TIME } from './constant'
 import SuffixIcon from './SuffixIcon'
 import useComponents from './useComponents'
 
-export interface RangePickerEmits<DateType = AnyObject> {
+export type RangePickerEmits<DateType = AnyObject> = {
   'change': (dates: DateType[] | null, dateStrings: [string, string]) => void
   'update:value': (dates: DateType[] | null) => void
   'calendarChange': (dates: DateType[], dateStrings: [string, string], info: any) => void

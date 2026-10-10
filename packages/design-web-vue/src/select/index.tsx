@@ -181,7 +181,7 @@ const omitKeys = [
   'notFoundContent',
 ]
 
-export interface SelectEmits {
+export type SelectEmits = {
   'openChange': (open: boolean) => void
   'clear': NonNullable<VcSelectProps['onClear']>
   'keydown': NonNullable<VcSelectProps['onKeyDown']>

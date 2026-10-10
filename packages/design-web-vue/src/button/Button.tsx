@@ -133,7 +133,7 @@ const ButtonTypeMap: Partial<Record<ButtonType, ColorVariantPairType>> = {
   text: ['default', 'text'],
 }
 
-export interface ButtonEmits {
+export type ButtonEmits = {
   click: (e: MouseEvent) => void
 }
 

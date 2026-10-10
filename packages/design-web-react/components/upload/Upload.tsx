@@ -28,13 +28,15 @@ export const LIST_IGNORE = `__LIST_IGNORE_${Date.now()}__`;
 
 export type { UploadProps };
 
+type RcUploadInstance = InstanceType<typeof import('@rc-component/upload').default>;
+
 export interface UploadRef<T = any> {
   onBatchStart: RcUploadProps['onBatchStart'];
   onSuccess: (response: any, file: RcFile, xhr: any) => void;
   onProgress: (e: { percent: number }, file: RcFile) => void;
   onError: (error: Error, response: any, file: RcFile) => void;
   fileList: UploadFile<T>[];
-  upload: RcUpload | null;
+  upload: RcUploadInstance | null;
   /**
    * Get native element for wrapping upload
    * @since 5.17.0
@@ -91,7 +93,7 @@ const InternalUpload: React.ForwardRefRenderFunction<UploadRef, UploadProps> = (
   const mergedFileList = internalFileList || [];
   const [dragState, setDragState] = React.useState<string>('drop');
 
-  const uploadRef = React.useRef<RcUpload>(null);
+  const uploadRef = React.useRef<RcUploadInstance>(null);
   const wrapRef = React.useRef<HTMLSpanElement>(null);
 
   if (process.env.NODE_ENV !== 'production') {

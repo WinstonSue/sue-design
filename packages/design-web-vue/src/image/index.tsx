@@ -86,7 +86,7 @@ export interface ImageProps extends Omit<
   rootClass?: string
 }
 
-export interface ImageEmits {
+export type ImageEmits = {
   error: NonNullable<VcImageProps['onError']>
   click: NonNullable<VcImageProps['onClick']>
 }

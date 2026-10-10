@@ -41,7 +41,7 @@ export interface CheckboxGroupProps extends AbstractCheckboxGroupProps,
   'onUpdate:value'?: (value: any[]) => void
 }
 
-export interface CheckboxGroupEmits {
+export type CheckboxGroupEmits = {
   'change': (checkedValue: any[]) => void
 }
 export interface CheckboxGroupEmitsProps {

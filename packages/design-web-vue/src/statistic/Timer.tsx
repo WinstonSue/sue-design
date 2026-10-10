@@ -16,7 +16,7 @@ export type StatisticTimerProps = FormatConfig & StatisticProps & {
   format?: string
 }
 
-export interface StatisticTimeEmits {
+export type StatisticTimeEmits = {
   /**
    * Only to be called when the type is `countdown`.
    */
