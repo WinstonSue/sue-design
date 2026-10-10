@@ -190,6 +190,7 @@ const Statistic = defineComponent<
         <div
           {...restProps}
           ref={internalRef}
+          role={props.role}
           class={cls}
           style={[mergedStyles.value.root, contextStyle.value, (attrs as any).style]}
           onMouseenter={handleMouseEnter}

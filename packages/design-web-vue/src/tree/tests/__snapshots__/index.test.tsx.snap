@@ -22,7 +22,7 @@ exports[`tree > icon and switcherIcon of Tree with showLine should render correc
             <!----></span>
           </div>
           <div role="treeitem" id="test-id-0-2" aria-selected="false" aria-disabled="false" class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last" draggable="false" aria-expanded="false"><span aria-hidden="true" class="sue-tree-indent"></span>
-            <!----><span class="sue-tree-switcher sue-tree-switcher_close"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-plus lucide-plus-square sue-icon sue-tree-switcher-line-icon" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M8 12h8"></path><path d="M12 8v8"></path></svg></span>
+            <!----><span class="sue-tree-switcher sue-tree-switcher_close"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-plus lucide-plus-square sue-icon sue-tree-switcher-line-icon" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M8 12h8"></path><path d="M12 8v8"></path></svg></span>
             <!----><span title="---" class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"><span class="sue-tree-iconEle sue-tree-icon__close"></span><span class="sue-tree-title">---</span>
             <!----></span>
           </div>
@@ -48,7 +48,7 @@ exports[`tree > showLine is object type should render correctly 1`] = `
       <div>
         <div style="display: flex; flex-direction: column;" class="sue-tree-list-holder-inner">
           <div role="treeitem" id="test-id-0-0" aria-selected="false" aria-disabled="false" class="sue-tree-treenode sue-tree-treenode-switcher-close sue-tree-treenode-leaf-last" draggable="false" aria-expanded="false"><span aria-hidden="true" class="sue-tree-indent"></span>
-            <!----><span class="sue-tree-switcher sue-tree-switcher_close"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-plus lucide-plus-square sue-icon sue-tree-switcher-line-icon" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M8 12h8"></path><path d="M12 8v8"></path></svg></span>
+            <!----><span class="sue-tree-switcher sue-tree-switcher_close"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-plus lucide-plus-square sue-icon sue-tree-switcher-line-icon" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M8 12h8"></path><path d="M12 8v8"></path></svg></span>
             <!----><span title="parent 1" class="sue-tree-node-content-wrapper sue-tree-node-content-wrapper-close"><!----><span class="sue-tree-title">parent 1</span>
             <!----></span>
           </div>

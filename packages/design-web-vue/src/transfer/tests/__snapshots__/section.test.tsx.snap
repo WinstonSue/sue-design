@@ -27,13 +27,13 @@ exports[`transfer.Section > should render correctly 1`] = `
       class="lucide lucide-chevron-down sue-icon sue-dropdown-trigger"
       disabled="false"
       fill="none"
-      height="1em"
+      height="24"
       stroke="currentColor"
       stroke-linecap="round"
       stroke-linejoin="round"
       stroke-width="2"
       viewBox="0 0 24 24"
-      width="1em"
+      width="24"
       xmlns="http://www.w3.org/2000/svg"
     >
       <path

@@ -19,7 +19,7 @@ exports[`tabs > matches snapshot 1`] = `
         <div class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"></div>
       </div>
     </div>
-    <div class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"><button id="null-more" type="button" class="sue-tabs-nav-more" style="margin-inline-start: 0px; visibility: hidden; order: 1;" aria-haspopup="listbox" aria-controls="null-more-popup" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ellipsis lucide-more-horizontal sue-icon" aria-hidden="true">
+    <div class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"><button id="null-more" type="button" class="sue-tabs-nav-more" style="margin-inline-start: 0px; visibility: hidden; order: 1;" aria-haspopup="listbox" aria-controls="null-more-popup" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ellipsis lucide-more-horizontal sue-icon" aria-hidden="true">
           <circle cx="12" cy="12" r="1"></circle>
           <circle cx="19" cy="12" r="1"></circle>
           <circle cx="5" cy="12" r="1"></circle>

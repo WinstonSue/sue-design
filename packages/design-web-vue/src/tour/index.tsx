@@ -139,6 +139,7 @@ const Tour = defineComponent<
       const actionsRender = slots?.actionsRender ?? props?.actionsRender
 
       const mergedRenderPanel: VcTourProps['renderPanel'] = (stepProps, stepCurrent) => {
+        const stepClasses = (stepProps as { classes?: Record<string, string> }).classes
         return (
           <TourPanel
             styles={semanticStyles}
@@ -146,7 +147,10 @@ const Tour = defineComponent<
             type={type}
             stepProps={{
               ...stepProps,
-              classes: stepProps?.classNames,
+              classes: {
+                ...(stepProps?.classNames && typeof stepProps.classNames === 'object' ? stepProps.classNames : {}),
+                ...(stepClasses && typeof stepClasses === 'object' ? stepClasses : {}),
+              },
             } as any}
             current={stepCurrent}
             indicatorsRender={indicatorsRender}

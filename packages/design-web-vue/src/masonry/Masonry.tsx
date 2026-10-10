@@ -275,7 +275,7 @@ const Masonry = defineComponent<
 
     return () => {
       const { fresh } = props
-      const { className, style, restAttrs } = getAttrStyleAndClass(attrs)
+      const { className, style, restAttrs } = getAttrStyleAndClass(attrs, undefined, props)
       const motionName = `${prefixCls.value}-item-fade`
       const transitionProps = getTransitionGroupProps(motionName)
       const itemRender = slots?.itemRender ?? props?.itemRender

@@ -6,7 +6,7 @@ exports[`cascader > should match snapshot - basic 1`] = `
   <div class="sue-select-content">
     <div class="sue-select-placeholder" style="visibility: visible;">Please select</div><input id="test-id" type="search" readonly="" autocomplete="off" class="sue-select-input" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="test-id_list" aria-autocomplete="list" aria-controls="test-id_list" value="">
   </div>
-  <div class="sue-select-suffix"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sue-icon" aria-hidden="true">
+  <div class="sue-select-suffix"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sue-icon" aria-hidden="true">
       <path d="m6 9 6 6 6-6"></path>
     </svg>
     <!---->
@@ -24,7 +24,7 @@ exports[`cascader > should match snapshot - disabled 1`] = `
       <!---->
     </div><input id="test-id" type="search" readonly="" autocomplete="off" class="sue-select-input" disabled="" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="test-id_list" aria-autocomplete="list" aria-controls="test-id_list" value="">
   </div>
-  <div class="sue-select-suffix"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sue-icon" aria-hidden="true">
+  <div class="sue-select-suffix"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sue-icon" aria-hidden="true">
       <path d="m6 9 6 6 6-6"></path>
     </svg>
     <!---->
@@ -39,17 +39,17 @@ exports[`cascader > should match snapshot - multiple 1`] = `
   <!---->
   <div class="sue-select-content">
     <!---->
-    <div class="sue-select-content-item" style="opacity: 1;"><span title="Zhejiang" class="sue-select-selection-item"><span class="sue-select-selection-item-content">Zhejiang</span><span class="sue-select-selection-item-remove" style="user-select: none;" unselectable="on" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x sue-icon" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span></span></div>
+    <div class="sue-select-content-item" style="opacity: 1;"><span title="Zhejiang" class="sue-select-selection-item"><span class="sue-select-selection-item-content">Zhejiang</span><span class="sue-select-selection-item-remove" style="user-select: none;" unselectable="on" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x sue-icon" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span></span></div>
     <!---->
     <div class="sue-select-content-item sue-select-content-item-suffix" style="opacity: 1;"><input id="test-id" type="search" readonly="" autocomplete="off" class="sue-select-input" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="test-id_list" aria-autocomplete="list" aria-controls="test-id_list" value=""></div>
     <!---->
   </div>
-  <div class="sue-select-suffix"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sue-icon" aria-hidden="true">
+  <div class="sue-select-suffix"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sue-icon" aria-hidden="true">
       <path d="m6 9 6 6 6-6"></path>
     </svg>
     <!---->
   </div>
-  <div class="sue-select-clear"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x lucide-x-circle sue-icon" aria-hidden="true">
+  <div class="sue-select-clear"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x lucide-x-circle sue-icon" aria-hidden="true">
       <circle cx="12" cy="12" r="10"></circle>
       <path d="m15 9-6 6"></path>
       <path d="m9 9 6 6"></path>
@@ -62,12 +62,12 @@ exports[`cascader > should match snapshot - with value 1`] = `
 "<div class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-root sue-select-single sue-select-allow-clear sue-select-show-arrow">
   <!---->
   <div class="sue-select-content sue-select-content-has-value" title="Zhejiang / Hangzhou / West Lake">Zhejiang / Hangzhou / West Lake<input id="test-id" type="search" readonly="" autocomplete="off" class="sue-select-input" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="test-id_list" aria-autocomplete="list" aria-controls="test-id_list" value=""></div>
-  <div class="sue-select-suffix"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sue-icon" aria-hidden="true">
+  <div class="sue-select-suffix"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down sue-icon" aria-hidden="true">
       <path d="m6 9 6 6 6-6"></path>
     </svg>
     <!---->
   </div>
-  <div class="sue-select-clear"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x lucide-x-circle sue-icon" aria-hidden="true">
+  <div class="sue-select-clear"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x lucide-x-circle sue-icon" aria-hidden="true">
       <circle cx="12" cy="12" r="10"></circle>
       <path d="m15 9-6 6"></path>
       <path d="m9 9 6 6"></path>

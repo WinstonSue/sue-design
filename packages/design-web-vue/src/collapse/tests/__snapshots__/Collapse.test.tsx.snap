@@ -24,7 +24,7 @@ exports[`collapse > should match snapshot 1`] = `
           aria-label="expanded"
           class="lucide lucide-chevron-right sue-icon sue-collapse-arrow"
           fill="none"
-          height="1em"
+          height="24"
           role="img"
           stroke="currentColor"
           stroke-linecap="round"
@@ -32,7 +32,7 @@ exports[`collapse > should match snapshot 1`] = `
           stroke-width="2"
           style="transform: rotate(90deg);"
           viewBox="0 0 24 24"
-          width="1em"
+          width="24"
           xmlns="http://www.w3.org/2000/svg"
         >
           <path
@@ -87,14 +87,14 @@ exports[`collapse > should match snapshot 1`] = `
           aria-label="collapsed"
           class="lucide lucide-chevron-right sue-icon sue-collapse-arrow"
           fill="none"
-          height="1em"
+          height="24"
           role="img"
           stroke="currentColor"
           stroke-linecap="round"
           stroke-linejoin="round"
           stroke-width="2"
           viewBox="0 0 24 24"
-          width="1em"
+          width="24"
           xmlns="http://www.w3.org/2000/svg"
         >
           <path

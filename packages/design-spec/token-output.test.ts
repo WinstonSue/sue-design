@@ -1,16 +1,20 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 
+const packageRoot = path.dirname(fileURLToPath(import.meta.url))
+const repoRoot = path.resolve(packageRoot, '../..')
+
 const vueShadow = fs.readFileSync(
-  path.resolve('../design-web-vue/src/theme/themes/shadowLayers.generated.ts'),
+  path.join(repoRoot, 'packages/design-web-vue/src/theme/themes/shadowLayers.generated.ts'),
   'utf8',
 )
 const reactShadow = fs.readFileSync(
-  path.resolve('../design-web-react/components/theme/themes/shadowLayers.generated.ts'),
+  path.join(repoRoot, 'packages/design-web-react/components/theme/themes/shadowLayers.generated.ts'),
   'utf8',
 )
-const css = fs.readFileSync(path.resolve('spec-assets/tokens.css'), 'utf8')
+const css = fs.readFileSync(path.join(packageRoot, 'spec-assets/tokens.css'), 'utf8')
 
 describe('published token css and shadow layers', () => {
   it('keeps one shadow-layer source for both frameworks', () => {

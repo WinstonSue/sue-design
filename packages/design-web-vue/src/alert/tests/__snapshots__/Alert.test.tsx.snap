@@ -2,9 +2,9 @@
 
 exports[`alert > custom action 1`] = `
 "<transition-stub name="sue-alert-motion" leavefromclass="sue-alert-motion-leave" leaveactiveclass="sue-alert-motion-leave sue-alert-motion-leave-active" leavetoclass="sue-alert-motion-leave sue-alert-motion-leave-active" appear="false" persisted="false" css="true">
-  <div data-show="true" role="alert" class="sue-alert sue-alert-success sue-alert-outlined css-var-root" message="Success Tips"><span class="sue-alert-icon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check lucide-check-circle-2 sue-icon" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg></span>
+  <div data-show="true" role="alert" class="sue-alert sue-alert-success sue-alert-outlined css-var-root"><span class="sue-alert-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check lucide-check-circle-2 sue-icon" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg></span>
     <div class="sue-alert-section">
-      <!---->
+      <div class="sue-alert-title">Success Tips</div>
       <!---->
     </div>
     <div class="sue-alert-actions"><button type="button" class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm">
@@ -12,7 +12,7 @@ exports[`alert > custom action 1`] = `
           <!---->
         </transition-stub><span>UNDO</span>
         <!---->
-      </button></div><button type="button" class="sue-alert-close-icon" tabindex="0"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x sue-icon" aria-hidden="true">
+      </button></div><button type="button" class="sue-alert-close-icon" tabindex="0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x sue-icon" aria-hidden="true">
         <path d="M18 6 6 18"></path>
         <path d="m6 6 12 12"></path>
       </svg></button>

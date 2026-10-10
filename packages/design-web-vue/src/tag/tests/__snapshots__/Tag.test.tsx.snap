@@ -8,7 +8,7 @@ exports[`checkable-tag-group > should match snapshot 1`] = `"<div class="sue-tag
 
 exports[`tag > should match snapshot - basic 1`] = `"<span class="sue-tag sue-tag-filled css-var-root">Basic Tag<!----><!----><!----></span>"`;
 
-exports[`tag > should match snapshot - closable 1`] = `"<span class="sue-tag sue-tag-filled css-var-root">Closable Tag<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x sue-icon sue-tag-close-icon" tabIndex="0" role="button" aria-hidden="false" aria-label="Close"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><!----><!----></span>"`;
+exports[`tag > should match snapshot - closable 1`] = `"<span class="sue-tag sue-tag-filled css-var-root">Closable Tag<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x sue-icon sue-tag-close-icon" tabIndex="0" role="button" aria-hidden="false" aria-label="Close"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><!----><!----></span>"`;
 
 exports[`tag > should match snapshot - disabled href 1`] = `
 "<a class="sue-tag sue-tag-filled sue-tag-disabled css-var-root" aria-disabled="true">Disabled Link

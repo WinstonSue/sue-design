@@ -62,13 +62,13 @@ exports[`upload List > should be uploading when upload a file 1`] = `
             aria-hidden="true"
             class="lucide lucide-loader-circle lucide-loader-2 sue-icon sue-icon-spin"
             fill="none"
-            height="1em"
+            height="24"
             stroke="currentColor"
             stroke-linecap="round"
             stroke-linejoin="round"
             stroke-width="2"
             viewBox="0 0 24 24"
-            width="1em"
+            width="24"
             xmlns="http://www.w3.org/2000/svg"
           >
             <path
@@ -100,13 +100,13 @@ exports[`upload List > should be uploading when upload a file 1`] = `
                 aria-hidden="true"
                 class="lucide lucide-trash lucide-trash-2 sue-icon"
                 fill="none"
-                height="1em"
+                height="24"
                 stroke="currentColor"
                 stroke-linecap="round"
                 stroke-linejoin="round"
                 stroke-width="2"
                 viewBox="0 0 24 24"
-                width="1em"
+                width="24"
                 xmlns="http://www.w3.org/2000/svg"
               >
                 <path

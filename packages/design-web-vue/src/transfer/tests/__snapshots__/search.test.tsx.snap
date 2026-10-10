@@ -11,13 +11,13 @@ exports[`transfer.Search > should show cross icon when input value exists 1`] = 
       aria-hidden="true"
       class="lucide lucide-search sue-icon"
       fill="none"
-      height="1em"
+      height="24"
       stroke="currentColor"
       stroke-linecap="round"
       stroke-linejoin="round"
       stroke-width="2"
       viewBox="0 0 24 24"
-      width="1em"
+      width="24"
       xmlns="http://www.w3.org/2000/svg"
     >
       <path
@@ -47,13 +47,13 @@ exports[`transfer.Search > should show cross icon when input value exists 1`] = 
         aria-hidden="true"
         class="lucide lucide-circle-x lucide-x-circle sue-icon"
         fill="none"
-        height="1em"
+        height="24"
         stroke="currentColor"
         stroke-linecap="round"
         stroke-linejoin="round"
         stroke-width="2"
         viewBox="0 0 24 24"
-        width="1em"
+        width="24"
         xmlns="http://www.w3.org/2000/svg"
       >
         <circle
@@ -85,13 +85,13 @@ exports[`transfer.Search > should show cross icon when input value exists 2`] = 
       aria-hidden="true"
       class="lucide lucide-search sue-icon"
       fill="none"
-      height="1em"
+      height="24"
       stroke="currentColor"
       stroke-linecap="round"
       stroke-linejoin="round"
       stroke-width="2"
       viewBox="0 0 24 24"
-      width="1em"
+      width="24"
       xmlns="http://www.w3.org/2000/svg"
     >
       <path
@@ -121,13 +121,13 @@ exports[`transfer.Search > should show cross icon when input value exists 2`] = 
         aria-hidden="true"
         class="lucide lucide-circle-x lucide-x-circle sue-icon"
         fill="none"
-        height="1em"
+        height="24"
         stroke="currentColor"
         stroke-linecap="round"
         stroke-linejoin="round"
         stroke-width="2"
         viewBox="0 0 24 24"
-        width="1em"
+        width="24"
         xmlns="http://www.w3.org/2000/svg"
       >
         <circle
