@@ -215,7 +215,7 @@ Sue Design will dynamic create React instance by `ReactDOM.render` when call mes
 
 Related issue: #39045
 
-In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web-react/es/locale/en_US'` to make dev and production have the same behavior.
+In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web-react/locale/en_US'` to make dev and production have the same behavior.
 
 ### `prefixCls` priority(The former is covered by the latter) {#faq-prefixcls-priority}
 

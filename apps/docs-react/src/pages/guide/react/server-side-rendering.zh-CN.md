@@ -17,7 +17,7 @@ title: 服务端渲染
 ```tsx
 import React from 'react';
 import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
-import type Entity from '@sue-design/cssinjs/es/Cache';
+import type Entity from '@sue/cssinjs';
 import { renderToString } from 'react-dom/server';
 
 const App = () => {

@@ -76,9 +76,9 @@ App 组件只能在 `ConfigProvider` 之下才能使用 Design Token，如果需
 ```tsx
 // Entry component
 import { App } from '@sue/design-web-react';
-import type { MessageInstance } from '@sue/design-web-react/es/message/interface';
-import type { ModalStaticFunctions } from '@sue/design-web-react/es/modal/confirm';
-import type { NotificationInstance } from '@sue/design-web-react/es/notification/interface';
+import type { MessageInstance } from '@sue/design-web-react/message/interface';
+import type { ModalStaticFunctions } from '@sue/design-web-react/modal/confirm';
+import type { NotificationInstance } from '@sue/design-web-react/notification/interface';
 
 let message: MessageInstance;
 let notification: NotificationInstance;

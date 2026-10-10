@@ -15,14 +15,16 @@ const packageRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "
 const repoRoot = path.resolve(packageRoot, "../..");
 const checkOnly = process.argv.includes("--check");
 
-const targets = [
+  const targets = [
   {
     label: "design-web-vue",
-    file: path.join(repoRoot, "packages/design-web-vue/src/theme/themes/seedTokens.generated.ts"),
+    seed: path.join(repoRoot, "packages/design-web-vue/src/theme/themes/seedTokens.generated.ts"),
+    shadow: path.join(repoRoot, "packages/design-web-vue/src/theme/themes/shadowLayers.generated.ts"),
   },
   {
     label: "design-web-react",
-    file: path.join(repoRoot, "packages/design-web-react/components/theme/themes/seedTokens.generated.ts"),
+    seed: path.join(repoRoot, "packages/design-web-react/components/theme/themes/seedTokens.generated.ts"),
+    shadow: path.join(repoRoot, "packages/design-web-react/components/theme/themes/shadowLayers.generated.ts"),
   },
 ];
 
@@ -55,6 +57,102 @@ function renderGenerated() {
   return `${lines.join("\n")}\n`;
 }
 
+function token2CSSVar(token, prefix = "") {
+  const body = `${prefix ? `${prefix}-` : ""}${token}`
+    .replace(/([a-z0-9])([A-Z])/g, "$1-$2")
+    .replace(/([A-Z]+)([A-Z][a-z0-9]+)/g, "$1-$2")
+    .replace(/([a-z])([A-Z0-9])/g, "$1-$2")
+    .toLowerCase();
+  return `--${body}`;
+}
+
+function legacyCssName(key) {
+  return key.replace(/([A-Z])/g, "-$1").toLowerCase();
+}
+
+function numericUnit(key) {
+  if (
+    /^(lineHeight|opacity|zIndex|fontWeight)/.test(key) ||
+    key === "motionUnit" ||
+    key === "motionBase"
+  ) {
+    return "unitless";
+  }
+  if (/Duration$/.test(key) || key.startsWith("motionDuration")) {
+    return "s";
+  }
+  if (
+    /^(fontSize|size|borderRadius|controlHeight|controlPadding|padding|margin|lineWidth|screen)/.test(key) ||
+    key === "controlOutlineWidth" ||
+    key === "sizeUnit" ||
+    key === "sizeStep" ||
+    key === "sizePopupArrow"
+  ) {
+    return "px";
+  }
+  throw new Error(`[generate-web-seed] unclassified numeric token: ${key}`);
+}
+
+function serializeCssValue(key, value) {
+  if (typeof value !== "number") return String(value);
+  const unit = numericUnit(key);
+  if (unit === "px") return `${value}px`;
+  if (unit === "s") return `${value}s`;
+  return String(value);
+}
+
+function splitTopLevel(value) {
+  const parts = [];
+  let current = "";
+  let depth = 0;
+  for (const char of String(value)) {
+    if (char === "(") depth += 1;
+    if (char === ")") depth -= 1;
+    if (char === "," && depth === 0) {
+      if (current.trim()) parts.push(current.trim());
+      current = "";
+      continue;
+    }
+    current += char;
+  }
+  if (current.trim()) parts.push(current.trim());
+  return parts;
+}
+
+function parseShadowLayers(value) {
+  return splitTopLevel(value)
+    .map((part) => {
+      const match = part.match(/^(.*)\s+rgba\(\s*[\d.]+\s*,\s*[\d.]+\s*,\s*[\d.]+\s*,\s*([\d.]+)\s*\)$/);
+      if (!match) {
+        throw new Error(`[generate-web-seed] cannot parse shadow layer: ${part}`);
+      }
+      return { offset: match[1].trim(), alpha: Number(match[2]) };
+    });
+}
+
+function renderShadowLayers() {
+  const names = ["boxShadow", "boxShadowSecondary", "boxShadowTertiary"];
+  const lines = [
+    "/* eslint-disable */",
+    "/**",
+    " * @generated from @sue/design-spec alias shadow tokens — DO NOT EDIT.",
+    " * Regenerate: pnpm --filter @sue/design-spec run generate:web-seed",
+    " */",
+    "export const shadowLayers = {",
+  ];
+  for (const name of names) {
+    const layers = parseShadowLayers(tokens.aliasTokens[name]);
+    lines.push(`  ${name}: [`);
+    for (const layer of layers) {
+      lines.push(`    { offset: ${JSON.stringify(layer.offset)}, alpha: ${layer.alpha} },`);
+    }
+    lines.push("  ],");
+  }
+  lines.push("} as const;");
+  lines.push("");
+  return `${lines.join("\n")}\n`;
+}
+
 function renderTokensCss() {
   const lines = [
     "/* @generated from @sue/design-spec tokens — DO NOT EDIT. */",
@@ -62,15 +160,33 @@ function renderTokensCss() {
   ];
   for (const [key, value] of Object.entries(tokens.seedTokens)) {
     if (typeof value === "boolean") continue;
-    const cssName = key.replace(/([A-Z])/g, "-$1").toLowerCase();
-    lines.push(`  --sue-seed-${cssName}: ${value};`);
+    lines.push(`  ${token2CSSVar(key, "sue-seed")}: ${serializeCssValue(key, value)};`);
   }
   for (const [key, value] of Object.entries(tokens.aliasTokens ?? {})) {
     if (typeof value !== "string" && typeof value !== "number") continue;
-    const cssName = key.replace(/([A-Z])/g, "-$1").toLowerCase();
-    lines.push(`  --sue-${cssName}: ${value};`);
+    lines.push(`  ${token2CSSVar(key, "sue")}: ${serializeCssValue(key, value)};`);
   }
   lines.push("}");
+  lines.push("");
+  return `${lines.join("\n")}\n`;
+}
+
+function renderCssRenameMap() {
+  const lines = [
+    "# tokens.css 变量替换",
+    "",
+    "旧名称按每个大写字母拆开，和运行时 `token2CSSVar` 不一致。下表只列出名称发生变化的别名 token。数值 token 同时补上 `px` / `s` / 无单位。",
+    "",
+    "| 旧变量 | 新变量 |",
+    "| --- | --- |",
+  ];
+  for (const key of Object.keys(tokens.aliasTokens ?? {})) {
+    const previous = `--sue-${legacyCssName(key)}`;
+    const next = token2CSSVar(key, "sue");
+    if (previous !== next) {
+      lines.push(`| \`${previous}\` | \`${next}\` |`);
+    }
+  }
   lines.push("");
   return `${lines.join("\n")}\n`;
 }
@@ -104,12 +220,16 @@ async function main() {
   }
 
   const seedContent = renderGenerated();
+  const shadowContent = renderShadowLayers();
   for (const target of targets) {
-    await writeOrCheck(target.file, seedContent);
+    await writeOrCheck(target.seed, seedContent);
+    await writeOrCheck(target.shadow, shadowContent);
   }
 
   const tokensCssPath = path.join(packageRoot, "spec-assets/tokens.css");
   await writeOrCheck(tokensCssPath, renderTokensCss());
+  const renameMapPath = path.join(repoRoot, "docs/reliability/tokens-css-renames.md");
+  await writeOrCheck(renameMapPath, renderCssRenameMap());
 }
 
 main().catch((error) => {

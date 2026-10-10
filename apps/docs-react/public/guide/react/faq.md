@@ -272,10 +272,10 @@ Currently, this problem is waiting for Next.js to give an official solution. The
 
 import React from 'react';
 import { Typography as OriginTypography } from '@sue/design-web-react';
-import type { LinkProps } from '@sue/design-web-react/es/typography/Link';
-import type { ParagraphProps } from '@sue/design-web-react/es/typography/Paragraph';
-import type { TextProps } from '@sue/design-web-react/es/typography/Text';
-import type { TitleProps } from '@sue/design-web-react/es/typography/Title';
+import type { LinkProps } from '@sue/design-web-react/typography/Link';
+import type { ParagraphProps } from '@sue/design-web-react/typography/Paragraph';
+import type { TextProps } from '@sue/design-web-react/typography/Text';
+import type { TitleProps } from '@sue/design-web-react/typography/Title';
 
 const Title = React.forwardRef<HTMLElement, TitleProps & React.RefAttributes<HTMLElement>>(
   (props, ref) => <OriginTypography.Title ref={ref} {...props} />,

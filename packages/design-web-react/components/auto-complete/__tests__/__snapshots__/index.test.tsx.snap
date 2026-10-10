@@ -1,4 +1,30 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`AutoComplete > rtl render > component should be rendered correctly in RTL direction 1`] = `
+<div
+  class="sue-select sue-select-rtl sue-select-outlined sue-select-auto-complete css-var-root sue-select-css-var sue-select-single sue-select-show-search"
+>
+  <div
+    class="sue-select-content"
+  >
+    <div
+      class="sue-select-placeholder"
+      style="visibility: visible;"
+    />
+    <input
+      aria-autocomplete="list"
+      aria-expanded="false"
+      aria-haspopup="listbox"
+      autocomplete="new-password"
+      class="sue-select-input"
+      id="test-id"
+      role="combobox"
+      type="text"
+      value=""
+    />
+  </div>
+</div>
+`;
 
 exports[`AutoComplete rtl render component should be rendered correctly in RTL direction 1`] = `
 <div

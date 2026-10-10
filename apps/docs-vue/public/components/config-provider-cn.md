@@ -1440,7 +1440,7 @@ const { componentDisabled, componentSize } = config.value
 
 相关 issue: [#39045]
 
-Vite 生产模式下 cjs 默认导出需要使用 `enUS.default`。你可以直接从 `es/` 目录引入，如 `import enUS from '@sue/design-web-vue/locale/en_US'`，保证开发和生产一致。
+Vite 生产模式下 cjs 默认导出需要使用 `enUS.default`。你可以直接从 `locale/` 入口引入，如 `import enUS from '@sue/design-web-vue/locale/en_US'`，保证开发和生产一致。
 
 ### `prefixCls` 的优先级（前者会被后者覆盖） {#faq-prefixcls-priority}
 

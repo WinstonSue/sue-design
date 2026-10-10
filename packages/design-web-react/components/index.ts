@@ -142,7 +142,6 @@ export { default as Col } from './col';
 export type { ColProps } from './col';
 export { default as Row } from './row';
 export type { RowProps } from './row';
-export { default as Grid } from './grid';
 export { default as useBreakpoint } from './grid/hooks/useBreakpoint';
 
 import Image from './image';

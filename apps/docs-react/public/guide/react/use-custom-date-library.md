@@ -34,7 +34,7 @@ For example:
 
 ```tsx
 import * as React from 'react';
-import type { PickerTimeProps } from '@sue/design-web-react/es/date-picker/generatePicker';
+import type { PickerTimeProps } from '@sue/design-web-react/date-picker/generatePicker';
 import type { Moment } from 'moment';
 
 import DatePicker from './DatePicker';

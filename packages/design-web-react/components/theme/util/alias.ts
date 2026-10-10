@@ -2,6 +2,7 @@ import { FastColor } from '@ant-design/fast-color';
 
 import type { AliasToken, MapToken, OverrideToken, SeedToken } from '../interface';
 import seedToken from '../themes/seed';
+import { shadowLayers } from '../themes/shadowLayers.generated';
 import getAlphaColor from './getAlphaColor';
 
 /** Raw merge of `@ant-design/cssinjs` token. Which need additional process */
@@ -140,21 +141,15 @@ export default function formatToken(derivativeToken: RawMergedToken): AliasToken
     marginXL: mergedToken.sizeXL,
     marginXXL: mergedToken.sizeXXL,
 
-    boxShadow: `
-      0 6px 16px 0 ${getShadowColor(0.08)},
-      0 3px 6px -4px ${getShadowColor(0.12)},
-      0 9px 28px 8px ${getShadowColor(0.05)}
-    `,
-    boxShadowSecondary: `
-      0 6px 16px 0 ${getShadowColor(0.08)},
-      0 3px 6px -4px ${getShadowColor(0.12)},
-      0 9px 28px 8px ${getShadowColor(0.05)}
-    `,
-    boxShadowTertiary: `
-      0 1px 2px 0 ${getShadowColor(0.05)},
-      0 1px 6px -1px ${getShadowColor(0.03)},
-      0 2px 4px 0 ${getShadowColor(0.03)}
-    `,
+    boxShadow: shadowLayers.boxShadow
+      .map((layer) => `${layer.offset} ${getShadowColor(layer.alpha)}`)
+      .join(',\n'),
+    boxShadowSecondary: shadowLayers.boxShadowSecondary
+      .map((layer) => `${layer.offset} ${getShadowColor(layer.alpha)}`)
+      .join(',\n'),
+    boxShadowTertiary: shadowLayers.boxShadowTertiary
+      .map((layer) => `${layer.offset} ${getShadowColor(layer.alpha)}`)
+      .join(',\n'),
 
     screenXS,
     screenXSMin: screenXS,

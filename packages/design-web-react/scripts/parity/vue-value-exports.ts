@@ -142,7 +142,8 @@ export const VUE_COMPONENT_VALUE_EXPORTS = [
 ] as const
 
 /** Icons are no longer re-exported from the component packages. */
-export const VUE_ICON_VALUE_EXPORTS = [] as const
+/** Shared icon primitive exported by both frameworks. */
+export const VUE_ICON_VALUE_EXPORTS = ['SueIcon'] as const
 
 /** Extra value exports from Vue `src/index.ts` (not in components.ts). */
 export const VUE_INDEX_VALUE_EXPORTS = [
@@ -166,6 +167,7 @@ export const REACT_INTENTIONAL_EXTRA_EXPORTS = [
 
 export const REQUIRED_VALUE_EXPORTS = [
   ...VUE_COMPONENT_VALUE_EXPORTS,
+  ...VUE_ICON_VALUE_EXPORTS,
   ...VUE_INDEX_VALUE_EXPORTS,
 ] as const
 

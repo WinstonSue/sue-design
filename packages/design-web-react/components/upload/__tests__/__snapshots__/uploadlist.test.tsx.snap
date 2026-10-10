@@ -1,4 +1,1665 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Upload List > handle error 1`] = `
+<span
+  class="sue-upload-wrapper css-var-root"
+>
+  <div
+    class="sue-upload sue-upload-select"
+  >
+    <span
+      class="sue-upload"
+    >
+      <input
+        accept=""
+        name="file"
+        style="display: none;"
+        type="file"
+      />
+      <button
+        type="button"
+      >
+        upload
+      </button>
+    </span>
+  </div>
+  <div
+    class="sue-upload-list sue-upload-list-text"
+  >
+    <div
+      class="sue-upload-list-item-container"
+      style=""
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-error"
+      >
+        <div
+          class="sue-upload-icon"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-paperclip sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551"
+            />
+          </svg>
+        </div>
+        <span
+          class="sue-upload-list-item-name"
+          role="button"
+          tabindex="0"
+          title="foo.png"
+        >
+          foo.png
+        </span>
+        <span
+          class="sue-upload-list-item-actions"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash lucide-trash-2 sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+  </div>
+</span>
+`;
+
+exports[`Upload List > itemRender 1`] = `
+<div
+  class="sue-upload-list sue-upload-list-text"
+>
+  <div
+    class="sue-upload-list-item-container"
+  >
+    <div
+      class="custom-item-render"
+    >
+      <span>
+        uid:-1 name: xxx.png status: removed url: https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png  1/2
+      </span>
+      <span
+        class="custom-item-render-action-remove"
+      >
+        remove
+      </span>
+      <span
+        class="custom-item-render-action-download"
+      >
+        download
+      </span>
+      <span
+        class="custom-item-render-action-preview"
+      >
+        preview
+      </span>
+    </div>
+  </div>
+  <div
+    class="sue-upload-list-item-container"
+  >
+    <div
+      class="custom-item-render"
+    >
+      <span>
+        uid:-2 name: yyy.png status: removed url: https://zos.alipayobjects.com/rmsportal/IQKRngzUuFzJzGzRJXUs.png  2/2
+      </span>
+      <span
+        class="custom-item-render-action-remove"
+      >
+        remove
+      </span>
+      <span
+        class="custom-item-render-action-download"
+      >
+        download
+      </span>
+      <span
+        class="custom-item-render-action-preview"
+      >
+        preview
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Upload List > should be uploading when upload a file 1`] = `
+<span
+  class="sue-upload-wrapper css-var-root"
+>
+  <div
+    class="sue-upload sue-upload-select"
+  >
+    <span
+      class="sue-upload"
+    >
+      <input
+        accept=""
+        name="file"
+        style="display: none;"
+        type="file"
+      />
+      <button
+        type="button"
+      >
+        upload
+      </button>
+    </span>
+  </div>
+  <div
+    class="sue-upload-list sue-upload-list-text"
+  >
+    <div
+      class="sue-upload-list-item-container sue-upload-animate-appear sue-upload-animate-appear-start sue-upload-animate"
+      style="height: 0px; opacity: 0;"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-uploading"
+      >
+        <div
+          class="sue-upload-icon"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-loader-circle lucide-loader-2 sue-icon sue-icon-spin"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M21 12a9 9 0 1 1-6.219-8.56"
+            />
+          </svg>
+        </div>
+        <span
+          class="sue-upload-list-item-name"
+          role="button"
+          tabindex="0"
+          title="foo.png"
+        >
+          foo.png
+        </span>
+        <span
+          class="sue-upload-list-item-actions"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash lucide-trash-2 sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+  </div>
+</span>
+`;
+
+exports[`Upload List > should non-image format file preview 1`] = `
+<span
+  class="sue-upload-wrapper css-var-root"
+>
+  <div
+    class="sue-upload sue-upload-select"
+  >
+    <span
+      class="sue-upload"
+    >
+      <input
+        accept=""
+        name="file"
+        style="display: none;"
+        type="file"
+      />
+      <button
+        type="button"
+      >
+        upload
+      </button>
+    </span>
+  </div>
+  <div
+    class="sue-upload-list sue-upload-list-picture"
+  >
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <a
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
+          href="https://cdn.xxx.com/aaa.zip"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-file sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+            />
+            <path
+              d="M14 2v5a1 1 0 0 0 1 1h5"
+            />
+          </svg>
+        </a>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/aaa.zip"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="not-image"
+        >
+          not-image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash lucide-trash-2 sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <a
+          class="sue-upload-list-item-thumbnail"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <img
+            alt="image"
+            class="sue-upload-list-item-image"
+            src="https://cdn.xxx.com/aaa"
+          />
+        </a>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash lucide-trash-2 sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <a
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
+          href="https://cdn.xxx.com/aaa.xx"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-file sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+            />
+            <path
+              d="M14 2v5a1 1 0 0 0 1 1h5"
+            />
+          </svg>
+        </a>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/aaa.xx"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="not-image"
+        >
+          not-image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash lucide-trash-2 sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <a
+          class="sue-upload-list-item-thumbnail sue-upload-list-item-file"
+          href="https://cdn.xxx.com/aaa.png/xx.xx"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-file sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+            />
+            <path
+              d="M14 2v5a1 1 0 0 0 1 1h5"
+            />
+          </svg>
+        </a>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/aaa.png/xx.xx"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="not-image"
+        >
+          not-image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash lucide-trash-2 sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <a
+          class="sue-upload-list-item-thumbnail"
+          href="https://cdn.xxx.com/xx.xx/aaa.png"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <img
+            alt="image"
+            class="sue-upload-list-item-image"
+            src="https://cdn.xxx.com/xx.xx/aaa.png"
+          />
+        </a>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/xx.xx/aaa.png"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash lucide-trash-2 sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <a
+          class="sue-upload-list-item-thumbnail"
+          href="https://cdn.xxx.com/xx.xx/aaa.png"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <img
+            alt="image"
+            class="sue-upload-list-item-image"
+            src="data:image/png;base64,UEsDBAoAAAAAADYZYkwAAAAAAAAAAAAAAAAdAAk"
+          />
+        </a>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/xx.xx/aaa.png"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash lucide-trash-2 sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <a
+          class="sue-upload-list-item-thumbnail"
+          href="https://cdn.xxx.com/xx.xx/aaa.png?query=123"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <img
+            alt="image"
+            class="sue-upload-list-item-image"
+            src="https://cdn.xxx.com/xx.xx/aaa.png?query=123"
+          />
+        </a>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/xx.xx/aaa.png?query=123"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash lucide-trash-2 sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <a
+          class="sue-upload-list-item-thumbnail"
+          href="https://cdn.xxx.com/xx.xx/aaa.png#anchor"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <img
+            alt="image"
+            class="sue-upload-list-item-image"
+            src="https://cdn.xxx.com/xx.xx/aaa.png#anchor"
+          />
+        </a>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/xx.xx/aaa.png#anchor"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash lucide-trash-2 sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <a
+          class="sue-upload-list-item-thumbnail"
+          href="https://cdn.xxx.com/xx.xx/aaa.png?query=some.query.with.dot"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <img
+            alt="image"
+            class="sue-upload-list-item-image"
+            src="https://cdn.xxx.com/xx.xx/aaa.png?query=some.query.with.dot"
+          />
+        </a>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/xx.xx/aaa.png?query=some.query.with.dot"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash lucide-trash-2 sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <a
+          class="sue-upload-list-item-thumbnail"
+          href="https://publish-pic-cpu.baidu.com/1296beb3-50d9-4276-885f-52645cbb378e.jpeg@w_228%2ch_152"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <img
+            alt="image"
+            class="sue-upload-list-item-image"
+            src="https://publish-pic-cpu.baidu.com/1296beb3-50d9-4276-885f-52645cbb378e.jpeg@w_228%2ch_152"
+          />
+        </a>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://publish-pic-cpu.baidu.com/1296beb3-50d9-4276-885f-52645cbb378e.jpeg@w_228%2ch_152"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-trash lucide-trash-2 sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 11v6"
+                />
+                <path
+                  d="M14 11v6"
+                />
+                <path
+                  d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                />
+                <path
+                  d="M3 6h18"
+                />
+                <path
+                  d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                />
+              </svg>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+  </div>
+</span>
+`;
+
+exports[`Upload List > should support removeIcon and downloadIcon 1`] = `
+<span
+  class="sue-upload-wrapper css-var-root"
+>
+  <div
+    class="sue-upload sue-upload-select"
+  >
+    <span
+      class="sue-upload"
+    >
+      <input
+        accept=""
+        name="file"
+        style="display: none;"
+        type="file"
+      />
+      <button
+        type="button"
+      >
+        upload
+      </button>
+    </span>
+  </div>
+  <div
+    class="sue-upload-list sue-upload-list-picture"
+  >
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-uploading"
+      >
+        <div
+          class="sue-upload-list-item-thumbnail"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-loader-circle lucide-loader-2 sue-icon sue-icon-spin"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M21 12a9 9 0 1 1-6.219-8.56"
+            />
+          </svg>
+        </div>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <i>
+                RM
+              </i>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <a
+          class="sue-upload-list-item-thumbnail"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <img
+            alt="image"
+            class="sue-upload-list-item-image"
+            src="https://cdn.xxx.com/aaa"
+          />
+        </a>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Download file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <i>
+                DL
+              </i>
+            </span>
+          </button>
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <i>
+                RM
+              </i>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+  </div>
+</span>
+`;
+
+exports[`Upload List > should support removeIcon and downloadIcon 2`] = `
+<span
+  class="sue-upload-wrapper css-var-root"
+>
+  <div
+    class="sue-upload sue-upload-select"
+  >
+    <span
+      class="sue-upload"
+    >
+      <input
+        accept=""
+        name="file"
+        style="display: none;"
+        type="file"
+      />
+      <button
+        type="button"
+      >
+        upload
+      </button>
+    </span>
+  </div>
+  <div
+    class="sue-upload-list sue-upload-list-picture"
+  >
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-uploading"
+      >
+        <div
+          class="sue-upload-list-item-thumbnail"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-loader-circle lucide-loader-2 sue-icon sue-icon-spin"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M21 12a9 9 0 1 1-6.219-8.56"
+            />
+          </svg>
+        </div>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <i>
+                RM
+              </i>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <a
+          class="sue-upload-list-item-thumbnail"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <img
+            alt="image"
+            class="sue-upload-list-item-image"
+            src="https://cdn.xxx.com/aaa"
+          />
+        </a>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Download file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <i>
+                DL
+              </i>
+            </span>
+          </button>
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <i>
+                RM
+              </i>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+  </div>
+</span>
+`;
+
+exports[`Upload List > should support showRemoveIcon and showPreviewIcon 1`] = `
+<span
+  class="sue-upload-wrapper css-var-root"
+>
+  <div
+    class="sue-upload sue-upload-select"
+  >
+    <span
+      class="sue-upload"
+    >
+      <input
+        accept=""
+        name="file"
+        style="display: none;"
+        type="file"
+      />
+      <button
+        type="button"
+      >
+        upload
+      </button>
+    </span>
+  </div>
+  <div
+    class="sue-upload-list sue-upload-list-picture"
+  >
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-uploading"
+      >
+        <div
+          class="sue-upload-list-item-thumbnail"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-loader-circle lucide-loader-2 sue-icon sue-icon-spin"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M21 12a9 9 0 1 1-6.219-8.56"
+            />
+          </svg>
+        </div>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        />
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <a
+          class="sue-upload-list-item-thumbnail"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <img
+            alt="image"
+            class="sue-upload-list-item-image"
+            src="https://cdn.xxx.com/aaa"
+          />
+        </a>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions picture"
+        />
+      </div>
+    </div>
+  </div>
+</span>
+`;
+
+exports[`Upload List > should support showXxxIcon functions 1`] = `
+<span
+  class="sue-upload-wrapper css-var-root"
+>
+  <div
+    class="sue-upload sue-upload-select"
+  >
+    <span
+      class="sue-upload"
+    >
+      <input
+        accept=""
+        name="file"
+        style="display: none;"
+        type="file"
+      />
+      <button
+        type="button"
+      >
+        upload
+      </button>
+    </span>
+  </div>
+  <div
+    class="sue-upload-list sue-upload-list-text"
+  >
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-uploading"
+      >
+        <div
+          class="sue-upload-icon"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-loader-circle lucide-loader-2 sue-icon sue-icon-spin"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M21 12a9 9 0 1 1-6.219-8.56"
+            />
+          </svg>
+        </div>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <i>
+                RM
+              </i>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <div
+          class="sue-upload-icon"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-paperclip sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551"
+            />
+          </svg>
+        </div>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions"
+        />
+      </div>
+    </div>
+    <div
+      class="sue-upload-list-item-container"
+    >
+      <div
+        class="sue-upload-list-item sue-upload-list-item-done"
+      >
+        <div
+          class="sue-upload-icon"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-paperclip sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551"
+            />
+          </svg>
+        </div>
+        <a
+          class="sue-upload-list-item-name"
+          href="https://cdn.xxx.com/aaa"
+          rel="noopener noreferrer"
+          target="_blank"
+          title="image"
+        >
+          image
+        </a>
+        <span
+          class="sue-upload-list-item-actions"
+        >
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Download file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <i>
+                DL
+              </i>
+            </span>
+          </button>
+          <button
+            class="sue-btn css-var-root sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only sue-upload-list-item-action"
+            title="Remove file"
+            type="button"
+          >
+            <span
+              class="sue-btn-icon"
+            >
+              <i>
+                RM
+              </i>
+            </span>
+          </button>
+        </span>
+      </div>
+    </div>
+  </div>
+</span>
+`;
 
 exports[`Upload List handle error 1`] = `
 <span
