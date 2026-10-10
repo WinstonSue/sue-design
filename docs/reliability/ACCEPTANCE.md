@@ -13,7 +13,7 @@
 
 未通过：全量 React 单测、demo/semantic/node 项目、Vue/cssinjs 全量、`tsc` 全量。根 `check` 会跑这些命令，当前不能当绿。
 
-这一轮抽查（`vitest run --config vitest.unit.config.ts`，只跑下面三个文件）：ColorPicker 30/55 失败，Popconfirm 16/22 失败，Notification 8/26 失败。失败形态是 `container.querySelector` 得到 `null`，接着 `fireEvent` 报 “please provide a DOM element”。弹层不在测试容器里，jsdom 也没有真实布局。这是门户/动效和容器的测试环境差异，没有确认成新的产品缺陷，所以没有改断言，也没有 `it.skip`。早先全量 JSON（3506 条里 367 失败）里同一类还集中在 Menu、Table filter、Splitter、Dropdown。Menu 的 `children`、表格筛选的默认挂载点、以及假计时器在未 mock 时抛错，已经另有提交处理。阶段 3 回归这一轮复跑通过：React `useDrawer.test.tsx` 13、`level-6.test.tsx` 1、`keyboard.test.tsx` 1、`sider-keyboard.test.tsx` 1；Vue `Menu.focus.test.tsx` 2、`Tag.test.tsx` 81、`Masonry.semantic.test.tsx` 4。
+这一轮抽查（`vitest run --config vitest.unit.config.ts`，只跑下面三个文件）：ColorPicker 30/55 失败，Popconfirm 16/22 失败，Notification 8/26 失败。失败形态是 `container.querySelector` 得到 `null`，接着 `fireEvent` 报 “please provide a DOM element”。弹层不在测试容器里，jsdom 也没有真实布局。这是门户/动效和容器的测试环境差异，没有确认成新的产品缺陷，所以没有改断言，也没有 `it.skip`。早先全量 JSON（3506 条里 367 失败）里同一类还集中在 Menu、Table filter、Splitter、Dropdown。Menu 的 `children`、表格筛选的默认挂载点、以及假计时器在未 mock 时抛错，已经另有提交处理。这一轮没有改测试容器：ColorPicker、Popconfirm、Notification 直接从 `@testing-library/react` 取 `render`，弹层默认挂到 `document.body`。要让 `container.querySelector` 找到弹层，要么在产品里改默认挂载点，要么用 `ConfigProvider` 包住全部 `render`。后者会改主题和前缀，三个文件的快照会一起变，所以停在这里，没有改产品，也没有改断言。阶段 3 回归这一轮复跑通过：React `useDrawer.test.tsx` 13、`level-6.test.tsx` 1、`keyboard.test.tsx` 1、`sider-keyboard.test.tsx` 1；Vue `Menu.focus.test.tsx` 2、`Tag.test.tsx` 81、`Masonry.semantic.test.tsx` 4。
 
 ## 阶段 2：发布入口
 
