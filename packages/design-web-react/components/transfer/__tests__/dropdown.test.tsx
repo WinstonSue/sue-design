@@ -1,5 +1,4 @@
 /* eslint no-use-before-define: "off" */
-import React from 'react';
 
 import Transfer from '..';
 import { act, fireEvent, render } from '../../../tests/utils';

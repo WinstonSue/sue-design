@@ -1,4 +1,3 @@
-import React from 'react';
 import { spyElementPrototype } from '@rc-component/util';
 
 import Popconfirm from '..';

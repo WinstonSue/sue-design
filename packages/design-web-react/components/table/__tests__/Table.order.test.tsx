@@ -1,4 +1,3 @@
-import React from 'react';
 
 import type { TableProps } from '..';
 import Table from '..';

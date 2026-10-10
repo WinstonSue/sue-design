@@ -10,7 +10,7 @@ import { fireEvent, render, waitFor } from '../../../tests/utils';
 
 // Make CSSMotion working without transition
 vi.mock('@rc-component/motion/lib/util/motion', async () => ({
-  ...await vi.importActual('@rc-component/motion/lib/util/motion'),
+  ...await vi.importActual<any>('@rc-component/motion/lib/util/motion'),
   supportTransition: false,
 }));
 

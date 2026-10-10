@@ -1,4 +1,3 @@
-import React from 'react';
 import userEvent from '@testing-library/user-event';
 
 import Button from '..';
@@ -6,10 +5,10 @@ import { act, fireEvent, render } from '../../../tests/utils';
 
 // TODO: Remove this. Mock for React 19
 vi.mock('react-dom', async () => {
-  const realReactDOM = await vi.importActual('react-dom');
+  const realReactDOM = await vi.importActual<any>('react-dom');
 
   if (realReactDOM.version.startsWith('19')) {
-    const realReactDOMClient = await vi.importActual('react-dom/client');
+    const realReactDOMClient = await vi.importActual<any>('react-dom/client');
     realReactDOM.createRoot = realReactDOMClient.createRoot;
   }
 
@@ -17,7 +16,7 @@ vi.mock('react-dom', async () => {
 });
 
 vi.mock('@rc-component/util', async () => {
-  const util = await vi.importActual('@rc-component/util');
+  const util = await vi.importActual<any>('@rc-component/util');
   return {
     ...util,
     isVisible: () => true,

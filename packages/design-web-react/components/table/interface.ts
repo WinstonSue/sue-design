@@ -162,6 +162,8 @@ export interface ColumnType<RecordType = AnyObject>
   filterMode?: 'menu' | 'tree';
   filterSearch?: FilterSearchType<ColumnFilterItem>;
   onFilter?: (value: React.Key | boolean, record: RecordType) => boolean;
+  /** @deprecated Use `filterDropdownProps.onOpenChange` */
+  onFilterDropdownOpenChange?: (open: boolean) => void;
   /**
    * Can cover `<Dropdown>` props
    * @since 5.22.0

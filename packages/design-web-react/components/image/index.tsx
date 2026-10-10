@@ -22,7 +22,7 @@ type OriginPreviewConfig = Omit<
 >;
 
 export type PreviewConfig = OriginPreviewConfig & {
-  mask?: MaskType;
+  mask?: MaskType | React.ReactNode;
 };
 
 export interface CompositionImage<P> extends React.FC<P> {

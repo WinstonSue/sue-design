@@ -2,7 +2,6 @@ import Dayjs from 'dayjs';
 
 import 'dayjs/locale/zh-cn';
 
-import React from 'react';
 import { warning } from '@rc-component/util';
 
 import Calendar from '..';

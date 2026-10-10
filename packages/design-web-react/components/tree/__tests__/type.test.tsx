@@ -1,4 +1,3 @@
-import * as React from 'react';
 import type { BasicDataNode } from '@rc-component/tree';
 
 import type { DataNode } from '..';

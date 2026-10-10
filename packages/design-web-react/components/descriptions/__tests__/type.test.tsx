@@ -1,4 +1,3 @@
-import React from 'react';
 import { render } from '../../../tests/utils';
 import Descriptions from '..';
 import { resetWarned } from '../../_util/warning';

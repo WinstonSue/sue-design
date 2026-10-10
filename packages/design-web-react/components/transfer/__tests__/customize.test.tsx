@@ -1,4 +1,3 @@
-import React from 'react';
 
 import type { TransferProps } from '..';
 import Transfer from '..';

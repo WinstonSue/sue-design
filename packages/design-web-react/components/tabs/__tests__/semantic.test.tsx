@@ -1,4 +1,3 @@
-import React from 'react';
 
 import Tabs from '..';
 import type { TabsProps } from '..';

@@ -1,4 +1,3 @@
-import React from 'react';
 import { render as testLibRender } from '@testing-library/react';
 
 import Transfer from '..';

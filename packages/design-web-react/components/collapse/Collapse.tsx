@@ -58,6 +58,7 @@ export interface CollapseProps extends Pick<RcCollapseProps, 'items'> {
   prefixCls?: string;
   expandIcon?: (panelProps: PanelProps) => React.ReactNode;
   expandIconPlacement?: ExpandIconPlacement;
+  openMotion?: CSSMotionProps;
   ghost?: boolean;
   size?: SizeType;
   collapsible?: CollapsibleType;

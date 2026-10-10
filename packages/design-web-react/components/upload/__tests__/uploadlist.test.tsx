@@ -58,9 +58,9 @@ describe('Upload List', () => {
 
   // HTMLCanvasElement.prototype
 
-  let open: jest.MockInstance<any, any[]>;
+  let open: jest.Mock<any[], any>;
   beforeAll(() => {
-    open = jest.spyOn(window, 'open').mockImplementation(() => null);
+    open = jest.spyOn(window, 'open').mockImplementation(() => null) as any;
     mockWidthGet.mockImplementation(() => size.width);
     mockHeightGet.mockImplementation(() => size.height);
     mockSrcSet.mockImplementation(function fn() {
@@ -955,7 +955,7 @@ describe('Upload List', () => {
     unmount();
   });
 
-  it('extname should work correctly when url exists', (done) => {
+  it('extname should work correctly when url exists', (done: any) => {
     const items = [{ status: 'done', uid: 'upload-list-item', url: '/example' }];
     const { container: wrapper, unmount } = render(
       <UploadList

@@ -388,7 +388,9 @@ describe('Modal', () => {
       onClose: jest.fn(),
     };
 
-    beforeEach(() => jest.clearAllMocks());
+    beforeEach(() => {
+      jest.clearAllMocks();
+    });
 
     const ModalTester: React.FC<ModalProps> = (props) => {
       const [open, setOpen] = React.useState(true);

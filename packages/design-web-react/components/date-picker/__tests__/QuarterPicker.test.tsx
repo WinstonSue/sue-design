@@ -1,4 +1,3 @@
-import React from 'react';
 
 import DatePicker from '..';
 import { resetWarned } from '../../_util/warning';

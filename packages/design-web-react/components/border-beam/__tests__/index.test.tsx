@@ -1,4 +1,3 @@
-import React from 'react';
 
 import BorderBeam from '..';
 import mountTest from '../../../tests/shared/mountTest';

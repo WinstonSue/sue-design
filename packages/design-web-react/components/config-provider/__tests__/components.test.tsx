@@ -23,7 +23,6 @@ import ColorPicker from '../../color-picker';
 import DatePicker from '../../date-picker';
 import Divider from '../../divider';
 import Drawer from '../../drawer';
-import Dropdown from '../../dropdown';
 import DropdownButton from '../../dropdown/dropdown-button';
 import Empty from '../../empty';
 import Form from '../../form';

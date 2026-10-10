@@ -1,8 +1,17 @@
-import type { Mock, MockInstance } from 'vitest';
+import type { CSSProperties } from 'react';
+import type { Mock as VitestMock, MockInstance as VitestMockInstance } from 'vitest';
+
+/**
+ * Jest writes `fn<Return, Args>()`. Vitest 1.6 writes `fn<Args, Return>()`.
+ * The global keeps the Jest argument order and returns a Vitest mock.
+ */
+type JestFn = <TReturn = any, TArgs extends any[] = any[]>(
+  implementation?: (...args: TArgs) => TReturn,
+) => VitestMock<TArgs, TReturn>;
 
 declare global {
   const jest: {
-    fn: typeof import('vitest').vi.fn;
+    fn: JestFn;
     spyOn: typeof import('vitest').vi.spyOn;
     mocked: typeof import('vitest').vi.mocked;
     isMockFunction: typeof import('vitest').vi.isMockFunction;
@@ -23,14 +32,23 @@ declare global {
     unmock: (...args: unknown[]) => void;
     dontMock: (...args: unknown[]) => void;
     requireActual: (id: string) => any;
-    SpyInstance: MockInstance;
-    Mock: Mock;
+    createMockFromModule: <T = any>(id?: string) => T;
+    SpyInstance: VitestMockInstance;
+    Mock: VitestMock;
   };
 
   namespace jest {
-    type SpyInstance<T extends (...args: any[]) => any = (...args: any[]) => any> = MockInstance<T>;
-    type Mock<T extends (...args: any[]) => any = (...args: any[]) => any> = import('vitest').Mock<T>;
-    interface MockedFunction<T extends (...args: any[]) => any> extends Mock<T> {}
+    type MockInstance<TArgs extends any[] = any[], TReturns = any> = VitestMockInstance<TArgs, TReturns>;
+    type SpyInstance<TArgs extends any[] = any[], TReturns = any> = VitestMockInstance<TArgs, TReturns>;
+    type Mock<TArgs extends any[] = any[], TReturns = any> = VitestMock<TArgs, TReturns>;
+    interface MockedFunction<T extends (...args: any[]) => any>
+      extends Mock<Parameters<T>, ReturnType<T>> {}
+  }
+}
+
+declare module 'vitest' {
+  interface Assertion<T = any> {
+    toHaveStyle(css: string | Record<string, any> | CSSProperties): T;
   }
 }
 

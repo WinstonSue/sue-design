@@ -13,9 +13,9 @@ import ConfigProvider from '../../config-provider';
 let triggerProps: TriggerProps;
 
 vi.mock('@rc-component/trigger', async () => {
-  let Trigger = await vi.importActual('@rc-component/trigger/lib/mock');
+  let Trigger = await vi.importActual<any>('@rc-component/trigger/lib/mock');
   Trigger = Trigger.default || Trigger;
-  const h: typeof React = await vi.importActual('react');
+  const h: typeof React = await vi.importActual<any>('react');
 
   return {
     default: h.forwardRef<HTMLElement, TriggerProps>((props, ref) => {

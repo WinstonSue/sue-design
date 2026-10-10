@@ -160,7 +160,7 @@ describe('Radio Group', () => {
     const { container } = render(
       <RadioGroupComponent
         ref={(ref: HTMLDivElement) => {
-          radioGroupRef.current = ref;
+          (radioGroupRef as React.MutableRefObject<HTMLDivElement | null>).current = ref;
         }}
       />,
     );

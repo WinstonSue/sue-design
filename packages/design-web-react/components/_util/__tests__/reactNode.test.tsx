@@ -1,4 +1,3 @@
-import React from 'react';
 
 import { cloneElement, isFragment, replaceElement } from '../reactNode';
 

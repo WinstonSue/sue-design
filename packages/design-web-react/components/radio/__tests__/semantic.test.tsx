@@ -1,4 +1,3 @@
-import React from 'react';
 
 import Radio from '..';
 import type { RadioProps } from '..';

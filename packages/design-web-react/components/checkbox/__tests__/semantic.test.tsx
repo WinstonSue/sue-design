@@ -1,4 +1,3 @@
-import React from 'react';
 
 import type { CheckboxProps } from '..';
 import Checkbox from '..';

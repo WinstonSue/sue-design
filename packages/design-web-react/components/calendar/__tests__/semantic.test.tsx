@@ -1,4 +1,3 @@
-import React from 'react';
 
 import dayjsGenerateConfig from '@rc-component/picker/generate/dayjs';
 import Calendar from '..';

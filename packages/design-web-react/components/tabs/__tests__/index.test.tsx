@@ -80,7 +80,11 @@ describe('Tabs', () => {
   });
 
   it('tabBarGutter should work', () => {
-    const items = [{ key: '1' }, { key: '2' }, { key: '3' }];
+    const items = [
+      { key: '1', label: '1' },
+      { key: '2', label: '2' },
+      { key: '3', label: '3' },
+    ];
     const { container: wrapper } = render(<Tabs tabBarGutter={0} items={items} />);
     expect(wrapper.firstChild).toMatchSnapshot();
     const { container: wrapper2 } = render(

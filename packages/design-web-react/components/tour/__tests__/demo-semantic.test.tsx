@@ -7,8 +7,8 @@ import { semanticDemoTest } from '../../../tests/shared/demoTest';
 // Mock Tour component to ensure it renders correctly in test environment
 // Similar to demo-extend.test.ts, but handle getPopupContainer issue
 vi.mock('../.', async () => {
-  const OriReact: typeof React = await vi.importActual('react');
-  const OriTour = (await vi.importActual('../.')).default;
+  const OriReact: typeof React = await vi.importActual<any>('react');
+  const OriTour = (await vi.importActual<any>('../.')).default;
 
   const ProxyTour = OriReact.forwardRef<any, TourProps>((props, ref) => {
     // Fix getPopupContainer: convert false to a function that returns body

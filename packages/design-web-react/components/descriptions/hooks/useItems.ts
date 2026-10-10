@@ -5,8 +5,22 @@ import { isNumber } from '../../_util/is';
 import { matchScreen } from '../../_util/responsiveObserver';
 import type { ScreenMap } from '../../_util/responsiveObserver';
 
-export default function useItems(screens: ScreenMap, items?: DescriptionsItemType[]) {
-  const mergedItems = React.useMemo<DescriptionsItemType[]>(() => items || [], [items]);
+export default function useItems(
+  screens: ScreenMap,
+  items?: DescriptionsItemType[],
+  children?: React.ReactNode,
+) {
+  const mergedItems = React.useMemo<DescriptionsItemType[]>(() => {
+    if (items) {
+      return items;
+    }
+    return React.Children.toArray(children).map((child) => {
+      if (!React.isValidElement(child)) {
+        return { children: child } as DescriptionsItemType;
+      }
+      return { key: child.key ?? undefined, ...(child.props as object) } as DescriptionsItemType;
+    });
+  }, [items, children]);
 
   const responsiveItems = React.useMemo<InternalDescriptionsItemType[]>(
     () =>

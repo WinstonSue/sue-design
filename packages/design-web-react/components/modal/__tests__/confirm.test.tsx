@@ -20,10 +20,10 @@ const { confirm } = Modal;
 
 // TODO: Remove this. Mock for React 19
 vi.mock('react-dom', async () => {
-  const realReactDOM = await vi.importActual('react-dom');
+  const realReactDOM = await vi.importActual<any>('react-dom');
 
   if (realReactDOM.version.startsWith('19')) {
-    const realReactDOMClient = await vi.importActual('react-dom/client');
+    const realReactDOMClient = await vi.importActual<any>('react-dom/client');
     realReactDOM.createRoot = realReactDOMClient.createRoot;
   }
 
@@ -34,7 +34,7 @@ vi.mock('react-dom', async () => {
 (global as any).rejectPromise = null;
 
 vi.mock('../../_util/ActionButton', async () => {
-  const ActionButton = (await vi.importActual('../../_util/ActionButton')).default;
+  const ActionButton = (await vi.importActual<any>('../../_util/ActionButton')).default;
   return {
     default: (props: any) => {
     const { actionFn } = props;

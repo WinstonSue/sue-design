@@ -1,4 +1,3 @@
-import * as React from 'react';
 import dayjs from 'dayjs';
 import type { Dayjs } from 'dayjs';
 
@@ -54,9 +53,9 @@ describe('DatePicker.typescript', () => {
   });
 
   it('DatePicker and RangePicker supports popupClassName', () => {
-    const datePicker = <DatePicker popupClassName="popupClassName" />;
+    const datePicker = <DatePicker classNames={{ popup: { root: 'popupClassName' } }} />;
     expect(datePicker).toBeTruthy();
-    const rangePicker = <DatePicker.RangePicker popupClassName="popupClassName" />;
+    const rangePicker = <DatePicker.RangePicker classNames={{ popup: { root: 'popupClassName' } }} />;
     expect(rangePicker).toBeTruthy();
   });
 

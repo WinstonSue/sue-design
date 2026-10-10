@@ -1,4 +1,3 @@
-import React from 'react';
 import RenderEmpty from '../defaultRenderEmpty';
 import { render } from '../../../tests/utils';
 

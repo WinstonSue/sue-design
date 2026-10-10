@@ -32,7 +32,7 @@ describe('Directory Tree', () => {
 
   function createTree(props?: TreeProps & React.RefAttributes<RcTree>) {
     return (
-      <DirectoryTree {...props}>
+      <DirectoryTree {...(props as any)}>
         <TreeNode key="0-0">
           <TreeNode key="0-0-0" />
           <TreeNode key="0-0-1" />

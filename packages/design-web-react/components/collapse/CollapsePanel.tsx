@@ -7,7 +7,7 @@ import { ConfigContext } from '../config-provider';
 export type CollapsibleType = 'header' | 'icon' | 'disabled';
 
 export interface CollapsePanelProps {
-  key: string | number;
+  key?: string | number;
   header: React.ReactNode;
   className?: string;
   style?: React.CSSProperties;

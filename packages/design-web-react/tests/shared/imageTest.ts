@@ -1,7 +1,10 @@
 export interface ImageDemoOptions {
   skip?: string[];
-  ssr?: boolean;
+  ssr?: boolean | string[];
   only?: string[];
+  onlyViewport?: boolean | string[];
+  openTriggerClassName?: string;
+  mobile?: boolean | string[];
 }
 
 export interface ImageDemoCase {
@@ -9,6 +12,8 @@ export interface ImageDemoCase {
   skip: string[];
   only: string[];
   ssr: boolean;
+  onlyViewport?: boolean | string[];
+  openTriggerClassName?: string;
 }
 
 const cases: ImageDemoCase[] = [];
@@ -20,6 +25,8 @@ export function imageDemoTest(component: string, options: ImageDemoOptions = {})
     skip: options.skip ?? [],
     only: options.only ?? [],
     ssr: options.ssr === true,
+    onlyViewport: options.onlyViewport,
+    openTriggerClassName: options.openTriggerClassName,
   });
 }
 

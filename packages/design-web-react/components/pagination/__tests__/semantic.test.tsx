@@ -1,4 +1,3 @@
-import React from 'react';
 import type { PaginationProps } from '..';
 import Pagination from '..';
 import { render } from '../../../tests/utils';

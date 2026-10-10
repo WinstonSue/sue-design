@@ -1,4 +1,3 @@
-import React from 'react';
 
 import Form from '..';
 import Input from '../../input';

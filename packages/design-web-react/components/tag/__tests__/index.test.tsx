@@ -2,7 +2,10 @@ import { CircleCheck, CircleX, Share2 } from 'lucide-react'
 import React from 'react';
 ;
 
+import { createCache, StyleProvider } from '@ant-design/cssinjs';
+
 import Tag from '..';
+import theme from '../../theme';
 import mountTest from '../../../tests/shared/mountTest';
 import rtlTest from '../../../tests/shared/rtlTest';
 import { act, createEvent, fireEvent, render } from '../../../tests/utils';
@@ -11,7 +14,7 @@ import ConfigProvider from '../../config-provider';
 (global as any).isVisible = true;
 
 vi.mock('@rc-component/util', async () => {
-  const util = await vi.importActual('@rc-component/util');
+  const util = await vi.importActual<any>('@rc-component/util');
   return {
     ...util,
     isVisible: () => (global as any).isVisible,
@@ -600,7 +603,7 @@ describe('Tag', () => {
       <StyleProvider cache={createCache()}>
         <ConfigProvider
           theme={{
-            algorithm: darkAlgorithm,
+            algorithm: theme.darkAlgorithm,
           }}
         >
           <Tag variant="solid" color="default">

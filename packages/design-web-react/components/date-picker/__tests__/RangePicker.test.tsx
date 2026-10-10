@@ -1,7 +1,6 @@
 import { CircleX } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { warning } from '@rc-component/util';
 import dayjs from 'dayjs';
 import customParseFormat from 'dayjs/plugin/customParseFormat';
 
@@ -11,8 +10,6 @@ import { fireEvent, render, resetMockDate, setMockDate } from '../../../tests/ut
 import ConfigProvider from '../../config-provider';
 import enUS from '../locale/en_US';
 import { closePicker, getClearButton, openPicker, selectCell } from './utils';
-
-const { resetWarned } = warning;
 
 dayjs.extend(customParseFormat);
 

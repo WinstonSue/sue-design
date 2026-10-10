@@ -189,6 +189,7 @@ const FilterDropdown = <RecordType extends AnyObject = AnyObject>(
   const triggerVisible = (newVisible: boolean) => {
     setVisible(newVisible);
     filterDropdownProps.onOpenChange?.(newVisible);
+    column.onFilterDropdownOpenChange?.(newVisible);
   };
 
   const mergedVisible = filterDropdownProps.open ?? visible;

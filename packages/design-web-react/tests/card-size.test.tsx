@@ -1,4 +1,3 @@
-import React from 'react'
 import { createCache, extractStyle, StyleProvider } from '@ant-design/cssinjs'
 import { render } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'

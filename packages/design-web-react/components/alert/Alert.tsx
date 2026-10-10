@@ -57,6 +57,8 @@ export interface AlertProps {
         onClose?: React.MouseEventHandler<HTMLButtonElement>;
         afterClose?: () => void;
       });
+  /** Callback when close Alert. Prefer `closable.onClose`. */
+  onClose?: React.MouseEventHandler<HTMLButtonElement>;
   /** Content of Alert */
   title?: React.ReactNode;
   /** Additional content of Alert */
@@ -151,6 +153,7 @@ const Alert = React.forwardRef<AlertRef, AlertProps>((props, ref) => {
     onClick,
     showIcon,
     closable,
+    onClose,
     action,
     id,
     styles,
@@ -192,6 +195,7 @@ const Alert = React.forwardRef<AlertRef, AlertProps>((props, ref) => {
 
   const handleClose = (e: React.MouseEvent<HTMLButtonElement>) => {
     setClosed(true);
+    onClose?.(e);
     closableOnClose?.(e);
   };
 

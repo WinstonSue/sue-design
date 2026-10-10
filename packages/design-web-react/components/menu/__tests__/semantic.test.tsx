@@ -1,5 +1,4 @@
 import { Mail } from 'lucide-react'
-import React from 'react';
 ;
 import type { MenuProps } from '..';
 import Menu from '..';

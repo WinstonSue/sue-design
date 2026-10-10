@@ -21,8 +21,8 @@ function triggerProps(): TriggerProps {
 }
 
 vi.mock('@rc-component/trigger', async () => {
-  const R: typeof React = await vi.importActual('react');
-  const Trigger = (await vi.importActual('@rc-component/trigger')).default;
+  const R: typeof React = await vi.importActual<any>('react');
+  const Trigger = (await vi.importActual<any>('@rc-component/trigger')).default;
   const MockTrigger = R.forwardRef<TriggerRef, TriggerProps>((props, ref) => {
     (global as any).triggerProps = props;
     return <Trigger {...props} ref={ref} />;

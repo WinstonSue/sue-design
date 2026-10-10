@@ -21,7 +21,7 @@ const stepInternalContext = {
 
 export type ItemPlacement = 'start' | 'end';
 
-export type TimelineMode = ItemPlacement | 'alternate';
+export type TimelineMode = ItemPlacement | 'alternate' | 'left' | 'right';
 
 type Color = 'blue' | 'red' | 'green' | 'gray';
 
@@ -131,6 +131,12 @@ const Timeline: React.FC<TimelineProps> = (props) => {
 
   // ===================== Mode =======================
   const mergedMode = React.useMemo(() => {
+    if (mode === 'left') {
+      return 'start';
+    }
+    if (mode === 'right') {
+      return 'end';
+    }
     const modeList: (string | undefined)[] = ['alternate', 'start', 'end'];
     return (modeList.includes(mode) ? mode : 'start') as TimelineMode;
   }, [mode]);

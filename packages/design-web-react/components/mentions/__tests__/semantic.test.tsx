@@ -1,4 +1,3 @@
-import React from 'react';
 
 import Mentions from '..';
 import { render } from '../../../tests/utils';

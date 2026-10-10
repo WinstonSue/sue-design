@@ -12,6 +12,7 @@ import { clsx } from 'clsx';
 
 import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
+import warning from '../_util/warning';
 import { useComponentConfig } from '../config-provider/context';
 import useSize from '../config-provider/hooks/useSize';
 import type { SizeType } from '../config-provider/SizeContext';
@@ -47,6 +48,8 @@ export interface PaginationProps
   totalBoundaryShowSizeChanger?: number;
   rootClassName?: string;
   showSizeChanger?: boolean | SelectProps;
+  /** @deprecated Not a public API */
+  selectComponentClass?: React.ComponentType<any>;
   pageSizeOptions?: (string | number)[];
   classNames?: PaginationSemanticAllType['classNamesAndFn'];
   styles?: PaginationSemanticAllType['stylesAndFn'];
@@ -72,6 +75,7 @@ const Pagination: React.FC<PaginationProps> = (props) => {
     locale: customLocale,
     responsive,
     showSizeChanger,
+    selectComponentClass: SelectComponent,
     pageSizeOptions,
     styles,
     classNames,
@@ -256,8 +260,17 @@ const Pagination: React.FC<PaginationProps> = (props) => {
     ...mergedStyles.root,
   };
 
+  if (SelectComponent) {
+    warning(
+      false,
+      'Pagination',
+      '`selectComponentClass` is not official api which will be removed.',
+    );
+  }
+
   return (
     <>
+      {SelectComponent ? <SelectComponent /> : null}
       {token.wireframe && <BorderedStyle prefixCls={prefixCls} />}
       <RcPagination
         {...iconsProps}

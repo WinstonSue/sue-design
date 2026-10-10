@@ -1,4 +1,3 @@
-import React from 'react';
 
 import Transfer from '..';
 import { render } from '../../../tests/utils';

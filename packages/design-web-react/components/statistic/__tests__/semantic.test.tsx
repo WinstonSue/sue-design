@@ -1,4 +1,3 @@
-import React from 'react';
 
 import Statistic from '..';
 import type { StatisticProps } from '..';

@@ -23,10 +23,12 @@ describe('Upload', () => {
   beforeAll(() => {
     jest.useFakeTimers();
   });
-  beforeEach(() => setup());
+  beforeEach(() => {
+    setup();
+  });
   afterEach(() => {
     jest.clearAllTimers();
-    return teardown();
+    teardown();
   });
   afterAll(() => {
     jest.useRealTimers();
@@ -147,7 +149,7 @@ describe('Upload', () => {
     expect(done).toHaveBeenCalled();
   });
 
-  it('should not stop upload when return value of beforeUpload is false', (done) => {
+  it('should not stop upload when return value of beforeUpload is false', (done: any) => {
     const fileList = [
       {
         uid: 'bar',
@@ -182,7 +184,7 @@ describe('Upload', () => {
     });
   });
 
-  it('should not stop upload when return value of beforeUpload is not false', (done) => {
+  it('should not stop upload when return value of beforeUpload is not false', (done: any) => {
     const data = jest.fn();
     const props = {
       action: 'http://upload.com',

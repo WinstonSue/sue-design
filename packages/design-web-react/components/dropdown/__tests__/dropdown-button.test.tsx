@@ -9,9 +9,9 @@ import DropdownButton from '../dropdown-button';
 let dropdownProps: DropdownProps;
 
 vi.mock('../dropdown', async () => {
-  const ActualDropdown = await vi.importActual('../dropdown');
+  const ActualDropdown = await vi.importActual<any>('../dropdown');
   const ActualDropdownComponent = ActualDropdown.default;
-  const h: typeof React = await vi.importActual('react');
+  const h: typeof React = await vi.importActual<any>('react');
 
   const MockedDropdown: React.FC<DropdownProps> = (props) => {
     const clone: Record<string, any> = {};

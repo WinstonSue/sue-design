@@ -3,7 +3,8 @@
   "compilerOptions": {
     "noEmit": true,
     "skipLibCheck": true,
-    "types": ["vitest/globals", "@testing-library/jest-dom"]
+    "lib": ["dom", "dom.iterable", "es2017"],
+    "types": ["vitest/globals", "@testing-library/jest-dom", "vite/client"]
   },
   "files": ["tests/jest-compat.d.ts"],
   "include": [

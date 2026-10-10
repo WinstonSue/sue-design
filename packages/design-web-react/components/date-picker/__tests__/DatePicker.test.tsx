@@ -6,7 +6,6 @@ import 'dayjs/locale/mk'; // to test local in 'prop locale should works' test ca
 import React from 'react';
 import { CircleX } from 'lucide-react';
 import dayJsGenerateConfig from '@rc-component/picker/generate/dayjs';
-import { warning } from '@rc-component/util';
 import customParseFormat from 'dayjs/plugin/customParseFormat';
 import MockDate from 'mockdate';
 
@@ -17,16 +16,14 @@ import ConfigProvider from '../../config-provider';
 import type { PickerLocale } from '../generatePicker';
 import { getClearButton } from './utils';
 
-const { resetWarned } = warning;
-
 dayjs.extend(customParseFormat);
 
 let triggerProps: TriggerProps;
 
 vi.mock('@rc-component/trigger', async () => {
-  let Trigger = await vi.importActual('@rc-component/trigger/lib/mock');
+  let Trigger = await vi.importActual<any>('@rc-component/trigger/lib/mock');
   Trigger = Trigger.default || Trigger;
-  const h: typeof React = await vi.importActual('react');
+  const h: typeof React = await vi.importActual<any>('react');
 
   return {
     default: h.forwardRef<HTMLElement, TriggerProps>((props, ref) => {

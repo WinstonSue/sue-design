@@ -1,5 +1,4 @@
 import { Search as SearchIcon } from 'lucide-react'
-import React from 'react';
 ;
 
 import ConfigProvider from '..';

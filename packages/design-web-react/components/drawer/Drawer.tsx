@@ -53,6 +53,10 @@ export interface DrawerProps
     >,
     Omit<DrawerPanelProps, 'prefixCls' | 'ariaId'> {
   size?: sizeType | number | string;
+  /** @deprecated Use `size` */
+  width?: string | number;
+  /** @deprecated Use `size` */
+  height?: string | number;
   resizable?: boolean | DrawerResizableConfig;
   open?: boolean;
   afterOpenChange?: (open: boolean) => void;
@@ -81,6 +85,8 @@ const Drawer: React.FC<DrawerProps> & {
   const {
     rootClassName,
     size,
+    width,
+    height,
     defaultSize = DEFAULT_SIZE,
     mask: drawerMask,
     push = DEFAULT_PUSH_STATE,
@@ -129,27 +135,31 @@ const Drawer: React.FC<DrawerProps> & {
 
   // ============================ Size ============================
   const drawerSize = React.useMemo<string | number | undefined>(() => {
-    if (isNumber(size)) {
-      return size;
+    const mergedSize = size ?? (props.placement === 'top' || props.placement === 'bottom' ? height : width);
+    if (mergedSize === undefined) {
+      return undefined;
+    }
+    if (isNumber(mergedSize)) {
+      return mergedSize;
     }
 
-    if (size === 'large') {
+    if (mergedSize === 'large') {
       return 736;
     }
 
-    if (size === 'default') {
+    if (mergedSize === 'default') {
       return DEFAULT_SIZE;
     }
 
-    if (typeof size === 'string') {
-      if (/^\d+(\.\d+)?$/.test(size)) {
-        return Number(size);
+    if (typeof mergedSize === 'string') {
+      if (/^\d+(\.\d+)?$/.test(mergedSize)) {
+        return Number(mergedSize);
       }
-      return size;
+      return mergedSize;
     }
 
     return undefined;
-  }, [size]);
+  }, [size, width, height, props.placement]);
 
   // =========================== Motion ===========================
   const maskMotion: CSSMotionProps = {

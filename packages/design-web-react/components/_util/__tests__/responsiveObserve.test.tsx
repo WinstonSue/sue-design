@@ -8,7 +8,8 @@ describe('Test ResponsiveObserve', () => {
     const responsiveRef = React.createRef<ReturnType<typeof useResponsiveObserver>>();
     const Demo: React.FC = () => {
       const responsiveObserver = useResponsiveObserver();
-      responsiveRef.current = responsiveObserver;
+      (responsiveRef as React.MutableRefObject<ReturnType<typeof useResponsiveObserver> | null>).current =
+        responsiveObserver;
       return null;
     };
     render(<Demo />);
@@ -29,7 +30,8 @@ describe('Test ResponsiveObserve', () => {
     const responsiveRef = React.createRef<ReturnType<typeof useResponsiveObserver>>();
     const Demo: React.FC = () => {
       const responsiveObserver = useResponsiveObserver();
-      responsiveRef.current = responsiveObserver;
+      (responsiveRef as React.MutableRefObject<ReturnType<typeof useResponsiveObserver> | null>).current =
+        responsiveObserver;
       return null;
     };
     render(<Demo />);

@@ -1,8 +1,6 @@
-import React from 'react';
 import type { PickerPanelProps } from '@rc-component/picker';
 import dayjsGenerateConfig from '@rc-component/picker/generate/dayjs';
 import type { Locale } from '@rc-component/picker/interface';
-import { warning } from '@rc-component/util';
 import Dayjs from 'dayjs';
 import MockDate from 'mockdate';
 
@@ -22,15 +20,13 @@ import zhCN from '../locale/zh_CN';
 
 import 'dayjs/locale/zh-cn';
 
-const { resetWarned } = warning;
-
 const ref: {
   calendarProps?: PickerPanelProps;
   calendarHeaderProps?: CalendarHeaderProps<unknown>;
 } = {};
 
 vi.mock('../Header', async () => {
-  const HeaderModule = await vi.importActual('../Header');
+  const HeaderModule = await vi.importActual<any>('../Header');
   const HeaderComponent = HeaderModule.default;
   return {
     default: (props: CalendarHeaderProps<any>) => {
@@ -41,7 +37,7 @@ vi.mock('../Header', async () => {
 });
 
 vi.mock('@rc-component/picker', async () => {
-  const RcPicker = await vi.importActual('@rc-component/picker');
+  const RcPicker = await vi.importActual<any>('@rc-component/picker');
   const PickerPanelComponent = RcPicker.PickerPanel;
   return {
     ...RcPicker,
@@ -466,14 +462,14 @@ describe('Calendar', () => {
 
   it('dateFullCellRender', () => {
     const { container } = render(
-      <Calendar dateFullCellRender={() => <div className="light">Bamboo</div>} />,
+      <Calendar fullCellRender={() => <div className="light">Bamboo</div>} />,
     );
     expect(container.querySelectorAll('.light')[0].innerHTML).toBe('Bamboo');
   });
 
   it('monthFullCellRender', () => {
     const { container } = render(
-      <Calendar mode="year" monthFullCellRender={() => <div className="bamboo">Light</div>} />,
+      <Calendar mode="year" fullCellRender={() => <div className="bamboo">Light</div>} />,
     );
     expect(container.querySelectorAll('.bamboo')[0].innerHTML).toBe('Light');
   });
@@ -497,7 +493,7 @@ describe('Calendar', () => {
     const { container } = render(
       <Calendar
         fullscreen={false}
-        dateFullCellRender={() => (
+        fullCellRender={() => (
           <div className="bamboo" onClick={onClick}>
             Light
           </div>
@@ -511,7 +507,7 @@ describe('Calendar', () => {
   it('cellRender for date and month views', () => {
     const { container } = render(
       <Calendar
-        cellRender={(date, info) =>
+        cellRender={(_date, info) =>
           info.type === 'date' ? (
             <div className="bamboo">Light</div>
           ) : (
@@ -530,7 +526,7 @@ describe('Calendar', () => {
   it('fullCellRender for date and month views', () => {
     const { container } = render(
       <Calendar
-        fullCellRender={(date, info) =>
+        fullCellRender={(_date, info) =>
           info.type === 'date' ? (
             <div className="bamboo">Light</div>
           ) : (

@@ -6,10 +6,10 @@ import ConfigProvider from '../../config-provider';
 import { awaitPromise, triggerMotionEnd } from './util';
 
 vi.mock('react-dom', async () => {
-  const realReactDOM = await vi.importActual('react-dom');
+  const realReactDOM = await vi.importActual<any>('react-dom');
 
   if (realReactDOM.version.startsWith('19')) {
-    const realReactDOMClient = await vi.importActual('react-dom/client');
+    const realReactDOMClient = await vi.importActual<any>('react-dom/client');
     realReactDOM.createRoot = realReactDOMClient.createRoot;
   }
 

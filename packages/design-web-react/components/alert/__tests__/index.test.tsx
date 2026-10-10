@@ -1,5 +1,4 @@
 import React from 'react';
-import { warning } from '@rc-component/util';
 import userEvent from '@testing-library/user-event';
 
 import Alert from '..';
@@ -13,8 +12,6 @@ import ConfigProvider from '../../config-provider';
 import Popconfirm from '../../popconfirm';
 import Tooltip from '../../tooltip';
 import type { AlertProps, AlertRef } from '../Alert';
-
-const { resetWarned } = warning;
 
 const { ErrorBoundary } = Alert;
 

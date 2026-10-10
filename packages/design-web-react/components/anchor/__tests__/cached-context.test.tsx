@@ -1,4 +1,4 @@
-import React, { memo, useContext } from 'react';
+import { memo, useContext } from 'react';
 
 import { fireEvent, pureRender } from '../../../tests/utils';
 import Anchor from '../Anchor';

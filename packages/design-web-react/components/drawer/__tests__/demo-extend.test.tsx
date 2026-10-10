@@ -1,9 +1,8 @@
-import * as React from 'react';
 
 import { extendTest } from '../../../tests/shared/demoTest';
 
 vi.mock('@rc-component/drawer', async () => {
-  const Drawer = await vi.importActual('@rc-component/drawer');
+  const Drawer = await vi.importActual<any>('@rc-component/drawer');
   const MockDrawer = Drawer.default;
   return (props: any) => {
     const newProps = {

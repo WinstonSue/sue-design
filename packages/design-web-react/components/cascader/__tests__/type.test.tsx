@@ -1,4 +1,3 @@
-import * as React from 'react';
 
 import type { BaseOptionType, CascaderAutoProps, CascaderProps } from '..';
 import Cascader from '..';

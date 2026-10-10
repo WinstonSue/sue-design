@@ -1,4 +1,3 @@
-import React from 'react';
 
 import Collapse from '..';
 import type { CollapseProps } from '..';

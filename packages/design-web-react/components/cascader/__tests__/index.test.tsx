@@ -1,8 +1,6 @@
-import React from 'react';
 
 import type { DefaultOptionType } from '..';
 import Cascader from '..';
-import { resetWarned } from '../../_util/warning';
 import excludeAllWarning from '../../../tests/shared/excludeWarning';
 import focusTest from '../../../tests/shared/focusTest';
 import mountTest from '../../../tests/shared/mountTest';

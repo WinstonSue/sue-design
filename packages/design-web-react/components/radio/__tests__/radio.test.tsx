@@ -1,4 +1,3 @@
-import React from 'react';
 
 import Radio, { Button, Group } from '..';
 import focusTest from '../../../tests/shared/focusTest';

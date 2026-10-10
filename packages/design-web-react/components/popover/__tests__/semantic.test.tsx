@@ -1,4 +1,3 @@
-import React from 'react';
 
 import Popover from '..';
 import { render } from '../../../tests/utils';

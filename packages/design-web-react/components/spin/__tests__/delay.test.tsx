@@ -1,4 +1,3 @@
-import React from 'react';
 import { render } from '@testing-library/react';
 import { debounce } from 'throttle-debounce';
 
@@ -9,7 +8,7 @@ vi.mock('throttle-debounce', async () => {
   const actual = await vi.importActual<typeof import('throttle-debounce')>('throttle-debounce');
   return {
     ...actual,
-    debounce: vi.fn((...args: any[]) => actual.debounce(...args)),
+    debounce: vi.fn((...args: any[]) => (actual.debounce as (...inner: any[]) => any)(...args)),
   };
 });
 

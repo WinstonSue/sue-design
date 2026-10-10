@@ -22,6 +22,8 @@ export type CardSize = Extract<SizeType, 'small' | 'medium' | 'large'>;
 export interface CardTabListType extends Omit<Tab, 'label'> {
   key: string;
   label?: React.ReactNode;
+  /** @deprecated Use `label` */
+  tab?: React.ReactNode;
 }
 
 export type CardSemanticType = {
@@ -187,7 +189,7 @@ const Card = React.forwardRef<HTMLDivElement, CardProps>((props, ref) => {
       {...extraProps}
       className={`${prefixCls}-head-tabs`}
       onChange={onTabChange}
-      items={tabList.map(({ label, ...item }) => ({ label, ...item }))}
+      items={tabList.map(({ label, tab, ...item }) => ({ label: label ?? tab, ...item }))}
     />
   ) : null;
   if (title || extra || tabs) {

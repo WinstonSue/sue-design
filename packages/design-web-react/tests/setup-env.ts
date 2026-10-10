@@ -45,7 +45,7 @@ const jestCompat = {
     if (vi.isFakeTimers()) vi.clearAllTimers();
   },
   createMockFromModule() {
-    const fn = vi.fn();
+    const fn = vi.fn() as ReturnType<typeof vi.fn> & { default?: ReturnType<typeof vi.fn> };
     fn.default = fn;
     return fn;
   },
@@ -65,7 +65,7 @@ const jestCompat = {
   unmock: vi.unmock.bind(vi),
   dontMock: vi.unmock.bind(vi),
   requireActual() {
-    throw new Error('jest.requireActual is sync. Use await vi.importActual() inside an async vi.mock factory.');
+    throw new Error('jest.requireActual is sync. Use await vi.importActual<any>() inside an async vi.mock factory.');
   },
 };
 
@@ -123,7 +123,7 @@ if (typeof window !== 'undefined') {
     if (pseudoElt) {
       return {
         getPropertyValue: () => '',
-      } as CSSStyleDeclaration;
+      } as unknown as CSSStyleDeclaration;
     }
     return originGetComputedStyle(elt);
   }) as typeof window.getComputedStyle;

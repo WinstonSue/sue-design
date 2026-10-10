@@ -1,4 +1,3 @@
-import * as React from 'react';
 
 import type { ColumnProps } from '..';
 import Table from '..';

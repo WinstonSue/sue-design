@@ -1,4 +1,3 @@
-import React from 'react';
 
 import Space from '..';
 import type { SpaceProps } from '..';

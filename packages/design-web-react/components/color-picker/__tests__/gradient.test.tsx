@@ -1,4 +1,3 @@
-import React from 'react';
 import { spyElementPrototypes } from '@rc-component/util';
 import { render } from '@testing-library/react';
 

@@ -9,8 +9,8 @@ function tooltipProps(): TooltipProps {
 }
 
 vi.mock('../../tooltip', async () => {
-  const ReactReal: typeof React = await vi.importActual('react');
-  const Tooltip = await vi.importActual('../../tooltip');
+  const ReactReal: typeof React = await vi.importActual<any>('react');
+  const Tooltip = await vi.importActual<any>('../../tooltip');
   const TooltipComponent = Tooltip.default;
   const MockTooltip = ReactReal.forwardRef<TooltipRef, TooltipProps>((props, ref) => {
     (global as any).tooltipProps = props;

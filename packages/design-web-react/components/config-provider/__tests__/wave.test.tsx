@@ -1,4 +1,3 @@
-import React from 'react';
 
 import ConfigProvider from '..';
 import { fireEvent, render, waitFakeTimer } from '../../../tests/utils';
@@ -6,7 +5,7 @@ import Button from '../../button';
 import { ConfigContext } from '../context';
 
 vi.mock('@rc-component/util', async () => {
-  const util = await vi.importActual('@rc-component/util');
+  const util = await vi.importActual<any>('@rc-component/util');
   return {
     ...util,
     isVisible: () => true,

@@ -21,7 +21,7 @@ describe('useSizes', () => {
     ];
 
     const { result } = renderHook(() => useSizes(items, containerSize));
-    const [, postPxSizes] = result.current;
+    const [, postPxSizes] = result.current!;
 
     // Check post pixel sizes
     expect(postPxSizes).toEqual([100, 200, 700]);
@@ -42,7 +42,7 @@ describe('useSizes', () => {
     ];
 
     const { result } = renderHook(() => useSizes(items, containerSize));
-    const [, postPxSizes] = result.current;
+    const [, postPxSizes] = result.current!;
 
     // Check post pixel sizes
     expect(postPxSizes).toEqual([300, 100, 600]);
@@ -52,7 +52,7 @@ describe('useSizes', () => {
     const items = [{ min: 100, max: 200 }, { min: 100, max: 200 }, { min: 400 }];
 
     const { result } = renderHook(() => useSizes(items, containerSize));
-    const [, postPxSizes] = result.current;
+    const [, postPxSizes] = result.current!;
 
     // Check post pixel sizes
     expect(postPxSizes).toEqual([200, 200, 600]);
@@ -69,7 +69,7 @@ describe('useSizes', () => {
     ];
 
     const { result } = renderHook(() => useSizes(items, containerSize));
-    const [, postPxSizes] = result.current;
+    const [, postPxSizes] = result.current!;
 
     // In impossible case, should average fill (1000 / 3 = 333.33... for each)
     expect(postPxSizes).toEqual([1000 / 3, 1000 / 3, 1000 / 3]);
@@ -86,7 +86,7 @@ describe('useSizes', () => {
     ];
 
     const { result } = renderHook(() => useSizes(items, containerSize));
-    const [sizes] = result.current;
+    const [sizes] = result.current!;
 
     // Check sizes
     expect(sizes).toEqual([400, 600]);
@@ -103,7 +103,7 @@ describe('useSizes', () => {
     ];
 
     const { result } = renderHook(() => useSizes(items, containerSize));
-    const [, postPxSizes] = result.current;
+    const [, postPxSizes] = result.current!;
 
     expect(postPxSizes).toEqual([500, 500]);
   });
@@ -120,7 +120,7 @@ describe('useSizes', () => {
     ];
 
     const { result } = renderHook(() => useSizes(items, containerSize));
-    const [, postPxSizes] = result.current;
+    const [, postPxSizes] = result.current!;
 
     // Check if the `size` of the first panel gets priority.
     expect(postPxSizes).toEqual([600, 400]);

@@ -13,6 +13,18 @@ export interface DemoTestOptions {
   skip?: boolean | string[];
   testRootProps?: false | Record<string, unknown>;
   nameCheckPathOnly?: boolean;
+  postRenderFn?: () => void | Promise<void>;
+  testingLib?: unknown;
+}
+
+export function createPostFn(names: string[]) {
+  return () => {
+    names.forEach((name) => {
+      document
+        .querySelector(`[class*="${name}"]`)
+        ?.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+    });
+  };
 }
 
 const demoModules = import.meta.glob(
@@ -89,23 +101,29 @@ export function semanticDemoTest(component: string, options: DemoTestOptions = {
 }
 
 export function rootPropsTest(
-  component: string,
-  customRender?: (
-    Component: React.ComponentType<any>,
+  component: string | [string, string],
+    customRender?: (
+    Component: React.ComponentType<any> & Record<string, any>,
     props: { id: string; className: string; style: React.CSSProperties },
   ) => React.ReactNode,
   config: {
     beforeRender?: () => void;
-    findRootElements?: () => ArrayLike<Element>;
+    findRootElements?: (container: HTMLElement) => ArrayLike<Element> | Element | null;
+    afterRender?: (container: HTMLElement) => void;
+    name?: string;
     expectCount?: number;
     props?: Record<string, unknown>;
   } = {},
 ) {
-  describe(`${component} root props`, () => {
+  const componentName = Array.isArray(component) ? component[0] : component;
+  const exportName = Array.isArray(component) ? component[1] : '';
+  describe(`${Array.isArray(component) ? component.join('.') : component} root props`, () => {
     it('accepts id, className and style on the root node', async () => {
       config.beforeRender?.();
-      const mod = await import(`../../components/${component}/index.tsx`);
-      const Component = mod.default as React.ComponentType<any>;
+      const mod = await import(`../../components/${componentName}/index.tsx`);
+      const Component = (
+        exportName ? (mod.default?.[exportName] ?? mod[exportName]) : mod.default
+      ) as React.ComponentType<any> & Record<string, any>;
       const props = {
         id: 'test-id',
         className: 'test-class',
@@ -114,9 +132,14 @@ export function rootPropsTest(
       };
       const node = customRender ? customRender(Component, props) : <Component {...props} />;
       const { container } = render(<>{node}</>);
-      const roots = config.findRootElements
-        ? Array.from(config.findRootElements())
-        : Array.from(container.querySelectorAll('#test-id, .test-class'));
+      const found = config.findRootElements?.(container);
+      const roots = !config.findRootElements
+        ? Array.from(container.querySelectorAll('#test-id, .test-class'))
+        : !found
+          ? []
+          : found instanceof Element
+            ? [found]
+            : Array.from(found);
       expect(roots.length).toBeGreaterThanOrEqual(config.expectCount ?? 1);
       const root = roots[0] as HTMLElement;
       expect(root.className).toContain('test-class');

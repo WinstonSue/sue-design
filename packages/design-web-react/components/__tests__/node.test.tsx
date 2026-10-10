@@ -66,8 +66,8 @@ describe('node ssr demos', () => {
       });
 
       for (const demoFile of demos) {
-        const skip = () => recorded[name]?.skip;
-        const skipped = Array.isArray(skip()) && skip()!.some((item) => demoFile.includes(String(item)));
+        const skip = recorded[name]?.skip;
+        const skipped = Array.isArray(skip) && skip.some((item) => demoFile.includes(String(item)));
         const runner = skipped ? it.skip : it;
         runner(`ssr ${demoFile}`, async () => {
           const mod = await import(path.join(demoDir, demoFile));

@@ -1,4 +1,3 @@
-import React from 'react';
 import { createCache, StyleProvider } from '@ant-design/cssinjs';
 import { Smile } from 'lucide-react';
 

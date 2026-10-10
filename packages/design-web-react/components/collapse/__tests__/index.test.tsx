@@ -147,9 +147,9 @@ describe('Collapse', () => {
       .spyOn(window, 'requestAnimationFrame')
       .mockImplementation((cb) => setTimeout(cb, 1000 / 60));
 
-    let setActiveKeyOuter: React.Dispatch<React.SetStateAction<React.Key | undefined>>;
+    let setActiveKeyOuter: React.Dispatch<React.SetStateAction<string | number | undefined>>;
     const Test: React.FC = () => {
-      const [activeKey, setActiveKey] = React.useState<React.Key>();
+      const [activeKey, setActiveKey] = React.useState<string | number>();
       setActiveKeyOuter = setActiveKey;
       return (
         <div hidden>
@@ -312,7 +312,10 @@ describe('Collapse', () => {
         props: { expandIconPlacement: 'end' },
         expectedClass: 'sue-collapse-icon-placement-end',
       },
-    ])('should render with $expectedClass for %j', ({ props, expectedClass }) => {
+    ] as Array<{
+      props: { expandIconPlacement?: 'start' | 'end' };
+      expectedClass: string;
+    }>)('should render with $expectedClass for %j', ({ props, expectedClass }) => {
       const { container } = render(
         <Collapse
           {...props}

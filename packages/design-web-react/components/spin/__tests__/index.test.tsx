@@ -1,4 +1,3 @@
-import React from 'react';
 
 import Spin from '..';
 import mountTest from '../../../tests/shared/mountTest';

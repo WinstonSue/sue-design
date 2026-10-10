@@ -1,4 +1,3 @@
-import React from 'react';
 
 import Upload from '..';
 import mountTest from '../../../tests/shared/mountTest';
@@ -8,8 +7,12 @@ import { setup, teardown } from './mock';
 describe('Upload.Dragger', () => {
   mountTest(Upload.Dragger);
 
-  beforeEach(() => setup());
-  afterEach(() => teardown());
+  beforeEach(() => {
+    setup();
+  });
+  afterEach(() => {
+    teardown();
+  });
 
   it('support drag file with over style', async () => {
     jest.useFakeTimers();

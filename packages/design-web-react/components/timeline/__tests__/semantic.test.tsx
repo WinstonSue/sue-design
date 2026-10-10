@@ -1,4 +1,3 @@
-import React from 'react';
 
 import TimeLine from '..';
 import type { GetProp } from '../../_util/type';

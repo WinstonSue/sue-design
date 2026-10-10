@@ -1,5 +1,5 @@
 import React from 'react';
-import { spyElementPrototype, warning } from '@rc-component/util';
+import { spyElementPrototype } from '@rc-component/util';
 
 import type { TooltipPlacement } from '..';
 import Tooltip from '..';
@@ -17,8 +17,6 @@ import Switch from '../../switch';
 import { genCssVar } from '../../theme/util/genStyleUtils';
 import { parseColor } from '../util';
 import { isTooltipOpen } from './util';
-
-const { resetWarned } = warning;
 
 describe('Tooltip', () => {
   mountTest(Tooltip);

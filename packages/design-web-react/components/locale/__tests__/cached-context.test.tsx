@@ -1,4 +1,4 @@
-import React, { memo, useContext } from 'react';
+import { memo, useContext } from 'react';
 
 import LocaleProvider from '..';
 import { fireEvent, pureRender } from '../../../tests/utils';

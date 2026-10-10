@@ -1,4 +1,3 @@
-import React from 'react';
 import { warning } from '@rc-component/util';
 
 import Drawer from '..';

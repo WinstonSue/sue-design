@@ -10,7 +10,6 @@ import Cascader from '../../cascader';
 import ConfigProvider from '../../config-provider';
 import DatePicker from '../../date-picker';
 import Drawer from '../../drawer';
-import Dropdown from '../../dropdown';
 import DropdownButton from '../../dropdown/dropdown-button';
 import Input from '../../input';
 import InputNumber from '../../input-number';

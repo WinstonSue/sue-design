@@ -1,4 +1,3 @@
-import React from 'react';
 import { Circle } from '@rc-component/progress';
 
 import { render } from '../../../tests/utils';
@@ -7,9 +6,9 @@ import Progress from '../progress';
 import type { GapPlacement } from '../progress';
 
 vi.mock('@rc-component/progress', async () => {
-  const ActualCircle = (await vi.importActual('@rc-component/progress')).Circle;
+  const ActualCircle = (await vi.importActual<any>('@rc-component/progress')).Circle;
   return {
-    ...await vi.importActual('@rc-component/progress'),
+    ...await vi.importActual<any>('@rc-component/progress'),
     Circle: jest.fn().mockImplementation((props) => {
       return <ActualCircle {...props} />;
     }),

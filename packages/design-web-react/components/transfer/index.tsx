@@ -166,6 +166,8 @@ export interface TransferProps<RecordType = any> extends Omit<
 
   titles?: React.ReactNode[];
   actions?: React.ReactNode[];
+  /** @deprecated Use `actions` */
+  operations?: React.ReactNode[];
   showSearch?: boolean | TransferSearchOption;
   filterOption?: (inputValue: string, item: RecordType, direction: TransferDirection) => boolean;
   locale?: Partial<TransferLocale>;
@@ -196,6 +198,7 @@ const Transfer = <RecordType extends TransferItem = TransferItem>(
     styles,
     style,
     actions,
+    operations,
 
     dataSource,
     targetKeys = [],
@@ -247,7 +250,7 @@ const Transfer = <RecordType extends TransferItem = TransferItem>(
 
   const [hashId, cssVarCls] = useStyle(prefixCls);
 
-  const mergedActions = actions || [];
+  const mergedActions = actions || operations || [];
   const isRtl = dir === 'rtl';
 
   // Fill record with `key`

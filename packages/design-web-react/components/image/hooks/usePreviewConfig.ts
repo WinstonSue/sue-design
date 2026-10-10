@@ -35,7 +35,9 @@ export default function usePreviewConfig<T extends PreviewConfig | GroupPreviewC
     return {
       ...restPreviewConfig,
       cover,
-      mask: normalizeMask(mask),
+      mask: normalizeMask(
+        typeof mask === 'boolean' || isPlainObject(mask) ? (mask as MaskType) : undefined,
+      ),
     } as T;
   }, [rawPreviewConfig]);
 }

@@ -1,4 +1,3 @@
-import React from 'react';
 import type { MenuProps } from '../../menu';
 import Dropdown from '..';
 import { Save } from 'lucide-react';

@@ -1,4 +1,3 @@
-import * as React from 'react';
 
 import Select from '..';
 import type { SelectProps, SelectSemanticAllType } from '..';

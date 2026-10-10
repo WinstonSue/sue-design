@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 import type { Breakpoint } from '../..';
 import { fireEvent, render } from '../../../tests/utils';

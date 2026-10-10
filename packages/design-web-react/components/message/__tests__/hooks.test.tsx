@@ -88,7 +88,7 @@ describe('message.hooks', () => {
     expect(document.querySelector('.hook-test-result')!.textContent).toBe('bamboo');
   });
 
-  it('should work with onClose', (done) => {
+  it('should work with onClose', (done: any) => {
     const Demo = () => {
       const [api, holder] = message.useMessage();
       return (
@@ -112,7 +112,7 @@ describe('message.hooks', () => {
     triggerMotionEnd();
   });
 
-  it('should work with close promise', (done) => {
+  it('should work with close promise', (done: any) => {
     const Demo = () => {
       const [api, holder] = message.useMessage();
       return (
