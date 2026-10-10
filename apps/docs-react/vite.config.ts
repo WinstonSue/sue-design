@@ -42,9 +42,10 @@ export default defineConfig({
         replacement: `${componentsRoot}/$1`,
       },
       // Third-party packages such as antd-style still import `antd`.
+      // Grid stays off the published root entry; the docs shim only restores it here.
       {
         find: /^antd$/,
-        replacement: path.join(componentsRoot, 'index.ts'),
+        replacement: path.resolve(baseUrl, 'src/antd-compat.ts'),
       },
       {
         find: /^antd\/(?:es|lib)\/(.*)$/,

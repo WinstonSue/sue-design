@@ -45,7 +45,15 @@
 - `node scripts/check-example-paths.mjs` **通过**（文档里的 `/es/` 示例已改到公开入口）。
 - 导出一致性 `tests/parity-exports.test.ts` 与 Sider 键盘单测 **通过**（4 条）。
 
-未通过：两个文档站、整库 `pnpm run build`、`pnpm run check`。
+验证（这一轮）：
+
+- `pnpm run docs-vue:build` **通过**。
+- `pnpm run docs-react:build` 第一次 **失败**：`antd-style` 从别名后的 `antd` 取 `Grid`，根入口已经不再导出它。文档站增加 `src/antd-compat.ts`，只在文档构建里把 `Grid` 指回 `components/grid`，发布包根入口仍然没有 `Grid`。修好后 **通过**。
+- `pnpm run skill:validate` **通过**（design-spec 64 个组件、design-ui-skill、design-web-skill、design-web-scenarios、示例路径）。
+- `pnpm run build`（`packages/*`）**通过**。React 这次构建之后，`dist/vendor` 仍在，Button 和 Pagination 的 `renderToString` **通过**。
+- `pnpm run typecheck` **失败**，停在 `@sue/cssinjs`：`useCacheToken.ts`、`useCSSVarRegister.ts`、`useStyleRegister.ts` 里 `style` 可能为 `null`，`warning.ts` 找不到 `process`。这几条不是这次 Grid / token / 入口改动引进的。因此根 `pnpm run check` 不能当绿：它会先死在 typecheck，后面的全量测试、浏览器、已经通过的 skill/build，以及仍失败的 tarball `tsc` 都还没走到。
+
+未通过：根 `pnpm run check`、`pnpm run typecheck`、消费侧 `skipLibCheck: false`。
 
 ## 版本
 
