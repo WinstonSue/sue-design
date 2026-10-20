@@ -1,5 +1,109 @@
 /* @generated from @sue/design-spec tokens — DO NOT EDIT. */
-:root {
+:root, [data-theme="light"] {
+  --sue-gray-0: #ffffff;
+  --sue-gray-25: #fcfcfc;
+  --sue-gray-50: #f9f9f9;
+  --sue-gray-75: #f3f3f3;
+  --sue-gray-100: #ededed;
+  --sue-gray-150: #dfdfdf;
+  --sue-gray-200: #cdcdcd;
+  --sue-gray-250: #b9b9b9;
+  --sue-gray-300: #afafaf;
+  --sue-gray-350: #9f9f9f;
+  --sue-gray-400: #8f8f8f;
+  --sue-gray-450: #767676;
+  --sue-gray-500: #5d5d5d;
+  --sue-gray-550: #4f4f4f;
+  --sue-gray-600: #414141;
+  --sue-gray-650: #393939;
+  --sue-gray-700: #303030;
+  --sue-gray-750: #282828;
+  --sue-gray-800: #212121;
+  --sue-gray-850: #1c1c1c;
+  --sue-gray-900: #181818;
+  --sue-gray-925: #161616;
+  --sue-gray-950: #131313;
+  --sue-gray-975: #101010;
+  --sue-gray-1000: #0d0d0d;
+  --sue-alpha-base: #0d0d0d;
+  --sue-alpha-10: rgba(13, 13, 13, 0.1);
+  --sue-alpha-10-opacity: 0.1;
+  --sue-alpha-12: rgba(13, 13, 13, 0.12);
+  --sue-alpha-12-opacity: 0.12;
+  --sue-alpha-15: rgba(13, 13, 13, 0.15);
+  --sue-alpha-15-opacity: 0.15;
+  --sue-alpha-16: rgba(13, 13, 13, 0.16);
+  --sue-alpha-16-opacity: 0.16;
+  --sue-alpha-20: rgba(13, 13, 13, 0.2);
+  --sue-alpha-20-opacity: 0.2;
+  --sue-alpha-25: rgba(13, 13, 13, 0.25);
+  --sue-alpha-25-opacity: 0.25;
+  --sue-alpha-30: rgba(13, 13, 13, 0.3);
+  --sue-alpha-30-opacity: 0.3;
+  --sue-alpha-35: rgba(13, 13, 13, 0.35);
+  --sue-alpha-35-opacity: 0.35;
+  --sue-alpha-40: rgba(13, 13, 13, 0.4);
+  --sue-alpha-40-opacity: 0.4;
+  --sue-alpha-50: rgba(13, 13, 13, 0.5);
+  --sue-alpha-50-opacity: 0.5;
+  --sue-alpha-60: rgba(13, 13, 13, 0.6);
+  --sue-alpha-60-opacity: 0.6;
+  --sue-alpha-70: rgba(13, 13, 13, 0.7);
+  --sue-alpha-70-opacity: 0.7;
+  --sue-alpha-00: rgba(13, 13, 13, 0);
+  --sue-alpha-00-opacity: 0;
+  --sue-alpha-02: rgba(13, 13, 13, 0.02);
+  --sue-alpha-02-opacity: 0.02;
+  --sue-alpha-04: rgba(13, 13, 13, 0.04);
+  --sue-alpha-04-opacity: 0.04;
+  --sue-alpha-05: rgba(13, 13, 13, 0.05);
+  --sue-alpha-05-opacity: 0.05;
+  --sue-alpha-06: rgba(13, 13, 13, 0.06);
+  --sue-alpha-06-opacity: 0.06;
+  --sue-alpha-08: rgba(13, 13, 13, 0.08);
+  --sue-alpha-08-opacity: 0.08;
+  --sue-radius-2xs: 2px;
+  --sue-radius-xs: 4px;
+  --sue-radius-sm: 6px;
+  --sue-radius-md: 8px;
+  --sue-radius-lg: 10px;
+  --sue-radius-xl: 12px;
+  --sue-radius-2xl: 16px;
+  --sue-radius-3xl: 20px;
+  --sue-radius-4xl: 24px;
+  --sue-radius-full: 9999px;
+  --sue-shadow-hairline-width: 1px;
+  --sue-elevation-100: 0 1px 2px -1px rgba(0, 0, 0, 0.08);
+  --sue-elevation-200: 0 2px 4px -1px rgba(0, 0, 0, 0.08);
+  --sue-elevation-300: 0 4px 8px -2px rgba(0, 0, 0, 0.1);
+  --sue-elevation-400: 0 8px 16px -4px rgba(0, 0, 0, 0.12);
+  --sue-elevation-hairline: 0 0 0 var(--sue-shadow-hairline-width) rgba(0, 0, 0, 0.08);
+  --sue-elevation-overlay: 0 16px 32px -8px rgba(0, 0, 0, 0.12);
+  --sue-elevation-2xl: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --sue-elevation-2xlDetail: 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  --sue-elevation-card: 0 4px 16px 0 rgba(0, 0, 0, 0.08);
+  --sue-shadow-hairline: var(--sue-elevation-hairline);
+  --sue-motion-enter: cubic-bezier(0.19, 1, 0.22, 1);
+  --sue-motion-exit: cubic-bezier(0.8, 0, 0.4, 1);
+  --sue-motion-move: cubic-bezier(0.65, 0, 0.35, 1);
+  --sue-motion-basic: 150ms;
+  --sue-motion-relaxed: 300ms;
+  --sue-control-size-4xs: 20px;
+  --sue-control-size-3xs: 22px;
+  --sue-control-size-2xs: 24px;
+  --sue-control-size-xs: 26px;
+  --sue-control-size-sm: 28px;
+  --sue-control-size-md: 32px;
+  --sue-control-size-lg: 36px;
+  --sue-control-size-xl: 40px;
+  --sue-control-size-2xl: 44px;
+  --sue-control-size-3xl: 48px;
+  --sue-control-icon-xs: 14px;
+  --sue-control-icon-sm: 16px;
+  --sue-control-icon-md: 18px;
+  --sue-control-icon-lg: 20px;
+  --sue-control-icon-xl: 22px;
+  --sue-control-icon-2xl: 24px;
   --sue-seed-color-primary: #1677ff;
   --sue-seed-color-success: #52c41a;
   --sue-seed-color-warning: #faad14;
@@ -44,7 +148,7 @@
   --sue-color-primary-text-active: #0958d9;
   --sue-color-success-bg: #f6ffed;
   --sue-color-success-border: #b7eb8f;
-  --sue-color-success-hover: #73d13d;
+  --sue-color-success-hover: #95de64;
   --sue-color-success-active: #389e0d;
   --sue-color-success-text: #52c41a;
   --sue-color-warning-bg: #fffbe6;
@@ -84,7 +188,8 @@
   --sue-color-link: #1677ff;
   --sue-color-link-hover: #69b1ff;
   --sue-color-link-active: #0958d9;
-  --sue-color-white: #ffffff;
+  --sue-color-white: #fff;
+  --sue-color-text-light-solid: #fff;
   --sue-font-size-sm: 12px;
   --sue-font-size: 14px;
   --sue-font-size-lg: 16px;
@@ -95,12 +200,12 @@
   --sue-font-size-heading-4: 20px;
   --sue-font-size-heading-5: 16px;
   --sue-font-weight-strong: 500;
-  --sue-line-height: 1.5714285714;
+  --sue-line-height: 1.5714285714285714;
   --sue-line-height-lg: 1.5;
-  --sue-line-height-sm: 1.6666666667;
-  --sue-line-height-heading-1: 1.2105263158;
-  --sue-line-height-heading-2: 1.2666666667;
-  --sue-line-height-heading-3: 1.3333333333;
+  --sue-line-height-sm: 1.6666666666666667;
+  --sue-line-height-heading-1: 1.2105263157894737;
+  --sue-line-height-heading-2: 1.2666666666666666;
+  --sue-line-height-heading-3: 1.3333333333333333;
   --sue-line-height-heading-4: 1.4;
   --sue-line-height-heading-5: 1.5;
   --sue-border-radius-xs: 2px;
@@ -113,7 +218,6 @@
   --sue-control-height-lg: 36px;
   --sue-control-height-xs: 16px;
   --sue-control-outline-width: 2px;
-  --sue-control-tmp-outline: rgba(5,145,255,0.1);
   --sue-control-item-bg-hover: rgba(0,0,0,0.04);
   --sue-control-item-bg-active: #e6f4ff;
   --sue-control-item-bg-active-hover: #bae0ff;
@@ -135,9 +239,259 @@
   --sue-margin-lg: 24px;
   --sue-margin-xl: 32px;
   --sue-margin-xxl: 48px;
-  --sue-box-shadow: 0 6px 16px 0 rgba(0,0,0,0.08), 0 3px 6px -4px rgba(0,0,0,0.12), 0 9px 28px 8px rgba(0,0,0,0.05);
-  --sue-box-shadow-secondary: 0 6px 16px 0 rgba(0,0,0,0.08), 0 3px 6px -4px rgba(0,0,0,0.12), 0 9px 28px 8px rgba(0,0,0,0.05);
-  --sue-box-shadow-tertiary: 0 1px 2px 0 rgba(0,0,0,0.03), 0 1px 6px -1px rgba(0,0,0,0.02), 0 2px 4px 0 rgba(0,0,0,0.02);
+  --sue-box-shadow: 0 6px 16px 0 rgba(0,0,0,0.08),
+0 3px 6px -4px rgba(0,0,0,0.12),
+0 9px 28px 8px rgba(0,0,0,0.05);
+  --sue-box-shadow-secondary: 0 6px 16px 0 rgba(0,0,0,0.08),
+0 3px 6px -4px rgba(0,0,0,0.12),
+0 9px 28px 8px rgba(0,0,0,0.05);
+  --sue-box-shadow-tertiary: 0 1px 2px 0 rgba(0,0,0,0.03),
+0 1px 6px -1px rgba(0,0,0,0.02),
+0 2px 4px 0 rgba(0,0,0,0.02);
   --sue-opacity-loading: 0.65;
+  --sue-color-text-placeholder: rgba(0,0,0,0.25);
+  --sue-color-shadow: #000;
+  --sue-color-bg-base: #fff;
+  --sue-color-text-base: #000;
+  --sue-control-outline: rgba(5,145,255,0.1);
+  --sue-box-shadow-card: 
+      0 1px 2px -2px rgba(0,0,0,0.16),
+      0 3px 6px 0 rgba(0,0,0,0.12),
+      0 5px 12px 4px rgba(0,0,0,0.09)
+    ;
+  --sue-box-shadow-popover-arrow: 2px 2px 5px rgba(0,0,0,0.05);
+  --sue-drop-shadow-popover: drop-shadow(0 6px 16px rgba(0,0,0,0.08)) drop-shadow(0 3px 6px rgba(0,0,0,0.12)) drop-shadow(0 9px 28px rgba(0,0,0,0.05));
+  --sue-box-shadow-drawer-right: 
+      -6px 0 16px 0 rgba(0,0,0,0.08),
+      -3px 0 6px -4px rgba(0,0,0,0.12),
+      -9px 0 28px 8px rgba(0,0,0,0.05)
+    ;
+  --sue-box-shadow-drawer-left: 
+      6px 0 16px 0 rgba(0,0,0,0.08),
+      3px 0 6px -4px rgba(0,0,0,0.12),
+      9px 0 28px 8px rgba(0,0,0,0.05)
+    ;
+  --sue-box-shadow-drawer-up: 
+      0 6px 16px 0 rgba(0,0,0,0.08),
+      0 3px 6px -4px rgba(0,0,0,0.12),
+      0 9px 28px 8px rgba(0,0,0,0.05)
+    ;
+  --sue-box-shadow-drawer-down: 
+      0 -6px 16px 0 rgba(0,0,0,0.08),
+      0 -3px 6px -4px rgba(0,0,0,0.12),
+      0 -9px 28px 8px rgba(0,0,0,0.05)
+    ;
+  --sue-box-shadow-tabs-overflow-left: inset 10px 0 8px -8px rgba(0,0,0,0.08);
+  --sue-box-shadow-tabs-overflow-right: inset -10px 0 8px -8px rgba(0,0,0,0.08);
+  --sue-box-shadow-tabs-overflow-top: inset 0 10px 8px -8px rgba(0,0,0,0.08);
+  --sue-box-shadow-tabs-overflow-bottom: inset 0 -10px 8px -8px rgba(0,0,0,0.08);
+}
+[data-theme="dark"] {
+  --sue-gray-0: #0d0d0d;
+  --sue-gray-25: #101010;
+  --sue-gray-50: #131313;
+  --sue-gray-75: #161616;
+  --sue-gray-100: #181818;
+  --sue-gray-150: #1c1c1c;
+  --sue-gray-200: #212121;
+  --sue-gray-250: #282828;
+  --sue-gray-300: #303030;
+  --sue-gray-350: #393939;
+  --sue-gray-400: #414141;
+  --sue-gray-450: #4f4f4f;
+  --sue-gray-500: #5d5d5d;
+  --sue-gray-550: #767676;
+  --sue-gray-600: #8f8f8f;
+  --sue-gray-650: #9f9f9f;
+  --sue-gray-700: #afafaf;
+  --sue-gray-750: #b9b9b9;
+  --sue-gray-800: #cdcdcd;
+  --sue-gray-850: #dcdcdc;
+  --sue-gray-900: #ededed;
+  --sue-gray-925: #f3f3f3;
+  --sue-gray-950: #f3f3f3;
+  --sue-gray-975: #f9f9f9;
+  --sue-gray-1000: #ffffff;
+  --sue-alpha-base: #ffffff;
+  --sue-alpha-10: rgba(255, 255, 255, 0.1);
+  --sue-alpha-10-opacity: 0.1;
+  --sue-alpha-12: rgba(255, 255, 255, 0.12);
+  --sue-alpha-12-opacity: 0.12;
+  --sue-alpha-15: rgba(255, 255, 255, 0.15);
+  --sue-alpha-15-opacity: 0.15;
+  --sue-alpha-16: rgba(255, 255, 255, 0.16);
+  --sue-alpha-16-opacity: 0.16;
+  --sue-alpha-20: rgba(255, 255, 255, 0.2);
+  --sue-alpha-20-opacity: 0.2;
+  --sue-alpha-25: rgba(255, 255, 255, 0.25);
+  --sue-alpha-25-opacity: 0.25;
+  --sue-alpha-30: rgba(255, 255, 255, 0.3);
+  --sue-alpha-30-opacity: 0.3;
+  --sue-alpha-35: rgba(255, 255, 255, 0.35);
+  --sue-alpha-35-opacity: 0.35;
+  --sue-alpha-40: rgba(255, 255, 255, 0.4);
+  --sue-alpha-40-opacity: 0.4;
+  --sue-alpha-50: rgba(255, 255, 255, 0.5);
+  --sue-alpha-50-opacity: 0.5;
+  --sue-alpha-60: rgba(255, 255, 255, 0.6);
+  --sue-alpha-60-opacity: 0.6;
+  --sue-alpha-70: rgba(255, 255, 255, 0.7);
+  --sue-alpha-70-opacity: 0.7;
+  --sue-alpha-00: rgba(255, 255, 255, 0);
+  --sue-alpha-00-opacity: 0;
+  --sue-alpha-02: rgba(255, 255, 255, 0.02);
+  --sue-alpha-02-opacity: 0.02;
+  --sue-alpha-04: rgba(255, 255, 255, 0.04);
+  --sue-alpha-04-opacity: 0.04;
+  --sue-alpha-05: rgba(255, 255, 255, 0.05);
+  --sue-alpha-05-opacity: 0.05;
+  --sue-alpha-06: rgba(255, 255, 255, 0.06);
+  --sue-alpha-06-opacity: 0.06;
+  --sue-alpha-08: rgba(255, 255, 255, 0.08);
+  --sue-alpha-08-opacity: 0.08;
+  --sue-radius-2xs: 2px;
+  --sue-radius-xs: 4px;
+  --sue-radius-sm: 6px;
+  --sue-radius-md: 8px;
+  --sue-radius-lg: 10px;
+  --sue-radius-xl: 12px;
+  --sue-radius-2xl: 16px;
+  --sue-radius-3xl: 20px;
+  --sue-radius-4xl: 24px;
+  --sue-radius-full: 9999px;
+  --sue-shadow-hairline-width: 1px;
+  --sue-elevation-100: 0 1px 2px -1px rgba(0, 0, 0, 0.2);
+  --sue-elevation-200: 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+  --sue-elevation-300: 0 4px 8px -2px rgba(0, 0, 0, 0.36);
+  --sue-elevation-400: 0 8px 16px -4px rgba(0, 0, 0, 0.3);
+  --sue-elevation-hairline: 0 0 0 var(--sue-shadow-hairline-width) rgba(255, 255, 255, 0.12);
+  --sue-elevation-overlay: 0 16px 32px -8px rgba(0, 0, 0, 0.3);
+  --sue-elevation-2xl: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+  --sue-elevation-2xlDetail: 0 4px 6px -4px rgba(0, 0, 0, 0.2);
+  --sue-elevation-card: 0 4px 16px 0 rgba(0, 0, 0, 0.2);
+  --sue-shadow-hairline: var(--sue-elevation-hairline);
+  --sue-motion-enter: cubic-bezier(0.19, 1, 0.22, 1);
+  --sue-motion-exit: cubic-bezier(0.8, 0, 0.4, 1);
+  --sue-motion-move: cubic-bezier(0.65, 0, 0.35, 1);
+  --sue-motion-basic: 150ms;
+  --sue-motion-relaxed: 300ms;
+  --sue-control-size-4xs: 20px;
+  --sue-control-size-3xs: 22px;
+  --sue-control-size-2xs: 24px;
+  --sue-control-size-xs: 26px;
+  --sue-control-size-sm: 28px;
+  --sue-control-size-md: 32px;
+  --sue-control-size-lg: 36px;
+  --sue-control-size-xl: 40px;
+  --sue-control-size-2xl: 44px;
+  --sue-control-size-3xl: 48px;
+  --sue-control-icon-xs: 14px;
+  --sue-control-icon-sm: 16px;
+  --sue-control-icon-md: 18px;
+  --sue-control-icon-lg: 20px;
+  --sue-control-icon-xl: 22px;
+  --sue-control-icon-2xl: 24px;
+  --sue-color-primary-bg: #15325b;
+  --sue-color-primary-bg-hover: #15417e;
+  --sue-color-primary-border: #15325b;
+  --sue-color-primary-border-hover: #15417e;
+  --sue-color-primary-hover: #3c89e8;
+  --sue-color-primary-active: #1554ad;
+  --sue-color-primary-text-hover: #3c89e8;
+  --sue-color-primary-text: #1668dc;
+  --sue-color-primary-text-active: #1554ad;
+  --sue-color-success-bg: #162312;
+  --sue-color-success-border: #274916;
+  --sue-color-success-hover: #306317;
+  --sue-color-success-active: #3c8618;
+  --sue-color-success-text: #49aa19;
+  --sue-color-warning-bg: #2b2111;
+  --sue-color-warning-border: #594214;
+  --sue-color-warning-hover: #7c5914;
+  --sue-color-warning-active: #aa7714;
+  --sue-color-warning-text: #d89614;
+  --sue-color-error-bg: #2c1618;
+  --sue-color-error-border: #5b2526;
+  --sue-color-error-hover: #e86e6b;
+  --sue-color-error-active: #ad393a;
+  --sue-color-error-text: #dc4446;
+  --sue-color-info-bg: #111a2c;
+  --sue-color-info-border: #15325b;
+  --sue-color-info-hover: #15417e;
+  --sue-color-info-active: #1554ad;
+  --sue-color-info-text: #1668dc;
+  --sue-color-text: rgba(255,255,255,0.85);
+  --sue-color-text-secondary: rgba(255,255,255,0.65);
+  --sue-color-text-tertiary: rgba(255,255,255,0.45);
+  --sue-color-text-quaternary: rgba(255,255,255,0.25);
+  --sue-color-text-description: rgba(255,255,255,0.45);
+  --sue-color-text-disabled: rgba(255,255,255,0.25);
+  --sue-color-text-heading: rgba(255,255,255,0.85);
+  --sue-color-bg-container: #141414;
+  --sue-color-bg-elevated: #1f1f1f;
+  --sue-color-bg-layout: #000000;
+  --sue-color-bg-spotlight: #424242;
+  --sue-color-fill: rgba(255,255,255,0.18);
+  --sue-color-fill-secondary: rgba(255,255,255,0.12);
+  --sue-color-fill-tertiary: rgba(255,255,255,0.08);
+  --sue-color-fill-quaternary: rgba(255,255,255,0.04);
+  --sue-color-border: #424242;
+  --sue-color-border-secondary: #303030;
+  --sue-color-split: rgba(253,253,253,0.12);
+  --sue-color-link: #1668dc;
+  --sue-color-link-hover: #15417e;
+  --sue-color-link-active: #1554ad;
+  --sue-control-item-bg-hover: rgba(255,255,255,0.08);
+  --sue-control-item-bg-active: #15325b;
+  --sue-control-item-bg-active-hover: #15417e;
+  --sue-control-item-bg-active-disabled: rgba(255,255,255,0.18);
+  --sue-box-shadow: 0 6px 16px 0 rgba(255,255,255,0.016),
+0 3px 6px -4px rgba(255,255,255,0.024),
+0 9px 28px 8px rgba(255,255,255,0.010000000000000002);
+  --sue-box-shadow-secondary: 0 6px 16px 0 rgba(255,255,255,0.016),
+0 3px 6px -4px rgba(255,255,255,0.024),
+0 9px 28px 8px rgba(255,255,255,0.010000000000000002);
+  --sue-box-shadow-tertiary: 0 1px 2px 0 rgba(255,255,255,0.006),
+0 1px 6px -1px rgba(255,255,255,0.004),
+0 2px 4px 0 rgba(255,255,255,0.004);
+  --sue-color-text-placeholder: rgba(255,255,255,0.25);
+  --sue-color-shadow: rgba(255, 255, 255, 0.2);
+  --sue-color-bg-base: #000;
+  --sue-color-text-base: #fff;
+  --sue-control-outline: rgba(23,117,249,0.31);
+  --sue-box-shadow-card: 
+      0 1px 2px -2px rgba(255,255,255,0.032),
+      0 3px 6px 0 rgba(255,255,255,0.024),
+      0 5px 12px 4px rgba(255,255,255,0.018)
+    ;
+  --sue-box-shadow-popover-arrow: 2px 2px 5px rgba(255,255,255,0.010000000000000002);
+  --sue-drop-shadow-popover: drop-shadow(0 6px 16px rgba(255,255,255,0.016)) drop-shadow(0 3px 6px rgba(255,255,255,0.024)) drop-shadow(0 9px 28px rgba(255,255,255,0.010000000000000002));
+  --sue-box-shadow-drawer-right: 
+      -6px 0 16px 0 rgba(255,255,255,0.016),
+      -3px 0 6px -4px rgba(255,255,255,0.024),
+      -9px 0 28px 8px rgba(255,255,255,0.010000000000000002)
+    ;
+  --sue-box-shadow-drawer-left: 
+      6px 0 16px 0 rgba(255,255,255,0.016),
+      3px 0 6px -4px rgba(255,255,255,0.024),
+      9px 0 28px 8px rgba(255,255,255,0.010000000000000002)
+    ;
+  --sue-box-shadow-drawer-up: 
+      0 6px 16px 0 rgba(255,255,255,0.016),
+      0 3px 6px -4px rgba(255,255,255,0.024),
+      0 9px 28px 8px rgba(255,255,255,0.010000000000000002)
+    ;
+  --sue-box-shadow-drawer-down: 
+      0 -6px 16px 0 rgba(255,255,255,0.016),
+      0 -3px 6px -4px rgba(255,255,255,0.024),
+      0 -9px 28px 8px rgba(255,255,255,0.010000000000000002)
+    ;
+  --sue-box-shadow-tabs-overflow-left: inset 10px 0 8px -8px rgba(255,255,255,0.016);
+  --sue-box-shadow-tabs-overflow-right: inset -10px 0 8px -8px rgba(255,255,255,0.016);
+  --sue-box-shadow-tabs-overflow-top: inset 0 10px 8px -8px rgba(255,255,255,0.016);
+  --sue-box-shadow-tabs-overflow-bottom: inset 0 -10px 8px -8px rgba(255,255,255,0.016);
+}
+@media (resolution >= 1.5dppx) {
+:root, [data-theme] { --sue-shadow-hairline-width: 0.5px; }
 }
 

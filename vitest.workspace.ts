@@ -1,3 +1,7 @@
+import reactNode from './packages/design-web-react/vitest.node.config';
+import reactSemantic from './packages/design-web-react/vitest.semantic.config';
+import reactDemo from './packages/design-web-react/vitest.demo.config';
+import reactUnit from './packages/design-web-react/vitest.unit.config';
 import { defineWorkspace } from 'vitest/config';
 
 /**
@@ -7,10 +11,10 @@ import { defineWorkspace } from 'vitest/config';
 export default defineWorkspace([
   './packages/cssinjs/vitest.config.ts',
   './packages/design-web-vue/vitest.config.ts',
-  './packages/design-web-react/vitest.unit.config.ts',
-  './packages/design-web-react/vitest.demo.config.ts',
-  './packages/design-web-react/vitest.semantic.config.ts',
-  './packages/design-web-react/vitest.node.config.ts',
+  reactUnit,
+  reactDemo,
+  reactSemantic,
+  reactNode,
   './packages/design-spec/vitest.config.ts',
   {
     test: {

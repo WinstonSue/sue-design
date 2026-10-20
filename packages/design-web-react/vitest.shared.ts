@@ -11,6 +11,7 @@ export function reactProject(options: {
   exclude?: string[];
 }): UserConfig {
   return defineConfig({
+    root: r('.'),
     plugins: [react()],
     resolve: {
       alias: [

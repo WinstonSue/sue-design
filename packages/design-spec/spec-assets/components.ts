@@ -28,7 +28,7 @@ export const components = {
         },
         tokenUsage: {
             "padding": "Alert.defaultPadding",
-            "descriptionFontSize": "Alert.descriptionFontSize",
+            "descriptionFontSize": "fontSize",
             "border": "colorBorderSecondary"
         },
         props: [
@@ -538,7 +538,7 @@ export const components = {
             "column-reverse"
         ],
         tokenUsage: {
-            "gap": "Flex.gap",
+            "gap": "marginXS",
             "padding": "paddingSM"
         },
         props: [
@@ -1489,9 +1489,9 @@ export const components = {
             }
         },
         tokenUsage: {
-            "bg": "Tooltip.colorBgDefault",
-            "textColor": "Tooltip.colorTextLightSolid",
-            "radius": "Tooltip.borderRadius"
+            "bg": "colorBgSpotlight",
+            "textColor": "colorTextLightSolid",
+            "radius": "borderRadius"
         },
         props: [
             "title",

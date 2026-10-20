@@ -2,14 +2,34 @@
   "extends": "./tsconfig.json",
   "compilerOptions": {
     "noEmit": true,
-    "types": ["vitest/globals", "@testing-library/jest-dom/vitest"],
+    "types": [
+      "vitest/globals",
+      "@testing-library/jest-dom/vitest"
+    ],
     "paths": {
-      "csstype": ["./node_modules/csstype"],
-      "/@tests/*": ["../../tests/*"],
-      "vue": ["./node_modules/vue"],
-      "@vue/test-utils": ["./node_modules/@vue/test-utils"]
-    }
+      "csstype": [
+        "./node_modules/csstype"
+      ],
+      "/@tests/*": [
+        "../../tests/*"
+      ],
+      "vue": [
+        "./node_modules/vue"
+      ],
+      "@vue/test-utils": [
+        "./node_modules/@vue/test-utils"
+      ]
+    },
+    "allowImportingTsExtensions": true
   },
-  "include": ["src/**/tests/**/*.ts", "src/**/tests/**/*.tsx", "tests/**/*.ts", "tests/**/*.tsx"],
-  "exclude": ["node_modules", "dist"]
+  "include": [
+    "src/**/tests/**/*.ts",
+    "src/**/tests/**/*.tsx",
+    "tests/**/*.ts",
+    "tests/**/*.tsx"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
 }

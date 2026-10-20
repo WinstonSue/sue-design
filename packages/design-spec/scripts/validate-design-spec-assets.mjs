@@ -40,6 +40,10 @@ async function main() {
   await assertResetCss();
   assertNoForbiddenFields("tokens.ts", tokens);
   assertTokens(tokens);
+  assertFoundation(tokens.foundation);
+  for (const key of Object.keys(tokens.darkAliasTokens)) {
+    if (!(key in tokens.aliasTokens)) errors.push(`darkAliasTokens.${key} has no light alias`);
+  }
 
   for (const [componentName, asset] of Object.entries(components)) {
     const label = `components.${componentName}`;
@@ -252,3 +256,24 @@ main().catch((error) => {
   console.error(error);
   process.exitCode = 1;
 });
+
+function assertFoundation(f) {
+  if (!isObject(f)) { errors.push('foundation is required'); return; }
+  if (JSON.stringify(Object.keys(f.gray.light)) !== JSON.stringify(Object.keys(f.gray.dark))) errors.push('gray steps must match');
+  for (const mode of ['light', 'dark']) {
+    if (Object.values(f.gray[mode]).some(value => !/^#[0-9a-f]{6}$/i.test(value))) errors.push(`invalid ${mode} gray`);
+  }
+  const radius = Object.values(f.radiusScale);
+  if (radius.some((value, i) => !Number.isFinite(value) || value <= 0 || (i > 0 && value <= radius[i - 1]))) errors.push('radius must increase');
+  for (const [name, layer] of Object.entries(f.elevation)) {
+    if (!['hairline', 'drop'].includes(layer.role) || !/^-?[\d.]+(?:px)?(?: -?[\d.]+(?:px)?){3}$/.test(layer.offset) ||
+      ['light', 'dark'].some(mode => !Number.isFinite(layer[mode]) || layer[mode] < 0 || layer[mode] > 1)) errors.push(`invalid elevation ${name}`);
+  }
+  for (const [name, layers] of Object.entries(f.shadow)) {
+    if (!layers.length || layers.some(layer => !(layer in f.elevation))) errors.push(`unknown elevation in ${name}`);
+  }
+  for (const mode of ['light', 'dark']) {
+    const palette = f.neutralPalette[mode];
+    if (palette.text.length !== 4 || palette.fill.length !== 4 || palette.solid.length !== 3) errors.push(`invalid neutralPalette ${mode}`);
+  }
+}

@@ -153,10 +153,36 @@ function renderShadowLayers() {
   return `${lines.join("\n")}\n`;
 }
 
+function foundationCss(mode) {
+  const f = tokens.foundation;
+  const lines = [];
+  const put = (name, value) => lines.push(`  --sue-${name}: ${value};`);
+  const rgb = mode === 'light' ? '13, 13, 13' : '255, 255, 255';
+  for (const [step, value] of Object.entries(f.gray[mode])) put(`gray-${step}`, value);
+  put('alpha-base', f.alpha.base[mode]);
+  for (const [step, value] of Object.entries(f.alpha.steps)) {
+    put(`alpha-${step}`, `rgba(${rgb}, ${value})`);
+    put(`alpha-${step}-opacity`, value);
+  }
+  for (const [step, value] of Object.entries(f.radiusScale)) put(`radius-${step}`, `${value}px`);
+  put('shadow-hairline-width', '1px');
+  for (const [name, layer] of Object.entries(f.elevation)) {
+    const color = layer.role === 'hairline' && mode === 'dark' ? '255, 255, 255' : '0, 0, 0';
+    const offset = layer.role === 'hairline' ? '0 0 0 var(--sue-shadow-hairline-width)' : layer.offset;
+    put(`elevation-${name}`, `${offset} rgba(${color}, ${layer[mode]})`);
+  }
+  put('shadow-hairline', 'var(--sue-elevation-hairline)');
+  for (const [name, value] of Object.entries(f.motion)) put(`motion-${name}`, typeof value === 'number' ? `${value}ms` : value);
+  for (const [kind, scale] of Object.entries(f.control))
+    for (const [size, value] of Object.entries(scale)) put(`control-${kind}-${size}`, `${value}px`);
+  return lines;
+}
+
 function renderTokensCss() {
   const lines = [
     "/* @generated from @sue/design-spec tokens — DO NOT EDIT. */",
-    ":root {",
+    ":root, [data-theme=\"light\"] {",
+    ...foundationCss("light"),
   ];
   for (const [key, value] of Object.entries(tokens.seedTokens)) {
     if (typeof value === "boolean") continue;
@@ -166,8 +192,12 @@ function renderTokensCss() {
     if (typeof value !== "string" && typeof value !== "number") continue;
     lines.push(`  ${token2CSSVar(key, "sue")}: ${serializeCssValue(key, value)};`);
   }
-  lines.push("}");
-  lines.push("");
+  lines.push("}", '[data-theme="dark"] {', ...foundationCss("dark"));
+  for (const [key, value] of Object.entries(tokens.darkAliasTokens)) {
+    if (typeof value === "string" || typeof value === "number")
+      lines.push(`  ${token2CSSVar(key, "sue")}: ${serializeCssValue(key, value)};`);
+  }
+  lines.push("}", "@media (resolution >= 1.5dppx) {", ':root, [data-theme] { --sue-shadow-hairline-width: 0.5px; }', "}", "");
   return `${lines.join("\n")}\n`;
 }
 
