@@ -48,6 +48,7 @@ import { useToken } from '../theme/internal'
 import renderExpandIcon from './ExpandIcon.tsx'
 import useContainerWidth from './hooks/useContainerWidth.ts'
 import useFilledColumns from './hooks/useFilledColumns.ts'
+import useResizableColumns from './hooks/useResizableColumns.ts'
 import useFilter, { collectFilterStates, generateFilterInfo, getFilterData, getMergedFilterStates } from './hooks/useFilter'
 import useLazyKVMap from './hooks/useLazyKVMap.ts'
 import usePagination, { DEFAULT_PAGE_SIZE, getPaginationParam } from './hooks/usePagination.ts'
@@ -139,6 +140,8 @@ export interface TableProps<RecordType = AnyObject>
   extends ComponentBaseProps,
   Omit<
     VcTableProps<RecordType>,
+    | 'columnResize'
+    | 'columnWidthLocked'
     | 'transformColumns'
     | 'internalHooks'
     | 'internalRefs'
@@ -187,6 +190,8 @@ export interface TableProps<RecordType = AnyObject>
   showSorterTooltip?: boolean | SorterTooltipProps
   virtual?: boolean
   expandable?: TableExpandableConfig<RecordType>
+  /** Enable built-in column resizing. Leaf columns can opt out with `resizable: false`. */
+  resizableColumns?: boolean
 }
 
 export interface InternalTableProps<RecordType = AnyObject> extends TableProps<RecordType>,
@@ -204,6 +209,8 @@ export type TableEmits<RecordType = AnyObject> = {
   ) => void
   'update:expandedRowKeys': (keys: readonly Key[]) => void
   'scroll': NonNullable<VcTableProps['onScroll']>
+  'resizeColumn': (width: number, column: ColumnType<RecordType>) => void
+  'resizeColumnEnd': (width: number, column: ColumnType<RecordType>) => void
 }
 
 export interface TableExpose extends Reference {}
@@ -211,6 +218,8 @@ export interface TableEmitsProps<RecordType = AnyObject> {
   onChange?: TableEmits<RecordType>['change']
   'onUpdate:expandedRowKeys'?: TableEmits<RecordType>['update:expandedRowKeys']
   onScroll?: TableEmits<RecordType>['scroll']
+  onResizeColumn?: TableEmits<RecordType>['resizeColumn']
+  onResizeColumnEnd?: TableEmits<RecordType>['resizeColumnEnd']
 }
 
 export interface TableSlots<RecordType = AnyObject> {
@@ -331,9 +340,21 @@ const InternalTable = defineComponent<
     const needResponsive = computed(() => baseColumns.value.some((col: any) => col.responsive))
     const screens = useBreakpoint(needResponsive, null)
 
+    const rootRef = shallowRef<HTMLDivElement | null>(null)
+    const columnResize = useResizableColumns(
+      baseColumns,
+      computed(() => !!props.resizableColumns),
+      {
+        sourceColumns: rawColumns,
+        getRoot: () => rootRef.value,
+        onResize: (width, column) => emit('resizeColumn', width, column),
+        onResizeEnd: (width, column) => emit('resizeColumnEnd', width, column),
+      },
+    )
+
     const mergedColumns = computed(() => {
       const matched = new Set(Object.keys(screens.value || {}).filter(m => screens.value?.[m as Breakpoint]))
-      return baseColumns.value.filter((c: any) => !c.responsive || c.responsive.some((r: Breakpoint) => matched.has(r)))
+      return columnResize.columns.value.filter((c: any) => !c.responsive || c.responsive.some((r: Breakpoint) => matched.has(r)))
     })
 
     const tableProps = computed(() =>
@@ -356,6 +377,7 @@ const InternalTable = defineComponent<
         'showSorterTooltip',
         'virtual',
         '_renderTimes',
+        'resizableColumns',
       ]),
     )
 
@@ -572,7 +594,6 @@ const InternalTable = defineComponent<
 
     const getContainerWidth = useContainerWidth(prefixCls.value)
 
-    const rootRef = shallowRef<HTMLDivElement | null>(null)
     const tblRef = shallowRef<any>(null)
 
     const tableExpose: TableExpose = {
@@ -853,6 +874,15 @@ const InternalTable = defineComponent<
               transformColumns={transformColumns as any}
               getContainerWidth={getContainerWidth}
               scroll={mergedScroll}
+              columnWidthLocked={columnResize.locked.value}
+              columnResize={props.resizableColumns
+                ? {
+                    label: mergedLocale.value.resizeColumn || 'Resize column',
+                    onStart: columnResize.onStart,
+                    onResize: columnResize.onResize,
+                    onResizeEnd: columnResize.onResizeEnd,
+                  }
+                : undefined}
               measureRowRender={(measureRow: any) => (
                 <TableMeasureRowContextProvider value={true}>
                   <ConfigProvider getPopupContainer={node => node as HTMLElement}>

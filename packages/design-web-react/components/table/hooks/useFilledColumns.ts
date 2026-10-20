@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { EXPAND_COLUMN } from '@rc-component/table';
+import { EXPAND_COLUMN } from '../core';
 import { mergeProps, omit } from '@rc-component/util';
 
 import type { AnyObject } from '../../_util/type';

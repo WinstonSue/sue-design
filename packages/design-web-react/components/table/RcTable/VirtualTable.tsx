@@ -1,4 +1,4 @@
-import { genVirtualTable } from '@rc-component/table';
+import { genVirtualTable } from '../core';
 
 import type { AnyObject } from '../../_util/type';
 import type { InternalTableProps } from '../InternalTable';

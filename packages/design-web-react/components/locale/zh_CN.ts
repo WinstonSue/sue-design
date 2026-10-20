@@ -22,6 +22,7 @@ const localeValues: Locale = {
     hide: '隐藏',
   },
   Table: {
+    resizeColumn: '调整列宽',
     filterTitle: '筛选',
     filterConfirm: '确定',
     filterReset: '重置',

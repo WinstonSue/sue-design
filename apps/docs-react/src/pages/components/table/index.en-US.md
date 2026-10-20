@@ -90,6 +90,7 @@ const columns = [
 <demo src="./demo/nested-table.tsx">Nested tables</demo>
 <demo src="./demo/drag-sorting.tsx">Drag sorting</demo>
 <demo src="./demo/drag-sorting-handler.tsx">Drag sorting with handler</demo>
+<demo src="./demo/resizable-column.tsx">Resizable Column</demo>
 <demo src="./demo/ellipsis.tsx">ellipsis column</demo>
 <demo src="./demo/ellipsis-custom-tooltip.tsx">ellipsis column custom tooltip</demo>
 <demo src="./demo/custom-empty.tsx">Custom empty</demo>
@@ -103,6 +104,8 @@ const columns = [
 <demo src="./demo/measure-row-render.tsx" debug>measureRowRender</demo>
 
 ## API
+
+Enable `resizableColumns` to resize with header handles or arrow keys. The first adjustment freezes every visible column at its measured pixel width; subsequent adjustments change only the target column. A narrow table leaves blank space, and a wide table scrolls horizontally. Arrow keys change the width by 10px, or 50px with Shift. Widths remain for the current session. Save preferences on normal completion using `resizeColumnEnd` (React: `onResizeColumnEnd`) and restore them in `columns[].width` after reload. Cancellation does not emit completion. Sorting, pagination, reordering and hiding stable columns preserve widths. An external `width` change overrides that column; disabling resizing restores the configuration and clears state. Give dynamic columns a unique `key`.
 
 Common props ref：[Common props](/docs/react/common-props)
 
@@ -125,6 +128,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | rowClassName | Row's className | function(record, index): string | - |  | × |
 | rowKey | Row's unique key, could be a string or function that returns a string | string \| function(record): string | `key` |  | `string`: 6.0.0, `function`: 6.1.0 |
 | rowSelection | Row selection [config](#rowselection) | object | - |  | × |
+| resizableColumns | Enable resizing for ordinary leaf columns; only the target width changes | boolean | false | - | × |
 | rowHoverable | Row hover | boolean | true | 5.16.0 | × |
 | scroll | Whether the table can be scrollable, [config](#scroll) | object | - |  | 6.3.0 |
 | showHeader | Whether to show table header | boolean | true |  | × |
@@ -138,6 +142,8 @@ Common props ref：[Common props](/docs/react/common-props)
 | title | Table title renderer | function(currentPageData) | - |  | × |
 | virtual | Support virtual list | boolean | - | 5.9.0 | × |
 | onChange | Callback executed when pagination, filters or sorter is changed | function(pagination, filters, sorter, extra: { currentDataSource: \[], action: `paginate` \| `sort` \| `filter` }) | - |  | × |
+| onResizeColumn | Called when width changes, with the pixel width and original business column | (width: number, column: ColumnType) =&gt; void | - | - | × |
+| onResizeColumnEnd | Called on normal completion; cancellation, disabling and unmounting do not emit | (width: number, column: ColumnType) =&gt; void | - | - | × |
 | onHeaderRow | Set props on per header row | function(columns, index) | - |  | × |
 | onRow | Set props on per row | function(record, index) | - |  | × |
 | onScroll | Triggered when the table body is scrolled. Note that only vertical scrolling will trigger the event when `virtual` | function(event) | - | 5.16.0 | × |
@@ -209,7 +215,9 @@ One of the Table `columns` prop for describing the table's columns, Column has t
 | sortIcon | Customized sort icon | (props: { sortOrder }) => ReactNode | - | 5.6.0 |
 | title | Title of this column | ReactNode \| ({ sortColumns, filters }) => ReactNode | - |  |
 | width | Width of this column (width not working?) | string \| number | - |  |
-| minWidth | Min width of this column, only works when `tableLayout="auto"` | number | - | 5.21.0 |
+| minWidth | Resize minimum, default 40px, including fixed layout. Without resizing, applies only to auto layout | number | - | - |
+| maxWidth | Maximum resized width; unlimited by default | number | - | - |
+| resizable | Resizable by default when enabled on the table; false disables this column | boolean | - | - |
 | hidden | Hidden this column | boolean | false | 5.13.0 |
 | onCell | Set props on per cell | function(record, rowIndex) | - |  |
 | onFilter | Function that determines if the row is displayed when filtered | function(value, record) => boolean | - |  |

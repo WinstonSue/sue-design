@@ -1,6 +1,6 @@
 import * as React from 'react';
-import { convertChildrenToColumns, INTERNAL_HOOKS } from '@rc-component/table';
-import type { Reference as RcReference, TableProps as RcTableProps } from '@rc-component/table';
+import { convertChildrenToColumns, INTERNAL_HOOKS } from './core';
+import type { Reference as RcReference, TableProps as RcTableProps } from './core';
 import { omit, pickAttrs } from '@rc-component/util';
 import { clsx } from 'clsx';
 
@@ -31,6 +31,7 @@ import renderExpandIcon from './ExpandIcon';
 import useColumnTitleProps from './hooks/useColumnTitleProps';
 import useContainerWidth from './hooks/useContainerWidth';
 import useFilledColumns from './hooks/useFilledColumns';
+import useResizableColumns from './hooks/useResizableColumns';
 import type { FilterConfig, FilterState } from './hooks/useFilter';
 import useFilter, { getFilterData } from './hooks/useFilter';
 import useLazyKVMap from './hooks/useLazyKVMap';
@@ -141,6 +142,8 @@ interface ChangeEventInfo<RecordType = AnyObject> {
 
 export interface TableProps<RecordType = AnyObject> extends Omit<
   RcTableProps<RecordType>,
+  | 'columnResize'
+  | 'columnWidthLocked'
   | 'transformColumns'
   | 'internalHooks'
   | 'internalRefs'
@@ -179,6 +182,10 @@ export interface TableProps<RecordType = AnyObject> extends Omit<
   sortDirections?: SortOrder[];
   showSorterTooltip?: boolean | SorterTooltipProps;
   virtual?: boolean;
+  /** Enable built-in resizing for ordinary leaf columns. */
+  resizableColumns?: boolean;
+  onResizeColumn?: (width: number, column: ColumnType<RecordType>) => void;
+  onResizeColumnEnd?: (width: number, column: ColumnType<RecordType>) => void;
 }
 
 /** Same as `TableProps` but we need record parent render times */
@@ -222,6 +229,9 @@ const InternalTable = <RecordType extends AnyObject = AnyObject>(
     locale,
     showSorterTooltip = { target: 'full-header' },
     virtual,
+    resizableColumns = false,
+    onResizeColumn,
+    onResizeColumnEnd,
   } = props;
 
   const warning = devUseWarning('Table');
@@ -230,7 +240,9 @@ const InternalTable = <RecordType extends AnyObject = AnyObject>(
     () => columns || (convertChildrenToColumns(children) as ColumnsType<RecordType>),
     [columns, children],
   );
+  const rootRef = React.useRef<HTMLDivElement>(null);
   const baseColumns = useFilledColumns(rawColumns, column);
+  const columnResize = useResizableColumns(baseColumns, rawColumns, resizableColumns, rootRef, onResizeColumn, onResizeColumnEnd);
   const needResponsive = React.useMemo(
     () => baseColumns.some((col: ColumnType<RecordType>) => col.responsive),
     [baseColumns],
@@ -241,14 +253,17 @@ const InternalTable = <RecordType extends AnyObject = AnyObject>(
   const mergedColumns = React.useMemo(() => {
     const matched = new Set(Object.keys(screens).filter((m) => screens[m as Breakpoint]));
 
-    return baseColumns.filter((c) => !c.responsive || c.responsive.some((r) => matched.has(r)));
-  }, [baseColumns, screens]);
+    return columnResize.columns.filter((c) => !c.responsive || c.responsive.some((r) => matched.has(r)));
+  }, [columnResize.columns, screens]);
 
   const tableProps: TableProps<RecordType> = omit(props, [
     'className',
     'style',
     'column',
     'columns',
+    'resizableColumns',
+    'onResizeColumn',
+    'onResizeColumnEnd',
   ]);
 
   const components = tableProps.components as RcTableProps<RecordType>['components'];
@@ -368,7 +383,6 @@ const InternalTable = <RecordType extends AnyObject = AnyObject>(
   const getContainerWidth = useContainerWidth(prefixCls);
 
   // ============================= Refs =============================
-  const rootRef = React.useRef<HTMLDivElement>(null);
   const tblRef = React.useRef<RcReference>(null);
 
   useProxyImperativeHandle(ref, () => ({
@@ -750,6 +764,13 @@ const InternalTable = <RecordType extends AnyObject = AnyObject>(
             // Internal
             internalHooks={INTERNAL_HOOKS}
             internalRefs={internalRef}
+            columnWidthLocked={columnResize.locked}
+            columnResize={resizableColumns ? {
+              label: tableLocale.resizeColumn || 'Resize column',
+              onStart: columnResize.onStart,
+              onResize: columnResize.onResize,
+              onResizeEnd: columnResize.onResizeEnd,
+            } : undefined}
             transformColumns={transformColumns as any}
             getContainerWidth={getContainerWidth}
             measureRowRender={(measureRow) => (

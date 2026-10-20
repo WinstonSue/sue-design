@@ -8,7 +8,8 @@ description: A table displays rows of data.
 - Use Table to display, compare, sort, filter, paginate, or select structured row data. See `demo/basic.md`, `demo/head.md`, `demo/pagination.md`, and `demo/row-selection.md`.
 - Use fixed header/columns, sticky, responsive, narrow, or virtual list demos for large or constrained data. See `demo/fixed-header.md`, `demo/fixed-columns.md`, `demo/sticky.md`, `demo/responsive.md`, `demo/narrow.md`, and `demo/virtual-list.md`.
 - Use custom cells, grouped columns, summaries, expandable rows, tree data, or nested tables for richer records. See `demo/cell-slot.md`, `demo/grouping-columns.md`, `demo/summary.md`, `demo/expand.md`, `demo/tree-data.md`, and `demo/nested-table.md`.
-- Use editable or draggable demos when users modify table content or order. See `demo/edit-row.md`, `demo/edit-cell.md`, `demo/drag-sorting.md`, and `demo/resizable-column.md`.
+- Use editable or draggable demos when users modify table content or order. See `demo/edit-row.md`, `demo/edit-cell.md`, and `demo/drag-sorting.md`.
+- Use `resizableColumns` when users resize one column while the others keep their widths. See `demo/resizable-column.md`.
 - Prefer List/Card layouts when records are not naturally tabular.
 
 ## Demos
@@ -60,6 +61,8 @@ description: A table displays rows of data.
 
 ## API
 
+Enable `resizableColumns` to resize with header handles or arrow keys. The first adjustment freezes every visible column at its measured pixel width; subsequent adjustments change only the target column. A narrow table leaves blank space, and a wide table scrolls horizontally. Arrow keys change the width by 10px, or 50px with Shift. Widths remain for the current session. Save preferences on normal completion using `resizeColumnEnd` (React: `onResizeColumnEnd`) and restore them in `columns[].width` after reload. Cancellation does not emit completion. Sorting, pagination, reordering and hiding stable columns preserve widths. An external `width` change overrides that column; disabling resizing restores the configuration and clears state. Give dynamic columns a unique `key`.
+
 ### Props
 
 Common props ref：[Common props](../../docs/vue/common-props.md)
@@ -88,6 +91,7 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 | tableLayout | The [table-layout](https://developer.mozilla.org/en-US/docs/Web/CSS/table-layout) attribute of table element | - \| `auto` \| `fixed` | -<hr />`fixed` when header/columns are fixed, or using `column.ellipsis`  |  |
 | dropdownPrefixCls | - | string | - | - |
 | virtual | Support virtual list | boolean | - | - |
+| resizableColumns | Whether to enable column resizing. Leaf columns are resizable, and only the current column width changes | boolean | false | - |
 
 ### Events
 
@@ -96,6 +100,8 @@ Common props ref：[Common props](../../docs/vue/common-props.md)
 | change | Callback executed when pagination, filters or sorter is changed | (     pagination: TablePaginationConfig,     filters: Record&lt;string, FilterValue \| null&gt;,     sorter: SorterResult&lt;RecordType&gt; \| SorterResult&lt;RecordType&gt;[],     extra: TableCurrentDataSource&lt;RecordType&gt;,   ) =&gt; void | - |
 | update:expandedRowKeys | - | (keys: readonly Key[]) =&gt; void | - |
 | scroll | Whether the table can be scrollable, [config](#scroll) | NonNullable&lt;VcTableProps['onScroll']&gt; | - |
+| resizeColumn | Called while a column width changes. Returns the pixel width and the business column | (width: number, column: ColumnType) =&gt; void | - |
+| resizeColumnEnd | Called when a column resize finishes. Returns the pixel width and the business column | (width: number, column: ColumnType) =&gt; void | - |
 
 ### Slots
 
@@ -137,7 +143,7 @@ One of the Table `columns` prop for describing the table's columns, Column has t
 | filters | Filter menu config | object\[] | - | - |
 | filterDropdownProps | Customized dropdown props | [DropdownProps](../dropdown/docs.md#api) | - | - |
 | fixed | (IE not support) Set column to be fixed: `true`(same as `'start'`) `'start'` `'end'` | boolean \| string | false | - |
-| key | Unique key of this column, you can ignore this prop if you've set a unique `dataIndex` | string | - |  |
+| key | Unique key of this column. Column resizing remembers width by this key first, so dynamic columns should set a stable `key`. You can ignore this prop if you've set a unique `dataIndex` | string | - |  |
 | render | Renderer of the table cell. `value` is the value of current cell; `record` is the value object of current row; `index` is the row number. The return value should be a VueNode | (value: V, record: T, index: number): VueNode | - | - |
 | responsive | The list of breakpoints at which to display this column. Always visible if not set | [Breakpoint]\[] | - | - |
 | rowScope | Set scope attribute for all cells in this column | `row` \| `rowgroup` | - | - |
@@ -149,7 +155,9 @@ One of the Table `columns` prop for describing the table's columns, Column has t
 | sortIcon | Customized sort icon | (props: \{ sortOrder \}) => VueNode | - | - |
 | title | Title of this column | VueNode \| (\{ sortColumns, filters \}) => VueNode | - | - |
 | width | Width of this column ([width not working?]) | string \| number | - | - |
-| minWidth | Min width of this column, only works when `tableLayout="auto"` | number | - | - |
+| minWidth | Minimum column width. Without column resizing it only applies when `tableLayout="auto"`. With `resizableColumns`, drag resizing uses this value as the lower bound, or `40` when it is unset, including in fixed layout | number | - | - |
+| maxWidth | Maximum column width while resizing. No upper bound by default | number | - | - |
+| resizable | Whether this column can be resized. Columns are resizable when `resizableColumns` is enabled; set `false` to disable one column | boolean | - | - |
 | hidden | Hidden this column | boolean | false | - |
 | onCell | Set props on per cell | function(record, rowIndex) | - | - |
 | onFilter | Function that determines if the row is displayed when filtered | function(value, record) => boolean | - | - |

@@ -1903,11 +1903,11 @@ const onRow: TableProps['onRow'] = record => ({
 </style>
 ```
 ### Resizable Column
-Resizable column width.
+Turn on `resizableColumns` to drag a header edge and resize that column. Other columns keep their widths. Set `resizable: false` to disable one column, and use `minWidth` / `maxWidth` as the bounds. The table keeps the result for the current session and emits `resizeColumnEnd` with the pixel width and column. Write the preference back to `columns[].width` after reload. Give dynamic columns a stable `key`.
 ```vue
 <script setup lang="ts">
 import type { TableProps } from '@sue/design-web-vue'
-import { computed, defineComponent, h, onBeforeUnmount, ref } from 'vue'
+import { ref } from 'vue'
 
 interface DataType {
   key: number
@@ -1917,179 +1917,64 @@ interface DataType {
   note: string
 }
 
-interface ResizeInfo {
-  size: {
-    width: number
-  }
-}
-
-interface ResizableTitleProps {
-  width?: number
-  onResize?: (event: MouseEvent, info: ResizeInfo) => void
-}
-
-type ColumnsType = NonNullable<TableProps['columns']>
-
-const ResizableTitle = defineComponent<ResizableTitleProps>({
-  name: 'ResizableTitle',
-  inheritAttrs: false,
-  props: ['width', 'onResize'] as any,
-  setup(props, { slots, attrs }) {
-    const dragging = ref(false)
-    const stopNextClick = ref(false)
-    let startX = 0
-    let startWidth = 0
-
-    const onMouseMove = (event: MouseEvent) => {
-      if (!dragging.value) {
-        return
-      }
-      stopNextClick.value = true
-      const nextWidth = Math.max(startWidth + event.clientX - startX, 40)
-      props.onResize?.(event, { size: { width: nextWidth } })
-    }
-
-    const onMouseUp = () => {
-      dragging.value = false
-      document.removeEventListener('mousemove', onMouseMove)
-      document.removeEventListener('mouseup', onMouseUp)
-      setTimeout(() => {
-        stopNextClick.value = false
-      }, 0)
-    }
-
-    const onMouseDown = (event: MouseEvent) => {
-      event.preventDefault()
-      event.stopPropagation()
-      dragging.value = true
-      stopNextClick.value = false
-      startX = event.clientX
-      startWidth = props.width || (event.currentTarget as HTMLElement).parentElement?.offsetWidth || 0
-      document.addEventListener('mousemove', onMouseMove)
-      document.addEventListener('mouseup', onMouseUp)
-    }
-
-    const onClickCapture = (event: MouseEvent) => {
-      if (stopNextClick.value) {
-        event.stopPropagation()
-        event.preventDefault()
-        stopNextClick.value = false
-      }
-    }
-
-    onBeforeUnmount(() => {
-      document.removeEventListener('mousemove', onMouseMove)
-      document.removeEventListener('mouseup', onMouseUp)
-    })
-
-    return () => {
-      if (!props.width) {
-        return h('th', attrs, slots.default?.())
-      }
-
-      return h(
-        'th',
-        {
-          ...attrs,
-          class: ['resizable-title', attrs.class],
-          style: { ...(attrs.style as any), width: `${props.width}px` },
-          onClickCapture,
-        },
-        [
-          slots.default?.(),
-          h('span', {
-            class: 'resizable-handle',
-            onMousedown: onMouseDown,
-          }),
-        ],
-      )
-    }
-  },
-})
-
-const columns = ref<ColumnsType>([
+const columns: TableProps<DataType>['columns'] = [
   {
+    key: 'date',
     title: 'Date',
     dataIndex: 'date',
     width: 200,
+    minWidth: 120,
+    maxWidth: 320,
   },
   {
+    key: 'amount',
     title: 'Amount',
     dataIndex: 'amount',
-    width: 100,
+    width: 120,
     sorter: (a, b) => a.amount - b.amount,
   },
   {
+    key: 'type',
     title: 'Type',
     dataIndex: 'type',
-    width: 100,
+    width: 120,
+    resizable: false,
   },
   {
+    key: 'note',
     title: 'Note',
     dataIndex: 'note',
-    width: 100,
+    width: '25%',
   },
   {
     title: 'Action',
     key: 'action',
   },
-])
-
-const dataSource: DataType[] = [
-  {
-    key: 0,
-    date: '2018-02-11',
-    amount: 120,
-    type: 'income',
-    note: 'transfer',
-  },
-  {
-    key: 1,
-    date: '2018-03-11',
-    amount: 243,
-    type: 'income',
-    note: 'transfer',
-  },
-  {
-    key: 2,
-    date: '2018-04-11',
-    amount: 98,
-    type: 'income',
-    note: 'transfer',
-  },
 ]
 
-function handleResize(index: number) {
-  return (_event: MouseEvent, { size }: ResizeInfo) => {
-    columns.value = columns.value.map((col, colIndex) =>
-      colIndex === index ? { ...col, width: size.width } : col,
-    )
-  }
-}
+const dataSource: DataType[] = [
+  { key: 0, date: '2018-02-11', amount: 120, type: 'income', note: 'transfer' },
+  { key: 1, date: '2018-03-11', amount: 243, type: 'income', note: 'transfer' },
+  { key: 2, date: '2018-04-11', amount: 98, type: 'income', note: 'transfer' },
+]
 
-const mergedColumns = computed<TableProps['columns']>(() =>
-  columns.value.map((col, index) => ({
-    ...col,
-    onHeaderCell: (column: any) => ({
-      width: column.width,
-      onResize: handleResize(index),
-    }),
-  })),
-)
+const currentWidth = ref('')
+const savedWidth = ref('')
 
-const components = {
-  header: {
-    cell: ResizableTitle,
-  },
+function saveColumnWidth(width: number, column: { title?: unknown, dataIndex?: unknown, key?: unknown }) {
+  const name = String(column.dataIndex || column.key || column.title || '')
+  savedWidth.value = `${name}: ${width}px`
 }
 </script>
 
 <template>
   <sue-table
     bordered
-    :components="components"
-    :columns="mergedColumns"
+    resizable-columns
+    :columns="columns"
     :data-source="dataSource"
+    @resize-column="(width, column) => currentWidth = `${String(column.key)}: ${width}px`"
+    @resize-column-end="saveColumnWidth"
   >
     <template #bodyCell="{ column }">
       <template v-if="column.key === 'action'">
@@ -2097,23 +1982,10 @@ const components = {
       </template>
     </template>
   </sue-table>
+  <p aria-live="polite" style="margin-top: 12px">
+    Current {{ currentWidth }} · Saved {{ savedWidth }}
+  </p>
 </template>
-
-<style>
-.resizable-title {
-  position: relative;
-}
-
-.resizable-handle {
-  position: absolute;
-  top: 0;
-  right: -4px;
-  width: 8px;
-  height: 100%;
-  cursor: col-resize;
-  user-select: none;
-}
-</style>
 ```
 ### Edit Row
 Table with editable rows.
@@ -3470,7 +3342,7 @@ function scrollToIndex() {
 
 <template>
   <div style="padding: 64px">
-    <sue-space direction="vertical" style="width: 100%">
+    <sue-space vertical style="width: 100%">
       <sue-space wrap>
         <sue-switch
           v-model:checked="bordered"
@@ -3500,6 +3372,7 @@ function scrollToIndex() {
       <sue-table
         ref="tableRef"
         virtual
+        resizable-columns
         :bordered="bordered"
         :columns="mergedColumns"
         :scroll="{ x: 2000, y: 400 }"
@@ -4044,6 +3917,8 @@ function handleAction(record: Record<string, any>) {
 
 ## API
 
+Enable `resizableColumns` to resize with header handles or arrow keys. The first adjustment freezes every visible column at its measured pixel width; subsequent adjustments change only the target column. A narrow table leaves blank space, and a wide table scrolls horizontally. Arrow keys change the width by 10px, or 50px with Shift. Widths remain for the current session. Save preferences on normal completion using `resizeColumnEnd` (React: `onResizeColumnEnd`) and restore them in `columns[].width` after reload. Cancellation does not emit completion. Sorting, pagination, reordering and hiding stable columns preserve widths. An external `width` change overrides that column; disabling resizing restores the configuration and clears state. Give dynamic columns a unique `key`.
+
 ### Props
 
 Common props ref：[Common props](/docs/vue/common-props)
@@ -4074,6 +3949,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | tableLayout | The [table-layout](https://developer.mozilla.org/en-US/docs/Web/CSS/table-layout) attribute of table element | - \| `auto` \| `fixed` | -<hr />`fixed` when header/columns are fixed, or using `column.ellipsis`  |  |
 | dropdownPrefixCls | - | string | - | - |
 | virtual | Support virtual list | boolean | - | - |
+| resizableColumns | Whether to enable column resizing. Leaf columns are resizable, and only the current column width changes | boolean | false | - |
 
 ### Events
 
@@ -4082,6 +3958,8 @@ Common props ref：[Common props](/docs/vue/common-props)
 | change | Callback executed when pagination, filters or sorter is changed | (     pagination: TablePaginationConfig,     filters: Record&lt;string, FilterValue \| null&gt;,     sorter: SorterResult&lt;RecordType&gt; \| SorterResult&lt;RecordType&gt;[],     extra: TableCurrentDataSource&lt;RecordType&gt;,   ) =&gt; void | - |
 | update:expandedRowKeys | - | (keys: readonly Key[]) =&gt; void | - |
 | scroll | Whether the table can be scrollable, [config](#scroll) | NonNullable&lt;VcTableProps['onScroll']&gt; | - |
+| resizeColumn | Called while a column width changes. Returns the pixel width and the business column | (width: number, column: ColumnType) =&gt; void | - |
+| resizeColumnEnd | Called when a column resize finishes. Returns the pixel width and the business column | (width: number, column: ColumnType) =&gt; void | - |
 
 ### Slots
 
@@ -4123,7 +4001,7 @@ One of the Table `columns` prop for describing the table's columns, Column has t
 | filters | Filter menu config | object\[] | - | - |
 | filterDropdownProps | Customized dropdown props | [DropdownProps](/components/dropdown#api) | - | - |
 | fixed | (IE not support) Set column to be fixed: `true`(same as `'start'`) `'start'` `'end'` | boolean \| string | false | - |
-| key | Unique key of this column, you can ignore this prop if you've set a unique `dataIndex` | string | - |  |
+| key | Unique key of this column. Column resizing remembers width by this key first, so dynamic columns should set a stable `key`. You can ignore this prop if you've set a unique `dataIndex` | string | - |  |
 | render | Renderer of the table cell. `value` is the value of current cell; `record` is the value object of current row; `index` is the row number. The return value should be a VueNode | (value: V, record: T, index: number): VueNode | - | - |
 | responsive | The list of breakpoints at which to display this column. Always visible if not set | [Breakpoint]\[] | - | - |
 | rowScope | Set scope attribute for all cells in this column | `row` \| `rowgroup` | - | - |
@@ -4135,7 +4013,9 @@ One of the Table `columns` prop for describing the table's columns, Column has t
 | sortIcon | Customized sort icon | (props: \{ sortOrder \}) => VueNode | - | - |
 | title | Title of this column | VueNode \| (\{ sortColumns, filters \}) => VueNode | - | - |
 | width | Width of this column ([width not working?]) | string \| number | - | - |
-| minWidth | Min width of this column, only works when `tableLayout="auto"` | number | - | - |
+| minWidth | Minimum column width. Without column resizing it only applies when `tableLayout="auto"`. With `resizableColumns`, drag resizing uses this value as the lower bound, or `40` when it is unset, including in fixed layout | number | - | - |
+| maxWidth | Maximum column width while resizing. No upper bound by default | number | - | - |
+| resizable | Whether this column can be resized. Columns are resizable when `resizableColumns` is enabled; set `false` to disable one column | boolean | - | - |
 | hidden | Hidden this column | boolean | false | - |
 | onCell | Set props on per cell | function(record, rowIndex) | - | - |
 | onFilter | Function that determines if the row is displayed when filtered | function(value, record) => boolean | - | - |

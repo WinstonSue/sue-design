@@ -6,7 +6,6 @@ export default defineConfig({
   entry: [
     'components/**/*.ts',
     'components/**/*.tsx',
-    '!components/**/core/**',
     '!components/**/__tests__/**',
     '!components/**/demo/**',
     '!components/**/design/**',

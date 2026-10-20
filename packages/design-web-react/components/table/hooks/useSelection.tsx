@@ -3,8 +3,8 @@ import { ChevronDown } from 'lucide-react'
 import * as React from 'react';
 import { useCallback, useMemo } from 'react';
 
-import { INTERNAL_COL_DEFINE } from '@rc-component/table';
-import type { FixedType } from '@rc-component/table';
+import { INTERNAL_COL_DEFINE } from '../core';
+import type { FixedType } from '../core';
 import { arrAdd, arrDel, conductCheck, convertDataToEntities } from '@rc-component/tree';
 import type { DataNode } from '@rc-component/tree';
 import { useControlledState } from '@rc-component/util';

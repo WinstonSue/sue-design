@@ -107,6 +107,8 @@ const columns = [
 
 ## API
 
+开启 `resizableColumns` 后可通过表头把手或方向键调整列宽。首次调整会固定全部可见列的实际像素宽度，此后只改变当前列；宽度不足容器时留白，超出时横向滚动。方向键每次调整 10px，Shift 为 50px。组件保留当前会话结果，业务可在正常完成的 `resizeColumnEnd` 事件中保存偏好，刷新后写回 `columns[].width`。取消拖拽不触发完成事件。排序、分页、稳定标识的列重排和隐藏不会清空宽度；外部改变 `width` 覆盖对应内部宽度，关闭开关恢复配置并清空状态。动态列请设置唯一 `key`。
+
 ### 属性 {#props}
 
 通用属性参考：[通用属性](/docs/vue/common-props)
@@ -137,6 +139,7 @@ const columns = [
 | tableLayout | 表格元素的 [table-layout](https://developer.mozilla.org/zh-CN/docs/Web/CSS/table-layout) 属性，设为 `fixed` 表示内容不会影响列的布局 | - \| `auto` \| `fixed` | 无<hr />固定表头/列或使用了 `column.ellipsis` 时，默认值为 `fixed` |  |
 | dropdownPrefixCls | - | string | - | - |
 | virtual | 支持虚拟列表 | boolean | - | - |
+| resizableColumns | 是否开启列宽调整。开启后普通叶子列默认可调整，只改变当前列宽度 | boolean | false | - |
 
 ### 事件 {#events}
 
@@ -145,6 +148,8 @@ const columns = [
 | change | 分页、排序、筛选变化时触发 | (     pagination: TablePaginationConfig,     filters: Record&lt;string, FilterValue \| null&gt;,     sorter: SorterResult&lt;RecordType&gt; \| SorterResult&lt;RecordType&gt;[],     extra: TableCurrentDataSource&lt;RecordType&gt;,   ) =&gt; void | - |
 | update:expandedRowKeys | - | (keys: readonly Key[]) =&gt; void | - |
 | scroll | 表格是否可滚动，也可以指定滚动区域的宽、高，[配置项](#scroll) | NonNullable&lt;VcTableProps['onScroll']&gt; | - |
+| resizeColumn | 列宽变化时触发，返回像素宽度和对应业务列 | (width: number, column: ColumnType) =&gt; void | - |
+| resizeColumnEnd | 列宽调整完成时触发，返回像素宽度和对应业务列 | (width: number, column: ColumnType) =&gt; void | - |
 
 ### 插槽 {#slots}
 
@@ -186,7 +191,7 @@ const columns = [
 | filters | 表头的筛选菜单项 | object\[] | - | - |
 | filterDropdownProps | 自定义下拉属性 | [DropdownProps](/components/dropdown#api) | - | - |
 | fixed | （IE 下无效）列是否固定，可选 `true` (等效于 `'start'`) `'start'` `'end'` | boolean \| string | false | - |
-| key | Vue 需要的 key，如果已经设置了唯一的 `dataIndex`，可以忽略这个属性 | string | - |  |
+| key | 列的唯一标识。列宽调整优先用它记住宽度，动态列请设置唯一 `key`。如果已经设置了唯一的 `dataIndex`，可以忽略这个属性 | string | - |  |
 | render | 生成复杂数据的渲染函数，参数分别为当前单元格的值，当前行数据，行索引 | (value: V, record: T, index: number): VueNode | - | - |
 | responsive | 响应式 breakpoint 配置列表。未设置则始终可见。 | [Breakpoint]\[] | - | - |
 | rowScope | 设置列范围 | `row` \| `rowgroup` | - | - |
@@ -198,7 +203,9 @@ const columns = [
 | sortIcon | 自定义 sort 图标 | (props: \{ sortOrder \}) => VueNode | - | - |
 | title | 列头显示文字（函数用法 `3.10.0` 后支持） | VueNode \| (\{ sortColumns, filters \}) => VueNode | - | - |
 | width | 列宽 | string \| number | - | - |
-| minWidth | 最小列宽度，只在 `tableLayout="auto"` 时有效 | number | - | - |
+| minWidth | 列宽下限。未开启列宽调整时，只在 `tableLayout="auto"` 时作为最小列宽。开启 `resizableColumns` 后，拖拽下限默认 `40`，设置本值则改用它，固定布局也会约束调整宽度 | number | - | - |
+| maxWidth | 列宽上限，只在调整列宽时生效，默认不限制 | number | - | - |
+| resizable | 是否允许调整该列。开启 `resizableColumns` 后默认允许，设为 `false` 可禁用 | boolean | - | - |
 | hidden | 隐藏列 | boolean | false | - |
 | onCell | 设置单元格属性 | function(record, rowIndex) | - | - |
 | onFilter | 本地模式下，确定筛选的运行函数 | function | - | - |

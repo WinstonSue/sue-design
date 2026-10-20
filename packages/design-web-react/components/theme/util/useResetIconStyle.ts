@@ -17,6 +17,7 @@ const useResetIconStyle = (iconPrefixCls: string, csp?: CSPConfig) => {
       nonce: () => csp?.nonce!,
       layer: {
         name: 'sue',
+        dependencies: ['reset'],
       },
     },
     () => genIconStyle(iconPrefixCls),

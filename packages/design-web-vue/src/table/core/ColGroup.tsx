@@ -1,6 +1,7 @@
 import type { ColumnType } from './interface'
 import { defineComponent } from 'vue'
 import { useInjectTableContext } from './context/TableContext'
+import { isExpandColumn, isSelectionColumn, isScrollbarColumn, readColumnResizeMeta } from './columnResize'
 import { INTERNAL_COL_DEFINE } from './utils/legacyUtil'
 
 export interface ColGroupProps<RecordType> {
@@ -32,12 +33,17 @@ const ColGroup = defineComponent<ColGroupProps<any>>({
           }
         }
 
-        if (width || minWidth || additionalProps || mustInsert) {
+        if ((context.resizableColumns && !isScrollbarColumn(column)) || width || minWidth || additionalProps || mustInsert) {
           const mergedWidth = typeof width === 'number' ? `${width}px` : width
           const mergedMinWidth = typeof minWidth === 'number' ? `${minWidth}px` : minWidth
           const { columnType, ...restAdditionalProps } = additionalProps || {}
           cols.unshift(
-            <col key={i} style={{ width: mergedWidth, minWidth: mergedMinWidth }} {...restAdditionalProps} />,
+            <col key={i} style={{ width: mergedWidth, minWidth: mergedMinWidth }} {...restAdditionalProps}
+              data-column-resize-id={context.resizableColumns ? readColumnResizeMeta(column)?.id : undefined}
+              data-column-resize-internal={context.resizableColumns
+                ? isSelectionColumn(column) ? 'selection' : isExpandColumn(column) ? 'expand' : undefined
+                : undefined}
+            />,
           )
           mustInsert = true
         }

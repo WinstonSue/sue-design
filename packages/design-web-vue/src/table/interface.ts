@@ -38,6 +38,7 @@ export interface TableLocale {
   triggerDesc?: string
   triggerAsc?: string
   cancelSort?: string
+  resizeColumn?: string
 }
 
 export type SortOrder = 'descend' | 'ascend' | null

@@ -225,7 +225,7 @@ function wrapSueLayer(css: string) {
   const body = css.trim()
   if (!body)
     return ''
-  return `@layer sue {\n${body}\n}\n`
+  return `@layer reset, sue;\n@layer sue {\n${body}\n}\n`
 }
 
 async function buildStyle() {

@@ -13,6 +13,7 @@ import type {
 import { warning } from '../../../../_util/core'
 import { flattenChildren } from '../../../../_util/core/props-util'
 import { computed, isVNode, unref } from 'vue'
+import { DEFAULT_COLUMN_MIN_WIDTH, isExpandColumn, isSelectionColumn } from '../../columnResize'
 import { EXPAND_COLUMN } from '../../constant'
 import { INTERNAL_COL_DEFINE } from '../../utils/legacyUtil'
 import useWidthColumns from './useWidthColumns'
@@ -106,6 +107,8 @@ export default function useColumns<RecordType>(
     fixed?: Ref<FixedType | undefined> | FixedType
     scrollWidth?: Ref<number | null | undefined> | number | null | undefined
     clientWidth: Ref<number> | number
+    columnWidthLocked?: Ref<boolean> | boolean
+    internalColumnWidths?: Ref<{ selection?: number, expand?: number }>
   },
   transformColumns?: Ref<((columns: ColumnsType<RecordType>) => ColumnsType<RecordType>) | null> | ((columns: ColumnsType<RecordType>) => ColumnsType<RecordType>) | null,
 ): [
@@ -235,8 +238,31 @@ export default function useColumns<RecordType>(
 
   const widthColumns = useWidthColumns(flattenColumns, options.scrollWidth, options.clientWidth)
 
-  const filledColumns = computed(() => widthColumns.value[0])
-  const realScrollWidth = computed(() => widthColumns.value[1])
+  const filledColumns = computed(() => {
+    const cols = widthColumns.value[0]
+    if (!unref(options.columnWidthLocked)) {
+      return cols
+    }
+    const internal = unref(options.internalColumnWidths) || {}
+    return cols.map((column: any) => {
+      if (typeof internal.selection === 'number' && isSelectionColumn(column)) {
+        return { ...column, width: internal.selection }
+      }
+      if (typeof internal.expand === 'number' && isExpandColumn(column)) {
+        return { ...column, width: internal.expand }
+      }
+      return column
+    })
+  })
+  const realScrollWidth = computed(() => {
+    if (!unref(options.columnWidthLocked)) {
+      return widthColumns.value[1]
+    }
+    const total = filledColumns.value.reduce((sum: number, column: any) => {
+      return sum + (typeof column.width === 'number' ? column.width : column.minWidth ?? DEFAULT_COLUMN_MIN_WIDTH)
+    }, 0)
+    return total > 0 ? total : undefined
+  })
 
   return [mergedColumns, filledColumns, realScrollWidth]
 }

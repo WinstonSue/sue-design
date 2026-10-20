@@ -391,6 +391,40 @@ const genTableStyle: GenerateStyle<TableToken, CSSObject> = (token) => {
         },
       },
 
+      [`${componentCls}-column-resize-handle`]: {
+        position: 'absolute',
+        zIndex: 2,
+        insetBlock: 0,
+        insetInlineEnd: 0,
+        width: 8,
+        touchAction: 'none',
+        userSelect: 'none',
+        cursor: 'col-resize',
+
+        '&::after': {
+          position: 'absolute',
+          insetBlock: 0,
+          insetInlineEnd: 0,
+          width: 2,
+          background: token.colorPrimary,
+          opacity: 0,
+          transition: `opacity ${motionDurationMid}`,
+          content: '""',
+        },
+
+        '&:hover::after, &:focus-visible::after': {
+          opacity: 1,
+        },
+
+        [`&${componentCls}-column-resize-handle-active::after`]: {
+          opacity: 1,
+        },
+
+        '&:focus-visible': {
+          outline: 'none',
+        },
+      },
+
       // ============================ Body ============================
       [`${componentCls}-tbody`]: {
         '> tr': {

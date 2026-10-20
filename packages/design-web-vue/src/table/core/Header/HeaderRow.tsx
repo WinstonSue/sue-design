@@ -9,9 +9,16 @@ import type { TableProps } from '../Table'
 import { clsx } from '../../../_util/core'
 import { defineComponent } from 'vue'
 import Cell from '../Cell'
+import {
+  isExpandColumn,
+  isScrollbarColumn,
+  isSelectionColumn,
+  readColumnResizeMeta,
+} from '../columnResize'
 import { useInjectTableContext } from '../context/TableContext'
 import { getCellFixedInfo } from '../utils/fixUtil'
 import { getColumnsKey } from '../utils/valueUtil'
+import ColumnResizeHandle from './ColumnResizeHandle'
 
 export interface RowProps<RecordType> {
   cells: readonly CellType<RecordType>[]
@@ -39,8 +46,9 @@ const HeaderRow = defineComponent<RowProps<any>>({
     'styles',
   ] as any,
   setup(props) {
-    const { prefixCls } = useInjectTableContext()
+    const context = useInjectTableContext()
     return () => {
+      const { prefixCls } = context
       const {
         cells,
         stickyOffsets,
@@ -73,11 +81,27 @@ const HeaderRow = defineComponent<RowProps<any>>({
             const { column, colStart, colEnd, colSpan } = cell
             const fixedInfo = getCellFixedInfo(colStart, colEnd, flattenColumns, stickyOffsets)
             const additionalProps = column?.onHeaderCell?.(column) || {}
+            const meta = readColumnResizeMeta(column)
+            const span = additionalProps.colSpan ?? colSpan ?? 1
+            const leaf = !cell.hasSubColumns && span === 1 && !isScrollbarColumn(column)
+            const resizeId = leaf && meta?.id && !isSelectionColumn(column) && !isExpandColumn(column)
+              ? meta.id
+              : undefined
+            const resizeInternal = leaf && isSelectionColumn(column)
+              ? 'selection'
+              : leaf && isExpandColumn(column)
+                ? 'expand'
+                : undefined
+            const sourceTitle = meta?.source?.title
+            const title = typeof sourceTitle === 'string' || typeof sourceTitle === 'number'
+              ? String(sourceTitle)
+              : undefined
+            const showHandle = !!context.columnResize && !!resizeId && meta?.resizable !== false
             return (
               <Cell
                 {...cell}
                 colIndex={colStart ?? cellIndex}
-                scope={column.title ? (colSpan > 1 ? 'colgroup' : 'col') : null}
+                scope={column.title ? (span > 1 ? 'colgroup' : 'col') : null}
                 ellipsis={column.ellipsis}
                 align={column.align}
                 component={CellComponent}
@@ -86,6 +110,19 @@ const HeaderRow = defineComponent<RowProps<any>>({
                 {...fixedInfo}
                 additionalProps={additionalProps}
                 rowType="header"
+                columnResizeId={resizeId}
+                columnResizeInternal={resizeInternal}
+                appendNode={showHandle
+                  ? (
+                      <ColumnResizeHandle
+                        columnId={resizeId}
+                        width={column.width}
+                        minWidth={column.minWidth}
+                        maxWidth={column.maxWidth}
+                        title={title}
+                      />
+                    )
+                  : undefined}
               >
                 { cell.children }
               </Cell>

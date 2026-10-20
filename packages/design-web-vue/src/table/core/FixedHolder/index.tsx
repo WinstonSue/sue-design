@@ -176,7 +176,7 @@ const FixedHolder = defineComponent<FixedHeaderProps<any>>({
           <TableComp
             style={{
               tableLayout: props.tableLayout,
-              minWidth: '100%',
+              minWidth: context.columnWidthLocked ? undefined : '100%',
               width: typeof props.scrollX === 'number' ? `${props.scrollX}px` : props.scrollX,
             }}
           >

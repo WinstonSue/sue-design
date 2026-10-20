@@ -30,6 +30,8 @@ export interface ForwardTableType {
       (event: 'change', ...args: Parameters<TableEmits<RecordType>['change']>): void
       (event: 'update:expandedRowKeys', ...args: Parameters<TableEmits<RecordType>['update:expandedRowKeys']>): void
       (event: 'scroll', ...args: Parameters<TableEmits<RecordType>['scroll']>): void
+      (event: 'resizeColumn', ...args: Parameters<TableEmits<RecordType>['resizeColumn']>): void
+      (event: 'resizeColumnEnd', ...args: Parameters<TableEmits<RecordType>['resizeColumnEnd']>): void
     }
     $slots: TableSlots<RecordType>
   } & TableExpose
@@ -66,13 +68,19 @@ const Table = defineComponent<
 
     return () => (
       <InternalTable
-        {...omit(props, ['onUpdate:expandedRowKeys', 'onChange'])}
+        {...omit(props, ['onUpdate:expandedRowKeys', 'onChange', 'onResizeColumn', 'onResizeColumnEnd'])}
         {...attrs}
         onChange={(pagination: any, filters: any, sorter: any, extra: any) => {
           emit('change', pagination, filters, sorter, extra)
         }}
         onUpdate:expandedRowKeys={(keys: any) => {
           emit('update:expandedRowKeys', keys)
+        }}
+        onResizeColumn={(width: number, column: any) => {
+          emit('resizeColumn', width, column)
+        }}
+        onResizeColumnEnd={(width: number, column: any) => {
+          emit('resizeColumnEnd', width, column)
         }}
         _renderTimes={renderTimesRef.value}
         ref={tableRef}

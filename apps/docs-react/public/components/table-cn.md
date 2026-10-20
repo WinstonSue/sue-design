@@ -86,6 +86,7 @@ const columns = [
 <demo src="./demo/nested-table.tsx">嵌套子表格</demo>
 <demo src="./demo/drag-sorting.tsx">拖拽排序</demo>
 <demo src="./demo/drag-sorting-handler.tsx">拖拽手柄列</demo>
+<demo src="./demo/resizable-column.tsx">调整列宽</demo>
 <demo src="./demo/ellipsis.tsx">单元格自动省略</demo>
 <demo src="./demo/ellipsis-custom-tooltip.tsx">自定义单元格省略提示</demo>
 <demo src="./demo/custom-empty.tsx">自定义空状态</demo>
@@ -99,6 +100,8 @@ const columns = [
 <demo src="./demo/measure-row-render.tsx" debug>measureRowRender</demo>
 
 ## API
+
+开启 `resizableColumns` 后可通过表头把手或方向键调整列宽。首次调整会固定全部可见列的实际像素宽度，此后只改变当前列；宽度不足容器时留白，超出时横向滚动。方向键每次调整 10px，Shift 为 50px。组件保留当前会话结果，业务可在正常完成的 `resizeColumnEnd` 事件中保存偏好，刷新后写回 `columns[].width`。取消拖拽不触发完成事件。排序、分页、稳定标识的列重排和隐藏不会清空宽度；外部改变 `width` 覆盖对应内部宽度，关闭开关恢复配置并清空状态。动态列请设置唯一 `key`。
 
 通用属性参考：[通用属性](/docs/react/common-props)
 
@@ -121,6 +124,7 @@ const columns = [
 | rowClassName | 表格行的类名 | function(record, index): string | - |  | × |
 | rowKey | 表格行 key 的取值，可以是字符串或一个函数 | string \| function(record): string | `key` |  | `string`: 6.0.0，`function`: 6.1.0 |
 | rowSelection | 表格行是否可选择，[配置项](#rowselection) | object | - |  | × |
+| resizableColumns | 是否开启列宽调整，普通叶子列默认允许，只改变当前列 | boolean | false | - | × |
 | rowHoverable | 表格行是否开启 hover 交互 | boolean | true | 5.16.0 | × |
 | scroll | 表格是否可滚动，也可以指定滚动区域的宽、高，[配置项](#scroll) | object | - |  | 6.3.0 |
 | showHeader | 是否显示表头 | boolean | true |  | × |
@@ -134,6 +138,8 @@ const columns = [
 | title | 表格标题 | function(currentPageData) | - |  | × |
 | virtual | 支持虚拟列表 | boolean | - | 5.9.0 | × |
 | onChange | 分页、排序、筛选变化时触发 | function(pagination, filters, sorter, extra: { currentDataSource: \[], action: `paginate` \| `sort` \| `filter` }) | - |  | × |
+| onResizeColumn | 列宽变化时触发，返回像素宽度及对应业务列 | (width: number, column: ColumnType) =&gt; void | - | - | × |
+| onResizeColumnEnd | 正常完成时触发，取消、关闭和卸载不触发 | (width: number, column: ColumnType) =&gt; void | - | - | × |
 | onHeaderRow | 设置头部行属性 | function(columns, index) | - |  | × |
 | onRow | 设置行属性 | function(record, index) | - |  | × |
 | onScroll | 表单内容滚动时触发（虚拟滚动下只有垂直滚动会触发事件） | function(event) | - | 5.16.0 | × |
@@ -205,7 +211,9 @@ const columns = [
 | sortIcon | 自定义 sort 图标 | (props: { sortOrder }) => ReactNode | - | 5.6.0 |
 | title | 列头显示文字（函数用法 `3.10.0` 后支持） | ReactNode \| ({ sortColumns, filters }) => ReactNode | - |  |
 | width | 列宽度（指定了也不生效？） | string \| number | - |  |
-| minWidth | 最小列宽度，只在 `tableLayout="auto"` 时有效 | number | - | 5.21.0 |
+| minWidth | 调整宽度的下限，默认 40px；开启调整后固定布局也生效。未开启时仅适用于自动布局 | number | - | - |
+| maxWidth | 调整宽度的上限，默认不限制 | number | - | - |
+| resizable | 开启表格调整后默认允许，设为 false 禁用单列 | boolean | - | - |
 | hidden | 隐藏列 | boolean | false | 5.13.0 |
 | onCell | 设置单元格属性 | function(record, rowIndex) | - |  |
 | onFilter | 本地模式下，确定筛选的运行函数 | function | - |  |

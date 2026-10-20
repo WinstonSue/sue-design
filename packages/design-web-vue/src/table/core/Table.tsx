@@ -24,6 +24,8 @@
  *  - All expanded props, move into expandable
  */
 import type { CSSProperties } from 'vue'
+import type { ColumnResizeController, InternalColumnWidths } from './columnResize'
+import { measureColumnResizeState, readColumnResizeMeta, readNumericWidth, isSelectionColumn, isExpandColumn } from './columnResize'
 import type { ScrollInfoType } from './context/TableContext'
 import type { FixedHeaderProps } from './FixedHolder'
 import type { SummaryProps } from './Footer/Summary'
@@ -148,6 +150,8 @@ export interface TableProps<RecordType = any> {
   'getPopupContainer'?: (triggerNode?: HTMLElement) => HTMLElement
 
   'onUpdate:expandedRowKeys'?: (keys: readonly any[]) => void
+  'columnResize'?: ColumnResizeController | null
+  'columnWidthLocked'?: boolean
 }
 
 function defaultEmpty() {
@@ -209,6 +213,7 @@ const Table = defineComponent<TableProps<DefaultRecordType>>((props = defaults, 
   ] = useExpand(props, mergedData, getRowKey)
 
   const componentWidth = ref(0)
+  const internalColumnWidths = shallowRef<InternalColumnWidths>({})
 
   const slotChildren = shallowRef<any>(null)
 
@@ -230,12 +235,17 @@ const Table = defineComponent<TableProps<DefaultRecordType>>((props = defaults, 
       expandRowByClick: computed(() => expandableConfig.value.expandRowByClick),
       columnWidth: computed(() => expandableConfig.value.columnWidth),
       fixed: computed(() => expandableConfig.value.fixed),
-      scrollWidth: computed(() =>
-        useInternalHooks.value && props.tailor && typeof props.scroll?.x === 'number'
+      scrollWidth: computed(() => {
+        if (props.columnWidthLocked) {
+          return null
+        }
+        return useInternalHooks.value && props.tailor && typeof props.scroll?.x === 'number'
           ? props.scroll?.x
-          : null,
-      ),
+          : null
+      }),
       clientWidth: componentWidth,
+      columnWidthLocked: computed(() => !!props.columnWidthLocked),
+      internalColumnWidths,
     },
     computed(() => (useInternalHooks.value ? (props.transformColumns || null) : null)),
   )
@@ -282,7 +292,17 @@ const Table = defineComponent<TableProps<DefaultRecordType>>((props = defaults, 
   const colsWidths = ref(new Map<string | number, number>())
 
   const colsKeys = computed(() => getColumnsKey(flattenColumns.value))
-  const colWidths = computed(() => colsKeys.value.map(columnKey => colsWidths.value.get(columnKey)))
+  const colWidths = computed(() => {
+    if (props.columnWidthLocked) {
+      return flattenColumns.value.map((column, index) => {
+        if (typeof column.width === 'number') {
+          return column.width
+        }
+        return colsWidths.value.get(colsKeys.value[index]!)
+      })
+    }
+    return colsKeys.value.map(columnKey => colsWidths.value.get(columnKey))
+  })
   const stickyRef = ref<any>(null)
   const stickyConfig = useSticky(computed(() => props.sticky), mergedPrefixCls)
 
@@ -293,7 +313,7 @@ const Table = defineComponent<TableProps<DefaultRecordType>>((props = defaults, 
   }))
   const fixHeader = computed(() => !!(props.scroll && validateValue(props.scroll.y)))
   const horizonScroll = computed(
-    () => (!!(props.scroll && validateValue(mergedScrollX.value)) || !!expandableConfig.value.fixed),
+    () => (!!props.columnResize || !!(props.columnWidthLocked && validateValue(mergedScrollX.value)) || !!(props.scroll && validateValue(mergedScrollX.value)) || !!expandableConfig.value.fixed),
   )
   const fixColumn = computed(() => horizonScroll.value && flattenColumns.value.some(({ fixed }) => fixed))
 
@@ -332,6 +352,10 @@ const Table = defineComponent<TableProps<DefaultRecordType>>((props = defaults, 
   })
 
   const scrollTableStyle = computed<CSSProperties | undefined>(() => {
+    if (props.columnWidthLocked && typeof mergedScrollX.value === 'number') {
+      const width = `${mergedScrollX.value}px`
+      return { width, minWidth: width }
+    }
     if (!horizonScroll.value) {
       return undefined
     }
@@ -500,6 +524,9 @@ const Table = defineComponent<TableProps<DefaultRecordType>>((props = defaults, 
   const TableComponent = computed(() => getComponent(['table'], 'table'))
 
   const mergedTableLayout = computed<TableLayout>(() => {
+    if (props.columnWidthLocked) {
+      return 'fixed'
+    }
     if (props.tableLayout) {
       return props.tableLayout
     }
@@ -534,6 +561,74 @@ const Table = defineComponent<TableProps<DefaultRecordType>>((props = defaults, 
   const ariaProps = pickAttrs(attrs, { aria: true })
 
   const fixedInfoList = useFixedInfo(flattenColumns, mergedStickyOffsets)
+
+  function handleColumnResizeStart(
+    snapshot: { id: string, width: number }[],
+    internal?: InternalColumnWidths,
+  ) {
+    const measured = measureColumnResizeState(fullTableRef.value)
+    const byId = new Map([...snapshot, ...measured.snapshot].map(item => [item.id, item.width]))
+    snapshot = flattenColumns.value.flatMap((column, index) => {
+      const id = readColumnResizeMeta(column)?.id
+      const width = (id && byId.get(id)) || colWidths.value[index] || readNumericWidth(column.width)
+      return id && width ? [{ id, width }] : []
+    })
+    internal = { ...internal, ...measured.internal }
+    flattenColumns.value.forEach((column, index) => {
+      const kind = isSelectionColumn(column) ? 'selection' : isExpandColumn(column) ? 'expand' : undefined
+      if (kind && !internal![kind]) internal![kind] = colWidths.value[index] || readNumericWidth(column.width)
+    })
+    if (internal) {
+      const previous = internalColumnWidths.value
+      const next = { ...previous }
+      ;(['selection', 'expand'] as const).forEach((key) => {
+        const value = internal[key]
+        if (typeof value !== 'number' || value <= 0) {
+          return
+        }
+        if (previous[key] == null || !props.columnWidthLocked) {
+          next[key] = value
+        }
+      })
+      internalColumnWidths.value = next
+    }
+    props.columnResize?.onStart(snapshot)
+  }
+
+  watch(() => props.columnWidthLocked, (isLocked) => {
+    if (!isLocked) {
+      internalColumnWidths.value = {}
+    }
+  })
+
+  watch(
+    () => [!!props.columnWidthLocked, flattenColumns.value.length] as const,
+    async ([isLocked]) => {
+      if (!isLocked) {
+        return
+      }
+      await nextTick()
+      const root = fullTableRef.value
+      if (!root || !props.columnWidthLocked) {
+        return
+      }
+      const next = { ...internalColumnWidths.value }
+      let changed = false
+      const selection = root.querySelector<HTMLElement>('[data-column-resize-internal="selection"]')
+      const expand = root.querySelector<HTMLElement>('[data-column-resize-internal="expand"]')
+      if (selection && next.selection == null && selection.offsetWidth > 0) {
+        next.selection = selection.offsetWidth
+        changed = true
+      }
+      if (expand && next.expand == null && expand.offsetWidth > 0) {
+        next.expand = expand.offsetWidth
+        changed = true
+      }
+      if (changed) {
+        internalColumnWidths.value = next
+      }
+    },
+  )
 
   const tableContext = reactive<any>({})
   useProvideTableContext(tableContext)
@@ -582,6 +677,20 @@ const Table = defineComponent<TableProps<DefaultRecordType>>((props = defaults, 
     tableContext.measureRowRender = props.measureRowRender
     tableContext.headerCell = props.headerCell
     tableContext.bodyCell = props.bodyCell
+    tableContext.columnResize = props.columnResize
+      ? {
+          label: props.columnResize.label,
+          getWidth: (id: string) => {
+            const index = flattenColumns.value.findIndex(column => readColumnResizeMeta(column)?.id === id)
+            return colWidths.value[index] || readNumericWidth(flattenColumns.value[index]?.width)
+          },
+          onStart: handleColumnResizeStart,
+          onResize: (id: string, width: number) => props.columnResize?.onResize(id, width) ?? width,
+          onResizeEnd: (id: string, width: number) => props.columnResize?.onResizeEnd(id, width),
+        }
+      : null
+    tableContext.columnWidthLocked = !!props.columnWidthLocked
+    tableContext.resizableColumns = !!props.columnResize
   })
   const setScrollBodyRef = (el: any) => {
     scrollBodyRef.value = el

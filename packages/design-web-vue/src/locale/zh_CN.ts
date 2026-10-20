@@ -35,6 +35,7 @@ const localeValues: Locale = {
     triggerDesc: '点击降序',
     triggerAsc: '点击升序',
     cancelSort: '取消排序',
+    resizeColumn: '调整列宽',
   },
   Modal: {
     okText: '确定',

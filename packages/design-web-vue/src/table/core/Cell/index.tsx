@@ -60,6 +60,8 @@ export interface CellProps<RecordType extends DefaultRecordType> {
   // ====================== Private Props ======================
   /** @private Used for `expandable` with nest tree */
   appendNode?: any
+  columnResizeId?: string
+  columnResizeInternal?: string
   additionalProps?: Record<string, any>
 
   rowType?: 'header' | 'body' | 'footer'
@@ -183,6 +185,8 @@ const Cell = defineComponent<CellProps<any>>({
     'zIndexReverse',
     'allColsFixedLeft',
     'appendNode',
+    'columnResizeId',
+    'columnResizeInternal',
     'additionalProps',
     'rowType',
     'isSticky',
@@ -345,6 +349,8 @@ const Cell = defineComponent<CellProps<any>>({
         additionalProps = {},
         isSticky,
         appendNode,
+        columnResizeId,
+        columnResizeInternal,
       } = props
       const cellPrefixCls = `${prefixCls}-cell`
       const mergedAppendNode = appendNode ?? slots?.appendNode?.()
@@ -449,6 +455,8 @@ const Cell = defineComponent<CellProps<any>>({
           onMouseleave={tableContext.rowHoverable ? onMouseLeave : undefined}
           colSpan={mergedColSpan !== 1 ? mergedColSpan : null}
           rowSpan={mergedRowSpan !== 1 ? mergedRowSpan : null}
+          data-column-resize-id={columnResizeId || undefined}
+          data-column-resize-internal={columnResizeInternal || undefined}
         >
           {mergedAppendNode}
           {mergedChildNode}

@@ -44,7 +44,7 @@ const BodyGrid = defineComponent<GridProps>({
     const columnsWidth = computed<[key: Key, width: number, total: number][]>(() => {
       let total = 0
       return tableContext.flattenColumns.map(({ width, minWidth, key }) => {
-        const finalWidth = Math.max((width as number) || 0, (minWidth as number) || 0)
+        const finalWidth = tableContext.columnWidthLocked ? (width as number) || 0 : Math.max((width as number) || 0, (minWidth as number) || 0)
         total += finalWidth
         return [key as Key, finalWidth, total]
       })

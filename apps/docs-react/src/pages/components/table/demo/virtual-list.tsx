@@ -187,6 +187,7 @@ const App: React.FC = () => {
         <Table<RecordType>
           bordered={bordered}
           virtual
+          resizableColumns
           columns={mergedColumns}
           scroll={{ x: 2000, y: 400 }}
           rowKey="id"

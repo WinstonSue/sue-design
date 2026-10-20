@@ -15,6 +15,7 @@ import type {
   TableLayout,
   TriggerEventHandler,
 } from '../interface'
+import type { ColumnResizeController } from '../columnResize'
 import type { TableProps } from '../Table'
 import type { FixedInfo } from '../utils/fixUtil'
 import { inject, provide, ref } from 'vue'
@@ -83,6 +84,10 @@ export interface TableContextProps<RecordType = any> {
   // Cell Render
   headerCell?: TableProps<RecordType>['headerCell']
   bodyCell?: TableProps<RecordType>['bodyCell']
+
+  columnResize?: ColumnResizeController | null
+  columnWidthLocked?: boolean
+  resizableColumns?: boolean
 }
 
 export const TableContextKey: InjectionKey<TableContextProps> = Symbol('TableContextProps')

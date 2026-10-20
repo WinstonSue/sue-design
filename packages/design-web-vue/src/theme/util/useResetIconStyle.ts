@@ -19,6 +19,7 @@ function useResetIconStyle(iconPrefixCls: Ref<string>, csp?: Ref<CSPConfig | und
       nonce: () => csp?.value?.nonce ?? '',
       layer: {
         name: 'sue',
+        dependencies: ['reset'],
       },
     })),
     () => genIconStyle(iconPrefixCls.value),

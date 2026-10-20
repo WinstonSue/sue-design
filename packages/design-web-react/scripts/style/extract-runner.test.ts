@@ -11,7 +11,7 @@ function wrapSueLayer(css: string) {
   const body = css.trim()
   if (!body)
     return ''
-  return `@layer sue {\n${body}\n}\n`
+  return `@layer reset, sue;\n@layer sue {\n${body}\n}\n`
 }
 
 describe('build-style extract', () => {
@@ -26,7 +26,7 @@ describe('build-style extract', () => {
     expect(styleText).toContain('.sue-modal-confirm.sue-modal .sue-modal-container{padding:var(--sue-padding-content-vertical-lg) var(--sue-padding-content-horizontal-lg);}')
     expect(styleText).toContain('.sue-modal-confirm.sue-modal .sue-modal-body{padding:var(--sue-modal-confirm-body-padding);}')
     const published = wrapSueLayer(styleText)
-    expect(published.startsWith('@layer sue {')).toBe(true)
+    expect(published.startsWith('@layer reset, sue;\n@layer sue {')).toBe(true)
     expect(published).toContain('.sue-picker-panel')
     expect(published).toContain('.sue-picker-dropdown')
     expect(published).toContain('.sue-picker-calendar')

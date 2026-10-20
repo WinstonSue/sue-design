@@ -7,7 +7,7 @@ import type {
   ColumnType as RcColumnType,
   RenderedCell as RcRenderedCell,
   Reference,
-} from '@rc-component/table';
+} from './core';
 
 import type { Breakpoint } from '../_util/responsiveObserver';
 import type { AnyObject } from '../_util/type';
@@ -39,6 +39,7 @@ export type SelectionItemSelectFn = (currentRowKeys: Key[]) => void;
 export type ExpandType = null | 'row' | 'nest';
 
 export interface TableLocale {
+  resizeColumn?: string;
   filterTitle?: string;
   filterConfirm?: React.ReactNode;
   filterReset?: React.ReactNode;

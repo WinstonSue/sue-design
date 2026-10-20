@@ -1,4 +1,4 @@
-import { genTable } from '@rc-component/table';
+import { genTable } from '../core';
 
 import type { AnyObject } from '../../_util/type';
 import type { InternalTableProps } from '../InternalTable';

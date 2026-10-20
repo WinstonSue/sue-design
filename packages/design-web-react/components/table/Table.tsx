@@ -1,6 +1,6 @@
 import * as React from 'react';
-import { EXPAND_COLUMN, Summary } from '@rc-component/table';
-import type { Reference } from '@rc-component/table';
+import { EXPAND_COLUMN, Summary } from './core';
+import type { Reference } from './core';
 
 import type { AnyObject } from '../_util/type';
 import Column from './Column';

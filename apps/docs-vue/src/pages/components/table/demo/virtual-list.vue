@@ -154,7 +154,7 @@ function scrollToIndex() {
 
 <template>
   <div style="padding: 64px">
-    <sue-space direction="vertical" style="width: 100%">
+    <sue-space vertical style="width: 100%">
       <sue-space wrap>
         <sue-switch
           v-model:checked="bordered"
@@ -184,6 +184,7 @@ function scrollToIndex() {
       <sue-table
         ref="tableRef"
         virtual
+        resizable-columns
         :bordered="bordered"
         :columns="mergedColumns"
         :scroll="{ x: 2000, y: 400 }"

@@ -150,3 +150,8 @@ for (const vendor of vendors) {
 walk(distRoot, rewriteFile)
 walk(distRoot, assertExplicitImports)
 console.log('vendored picker and pagination for native ESM')
+
+// Ship the license and provenance of the maintained local table core.
+for (const name of ['LICENSE.md', 'README.md']) {
+  fs.copyFileSync(path.join(packageRoot, 'components/table/core', name), path.join(distRoot, 'table/core', name))
+}

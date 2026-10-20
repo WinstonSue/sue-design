@@ -129,6 +129,10 @@ export interface ColumnType<RecordType = Record<string, any>> extends ColumnShar
   rowSpan?: number
   width?: number | string
   minWidth?: number
+  /** Upper bound used while resizing this column. */
+  maxWidth?: number
+  /** Set `false` to disable resizing when table `resizableColumns` is enabled. */
+  resizable?: boolean
   onCell?: GetComponentProps<RecordType>
 }
 

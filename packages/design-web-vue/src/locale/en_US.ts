@@ -35,6 +35,7 @@ const localeValues: Locale = {
     triggerDesc: 'Click to sort descending',
     triggerAsc: 'Click to sort ascending',
     cancelSort: 'Click to cancel sorting',
+    resizeColumn: 'Resize column',
   },
   Tour: {
     Next: 'Next',

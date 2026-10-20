@@ -21,6 +21,7 @@ const localeValues: Locale = {
     hide: 'Hide',
   },
   Table: {
+    resizeColumn: 'Resize column',
     filterTitle: 'Filter menu',
     filterConfirm: 'OK',
     filterReset: 'Reset',
