@@ -60,6 +60,33 @@ describe('design-spec runtime contract', () => {
     }
     expect(getDesignToken({ token: { motion: false } }).motionDurationSlow).toBe('0s');
   });
+  it.each(['light', 'dark'] as const)('%s neutral interaction preserves focus and selection', mode => {
+    const alias = getDesignToken(mode === 'dark' ? { algorithm: darkAlgorithm } : undefined);
+    const input = { ...alias, calc: genCalc('js', new Set()), max: Math.max, min: Math.min };
+    const resolve = (factory: unknown): Record<string, unknown> => {
+      if (typeof factory !== 'function') throw new Error('Expected component factory');
+      return factory(input);
+    };
+    const button = resolve(Button);
+    expect(button.defaultHoverColor).toBe(alias.colorText);
+    expect(button.defaultActiveBorderColor).toBe(alias.colorTextQuaternary);
+    expect(button.defaultHoverBg).toMatch(/^#[0-9a-f]{6}$/);
+    expect(button.defaultActiveBg).not.toBe(button.defaultHoverBg);
+    for (const [name, value] of Object.entries(button)) {
+      if (name.endsWith('Shadow') || name.endsWith('ShadowColor')) expect(value, name).toBe('none');
+    }
+    for (const factory of [Input, Select, DatePicker]) {
+      const component = resolve(factory);
+      expect(component.hoverBorderColor).toBe(alias.colorTextQuaternary);
+      expect(component.activeBorderColor).toBe(alias.colorPrimary);
+      expect(component.activeShadow ?? component.activeOutlineColor).toContain(alias.controlOutline);
+    }
+    expect(resolve(Segmented).trackBg).toBe(alias.colorFillSecondary);
+    expect(resolve(Segmented).itemSelectedColor).toBe(alias.colorPrimary);
+    expect(resolve(Menu).darkItemBg).toBe('#181818');
+    expect(resolve(Menu).darkSubMenuItemBg).toBe('#0d0d0d');
+    expect(resolve(Layout).triggerBg).toBe('#212121');
+  });
   it('component defaults match the spec', () => {
     const alias = getDesignToken();
     const input = { ...alias, calc: genCalc('js', new Set()), max: Math.max, min: Math.min };

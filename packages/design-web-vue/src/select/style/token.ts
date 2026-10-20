@@ -168,7 +168,6 @@ export const prepareComponentToken: GetDefaultToken<'Select'> = (token) => {
     colorBgContainerDisabled,
     colorTextDisabled,
 
-    colorPrimaryHover,
     colorPrimary,
     controlOutline,
   } = token
@@ -216,7 +215,7 @@ export const prepareComponentToken: GetDefaultToken<'Select'> = (token) => {
     multipleItemColorDisabled: colorTextDisabled,
     multipleItemBorderColorDisabled: 'transparent',
     showArrowPaddingInlineEnd: Math.ceil(token.fontSize * 1.25),
-    hoverBorderColor: colorPrimaryHover,
+    hoverBorderColor: token.colorTextQuaternary,
     activeBorderColor: colorPrimary,
     activeOutlineColor: controlOutline,
     selectAffixPadding: paddingXXS,

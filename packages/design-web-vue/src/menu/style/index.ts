@@ -1,3 +1,4 @@
+import { gray } from '../../theme/themes/foundation.generated';
 import type { CSSObject } from '@sue/cssinjs'
 import type { ComputedRef, CSSProperties } from 'vue'
 import type { CssUtil } from '../../_util/motion.ts'
@@ -874,9 +875,9 @@ export const prepareComponentToken: GetDefaultToken<'Menu'> = (token) => {
     // Dark
     darkItemColor: colorTextDark,
     darkDangerItemColor: colorError,
-    darkItemBg: '#001529',
-    darkPopupBg: '#001529',
-    darkSubMenuItemBg: '#000c17',
+    darkItemBg: gray.dark[100],
+    darkPopupBg: gray.dark[100],
+    darkSubMenuItemBg: gray.dark[0],
     darkItemSelectedColor: colorTextLightSolid,
     darkItemSelectedBg: colorPrimary,
     darkDangerItemSelectedBg: colorError,

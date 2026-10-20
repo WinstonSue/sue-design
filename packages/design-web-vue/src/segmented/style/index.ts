@@ -296,7 +296,7 @@ export const prepareComponentToken: GetDefaultToken<'Segmented'> = (token) => {
   } = token
   return {
     trackPadding: lineWidthBold,
-    trackBg: colorBgLayout,
+    trackBg: token.colorFillSecondary,
     itemColor: colorTextLabel,
     itemHoverColor: colorText,
     itemHoverBg: colorFillSecondary,

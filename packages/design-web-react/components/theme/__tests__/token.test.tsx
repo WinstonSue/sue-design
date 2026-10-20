@@ -349,13 +349,13 @@ describe('Theme', () => {
     const { container, rerender } = render(<Demo />);
     const inputElement = container.querySelector<HTMLInputElement>('input');
 
-    expect(inputElement).toHaveStyle({ '--sue-input-hover-border-color': '#4096ff' });
+    expect(inputElement).toHaveStyle({ '--sue-input-hover-border-color': 'rgba(13,13,13,0.25)' });
 
     rerender(<Demo algorithm />);
-    expect(inputElement).toHaveStyle({ '--sue-input-hover-border-color': '#20c77c' });
+    expect(inputElement).toHaveStyle({ '--sue-input-hover-border-color': 'rgba(13,13,13,0.25)' });
 
     rerender(<Demo algorithm={theme.darkAlgorithm} />);
-    expect(inputElement).toHaveStyle({ '--sue-input-hover-border-color': '#1fb672' });
+    expect(inputElement).toHaveStyle({ '--sue-input-hover-border-color': 'rgba(13,13,13,0.25)' });
   });
 
   it('get cssVar from useToken', () => {

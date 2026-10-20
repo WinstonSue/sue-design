@@ -353,7 +353,7 @@ describe('ConfigProvider.Theme', () => {
       expect(select).toHaveStyle({
         '--sue-color-primary': '#1890ff',
         '--sue-select-option-selected-color': '#000',
-        '--sue-select-option-selected-font-weight': '600',
+        '--sue-select-option-selected-font-weight': '500',
         '--sue-select-z-index-popup': '1050',
       });
     });

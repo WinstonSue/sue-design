@@ -1,3 +1,4 @@
+import { gray } from '../../theme/themes/foundation.generated';
 import type { CSSProperties } from 'react';
 import type { CSSObject } from '@ant-design/cssinjs';
 import { unit } from '@ant-design/cssinjs';
@@ -882,9 +883,9 @@ export const prepareComponentToken: GetDefaultToken<'Menu'> = (token) => {
     // Dark
     darkItemColor: colorTextDark,
     darkDangerItemColor: colorError,
-    darkItemBg: '#001529',
-    darkPopupBg: '#001529',
-    darkSubMenuItemBg: '#000c17',
+    darkItemBg: gray.dark[100],
+    darkPopupBg: gray.dark[100],
+    darkSubMenuItemBg: gray.dark[0],
     darkItemSelectedColor: colorTextLightSolid,
     darkItemSelectedBg: colorPrimary,
     darkDangerItemSelectedBg: colorError,

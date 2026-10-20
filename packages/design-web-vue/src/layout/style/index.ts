@@ -1,3 +1,4 @@
+import { gray } from '../../theme/themes/foundation.generated';
 import type { CSSObject } from '@sue/cssinjs'
 import type { CSSProperties } from 'vue'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
@@ -187,15 +188,15 @@ export const prepareComponentToken: GetDefaultToken<'Layout'> = (token) => {
 
   return {
     bodyBg: colorBgLayout,
-    headerBg: '#001529',
+    headerBg: gray.dark[100],
     headerHeight: controlHeight * 2,
     headerPadding: `0 ${paddingInline}px`,
     headerColor: colorText,
     footerPadding: `${controlHeightSM}px ${paddingInline}px`,
     footerBg: colorBgLayout,
-    siderBg: '#001529',
+    siderBg: gray.dark[100],
     triggerHeight: controlHeightLG + marginXXS * 2,
-    triggerBg: '#002140',
+    triggerBg: gray.dark[200],
     triggerColor: colorTextLightSolid,
     zeroTriggerWidth: controlHeightLG,
     zeroTriggerHeight: controlHeightLG,

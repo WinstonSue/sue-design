@@ -1,13 +1,12 @@
+import { FastColor } from '@ant-design/fast-color';
 import type { CSSProperties } from 'react';
 import type { CSSObject } from '@ant-design/cssinjs';
-import { unit } from '@ant-design/cssinjs';
 
 import { AggregationColor } from '../../color-picker/color';
 import { isBright } from '../../color-picker/components/ColorPresets';
 import { PresetColors } from '../../theme/interface';
 import type { FullToken, GenStyleFn, GetDefaultToken, PresetColorKey } from '../../theme/internal';
 import { mergeToken } from '../../theme/internal';
-import getAlphaColor from '../../theme/util/getAlphaColor';
 
 /** Component only token. Which will handle additional calculation of alias token */
 export interface ComponentToken {
@@ -264,7 +263,7 @@ export const prepareComponentToken: GetDefaultToken<'Button'> = (token) => {
   const shadowColorTokens = PresetColors.reduce<CSSObject>(
     (prev, colorKey) => ({
       ...prev,
-      [`${colorKey}ShadowColor`]: `0 ${unit(token.controlOutlineWidth)} 0 ${getAlphaColor(token[`${colorKey}1`], token.colorBgContainer)}`,
+      [`${colorKey}ShadowColor`]: 'none',
     }),
     {},
   );
@@ -275,9 +274,9 @@ export const prepareComponentToken: GetDefaultToken<'Button'> = (token) => {
     ...shadowColorTokens,
     fontWeight: 400,
     iconGap: token.marginXS,
-    defaultShadow: `0 ${token.controlOutlineWidth}px 0 ${token.colorFillQuaternary}`,
-    primaryShadow: `0 ${token.controlOutlineWidth}px 0 ${token.controlOutline}`,
-    dangerShadow: `0 ${token.controlOutlineWidth}px 0 ${token.colorErrorOutline}`,
+    defaultShadow: 'none',
+    primaryShadow: 'none',
+    dangerShadow: 'none',
     primaryColor: token.colorTextLightSolid,
     dangerColor: token.colorTextLightSolid,
     defaultGhostColor: token.colorBgContainer,
@@ -294,17 +293,17 @@ export const prepareComponentToken: GetDefaultToken<'Button'> = (token) => {
     textTextColor: token.colorText,
     textTextHoverColor: token.colorText,
     textTextActiveColor: token.colorText,
-    textHoverBg: token.colorFillTertiary,
+    textHoverBg: token.colorFillSecondary,
     defaultColor: token.colorText,
     defaultBg: token.colorBgContainer,
     defaultBorderColor: token.colorBorder,
     defaultBorderColorDisabled: token.colorBorder,
-    defaultHoverBg: token.colorBgContainer,
-    defaultHoverColor: token.colorPrimaryHover,
-    defaultHoverBorderColor: token.colorPrimaryHover,
-    defaultActiveBg: token.colorBgContainer,
-    defaultActiveColor: token.colorPrimaryActive,
-    defaultActiveBorderColor: token.colorPrimaryActive,
+    defaultHoverBg: new FastColor(token.colorTextBase).setA(.02).onBackground(token.colorBgContainer).toHexString(),
+    defaultHoverColor: token.colorText,
+    defaultHoverBorderColor: token.colorTextQuaternary,
+    defaultActiveBg: new FastColor(token.colorTextBase).setA(.05).onBackground(token.colorBgContainer).toHexString(),
+    defaultActiveColor: token.colorText,
+    defaultActiveBorderColor: token.colorTextQuaternary,
     solidTextColor,
     contentFontSize,
     contentFontSizeSM,

@@ -546,7 +546,7 @@ const genPaginationJumpStyle: GenerateStyle<PaginationToken, CSSObject> = (token
           ...genBasicInputStyle(token),
           ...genBaseOutlinedStyle(token, {
             borderColor: token.colorBorder,
-            hoverBorderColor: token.colorPrimaryHover,
+            hoverBorderColor: token.colorTextQuaternary,
             activeBorderColor: token.colorPrimary,
             activeShadow: token.activeShadow,
           }),
