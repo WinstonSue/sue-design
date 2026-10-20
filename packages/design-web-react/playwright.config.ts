@@ -1,6 +1,6 @@
 import { defineConfig, devices } from '@playwright/test'
 
-const port = 4179
+const port = Number(process.env.SUE_BROWSER_TEST_PORT || 4179)
 
 export default defineConfig({
   testDir: './tests/browser',
@@ -17,7 +17,7 @@ export default defineConfig({
   webServer: {
     command: `pnpm exec vite --config tests/browser/vite.config.ts --port ${port} --strictPort`,
     port,
-    reuseExistingServer: !process.env.CI,
+    reuseExistingServer: false,
   },
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },

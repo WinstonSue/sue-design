@@ -28,7 +28,9 @@ for (const [framework, port] of [['Vue', 5183], ['React', 5184]] as const) {
           }
           if (component === 'popover' || component === 'dropdown') {
             await page.getByText('Hover me', { exact: true }).hover();
-            await expect(page.locator(component === 'popover' ? '.sue-popover' : '.sue-dropdown').filter({ visible: true })).toBeInViewport();
+            const popup = page.locator(component === 'popover' ? '.sue-popover' : '.sue-dropdown').filter({ visible: true });
+            await expect(popup).toBeInViewport();
+            await expect(popup).toHaveCSS('opacity', '1');
           }
           if (component === 'modal' || component === 'drawer') {
             await page.getByRole('button').first().click();
@@ -38,7 +40,7 @@ for (const [framework, port] of [['Vue', 5183], ['React', 5184]] as const) {
             await page.getByRole('button').first().click();
             await expect(page.getByText('Hello, Sue Design!', { exact: true })).toBeInViewport();
           }
-          await page.screenshot({ path: info.outputPath(`${component}.png`) });
+          await page.screenshot({ path: info.outputPath(`${component}.png`), animations: 'disabled' });
         });
       }
     });

@@ -18,8 +18,12 @@
 - 主题、契约与 CSS 专项测试：7 个文件、75 项通过。覆盖明暗默认值、组件工厂、自定义背景/文字/圆角/品牌色/投影色、关闭动效、明暗投影与发丝线。
 - `pnpm skill:generate:react`、`pnpm skill:aggregate`、两套框架 `build:llm` 已执行；`pnpm skill:validate` 通过。
 - `pnpm build` 通过，包含两个框架的静态 CSS 提取。
-- `pnpm test:browser`：Chromium / Firefox / WebKit 共 10 项通过，2 项按原有测试规则仅在 Chromium 执行。
+- `SUE_BROWSER_TEST_PORT=4189 pnpm test:browser`（新服务、普通截图比较模式）：Chromium / Firefox / WebKit 共 10 项通过，2 项按原有测试规则仅在 Chromium 执行。
 - `pnpm acceptance:consume` 通过：安装新 tarball、原生 ESM、SSR、类型解析，以及新增 foundation 导出、暗色容器、seed 和运行时版本检查。
+
+- 两套文档站专项浏览器验收：5 个流程全部通过，覆盖 80 个明暗组件 demo 和 10 个中英文规范页，产生 90 张检查截图。Popover/Tooltip 检查打开状态与箭头，Modal/Drawer/Message/Notification 检查打开状态；截图关闭动画，避免记录过渡中的颜色和尺寸。
+- 已查看 React/Vue 暗色 Popover、亮色 Modal 和规范色板。React 独立 demo 原有暗色白背景回退已修复为主题 token；两套浮层几何和暗色表面一致，未发现需要额外调整箭头阴影的接缝。
+- 原有截图默认像素容差会忽略中性色差；侧栏截图增加 `rgb(24, 24, 24)` 实际颜色断言与零容差比较，检查后仅更新这一张视觉基线。普通浏览器配置不再复用已有服务，支持 SUE_BROWSER_TEST_PORT 指定独立端口。
 
 ## 全量门禁尚未通过
 
