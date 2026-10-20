@@ -287,7 +287,7 @@ const genPaginationSimpleStyle: GenerateStyle<PaginationToken, CSSObject> = (tok
           color: 'inherit',
 
           '&:hover': {
-            borderColor: token.colorPrimary,
+            borderColor: token.colorTextQuaternary,
           },
 
           '&:focus': {

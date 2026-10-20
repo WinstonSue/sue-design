@@ -105,6 +105,12 @@ import timePickerLocale from '@sue/design-web-react/time-picker/locale/en_US'
 import Calendar from '@sue/design-web-react/calendar'
 import Pagination from '@sue/design-web-react/pagination'
 if (!spec || !css || !vue || !react) throw new Error('missing root entry')
+if (!spec.foundation || !spec.tokens.darkAliasTokens) throw new Error('missing foundation exports')
+if (spec.foundation.gray.dark[100] !== '#181818') throw new Error('wrong dark foundation')
+if (react.version !== ${JSON.stringify(JSON.parse(fs.readFileSync(path.join(repoRoot, 'packages/design-web-react/package.json'), 'utf8')).version)}) throw new Error('React runtime version differs from package')
+if (vue.version !== ${JSON.stringify(JSON.parse(fs.readFileSync(path.join(repoRoot, 'packages/design-web-vue/package.json'), 'utf8')).version)}) throw new Error('Vue runtime version differs from package')
+if (react.theme.getDesignToken().borderRadius !== spec.tokens.seedTokens.borderRadius) throw new Error('React seed drift')
+if (vue.theme.getDesignToken({ algorithm: vue.theme.darkAlgorithm }).colorBgContainer !== spec.tokens.darkAliasTokens.colorBgContainer) throw new Error('Vue dark drift')
 if ('Grid' in react) throw new Error('Grid is still a root export')
 for (const [name, value] of [
   ['DatePicker', DatePicker],

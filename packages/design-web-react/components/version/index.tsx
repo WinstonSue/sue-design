@@ -1,4 +1,3 @@
-// @ts-ignore
-import version from './version';
+import { version } from '../../package.json';
 
 export default version;

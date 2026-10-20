@@ -15,3 +15,6 @@ coverage
 # Generated static component CSS must live in packages/*/dist (build:style), not apps.
 apps/docs-vue/src/assets/sue.css
 apps/docs-react/src/assets/sue.css
+# Local browser acceptance evidence
+packages/design-web-react/test-results/
+artifacts/foundation-docs/

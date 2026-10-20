@@ -10,6 +10,7 @@ export default defineConfig({
     '!components/**/demo/**',
     '!components/**/design/**',
     '!components/index.with-locales.tsx',
+    '!components/version/version.ts',
   ],
   unbundle: true,
   format: 'es',

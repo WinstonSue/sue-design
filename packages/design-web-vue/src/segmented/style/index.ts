@@ -292,7 +292,6 @@ export const prepareComponentToken: GetDefaultToken<'Segmented'> = (token) => {
     colorBgElevated,
     colorFill,
     lineWidthBold,
-    colorBgLayout,
   } = token
   return {
     trackPadding: lineWidthBold,

@@ -1,7 +1,7 @@
 {
   "name": "@sue/design-web-react",
   "type": "module",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Sue Design React Component Library",
   "license": "UNLICENSED",
   "sideEffects": [
@@ -154,7 +154,8 @@
     "build:llm": "run-p build:llm-text build:llm-semantic",
     "build:llm-text": "tsx ./scripts/llm/generate-llms.ts",
     "build:llm-semantic": "tsx ./scripts/llm/generate-llms-semantic.ts",
-    "test:table-docs": "pnpm --filter @sue/design-web-vue run build:style && pnpm run build:style && playwright test --config playwright.table-docs.config.ts"
+    "test:table-docs": "pnpm --filter @sue/design-web-vue run build:style && pnpm run build:style && playwright test --config playwright.table-docs.config.ts",
+    "test:foundation-docs": "pnpm --filter @sue/design-web-vue run build:style && pnpm run build:style && playwright test --config playwright.foundation-docs.config.ts"
   },
   "peerDependencies": {
     "react": ">=18.0.0",
