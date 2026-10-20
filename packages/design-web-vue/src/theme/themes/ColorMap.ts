@@ -18,4 +18,4 @@ export type GenerateNeutralColorMap = (
   bgBaseColor: string,
   textBaseColor: string,
   shadowColor?: string,
-) => ColorNeutralMapToken
+) => ColorNeutralMapToken & { colorBgMask: string }

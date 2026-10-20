@@ -19,7 +19,8 @@ describe('theme tokens', () => {
     })
 
     expect(token.boxShadow).toContain('rgba(255,255,255,')
-    expect(token.boxShadowPopoverArrow).toContain('rgba(255,255,255,')
-    expect(token.boxShadowTabsOverflowLeft).toContain('rgba(255,255,255,')
+    expect(token.boxShadow).toContain('rgba(0,0,0,0.3)')
+    expect(token.boxShadowPopoverArrow).toContain('rgba(0,0,0,')
+    expect(token.boxShadowTabsOverflowLeft).toContain('rgba(0,0,0,')
   })
 })

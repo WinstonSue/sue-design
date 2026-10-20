@@ -50,7 +50,7 @@ describe('ConfigProvider.Theme', () => {
         <Demo />
       </ConfigProvider>,
     );
-    expect(tokenRef?.colorPrimaryText).toBe('#1668dc');
+    expect(tokenRef?.colorPrimaryText).toBe('#1669dc');
   });
 
   it('compactAlgorithm should work', () => {
@@ -77,7 +77,7 @@ describe('ConfigProvider.Theme', () => {
         sizeXS: 4,
         sizeXXS: 4,
         controlHeight: 28,
-        controlHeightSM: 21,
+        controlHeightSM: 24,
       }),
     );
   });
@@ -96,7 +96,7 @@ describe('ConfigProvider.Theme', () => {
         <Demo />
       </ConfigProvider>,
     );
-    expect(tokenRef?.colorPrimaryText).toBe('#1668dc');
+    expect(tokenRef?.colorPrimaryText).toBe('#1669dc');
   });
 
   it('overriding component token should work', () => {
@@ -227,7 +227,7 @@ describe('ConfigProvider.Theme', () => {
 
       expect(button).toHaveClass('foo');
       expect(button).toHaveStyle({
-        '--sue-color-text': 'rgba(0,0,0,0.88)',
+        '--sue-color-text': 'rgba(13,13,13,0.88)',
         '--sue-btn-shadow': 'var(--sue-button-default-shadow)',
         'border-radius': 'var(--sue-border-radius)',
       });
@@ -250,14 +250,14 @@ describe('ConfigProvider.Theme', () => {
 
       expect(fooBtn).toHaveClass('foo');
       expect(fooBtn).toHaveStyle({
-        '--sue-color-text': 'rgba(0,0,0,0.88)',
+        '--sue-color-text': 'rgba(13,13,13,0.88)',
         '--sue-btn-shadow': 'var(--sue-button-default-shadow)',
         'border-radius': 'var(--sue-border-radius)',
       });
 
       expect(barBtn).toHaveClass('bar');
       expect(barBtn).toHaveStyle({
-        '--bar-color-text': 'rgba(0,0,0,0.88)',
+        '--bar-color-text': 'rgba(13,13,13,0.88)',
         '--sue-btn-shadow': 'var(--bar-button-default-shadow)',
         'border-radius': 'var(--bar-border-radius)',
       });
@@ -306,7 +306,7 @@ describe('ConfigProvider.Theme', () => {
       const fooBtn = container.querySelector('.button-foo')!;
       expect(fooBtn).toHaveClass('foo');
       expect(fooBtn).toHaveStyle({
-        '--foo-color-text': 'rgba(0,0,0,0.88)',
+        '--foo-color-text': 'rgba(13,13,13,0.88)',
         '--foo-btn-shadow': 'var(--foo-button-default-shadow)',
         'border-radius': 'var(--foo-border-radius)',
       });
@@ -314,7 +314,7 @@ describe('ConfigProvider.Theme', () => {
       const barBtn = container.querySelector('.button-bar')!;
       expect(barBtn).toHaveClass('bar');
       expect(barBtn).toHaveStyle({
-        '--bar-color-text': 'rgba(0,0,0,0.88)',
+        '--bar-color-text': 'rgba(13,13,13,0.88)',
         '--bar-btn-shadow': 'var(--bar-button-default-shadow)',
         'border-radius': 'var(--bar-border-radius)',
       });
@@ -322,7 +322,7 @@ describe('ConfigProvider.Theme', () => {
       const bananaBtn = container.querySelector('.button-banana')!;
       expect(bananaBtn).toHaveClass('banana');
       expect(bananaBtn).toHaveStyle({
-        '--banana-color-text': 'rgba(0,0,0,0.88)',
+        '--banana-color-text': 'rgba(13,13,13,0.88)',
         '--banana-btn-shadow': 'var(--banana-button-default-shadow)',
         'border-radius': 'var(--banana-border-radius)',
       });
@@ -330,7 +330,7 @@ describe('ConfigProvider.Theme', () => {
       const catBtn = container.querySelector('.button-cat')!;
       expect(catBtn).toHaveClass('apple');
       expect(catBtn).toHaveStyle({
-        '--cat-color-text': 'rgba(0,0,0,0.88)',
+        '--cat-color-text': 'rgba(13,13,13,0.88)',
         '--apple-btn-shadow': 'var(--cat-button-default-shadow)',
         'border-radius': 'var(--cat-border-radius)',
       });

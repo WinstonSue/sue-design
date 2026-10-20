@@ -266,7 +266,7 @@ function assertFoundation(f) {
   const radius = Object.values(f.radiusScale);
   if (radius.some((value, i) => !Number.isFinite(value) || value <= 0 || (i > 0 && value <= radius[i - 1]))) errors.push('radius must increase');
   for (const [name, layer] of Object.entries(f.elevation)) {
-    if (!['hairline', 'drop'].includes(layer.role) || !/^-?[\d.]+(?:px)?(?: -?[\d.]+(?:px)?){3}$/.test(layer.offset) ||
+    if (!['hairline', 'drop'].includes(layer.role) || !/^(?:inset )?-?[\d.]+(?:px)?(?: -?[\d.]+(?:px)?){3}$/.test(layer.offset) ||
       ['light', 'dark'].some(mode => !Number.isFinite(layer[mode]) || layer[mode] < 0 || layer[mode] > 1)) errors.push(`invalid elevation ${name}`);
   }
   for (const [name, layers] of Object.entries(f.shadow)) {

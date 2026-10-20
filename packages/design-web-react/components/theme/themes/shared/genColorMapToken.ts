@@ -114,7 +114,6 @@ export default function genColorMapToken(
 
     ...presetColorTokens,
 
-    colorBgMask: new FastColor('#000').setA(0.45).toRgbString(),
     colorWhite: '#fff',
   };
 }

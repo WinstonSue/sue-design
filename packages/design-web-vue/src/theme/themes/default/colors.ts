@@ -1,3 +1,4 @@
+import { neutralPalette } from '../foundation.generated';
 import type { GenerateColorMap, GenerateNeutralColorMap } from '../ColorMap'
 
 import { generate } from '@ant-design/colors'
@@ -24,37 +25,33 @@ export const generateNeutralColorPalettes: GenerateNeutralColorMap = (
   textBaseColor: string,
   shadowColor?: string,
 ) => {
-  const colorBgBase = bgBaseColor || '#fff'
-  const colorTextBase = textBaseColor || '#000'
-  const colorShadow = shadowColor || '#000'
-
+  const p = neutralPalette.light;
+  const colorBgBase = bgBaseColor || p.bgBase;
+  const colorTextBase = textBaseColor || p.textBase;
+  const colorShadow = shadowColor || p.shadowBase;
   return {
     colorBgBase,
     colorTextBase,
     colorShadow,
-
-    colorText: getAlphaColor(colorTextBase, 0.88),
-    colorTextSecondary: getAlphaColor(colorTextBase, 0.65),
-    colorTextTertiary: getAlphaColor(colorTextBase, 0.45),
-    colorTextQuaternary: getAlphaColor(colorTextBase, 0.25),
-
-    colorFill: getAlphaColor(colorTextBase, 0.15),
-    colorFillSecondary: getAlphaColor(colorTextBase, 0.06),
-    colorFillTertiary: getAlphaColor(colorTextBase, 0.04),
-    colorFillQuaternary: getAlphaColor(colorTextBase, 0.02),
-
-    colorBgSolid: getAlphaColor(colorTextBase, 1),
-    colorBgSolidHover: getAlphaColor(colorTextBase, 0.75),
-    colorBgSolidActive: getAlphaColor(colorTextBase, 0.95),
-
-    colorBgLayout: getSolidColor(colorBgBase, 4),
-    colorBgContainer: getSolidColor(colorBgBase, 0),
-    colorBgElevated: getSolidColor(colorBgBase, 0),
-    colorBgSpotlight: getAlphaColor(colorTextBase, 0.85),
+    colorText: getAlphaColor(colorTextBase, p.text[0]),
+    colorTextSecondary: getAlphaColor(colorTextBase, p.text[1]),
+    colorTextTertiary: getAlphaColor(colorTextBase, p.text[2]),
+    colorTextQuaternary: getAlphaColor(colorTextBase, p.text[3]),
+    colorFill: getAlphaColor(colorTextBase, p.fill[0]),
+    colorFillSecondary: getAlphaColor(colorTextBase, p.fill[1]),
+    colorFillTertiary: getAlphaColor(colorTextBase, p.fill[2]),
+    colorFillQuaternary: getAlphaColor(colorTextBase, p.fill[3]),
+    colorBgSolid: getAlphaColor(colorTextBase, p.solid[0]),
+    colorBgSolidHover: getAlphaColor(colorTextBase, p.solid[1]),
+    colorBgSolidActive: getAlphaColor(colorTextBase, p.solid[2]),
+    colorBgLayout: getSolidColor(colorBgBase, p.layout),
+    colorBgContainer: getSolidColor(colorBgBase, p.container),
+    colorBgElevated: getSolidColor(colorBgBase, p.elevated),
+    colorBgSpotlight: getAlphaColor(colorTextBase, p.spotlight),
     colorBgBlur: 'transparent',
-
-    colorBorder: getSolidColor(colorBgBase, 15),
-    colorBorderDisabled: getSolidColor(colorBgBase, 15),
-    colorBorderSecondary: getSolidColor(colorBgBase, 6),
-  }
-}
+    colorBorder: getSolidColor(colorBgBase, p.border),
+    colorBorderDisabled: getSolidColor(colorBgBase, p.border),
+    colorBorderSecondary: getSolidColor(colorBgBase, p.borderSecondary),
+    colorBgMask: getAlphaColor('#000', p.mask),
+  };
+};

@@ -11,7 +11,7 @@ import { generateColorPalettes, generateNeutralColorPalettes } from './colors'
 const derivative: DerivativeFunc<SeedToken, MapToken> = (token, mapToken) => {
   const colorPalettes = Object.keys(defaultPresetColors)
     .map((colorKey) => {
-      const colors = generate(token[colorKey as keyof PresetColorType], { theme: 'dark' })
+      const colors = generate(token[colorKey as keyof PresetColorType], { theme: 'dark', backgroundColor: '#181818' })
       return Array.from({ length: 10 }, () => 1).reduce<Record<string, any>>((prev, _, i) => {
         prev[`${colorKey}${i + 1}`] = colors[i]
         return prev

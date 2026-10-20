@@ -287,7 +287,7 @@ describe('Theme', () => {
       const token = theme.getDesignToken(config);
       const { token: hookToken } = getHookToken(config);
       expect(token).toEqual(hookToken);
-      expect(token.colorPrimary).toBe('#1668dc');
+      expect(token.colorPrimary).toBe('#1669dc');
     });
   });
 
@@ -330,10 +330,10 @@ describe('Theme', () => {
     });
 
     expect(token.boxShadow).toMatch(/rgba\(0,\s*0,\s*0,\s*0\.08\)/);
-    expect(token.boxShadowCard).toMatch(/rgba\(0,\s*0,\s*0,\s*0\.16\)/);
-    expect(darkToken.boxShadow).toMatch(/rgba\(255,\s*255,\s*255,\s*0\.016\)/);
-    expect(darkToken.boxShadowCard).toMatch(/rgba\(255,\s*255,\s*255,\s*0\.032\)/);
-    expect(darkCustomTextBaseToken.boxShadowCard).toMatch(/rgba\(255,\s*255,\s*255,\s*0\.032\)/);
+    expect(token.boxShadowCard).toMatch(/rgba\(0,\s*0,\s*0,\s*0\.08\)/);
+    expect(darkToken.boxShadow).toMatch(/rgba\(0,\s*0,\s*0,\s*0\.3\)/);
+    expect(darkToken.boxShadowCard).toMatch(/rgba\(255,\s*255,\s*255,\s*0\.12\)/);
+    expect(darkCustomTextBaseToken.boxShadowCard).toMatch(/rgba\(255,\s*255,\s*255,\s*0\.12\)/);
   });
 
   it('component token should support algorithm', () => {
@@ -355,7 +355,7 @@ describe('Theme', () => {
     expect(inputElement).toHaveStyle({ '--sue-input-hover-border-color': '#20c77c' });
 
     rerender(<Demo algorithm={theme.darkAlgorithm} />);
-    expect(inputElement).toHaveStyle({ '--sue-input-hover-border-color': '#1fb572' });
+    expect(inputElement).toHaveStyle({ '--sue-input-hover-border-color': '#1fb672' });
   });
 
   it('get cssVar from useToken', () => {

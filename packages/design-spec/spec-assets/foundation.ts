@@ -99,7 +99,7 @@ export const foundation = {
   "neutralPalette": {
     "light": {
       "bgBase": "#fff",
-      "textBase": "#000",
+      "textBase": "#0d0d0d",
       "shadowBase": "#000",
       "text": [
         0.88,
@@ -109,8 +109,8 @@ export const foundation = {
       ],
       "fill": [
         0.15,
-        0.06,
-        0.04,
+        0.08,
+        0.05,
         0.02
       ],
       "solid": [
@@ -118,18 +118,18 @@ export const foundation = {
         0.75,
         0.95
       ],
-      "layout": 4,
+      "layout": 2.4,
       "container": 0,
       "elevated": 0,
       "spotlight": 0.85,
       "border": 15,
       "borderSecondary": 6,
-      "mask": 0.45
+      "mask": 0.3
     },
     "dark": {
-      "bgBase": "#000",
+      "bgBase": "#0d0d0d",
       "textBase": "#fff",
-      "shadowBase": "rgba(255, 255, 255, 0.2)",
+      "shadowBase": "#000",
       "text": [
         0.85,
         0.65,
@@ -148,12 +148,12 @@ export const foundation = {
         0.9
       ],
       "layout": 0,
-      "container": 8,
-      "elevated": 12,
-      "spotlight": 26,
-      "border": 26,
-      "borderSecondary": 19,
-      "mask": 0.45
+      "container": 4.3,
+      "elevated": 7.8,
+      "spotlight": 20.4,
+      "border": 20.4,
+      "borderSecondary": 13.7,
+      "mask": 0.5
     }
   },
   "elevation": {
@@ -210,6 +210,54 @@ export const foundation = {
       "offset": "0 4px 16px 0",
       "light": 0.08,
       "dark": 0.2
+    },
+    "drawerRight": {
+      "role": "drop",
+      "offset": "-16px 0 32px -8px",
+      "light": 0.12,
+      "dark": 0.3
+    },
+    "drawerLeft": {
+      "role": "drop",
+      "offset": "16px 0 32px -8px",
+      "light": 0.12,
+      "dark": 0.3
+    },
+    "drawerDown": {
+      "role": "drop",
+      "offset": "0 -16px 32px -8px",
+      "light": 0.12,
+      "dark": 0.3
+    },
+    "tabsLeft": {
+      "role": "drop",
+      "offset": "inset 10px 0 8px -8px",
+      "light": 0.08,
+      "dark": 0.2
+    },
+    "tabsRight": {
+      "role": "drop",
+      "offset": "inset -10px 0 8px -8px",
+      "light": 0.08,
+      "dark": 0.2
+    },
+    "tabsTop": {
+      "role": "drop",
+      "offset": "inset 0 10px 8px -8px",
+      "light": 0.08,
+      "dark": 0.2
+    },
+    "tabsBottom": {
+      "role": "drop",
+      "offset": "inset 0 -10px 8px -8px",
+      "light": 0.08,
+      "dark": 0.2
+    },
+    "arrow": {
+      "role": "drop",
+      "offset": "2px 2px 5px 0",
+      "light": 0.05,
+      "dark": 0.12
     }
   },
   "shadow": {
@@ -233,7 +281,7 @@ export const foundation = {
       "card"
     ],
     "boxShadowPopoverArrow": [
-      "100"
+      "arrow"
     ],
     "dropShadowPopover": [
       "2xl",
@@ -241,11 +289,11 @@ export const foundation = {
     ],
     "boxShadowDrawerRight": [
       "hairline",
-      "overlay"
+      "drawerRight"
     ],
     "boxShadowDrawerLeft": [
       "hairline",
-      "overlay"
+      "drawerLeft"
     ],
     "boxShadowDrawerUp": [
       "hairline",
@@ -253,19 +301,19 @@ export const foundation = {
     ],
     "boxShadowDrawerDown": [
       "hairline",
-      "overlay"
+      "drawerDown"
     ],
     "boxShadowTabsOverflowLeft": [
-      "100"
+      "tabsLeft"
     ],
     "boxShadowTabsOverflowRight": [
-      "100"
+      "tabsRight"
     ],
     "boxShadowTabsOverflowTop": [
-      "100"
+      "tabsTop"
     ],
     "boxShadowTabsOverflowBottom": [
-      "100"
+      "tabsBottom"
     ]
   },
   "motion": {

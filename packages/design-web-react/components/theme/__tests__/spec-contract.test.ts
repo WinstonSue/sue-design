@@ -45,6 +45,21 @@ describe('design-spec runtime contract', () => {
       ...tokens.aliasTokens, ...(mode === 'dark' ? tokens.darkAliasTokens : {}),
     });
   });
+  it('continues deriving custom seed colors, corners and brand palettes', () => {
+    for (const algorithm of [undefined, darkAlgorithm]) {
+      const actual = getDesignToken({ algorithm, token: {
+        colorBgBase: '#202020', colorTextBase: '#eeeeee', colorPrimary: '#ff0000', borderRadius: 6,
+      } });
+      expect(actual.colorBgBase).toBe('#202020');
+      expect(actual.colorText).toMatch(/rgba\(238,\s*238,\s*238,/);
+      expect(actual.colorBgContainer).not.toBe(algorithm ? '#181818' : '#ffffff');
+      expect(actual.borderRadiusSM).toBe(4);
+      expect(actual.borderRadiusLG).toBe(8);
+      expect(actual.colorPrimaryBg).not.toBe(tokens.aliasTokens.colorPrimaryBg);
+      expect(actual.boxShadow).toMatch(/rgba\(255,\s*255,\s*255,\s*0\.12\)/);
+    }
+    expect(getDesignToken({ token: { motion: false } }).motionDurationSlow).toBe('0s');
+  });
   it('component defaults match the spec', () => {
     const alias = getDesignToken();
     const input = { ...alias, calc: genCalc('js', new Set()), max: Math.max, min: Math.min };

@@ -2,7 +2,7 @@ import type { AliasToken, MapToken, OverrideToken, SeedToken } from '../interfac
 
 import { FastColor } from '@ant-design/fast-color'
 import seedToken from '../themes/seed'
-import { shadowLayers } from '../themes/shadowLayers.generated'
+import { shadowLayers } from '../themes/foundation.generated'
 import getAlphaColor from './getAlphaColor'
 
 /** Raw merge of `@ant-design/cssinjs` token. Which need additional process */
@@ -25,13 +25,18 @@ export default function formatToken(derivativeToken: RawMergedToken): AliasToken
     ...restToken,
     ...overrideTokens,
   }
-  const shadowBaseColor = new FastColor(mergedToken.colorShadow)
-  const shadowBaseAlpha = shadowBaseColor.a
-  const getShadowColor = (alpha: number) =>
-    shadowBaseColor
-      .clone()
-      .setA(shadowBaseAlpha * alpha)
-      .toRgbString()
+  const dark = new FastColor(mergedToken.colorBgBase).isDark();
+  const shadowBaseColor = new FastColor(mergedToken.colorShadow);
+  const getShadowColor = (alpha: number) => shadowBaseColor.clone().setA(shadowBaseColor.a * alpha).toRgbString();
+  type Layer = { readonly role: 'hairline' | 'drop'; readonly offset: string; readonly light: number; readonly dark: number };
+  const layerColor = (layer: Layer) => layer.role === 'hairline'
+    ? new FastColor(dark ? '#fff' : '#000').setA(dark ? layer.dark : layer.light).toRgbString()
+    : getShadowColor(dark ? layer.dark : layer.light);
+  const shadow = (name: keyof typeof shadowLayers) => shadowLayers[name]
+    .map(layer => `${layer.offset} ${layerColor(layer)}`).join(',\n');
+  // Drop-shadow has no spread parameter and cannot represent a hairline.
+  const dropShadow = shadowLayers.dropShadowPopover.filter(layer => layer.role === 'drop')
+    .map(layer => `drop-shadow(${layer.offset.split(' ').slice(0, 3).join(' ')} ${layerColor(layer)})`).join(' ');
 
   const screenXS = 480
   const screenSM = 576
@@ -64,7 +69,7 @@ export default function formatToken(derivativeToken: RawMergedToken): AliasToken
     colorSplit: getAlphaColor(mergedToken.colorBorderSecondary, mergedToken.colorBgContainer),
 
     // ============== Text ============== //
-    colorTextPlaceholder: mergedToken.colorTextQuaternary,
+    colorTextPlaceholder: mergedToken.colorTextTertiary,
     colorTextDisabled: mergedToken.colorTextQuaternary,
     colorTextHeading: mergedToken.colorText,
     colorTextLabel: mergedToken.colorTextSecondary,
@@ -94,7 +99,7 @@ export default function formatToken(derivativeToken: RawMergedToken): AliasToken
     // Checkbox size and expand icon size
     controlInteractiveSize: mergedToken.controlHeight / 2,
 
-    controlItemBgHover: mergedToken.colorFillTertiary,
+    controlItemBgHover: mergedToken.colorFillSecondary,
     controlItemBgActive: mergedToken.colorPrimaryBg,
     controlItemBgActiveHover: mergedToken.colorPrimaryBgHover,
     controlItemBgActiveDisabled: mergedToken.colorFill,
@@ -141,15 +146,9 @@ export default function formatToken(derivativeToken: RawMergedToken): AliasToken
     marginXL: mergedToken.sizeXL,
     marginXXL: mergedToken.sizeXXL,
 
-    boxShadow: shadowLayers.boxShadow
-      .map(layer => `${layer.offset} ${getShadowColor(layer.alpha)}`)
-      .join(',\n'),
-    boxShadowSecondary: shadowLayers.boxShadowSecondary
-      .map(layer => `${layer.offset} ${getShadowColor(layer.alpha)}`)
-      .join(',\n'),
-    boxShadowTertiary: shadowLayers.boxShadowTertiary
-      .map(layer => `${layer.offset} ${getShadowColor(layer.alpha)}`)
-      .join(',\n'),
+    boxShadow: shadow('boxShadow'),
+    boxShadowSecondary: shadow('boxShadowSecondary'),
+    boxShadowTertiary: shadow('boxShadowTertiary'),
 
     screenXS,
     screenXSMin: screenXS,
@@ -172,37 +171,17 @@ export default function formatToken(derivativeToken: RawMergedToken): AliasToken
     screenXXXL,
     screenXXXLMin: screenXXXL,
 
-    boxShadowPopoverArrow: `2px 2px 5px ${getShadowColor(0.05)}`,
-    dropShadowPopover: `drop-shadow(0 6px 16px ${getShadowColor(0.08)}) drop-shadow(0 3px 6px ${getShadowColor(0.12)}) drop-shadow(0 9px 28px ${getShadowColor(0.05)})`,
-    boxShadowCard: `
-      0 1px 2px -2px ${getShadowColor(0.16)},
-      0 3px 6px 0 ${getShadowColor(0.12)},
-      0 5px 12px 4px ${getShadowColor(0.09)}
-    `,
-    boxShadowDrawerRight: `
-      -6px 0 16px 0 ${getShadowColor(0.08)},
-      -3px 0 6px -4px ${getShadowColor(0.12)},
-      -9px 0 28px 8px ${getShadowColor(0.05)}
-    `,
-    boxShadowDrawerLeft: `
-      6px 0 16px 0 ${getShadowColor(0.08)},
-      3px 0 6px -4px ${getShadowColor(0.12)},
-      9px 0 28px 8px ${getShadowColor(0.05)}
-    `,
-    boxShadowDrawerUp: `
-      0 6px 16px 0 ${getShadowColor(0.08)},
-      0 3px 6px -4px ${getShadowColor(0.12)},
-      0 9px 28px 8px ${getShadowColor(0.05)}
-    `,
-    boxShadowDrawerDown: `
-      0 -6px 16px 0 ${getShadowColor(0.08)},
-      0 -3px 6px -4px ${getShadowColor(0.12)},
-      0 -9px 28px 8px ${getShadowColor(0.05)}
-    `,
-    boxShadowTabsOverflowLeft: `inset 10px 0 8px -8px ${getShadowColor(0.08)}`,
-    boxShadowTabsOverflowRight: `inset -10px 0 8px -8px ${getShadowColor(0.08)}`,
-    boxShadowTabsOverflowTop: `inset 0 10px 8px -8px ${getShadowColor(0.08)}`,
-    boxShadowTabsOverflowBottom: `inset 0 -10px 8px -8px ${getShadowColor(0.08)}`,
+    boxShadowPopoverArrow: shadow('boxShadowPopoverArrow'),
+    boxShadowCard: shadow('boxShadowCard'),
+    boxShadowDrawerRight: shadow('boxShadowDrawerRight'),
+    boxShadowDrawerLeft: shadow('boxShadowDrawerLeft'),
+    boxShadowDrawerUp: shadow('boxShadowDrawerUp'),
+    boxShadowDrawerDown: shadow('boxShadowDrawerDown'),
+    boxShadowTabsOverflowLeft: shadow('boxShadowTabsOverflowLeft'),
+    boxShadowTabsOverflowRight: shadow('boxShadowTabsOverflowRight'),
+    boxShadowTabsOverflowTop: shadow('boxShadowTabsOverflowTop'),
+    boxShadowTabsOverflowBottom: shadow('boxShadowTabsOverflowBottom'),
+    dropShadowPopover: dropShadow,
 
     // Override AliasToken
     ...overrideTokens,

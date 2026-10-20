@@ -19,12 +19,12 @@ const checkOnly = process.argv.includes("--check");
   {
     label: "design-web-vue",
     seed: path.join(repoRoot, "packages/design-web-vue/src/theme/themes/seedTokens.generated.ts"),
-    shadow: path.join(repoRoot, "packages/design-web-vue/src/theme/themes/shadowLayers.generated.ts"),
+    shadow: path.join(repoRoot, "packages/design-web-vue/src/theme/themes/foundation.generated.ts"),
   },
   {
     label: "design-web-react",
     seed: path.join(repoRoot, "packages/design-web-react/components/theme/themes/seedTokens.generated.ts"),
-    shadow: path.join(repoRoot, "packages/design-web-react/components/theme/themes/shadowLayers.generated.ts"),
+    shadow: path.join(repoRoot, "packages/design-web-react/components/theme/themes/foundation.generated.ts"),
   },
 ];
 
@@ -101,56 +101,16 @@ function serializeCssValue(key, value) {
   return String(value);
 }
 
-function splitTopLevel(value) {
-  const parts = [];
-  let current = "";
-  let depth = 0;
-  for (const char of String(value)) {
-    if (char === "(") depth += 1;
-    if (char === ")") depth -= 1;
-    if (char === "," && depth === 0) {
-      if (current.trim()) parts.push(current.trim());
-      current = "";
-      continue;
-    }
-    current += char;
-  }
-  if (current.trim()) parts.push(current.trim());
-  return parts;
-}
-
-function parseShadowLayers(value) {
-  return splitTopLevel(value)
-    .map((part) => {
-      const match = part.match(/^(.*)\s+rgba\(\s*[\d.]+\s*,\s*[\d.]+\s*,\s*[\d.]+\s*,\s*([\d.]+)\s*\)$/);
-      if (!match) {
-        throw new Error(`[generate-web-seed] cannot parse shadow layer: ${part}`);
-      }
-      return { offset: match[1].trim(), alpha: Number(match[2]) };
-    });
-}
-
 function renderShadowLayers() {
-  const names = ["boxShadow", "boxShadowSecondary", "boxShadowTertiary"];
-  const lines = [
-    "/* eslint-disable */",
-    "/**",
-    " * @generated from @sue/design-spec alias shadow tokens — DO NOT EDIT.",
-    " * Regenerate: pnpm --filter @sue/design-spec run generate:web-seed",
-    " */",
-    "export const shadowLayers = {",
-  ];
-  for (const name of names) {
-    const layers = parseShadowLayers(tokens.aliasTokens[name]);
-    lines.push(`  ${name}: [`);
-    for (const layer of layers) {
-      lines.push(`    { offset: ${JSON.stringify(layer.offset)}, alpha: ${layer.alpha} },`);
-    }
-    lines.push("  ],");
-  }
-  lines.push("} as const;");
-  lines.push("");
-  return `${lines.join("\n")}\n`;
+  const f = tokens.foundation;
+  const shadowLayers = Object.fromEntries(Object.entries(f.shadow).map(([name, layers]) =>
+    [name, layers.map(name => f.elevation[name])]));
+  return `/* eslint-disable */
+/** @generated from @sue/design-spec foundation — DO NOT EDIT. */
+export const neutralPalette = ${JSON.stringify(f.neutralPalette, null, 2)} as const;
+export const gray = ${JSON.stringify(f.gray, null, 2)} as const;
+export const shadowLayers = ${JSON.stringify(shadowLayers, null, 2)} as const;
+`;
 }
 
 function foundationCss(mode) {

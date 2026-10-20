@@ -7,11 +7,11 @@ const packageRoot = path.dirname(fileURLToPath(import.meta.url))
 const repoRoot = path.resolve(packageRoot, '../..')
 
 const vueShadow = fs.readFileSync(
-  path.join(repoRoot, 'packages/design-web-vue/src/theme/themes/shadowLayers.generated.ts'),
+  path.join(repoRoot, 'packages/design-web-vue/src/theme/themes/foundation.generated.ts'),
   'utf8',
 )
 const reactShadow = fs.readFileSync(
-  path.join(repoRoot, 'packages/design-web-react/components/theme/themes/shadowLayers.generated.ts'),
+  path.join(repoRoot, 'packages/design-web-react/components/theme/themes/foundation.generated.ts'),
   'utf8',
 )
 const css = fs.readFileSync(path.join(packageRoot, 'spec-assets/tokens.css'), 'utf8')
@@ -19,9 +19,9 @@ const css = fs.readFileSync(path.join(packageRoot, 'spec-assets/tokens.css'), 'u
 describe('published token css and shadow layers', () => {
   it('keeps one shadow-layer source for both frameworks', () => {
     expect(reactShadow).toBe(vueShadow)
-    expect(reactShadow).toContain('alpha: 0.03')
-    expect(reactShadow).toContain('alpha: 0.02')
-    expect(reactShadow).not.toContain('alpha: 0.05,\n    { offset: "0 1px 6px -1px"')
+    expect(reactShadow).toContain('"role": "hairline"')
+    expect(reactShadow).toContain('"dark": 0.12')
+    expect(reactShadow).toContain('export const neutralPalette')
   })
 
   it('publishes scoped light and dark foundation variables', () => {
