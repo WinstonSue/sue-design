@@ -35,6 +35,12 @@ const integrationGuides: GuideMenuItem[] = [
 /** Design specs appendix — reference only, not Vue parity. */
 const specAppendix: GuideMenuItem[] = [
   { key: '/guide/spec/introduce', label: '介绍', labelEn: 'Introduction' },
+  { key: '/guide/spec/colors', label: '色彩', labelEn: 'Color' },
+  { key: '/guide/spec/font', label: '字体', labelEn: 'Typography' },
+  { key: '/guide/spec/radius', label: '圆角', labelEn: 'Radius' },
+  { key: '/guide/spec/shadow', label: '阴影', labelEn: 'Elevation' },
+  { key: '/guide/spec/motion', label: '动效', labelEn: 'Motion' },
+  { key: '/guide/spec/dark', label: '暗色', labelEn: 'Dark theme' },
 ]
 
 export const guideMenuGroups: GuideMenuGroup[] = [
@@ -47,7 +53,7 @@ export const guideMenuGroups: GuideMenuGroup[] = [
     items: integrationGuides,
   },
   {
-    title: '设计规范（参考）',
+    title: '设计规范',
     items: specAppendix,
   },
 ]

@@ -1143,74 +1143,6 @@ Vue 文档站提供 `@sue/design-web-vue` 对应 Skills。请安装同一套 `@s
 5. 其他支持 Agent Skills 的工具
 
 ---
-Title: Sue Design
-URL: https://www.ylib.design/guide/spec/introduce-cn.md
----
-
-<div style="text-align:center;margin:40px 0;">
-  <img src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*P0S-QIRUbsUAAAAAAAAAAABkARQnAQ">
-</div>
-
-蚂蚁集团的企业级产品是一个庞大且复杂的系统，数量多且功能复杂，而且变动和并发频繁，常常需要设计者与开发者能快速做出响应。同时这类产品中存在很多类似的页面以及组件，我们可以通过抽象得到一些稳定且高复用性的内容。
-
-随着商业化的趋势，越来越多的企业级产品对更好的用户体验有了进一步的要求。带着这样的一个终极目标，我们（蚂蚁集团体验技术部）经过大量项目实践和总结，逐步打磨出一个服务于企业级产品的设计体系 —— Sue Design。基于「自然」、「确定性」、「意义感」、「生长性」四大[设计价值观](/docs/spec/values)，通过模块化解决方案，降低冗余的生产成本，让设计者专注于更好的用户体验。
-
----
-
-## 设计资源
-
-我们提供完善的设计指引、最佳实践、设计资源和设计工具，来帮助设计者快速产出高质量产品原型。
-
-- [设计价值观](/docs/spec/values)
-- [设计模式](/docs/spec/overview)
-- [可视化](/docs/spec/visual)
-- [插画](/docs/spec/illustration)
-- [设计资源](/docs/resources)
-- [Sketch 工具集](https://kitchen.alipay.com/)
-- [文章](/docs/resources#%E6%96%87%E7%AB%A0)
-
-## 前端实现
-
-我们采用 [React](https://zh-hans.react.dev/) 封装了一套 Sue Design 的组件库，也欢迎社区其他框架的实现版本。
-
-- [Sue Design of React](/docs/react/introduce)（官方实现）
-- NG-ZORRO - Sue Design of Angular（社区实现）
-- NG-ZORRO-MOBILE - Sue Design Mobile of Angular（社区实现）
-- [Sue Design of Vue](http://antdv.com)（社区实现）
-- [Sue Design Vue Next](https://www.design.example)（社区实现）
-- [Sue Design Blazor](https://antblazor.com/)（社区实现）
-- [San UI Toolkit for Sue Design](https://ecomfe.github.io/santd)（社区实现）
-- antizer (ClojureScript)（社区实现）
-- AtomUI - Sue Design of Avalonia/.NET（社区实现）
-
-## 谁在使用
-
-- 蚂蚁集团
-- [阿里巴巴](https://www.alibaba.com/)
-- [腾讯](https://www.tencent.com)
-- [百度](https://www.baidu.com)
-- [口碑](https://www.koubei.com/)
-- [美团](https://www.meituan.com)
-- [滴滴](https://www.xiaojukeji.com/)
-- [饿了么](https://www.ele.me/)
-- 其他用户
-
-> 如果你的公司和产品使用了 Sue Design，欢迎到 这里 留言。
-
-## 社区评价
-
-- 知乎：[如何评价 Sue Design 这个项目？](https://www.zhihu.com/question/33629737)
-- Hacknews: [Show HN: Antd – A set of high-quality React components](https://news.ycombinator.com/item?id=13053137)
-- Alligator: [Crafting Beautiful UIs in React Using Sue Design](https://alligator.io/react/beautiful-uis-sue-design/)
-- [漫谈 Material Design & Sue Design](http://dwbbb.com/blog/MaterialDesignAntDesign/)
-- [Introduction to Sue Design](https://blog.logrocket.com/introduction-to-sue-design/)
-- [Build a React App with Sue Design Principles](https://developer.okta.com/blog/2020/09/16/sue-design-react-app)
-
-## 如何贡献
-
-我们欢迎任何形式的贡献，有任何建议或意见，请给我们 提问。
-
----
 Title: Sue Design of React
 URL: https://www.ylib.design/guide/react/introduce-cn.md
 ---
@@ -1248,7 +1180,7 @@ URL: https://www.ylib.design/guide/react/introduce-cn.md
 
 **我们推荐使用 [npm](https://www.npmjs.com/) 或 [yarn](https://github.com/yarnpkg/yarn/) 或 [pnpm](https://pnpm.io/zh/) 或 [bun](https://bun.sh/) 的方式进行开发**，不仅可在开发环境轻松调试，也可放心地在生产环境打包部署使用，享受整个生态圈和工具链带来的诸多好处。
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react @sue/design-spec --save' yarn='$ yarn add @sue/design-web-react @sue/design-spec' pnpm='$ pnpm install @sue/design-web-react @sue/design-spec --save' bun='$ bun add @sue/design-web-react @sue/design-spec'></InstallDependencies>
 
 如果你的网络环境不佳，推荐使用 [cnpm](https://github.com/cnpm/cnpm)。
 
@@ -1376,106 +1308,6 @@ URL: https://www.ylib.design/guide/spec/proximity-cn.md
 </ImagePreview>
 
 在一个组件内部，元素的横向间距也应该有所不同。
-
----
-Title: 全局样式
-URL: https://www.ylib.design/guide/spec/colors-cn.md
----
-
-Sue Design 将色彩体系解读成两个层面：系统级色彩体系和产品级色彩体系。
-
-系统级色彩体系主要定义了蚂蚁中台设计中的基础色板、中性色板和数据可视化色板。产品级色彩体系则是在具体设计过程中，基于系统色彩进一步定义符合产品调性以及功能诉求的颜色。
-
----
-
-## 设计师专属
-
-安装 [💎 Kitchen Sketch 插件 💎](https://kitchen.alipay.com)，不但可以使用 Sue Design 官方色板库，还可以管理自己的专属色板。
-
-## 色彩模型
-
-Sue Design 的设计团队倾向于采用 HSB 色彩模型进行设计，该模型更便于设计师在调整色彩时对于颜色有明确的心理预期，同时也方便团队间的沟通。
-
-## 系统级色彩体系
-
-Sue Design 系统级色彩体系同样源于「自然」的设计价值观。设计师通过对自然场景的抽象捕捉，结合蚂蚁的技术基因，形成了特有的 12 色。进一步又通过大量的观察，捕捉不同色彩在自然光下的变化规律，借助美术中素描的思路，对 12 个颜色进行了衍生。在中性色板的定义上，则是平衡了可读性、美感以及可用性得出的。
-
-### 基础色板
-
-Sue Design 的基础色板共计 120 个颜色，包含 12 个主色以及衍生色。这些颜色基本可以满足中后台设计中对于颜色的需求。
-
-<ColorPalettes></ColorPalettes>
-
-Sue Design 的色板还具备进一步拓展的能力。经过设计师和程序员的精心调制，结合了色彩自然变化的规律，我们得出了一套色彩生成工具，当有进一步色彩设计需求时，设计者只需按照一定规则定义完毕主色，便可以自动获得一系列完整的衍生色。
-
-> Sue Design 三代色板的历史可以参看社区文章：[Sue Design 色板生成算法演进之路](https://zhuanlan.zhihu.com/p/32422584)。
-
-### 中性色板
-
-中性色包含了黑、白、灰。在蚂蚁中后台的网页设计中被大量使用到，合理地选择中性色能够令页面信息具备良好的主次关系，助力阅读体验。Sue Design 的中性色板一共包含了从白到黑的 13 个颜色。
-
-<Palette direction="horizontal"></Palette>
-
-### 数据可视化色板
-
-数据可视化色板是在基础色板以及中性色板的基础上，融合 AntV 「有效、清晰、准确、美」的原则产生的。查看色板
-
-### 色板生成工具
-
-如果上面的色板不能满足你的需求，你可以选择一个主色，Sue Design 的色彩生成算法会为你生成完整的色板。
-
-<ColorPaletteTool></ColorPaletteTool>
-
-### 在代码中使用色板
-
-我们为程序员提供了色板的 JavaScript 的使用方式。
-
-```
-npm install @sue-design/colors
-```
-
-```js
-import { blue } from '@sue-design/colors';
-
-console.log(blue); // ['#E6F4FF', '#BAE0FF', '#91CAFF', '#69B1FF', '#4096FF', '#1677FF', '#0958D9', '#003EB3', '#002C8C', '#001D66']
-console.log(blue.primary); // '#1677FF'
-```
-
-更多使用方式：[@sue-design/colors](https://www.npmjs.com/package/@sue-design/colors)
-
----
-
-## 产品级色彩体系
-
-### 品牌色的应用
-
-<ImagePreview>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*1c74TKxuEW4AAAAAAAAAAABkARQnAQ">
-</ImagePreview>
-
-品牌色是体现产品特性和传播理念最直观的视觉元素之一。在色彩选取时，需要先明确品牌色在界面中的使用场景及范围。在基础色板中选择主色，我们建议选择色板从浅至深的第六个颜色作为主色。 Sue Design 的品牌色取自基础色板的蓝色，Hex 值为 `#1677ff`，应用场景包括：关键行动点，操作状态、重要信息高亮，图形化等场景。
-
-### 功能色
-
-<ImagePreview>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*QY4JRa92gHQAAAAAAAAAAABkARQnAQ">
-</ImagePreview>
-
-功能色代表了明确的信息以及状态，比如成功、出错、失败、提醒、链接等。功能色的选取需要遵守用户对色彩的基本认知。我们建议在一套产品体系下，功能色尽量保持一致，不要有过多的自定义干扰用户的认知体验。Sue Design 的功能色板如右图：
-
-### 中性色
-
-<ImagePreview>
-  <TokenCompare tokenNames="colorTextHeading|colorText|colorTextSecondary|colorTextDisabled|colorBorder|colorSplit|colorBgLayout"></TokenCompare>
-</ImagePreview>
-
-Sue Design 的中性色主要被大量的应用在界面的文字部分，此外背景、边框、分割线等场景中也非常常见。产品中性色的定义需要考虑深色背景以及浅色背景的差异，同时结合 WCAG 2.0 标准。Sue Design 的中性色在落地的时候是按照透明度的方式实现的，具体色板如右图：
-
----
-
-## 企业级产品设计中的色彩应用
-
-在蚂蚁中后台的设计中，我们对于色彩的态度是克制的。色彩在使用时更多的是基于信息传递、操作引导和交互反馈等目的。在不破坏操作效率，影响信息的清晰传达的这些原则之上，理性的选择颜色是关键。当然在配图插画以及展示性页面中可以适当打破这一思路。
 
 ---
 Title: 其他
@@ -1881,10 +1713,10 @@ Error: Cannot access .Option on the server. You cannot dot into a client module 
 
 import React from 'react';
 import { Typography as OriginTypography } from '@sue/design-web-react';
-import type { LinkProps } from '@sue/design-web-react/es/typography/Link';
-import type { ParagraphProps } from '@sue/design-web-react/es/typography/Paragraph';
-import type { TextProps } from '@sue/design-web-react/es/typography/Text';
-import type { TitleProps } from '@sue/design-web-react/es/typography/Title';
+import type { LinkProps } from '@sue/design-web-react/typography/Link';
+import type { ParagraphProps } from '@sue/design-web-react/typography/Paragraph';
+import type { TextProps } from '@sue/design-web-react/typography/Text';
+import type { TitleProps } from '@sue/design-web-react/typography/Title';
 
 const Title = React.forwardRef<HTMLElement, TitleProps & React.RefAttributes<HTMLElement>>(
   (props, ref) => <OriginTypography.Title ref={ref} {...props} />,
@@ -2180,104 +2012,13 @@ Title: 动效
 URL: https://www.ylib.design/guide/spec/motion-cn.md
 ---
 
-> Ant Motion 是 Sue Design 中提炼出来的动效语言。他不仅仅是动效语言，同时也是一套 React 框架动效解决方案，可以帮助开发者，更容易在项目中使用动效。我们提供了单项，组合动画，以及整套解决方案。
+进入使用 enter `(0.19,1,0.22,1)`；退出使用 exit `(0.8,0,0.4,1)`；位置变化使用 move `(0.65,0,0.35,1)`。Foundation 提供 basic 150ms 和 relaxed 300ms；运行时组件时长仍为 0.1/0.2/0.3s。
 
-界面动效能加强用户认知且增加活力。
+<SpecTokens group="motion" />
 
-## 动效价值
+## 减少动效
 
-- **增加体验舒适度：** 让用户认知过程更为自然。
-- **增加界面活力：** 第一时间吸引注意力，突出重点。
-- **描述层级关系：** 体现元素之间的层级与空间关系。
-- **提供反馈、明确意向：** 助力交互体验。
-
-## 衡量动效意义
-
-衡量一个动效是否有意义，我们可以通过以下几个标准来考核：
-
-- **一个动效的存在是否合理：** 是否带有明确的目的性，助力交互体验，没有多余的动效。
-- **动效与性能：** 不能出现大幅度波动丢帧或者卡顿现象, 动效的体验须是流畅的，并且不影响产品的性能。
-
-## 原则
-
-在企业级应用的产品设计中，使用动效和前台类产品有很大的不同，助力交互行为和信息认知的有效性会显得尤为重要，在 Sue Design 设计价值观的基础之上，我们衍生出动效设计的三原则：
-
-```jsx | demo
-/**
- * inline: true
- */
-
-import { Col, Row } from '@sue/design-web-react';
-
-const text = [
-  {
-    title: '自然',
-    img: 'https://gw.alipayobjects.com/zos/rmsportal/LyTPSGknLUlxiVdwMWyu.gif',
-    content: '自然运动规律，保证视觉连贯，让用户感知到动作是成立的',
-  },
-  {
-    title: '高效',
-    img: 'https://gw.alipayobjects.com/zos/rmsportal/SQOZVQVIossbXpzDmihu.gif',
-    content: '尽量节省过渡的时间，快速完成过渡的动画效果',
-  },
-  {
-    title: '克制',
-    img: 'https://gw.alipayobjects.com/zos/rmsportal/OkIXkscKxywYLSrilPIf.gif',
-    content: '做有意义的动效，不去做太多的修饰而干扰用户',
-  },
-];
-
-function Principle() {
-  const childrenToRender = text.map((item) => (
-    <Col key={item.title} sm={24} md={8}>
-      <div className="principle">
-        <div>
-          <img src={item.img} width="80%" />
-        </div>
-        <h4>{item.title}</h4>
-        <p>{item.content}</p>
-      </div>
-    </Col>
-  ));
-  return (
-    <div className="motion-principle-wrapper">
-      <Row gutter={{ md: 32, sm: 0 }} className="principle-wrapper">
-        {childrenToRender}
-      </Row>
-    </div>
-  );
-}
-
-export default Principle;
-```
-
-### 自然
-
-自然的动效背后体现的是自然运动规律。这就要求动效在转换时保证视觉上的连贯性，让用户感知到这个动作是成立的，是能够引起共鸣的。
-
-<video class="motion-video-min" src="https://gw.alipayobjects.com/os/rmsportal/NTMlQdLIkPjOACXsdRrq.mp4" loop="true"></video>
-
-以 button 的动效设计为例，设计师将其想像成一片树叶飘浮在水面之上，当你去触碰它时，叶子会下浮再反弹，然后出现涟漪效果。
-
-### 高效
-
-企业级应用追求的是高效的用户体验，与之对应的动效设计也应如此，尽量节省过渡的时间，快速完成过渡的动画效果。
-
-<video class="motion-video-min" src="https://gw.alipayobjects.com/os/rmsportal/wMKeLGnpDxhwfCsBqKNN.mp4" loop="true"></video>
-
-举个例子，在出场与进场的动效里，出场不用大张旗鼓的去吸引用户的注意力，而是做到简单清晰即可。所以我们的出场时间采用了更快的速度,同时也不设置队列依次出场的形式，只需要整块直接消失即可。
-
-### 克制
-
-尽量避免夸张的动效，做有意义的事，不去做太多的修饰而干扰用户。
-
-<video src="https://gw.alipayobjects.com/os/rmsportal/FeUCANmoDRwCSmIcnPNF.mp4" loop="true" class="motion-video-min"></video>
-
-如我们的 Menu，在展开时，更注重的是菜单的内容，而右侧的图标切换并不是主要的元素，不需要过度强调去分散用户的注意。只需在不经意间切换，明确指示变化即可。
-
-<br />
-
-> 更多详细内容请前往 Ant Motion 动效原则 查看。
+遵循用户的 `prefers-reduced-motion` 设置：在应用层根据媒体查询给 ConfigProvider 设置 `theme={{ token: { motion: false } }}`，使运行时时长变成 0s。自定义 Frame 在该媒体查询中关闭非必要的动画和过渡。
 
 ---
 Title: 即时反应
@@ -2819,6 +2560,19 @@ URL: https://www.ylib.design/guide/spec/illustration-cn.md
 有了丰富的资产组件，我们应该如何使用呢？在 HiTu 的设计使用指引中，我推荐设计者在使用资产的过程中构建 Z 轴向的空间概念，将整幅画面拆分成前景，中景以及背景三个层次，在组件的排放时候，前景凸显重要的元素（如人，核心元素组件等），中间交代所处环境，背景则渲染烘托氛围，在颜色的使用和透明上也是前景的饱和度和透明度最高，逐级降低。
 
 <br />
+
+---
+Title: 圆角
+URL: https://www.ylib.design/guide/spec/radius-cn.md
+---
+
+默认 `borderRadius` 为 8px，算法派生 XS 2 / SM 6 / LG 10 / Outer 6。自定义 seed 时仍由原算法派生，避免手工固定派生值。
+
+## 同心圆角
+
+下拉容器 10px、内边距 4px、菜单项 6px，满足外圆角减内边距等于内圆角。Frame 使用 foundation 的 2/4/6/8/10/12/16/20/24/full 阶梯；组件使用 alias/component token。
+
+<SpecTokens group="radius" />
 
 ---
 Title: 如何使用
@@ -3780,93 +3534,11 @@ Title: 字体
 URL: https://www.ylib.design/guide/spec/font-cn.md
 ---
 
-字体是体系化界面设计中最基本的构成之一。
+正文保持 14px / 22px，尺寸和行高继续由 `genFontSizes` 派生。常规文字优先使用系统字体，中文回退到 PingFang SC、Hiragino Sans GB、Microsoft YaHei。中文不使用负字距。
 
-我们的用户通过文本来理解内容和完成工作，科学的字体系统将大大提升用户的阅读体验及工作效率。Sue Design 字体方案，是基于「动态秩序」的设计原则，结合了自然对数以及音律的规则得出的，再经过了大量的蚂蚁中后台产品验证之后，推荐给大家。在中后台视觉体系中定义字体系统，我们建议从下面五个方面出发：
+代码使用 `ui-monospace`、SFMono-Regular、SF Mono、Menlo、Consolas、Liberation Mono。通过 `fontFamily` 和 `fontFamilyCode` 定制，避免组件内另写字体栈。
 
-1. 字体家族
-2. 主字体
-3. 字阶与行高
-4. 字重
-5. 字体颜色
-
----
-
-## 字体家族
-
-优秀的字体系统首先是要选择合适的字体家族。Sue Design 的字体家族中优先使用系统默认的界面字体，同时提供了一套利于屏显的备用字体库，来维护在不同平台以及浏览器的显示下，字体始终保持良好的易读性和可读性，体现了友好、稳定和专业的特性。
-
-```css
-@font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
-  'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
-  'Noto Color Emoji';
-```
-
-> 参考自 https://www.smashingmagazine.com/2015/11/using-system-ui-fonts-practical-guide/ 和 https://markdotto.com/blog/github-system-fonts/
-
-另外，在中后台系统中，数字经常需要进行纵向对比展示，我们推荐将数字的字体 [font-variant-numeric](https://www.fonts.com/content/learning/fontology/level-3/numbers/proportional-vs-tabular-figures) 设置为 `tabular-nums`，使其为等宽字体。
-
-> 参考 https://stackoverflow.com/questions/32660748/how-to-use-apples-new-san-francisco-font-on-a-webpage#comment78509178_32660790
-
-## 主字体
-
-我们基于电脑显示器阅读距离（50 cm）以及最佳阅读角度（0.3）对 Sue Design 的主字体进行了一次升级，从原先的 12 上升至 14，以保证在多数常用显示器上的用户阅读效率最佳。
-
-<div style="text-align:center;margin:40px 0;">
-  <img width="600" src="https://gw.alipayobjects.com/zos/rmsportal/yriUFbqOPtVniYYiikfb.png">
-</div>
-
-## 字阶与行高
-
-字阶和行高决定着一套字体系统的动态与秩序之美。字阶是指一系列有规律的不同尺寸的字体。行高可以理解为一个包裹在字体外面的无形的盒子。
-
-<div style="text-align:center;margin:40px 0;">
-  <img width="600" src="https://gw.alipayobjects.com/zos/rmsportal/xpykKKFJQorFJltdXkie.png">
-</div>
-
-Sue Design 受到 5 音阶以及自然律的启发定义了 10 个不同尺寸的字体以及与之相对应的行高。
-
-<img src="https://gw.alipayobjects.com/zos/rmsportal/iFjgfIBExksqCqGMwUlw.png">
-
-在 Sue Design 的视觉体系中，我们建议的主要字体为 14，与之对应的行高为 22。其余的字阶的选择可根据具体情况进行自由的定义。建议在一个系统设计中（展示型页面除外），字阶的选择尽量控制在 3-5 种之间，保持克制的原则。
-
-## 字重
-
-字重的选择同样基于秩序、稳定、克制的原则。多数情况下，只出现 regular 以及 medium 的两种字体重量，分别对应代码中的 400 和 500。在英文字体加粗的情况下会采用 semibold 的字体重量，对应代码中的 600。
-
-<div class="font-samples">
-	<div>
-	  <img src="https://gw.alipayobjects.com/zos/rmsportal/orIVrEOZIpjMbqZGiXEi.png" />
-	</div>
-	<div>
-  	<img src="https://gw.alipayobjects.com/zos/rmsportal/sasWhUzTGjlZKftukraH.png" />
-	</div>
-	<div>
-  	<img src="https://gw.alipayobjects.com/zos/rmsportal/QqxifAZlISrSUwnlonyx.png" />
-	</div>
-</div>
-
-<style>
-.font-samples {
-  display: flex;
-}
-</style>
-
-## 字体颜色
-
-<ImagePreview>
-  <TokenCompare tokenNames="colorTextHeading|colorText|colorTextSecondary|colorTextDisabled|colorBorder|colorSplit|colorBgLayout"></TokenCompare>
-</ImagePreview>
-
-文本颜色如果和背景颜色太接近就会难以阅读。考虑到无障碍设计的需求，我们参考了 WCAG 的标准，将正文文本、标题和背景色之间保持在了 7:1 以上的 AAA 级对比度。
-
-## 建议
-
-字体系统的构建，是「动态秩序之美」的第一步。在实际的设计中，我们还有三点建议：
-
-1. **建立体系化的设计思路：** 在同一个系统的 UI 设计中先建立体系化的设计思路，对主、次、辅助、标题、展示等类别的字体做统一的规划，再落地到具体场景中进行微调。建立体系化的设计思路有助于强化横向字体落地的一致性，提高字体应用的性价比，减少不必要的样式浪费。
-1. **少即是多：** 在视觉展现上能够用尽量少的样式去实现设计目的。避免毫无意义的使用大量字阶、颜色、字重强调视觉重点或对比关系。
-1. **尝试让字体像音符一样跳跃：** 在需要拉开差距的时候可以尝试在字阶表中跳跃地选择字体大小，会令字阶之间产生一种微妙的韵律感。
+文本颜色优先使用 `colorText`、`colorTextSecondary`、`colorTextTertiary`。禁用态使用 quaternary，占位符使用 tertiary。reset 开启抗锯齿并关闭合成字重。
 
 ---
 Title: 实践案例
@@ -6355,41 +6027,19 @@ URL: https://www.ylib.design/guide/spec/copywriting-cn.md
 具体使用请参考 1995 年中国标准出版社出版的[《标点符号用法》](http://www.moe.gov.cn/ewebeditor/uploadfile/2015/01/13/20150113091548267.pdf)，右图为重点列出的在设计中需要注意的部分。
 
 ---
-Title: 暗黑模式
+Title: 暗色
 URL: https://www.ylib.design/guide/spec/dark-cn.md
 ---
 
-暗黑模式是指把所有 UI 换成黑色或者深色的一个主题模式。
+暗色不是亮色反相：底色/Layout 为 `#0d0d0d`，Container 为 `#181818`，Elevated 为 `#212121`，边框为 `#414141` / `#303030`。Menu/Layout 的暗色导航使用中性炭灰。
 
-## 何时使用
+## 配对切换
 
-- 当需要长时间在暗光环境下工作时，建议使用暗黑模式，减小亮度对比带来的视觉压力，保证使用者的体验舒适。
-- 当需要沉浸式的专注工作内容时，建议使用暗黑模式，可以帮助使用者更关注凸显出来的内容和操作。
-  > 如同在电影院看电影时要全场关灯，是一样的原理。
+文档站通过 `<html data-theme="dark">` 激活 CSS foundation 暗色块，同时给 ConfigProvider 设置 `algorithm: theme.darkAlgorithm`；亮色切回 `data-theme="light"` 与 `theme.defaultAlgorithm`。两者必须配套，避免 tokens.css 与运行时同名变量出现主题错配。
 
-## 设计原则
+<SpecTokens group="neutral" />
 
-1. **内容的舒适性**
-
-   暗黑模式下避免使用对比很强的色彩或内容，长时间使用会带来疲劳感。
-
-2. **信息的一致性**
-
-   暗黑模式下的信息内容需要和浅色模式保持一致性，不应该打破原有的层级关系。
-
-## 色彩
-
-颜色的应用上，我们基于 12 套基础色板，并结合透明度规则处理，来让色彩在不同的环境色下可以更好融合。
-
-### 基础色板
-
-<ColorPalettes dark={true}></ColorPalettes>
-
-### 色板生成工具
-
-同样，我们也提供了一套暗色下的色板生成工具，需要选择你的主色以及页面的背景色，我们会为你生成一套暗色下的色板
-
-<ColorPaletteToolDark></ColorPaletteToolDark>
+自定义 `colorBgBase`、`colorTextBase` 后中性色仍通过百分比派生。品牌蓝和功能色继续使用原有色板算法，暗色色板背景与 Container `#181818` 对齐。
 
 ---
 Title: 消息与反馈
@@ -6875,6 +6525,31 @@ URL: https://www.ylib.design/guide/spec/research-result-cn.md
 - [PREDIX 通知提醒框和警告组件规则](https://www.predix-ui.com/#/design/communication/notifications)
 
 ---
+Title: 色彩
+URL: https://www.ylib.design/guide/spec/colors-cn.md
+---
+
+Sue 以中性色组织内容，品牌蓝 `#1677ff` 用于行动、选中和聚焦。功能色和色板生成算法保持不变。亮色页面为 `#f9f9f9`，容器为白色。默认按钮与输入框 hover 使用中性灰；主按钮仍用品牌色。
+
+## 中性灰阶
+
+灰阶提供明暗各 25 个阶梯。自定义 Frame 可使用 foundation；组件样式优先使用 `colorBgContainer`、`colorText` 等语义 token。
+
+<SpecTokens group="gray" />
+
+## Alpha 中性色
+
+亮色 alpha 基色为 `#0d0d0d`，暗色为白色。alpha 色随背景合成，不能把透明填充当作固定实色；默认按钮 hover/active 先与容器色合成实色。
+
+<SpecTokens group="alpha" />
+
+## 运行时语义值
+
+文本 alpha 为 .88/.65/.45/.25（暗色正文 .85），占位符使用 tertiary。亮色 secondary/tertiary 填充为 .08/.05，列表 hover 使用 secondary。
+
+<SpecTokens group="neutral" />
+
+---
 Title: 表单页
 URL: https://www.ylib.design/guide/spec/research-form-cn.md
 ---
@@ -7244,6 +6919,13 @@ URL: https://www.ylib.design/guide/spec/research-overview-cn.md
 在探索频道中，将公开我们正在研究完善的设计模式和尚未定稿的内容，其中大部分内容可以使用现有的 Sue Design 组件搭建。当然，也可能存在小部分新的组件还未被开发。开辟探索频道，初心是与用户一起完善 Sue Design，如果你正在使用这些内容，你的反馈可以帮助我们更快优化和迭代，并推动组件尽快进入开发状态。
 
 [反馈地址](https://www.yuque.com/antdesign/topics) | [阿里内网反馈地址](https://yuque.antfin-inc.com/ui-assets/topics)
+
+---
+Title: 设计规范
+URL: https://www.ylib.design/guide/spec/introduce-cn.md
+---
+
+Sue Design 以中性色组织信息，用品牌蓝表达行动、聚焦和选中。组件保留 antd 风格 token API，foundation 服务于自定义 Frame、Figma 和 CSS。浏览色彩、字体、圆角、阴影、动效和暗色章节查看规范与实时明暗 token。
 
 ---
 Title: 详情页
@@ -7641,8 +7323,7 @@ export default () => (
 Sue Design 从 `5.17.0` 起支持配置 `layer` 进行统一降权。经过降权后，Sue Design 的样式将始终低于默认的 CSS 选择器优先级，以便于用户进行样式覆盖（请务必注意检查 `@layer` 浏览器兼容性）。StyleProvider 开启 `layer` 时，子元素**必须**包裹 ConfigProvider 以更新图标相关样式：
 
 ```tsx | pure
-import { StyleProvider } from '@sue-design/cssinjs';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider, StyleProvider } from '@sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>
@@ -7653,35 +7334,27 @@ export default () => (
 );
 ```
 
+`layer` 是布尔开关，层名固定为 `sue`。子树里必须有 `ConfigProvider`，图标重置样式才会进同一层。未开启时，运行时样式不进入任何 layer。
+
 Sue Design 的样式会被封装在 `@layer` 中，以降低优先级：
 
 ```diff
-++  @layer antd {
-      :where(.css-bAMboO).ant-btn {
+++  @layer sue {
+      :where(.css-bAMboO).sue-btn {
         color: #fff;
       }
 ++  }
 ```
 
-⚠️ zeroRuntime 场景注意事项（6.0.0 新增）
+⚠️ `sue.css` 与运行时样式
 
-当你开启 `zeroRuntime` 时，Sue Design 的样式会通过预构建方式产出为 `sue.css`。如果你同时启用了 `@layer` 降权机制，请务必确保 `sue.css` 也被放入同一 layer（例如 `layer(sue)`），否则其权重会高于 StyleProvider 注入的样式，导致降权失效或覆盖顺序异常。
+`dist/sue.css` 在发布时已经包进 `@layer sue`。它是 `hashed: false` 的静态抽取，不含 DatePicker、TimePicker、Calendar（Node ESM 下无法加载 `@rc-component/picker`）。运行时 CSS-in-JS 默认覆盖全部组件；只有 `StyleProvider layer` 打开时，运行时样式才进入同名的 `@layer sue`。
 
-```css
-/* global.css / app.css */
-@layer theme, base, antd, components, utilities;
+- 只跑运行时：不要引入 `sue.css`。日期、时间、日历都有样式。
+- `zeroRuntime: true` 再引入 `sue.css`：运行时不再注入。上面三个组件没有样式。
+- 两份一起加载：不是 zeroRuntime。日期、时间、日历只靠运行时，其余组件各有一份。没开 `StyleProvider layer` 时，未分层的运行时样式权重大于 `@layer sue`，静态文件盖不住已挂载组件，也补不上这三个组件。开了 `layer` 之后两边都在 `sue` 里，同优先级时后出现的规则生效，非日期组件仍然是重复 CSS。
 
-/* zeroRuntime 输出的 sue.css 需要手动指定 layer */
-@import url(sue.css) layer(sue);
-```
-
-如果无法使用 `@import ... layer()` 语法，也可以在构建阶段将其包裹：
-
-```css
-@layer antd {
-  /* sue.css 内容 */
-}
-```
+引入时不要再写 `@import ".../sue.css" layer(sue)`，否则会嵌套成 `sue.sue`，和运行时层对不上。层顺序必须写在任何 `@layer sue` 之前，含 SSR 注入的样式。与 Tailwind 搭配的写法见下文。
 
 ## rem 适配
 
@@ -7762,7 +7435,7 @@ root.render(
 如前所述，使用 StyleProvider 时必须包裹 ConfigProvider 以更新图标相关样式：
 
 ```tsx
-import { StyleProvider } from '@sue-design/cssinjs';
+import { ConfigProvider, StyleProvider } from '@sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>
@@ -7779,10 +7452,10 @@ export default () => (
 
 #### TailwindCSS v3
 
-在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序。让 `tailwind-base` 置于 `Sue Design` 之前：
+在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序。让 `tailwind-base` 置于 `sue` 之前：
 
 ```less
-@layer tailwind-base, antd;
+@layer tailwind-base, sue;
 
 @layer tailwind-base {
   @tailwind base;
@@ -7793,34 +7466,27 @@ export default () => (
 
 #### TailwindCSS v4
 
-在 global.css 中，调整 `@layer` 来控制样式的覆盖顺序，让 `Sue Design` 置于恰当位置：
+先声明层顺序，再引入 Tailwind。`sue` 放在 `base` 之后、`utilities` 之前，工具类才能盖过组件。这段顺序必须出现在任何 `@layer sue`（包括 SSR 注入的运行时样式）之前。
 
-```less
-@layer theme, base, antd, components, utilities;
+```css
+@layer theme, base, reset, sue, components, utilities;
 
-@import 'tailwindcss';
+@import "tailwindcss";
+@import "@sue/design-spec/reset.css" layer(reset);
+@import "@sue/design-web-react/dist/sue.css";
 ```
+
+`reset.css` 放进 `layer(reset)`，否则未分层的 reset 会压过 `@layer sue`。`sue.css` 发布时已经在 `@layer sue` 里，不要再加 `layer(sue)`。不使用静态文件时，去掉最后一行即可。
 
 ### reset.css 和 sue.css
 
-如果你使用了 Sue Design 的 `reset.css` 样式，你需要为其指定 `@layer` 以防止将 Sue Design 降权的样式覆盖。同理，在 `zeroRuntime` 场景下如果你单独引入 `sue.css`，也必须为其添加 `layer(sue)` 以保持层级一致：
+`reset.css` 使用 `layer(reset)`。`sue.css` 不要写成 `@import ... layer(sue)`。
 
-```css
-/* reset.css 和 sue.css 都需要指定 layer */
-@layer reset, antd;
+这样可以确保：
 
-/* reset 样式 */
-@import url(@sue/design-spec/reset.css) layer(reset);
-
-/* Sue Design 样式 */
-@import url(sue.css) layer(sue);
-```
-
-这样写可以确保：
-
-- `reset.css` 不会覆盖被降权的 Sue Design 样式
-- `sue.css`（zeroRuntime 场景）与 StyleProvider layer 的注入层保持一致
-- 三方样式库 / Tailwind / Emotion 等的层级策略依旧生效
+- `reset.css` 不会覆盖已经降权的 Sue Design 样式
+- `sue.css` 与 StyleProvider 注入的层都是 `sue`
+- Tailwind 的 `utilities` 仍在 `sue` 之后
 
 ### 其他 CSS-in-JS 库
 
@@ -7836,16 +7502,16 @@ export default () => (
 <head>
   <!-- SSR 注入样式 -->
   <style>
-    @layer antd {
+    @layer sue {
       /** ... */
     }
   </style>
 
-  <!-- css 文件中包含 @layer xxx, antd; -->
+  <!-- css 文件中包含 @layer xxx, sue; -->
   <link rel="stylesheet" href="/b9a0m0b9o0o3.css" />
-  <!-- or 直接书写 @layer xxx, antd; 在 html 中 -->
+  <!-- or 直接书写 @layer xxx, sue; 在 html 中 -->
   <style>
-    @layer xxx, antd;
+    @layer xxx, sue;
   </style>
 </head>
 ```
@@ -7854,16 +7520,16 @@ export default () => (
 
 ```html
 <head>
-  <!-- css 文件中包含 @layer xxx, antd; -->
+  <!-- css 文件中包含 @layer xxx, sue; -->
   <link rel="stylesheet" href="/b9a0m0b9o0o3.css" />
-  <!-- or 直接书写 @layer xxx, antd; 在 html 中 -->
+  <!-- or 直接书写 @layer xxx, sue; 在 html 中 -->
   <style>
-    @layer xxx, antd;
+    @layer xxx, sue;
   </style>
 
   <!-- SSR 注入样式 -->
   <style>
-    @layer antd {
+    @layer sue {
       /** ... */
     }
   </style>
@@ -7954,7 +7620,13 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` 包含了所有 Sue Design 组件的样式，但是不会包含 hashed className。如果你希望引入更少的样式，或者因为修改了 `prefix` 等配置无法使用默认的样式，推荐使用 @sue-design/static-style-extract 来生成静态样式。
+`@sue/design-web-react/dist/sue.css` 发布时已经包在 `@layer sue` 里，不含 hashed className，也不含 DatePicker、TimePicker、Calendar。运行时 CSS-in-JS 才覆盖全部组件。
+
+- 只跑运行时：不要引入 `sue.css`。
+- `zeroRuntime: true` 再引入 `sue.css`：上面三个组件没有样式。
+- 两份一起加载（True North 当前如此）：不是 zeroRuntime。日期、时间、日历只靠运行时，其余组件各有一份。没开 `StyleProvider layer` 时，未分层的运行时样式权重大于 `@layer sue`。开了之后两边都在 `sue` 里，非日期组件仍然是重复 CSS。
+
+不要把 `sue.css` 再放进 `layer(sue)`。与 Tailwind v4 的层顺序见[样式兼容](/guide/react/compatible-style-cn)。如果你希望引入更少的样式，或者因为修改了 `prefix` 等配置无法使用默认的样式，推荐使用 @sue-design/static-style-extract 来生成静态样式。
 
 ```tsx
 import fs from 'fs';
@@ -8160,6 +7832,93 @@ const theme = {
 
 在 ConfigProvider 中我们通过 `DesignTokenContext` 传递 context，`theme` 为 `undefined` 时不会套一层 Provider，所以从无到有或者从有到无时 React 的 VirtualDOM 结构变化，导致组件重新 mount。解决方法：将 `undefined` 替换为空对象 `{}` 即可。
 
+## 0.2 视觉默认值与兼容覆盖
+
+Seed / alias / component 的运行时 token 名称不变，新增能力位于 `foundation` 与 `tokens.css`。Sue 蓝、功能色算法、14/22 正文与 28/32/36 控件高度保持不变。
+
+| Token / component | 0.2 default |
+| --- | --- |
+| borderRadius / SM / LG | 8 / 6 / 10px |
+| colorBgLayout (light) | #f9f9f9 |
+| colorTextBase (light) | #0d0d0d |
+| colorFillSecondary / Tertiary (light) | .08 / .05 |
+| colorTextPlaceholder | colorTextTertiary |
+| colorBgMask (light / dark) | black .30 / .50 |
+| dark Layout / Container / Elevated | #0d0d0d / #181818 / #212121 |
+| Button shadows / hover | none / neutral |
+| Input / Select hover | colorTextQuaternary |
+| dark Menu / Layout navigation | #181818 |
+| boxShadow | hairline + soft projection |
+
+### 恢复常用的 0.1 观感
+
+以下覆盖恢复亮色常用值、按钮反馈和旧暗色导航；它是兼容起点。若项目定制过品牌色，请同步调整组件 hover/active 值。
+
+```ts
+const legacyTheme = {
+  token: {
+    borderRadius: 6,
+    colorTextBase: '#000',
+    colorBgLayout: '#f5f5f5',
+    colorFillSecondary: 'rgba(0,0,0,0.06)',
+    colorFillTertiary: 'rgba(0,0,0,0.04)',
+    colorTextPlaceholder: 'rgba(0,0,0,0.25)',
+    controlItemBgHover: 'rgba(0,0,0,0.04)',
+    colorBgMask: 'rgba(0,0,0,0.45)',
+    motionEaseOutCirc: 'cubic-bezier(0.08, 0.82, 0.17, 1)',
+    motionEaseInOutCirc: 'cubic-bezier(0.78, 0.14, 0.15, 0.86)',
+    motionEaseInOut: 'cubic-bezier(0.645, 0.045, 0.355, 1)',
+    boxShadow: '0 6px 16px 0 rgba(0,0,0,0.08), 0 3px 6px -4px rgba(0,0,0,0.12), 0 9px 28px 8px rgba(0,0,0,0.05)',
+    boxShadowSecondary: '0 6px 16px 0 rgba(0,0,0,0.08), 0 3px 6px -4px rgba(0,0,0,0.12), 0 9px 28px 8px rgba(0,0,0,0.05)',
+    boxShadowTertiary: '0 1px 2px 0 rgba(0,0,0,0.03), 0 1px 6px -1px rgba(0,0,0,0.02), 0 2px 4px 0 rgba(0,0,0,0.02)',
+  },
+  components: {
+    Button: {
+      defaultShadow: '0 2px 0 rgba(0,0,0,0.02)',
+      primaryShadow: '0 2px 0 rgba(5,145,255,0.1)',
+      dangerShadow: '0 2px 0 rgba(255,38,5,0.06)',
+      defaultHoverColor: '#4096ff', defaultHoverBorderColor: '#4096ff', defaultHoverBg: '#fff',
+      defaultActiveColor: '#0958d9', defaultActiveBorderColor: '#0958d9', defaultActiveBg: '#fff',
+      textHoverBg: 'rgba(0,0,0,0.04)',
+    },
+    Input: { hoverBorderColor: '#4096ff' },
+    InputNumber: { hoverBorderColor: '#4096ff' },
+    DatePicker: { hoverBorderColor: '#4096ff' },
+    TimePicker: { hoverBorderColor: '#4096ff' },
+    Mentions: { hoverBorderColor: '#4096ff' },
+    Select: { hoverBorderColor: '#4096ff' },
+    Segmented: { trackBg: '#f5f5f5' },
+    Menu: { darkItemBg: '#001529', darkPopupBg: '#001529', darkSubMenuItemBg: '#000c17' },
+    Layout: { headerBg: '#001529', siderBg: '#001529', triggerBg: '#002140' },
+  },
+}
+```
+
+```tsx
+<ConfigProvider theme={legacyTheme}>{children}</ConfigProvider>
+```
+
+暗色恢复旧容器时，可设置 `algorithm: theme.darkAlgorithm`，并覆盖 `colorBgBase: '#000'`、`colorBgLayout: '#000'`、`colorBgContainer: '#141414'`、`colorBgElevated: '#1f1f1f'`、`colorBgSpotlight: '#424242'`、`colorBorder: '#424242'`、`colorBorderSecondary: '#303030'`、`colorBgMask: 'rgba(0,0,0,0.45)'`。若需保留旧白色光晕，显式覆盖各 `boxShadow*`；0.2 的 `colorShadow` 只影响投影，不改变发丝线颜色。
+
+### 自定义 Frame 使用 foundation CSS
+
+```css
+@import '@sue/design-spec/tokens.css';
+.custom-frame {
+  background: var(--sue-gray-50);
+  border-radius: var(--sue-radius-lg);
+  box-shadow: var(--sue-shadow-hairline), var(--sue-elevation-200);
+  transition: background var(--sue-motion-basic) var(--sue-motion-move);
+}
+@media (prefers-reduced-motion: reduce) {
+  .custom-frame { transition: none; }
+}
+```
+
+`--sue-alpha-08` 随主题改变基色；`--sue-alpha-08-opacity` 是无单位透明度。`--sue-control-size-*` / `--sue-control-icon-*` 服务于自定义布局，不改变组件默认高度。
+
+设置 `<html data-theme="dark">` 时必须同时使用 ConfigProvider 的 `darkAlgorithm`；切回 light 时配套 `defaultAlgorithm`。Foundation 固定灰阶供设计工具与 Frame 使用，组件应继续使用语义 alias/component token。自定义 seed 的派生值由运行时算法计算，不会改写固定的 foundation 灰阶。
+
 ---
 Title: 进阶使用
 URL: https://www.ylib.design/guide/react/i18n-cn.md
@@ -8315,7 +8074,7 @@ URL: https://www.ylib.design/guide/react/server-side-rendering-cn.md
 ```tsx
 import React from 'react';
 import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
-import type Entity from '@sue-design/cssinjs/es/Cache';
+import type Entity from '@sue/cssinjs';
 import { renderToString } from 'react-dom/server';
 
 const App = () => {
@@ -8675,7 +8434,7 @@ export default MyDatePicker;
 
 ```tsx
 import * as React from 'react';
-import type { PickerTimeProps } from '@sue/design-web-react/es/date-picker/generatePicker';
+import type { PickerTimeProps } from '@sue/design-web-react/date-picker/generatePicker';
 import type { Moment } from 'moment';
 
 import DatePicker from './DatePicker';
@@ -8846,346 +8605,15 @@ Title: 阴影
 URL: https://www.ylib.design/guide/spec/shadow-cn.md
 ---
 
-阴影来源于现实生活的反映物体与物体之间距离的物理现象。在界面中，我们往往通过模拟元素的投影直截了当的来告诉用户，元素之间的高度距离与层次关系。
+阴影使用发丝线加柔和投影表达层级。`boxShadow` 由 hairline + overlay 组成；secondary 用 hairline + 两层投影；tertiary 和 Card 用 hairline + 100 + card。
 
-## 高度
+## 明暗层级
 
-阴影是由两个不同阶层的平面产生，且强度由两者之间的距离决定。所以物体的高度直接影响物体的阴影，对象离地面越远阴影越大，模糊值越高。我们将系统分为无、低、中、高四个 UI 层级，各自分布在不同的高度层级，阴影属性也有所不同。
+暗色使用黑色投影和白色 .12 发丝线，避免白色光晕。`colorShadow` 控制投影色；发丝线始终根据背景亮度选黑或白，不跟随正文色。
 
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*o-OFQK5hJP0AAAAAAAAAAABkARQnAQ" alt="高度">
-</div>
+CSS foundation 的发丝线默认 1px，在分辨率至少 1.5dppx 时为 .5px。运行时阴影维持确定性的 1px。带箭头浮层要检查接缝；自带边框的卡片要检查双边。
 
-**第 0 层**：物体紧贴地面，投影与物体完全重叠，在界面中不对此层定义阴影值。如：输入框等；
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*li3zQbxRuOMAAAAAAAAAAABkARQnAQ" alt="高度">
-</div>
-
-**第 1 层**: 物体位于低层级，此时物体被操作（悬停、点击等）触发为悬浮状态，当操作完成或取消时，悬停状态反馈也跟随消失，物体回归到原有的层级中，如：卡片 hover 等；
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*mXnoSI8MWuEAAAAAAAAAAABkARQnAQ" alt="高度">
-</div>
-
-**第 2 层**：物体位于中层级，此时物体与基准面的关系是展开并跟随，物体由地面上的元素展开产生，会跟随元素所在层级的移动而移动，如：下拉面板等；
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*yNOwR6Gqy4MAAAAAAAAAAABkARQnAQ" alt="高度">
-</div>
-
-**第 3 层**：物体位于高层级，该物体的运动和其他层级没有关联，如：对话框等。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*4pFoR4gWL2oAAAAAAAAAAABkARQnAQ" alt="高度">
-</div>
-
-## 光源
-
-阴影的方向是由光源与物体的相对位置所决定的。假定光源所处高度不变，光源与物体的距离和物体与阴影的距离成正比。光源越远，则阴影距离物体越远。阴影的方向在界面里通常使用 `X, Y` 坐标轴来表示。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*KgGmQ79c38oAAAAAAAAAAABkARQnAQ" alt="光源">
-</div>
-
-## 阴影值
-
-综上可知。阴影由光照而产生。主要影响其值的是物体高度与光源位置：
-
-1. 在不同高度上时，投射出的阴影颜色、模糊度、面积都有所区分。离地面越远的物体，产生的阴影颜色越淡、模糊度越高、面积越大；反之则颜色更深、模糊度越低、面积越小；
-
-2. 而投影的方向主要由光源与物体的相对位置决定。
-
-在 Sue Design 中不同的阴影方向使用在不同的地方：
-
-- 阴影向下：主要应用于组件内部或组件本身，是比较常规场景的用法
-- 阴影向上：主要应用于底部导航或工具栏等
-- 阴影向左：主要应用于右边导航栏、抽屉组件或固定表格栏
-- 阴影向右：主要应用于左边导航栏、抽屉组件或固定表格栏
-
-阴影是模拟的真实世界的反馈，Sue Design 为了更符合真实阴影，在 4.0 中采用了三层阴影的表达方式，让阴影更柔和，更符合真实状态。
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*1oijTJh2HEIAAAAAAAAAAABkARQnAQ" alt="阴影值">
-</div>
-
-### 常用阴影设计表
-
-**第一层：**
-
-<table>
-  <thead>
-    <tr>
-      <th>阴影类型</th>
-      <th>阴影颜色（rgba）</th>
-      <th>方向（X, Y）</th>
-      <th>模糊度（Blur）</th>
-      <th>扩展值（Spread）</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowSpan="3">@shadow-1-up</td>
-      <td>rgba(0, 0, 0, 0.16)</td>
-      <td>0px, -1px</td>
-      <td>2px</td>
-      <td>-2px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>0px, -3px</td>
-      <td>6px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.09)</td>
-      <td>0px, -5px</td>
-      <td>12px</td>
-      <td>4px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-1-down</td>
-      <td>rgba(0, 0, 0, 0.16)</td>
-      <td>0px, 1px</td>
-      <td>2px</td>
-      <td>-2px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>0px, 3px</td>
-      <td>6px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.09)</td>
-      <td>0px, 5px</td>
-      <td>12px</td>
-      <td>4px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-1-left</td>
-      <td>rgba(0, 0, 0, 0.16)</td>
-      <td>-1px, 0px</td>
-      <td>2px</td>
-      <td>-2px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>-3px, 0px</td>
-      <td>6px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.09)</td>
-      <td>-5px, 0px</td>
-      <td>12px</td>
-      <td>4px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-1-right</td>
-      <td>rgba(0, 0, 0, 0.16)</td>
-      <td>1px, 0px</td>
-      <td>2px</td>
-      <td>-2px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>3px, 0px</td>
-      <td>6px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.09)</td>
-      <td>5px, 0px</td>
-      <td>12px</td>
-      <td>4px</td>
-    </tr>
-  </tbody>
-</table>
-
-**第二层：**
-
-<table>
-  <thead>
-    <tr>
-      <th>阴影类型</th>
-      <th>阴影颜色（rgba）</th>
-      <th>方向（X, Y）</th>
-      <th>模糊度（Blur）</th>
-      <th>扩展值（Spread）</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowSpan="3">@shadow-2-up</td>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>0px, -3px</td>
-      <td>6px</td>
-      <td>-4px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>0px, -6px</td>
-      <td>16px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>0px, -9px</td>
-      <td>28px</td>
-      <td>8px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-2-down</td>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>0px, 3px</td>
-      <td>6px</td>
-      <td>-4px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>0px, 6px</td>
-      <td>16px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>0px, 9px</td>
-      <td>28px</td>
-      <td>8px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-2-left</td>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>-3px, 0px</td>
-      <td>6px</td>
-      <td>-4px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>-6px, 0px</td>
-      <td>16px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>-9px, 0px</td>
-      <td>28px</td>
-      <td>8px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-2-right</td>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>3px, 0px</td>
-      <td>6px</td>
-      <td>-4px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>6px, 0px</td>
-      <td>16px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>9px, 0px</td>
-      <td>28px</td>
-      <td>8px</td>
-    </tr>
-  </tbody>
-</table>
-
-**第三层：**
-
-<table>
-  <thead>
-    <tr>
-      <th>阴影类型</th>
-      <th>阴影颜色（rgba）</th>
-      <th>方向（X, Y）</th>
-      <th>模糊度（Blur）</th>
-      <th>扩展值（Spread）</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowSpan="3">@shadow-3-up</td>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>0px, -6px</td>
-      <td>16px</td>
-      <td>-8px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>0px, -9px</td>
-      <td>28px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.03)</td>
-      <td>0px, -12px</td>
-      <td>48px</td>
-      <td>16px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-3-down</td>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>0px, 6px</td>
-      <td>16px</td>
-      <td>-8px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>0px, 9px</td>
-      <td>28px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.03)</td>
-      <td>0px, 12px</td>
-      <td>48px</td>
-      <td>16px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-3-left</td>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>-6px, 0px</td>
-      <td>16px</td>
-      <td>-8px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>-9px, 0px</td>
-      <td>28px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.03)</td>
-      <td>-12px, 0px</td>
-      <td>48px</td>
-      <td>16px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-3-right</td>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>6px, 0px</td>
-      <td>16px</td>
-      <td>-8px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>9px, 0px</td>
-      <td>28px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.03)</td>
-      <td>12px, 0px</td>
-      <td>48px</td>
-      <td>16px</td>
-    </tr>
-  </tbody>
-</table>
+<SpecTokens group="elevation" />
 
 ---
 Title: Affix
@@ -9472,9 +8900,9 @@ App 组件只能在 `ConfigProvider` 之下才能使用 Design Token，如果需
 ```tsx
 // Entry component
 import { App } from '@sue/design-web-react';
-import type { MessageInstance } from '@sue/design-web-react/es/message/interface';
-import type { ModalStaticFunctions } from '@sue/design-web-react/es/modal/confirm';
-import type { NotificationInstance } from '@sue/design-web-react/es/notification/interface';
+import type { MessageInstance } from '@sue/design-web-react/message/interface';
+import type { ModalStaticFunctions } from '@sue/design-web-react/modal/confirm';
+import type { NotificationInstance } from '@sue/design-web-react/notification/interface';
 
 let message: MessageInstance;
 let notification: NotificationInstance;
@@ -10958,7 +10386,7 @@ const {
 
 相关 issue：#39045
 
-由于 Vite 生产模式下打包与开发模式不同，cjs 格式的文件会多一层，需要 `zhCN.default` 来获取。推荐 Vite 用户直接从 `Sue Design/es/locale` 目录下引入 esm 格式的 locale 文件。
+由于 Vite 生产模式下打包与开发模式不同，cjs 格式的文件会多一层，需要 `zhCN.default` 来获取。推荐 Vite 用户直接从 `Sue Design/locale` 目录下引入 esm 格式的 locale 文件。
 
 ### prefixCls 优先级(前者被后者覆盖) {#faq-prefixcls-priority}
 

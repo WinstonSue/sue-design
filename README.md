@@ -109,3 +109,7 @@ npx @sue/design-web-skill --path ~/.codex/skills
 - Figma 规则和 Web 映射是下游对齐规则，分别放在对应 skill 包内。
 - 上游组件源码变化通过映射资产升级与校验命令引入，保持规范层接口稳定。
 - 静态样式：`reset` / seed token 出自 `@sue/design-spec`；全量组件 CSS 为各 web 包 `dist/sue.css`。消费方（含 docs）只引包路径，详见 [docs/style-architecture.md](docs/style-architecture.md)。
+
+## 规范演进原则
+
+`@sue/design-spec` 统一维护 foundation、seed 与明暗语义 token。组件保留 antd 风格的 token API；组件使用 alias/component token，自定义 Frame 使用 foundation。React/Vue 必须同步更新并通过同一规范的契约测试。修改规范后运行 `generate:web-seed` 与 `generate:design-md`，禁止手工改生成文件。0.x 视觉默认值变更按 minor 升级，并提供兼容覆盖；品牌色、功能色算法、正文 14/22 和控件高度保持既定约定。CSS data-theme 与运行时主题算法必须配套。

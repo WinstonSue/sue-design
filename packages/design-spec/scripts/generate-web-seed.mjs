@@ -116,8 +116,8 @@ export const shadowLayers = ${JSON.stringify(shadowLayers, null, 2)} as const;
 function foundationCss(mode) {
   const f = tokens.foundation;
   const lines = [];
-  const put = (name, value) => lines.push(`  --sue-${name}: ${value};`);
-  const rgb = mode === 'light' ? '13, 13, 13' : '255, 255, 255';
+  const put = (name, value) => lines.push(`  ${token2CSSVar(name, "sue")}: ${value};`);
+  const rgb = f.alpha.base[mode].slice(1).match(/../g).map(part => parseInt(part, 16)).join(', ');
   for (const [step, value] of Object.entries(f.gray[mode])) put(`gray-${step}`, value);
   put('alpha-base', f.alpha.base[mode]);
   for (const [step, value] of Object.entries(f.alpha.steps)) {

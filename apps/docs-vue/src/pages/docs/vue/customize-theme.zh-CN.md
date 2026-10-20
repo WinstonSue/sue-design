@@ -459,3 +459,90 @@ const theme = {
 ### 为什么 `theme` 从 `undefined` 变为对象或者变为 `undefined` 时组件重新 mount 了？
 
 在 ConfigProvider 中我们通过 `DesignTokenContext` 传递 context，`theme` 为 `undefined` 时不会套一层 Provider，所以从无到有或者从有到无时 Vue 的 VirtualDOM 结构变化，导致组件重新 mount。解决方法：将 `undefined` 替换为空对象 `{}` 即可。
+
+## 0.2 视觉默认值与兼容覆盖
+
+Seed / alias / component 的运行时 token 名称不变，新增能力位于 `foundation` 与 `tokens.css`。Sue 蓝、功能色算法、14/22 正文与 28/32/36 控件高度保持不变。
+
+| Token / component | 0.2 default |
+| --- | --- |
+| borderRadius / SM / LG | 8 / 6 / 10px |
+| colorBgLayout (light) | #f9f9f9 |
+| colorTextBase (light) | #0d0d0d |
+| colorFillSecondary / Tertiary (light) | .08 / .05 |
+| colorTextPlaceholder | colorTextTertiary |
+| colorBgMask (light / dark) | black .30 / .50 |
+| dark Layout / Container / Elevated | #0d0d0d / #181818 / #212121 |
+| Button shadows / hover | none / neutral |
+| Input / Select hover | colorTextQuaternary |
+| dark Menu / Layout navigation | #181818 |
+| boxShadow | hairline + soft projection |
+
+### 恢复常用的 0.1 观感
+
+以下覆盖恢复亮色常用值、按钮反馈和旧暗色导航；它是兼容起点。若项目定制过品牌色，请同步调整组件 hover/active 值。
+
+```ts
+const legacyTheme = {
+  token: {
+    borderRadius: 6,
+    colorTextBase: '#000',
+    colorBgLayout: '#f5f5f5',
+    colorFillSecondary: 'rgba(0,0,0,0.06)',
+    colorFillTertiary: 'rgba(0,0,0,0.04)',
+    colorTextPlaceholder: 'rgba(0,0,0,0.25)',
+    controlItemBgHover: 'rgba(0,0,0,0.04)',
+    colorBgMask: 'rgba(0,0,0,0.45)',
+    motionEaseOutCirc: 'cubic-bezier(0.08, 0.82, 0.17, 1)',
+    motionEaseInOutCirc: 'cubic-bezier(0.78, 0.14, 0.15, 0.86)',
+    motionEaseInOut: 'cubic-bezier(0.645, 0.045, 0.355, 1)',
+    boxShadow: '0 6px 16px 0 rgba(0,0,0,0.08), 0 3px 6px -4px rgba(0,0,0,0.12), 0 9px 28px 8px rgba(0,0,0,0.05)',
+    boxShadowSecondary: '0 6px 16px 0 rgba(0,0,0,0.08), 0 3px 6px -4px rgba(0,0,0,0.12), 0 9px 28px 8px rgba(0,0,0,0.05)',
+    boxShadowTertiary: '0 1px 2px 0 rgba(0,0,0,0.03), 0 1px 6px -1px rgba(0,0,0,0.02), 0 2px 4px 0 rgba(0,0,0,0.02)',
+  },
+  components: {
+    Button: {
+      defaultShadow: '0 2px 0 rgba(0,0,0,0.02)',
+      primaryShadow: '0 2px 0 rgba(5,145,255,0.1)',
+      dangerShadow: '0 2px 0 rgba(255,38,5,0.06)',
+      defaultHoverColor: '#4096ff', defaultHoverBorderColor: '#4096ff', defaultHoverBg: '#fff',
+      defaultActiveColor: '#0958d9', defaultActiveBorderColor: '#0958d9', defaultActiveBg: '#fff',
+      textHoverBg: 'rgba(0,0,0,0.04)',
+    },
+    Input: { hoverBorderColor: '#4096ff' },
+    InputNumber: { hoverBorderColor: '#4096ff' },
+    DatePicker: { hoverBorderColor: '#4096ff' },
+    TimePicker: { hoverBorderColor: '#4096ff' },
+    Mentions: { hoverBorderColor: '#4096ff' },
+    Select: { hoverBorderColor: '#4096ff' },
+    Segmented: { trackBg: '#f5f5f5' },
+    Menu: { darkItemBg: '#001529', darkPopupBg: '#001529', darkSubMenuItemBg: '#000c17' },
+    Layout: { headerBg: '#001529', siderBg: '#001529', triggerBg: '#002140' },
+  },
+}
+```
+
+```vue
+<ConfigProvider :theme="legacyTheme"><App /></ConfigProvider>
+```
+
+暗色恢复旧容器时，可设置 `algorithm: theme.darkAlgorithm`，并覆盖 `colorBgBase: '#000'`、`colorBgLayout: '#000'`、`colorBgContainer: '#141414'`、`colorBgElevated: '#1f1f1f'`、`colorBgSpotlight: '#424242'`、`colorBorder: '#424242'`、`colorBorderSecondary: '#303030'`、`colorBgMask: 'rgba(0,0,0,0.45)'`。若需保留旧白色光晕，显式覆盖各 `boxShadow*`；0.2 的 `colorShadow` 只影响投影，不改变发丝线颜色。
+
+### 自定义 Frame 使用 foundation CSS
+
+```css
+@import '@sue/design-spec/tokens.css';
+.custom-frame {
+  background: var(--sue-gray-50);
+  border-radius: var(--sue-radius-lg);
+  box-shadow: var(--sue-shadow-hairline), var(--sue-elevation-200);
+  transition: background var(--sue-motion-basic) var(--sue-motion-move);
+}
+@media (prefers-reduced-motion: reduce) {
+  .custom-frame { transition: none; }
+}
+```
+
+`--sue-alpha-08` 随主题改变基色；`--sue-alpha-08-opacity` 是无单位透明度。`--sue-control-size-*` / `--sue-control-icon-*` 服务于自定义布局，不改变组件默认高度。
+
+设置 `<html data-theme="dark">` 时必须同时使用 ConfigProvider 的 `darkAlgorithm`；切回 light 时配套 `defaultAlgorithm`。Foundation 固定灰阶供设计工具与 Frame 使用，组件应继续使用语义 alias/component token。自定义 seed 的派生值由运行时算法计算，不会改写固定的 foundation 灰阶。

@@ -459,3 +459,90 @@ const theme = {
 ### Why component re-mounted when `theme` changed from `undefined` to some object or to `undefined`?
 
 In ConfigProvider, we pass context through `DesignTokenContext`. When `theme` is `undefined`, a layer of Provider will not be set, so Vue VirtualDOM structure changes from scratch or from existence to nothing, causing components to be re-mounted. Solution: Replace `undefined` with an empty object `{}`.
+
+## 0.2 visual defaults and compatibility overrides
+
+Runtime seed / alias / component names are unchanged. New primitives live in `foundation` and `tokens.css`. Sue blue, functional palette algorithms, body 14/22 and runtime control heights 28/32/36 are retained.
+
+| Token / component | 0.2 default |
+| --- | --- |
+| borderRadius / SM / LG | 8 / 6 / 10px |
+| colorBgLayout (light) | #f9f9f9 |
+| colorTextBase (light) | #0d0d0d |
+| colorFillSecondary / Tertiary (light) | .08 / .05 |
+| colorTextPlaceholder | colorTextTertiary |
+| colorBgMask (light / dark) | black .30 / .50 |
+| dark Layout / Container / Elevated | #0d0d0d / #181818 / #212121 |
+| Button shadows / hover | none / neutral |
+| Input / Select hover | colorTextQuaternary |
+| dark Menu / Layout navigation | #181818 |
+| boxShadow | hairline + soft projection |
+
+### Restore common 0.1 styling
+
+This starting point restores common light values, button feedback and old dark navigation. Adapt hover/active colors if your brand is customized.
+
+```ts
+const legacyTheme = {
+  token: {
+    borderRadius: 6,
+    colorTextBase: '#000',
+    colorBgLayout: '#f5f5f5',
+    colorFillSecondary: 'rgba(0,0,0,0.06)',
+    colorFillTertiary: 'rgba(0,0,0,0.04)',
+    colorTextPlaceholder: 'rgba(0,0,0,0.25)',
+    controlItemBgHover: 'rgba(0,0,0,0.04)',
+    colorBgMask: 'rgba(0,0,0,0.45)',
+    motionEaseOutCirc: 'cubic-bezier(0.08, 0.82, 0.17, 1)',
+    motionEaseInOutCirc: 'cubic-bezier(0.78, 0.14, 0.15, 0.86)',
+    motionEaseInOut: 'cubic-bezier(0.645, 0.045, 0.355, 1)',
+    boxShadow: '0 6px 16px 0 rgba(0,0,0,0.08), 0 3px 6px -4px rgba(0,0,0,0.12), 0 9px 28px 8px rgba(0,0,0,0.05)',
+    boxShadowSecondary: '0 6px 16px 0 rgba(0,0,0,0.08), 0 3px 6px -4px rgba(0,0,0,0.12), 0 9px 28px 8px rgba(0,0,0,0.05)',
+    boxShadowTertiary: '0 1px 2px 0 rgba(0,0,0,0.03), 0 1px 6px -1px rgba(0,0,0,0.02), 0 2px 4px 0 rgba(0,0,0,0.02)',
+  },
+  components: {
+    Button: {
+      defaultShadow: '0 2px 0 rgba(0,0,0,0.02)',
+      primaryShadow: '0 2px 0 rgba(5,145,255,0.1)',
+      dangerShadow: '0 2px 0 rgba(255,38,5,0.06)',
+      defaultHoverColor: '#4096ff', defaultHoverBorderColor: '#4096ff', defaultHoverBg: '#fff',
+      defaultActiveColor: '#0958d9', defaultActiveBorderColor: '#0958d9', defaultActiveBg: '#fff',
+      textHoverBg: 'rgba(0,0,0,0.04)',
+    },
+    Input: { hoverBorderColor: '#4096ff' },
+    InputNumber: { hoverBorderColor: '#4096ff' },
+    DatePicker: { hoverBorderColor: '#4096ff' },
+    TimePicker: { hoverBorderColor: '#4096ff' },
+    Mentions: { hoverBorderColor: '#4096ff' },
+    Select: { hoverBorderColor: '#4096ff' },
+    Segmented: { trackBg: '#f5f5f5' },
+    Menu: { darkItemBg: '#001529', darkPopupBg: '#001529', darkSubMenuItemBg: '#000c17' },
+    Layout: { headerBg: '#001529', siderBg: '#001529', triggerBg: '#002140' },
+  },
+}
+```
+
+```vue
+<ConfigProvider :theme="legacyTheme"><App /></ConfigProvider>
+```
+
+For old dark surfaces use `algorithm: theme.darkAlgorithm` and overrides `colorBgBase: '#000'`, `colorBgLayout: '#000'`, `colorBgContainer: '#141414'`, `colorBgElevated: '#1f1f1f'`, `colorBgSpotlight: '#424242'`, `colorBorder: '#424242'`, `colorBorderSecondary: '#303030'`, `colorBgMask: 'rgba(0,0,0,0.45)'`. To restore a white glow, override the individual `boxShadow*` aliases. In 0.2 `colorShadow` affects projections independently of hairline color.
+
+### Foundation CSS for custom Frames
+
+```css
+@import '@sue/design-spec/tokens.css';
+.custom-frame {
+  background: var(--sue-gray-50);
+  border-radius: var(--sue-radius-lg);
+  box-shadow: var(--sue-shadow-hairline), var(--sue-elevation-200);
+  transition: background var(--sue-motion-basic) var(--sue-motion-move);
+}
+@media (prefers-reduced-motion: reduce) {
+  .custom-frame { transition: none; }
+}
+```
+
+`--sue-alpha-08` changes its base with the theme; `--sue-alpha-08-opacity` is unitless. `--sue-control-size-*` and `--sue-control-icon-*` serve custom layouts and do not change component heights.
+
+Pair `<html data-theme="dark">` with ConfigProvider `darkAlgorithm`, and light with `defaultAlgorithm`. Use fixed foundation grays for Frames and design tools; use semantic alias/component tokens for components. Custom seeds derive runtime values without rewriting the fixed foundation gray scale.

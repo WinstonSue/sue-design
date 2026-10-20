@@ -17,8 +17,9 @@
   "scripts": {
     "build": "tsdown",
     "generate:web-seed": "node scripts/generate-web-seed.mjs",
-    "design-spec:validate": "node scripts/validate-design-spec-assets.mjs && node scripts/generate-web-seed.mjs --check",
-    "typecheck": "tsc --noEmit"
+    "design-spec:validate": "node scripts/validate-design-spec-assets.mjs && node scripts/generate-web-seed.mjs --check && node scripts/generate-design-md.mjs --check",
+    "typecheck": "tsc --noEmit",
+    "generate:design-md": "node scripts/generate-design-md.mjs"
   },
   "files": [
     "dist",

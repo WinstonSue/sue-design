@@ -674,8 +674,7 @@ When toggled, styles will downgrade CSS logical properties:
 Sue Design supports configuring `@layer` for unified css priority downgrade since `5.17.0`. After the downgrade, the style of Sue Design will always be lower than the default CSS selector priority, so that users can override the style (please be sure to check the browser compatibility of `@layer`).When enable `layer`, the child element **must** wrap `ConfigProvider` to update the icon-related styles:
 
 ```tsx
-import { StyleProvider } from '@sue-design/cssinjs';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider, StyleProvider } from '@sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>
@@ -686,35 +685,27 @@ export default () => (
 );
 ```
 
+`layer` is a boolean. The layer name is `sue`. The subtree must include `ConfigProvider` so icon reset styles join that layer. When `layer` is off, runtime styles stay unlayered.
+
 Sue Design styles will be encapsulated in `@layer` to lower the priority:
 
 ```diff
-++  @layer antd {
-      :where(.css-bAMboO).ant-btn {
+++  @layer sue {
+      :where(.css-bAMboO).sue-btn {
         color: #fff;
       }
 ++  }
 ```
 
-⚠️ zeroRuntime Scenario Notes (Added in 6.0.0)
+⚠️ `sue.css` and runtime styles
 
-When `zeroRuntime` is enabled, Sue Design’s styles are precompiled into a standalone `sue.css` file. If you also enable the `@layer` specificity–lowering mechanism, you must ensure that `sue.css` is placed inside the same layer (e.g., `layer(sue)`). Otherwise, its specificity will be higher than the styles injected by StyleProvider, causing the lowering mechanism to fail or resulting in unexpected override behavior.
+Published `dist/sue.css` is already wrapped in `@layer sue`. It is a `hashed: false` extract and does not include DatePicker, TimePicker, or Calendar, because the Node ESM extract cannot load `@rc-component/picker`. Runtime CSS-in-JS covers every component. Runtime rules join `@layer sue` only when `StyleProvider layer` is on.
 
-```css
-/* global.css / app.css */
-@layer theme, base, antd, components, utilities;
+- Runtime only: do not import `sue.css`. Date, time, and calendar components are styled.
+- `zeroRuntime: true` plus `sue.css`: runtime injection stops. Those three components have no styles.
+- Loading both is not zeroRuntime. Date, time, and calendar styles come only from runtime; every other component is styled twice. Without `StyleProvider layer`, unlayered runtime rules beat `@layer sue`, so the file neither overrides mounted components nor fills that gap. With `layer`, both live in `sue`. Equal specificity follows source order, and non-picker components are still duplicate CSS.
 
-/* The precompiled sue.css output by zeroRuntime must explicitly specify a layer */
-@import url(sue.css) layer(sue);
-```
-
-If you cannot use the `@import ... layer()` syntax, you may wrap the content during your build process instead:
-
-```css
-@layer antd {
-  /* contents of sue.css */
-}
-```
+Do not write `@import ".../sue.css" layer(sue)`. That nests a `sue.sue` layer and misses the runtime layer. Declare layer order before any `@layer sue` rule, including styles injected during SSR. The Tailwind setup is below.
 
 ## autoPrefixer
 
@@ -825,7 +816,7 @@ In some cases, you may need Sue Design to coexist with other style libraries, su
 As mentioned earlier, when using StyleProvider, you must wrap ConfigProvider to update icon-related styles:
 
 ```tsx
-import { StyleProvider } from '@sue-design/cssinjs';
+import { ConfigProvider, StyleProvider } from '@sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>
@@ -842,10 +833,10 @@ Before starting the following configuration, you need to enable [`@layer`](#laye
 
 #### TailwindCSS v3
 
-In global.css, adjust `@layer` to control the order of style override. Place `tailwind-base` before `Sue Design`:
+In global.css, adjust `@layer` to control the order of style override. Place `tailwind-base` before `sue`:
 
 ```less
-@layer tailwind-base, antd;
+@layer tailwind-base, sue;
 
 @layer tailwind-base {
   @tailwind base;
@@ -856,34 +847,27 @@ In global.css, adjust `@layer` to control the order of style override. Place `ta
 
 #### TailwindCSS v4
 
-In global.css, adjust `@layer` to control the order of style override. Place `Sue Design` in the right position:
+Declare layer order before importing Tailwind. `sue` sits after `base` and before `utilities`, so utilities can override components. This order must appear before any `@layer sue` rule, including runtime styles injected during SSR.
 
-```less
-@layer theme, base, antd, components, utilities;
+```css
+@layer theme, base, reset, sue, components, utilities;
 
-@import 'tailwindcss';
+@import "tailwindcss";
+@import "@sue/design-spec/reset.css" layer(reset);
+@import "@sue/design-web-react/dist/sue.css";
 ```
+
+Put `reset.css` in `layer(reset)`. Unlayered reset would beat `@layer sue`. `sue.css` is already inside `@layer sue`; do not add `layer(sue)`. Omit the last import when you are not using the static file.
 
 ### reset.css and sue.css
 
-If you are using Sue Design’s `reset.css`, you need to assign it to a specific `@layer` to prevent it from overriding the lowered-specificity Sue Design styles. Similarly, in the `zeroRuntime` scenario, if you import `sue.css` separately, you must also place it inside `layer(sue)` to keep the layer hierarchy consistent:
-
-```css
-/* Both reset.css and sue.css must specify a layer */
-@layer reset, antd;
-
-/* reset styles */
-@import url(@sue/design-spec/reset.css) layer(reset);
-
-/* Sue Design styles */
-@import url(sue.css) layer(sue);
-```
+Assign `reset.css` with `layer(reset)`. Do not import `sue.css` with `layer(sue)`.
 
 This ensures that:
 
 - reset.css will not override Sue Design styles that have been lowered via @layer
-- sue.css (in zeroRuntime mode) stays aligned with the layer injected by StyleProvider
-- Layer order still works correctly with third-party styling systems such as Tailwind, Emotion, or other CSS-in-JS libraries
+- `sue.css` and the StyleProvider layer are both `sue`
+- Tailwind `utilities` stay after `sue`
 
 ### With other CSS-in-JS libraries
 
@@ -899,16 +883,16 @@ When using SSR, styles are often rendered inline in HTML through `<style />`. At
 <head>
   <!-- SSR Injection style -->
   <style>
-    @layer antd {
+    @layer sue {
       /** ... */
     }
   </style>
 
-  <!-- css file contains @layer xxx, antd; -->
+  <!-- css file contains @layer xxx, sue; -->
   <link rel="stylesheet" href="/b9a0m0b9o0o3.css" />
-  <!-- or write @layer xxx, antd; in html directly -->
+  <!-- or write @layer xxx, sue; in html directly -->
   <style>
-    @layer xxx, antd;
+    @layer xxx, sue;
   </style>
 </head>
 ```
@@ -917,16 +901,16 @@ When using SSR, styles are often rendered inline in HTML through `<style />`. At
 
 ```html
 <head>
-  <!-- css file contains @layer xxx, antd; -->
+  <!-- css file contains @layer xxx, sue; -->
   <link rel="stylesheet" href="/b9a0m0b9o0o3.css" />
-  <!-- or write @layer xxx, antd; in html directly -->
+  <!-- or write @layer xxx, sue; in html directly -->
   <style>
-    @layer xxx, antd;
+    @layer xxx, sue;
   </style>
 
   <!-- SSR Injection style -->
   <style>
-    @layer antd {
+    @layer sue {
       /** ... */
     }
   </style>
@@ -1017,7 +1001,13 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` contains all Sue Design component styles, but does not include hashed className. If you want to import fewer styles, or cannot use the default styles due to configuration changes like `prefix`, we recommend using @sue-design/static-style-extract to generate static styles.
+`@sue/design-web-react/dist/sue.css` is published already wrapped in `@layer sue`. It does not include hashed class names, and it does not include DatePicker, TimePicker, or Calendar. Runtime CSS-in-JS is what covers every component.
+
+- Runtime only: do not import `sue.css`.
+- `zeroRuntime: true` plus `sue.css`: those three components have no styles.
+- Loading both, which is what True North does today, is not zeroRuntime. Date, time, and calendar styles come only from runtime. Every other component is styled twice. Without `StyleProvider layer`, unlayered runtime rules beat `@layer sue`. With `layer`, both live in `sue`, and non-picker components are still duplicate CSS.
+
+Do not put `sue.css` in `layer(sue)` again. Tailwind v4 layer order is documented in [CSS Compatible](/guide/react/compatible-style). If you want fewer styles, or the default file does not match a custom `prefix`, use @sue-design/static-style-extract.
 
 ```tsx
 import fs from 'fs';
@@ -1223,6 +1213,93 @@ const theme = {
 
 In ConfigProvider, we pass context through `DesignTokenContext`. When `theme` is `undefined`, a layer of Provider will not be set, so React VirtualDOM structure changes from scratch or from existence to nothing, causing components to be re-mounted. Solution: Replace `undefined` with an empty object `{}`.
 
+## 0.2 visual defaults and compatibility overrides
+
+Runtime seed / alias / component names are unchanged. New primitives live in `foundation` and `tokens.css`. Sue blue, functional palette algorithms, body 14/22 and runtime control heights 28/32/36 are retained.
+
+| Token / component | 0.2 default |
+| --- | --- |
+| borderRadius / SM / LG | 8 / 6 / 10px |
+| colorBgLayout (light) | #f9f9f9 |
+| colorTextBase (light) | #0d0d0d |
+| colorFillSecondary / Tertiary (light) | .08 / .05 |
+| colorTextPlaceholder | colorTextTertiary |
+| colorBgMask (light / dark) | black .30 / .50 |
+| dark Layout / Container / Elevated | #0d0d0d / #181818 / #212121 |
+| Button shadows / hover | none / neutral |
+| Input / Select hover | colorTextQuaternary |
+| dark Menu / Layout navigation | #181818 |
+| boxShadow | hairline + soft projection |
+
+### Restore common 0.1 styling
+
+This starting point restores common light values, button feedback and old dark navigation. Adapt hover/active colors if your brand is customized.
+
+```ts
+const legacyTheme = {
+  token: {
+    borderRadius: 6,
+    colorTextBase: '#000',
+    colorBgLayout: '#f5f5f5',
+    colorFillSecondary: 'rgba(0,0,0,0.06)',
+    colorFillTertiary: 'rgba(0,0,0,0.04)',
+    colorTextPlaceholder: 'rgba(0,0,0,0.25)',
+    controlItemBgHover: 'rgba(0,0,0,0.04)',
+    colorBgMask: 'rgba(0,0,0,0.45)',
+    motionEaseOutCirc: 'cubic-bezier(0.08, 0.82, 0.17, 1)',
+    motionEaseInOutCirc: 'cubic-bezier(0.78, 0.14, 0.15, 0.86)',
+    motionEaseInOut: 'cubic-bezier(0.645, 0.045, 0.355, 1)',
+    boxShadow: '0 6px 16px 0 rgba(0,0,0,0.08), 0 3px 6px -4px rgba(0,0,0,0.12), 0 9px 28px 8px rgba(0,0,0,0.05)',
+    boxShadowSecondary: '0 6px 16px 0 rgba(0,0,0,0.08), 0 3px 6px -4px rgba(0,0,0,0.12), 0 9px 28px 8px rgba(0,0,0,0.05)',
+    boxShadowTertiary: '0 1px 2px 0 rgba(0,0,0,0.03), 0 1px 6px -1px rgba(0,0,0,0.02), 0 2px 4px 0 rgba(0,0,0,0.02)',
+  },
+  components: {
+    Button: {
+      defaultShadow: '0 2px 0 rgba(0,0,0,0.02)',
+      primaryShadow: '0 2px 0 rgba(5,145,255,0.1)',
+      dangerShadow: '0 2px 0 rgba(255,38,5,0.06)',
+      defaultHoverColor: '#4096ff', defaultHoverBorderColor: '#4096ff', defaultHoverBg: '#fff',
+      defaultActiveColor: '#0958d9', defaultActiveBorderColor: '#0958d9', defaultActiveBg: '#fff',
+      textHoverBg: 'rgba(0,0,0,0.04)',
+    },
+    Input: { hoverBorderColor: '#4096ff' },
+    InputNumber: { hoverBorderColor: '#4096ff' },
+    DatePicker: { hoverBorderColor: '#4096ff' },
+    TimePicker: { hoverBorderColor: '#4096ff' },
+    Mentions: { hoverBorderColor: '#4096ff' },
+    Select: { hoverBorderColor: '#4096ff' },
+    Segmented: { trackBg: '#f5f5f5' },
+    Menu: { darkItemBg: '#001529', darkPopupBg: '#001529', darkSubMenuItemBg: '#000c17' },
+    Layout: { headerBg: '#001529', siderBg: '#001529', triggerBg: '#002140' },
+  },
+}
+```
+
+```tsx
+<ConfigProvider theme={legacyTheme}>{children}</ConfigProvider>
+```
+
+For old dark surfaces use `algorithm: theme.darkAlgorithm` and overrides `colorBgBase: '#000'`, `colorBgLayout: '#000'`, `colorBgContainer: '#141414'`, `colorBgElevated: '#1f1f1f'`, `colorBgSpotlight: '#424242'`, `colorBorder: '#424242'`, `colorBorderSecondary: '#303030'`, `colorBgMask: 'rgba(0,0,0,0.45)'`. To restore a white glow, override the individual `boxShadow*` aliases. In 0.2 `colorShadow` affects projections independently of hairline color.
+
+### Foundation CSS for custom Frames
+
+```css
+@import '@sue/design-spec/tokens.css';
+.custom-frame {
+  background: var(--sue-gray-50);
+  border-radius: var(--sue-radius-lg);
+  box-shadow: var(--sue-shadow-hairline), var(--sue-elevation-200);
+  transition: background var(--sue-motion-basic) var(--sue-motion-move);
+}
+@media (prefers-reduced-motion: reduce) {
+  .custom-frame { transition: none; }
+}
+```
+
+`--sue-alpha-08` changes its base with the theme; `--sue-alpha-08-opacity` is unitless. `--sue-control-size-*` and `--sue-control-icon-*` serve custom layouts and do not change component heights.
+
+Pair `<html data-theme="dark">` with ConfigProvider `darkAlgorithm`, and light with `defaultAlgorithm`. Use fixed foundation grays for Frames and design tools; use semantic alias/component tokens for components. Custom seeds derive runtime values without rewriting the fixed foundation gray scale.
+
 ---
 Title: Advanced
 URL: https://www.ylib.design/guide/react/i18n.md
@@ -1374,7 +1451,7 @@ Use `@sue-design/cssinjs@2.x` to extract style:
 ```tsx
 import React from 'react';
 import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
-import type Entity from '@sue-design/cssinjs/es/Cache';
+import type Entity from '@sue/cssinjs';
 import { renderToString } from 'react-dom/server';
 
 const App = () => {
@@ -1736,7 +1813,7 @@ For example:
 
 ```tsx
 import * as React from 'react';
-import type { PickerTimeProps } from '@sue/design-web-react/es/date-picker/generatePicker';
+import type { PickerTimeProps } from '@sue/design-web-react/date-picker/generatePicker';
 import type { Moment } from 'moment';
 
 import DatePicker from './DatePicker';
@@ -3717,6 +3794,31 @@ Alibaba Cloud StreamCompute is a streaming analysis platform running on Alibaba 
 ![Alibaba Cloud StreamCompute](https://img.alicdn.com/tfs/TB1LXWknntYBeNjy1XdXXXXyVXa-2880-1800.png)
 
 ---
+Title: Color
+URL: https://www.ylib.design/guide/spec/colors.md
+---
+
+Use neutrals to organize content. Sue blue `#1677ff` marks actions, selection and focus. Functional colors and palette generation stay unchanged. The light page is `#f9f9f9`; containers are white. Default buttons and inputs use neutral hover feedback; primary buttons retain the brand color.
+
+## Neutral gray
+
+There are 25 steps per theme. Use foundation for custom Frames and semantic tokens such as `colorBgContainer` and `colorText` for components.
+
+<SpecTokens group="gray" />
+
+## Alpha neutrals
+
+The light alpha base is `#0d0d0d`; the dark base is white. Alpha fills blend with their background. Default button hover/active fills are composed onto the container to produce solid colors.
+
+<SpecTokens group="alpha" />
+
+## Runtime semantics
+
+Text alphas are .88/.65/.45/.25 (dark body .85). Placeholders use tertiary text. Light secondary/tertiary fills are .08/.05; list hover uses the secondary fill.
+
+<SpecTokens group="neutral" />
+
+---
 Title: Contrast
 URL: https://www.ylib.design/guide/spec/contrast.md
 ---
@@ -3991,41 +4093,19 @@ The exclamation mark will make the tone appear too excited, and it will easily m
 > Note: When expressing greetings or congratulations to the user, use "!" is reasonable, such as" Welcome back to the community! ".
 
 ---
-Title: Dark Mode
+Title: Dark theme
 URL: https://www.ylib.design/guide/spec/dark.md
 ---
 
-Dark mode is a theme where all UI elements are darkened.
+Dark theme is designed independently: base/Layout `#0d0d0d`, Container `#181818`, Elevated `#212121`, and borders `#414141` / `#303030`. Dark Menu/Layout navigation uses neutral charcoal.
 
-## When to use
+## Paired switching
 
-- Dark mode is recommended when you are in a dark environment as it prevents eye strain.
-- Dark mode is great for highlighting important content
-  > It works similarly to turning off the lights in a movie theater.
+Set `<html data-theme="dark">` for foundation CSS and ConfigProvider `algorithm: theme.darkAlgorithm` together. Restore `data-theme="light"` and `theme.defaultAlgorithm` for light mode. Pair both settings because tokens.css shares variable names with runtime CSS variables.
 
-## Design Principles
+<SpecTokens group="neutral" />
 
-1. **Comfort of content**
-
-Avoid using highly contrasting colors or content in dark mode. Continuous use will bring fatigue.
-
-2. **Consistency of Information**
-
-The information content in the dark mode needs to be consistent with the light mode, and the initialization hierarchical relationship should not be broken.
-
-## Color
-
-In the application of colors, we are based on 12 sets of basic swatches and combine longer rule processing to make colors better blend under different environmental colors.
-
-### Color Palette
-
-<ColorPalettes dark={true}></ColorPalettes>
-
-### Color Palette Generator
-
-Additionally, we also provide a set of tools for generating color palettes in dark colors. You need to select your primary color and the background color of the page. We will generate a dark mode color palette for you.
-
-<ColorPaletteToolDark></ColorPaletteToolDark>
+Custom `colorBgBase` and `colorTextBase` values still derive neutrals by percentage. Brand and functional colors retain the palette algorithm, with the dark background aligned to Container `#181818`.
 
 ---
 Title: Data Display
@@ -4674,6 +4754,13 @@ In the Exploration channel, we will publicly share the design patterns we are re
 [Feedback](https://www.yuque.com/antdesign/topics) | [Alibaba Internal Feedback](https://yuque.antfin-inc.com/ui-assets/topics)
 
 ---
+Title: Design specification
+URL: https://www.ylib.design/guide/spec/introduce.md
+---
+
+Sue Design organizes information with neutrals and uses brand blue for actions, focus and selection. Components retain the antd-style token API. Foundation serves custom Frames, Figma and CSS. Explore color, typography, radius, elevation, motion and dark theme for the specification and live light/dark tokens.
+
+---
 Title: Design Values
 URL: https://www.ylib.design/guide/spec/values.md
 ---
@@ -4894,6 +4981,21 @@ Select presentation modes of the information according to its types and complexi
 - [SAP Fiori 2.0: The Object Page —— Part 1: It's History](https://experience.sap.com/skillup/sap-fiori-2-0-the-object-page-part-1-its-history/)
 - [Object Page Floorplan](https://experience.sap.com/fiori-design-web/object-page/)
 - [Principle of Product Display in Supermarkets](https://experience.sap.com/fiori-design-web/object-page/)
+
+---
+Title: Elevation
+URL: https://www.ylib.design/guide/spec/shadow.md
+---
+
+Use a hairline and soft projection to express elevation. `boxShadow` combines hairline + overlay; secondary combines hairline + two projection layers; tertiary and Card combine hairline + 100 + card.
+
+## Light and dark elevation
+
+Dark elevation uses black projections and a white .12 hairline. `colorShadow` controls the projection; hairline color follows background brightness independently of text color.
+
+Foundation CSS uses a 1px hairline, reduced to .5px at 1.5dppx. Runtime shadows use a deterministic 1px width. Check arrow seams and doubled edges on bordered components.
+
+<SpecTokens group="elevation" />
 
 ---
 Title: Empty Status
@@ -5261,101 +5363,6 @@ The feedback floating layer triggered by an operation is located at the center o
 > Note: Avoid displaying unnecessary reminders except it fails. Dialog is a strong feedback mechanism that is only needed when passing on very important and actionable information.
 
 ---
-Title: Font
-URL: https://www.ylib.design/guide/spec/font.md
----
-
-The font system is one of the most foundational parts of any interface design.
-
-Text is a major channel for users to understand application content and complete their work, and a well designed font system will greatly enhance the user's reading experience and work efficiency. The Sue Design typography system is based on the design principle of "dynamic order" combined with the law of natural logarithm and temperament. We strongly recommend it since it has been verified by a large number of Ant products. While defining the font system for a visual system, we propose to start from the following five aspects:
-
-1. Font Family
-2. Base Font Size
-3. Font Scale & Line Height
-4. Font Weight
-5. Font Color
-
----
-
-## Font Family
-
-In order to implement a good font system, the first thing is to choose an appropriate font family. Sue Design prefers the system default font family and then also provides a set of alternative font libraries to maintain readability for screens on different platforms and browsers and to make sure it's always user friendly, stable and professional to end user.
-
-```css
-@font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
-  'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
-  'Noto Color Emoji';
-```
-
-> References: https://www.smashingmagazine.com/2015/11/using-system-ui-fonts-practical-guide/ and https://markdotto.com/blog/github-system-fonts/
-
-In addition, in many applications, numbers often need to be displayed vertically. We recommend setting the CSS property `font-variant-numeric` to `tabular-nums` to use [tabular figures](https://www.fonts.com/content/learning/fontology/level-3/numbers/proportional-vs-tabular-figures).
-
-> References：https://stackoverflow.com/questions/32660748/how-to-use-apples-new-san-francisco-font-on-a-webpage#comment78509178_32660790
-
-## Base Font Size
-
-We have updated Sue Design's base font size from the original 12 to 14 to ensure the best user reading efficiency on most common monitors based on display screen reading distance (50 cm) and optimal reading angle (0.3).
-
-<div style="text-align:center;margin:40px 0;">
-  <img width="600" src="https://gw.alipayobjects.com/zos/rmsportal/yriUFbqOPtVniYYiikfb.png">
-</div>
-
-## Font Scale & Line Height
-
-The font scale and line height determine the beauty of the dynamics and order of a font system. Font scale refers to a series of font with different sizes. Line height can be understood as an invisible box wrapped outside the font.
-
-<div style="text-align:center;margin:40px 0;">
-  <img width="600" src="https://gw.alipayobjects.com/zos/rmsportal/xpykKKFJQorFJltdXkie.png">
-</div>
-
-Sue Design was inspired by the pentatonic scale and natural law to define 10 different font sizes and corresponding line heights.
-
-<ImagePreview>
-<img src="https://gw.alipayobjects.com/zos/rmsportal/iFjgfIBExksqCqGMwUlw.png" />
-</ImagePreview>
-
-In Sue Design's visual system, our recommended base font size is 14, and its corresponding line height is 22. The choice of the rest of the font scale can be freely defined according to the specific circumstances. It is recommended that in a design system (except for display pages), the choice of font scale should be controlled within 3 to 5 types, and the principle of restraint should be maintained.
-
-## Font Weight
-
-The choice of font weight is also based on the principles of order, stability, and restraint. In most cases, just regular(400) and medium(500) should be enough. In the case of bold English words, semibold(600) could be used.
-
-<div class="font-samples">
-	<div>
-	  <img src="https://gw.alipayobjects.com/zos/rmsportal/orIVrEOZIpjMbqZGiXEi.png" />
-	</div>
-	<div>
-  	<img src="https://gw.alipayobjects.com/zos/rmsportal/sasWhUzTGjlZKftukraH.png" />
-	</div>
-	<div>
-  	<img src="https://gw.alipayobjects.com/zos/rmsportal/QqxifAZlISrSUwnlonyx.png" />
-	</div>
-</div>
-
-<style>
-.font-samples {
-  display: flex;
-}
-</style>
-
-## Font Color
-
-<ImagePreview>
-  <TokenCompare tokenNames="colorTextHeading|colorText|colorTextSecondary|colorTextDisabled|colorBorder|colorSplit|colorBgLayout"></TokenCompare>
-</ImagePreview>
-
-Text will be difficult to read if it is too close to the background color. To achieve barrier-free design, we follow the WCAG standard, which maintains an AAA level of contrast ratio, i.e. 7:1 or more between body text, title, and background color.
-
-## Advanced Tips
-
-The construction of the font system is the first step to achieve "the beauty of dynamic order". In practical design, we have three more advanced tips:
-
-1. **Establish a systematic design thinking:** In the UI design of the same system, a systematic design thinking should be established first. The primary, secondary, auxiliary, title, display, and other types of fonts are planned in a unified manner. And then make any necessary fine tuning according to the specific situation. The establishment of a systematic design approach helps to increase the consistency of horizontal font landing, improve the cost-effectiveness of font uses, and avoid unnecessary style waste.
-1. **Less is more:** Visual design should be achieved with as few styles as possible. Avoid meaningless use of large numbers of font scales, colors, and font weight to emphasize visual or contrast relationships.
-1. **Try to make font scale dance like a note:** When you need to expand any gap, you can try to choose the different sizes of the font from the font scale table, which will create a subtle rhythm between the word scales.
-
----
 Title: Form Page
 URL: https://www.ylib.design/guide/spec/research-form.md
 ---
@@ -5620,98 +5627,6 @@ The determination of which layout method to use is similar to the [Detail Page](
 ### External Reference
 
 - [Label Placement in Forms](https://www.uxmatters.com/mt/archives/2006/07/label-placement-in-forms.php)
-
----
-Title: Global Styles
-URL: https://www.ylib.design/guide/spec/colors.md
----
-
-Sue Design interprets the color system into two levels: a system-level color system and a product-level color system.
-
-The system-level color system mainly defines the basic color palette, neutral color palette and data visualization color palette in the design of Ant Financial. The product-level color system is in the specific design process, based on the color of the system to further define the tone of the product in accordance with the requirements and function of the color.
-
----
-
-## Color Model
-
-Sue Design's design team preferred to design with the HSB color model, which makes it easier for designers to have a clear psychological expectation of color when adjusting colors, as well as facilitate communication in teams.
-
-## System-level Color System
-
-Sue Design system-level color system also comes from the "natural" design language. Designers abstract the natural scenes through the capture, combined with the technical gene of Ant Financial, forming a unique 12 colors. Further through a large number of observations, to capture the different colors of natural light under the law of change, with the art of drawing ideas, the 12 colors were derived. The definition of neutral color palette is balanced with readability, aesthetics and usability.
-
-### Base Color Palettes
-
-Sue Design's base color palette totals 120 colors, including 12 primary colors and their derivative colors. These colors can basically include the need for color in background applications design.
-
-<ColorPalettes></ColorPalettes>
-
-Sue Design's color palette also has the ability to further extend. After careful elaboration by designers and programmers, we have come up with a set of color generation tools that combine the natural variation of colors. When there is a need for further color design, designers simply define the primary colors according to certain rules and will get a complete range of derived colors automatically.
-
-### Neutral Color Palette
-
-<Palette direction="horizontal"></Palette>
-
-### Data Visualization Color Palette
-
-Data visualization color palette is based on the basic color palette and neutral color palette, and based on the principle that AntV's "effective, clear, accurate and beautiful". View Palette
-
-### Palette Generation Tool
-
-If the above palettes do not meet your needs, you can choose a main color below, and Sue Design's color generation algorithm will generate a palette for you.
-
-<ColorPaletteTool></ColorPaletteTool>
-
-### Programmatic Usage
-
-We provide JavaScript usage for developers.
-
-```bash
-npm install @sue-design/colors
-```
-
-```js
-import { blue } from '@sue-design/colors';
-
-console.log(blue); // ['#E6F4FF', '#BAE0FF', '#91CAFF', '#69B1FF', '#4096FF', '#1677FF', '#0958D9', '#003EB3', '#002C8C', '#001D66']
-console.log(blue.primary); // '#1677FF'
-```
-
-More APIs: [@sue-design/colors](https://www.npmjs.com/package/@sue-design/colors)
-
----
-
-## Product-level Color System
-
-### Brand Color
-
-<ImagePreview>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*1c74TKxuEW4AAAAAAAAAAABkARQnAQ">
-</ImagePreview>
-
-The brand color is one of the most intuitive visual elements used that is used to embody product characteristics and communicate ideas. When selecting colors, it is important to understand how the brand color is used in the user interface. In the basic color palette to choose the main color, we recommend choosing the color plate from the shallow depth of the sixth color as the main color. Sue Design's brand color comes from blue of the base color palette, it's Hex value is `#1677ff`, application scenarios include: key action point, the operation status, important information highlighting, graphics and other scenes.
-
-### Functional Color
-
-<ImagePreview>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*QY4JRa92gHQAAAAAAAAAAABkARQnAQ">
-</ImagePreview>
-
-Functional color represents a clear message as well as status, such as success, error, failure, reminder, link and so on. Functional color selection need to comply with the user's basic understanding of color. We suggest that the functional colors should be kept as consistent as possible under a set of product systems. Do not have too much customization to interfere with the user's cognitive experience. Sue Design's functional color palette is shown on the right:
-
-### Neutral Color
-
-<ImagePreview>
-  <TokenCompare tokenNames="colorTextHeading|colorText|colorTextSecondary|colorTextDisabled|colorBorder|colorSplit|colorBgLayout"></TokenCompare>
-</ImagePreview>
-
-Neutral color is mainly used in a large part of the text interface, in addition to the background, borders, dividing lines, and other scenes are also very common. Neutral color definition needs to consider the difference between dark background and light background, while incorporating the WCAG 2.0 standard. The neutral color of Sue Design is based on transparency, as shown on the right:
-
----
-
-## Color Application In Enterprise Product Design
-
-In the design of background applications of Ant Financial, our attitude towards color is restrained. Color is used more based on information delivery, operational guidance and interactive feedback purposes. Above these principles that do not undermine operational efficiency and affect the clear communication of information, a rational choice of color is key. Of course, with illustrations and display page can be properly broken this idea.
 
 ---
 Title: Illustrations
@@ -6313,107 +6228,13 @@ Title: Motion
 URL: https://www.ylib.design/guide/spec/motion.md
 ---
 
-> Ant Motion is an animation library based on Sue Design's principles. It is more than just a single library, but also an entire React based solution for modern applications. The goal is to help developers to apply animations in their projects with minimal efforts. Ant Motion provides animations with all levels of granularity - from single action to combination of moves.
+Use enter `(0.19,1,0.22,1)` for appearance, exit `(0.8,0,0.4,1)` for dismissal, and move `(0.65,0,0.35,1)` for positional changes. Foundation durations are basic 150ms and relaxed 300ms; runtime component durations remain 0.1/0.2/0.3s.
 
-Animations bring vividness to interfaces and reinforce user experiences.
+<SpecTokens group="motion" />
 
-## Values of Animations
+## Reduced motion
 
-- **Smooth interactions** - Animations can make user interactions more natural.
-- **Bring vividness** - Animations can attract users' attention and increase users' motivation to interact by bring more vividness.
-- **Define hierarchies** - Animations can define elements' hierarchies and logical relationships in the most intuitive way.
-- **Provide feedbacks** - Animations can reinforce user experiences by providing motional feedbacks.
-
-## Effectiveness of Animations
-
-We can determine if an animation is effective or not from the following two aspects：
-
-- **Justified** - Is this animation necessary? Does this animation help its users to digest the information? An effective animation should not be redundant.
-- **Performant** - Is there any frame loss or lag? An effective animation must be smooth, and must not hurt the overall performance of the product.
-
-## Principles
-
-Different from animations usage in typical front-office applications, animations in enterprise level applications spend a great amount of efforts on reinforcing user interactions and the effectiveness of those interactions. Therefore, we derived three animation design principles from Sue Design's core design language:
-
-```jsx | demo
-/**
- * inline: true
- */
-
-import { Col, Row } from '@sue/design-web-react';
-
-const text = [
-  {
-    title: 'Natural',
-    img: 'https://gw.alipayobjects.com/zos/rmsportal/LyTPSGknLUlxiVdwMWyu.gif',
-    content:
-      'The animation should based on law of nature. This assures the animation is smooth by its nature and intuitive to its users.',
-  },
-  {
-    title: 'Performant',
-    img: 'https://gw.alipayobjects.com/zos/rmsportal/SQOZVQVIossbXpzDmihu.gif',
-    content:
-      'The animation should have a transition time as minimal as possible so that it serves its purpose in the most effective way.',
-  },
-  {
-    title: 'Concise',
-    img: 'https://gw.alipayobjects.com/zos/rmsportal/OkIXkscKxywYLSrilPIf.gif',
-    content:
-      'The animation should be meaningful and justified. An over fancy animation will frustrate its users, and therefore should always be avoided.',
-  },
-];
-
-function Principle() {
-  const childrenToRender = text.map((item) => (
-    <Col key={item.title} sm={24} md={8}>
-      <div className="principle">
-        <div>
-          <img src={item.img} width="80%" />
-        </div>
-        <h4>{item.title}</h4>
-        <p>{item.content}</p>
-      </div>
-    </Col>
-  ));
-  return (
-    <div className="motion-principle-wrapper">
-      <Row gutter={{ md: 32, sm: 0 }} className="principle-wrapper">
-        {childrenToRender}
-      </Row>
-    </div>
-  );
-}
-
-export default Principle;
-```
-
-### Natural
-
-Intuitive animations usually are backed by law of nature. This requires the animations to be smooth so that their users can feel the animations' motion being justified. A natural animation triggers its users with positive user experiences.
-
-<video class="motion-video-min" src="https://gw.alipayobjects.com/os/rmsportal/NTMlQdLIkPjOACXsdRrq.mp4" loop="true"></video>
-
-Take button animation as an example, designers image the button as foliage on water - when you press it and release, the leave will slightly go into the water, and then pop back up, creating ripples around itself.
-
-### Performant
-
-Enterprise level applications require highly effective user interactions. So is their animation design - with a transition time as minimal as possible.
-
-<video class="motion-video-min" src="https://gw.alipayobjects.com/os/rmsportal/wMKeLGnpDxhwfCsBqKNN.mp4" loop="true"></video>
-
-For example, compared to appearing animations, disappearing animations should not attract too much attention from their users. They just need to be concise and clear. Therefore, disappearing animations are configured to swing out with faster velocity and no disappearing delay between each list items - they disappear all at the same time as one unit.
-
-### Concise
-
-Avoid dramatic and complicated animations. A good animation will get the job done instead of frustrating its users.
-
-<video src="https://gw.alipayobjects.com/os/rmsportal/FeUCANmoDRwCSmIcnPNF.mp4" loop="true" class="motion-video-min"></video>
-
-For example, when a user expands a menu, his main focus is on the menu content, not the direction change of the arrow icon on the right. Therefore, the animation doesn't need to be very complicated and distracting; it changes just enough to indicate the transition.
-
-<br />
-
-> For more details, please go to Ant Motion Animation Principles.
+Respect `prefers-reduced-motion` in the application: set ConfigProvider `theme={{ token: { motion: false } }}` when the media query matches, reducing runtime durations to 0s. Disable unnecessary animations and transitions for custom Frames under the same query.
 
 ---
 Title: Navigation
@@ -7264,10 +7085,10 @@ Currently, this problem is waiting for Next.js to give an official solution. The
 
 import React from 'react';
 import { Typography as OriginTypography } from '@sue/design-web-react';
-import type { LinkProps } from '@sue/design-web-react/es/typography/Link';
-import type { ParagraphProps } from '@sue/design-web-react/es/typography/Paragraph';
-import type { TextProps } from '@sue/design-web-react/es/typography/Text';
-import type { TitleProps } from '@sue/design-web-react/es/typography/Title';
+import type { LinkProps } from '@sue/design-web-react/typography/Link';
+import type { ParagraphProps } from '@sue/design-web-react/typography/Paragraph';
+import type { TextProps } from '@sue/design-web-react/typography/Text';
+import type { TitleProps } from '@sue/design-web-react/typography/Title';
 
 const Title = React.forwardRef<HTMLElement, TitleProps & React.RefAttributes<HTMLElement>>(
   (props, ref) => <OriginTypography.Title ref={ref} {...props} />,
@@ -7556,6 +7377,19 @@ To adapt to screens of different sizes, in the horizontal direction, use grid la
 In the inner of a component, the horizontal spacing of elements should differ too.
 
 ---
+Title: Radius
+URL: https://www.ylib.design/guide/spec/radius.md
+---
+
+The default `borderRadius` is 8px. The existing algorithm derives XS 2 / SM 6 / LG 10 / Outer 6. Custom seeds continue to derive their own scale.
+
+## Concentric corners
+
+A 10px dropdown container with 4px inset and 6px item corners stays concentric. Use the foundation 2/4/6/8/10/12/16/20/24/full scale for Frames, and alias/component tokens for components.
+
+<SpecTokens group="radius" />
+
+---
 Title: React Immediately
 URL: https://www.ylib.design/guide/spec/reaction.md
 ---
@@ -7809,352 +7643,6 @@ In addition to basic information like result status and guidance operations, it 
 - [PREDIX Notification and Alert Component Rules](https://www.predix-ui.com/#/design/communication/notifications)
 
 ---
-Title: Shadow
-URL: https://www.ylib.design/guide/spec/shadow.md
----
-
-Shadow originates from the physical phenomenon of reflecting the distance between objects in real life. For the user interface (UI), we often simulate this through element projection to inform the user about the height distance and layer hierarchy between elements.
-
-## Height
-
-Shadows are produced by two surfaces at different levels, and the intensity is determined by the distance between them. Therefore, the height of an object directly affects its shadow. The farther an object is from the ground, the larger and blurrier the shadow becomes. We will divide the system into four UI levels: none, low, medium, and high, each distributed across different height levels, with varying shadow properties.
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*o-OFQK5hJP0AAAAAAAAAAABkARQnAQ" alt="height levels">
-</div>
-
-**Layer 0**: When an object is close to the ground, its shadow overlaps completely with the object itself. In the UI, no shadow value is defined for this layer. For example: input boxes.
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*li3zQbxRuOMAAAAAAAAAAABkARQnAQ" alt="height layer 0">
-</div>
-
-**Layer 1**: When an object appears at the low level, it enters a floating state when manipulated (hovered, clicked, etc). Once the operation is completed or canceled, the hover state feedback disappears, and the object returns to its original level. For example: card hovering.
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*mXnoSI8MWuEAAAAAAAAAAABkARQnAQ" alt="height layer 1">
-</div>
-
-**Layer 2**: When an object appears at the medium level, it expands and follows the relationship with the reference layer. The object opens from elements on the ground and moves with the movement of the elements at that level. For example: dropdown panels.
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*yNOwR6Gqy4MAAAAAAAAAAABkARQnAQ" alt="height layer 2">
-</div>
-
-**Layer 3**: When an object appears at the high level, its movement is independent of other levels. For example: dialog boxes.
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*4pFoR4gWL2oAAAAAAAAAAABkARQnAQ" alt="height layer 3">
-</div>
-
-## Light Source
-
-The direction of a shadow is determined by the relative position of the light source and the object. Assuming the height of the light source remains constant, the distance between the light source and the object, as well as the distance between the object and the shadow, are directly proportional. The further away the light source, the further away the shadow from the object. In the UI, the direction of shadows is typically represented using the `X, Y` coordinates.
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*KgGmQ79c38oAAAAAAAAAAABkARQnAQ" alt="light source">
-</div>
-
-## Shadow Values
-
-As mentioned above, shadows are generated by illumination. The main factors affecting their values are the height of the object and the position of the light source:
-
-1. At different heights, the shadow's color, blur, and area vary. Objects further from the ground produce lighter shadows with higher blur and larger area, while those closer to the ground create darker shadows with lower blur and smaller area.
-
-2. The direction of the projection is primarily determined by the relative position of the light source and the object.
-
-In Sue Design, different shadow directions are used in various contexts:
-
-- Downwards Shadow: mainly used inside components or the components themselves, which is the most common use case.
-- Upwards Shadow: mainly applied to bottom navigation or toolbars, etc.
-- Leftwards Shadow: mainly used in right-side navigation bars, drawer components, or fixed table headers.
-- Rightwards Shadow: mainly used in left-side navigation bars, drawer components, or fixed table headers.
-
-Shadow simulates real-world feedback. To make shadows more realistic, Sue Design adopted a three-layer shadow expression method in version 4.0, making shadows softer and more realistic.
-
-<div>
-<img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*1oijTJh2HEIAAAAAAAAAAABkARQnAQ" alt="shadow value">
-</div>
-
-### Common Shadow Usage Design Table
-
-**Layer One:**
-
-<table>
-  <thead>
-    <tr>
-      <th>Shadow Type</th>
-      <th>Shadow Color (rgba)</th>
-      <th>Direction (X, Y)</th>
-      <th>Blur</th>
-      <th>Spread</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowSpan="3">@shadow-1-up</td>
-      <td>rgba(0, 0, 0, 0.16)</td>
-      <td>0px, -1px</td>
-      <td>2px</td>
-      <td>-2px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>0px, -3px</td>
-      <td>6px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.09)</td>
-      <td>0px, -5px</td>
-      <td>12px</td>
-      <td>4px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-1-down</td>
-      <td>rgba(0, 0, 0, 0.16)</td>
-      <td>0px, 1px</td>
-      <td>2px</td>
-      <td>-2px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>0px, 3px</td>
-      <td>6px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.09)</td>
-      <td>0px, 5px</td>
-      <td>12px</td>
-      <td>4px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-1-left</td>
-      <td>rgba(0, 0, 0, 0.16)</td>
-      <td>-1px, 0px</td>
-      <td>2px</td>
-      <td>-2px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>-3px, 0px</td>
-      <td>6px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.09)</td>
-      <td>-5px, 0px</td>
-      <td>12px</td>
-      <td>4px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-1-right</td>
-      <td>rgba(0, 0, 0, 0.16)</td>
-      <td>1px, 0px</td>
-      <td>2px</td>
-      <td>-2px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>3px, 0px</td>
-      <td>6px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.09)</td>
-      <td>5px, 0px</td>
-      <td>12px</td>
-      <td>4px</td>
-    </tr>
-  </tbody>
-</table>
-
-**Layer Two:**
-
-<table>
-  <thead>
-    <tr>
-      <th>Shadow Type</th>
-      <th>Shadow Color (rgba)</th>
-      <th>Direction (X, Y)</th>
-      <th>Blur</th>
-      <th>Spread</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowSpan="3">@shadow-2-up</td>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>0px, -3px</td>
-      <td>6px</td>
-      <td>-4px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>0px, -6px</td>
-      <td>16px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>0px, -9px</td>
-      <td>28px</td>
-      <td>8px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-2-down</td>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>0px, 3px</td>
-      <td>6px</td>
-      <td>-4px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>0px, 6px</td>
-      <td>16px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>0px, 9px</td>
-      <td>28px</td>
-      <td>8px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-2-left</td>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>-3px, 0px</td>
-      <td>6px</td>
-      <td>-4px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>-6px, 0px</td>
-      <td>16px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>-9px, 0px</td>
-      <td>28px</td>
-      <td>8px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-2-right</td>
-      <td>rgba(0, 0, 0, 0.12)</td>
-      <td>3px, 0px</td>
-      <td>6px</td>
-      <td>-4px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>6px, 0px</td>
-      <td>16px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>9px, 0px</td>
-      <td>28px</td>
-      <td>8px</td>
-    </tr>
-  </tbody>
-</table>
-
-**Layer Three:**
-
-<table>
-  <thead>
-    <tr>
-      <th>Shadow Type</th>
-      <th>Shadow Color (rgba)</th>
-      <th>Direction (X, Y)</th>
-      <th>Blur</th>
-      <th>Spread</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowSpan="3">@shadow-3-up</td>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>0px, -6px</td>
-      <td>16px</td>
-      <td>-8px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>0px, -9px</td>
-      <td>28px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.03)</td>
-      <td>0px, -12px</td>
-      <td>48px</td>
-      <td>16px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-3-down</td>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>0px, 6px</td>
-      <td>16px</td>
-      <td>-8px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>0px, 9px</td>
-      <td>28px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.03)</td>
-      <td>0px, 12px</td>
-      <td>48px</td>
-      <td>16px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-3-left</td>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>-6px, 0px</td>
-      <td>16px</td>
-      <td>-8px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>-9px, 0px</td>
-      <td>28px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.03)</td>
-      <td>-12px, 0px</td>
-      <td>48px</td>
-      <td>16px</td>
-    </tr>
-    <tr>
-      <td rowSpan="3">@shadow-3-right</td>
-      <td>rgba(0, 0, 0, 0.08)</td>
-      <td>6px, 0px</td>
-      <td>16px</td>
-      <td>-8px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.05)</td>
-      <td>9px, 0px</td>
-      <td>28px</td>
-      <td>0px</td>
-    </tr>
-    <tr>
-      <td>rgba(0, 0, 0, 0.03)</td>
-      <td>12px, 0px</td>
-      <td>48px</td>
-      <td>16px</td>
-    </tr>
-  </tbody>
-</table>
-
----
 Title: Stay on the Page
 URL: https://www.ylib.design/guide/spec/stay.md
 ---
@@ -8239,72 +7727,6 @@ It has long been common practice on the Web to turn each step into a separate pa
 </FlexWithImagePreview>
 
 ---
-Title: Sue Design
-URL: https://www.ylib.design/guide/spec/introduce.md
----
-
-<div style="text-align:center;margin:40px 0;">
-  <img src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*P0S-QIRUbsUAAAAAAAAAAABkARQnAQ">
-</div>
-
-Ant Financial has a large number of enterprise-level products. With complex scenarios, designers and developers often need to respond fast due to frequent changes in product demands and concurrent R & D workflow. Many similar contents exist in the process. Through abstraction, we could obtain some stable and highly reusable components and pages.
-
-On the other hand, with the trend of commercialization, more and more enterprise products begin to pursue better user experiences. Under this situation, Ant User-Experience Design Team builds a design system for enterprise products based on four design values of Natural, Certain, Meaningful, and Growing. It aims to uniform the user interface specs and reduce redundancies and excessive production costs, helping product designers to focus on better user experience.
-
----
-
-## Guidelines and Resources
-
-We provide comprehensive design guidelines, best practices, resources, and tools to help designers produce high-quality product prototypes.
-
-- [Design values](/docs/spec/values)
-- [Design patterns](/docs/spec/overview)
-- [Visualization](/docs/spec/visual)
-- [Illustrations](/docs/spec/illustration)
-- [Design resources](/docs/resources)
-- [Sketch toolbox](http://kitchen.alipay.com/)
-- [Articles](/docs/spec/article)
-
-## Front-end Implementation
-
-[React](https://react.dev/) is used to encapsulate a library of components which embody our design language. We welcome the community to implement [our design system](/docs/spec/introduce) in other front-end frameworks of their choice.
-
-- [Sue Design of React](/docs/react/introduce) (official implementation)
-- NG-ZORRO - Sue Design of Angular (community implementation)
-- NG-ZORRO-MOBILE - Sue Design Mobile of Angular (community implementation)
-- [Sue Design of Vue](http://antdv.com) (community implementation)
-- [Sue Design Vue Next](https://www.design.example) (community implementation)
-- [Sue Design Blazor](https://antblazor.com/) (community implementation)
-- [San UI Toolkit for Sue Design](https://ecomfe.github.io/santd) (community implementation)
-- antizer (ClojureScript) (community implementation)
-- AtomUI - Sue Design of Avalonia/.NET (community implementation)
-
-## Who's using Sue Design
-
-- Ant Financial
-- [Alibaba](http://www.alibaba.com/)
-- [Tencent](http://www.tencent.com)
-- [Baidu](http://www.baidu.com)
-- [Koubei](http://www.koubei.com/)
-- [Meituan](http://www.meituan.com)
-- [Didi](http://www.xiaojukeji.com/)
-- [Eleme](https://www.ele.me/)
-- Other Users
-
-> If your company or products use Sue Design, and you'd like to be added to this growing list, click here to leave us a message.
-
-## Words From Community
-
-- Hacker News: [Show HN: Antd – A set of high-quality React components](https://news.ycombinator.com/item?id=13053137)
-- Alligator: [Crafting Beautiful UIs in React Using Sue Design](https://alligator.io/react/beautiful-uis-sue-design/)
-- [Introduction to Sue Design](https://blog.logrocket.com/introduction-to-sue-design/)
-- [Build a React App with Sue Design Principles](https://developer.okta.com/blog/2020/09/16/sue-design-react-app)
-
-## How to Contribute
-
-Contributions to Sue Design on GitHub are welcomed! Whether you have questions, concerns, or suggestions for improving Sue Design - please don't hesitate to reach out to us here.
-
----
 Title: Sue Design of React
 URL: https://www.ylib.design/guide/react/introduce.md
 ---
@@ -8342,7 +7764,7 @@ Following the Sue Design specification, we developed a React UI library `@sue/de
 
 **We recommend using [npm](https://www.npmjs.com/) or [yarn](https://github.com/yarnpkg/yarn/) or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/) to install**, it not only makes development easier, but also allow you to take advantage of the rich ecosystem of Javascript packages and tooling.
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @sue/design-web-react @sue/design-spec --save' yarn='$ yarn add @sue/design-web-react @sue/design-spec' pnpm='$ pnpm install @sue/design-web-react @sue/design-spec --save' bun='$ bun add @sue/design-web-react @sue/design-spec'></InstallDependencies>
 
 If you are in a bad network environment, you can try other registries and tools like [cnpm](https://github.com/cnpm/cnpm).
 
@@ -8426,6 +7848,17 @@ If you'd like to help us improve Sue Design, just create a Pull Request. Feel fr
 For questions on how to use Sue Design, please post questions using the `Q&A` tag.
 
 As always, we encourage experienced users to help those who are not familiar with `Sue Design`!
+
+---
+Title: Typography
+URL: https://www.ylib.design/guide/spec/font.md
+---
+
+Body text remains 14px / 22px, derived by `genFontSizes`. Prefer system fonts with PingFang SC, Hiragino Sans GB and Microsoft YaHei as Chinese fallbacks. Do not apply negative letter spacing to Chinese text.
+
+Code uses ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas and Liberation Mono. Customize `fontFamily` and `fontFamilyCode` instead of writing per-component font stacks.
+
+Use `colorText`, `colorTextSecondary` and `colorTextTertiary` for text hierarchy. Disabled text uses quaternary; placeholders use tertiary. The reset enables font smoothing and disables synthetic weights.
 
 ---
 Title: Use Transition
@@ -9272,9 +8705,9 @@ The App component can only use the token in the `ConfigProvider`, if you need to
 ```tsx
 // Entry component
 import { App } from '@sue/design-web-react';
-import type { MessageInstance } from '@sue/design-web-react/es/message/interface';
-import type { ModalStaticFunctions } from '@sue/design-web-react/es/modal/confirm';
-import type { NotificationInstance } from '@sue/design-web-react/es/notification/interface';
+import type { MessageInstance } from '@sue/design-web-react/message/interface';
+import type { ModalStaticFunctions } from '@sue/design-web-react/modal/confirm';
+import type { NotificationInstance } from '@sue/design-web-react/notification/interface';
 
 let message: MessageInstance;
 let notification: NotificationInstance;
@@ -10791,7 +10224,7 @@ Sue Design will dynamic create React instance by `ReactDOM.render` when call mes
 
 Related issue: #39045
 
-In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web-react/es/locale/en_US'` to make dev and production have the same behavior.
+In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web-react/locale/en_US'` to make dev and production have the same behavior.
 
 ### `prefixCls` priority(The former is covered by the latter) {#faq-prefixcls-priority}
 

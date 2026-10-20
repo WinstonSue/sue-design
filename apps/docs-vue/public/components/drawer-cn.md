@@ -751,7 +751,7 @@ const DescriptionItem = defineComponent({
     <sue-row>
       <sue-col :span="24">
         <DescriptionItem title="Github">
-          <span>ant-design/ant-design</span>
+          <span>sue-design/design-web</span>
         </DescriptionItem>
       </sue-col>
     </sue-row>

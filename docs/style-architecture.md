@@ -4,17 +4,17 @@
 
 | Layer | Package | Responsibility |
 |-------|---------|----------------|
-| Spec SSOT | `@sue/design-spec` | `seedTokens` / alias docs, `reset.css`, optional `tokens.css` |
+| Spec SSOT | `@sue/design-spec` | foundation / seed / light-dark aliases / component contracts, `reset.css`, optional `tokens.css` |
 | Web implementation | `@sue/design-web-vue` / `@sue/design-web-react` | CSS-in-JS component styles + `dist/sue.css` extract |
 | Consumers | `apps/docs-*`, business apps | Import package paths only; never commit generated CSS |
 
 ```text
 @sue/design-spec
-  ├── spec-assets/tokens.ts      (seed SSOT)
+  ├── spec-assets/{foundation,tokens}.ts (SSOT)
   ├── spec-assets/reset.css
   └── spec-assets/tokens.css     (@generated)
         │
-        ├── seedTokens.generated.ts → design-web-vue / design-web-react seed.ts
+        ├── {seedTokens,foundation}.generated.ts → design-web-vue / design-web-react seed.ts
         │
 @sue/design-web-*  build:style → dist/sue.css
         │
@@ -100,7 +100,16 @@ Docs apps run `build:style` in `predev` / `prebuild` so `dist/sue.css` exists be
 
 ## Token flow
 
-1. Edit `packages/design-spec/spec-assets/tokens.ts` (`source: "design-spec"`).
-2. Run `generate:web-seed` (writes `seedTokens.generated.ts` + `tokens.css`).
-3. Web `seed.ts` spreads `specSeedTokens` + package-local preset colors (React may keep `pink`).
-4. `design-spec:validate --check` fails on drift.
+1. Edit `spec-assets/foundation.ts` (gray, alpha, neutral parameters, elevation, radius, motion, controls) and `tokens.ts` (seed and semantic mirrors).
+2. Run `generate:web-seed`: writes seedTokens.generated.ts and foundation.generated.ts in both frameworks, plus tokens.css. Foundation generated data includes neutralPalette, gray and shadowLayers with role/light/dark alpha. Do not edit generated files.
+3. Runtime derives custom seed backgrounds/text with neutralPalette percentages. Shadow geometry/composition comes from foundation, projections use colorShadow, and hairlines select black/white from background brightness.
+4. React/Vue `spec-contract.test.ts` compare getDesignToken light/dark with the same alias mirrors and component factories with componentTokens. CSS spellings are normalized; numbers retain runtime precision. Mirrors document supported defaults, not the complete runtime API.
+5. tokens.css contains `:root, [data-theme="light"]`, `[data-theme="dark"]` and a high resolution hairline block. Foundation variables use --sue-gray/alpha/radius/elevation/motion/control names; alias variables retain runtime naming. Pair data-theme with defaultAlgorithm/darkAlgorithm.
+6. Run `generate:design-md` for docs-react/public/design.md. `design-spec:validate` checks structure, references, generated framework files, CSS and design.md for drift.
+7. Standard components use semantic aliases and component tokens; custom Frames/Figma may use foundation. Fixed foundation grays are not modified by runtime seed overrides.
+
+## Visual compatibility
+
+Visual default changes in 0.x receive a minor bump for design-spec and both framework packages (0.2.0). Skill packages with changed content also receive a minor bump. Preserve runtime token names, Sue blue, functional color algorithms, body line heights and control heights. Migration overrides live in `docs/reliability/MIGRATION.zh-CN.md` and theme customization guides.
+
+Foundation numerical reference: [openai/apps-sdk-ui](https://github.com/openai/apps-sdk-ui). Sue uses its own token names, schema and generation pipeline.

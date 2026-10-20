@@ -26,6 +26,7 @@ export default defineConfig({
   resolve: {
     dedupe: ['react', 'react-dom', '@ant-design/cssinjs', '@ant-design/cssinjs-utils'],
     alias: [
+      { find: /^@sue\/design-spec$/, replacement: path.resolve(baseUrl, '../../packages/design-spec/src/index.ts') },
       { find: '@', replacement: path.resolve(baseUrl, 'src') },
       { find: '@ant-design/cssinjs', replacement: cssinjsEntry },
       { find: '@ant-design/cssinjs-utils', replacement: cssinjsUtilsEntry },

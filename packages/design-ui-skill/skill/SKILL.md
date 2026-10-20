@@ -53,3 +53,7 @@ description: Sue Design 设计稿生成 skill。Use when 需要把产品意图�
 - 新增引用必须使用资产中声明的键（例如 `colorPrimary`、`borderRadius`、`controlHeight`、`Button.defaultBg`）。
 - 全局 token 使用 camelCase；组件 token 使用 `ComponentName.tokenKey`。
 - 历史本地命名（例如 `color.brand.primary`、`spacing.sm`、`radius.md`）已废弃，仅用于迁移映射提示，不应继续写入新规范。
+
+## Foundation 使用边界
+
+基础资产位于 `packages/design-spec/spec-assets/foundation.ts`，包括 gray、alpha、neutralPalette、radiusScale、elevation、shadow、motion、control。标准组件继续使用 alias/component token；自定义 Frame 才使用 foundation。亮/暗主题读取对应基础色阶与 alpha，暗色 alias 为 aliasTokens 合并 darkAliasTokens；不得机械反相。字体保持 14/22，中文不使用负字距。圆角、层级与 reduced-motion 规则见 tokens 子 skill。

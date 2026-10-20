@@ -3,24 +3,6 @@
 > 本文档对齐 `@sue/design-web-vue` 变更节奏；React 包为 `@sue/design-web-react`。
 
 
-## 0.1.0
-
-发布时间：2026-10-10
-
-### Breaking Changes
-
-- 根入口移除 `Grid`。请改用 `Row`、`Col` 和 `useBreakpoint`。`SueIcon` 仍是 Vue 与 React 的共享导出。
-- `tokens.css` 变量名与单位见 `docs/reliability/tokens-css-renames.md`。
-- `@sue/design-spec` 根入口发布编译产物。
-
-### 修复项
-
-- 静态 CSS 恢复 DatePicker、TimePicker、Calendar 及弹层；必需组件提取失败会中断构建。
-- Drawer 提前销毁不再留下容器或遮罩。
-- EditableText `level={6}` 输出 `h6`。
-- Sider 默认折叠控件可键盘操作，Splitter 分隔条可用方向键调整尺寸。
-- `boxShadowTertiary` 与规范对齐，自定义主色和暗色主题仍走动态推导。
-
 ## Unreleased
 
 ### Breaking Changes

@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { useMemo } from 'react'
 import { Anchor } from '@sue/design-web-react'
+import { SpecTokens } from './SpecTokens'
 import { CodeDemo } from './CodeDemo'
 import { ComponentTokenTable } from './ComponentTokenTable'
 import { ComponentOverview } from './ComponentOverview'
@@ -30,6 +31,7 @@ function parseAttrs(attrStr: string): Record<string, string> {
 }
 
 type Marker =
+  | { kind: 'spec'; index: number; length: number; attrs: Record<string, string> }
   | { kind: 'demo'; index: number; length: number; attrs: Record<string, string>; inner: string }
   | { kind: 'token'; index: number; length: number; attrs: Record<string, string> }
   | { kind: 'overview'; index: number; length: number }
@@ -81,6 +83,11 @@ function collectMarkers(html: string): Marker[] {
       attrs: parseAttrs(im[1] || im[3] || ''),
     })
   }
+  const specRe = /<SpecTokens\b([^>]*?)(?:\/\s*>|>[\s\S]*?<\/SpecTokens>)/gi
+  let sm: RegExpExecArray | null
+  while ((sm = specRe.exec(html)) !== null) {
+    markers.push({ kind: 'spec', index: sm.index, length: sm[0].length, attrs: parseAttrs(sm[1] || '') })
+  }
   markers.sort((a, b) => a.index - b.index)
   return markers
 }
@@ -128,6 +135,9 @@ function renderHtmlChunk(html: string, keyPrefix: string): ReactNode[] {
           component={marker.attrs.component}
         />,
       )
+    }
+    else if (marker.kind === 'spec') {
+      nodes.push(<SpecTokens key={`${keyPrefix}-spec-${i}`} group={marker.attrs.group || ''} />)
     }
     else if (marker.kind === 'overview') {
       nodes.push(<ComponentOverview key={`${keyPrefix}-overview-${i}`} />)
