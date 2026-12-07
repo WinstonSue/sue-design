@@ -2,14 +2,20 @@
 
 exports[`renders components/image/demo/basic.tsx correctly 1`] = `
 <div
+  aria-label="basic"
   class="sue-image css-var-test-id sue-image-css-var"
+  role="button"
   style="width: 200px;"
+  tabindex="0"
 >
   <img
     alt="basic"
     class="sue-image-img"
     src="/demo/placeholder.svg"
     width="200"
+  />
+  <div
+    class="sue-image-cover sue-image-cover-center"
   />
 </div>
 `;
@@ -121,8 +127,11 @@ exports[`renders components/image/demo/controlled-preview.tsx correctly 1`] = `
 
 exports[`renders components/image/demo/fallback.tsx correctly 1`] = `
 <div
+  aria-label="basic image"
   class="sue-image css-var-test-id sue-image-css-var"
+  role="button"
   style="width: 200px; height: 200px;"
+  tabindex="0"
 >
   <img
     alt="basic image"
@@ -131,6 +140,9 @@ exports[`renders components/image/demo/fallback.tsx correctly 1`] = `
     src="error"
     style="height: 200px;"
     width="200"
+  />
+  <div
+    class="sue-image-cover sue-image-cover-center"
   />
 </div>
 `;
@@ -396,8 +408,11 @@ exports[`renders components/image/demo/placeholder.tsx correctly 1`] = `
         </span>
       </button>
       <div
+        aria-label="basic image"
         class="sue-image css-var-test-id sue-image-css-var"
+        role="button"
         style="width: 200px; height: 200px; border-radius: 10px;"
+        tabindex="0"
       >
         <img
           alt="basic image"
@@ -415,6 +430,10 @@ exports[`renders components/image/demo/placeholder.tsx correctly 1`] = `
             style="width: 100%; height: 100%; background: rgba(255, 255, 255, 0.3); border-radius: 10px;"
           />
         </div>
+        <div
+          class="sue-image-cover sue-image-cover-center"
+          style="border-radius: 10px;"
+        />
       </div>
     </div>
     <div
@@ -468,8 +487,11 @@ exports[`renders components/image/demo/placeholder.tsx correctly 1`] = `
 exports[`renders components/image/demo/preview-group.tsx correctly 1`] = `
 [
   <div
+    aria-label="svg image"
     class="sue-image css-var-test-id sue-image-css-var"
+    role="button"
     style="width: 200px;"
+    tabindex="0"
   >
     <img
       alt="svg image"
@@ -477,10 +499,16 @@ exports[`renders components/image/demo/preview-group.tsx correctly 1`] = `
       src="/demo/logo.svg"
       width="200"
     />
+    <div
+      class="sue-image-cover sue-image-cover-center"
+    />
   </div>,
   <div
+    aria-label="svg image"
     class="sue-image css-var-test-id sue-image-css-var"
+    role="button"
     style="width: 200px;"
+    tabindex="0"
   >
     <img
       alt="svg image"
@@ -488,20 +516,29 @@ exports[`renders components/image/demo/preview-group.tsx correctly 1`] = `
       src="/demo/logo-alt.svg"
       width="200"
     />
+    <div
+      class="sue-image-cover sue-image-cover-center"
+    />
   </div>,
 ]
 `;
 
 exports[`renders components/image/demo/preview-group-visible.tsx correctly 1`] = `
 <div
+  aria-label="webp image"
   class="sue-image css-var-test-id sue-image-css-var"
+  role="button"
   style="width: 200px;"
+  tabindex="0"
 >
   <img
     alt="webp image"
     class="sue-image-img"
     src="/demo/photo-1.svg"
     width="200"
+  />
+  <div
+    class="sue-image-cover sue-image-cover-center"
   />
 </div>
 `;
@@ -531,8 +568,11 @@ exports[`renders components/image/demo/style-class.tsx correctly 1`] = `
   class="sue-flex css-var-test-id sue-flex-gap-medium"
 >
   <div
+    aria-label="Example image"
     class="sue-image css-var-test-id sue-image-css-var acss-1tjmp0k"
+    role="button"
     style="width: 160px;"
+    tabindex="0"
   >
     <img
       alt="Example image"
@@ -540,6 +580,9 @@ exports[`renders components/image/demo/style-class.tsx correctly 1`] = `
       src="/demo/placeholder.svg"
       style="border-radius: 4px;"
       width="160"
+    />
+    <div
+      class="sue-image-cover sue-image-cover-center"
     />
   </div>
   <div
@@ -566,8 +609,11 @@ exports[`renders components/image/demo/style-class.tsx correctly 1`] = `
 exports[`renders components/image/demo/toolbarRender.tsx correctly 1`] = `
 [
   <div
+    aria-label="image-0"
     class="sue-image css-var-test-id sue-image-css-var"
+    role="button"
     style="width: 200px;"
+    tabindex="0"
   >
     <img
       alt="image-0"
@@ -575,16 +621,25 @@ exports[`renders components/image/demo/toolbarRender.tsx correctly 1`] = `
       src="/demo/logo.svg"
       width="200"
     />
+    <div
+      class="sue-image-cover sue-image-cover-center"
+    />
   </div>,
   <div
+    aria-label="image-1"
     class="sue-image css-var-test-id sue-image-css-var"
+    role="button"
     style="width: 200px;"
+    tabindex="0"
   >
     <img
       alt="image-1"
       class="sue-image-img"
       src="/demo/logo-alt.svg"
       width="200"
+    />
+    <div
+      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
 ]
