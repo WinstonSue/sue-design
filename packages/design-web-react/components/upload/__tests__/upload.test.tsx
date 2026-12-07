@@ -3,7 +3,7 @@ import type { UploadRequestOption } from '@rc-component/upload';
 import { produce } from 'immer';
 import cloneDeep from 'lodash/cloneDeep';
 
-import type { RcFile, UploadFile, UploadProps } from '..';
+import type { RcFile, UploadChangeParam, UploadFile, UploadProps } from '..';
 import Upload from '..';
 import { resetWarned } from '../../_util/warning';
 import mountTest from '../../../tests/shared/mountTest';
@@ -149,7 +149,7 @@ describe('Upload', () => {
     expect(done).toHaveBeenCalled();
   });
 
-  it('should not stop upload when return value of beforeUpload is false', (done: any) => {
+  it('reports the selected file without uploading when beforeUpload returns false', async () => {
     const fileList = [
       {
         uid: 'bar',
@@ -160,17 +160,13 @@ describe('Upload', () => {
       type: 'image/png',
     });
     const data = jest.fn();
+    const onChange = vi.fn<[UploadChangeParam], void>();
     const props: UploadProps = {
       action: 'http://upload.com',
       fileList,
       beforeUpload: () => false,
       data,
-      onChange: ({ file, fileList: updatedFileList }) => {
-        expect(file instanceof File).toBe(true);
-        expect(updatedFileList.map((f) => f.name)).toEqual(['bar.png', 'foo.png']);
-        expect(data).not.toHaveBeenCalled();
-        done();
-      },
+      onChange,
     };
 
     const { container: wrapper } = render(
@@ -182,18 +178,23 @@ describe('Upload', () => {
     fireEvent.change(wrapper.querySelector('input')!, {
       target: { files: [mockFile] },
     });
+    await waitFakeTimer();
+
+    expect(onChange).toHaveBeenCalledTimes(1);
+    const [{ file, fileList: updatedFileList }] = onChange.mock.calls[0];
+    expect(file).toBeInstanceOf(File);
+    expect(updatedFileList.map((item) => item.name)).toEqual(['bar.png', 'foo.png']);
+    expect(data).not.toHaveBeenCalled();
   });
 
-  it('should not stop upload when return value of beforeUpload is not false', (done: any) => {
+  it('starts an upload when beforeUpload returns undefined', async () => {
     const data = jest.fn();
+    const onChange = vi.fn<[UploadChangeParam], void>();
     const props = {
       action: 'http://upload.com',
       beforeUpload() {},
       data,
-      onChange: () => {
-        expect(data).toHaveBeenCalled();
-        done();
-      },
+      onChange,
     };
 
     const { container: wrapper } = render(
@@ -204,9 +205,16 @@ describe('Upload', () => {
 
     fireEvent.change(wrapper.querySelector('input')!, {
       target: {
-        files: [{ file: 'foo.png' }],
+        files: [new File(['foo'], 'foo.png', { type: 'image/png' })],
       },
     });
+    await waitFakeTimer();
+
+    expect(data).toHaveBeenCalledTimes(1);
+    expect(onChange).toHaveBeenNthCalledWith(1, expect.objectContaining({
+      file: expect.objectContaining({ name: 'foo.png', status: 'uploading' }),
+    }));
+    expect(data.mock.invocationCallOrder[0]).toBeLessThan(onChange.mock.invocationCallOrder[0]);
   });
 
   it('should contain input file control if upload button is hidden', () => {

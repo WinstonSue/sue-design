@@ -88,7 +88,8 @@ describe('message.hooks', () => {
     expect(document.querySelector('.hook-test-result')!.textContent).toBe('bamboo');
   });
 
-  it('should work with onClose', (done: any) => {
+  it('should work with onClose', async () => {
+    const onClose = vi.fn();
     const Demo = () => {
       const [api, holder] = message.useMessage();
       return (
@@ -96,7 +97,7 @@ describe('message.hooks', () => {
           <button
             type="button"
             onClick={() => {
-              api.open({ content: 'amazing', duration: 1, onClose: done });
+              api.open({ content: 'amazing', duration: 1, onClose });
             }}
           >
             test
@@ -109,10 +110,12 @@ describe('message.hooks', () => {
     const { container } = render(<Demo />);
     fireEvent.click(container.querySelector('button')!);
 
-    triggerMotionEnd();
+    await triggerMotionEnd();
+    expect(onClose).toHaveBeenCalledOnce();
   });
 
-  it('should work with close promise', (done: any) => {
+  it('should work with close promise', async () => {
+    const onClose = vi.fn();
     const Demo = () => {
       const [api, holder] = message.useMessage();
       return (
@@ -120,9 +123,7 @@ describe('message.hooks', () => {
           <button
             type="button"
             onClick={() => {
-              api.open({ content: 'good', duration: 1 }).then(() => {
-                done();
-              });
+              api.open({ content: 'good', duration: 1 }).then(onClose);
             }}
           >
             test
@@ -135,7 +136,8 @@ describe('message.hooks', () => {
     const { container } = render(<Demo />);
     fireEvent.click(container.querySelector('button')!);
 
-    triggerMotionEnd();
+    await triggerMotionEnd();
+    expect(onClose).toHaveBeenCalledOnce();
   });
 
   it('should work with hide', async () => {
