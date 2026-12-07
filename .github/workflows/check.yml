@@ -36,11 +36,17 @@ jobs:
       - run: pnpm exec playwright install --with-deps chromium firefox webkit
         working-directory: packages/design-web-react
       - run: pnpm run build
+        id: build
+      # Report all independent checks after a successful build, even when another check fails.
       - run: pnpm run typecheck
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
       - run: pnpm run test
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
       - run: pnpm run test:browser
+        id: browser
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
       - name: Upload browser failure diagnostics
-        if: failure()
+        if: failure() && steps.browser.outcome == 'failure'
         uses: actions/upload-artifact@v7
         with:
           name: browser-results-node-${{ matrix.node }}-attempt-${{ github.run_attempt }}
@@ -48,7 +54,9 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
       - run: pnpm run skill:validate
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
       - run: pnpm run test:cli:pack
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         env:
           SUE_ACCEPTANCE_ARTIFACTS: ${{ runner.temp }}/sue-acceptance
       - name: Verify release tarballs with the registry consumer
