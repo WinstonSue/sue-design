@@ -41,6 +41,7 @@ bun.lock*
 .pnpm-store
 components/**/*.js
 components/**/*.jsx
+!components/mentions/core/Mentions.js
 !components/**/__tests__/**/*.js
 !components/**/__tests__/**/*.js.snap
 /.history

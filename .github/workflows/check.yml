@@ -2,7 +2,16 @@ name: check
 
 on:
   push:
+    branches: ['**']
   pull_request:
+  workflow_call:
+    inputs:
+      upload_release_tarballs:
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
 
 jobs:
   quality:
@@ -13,22 +22,46 @@ jobs:
       matrix:
         node: ['22', '24']
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@v6
         with:
           version: 9.7.0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node }}
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec playwright install --with-deps chromium firefox webkit
         working-directory: packages/design-web-react
+      - run: pnpm run build
       - run: pnpm run typecheck
       - run: pnpm run test
       - run: pnpm run test:browser
+      - name: Upload browser failure diagnostics
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: browser-results-node-${{ matrix.node }}-attempt-${{ github.run_attempt }}
+          path: packages/design-web-react/test-results/
+          retention-days: 7
+          if-no-files-found: ignore
       - run: pnpm run skill:validate
-      - run: pnpm run build
+      - run: pnpm run test:cli:pack
+        env:
+          SUE_ACCEPTANCE_ARTIFACTS: ${{ runner.temp }}/sue-acceptance
+      - name: Verify release tarballs with the registry consumer
+        if: inputs.upload_release_tarballs && matrix.node == '22'
+        run: node scripts/acceptance/consume-registry.mjs --archives "$RUNNER_TEMP/sue-acceptance"
+      - name: Upload verified release tarballs
+        if: inputs.upload_release_tarballs && matrix.node == '22'
+        uses: actions/upload-artifact@v7
+        with:
+          name: npm-release-tarballs
+          path: ${{ runner.temp }}/sue-acceptance/*.tgz
+          if-no-files-found: error
+          overwrite: true
 
   consume:
     name: esm node ${{ matrix.node }}
@@ -38,17 +71,22 @@ jobs:
       matrix:
         node: ['18', '20', '22', '24']
     steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@v6
         with:
           version: 9.7.0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm run build
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node }}
       - run: node scripts/acceptance/consume-tarballs.mjs
+        env:
+          # The packages are already built on Node 22.
+          npm_config_ignore_scripts: 'true'
