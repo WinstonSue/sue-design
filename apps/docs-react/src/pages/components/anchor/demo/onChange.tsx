@@ -1,5 +1,5 @@
 import React from 'react';
-import { Anchor } from '@sue/design-web-react';
+import { Anchor } from '@w-sue/design-web-react';
 
 const onChange = (link: string) => {
   console.log('Anchor:OnChange', link);

@@ -14,6 +14,9 @@ import type {
 export type MenuTheme = 'light' | 'dark';
 
 export interface MenuContextProps {
+  closeSubMenu?: (key: string) => void;
+  openKeys?: string[];
+  mode?: string;
   prefixCls: string;
   inlineCollapsed: boolean;
   direction?: DirectionType;

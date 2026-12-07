@@ -5,6 +5,8 @@ exports[`table > should match snapshot 1`] = `
   class="css-var-root sue-table-css-var sue-table-wrapper"
   data-allow-mismatch="true"
 >
+  
+  <!--teleport start-->
   <div
     aria-busy="false"
     aria-live="polite"
@@ -115,5 +117,7 @@ exports[`table > should match snapshot 1`] = `
       
     </div>
   </div>
+  <!--teleport end-->
+  
 </div>
 `;

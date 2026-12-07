@@ -1,6 +1,6 @@
 import React from 'react';
-import { AutoComplete, Flex } from '@sue/design-web-react';
-import type { AutoCompleteProps, GetProp } from '@sue/design-web-react';
+import { AutoComplete, Flex } from '@w-sue/design-web-react';
+import type { AutoCompleteProps, GetProp } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

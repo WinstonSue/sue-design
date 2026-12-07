@@ -1,9 +1,12 @@
 import type { TooltipRef } from '..'
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { ref } from 'vue'
+import { enableAutoUnmount } from '@vue/test-utils'
 import Tooltip from '..'
 import ConfigProvider from '../../config-provider'
 import { mount, waitFakeTimer } from '/@tests/utils'
+
+enableAutoUnmount(afterEach)
 
 describe('tooltip.Unique', () => {
   let originOffsetParentDescriptor: PropertyDescriptor | undefined

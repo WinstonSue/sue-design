@@ -1,6 +1,6 @@
 import type { GetContainer } from '../../_util/core/PortalWrapper'
 import type { VueNode } from '../../_util/core/type'
-import type { CSSProperties } from 'vue'
+import type { AriaAttributes, CSSProperties } from 'vue'
 
 export type SemanticName = 'header' | 'body' | 'footer' | 'container' | 'title' | 'wrapper' | 'mask' | 'close'
 
@@ -14,7 +14,10 @@ export interface ClosableType {
   afterClose?: () => any
 }
 
+export type DialogAria = Pick<AriaAttributes, 'aria-label' | 'aria-labelledby' | 'aria-describedby'>
+
 export interface IDialogPropTypes {
+  dialogAria?: DialogAria
   className?: string
   keyboard?: boolean
   style?: CSSProperties

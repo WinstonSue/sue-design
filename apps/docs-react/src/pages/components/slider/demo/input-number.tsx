@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { InputNumberProps } from '@sue/design-web-react';
-import { Col, InputNumber, Row, Slider, Space } from '@sue/design-web-react';
+import type { InputNumberProps } from '@w-sue/design-web-react';
+import { Col, InputNumber, Row, Slider, Space } from '@w-sue/design-web-react';
 
 const IntegerStep: React.FC = () => {
   const [inputValue, setInputValue] = useState(1);

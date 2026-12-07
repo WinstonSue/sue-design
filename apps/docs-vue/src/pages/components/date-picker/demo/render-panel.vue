@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { DatePicker } from '@sue/design-web-vue'
+import { DatePicker } from '@w-sue/design-web-vue'
 
 const InternalDatePicker = DatePicker._InternalPanelDoNotUseOrYouWillBeFired
 </script>

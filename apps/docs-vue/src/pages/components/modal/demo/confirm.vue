@@ -9,7 +9,7 @@ Use `confirm()` to show a confirmation modal dialog. Let onCancel/onOk function 
 <script setup lang="ts">
 
 import { CircleAlert } from '@lucide/vue'
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const confirm = Modal.confirm

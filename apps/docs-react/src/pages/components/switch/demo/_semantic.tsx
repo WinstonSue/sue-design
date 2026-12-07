@@ -1,5 +1,5 @@
 import React from 'react';
-import { Switch } from '@sue/design-web-react';
+import { Switch } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

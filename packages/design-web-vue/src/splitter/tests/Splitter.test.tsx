@@ -247,6 +247,7 @@ describe('splitter', () => {
           onOffsetStart,
           onOffsetUpdate: vi.fn(),
           onOffsetEnd: vi.fn(),
+          onKeyboardResize: vi.fn(),
           onCollapse: vi.fn(),
         },
       }))

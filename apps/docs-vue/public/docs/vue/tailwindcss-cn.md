@@ -10,38 +10,38 @@
 </template>
 ```
 
-如果你希望在 `@sue/design-web-vue` 项目中继续使用 Tailwind CSS，同时让工具类和 Sue Design 的设计 Token 保持一致，可以使用 `@sue/design-web-vue/tailwind`。
+如果你希望在 `@w-sue/design-web-vue` 项目中继续使用 Tailwind CSS，同时让工具类和 Sue Design 的设计 Token 保持一致，可以使用 `@w-sue/design-web-vue/tailwind`。
 
-这个插件会把 Sue Design 的 CSS 变量映射到 Tailwind 的主题系统中，让你在使用 `bg-primary`、`shadow-card`、`text-h1` 这类类名时，仍然能跟随 `@sue/design-web-vue` 的运行时主题变化。
+这个插件会把 Sue Design 的 CSS 变量映射到 Tailwind 的主题系统中，让你在使用 `bg-primary`、`shadow-card`、`text-h1` 这类类名时，仍然能跟随 `@w-sue/design-web-vue` 的运行时主题变化。
 
 ## 版本兼容
 
-`@sue/design-web-vue/tailwind` 跟随 `@sue/design-web-vue` 一起演进，请按下表选择匹配的版本：
+`@w-sue/design-web-vue/tailwind` 跟随 `@w-sue/design-web-vue` 一起演进，请按下表选择匹配的版本：
 
-| `@sue/design-web-vue` 版本 | `@sue/design-web-vue/tailwind` 版本 | 说明 |
+| `@w-sue/design-web-vue` 版本 | `@w-sue/design-web-vue/tailwind` 版本 | 说明 |
 | --- | --- | --- |
 | `>=1.3.0` | `^1.1.0` | 当前推荐版本。padding / margin token 与 1.3.0 对齐（移除了 `p-xxl`、`p-xxxl`、`m-xxxl`），并新增 `primary-text`、`success-bg-hover`、`text-placeholder`、`bg-solid` 等 token；同时新增 v4 命名空间安全入口 `compat.css` |
-| `<1.3.0` | `<1.1.0` | 1.3.0 之前的 antdv 使用的是旧的 spacing token，必须搭配 `@sue/design-web-vue/tailwind@<1.1.0`，否则会引用到已不存在的 CSS 变量 |
+| `<1.3.0` | `<1.1.0` | 1.3.0 之前的 antdv 使用的是旧的 spacing token，必须搭配 `@w-sue/design-web-vue/tailwind@<1.1.0`，否则会引用到已不存在的 CSS 变量 |
 
-> 升级 @sue/design-web-vue 到 1.3.0 时，请同时升级 `@sue/design-web-vue/tailwind` 到 `>=1.1.0`；反过来如果你的 @sue/design-web-vue 仍在 1.2.x 以下，请固定 `@sue/design-web-vue/tailwind` 在 1.0.x。
+> 升级 @w-sue/design-web-vue 到 1.3.0 时，请同时升级 `@w-sue/design-web-vue/tailwind` 到 `>=1.1.0`；反过来如果你的 @w-sue/design-web-vue 仍在 1.2.x 以下，请固定 `@w-sue/design-web-vue/tailwind` 在 1.0.x。
 
 ## 包信息
 
-- 包名：`@sue/design-web-vue/tailwind`
+- 包名：`@w-sue/design-web-vue/tailwind`
 - `peerDependencies`：`tailwindcss >= 3.0.0`
 
 ## 安装
 
-搭配 @sue/design-web-vue 1.3.0+：
+搭配 @w-sue/design-web-vue 1.3.0+：
 
 ```bash
-pnpm add -D tailwindcss @sue/design-web-vue/tailwind@^1.1.0
+pnpm add -D tailwindcss @w-sue/design-web-vue/tailwind@^1.1.0
 ```
 
-搭配 @sue/design-web-vue 1.2.x 及更早：
+搭配 @w-sue/design-web-vue 1.2.x 及更早：
 
 ```bash
-pnpm add -D tailwindcss @sue/design-web-vue/tailwind@~1.0
+pnpm add -D tailwindcss @w-sue/design-web-vue/tailwind@~1.0
 ```
 
 ## 什么时候用它
@@ -50,14 +50,14 @@ pnpm add -D tailwindcss @sue/design-web-vue/tailwind@~1.0
 
 - 你的项目已经在使用 Tailwind CSS
 - 你希望工具类与 Sue Design 设计 Token 对齐
-- 你希望保留 Tailwind 的开发体验，同时接入 `@sue/design-web-vue` 主题变量
+- 你希望保留 Tailwind 的开发体验，同时接入 `@w-sue/design-web-vue` 主题变量
 - 你需要运行时主题切换，而不是把颜色写死在构建产物里
 
 如果你更偏向 UnoCSS 方案，可以查看 [UnoCSS](/docs/vue/unocss) 文档。
 
 ## Tailwind CSS v4（推荐）
 
-Tailwind CSS v4 通过 `@theme` 机制接入主题变量。`@sue/design-web-vue/tailwind` 在 1.1.0 起提供 **两个并存入口**，你可以按项目需要二选一：
+Tailwind CSS v4 通过 `@theme` 机制接入主题变量。`@w-sue/design-web-vue/tailwind` 在 1.1.0 起提供 **两个并存入口**，你可以按项目需要二选一：
 
 | 入口 | 工具类示例 | 适用场景 |
 | --- | --- | --- |
@@ -72,10 +72,10 @@ Tailwind CSS v4 通过 `@theme` 机制接入主题变量。`@sue/design-web-vue/
 @import "tailwindcss";
 
 /* 二选一 —— 经典入口 */
-@import "@sue/design-web-vue/tailwind/theme.css";
+@import "@w-sue/design-web-vue/tailwind/theme.css";
 
 /* 或者 —— 命名空间安全入口（推荐） */
-@import "@sue/design-web-vue/tailwind/compat.css";
+@import "@w-sue/design-web-vue/tailwind/compat.css";
 ```
 
 ### 方式 2：动态生成主题 CSS
@@ -86,7 +86,7 @@ Tailwind CSS v4 通过 `@theme` 机制接入主题变量。`@sue/design-web-vue/
 import {
   generateCompatThemeCSS,
   generateThemeCSS,
-} from '@sue/design-web-vue/tailwind/v4'
+} from '@w-sue/design-web-vue/tailwind/v4'
 
 // 经典入口（默认 antPrefix='ant'）
 const css = generateThemeCSS({
@@ -104,7 +104,7 @@ const compatCss = generateCompatThemeCSS({
 
 ### compat.css 配置说明
 
-- `antPrefix`：@sue/design-web-vue CSS 变量前缀（对应 `ConfigProvider` 的 `prefixCls`）
+- `antPrefix`：@w-sue/design-web-vue CSS 变量前缀（对应 `ConfigProvider` 的 `prefixCls`）
 - `tokenPrefix`：注入 Tailwind v4 theme token 的命名空间，例如 `--color-ant-primary`、`--padding-ant-lg`、`--text-ant-lg`。同时会生成 `@utility p-ant-lg { padding: var(--padding-ant-lg) }` 这类安全的方向性 utility，避免覆盖 Tailwind 原生 `p-*`
 - `prefix`：额外的前缀 utility 写法（如 `sue-bg-primary`、`sue-p-lg`）。这些 utility 直接绑定到 antdv 变量，不依赖 `tokenPrefix`
 - `allowPrefixedUtilities`：是否生成上述前缀 utility。关闭后仅保留 `@theme inline` 中的 namespace token
@@ -116,7 +116,7 @@ const compatCss = generateCompatThemeCSS({
 ### 基础配置
 
 ```ts
-import antdPlugin from '@sue/design-web-vue/tailwind'
+import antdPlugin from '@w-sue/design-web-vue/tailwind'
 
 export default {
   content: ['./src/**/*.{vue,js,ts,jsx,tsx}'],
@@ -127,7 +127,7 @@ export default {
 ### 自定义配置
 
 ```ts
-import { createAntdPlugin } from '@sue/design-web-vue/tailwind'
+import { createAntdPlugin } from '@w-sue/design-web-vue/tailwind'
 
 export default {
   content: ['./src/**/*.{vue,js,ts,jsx,tsx}'],
@@ -217,7 +217,7 @@ export default {
 - Padding：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`
 - Margin：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`、`xxl`
 
-> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 Sue Design 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @sue/design-web-vue，请固定 `@sue/design-web-vue/tailwind` 在 1.0.x。
+> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 Sue Design 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @w-sue/design-web-vue，请固定 `@w-sue/design-web-vue/tailwind` 在 1.0.x。
 
 ## 1.3.0 新增的 token（1.1.0 起可用）
 
@@ -239,7 +239,7 @@ export default {
 
 ```vue
 <script setup lang="ts">
-import { ConfigProvider } from '@sue/design-web-vue'
+import { ConfigProvider } from '@w-sue/design-web-vue'
 </script>
 
 <template>

@@ -12,9 +12,9 @@ a-layout-sider supports responsive layout.
 
 <script setup lang="ts">
 import { Menu as MenuIcon, Upload as UploadIcon, User, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()

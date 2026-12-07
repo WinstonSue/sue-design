@@ -36,14 +36,14 @@
 
 ## 反导入规则
 
-- 不从 `@sue/design-web-vue` 或 `@sue/design-web-react` 导入 `Step`、`Steps`、`StepItem`、`StepsProps`。
-- 不从 `@sue/design-web-scenarios` 导入 `Step`、`Steps`、`StepItem`、`StepsProps`。
+- 不从 `@w-sue/design-web-vue` 或 `@w-sue/design-web-react` 导入 `Step`、`Steps`、`StepItem`、`StepsProps`。
+- 不从 `@w-sue/design-web-scenarios` 导入 `Step`、`Steps`、`StepItem`、`StepsProps`。
 - 不假设存在 `theme.components.Steps`、`ConfigProvider.steps` 或 `SueSteps`。
 - 若业务需要复用，只在宿主项目内抽本地组件、composable 或 hook。
 
 ## React recipe
 
-React 组合与 Vue 相同，只是导入 `@sue/design-web-react`，用 `useState` 维护 `current`。节点点击走 `onStepClick`，不要直接 `setCurrent`。进度轨道示例：
+React 组合与 Vue 相同，只是导入 `@w-sue/design-web-react`，用 `useState` 维护 `current`。节点点击走 `onStepClick`，不要直接 `setCurrent`。进度轨道示例：
 
 ```tsx
 <ol>

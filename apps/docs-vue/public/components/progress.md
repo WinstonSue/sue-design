@@ -127,7 +127,7 @@ You can set a custom text by setting the `format` prop.
 By setting `type="dashboard"`, you can get a dashboard style of progress easily.
 ```vue
 <script setup lang="ts">
-import type { ProgressProps } from '@sue/design-web-vue'
+import type { ProgressProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type GapPlacement = NonNullable<ProgressProps['gapPlacement']>
@@ -349,7 +349,7 @@ Change the position of the progress value, you can use `percentPosition` to adju
 You can customize the [semantic dom](#semantic-dom) style of Progress by passing objects or functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { ProgressProps } from '@sue/design-web-vue'
+import type { ProgressProps } from '@w-sue/design-web-vue'
 
 const classes: ProgressProps['classes'] = {
   root: 'demo-progress-root',

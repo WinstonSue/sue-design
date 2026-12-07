@@ -3,6 +3,7 @@
 exports[`Drawer > render correctly 1`] = `
 <div
   class="sue-drawer sue-drawer-right css-var-root sue-drawer-inline"
+  style="z-index: 2000;"
   tabindex="-1"
 >
   <div

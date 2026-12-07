@@ -7,8 +7,8 @@ You can customize the [semantic dom](#semantic-dom) style of Alert by passing ob
 </docs>
 
 <script setup lang="ts">
-import type { AlertProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { AlertProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

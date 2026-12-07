@@ -9,6 +9,11 @@ const typeTemplate = '${label}不是一個有效的${type}';
 
 const localeValues: Locale = {
   locale: 'zh-tw',
+  Splitter: {
+    resizePanel: '調整第 {index} 個面板',
+    collapsePanel: '摺疊第 {index} 個面板',
+    expandPanel: '展開第 {index} 個面板',
+  },
   Pagination,
   DatePicker,
   TimePicker,

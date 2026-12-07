@@ -11,7 +11,7 @@
 通过 `message.useMessage` 创建支持读取 context 的 `contextHolder`。请注意，我们推荐通过顶层注册的方式代替 `message` 静态方法，因为静态方法无法消费上下文，因而 ConfigProvider 的数据也不会生效。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -31,7 +31,7 @@ function info() {
 包括成功、失败、警告。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -76,7 +76,7 @@ function warning() {
 自定义时长 `10s`，默认时长为 `3s`。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -100,7 +100,7 @@ function success() {
 进行全局 loading，异步自行移除。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 function success() {
@@ -125,7 +125,7 @@ function success() {
 可以通过 then 接口在关闭后运行 callback。以上用例将在每个 message 将要结束时通过 then 显示新的 message。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 function success() {
@@ -152,7 +152,7 @@ function success() {
 使用 `style` 和 `class` 来定义样式。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -180,7 +180,7 @@ function success() {
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -254,7 +254,7 @@ function showFunctionStyle() {
 可以通过唯一的 `key` 来更新内容。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const key = 'updatable'
 
@@ -287,7 +287,7 @@ function openMessage() {
 静态方法无法消费 Context，不能动态响应 ConfigProvider 提供的各项配置，启用 `layer` 时还可能导致样式异常。请优先使用 hooks 版本或者 App 组件提供的 `message` 实例。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 function info() {
   message.info('This is an info message')
@@ -394,7 +394,7 @@ message.config({
 
 ```vue
 <script setup>
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = message.useMessage()
 </script>
@@ -411,9 +411,9 @@ const [api, ContextHolder] = message.useMessage()
 如果你仍然需要使用静态方法，并希望它读取 `locale`、`theme` 或其他 ConfigProvider 配置，可以在应用初始化时统一配置一次 `holderRender`：
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>

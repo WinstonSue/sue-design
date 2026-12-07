@@ -8,7 +8,7 @@ Displays the corresponding by default by type icon
 
 <script setup lang="ts">
 import { FileSpreadsheet, FileText, Image as ImageIcon, Loader2, Paperclip, Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 

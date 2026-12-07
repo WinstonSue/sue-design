@@ -2,7 +2,7 @@
 
 ## 布局
 
-先套用 `layout-flex`：父级有高度，外层 `full`，筛选 `fixed`，表格 `fill`。
+先套用 `layout-flex`：父级有高度，外层 `full`，工具栏 `fixed`、数据区 `fill`、分页底栏 `fixed`，三者是同级区域。底栏摘要起始对齐，分页沿行内末端对齐。两端的记录区都支持垂直滚动，宽表只在表格内横向滚动。
 
 ## 状态机
 
@@ -21,8 +21,8 @@
 
 ## Vue recipe
 
-见 `code/list-filter.vue.tsx`。使用 `ref` / `computed`，表格可使用已导出的 `full`。
+见 `code/list-filter.vue.tsx`。使用 `ref` 和原生表单事件。
 
 ## React recipe
 
-见 `code/list-filter.react.tsx`。使用 `useState`、`Form.useForm`、`onFinish`。不要使用 Vue `model` 或 `.value`。React `Table` 未导出 `full` 时，让填充区或 `scroll` 负责滚动。
+见 `code/list-filter.react.tsx`。使用 `useState` 和表单提交事件。不要使用 Vue `model` 或 `.value`。React `Table` 未导出 `full` 时，让填充区或 `scroll` 负责滚动。

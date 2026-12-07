@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react';
-import { Button, Tour } from '@sue/design-web-react';
-import type { TourProps } from '@sue/design-web-react';
+import { Button, Tour } from '@w-sue/design-web-react';
+import type { TourProps } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const ref = useRef(null);

@@ -1,5 +1,5 @@
 import React, { useRef, useState } from 'react';
-import { Button, Tabs } from '@sue/design-web-react';
+import { Button, Tabs } from '@w-sue/design-web-react';
 
 type TargetKey = React.MouseEvent | React.KeyboardEvent | string;
 

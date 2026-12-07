@@ -7,7 +7,7 @@ Stack configuration, enabled by default. More than 3 notifications will be autom
 </docs>
 
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const enabled = ref(true)

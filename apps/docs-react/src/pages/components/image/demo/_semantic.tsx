@@ -1,6 +1,6 @@
 import React from 'react'
-import { Flex, Image, theme } from '@sue/design-web-react'
-import type { ImageProps } from '@sue/design-web-react'
+import { Flex, Image, theme } from '@w-sue/design-web-react'
+import type { ImageProps } from '@w-sue/design-web-react'
 import SemanticPreview from '@/components/SemanticPreview'
 import useLocale from '@/hooks/useLocale'
 

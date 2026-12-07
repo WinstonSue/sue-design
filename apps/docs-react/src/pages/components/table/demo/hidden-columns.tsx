@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Checkbox, Divider, Table } from '@sue/design-web-react';
-import type { CheckboxOptionType, TableColumnsType } from '@sue/design-web-react';
+import { Checkbox, Divider, Table } from '@w-sue/design-web-react';
+import type { CheckboxOptionType, TableColumnsType } from '@w-sue/design-web-react';
 
 interface DataType {
   key: React.Key;

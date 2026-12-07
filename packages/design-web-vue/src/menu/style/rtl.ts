@@ -1,9 +1,9 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { MenuToken } from '.'
 import type { CssUtil } from '../../_util/motion.ts'
 
 import type { GenerateStyle } from '../../theme/internal'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 
 const getRTLStyle: GenerateStyle<MenuToken & CssUtil, CSSObject> = ({
   componentCls,

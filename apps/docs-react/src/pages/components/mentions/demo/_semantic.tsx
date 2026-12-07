@@ -1,6 +1,6 @@
 import React from 'react'
-import type { MentionProps } from '@sue/design-web-react'
-import { Mentions } from '@sue/design-web-react'
+import type { MentionProps } from '@w-sue/design-web-react'
+import { Mentions } from '@w-sue/design-web-react'
 import SemanticPreview from '@/components/SemanticPreview'
 import useLocale from '@/hooks/useLocale'
 

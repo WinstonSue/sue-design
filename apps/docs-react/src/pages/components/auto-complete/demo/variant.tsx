@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { AutoComplete, Flex } from '@sue/design-web-react';
-import type { AutoCompleteProps } from '@sue/design-web-react';
+import { AutoComplete, Flex } from '@w-sue/design-web-react';
+import type { AutoCompleteProps } from '@w-sue/design-web-react';
 
 const mockVal = (str: string, repeat = 1) => ({
   value: str.repeat(repeat),

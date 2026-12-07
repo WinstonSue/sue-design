@@ -15,9 +15,9 @@ Classic mode. File selection dialog pops up when upload button is clicked.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const fileList = ref([])
@@ -60,9 +60,9 @@ Click to upload user's avatar, and validate size and format of picture with `bef
 ```vue
 <script setup lang="ts">
 import { Loader2, Plus } from '@lucide/vue'
-import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadProps } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -171,7 +171,7 @@ Use `defaultFileList` for uploaded files when page init.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -223,7 +223,7 @@ After users upload picture, the thumbnail will be shown in list. The upload butt
 ```vue
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -336,7 +336,7 @@ Alternative display for picture-card.
 ```vue
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -436,7 +436,7 @@ You can gain full control over filelist by configuring `fileList`. You can accom
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -488,9 +488,9 @@ We can upload several files at once in modern browsers by giving the input the `
 ```vue
 <script setup lang="ts">
 import { Inbox } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   const { status } = info.file
@@ -536,9 +536,9 @@ Copy the file and paste it anywhere on the page to upload.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   if (info.file?.status !== 'uploading') {
@@ -596,9 +596,9 @@ Upload files manually after `beforeUpload` returns `false`.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([])
@@ -660,9 +660,9 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadProps } from '@w-sue/design-web-vue'
 
-import { message, Upload } from '@sue/design-web-vue'
+import { message, Upload } from '@w-sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   const isPng = file.type === 'image/png'
@@ -693,7 +693,7 @@ If uploaded file is a picture, the thumbnail can be shown. `IE8/9` do not suppor
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadFile } from '@sue/design-web-vue'
+import type { UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -737,7 +737,7 @@ Customize local preview. Can handle with non-image format files such as video.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadProps } from '@sue/design-web-vue'
+import type { UploadProps } from '@w-sue/design-web-vue'
 
 const previewFile: UploadProps['previewFile'] = (file) => {
   console.log('Your upload file:', file)
@@ -803,7 +803,7 @@ Use `beforeUpload` for transform file before request such as add a watermark.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadProps } from '@sue/design-web-vue'
+import type { UploadProps } from '@w-sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   return new Promise((resolve) => {
@@ -860,9 +860,9 @@ Use Aliyun OSS upload example.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface OSSDataType {
@@ -965,7 +965,7 @@ Displays the corresponding by default by type icon
 ```vue
 <script setup lang="ts">
 import { FileSpreadsheet, FileText, Image as ImageIcon, Loader2, Paperclip, Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -1098,7 +1098,7 @@ Use `showUploadList` for custom action icons and extra information of files.
 ```vue
 <script setup lang="ts">
 import { Star, Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -1174,7 +1174,7 @@ By using `itemRender`, we can integrate upload with drag to implement drag sorti
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -1284,7 +1284,7 @@ function handleDrop(overUid: string, event: DragEvent) {
 Use [antd-img-crop] to crop image before uploading.
 ```vue
 <script setup lang="ts">
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -1384,9 +1384,9 @@ Use `progress` for customize progress bar.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   if (info.file?.status !== 'uploading') {
@@ -1436,7 +1436,7 @@ You can customize the [semantic dom](#semantic-upload) style of Upload component
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 const classes: UploadProps['classes'] = {
   root: 'upload-demo-root',
@@ -1540,7 +1540,7 @@ Component Token Debug.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {

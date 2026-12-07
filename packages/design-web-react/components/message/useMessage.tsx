@@ -1,3 +1,4 @@
+import { OverlayFeedbackList } from '../_util/overlayLayer';
 import * as React from 'react';
 import {
   NotificationProvider,
@@ -65,7 +66,7 @@ const renderNotifications: RcNotificationConfig['renderNotifications'] = (
   { prefixCls, key },
 ) => (
   <Wrapper prefixCls={prefixCls} key={key}>
-    {node}
+    <OverlayFeedbackList node={node as React.ReactElement<any>} />
   </Wrapper>
 );
 

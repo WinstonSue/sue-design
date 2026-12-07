@@ -10,7 +10,7 @@
 The most basic usage.
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const value = ref()
@@ -99,7 +99,7 @@ const onPopupScroll: TreeSelectEmits['popupScroll'] = (e) => {
 Multiple selection usage.
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData = [
@@ -174,7 +174,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 The tree structure can be populated using `treeData` property. This is a quick and easy way to provide the tree content.
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData = [
@@ -228,7 +228,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 Multiple and checkable.
 ```vue
 <script setup lang="ts">
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const SHOW_PARENT = TreeSelect.SHOW_PARENT
@@ -293,7 +293,7 @@ function onChange(newValue: string[]) {
 Asynchronous loading tree node.
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits, TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectEmits, TreeSelectProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type TreeDataItem = NonNullable<TreeSelectProps['treeData']>[number]
@@ -437,7 +437,7 @@ const showIcon = ref(false)
 You can manually specify the position of the popup via `placement`.
 ```vue
 <script setup lang="ts">
-import type { TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectProps } from '@w-sue/design-web-vue'
 import { ref, shallowRef } from 'vue'
 
 type Placement = NonNullable<TreeSelectProps['placement']>
@@ -552,7 +552,7 @@ You can set the `maxCount` prop to control the max number of items can be select
 <script setup lang="ts">
 
 import { ChevronDown } from '@lucide/vue'
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const MAX_COUNT = 3
@@ -616,7 +616,7 @@ When `showCheckedStrategy=SHOW_PARENT` or `showCheckedStrategy=SHOW_ALL` and `tr
 <script setup lang="ts">
 
 import { ChevronDown } from '@lucide/vue'
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const MAX_COUNT = 2
@@ -684,7 +684,7 @@ Custom `prefix` and `suffixIcon`.
 ```vue
 <script setup lang="ts">
 import { Smile } from '@lucide/vue'
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -778,7 +778,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 You can customize the [semantic dom](#semantic-dom) style of TreeSelect by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectProps } from '@w-sue/design-web-vue'
 
 const classes: TreeSelectProps['classes'] = {
   root: 'custom-tree-select',

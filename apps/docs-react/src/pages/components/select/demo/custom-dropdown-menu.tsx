@@ -1,8 +1,8 @@
 import { Plus } from 'lucide-react'
 import React, { useRef, useState } from 'react';
 ;
-import { Button, Divider, Input, Select, Space } from '@sue/design-web-react';
-import type { InputRef } from '@sue/design-web-react';
+import { Button, Divider, Input, Select, Space } from '@w-sue/design-web-react';
+import type { InputRef } from '@w-sue/design-web-react';
 
 let index = 0;
 

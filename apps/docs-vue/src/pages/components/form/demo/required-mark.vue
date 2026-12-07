@@ -8,7 +8,7 @@ Display required mark styles.
 
 <script setup lang="ts">
 import { Info } from '@lucide/vue'
-import type { FormProps } from '@sue/design-web-vue'
+import type { FormProps } from '@w-sue/design-web-vue'
 
 import { h, reactive } from 'vue'
 

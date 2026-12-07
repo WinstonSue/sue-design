@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Collapse by passing
 </docs>
 
 <script setup lang="ts">
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const text

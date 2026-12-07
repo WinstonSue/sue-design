@@ -7,7 +7,7 @@ Set the component to controlled mode. Will lock the display color if controlled 
 </docs>
 
 <script setup lang="ts">
-import type { Color, ColorValueType } from '@sue/design-web-vue'
+import type { Color, ColorValueType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const color = shallowRef<ColorValueType>('#1677ff')

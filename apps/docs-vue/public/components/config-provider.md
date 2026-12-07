@@ -35,11 +35,11 @@ Components which need localization support are listed here, you can toggle the l
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { ConfigProviderProps, TableProps, TourStepItem, UploadFile } from '@sue/design-web-vue'
+import type { ConfigProviderProps, TableProps, TourStepItem, UploadFile } from '@w-sue/design-web-vue'
 
-import { Modal, theme } from '@sue/design-web-vue'
-import enUS from '@sue/design-web-vue/locale/en_US'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import { Modal, theme } from '@w-sue/design-web-vue'
+import enUS from '@w-sue/design-web-vue/locale/en_US'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 import dayjs from 'dayjs'
 import { reactive, ref, shallowRef, watch } from 'vue'
 import 'dayjs/locale/zh-cn'
@@ -262,7 +262,7 @@ Components which support rtl direction are listed here, you can toggle the direc
 ```vue
 <script setup lang="ts">
 import { ChevronLeft, ChevronRight, Download, Minus, Plus, Search as SearchIcon, Smile } from '@lucide/vue'
-import type { ConfigProviderProps, TreeDataNode, TreeSelectEmits } from '@sue/design-web-vue'
+import type { ConfigProviderProps, TreeDataNode, TreeSelectEmits } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 
@@ -877,7 +877,7 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
 Config component size globally.
 ```vue
 <script setup lang="ts">
-import type { ConfigProviderProps, TableProps } from '@sue/design-web-vue'
+import type { ConfigProviderProps, TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type SizeType = ConfigProviderProps['componentSize']
@@ -948,7 +948,7 @@ const tabItems = [
 Modify theme by `theme` prop.
 ```vue
 <script setup lang="ts">
-import type { Color } from '@sue/design-web-vue'
+import type { Color } from '@w-sue/design-web-vue'
 import { computed, reactive } from 'vue'
 
 interface ThemeData {
@@ -1039,7 +1039,7 @@ function handleButtonColorChange(color: Color) {
 Wave effect brings dynamic. Use `component` to determine which component uses it.
 ```vue
 <script setup lang="ts">
-import type { ConfigProviderProps } from '@sue/design-web-vue'
+import type { ConfigProviderProps } from '@w-sue/design-web-vue'
 
 function createHolder(node: HTMLElement) {
   const { borderWidth } = getComputedStyle(node)
@@ -1156,8 +1156,8 @@ Use `holderRender` to set the `Provider` for the static methods `message`,`modal
 ```vue
 <script setup lang="ts">
 import { CircleAlert } from '@lucide/vue'
-import { StyleProvider } from '@sue/cssinjs'
-import { App, ConfigProvider, message, Modal, notification } from '@sue/design-web-vue'
+import { StyleProvider } from '@w-sue/cssinjs'
+import { App, ConfigProvider, message, Modal, notification } from '@w-sue/design-web-vue'
 import { h, onBeforeUnmount, onMounted } from 'vue'
 
 function holderRender(children: any) {
@@ -1221,7 +1221,7 @@ function showModal() {
 Get the value of the parent `Provider`. Such as `DisabledContextProvider`, `SizeContextProvider`.
 ```vue
 <script setup lang="ts">
-import type { ConfigProviderProps } from '@sue/design-web-vue'
+import type { ConfigProviderProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 import ConfigDisplay from './use-config-display.vue'
 
@@ -1261,6 +1261,15 @@ const disabled = ref(true)
 </template>
 ```
 
+<demo src="./demo/overlay-layers.vue">Overlay scopes</demo>
+
+<demo src="./demo/workspace-theme.vue">Workspace theme and settings navigation</demo>
+<demo src="./demo/native-dialog.vue">Dropdowns and feedback in a native dialog</demo>
+
+Set `Button.primaryColor`, `primaryBg`, `primaryHoverBg`, and `primaryActiveBg` together for a brand theme. Scope existing form rules to native controls and use the same control height for native and Sue controls.
+
+With `showModal()`, mount popups and feedback inside the dialog in a sibling of the scrolling body. Escape dismisses the dropdown or frontmost confirmation first and focus returns to the corresponding trigger.
+
 ## API
 
 Common props ref：[Common props](/docs/vue/common-props)
@@ -1296,7 +1305,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 Setting `Modal`, `Message`, `Notification` static config. Not work on hooks.
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 ConfigProvider.config({
@@ -1317,7 +1326,7 @@ ConfigProvider.config({
 Get the value of the parent `Provider`, such as `DisabledContextProvider`, `SizeContextProvider`.
 
 ```ts
-import { useConfig } from '@sue/design-web-vue/config-provider/context'
+import { useConfig } from '@w-sue/design-web-vue/config-provider/context'
 
 const config = useConfig
 const { componentDisabled, componentSize } = config.value
@@ -1440,10 +1449,22 @@ Static methods create independent instances which cannot consume ConfigProvider 
 
 Related issue: [#39045]
 
-In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web-vue/locale/en_US'` to make dev and production have the same behavior.
+In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@w-sue/design-web-vue/locale/en_US'` to make dev and production have the same behavior.
 
 ### `prefixCls` priority(The former is covered by the latter) {#faq-prefixcls-priority}
 
 1. ConfigProvider.config with prefixCls = prefix-1
 2. ConfigProvider.config with holderRender (wraps ConfigProvider prefix-2)
 3. message.config with prefixCls = prefix-3
+
+## Overlay layers {#overlay-layers}
+
+Layers are allocated by ownership and actual opens, rather than fixed component z-indexes. The global `zIndexPopupBase` defaults to 1000. Within a scope, the first Select, Popover, Tooltip, Dropdown, Picker or menu panel starts at its anchor +100; later panels advance by 1. Nested ordinary panels share that scope. Modal, Drawer, image preview, Tour and fullscreen Spin add 1000 above the current ordinary maximum and establish a new scope.
+
+Example: Select 1100 → Popover 1101 → another panel 1102 → Modal 2102 → its Select 2202 → its next panel 2203 → another Modal 3203. The first Modal in an empty stack starts at 2000.
+
+Page panels remain below Modals. A late page panel continues its page sequence, for example 1103. Existing values remain stable until a lower scope reaches a foreground scope; that scope and its automatically allocated descendants then move upward together.
+
+Message and Notification use an independent top sequence. Panels opened inside their content inherit this priority. Layers register on actual opens and release after exit animations. Closing does not compact other visible layers; an empty stack resets to its baseline. Content updates and alignment neither allocate layers nor remount content.
+
+Explicit `zIndex`, including 0, remains an absolute override and can override automatic priority. Component `zIndexPopup` style tokens are CSS fallbacks, not the final dynamic layer. Custom `getPopupContainer` / `getContainer` targets retain their overflow and CSS stacking-context constraints.

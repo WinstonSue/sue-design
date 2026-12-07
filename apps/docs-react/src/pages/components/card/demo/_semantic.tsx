@@ -1,8 +1,8 @@
 import { Ellipsis, Pencil, Settings } from 'lucide-react'
 import React from 'react';
 ;
-import { Avatar, Card } from '@sue/design-web-react';
-import type { CardProps } from '@sue/design-web-react';
+import { Avatar, Card } from '@w-sue/design-web-react';
+import type { CardProps } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

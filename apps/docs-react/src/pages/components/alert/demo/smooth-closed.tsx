@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Alert, Switch } from '@sue/design-web-react';
+import { Alert, Switch } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [visible, setVisible] = useState(true);

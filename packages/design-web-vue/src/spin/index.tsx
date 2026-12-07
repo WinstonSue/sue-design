@@ -6,7 +6,10 @@ import type { SizeType } from '../config-provider/SizeContext.tsx'
 import { classNames } from '../_util/core'
 import { filterEmpty } from '../_util/core/props-util'
 import { debounce } from 'throttle-debounce'
-import { computed, defineComponent, shallowRef, watch } from 'vue'
+import { computed, defineComponent, getCurrentInstance, onMounted, onScopeDispose, shallowRef, Teleport, watch } from 'vue'
+import type { GetContainer } from '../modal/portal/Portal'
+import { OverlayLayerProvider, useOverlayLayer, useParentOverlayLayer } from '../_util/overlayLayer'
+import { useToken } from '../theme/internal'
 import { getAttrStyleAndClass, useMergeSemantic, useToArr, useToProps } from '../_util/hooks'
 import { getSlotPropsFnRun, toPropsRefs } from '../_util/tools.ts'
 import { useComponentBaseConfig, useComponentConfig } from '../config-provider/context'
@@ -51,6 +54,10 @@ export interface SpinProps extends ComponentBaseProps {
   indicator?: VueNode
   /** Display a backdrop with the `Spin` component */
   fullscreen?: boolean
+  /** Absolute z-index for the fullscreen overlay. */
+  zIndex?: number
+  /** Fullscreen mount target. Use false to keep the overlay inline. */
+  getContainer?: GetContainer
   /** Fill parent width and height */
   full?: boolean
   percent?: number | 'auto'
@@ -140,6 +147,37 @@ const Spin = defineComponent<
       SpinStylesType,
       SpinProps
     >(useToArr(contextClassNames, classes), useToArr(contextStyles, styles), useToProps(mergedProps))
+    const parentLayer = useParentOverlayLayer()
+    const root = shallowRef<HTMLElement | null>(null)
+    const portalReady = shallowRef(false)
+    const fullscreenCapable = shallowRef(Object.prototype.hasOwnProperty.call(getCurrentInstance()?.vnode.props ?? {}, 'fullscreen'))
+    watch(() => props.fullscreen, (fullscreen) => {
+      if (fullscreen) fullscreenCapable.value = true
+    }, { flush: 'sync' })
+    const container = computed(() => {
+      if (!portalReady.value || !props.fullscreen || props.getContainer === false) return undefined
+      const owner = root.value?.ownerDocument ?? document
+      const target = props.getContainer
+      if (typeof target === 'string') return owner.querySelector(target) ?? owner.body
+      if (typeof target === 'function') return target() ?? owner.body
+      return target ?? owner.body
+    })
+    onMounted(() => { portalReady.value = true })
+    const layer = useOverlayLayer({ kind: 'scope', open: computed(() => !!props.fullscreen && spinning.value && portalReady.value),
+      getDocument: () => container.value?.ownerDocument ?? root.value?.ownerDocument,
+      zIndex: computed(() => props.zIndex ?? getAttrStyleAndClass(attrs).style?.zIndex ?? contextStyle.value?.zIndex ?? mergedStyles.value.root?.zIndex),
+    })
+    const [, token] = useToken()
+    let releaseTimer: ReturnType<typeof setTimeout> | undefined
+    watch(() => !!props.fullscreen && spinning.value, (open) => {
+      clearTimeout(releaseTimer)
+      if (!open) {
+        const generation = layer.generation
+        const duration = token.value.motion === false ? 0 : parseFloat(token.value.motionDurationSlow) * 1000
+        releaseTimer = setTimeout(() => layer.release(generation), duration + 32)
+      }
+    })
+    onScopeDispose(() => clearTimeout(releaseTimer))
     return () => {
       const { fullscreen, full, rootClass } = props
       const children = filterEmpty(slots?.default?.() || [])
@@ -178,7 +216,7 @@ const Spin = defineComponent<
         </>
       )
 
-      return (
+      const node = (
         <div
           {...restAttrs}
           class={classNames(
@@ -204,7 +242,9 @@ const Spin = defineComponent<
             ...(!isNested ? mergedStyles.value.section : {}),
             ...contextStyle.value,
             ...style,
+            ...(fullscreen ? { zIndex: layer.zIndex.value } : {}),
           }}
+          ref={root}
           aria-live="polite"
           aria-busy={spinning.value}
         >
@@ -233,6 +273,12 @@ const Spin = defineComponent<
             </div>
           )}
         </div>
+      )
+      if (!fullscreenCapable.value && !slots.default) return node
+      return (
+        <OverlayLayerProvider value={fullscreen ? layer : parentLayer.value}>
+          <Teleport to={container.value ?? 'body'} disabled={!container.value}>{node}</Teleport>
+        </OverlayLayerProvider>
       )
     }
   },

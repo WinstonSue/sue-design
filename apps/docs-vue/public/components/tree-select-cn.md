@@ -10,7 +10,7 @@
 最简单的用法。
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const value = ref()
@@ -99,7 +99,7 @@ const onPopupScroll: TreeSelectEmits['popupScroll'] = (e) => {
 多选的树选择。
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData = [
@@ -174,7 +174,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 使用 `treeData` 把 JSON 数据直接生成树结构。
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData = [
@@ -228,7 +228,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 使用勾选框实现多选功能。
 ```vue
 <script setup lang="ts">
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const SHOW_PARENT = TreeSelect.SHOW_PARENT
@@ -293,7 +293,7 @@ function onChange(newValue: string[]) {
 异步加载树节点。
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits, TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectEmits, TreeSelectProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type TreeDataItem = NonNullable<TreeSelectProps['treeData']>[number]
@@ -437,7 +437,7 @@ const showIcon = ref(false)
 可以通过 `placement` 手动指定弹出的位置。
 ```vue
 <script setup lang="ts">
-import type { TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectProps } from '@w-sue/design-web-vue'
 import { ref, shallowRef } from 'vue'
 
 type Placement = NonNullable<TreeSelectProps['placement']>
@@ -552,7 +552,7 @@ const style = {
 <script setup lang="ts">
 
 import { ChevronDown } from '@lucide/vue'
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const MAX_COUNT = 3
@@ -616,7 +616,7 @@ const value = ref<string[]>(['child1-1'])
 <script setup lang="ts">
 
 import { ChevronDown } from '@lucide/vue'
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const MAX_COUNT = 2
@@ -684,7 +684,7 @@ const value = ref<string[]>([])
 ```vue
 <script setup lang="ts">
 import { Smile } from '@lucide/vue'
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -778,7 +778,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 TreeSelect 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectProps } from '@w-sue/design-web-vue'
 
 const classes: TreeSelectProps['classes'] = {
   root: 'custom-tree-select',

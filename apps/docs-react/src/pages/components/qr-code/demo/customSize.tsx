@@ -1,7 +1,7 @@
 import { Minus, Plus } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Button, QRCode, Space } from '@sue/design-web-react';
+import { Button, QRCode, Space } from '@w-sue/design-web-react';
 
 const MIN_SIZE = 48;
 const MAX_SIZE = 300;

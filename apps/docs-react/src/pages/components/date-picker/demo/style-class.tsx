@@ -1,6 +1,6 @@
 import React from 'react';
-import { DatePicker, Flex } from '@sue/design-web-react';
-import type { DatePickerProps, GetProp } from '@sue/design-web-react';
+import { DatePicker, Flex } from '@w-sue/design-web-react';
+import type { DatePickerProps, GetProp } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 import type { Dayjs } from 'dayjs';
 

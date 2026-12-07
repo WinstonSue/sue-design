@@ -1,8 +1,8 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { PanelComponentToken, PickerPanelToken } from '../../date-picker/style'
 
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import {
   genPanelStyle,
   initPanelComponentToken,

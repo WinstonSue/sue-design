@@ -1,7 +1,7 @@
 import { Upload as UploadIcon } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Popconfirm, Space, Upload } from '@sue/design-web-react';
+import { Button, Popconfirm, Space, Upload } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Space>

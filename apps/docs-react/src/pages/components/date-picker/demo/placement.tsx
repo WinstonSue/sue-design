@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { DatePickerProps, RadioChangeEvent } from '@sue/design-web-react';
-import { DatePicker, Radio } from '@sue/design-web-react';
+import type { DatePickerProps, RadioChangeEvent } from '@w-sue/design-web-react';
+import { DatePicker, Radio } from '@w-sue/design-web-react';
 
 const { RangePicker } = DatePicker;
 

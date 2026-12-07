@@ -7,7 +7,7 @@ Debug usage. Do not use in your production.
 </docs>
 
 <script setup lang="ts">
-import { TimePicker } from '@sue/design-web-vue'
+import { TimePicker } from '@w-sue/design-web-vue'
 
 const InternalTimePicker = TimePicker._InternalPanelDoNotUseOrYouWillBeFired
 </script>

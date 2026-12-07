@@ -9,7 +9,7 @@
 <script setup lang="ts">
 
 import { CircleAlert } from '@lucide/vue'
-import { Button, Modal } from '@sue/design-web-vue'
+import { Button, Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const confirm = Modal.confirm

@@ -8,7 +8,7 @@ After users upload picture, the thumbnail will be shown in list. The upload butt
 
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 

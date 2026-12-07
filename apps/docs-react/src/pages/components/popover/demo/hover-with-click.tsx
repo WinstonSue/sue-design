@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Popover } from '@sue/design-web-react';
+import { Button, Popover } from '@w-sue/design-web-react';
 
 const hoverContent = <div>This is hover content.</div>;
 

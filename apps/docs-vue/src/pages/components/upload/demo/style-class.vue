@@ -8,7 +8,7 @@ You can customize the [semantic dom](#semantic-upload) style of Upload component
 
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 const classes: UploadProps['classes'] = {
   root: 'upload-demo-root',

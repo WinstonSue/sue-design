@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Col, Row, Slider } from '@sue/design-web-react';
+import { Col, Row, Slider } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles((props) => {

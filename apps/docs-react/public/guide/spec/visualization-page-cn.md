@@ -49,7 +49,7 @@
 <img class="preview-img no-padding good" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*YhWnS73vVvIAAAAAAAAAAABkARQnAQ" alt="正确示范">
 </ImagePreview>
 
-尽量在一屏中突出核心指示，将总模块数量控制在 5-9 个，避免信息过载。
+首屏突出最能帮助用户判断的信息。每个模块回答一个业务问题，模块数量随任务与已有数据决定。
 
 <br />
 
@@ -61,7 +61,16 @@
 
 ## 典型模板
 
-### 概览
+### 概览 {#overview}
+
+首屏先显示最重要的指标和值或变化。其后用趋势、分布或异常解释指标。只在用户需要调整范围时，将筛选器放在关联数据区域之前。
+
+- 从用户打开概览要做的判断出发。主要判断可以是异常、关键指标或待处理对象，用视觉面积和对比度表达优先级。
+- 当待处理总数和会改变用户处理顺序的子集同时出现时，突出子集的数量、限定条件和已有入口，例如把「今天到期」与数量放在一起，把待处理总数留作上下文。纯监测概览则突出核心指标或关键变化。用首屏提问检验用户能否先说出该处理的对象与范围。
+- 交付概览可把「2 项今天到期」、首个应处理的项目和处理入口放在一起。本周趋势作为简要上下文。项目或活动增多时，通过完整项目和活动入口继续查看，返回后仍能定位到今日任务。
+- 后续区域说明变化、原因或可行动对象。用时间序列画趋势。只有一份数据快照时，优先提供能帮助判断的对比或明细。
+- 桌面上作为一组并排呈现的卡片，外框随同一行拉伸并对齐上下边缘，卡内内容按自然高度排列。窄屏改为堆叠时，各卡按内容取高。验收时在其中一张卡加入提示或长内容，检查桌面同排仍然对齐，窄屏只有该卡随内容增高。
+- 反例是将同一组状态数量同时做成指标卡和分布图。用少量数据预览时，应能指出每个模块独立回答的问题，且关键判断仍在阅读顺序前面。
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*wM0lTJPh4tcAAAAAAAAAAABkARQnAQ">
@@ -97,7 +106,9 @@
 
 核心数据；指标卡模块；图表区；地图；仪表盘；
 
-### 分析
+### 分析 {#analysis}
+
+先固定分析主题和筛选范围，首屏呈现能回答主要问题的比较或趋势。其后按维度分区，相关小图保持一致的单位和时间范围。
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*FSvoSbvL89YAAAAAAAAAAABkARQnAQ">
@@ -119,7 +130,9 @@
 
 核心数据；指标卡模块；筛选器；图表区；
 
-### 明细
+### 明细 {#detail}
+
+先说明当前指标和筛选范围，再展示能核对来源的记录。多条记录使用表格，趋势需要辅助解读时才加入图表。
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*ihooQ69yX18AAAAAAAAAAABkARQnAQ">

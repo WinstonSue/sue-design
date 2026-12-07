@@ -16,7 +16,7 @@ Sue Design 设计规范和技术上支持灵活的样式定制，以满足业务
 我们把影响主题的最小元素称为 **Design Token**。通过修改 Design Token，我们可以呈现出各种各样的主题或者组件。通过在 `ConfigProvider` 中传入 `theme` 属性，可以配置主题。
 
 :::warning
-`ConfigProvider` 对 `message.xxx`、`Modal.xxx`、`notification.xxx` 等静态方法不会生效，原因是在这些方法中，@sue/design-web-vue 会通过 `render` 动态创建新的 Vue 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
+`ConfigProvider` 对 `message.xxx`、`Modal.xxx`、`notification.xxx` 等静态方法不会生效，原因是在这些方法中，@w-sue/design-web-vue 会通过 `render` 动态创建新的 Vue 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
 
 当你需要 context 信息（例如 ConfigProvider 配置的内容）时，可以通过 `Modal.useModal` 方法返回 modal 实体以及 contextHolder 节点，将其插入到你需要获取 context 位置即可。也可通过 [App 包裹组件](/components/app-cn) 简化 useModal 等方法需要手动植入 contextHolder 的问题。
 :::
@@ -81,7 +81,7 @@ Sue Design 设计规范和技术上支持灵活的样式定制，以满足业务
 </template>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 </script>
 ```
 
@@ -143,7 +143,7 @@ import { theme } from '@sue/design-web-vue'
 
 ### 禁用动画
 
-@sue/design-web-vue 默认内置了一些组件交互动效让企业级页面更加富有细节，在一些极端场景可能会影响页面交互性能，如需关闭动画可以 `token` 中的 `motion` 修改为 `false`：
+@w-sue/design-web-vue 默认内置了一些组件交互动效让企业级页面更加富有细节，在一些极端场景可能会影响页面交互性能，如需关闭动画可以 `token` 中的 `motion` 修改为 `false`：
 
 ```stackblitz {title="禁用动画"}
 <template>
@@ -200,8 +200,8 @@ onBeforeUnmount(() => {
 在`main.ts`中导入样式文件：
 
 ```ts
-import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/sue.css'
+import '@w-sue/design-spec/reset.css'
+import '@w-sue/design-web-vue/dist/sue.css'
 ```
 
 在`App.vue`中配置主题：
@@ -213,7 +213,7 @@ import '@sue/design-web-vue/dist/sue.css'
 </template>
 ```
 
-`@sue/design-spec/reset.css` 提供全局 reset；`@sue/design-web-vue/dist/sue.css` 包含所有组件样式，但不包含 hashed class。发布时 `sue.css` 已经包在 `@layer sue` 里，引入时不要再写 `layer(sue)`。
+`@w-sue/design-spec/reset.css` 提供全局 reset；`@w-sue/design-web-vue/dist/sue.css` 包含所有组件样式，但不包含 hashed class。发布时 `sue.css` 已经包在 `@layer sue` 里，引入时不要再写 `layer(sue)`。
 
 ### 动态切换
 
@@ -298,7 +298,7 @@ const primary = ref('#1677ff')
 </template>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue' // 或 @sue/design-web-vue
+import { theme } from '@w-sue/design-web-vue' // 或 @w-sue/design-web-vue
 
 const { useToken } = theme
 const { token } = useToken()
@@ -312,10 +312,10 @@ const { token } = useToken()
 #### 安装
 
 ```shell
-npm install -D @sue/design-web-vue/unocss
+npm install -D @w-sue/design-web-vue/unocss
 
 # 或者
-pnpm add -D @sue/design-web-vue/unocss
+pnpm add -D @w-sue/design-web-vue/unocss
 
 ```
 
@@ -323,7 +323,7 @@ pnpm add -D @sue/design-web-vue/unocss
 
 在`uno.config.ts`中引入插件：
 ```ts
-import { presetAntd } from '@sue/design-web-vue/unocss'
+import { presetAntd } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -336,7 +336,7 @@ export default defineConfig({
 
 请在`vscode`或者`webstorm`中安装`unocss`插件以获得更好的提示。
 
-默认我们在`unocss`的基础上增加了一些配置，如果你为了区分`unocss`和`@sue/design-web-vue`的token，可以使用`a-`前缀来使用类名:
+默认我们在`unocss`的基础上增加了一些配置，如果你为了区分`unocss`和`@w-sue/design-web-vue`的token，可以使用`a-`前缀来使用类名:
 
 ```vue
 <template>
@@ -400,7 +400,7 @@ const theme = {
 基本算法用于将 Seed Token 展开为 Map Token，比如由一个基本色算出一个梯度色板，或者由一个基本的圆角算出各种大小的圆角。算法可以单独使用，也可以任意地组合使用，比如可以将暗色算法和紧凑算法组合使用，得到一个暗色和紧凑相结合的主题。
 
 ```tsx
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { darkAlgorithm, compactAlgorithm } = theme
 
@@ -531,7 +531,7 @@ const legacyTheme = {
 ### 自定义 Frame 使用 foundation CSS
 
 ```css
-@import '@sue/design-spec/tokens.css';
+@import '@w-sue/design-spec/tokens.css';
 .custom-frame {
   background: var(--sue-gray-50);
   border-radius: var(--sue-radius-lg);

@@ -39,9 +39,7 @@ The important global notification information actively pushed by the system is d
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/bVonmOmmkuvybQxTDGTC.png" description="When there is an icon, it is usually in the upper right corner of the icon; in the case of no icon, it is usually at the back of the title.">
 </ImagePreview>
 
-The message prompt for the aggregate type, generally appearing in the upper right corner of the notification icon or avatar, attracts the user's eye through a striking visual form.
-
-> Note: Relatively important and user-related information prompts, use digital precision prompts; weights are not high and are not the user's special concern message prompts, use red dot to make tips.
+A badge expresses a count or status for a related object. Show a number when its size helps a reader prioritize work. A dot indicates new content, while urgency follows the business meaning. A general inbox entry uses a label and icon by default. See [Navigation counts](/guide/spec/navigation#navigation-counts).
 
 ### Help
 
@@ -106,6 +104,8 @@ When the operation of the target element requires further confirmation by the us
 ---
 
 ## Result feedback
+
+Scale the treatment to the scope. Put inline feedback next to the affected field or object. Keep regional feedback in its task context. A full-page result groups the state indicator, heading, object summary, and available actions. Size the rendered indicator for its specific purpose. See [Results composition](/guide/spec/page-composition#result).
 
 Feedback of the status is given to the user as much as possible during the operation, and the immediate response will give the user a sense of trust.
 

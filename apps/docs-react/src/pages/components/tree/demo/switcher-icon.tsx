@@ -1,8 +1,8 @@
 import { ChevronDown } from 'lucide-react'
 import React from 'react';
 ;
-import { Tree } from '@sue/design-web-react';
-import type { TreeDataNode, TreeProps } from '@sue/design-web-react';
+import { Tree } from '@w-sue/design-web-react';
+import type { TreeDataNode, TreeProps } from '@w-sue/design-web-react';
 
 const treeData: TreeDataNode[] = [
   {

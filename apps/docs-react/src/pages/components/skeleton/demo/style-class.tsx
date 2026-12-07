@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Skeleton } from '@sue/design-web-react';
-import type { GetProp, SkeletonProps } from '@sue/design-web-react';
+import { Flex, Skeleton } from '@w-sue/design-web-react';
+import type { GetProp, SkeletonProps } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classnames = createStaticStyles(({ css }) => ({

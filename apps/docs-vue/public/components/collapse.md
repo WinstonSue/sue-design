@@ -139,7 +139,7 @@ const items = [
 `Collapse` is nested inside the `Collapse`.
 ```vue
 <script setup lang="ts">
-import { Collapse } from '@sue/design-web-vue'
+import { Collapse } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const text = `
@@ -220,9 +220,9 @@ Customize the background, border, margin styles and icon for each panel.
 ```vue
 <script setup lang="ts">
 import { ChevronRight } from '@lucide/vue'
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, h } from 'vue'
 
 const text = `
@@ -348,7 +348,7 @@ Render extra element in the top-right corner of each panel.
 ```vue
 <script setup lang="ts">
 import { Settings } from '@lucide/vue'
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -506,7 +506,7 @@ const disabledItems = [
 You can customize the [semantic dom](#semantic-dom) style of Collapse by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const text

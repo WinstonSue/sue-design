@@ -1,5 +1,5 @@
 import React from 'react';
-import { ConfigProvider, Timeline } from '@sue/design-web-react';
+import { ConfigProvider, Timeline } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <ConfigProvider

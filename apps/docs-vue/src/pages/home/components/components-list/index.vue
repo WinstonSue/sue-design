@@ -1,7 +1,7 @@
 <script setup lang="ts">
 
 import { CircleHelp, Headset, RefreshCw } from '@lucide/vue'
-import { Card, DatePicker, FloatButton, Masonry, Splitter, SplitterPanel, Tour } from '@sue/design-web-vue'
+import { Card, DatePicker, FloatButton, Masonry, Splitter, SplitterPanel, Tour } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import { storeToRefs } from 'pinia'
 import { computed, h } from 'vue'

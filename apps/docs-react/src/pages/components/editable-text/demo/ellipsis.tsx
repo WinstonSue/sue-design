@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { EditableParagraph, EditableText, Switch } from '@sue/design-web-react';
+import { EditableParagraph, EditableText, Switch } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [ellipsis, setEllipsis] = useState(true);

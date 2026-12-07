@@ -459,7 +459,7 @@ function handleDoubleClick() {
 自定义语义化结构的样式和类名。支持对象和函数两种形式。
 ```vue
 <script setup lang="ts">
-import type { SplitterProps } from '@sue/design-web-vue'
+import type { SplitterProps } from '@w-sue/design-web-vue'
 
 const stylesObject: SplitterProps['styles'] = {
   root: { backgroundColor: '#fffbe6' },
@@ -535,6 +535,10 @@ const stylesFn: SplitterProps['styles'] = ({ props }) => {
 </style>
 ```
 
+## 键盘与读屏
+
+Tab 聚焦可调整的分隔条，方向键调整尺寸，Shift 将步进从容器的 1% 放大到 10%。分隔条指向前一个逻辑面板。给面板传入 `id` 可复用已有标识，缺省时自动生成。通过 `draggerAccessibility({ index, value, min, max })` 返回可访问名称、标题 ID 或值文本，索引从 0 开始，数值为该面板占容器的百分比。
+
 ## API
 
 通用属性参考：[通用属性](/docs/vue/common-props)
@@ -548,6 +552,7 @@ const stylesFn: SplitterProps['styles'] = ({ props }) => {
 | classes | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record&lt;[SemanticDOM](#semantic-dom), string&gt; \| (info: &#123; props &#125;) =&gt; Record&lt;[SemanticDOM](#semantic-dom), string&gt; | - | - |
 | collapsibleIcon | 自定义折叠图标 | &#123; start?: VueNode; end?: VueNode &#125; | - | 6.0.0 |
 | draggerIcon | 自定义拖拽图标 | VueNode | - | 6.0.0 |
+| draggerAccessibility | 分隔条可访问名称和数值文本 | `SplitterDraggerAccessibility` | - | - |
 | lazy | 延迟渲染模式 | boolean | false | 5.23.0 |
 | orientation | 布局方向 | `vertical` \| `horizontal` | `horizontal` | - |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; \| (info: &#123; props &#125;) =&gt; Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; | - | - |
@@ -579,6 +584,7 @@ const stylesFn: SplitterProps['styles'] = ({ props }) => {
 | collapsible | 启用折叠 | boolean \| &#123; start?: boolean; end?: boolean; showCollapsibleIcon?: boolean \| 'auto' &#125; | false | 5.28.0 |
 | defaultSize | 面板初始大小，支持像素和百分比 | number \| string | - | - |
 | max | 最大阈值，支持像素和百分比 | number \| string | - | - |
+| id | 面板元素 ID | `string` | - | - |
 | min | 最小阈值，支持像素和百分比 | number \| string | - | - |
 | resizable | 是否启用拉伸 | boolean | true | - |
 | size | 受控面板大小，支持像素和百分比 | number \| string | - | - |

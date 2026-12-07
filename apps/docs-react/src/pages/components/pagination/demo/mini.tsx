@@ -1,6 +1,6 @@
 import React from 'react';
-import type { PaginationProps } from '@sue/design-web-react';
-import { Divider, Flex, Pagination } from '@sue/design-web-react';
+import type { PaginationProps } from '@w-sue/design-web-react';
+import { Divider, Flex, Pagination } from '@w-sue/design-web-react';
 
 const showTotal: PaginationProps['showTotal'] = (total) => `Total ${total} items`;
 

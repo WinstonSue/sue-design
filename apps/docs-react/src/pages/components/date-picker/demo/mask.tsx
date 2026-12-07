@@ -1,6 +1,6 @@
 import React from 'react';
-import type { DatePickerProps } from '@sue/design-web-react';
-import { DatePicker, Space } from '@sue/design-web-react';
+import type { DatePickerProps } from '@w-sue/design-web-react';
+import { DatePicker, Space } from '@w-sue/design-web-react';
 
 const onChange: DatePickerProps['onChange'] = (date, dateString) => {
   console.log(date, dateString);

@@ -17,7 +17,6 @@ import getPlacements from '../_util/placements';
 import genPurePanel from '../_util/PurePanel';
 import { cloneElement } from '../_util/reactNode';
 import { devUseWarning } from '../_util/warning';
-import zIndexContext from '../_util/zindexContext';
 import { useComponentConfig } from '../config-provider/context';
 import useCSSVarCls from '../config-provider/hooks/useCSSVarCls';
 import type { MenuProps } from '../menu';
@@ -303,16 +302,16 @@ const Dropdown: CompoundedComponent = React.forwardRef<HTMLElement, DropdownProp
   };
 
   // =========================== zIndex ============================
-  const [zIndex, contextZIndex] = useZIndex('Dropdown', mergedRootStyles.zIndex as number);
+  const [zIndex, , layer] = useZIndex('Dropdown', mergedRootStyles.zIndex as number, !!mergedOpen, () => onInnerOpenChange(false));
 
   // ============================ Render ============================
-  let renderNode = (
+  const renderNode = (
     <RcDropdown
       alignPoint={alignPoint}
       {...omit(props, ['rootClassName', 'onOpenChange'])}
       mouseEnterDelay={mouseEnterDelay}
       mouseLeaveDelay={mouseLeaveDelay}
-      visible={mergedOpen}
+      visible={mergedOpen && layer.allowed}
       builtinPlacements={builtinPlacements}
       arrow={!!arrow}
       overlayClassName={overlayClassNameCustomized}
@@ -320,7 +319,7 @@ const Dropdown: CompoundedComponent = React.forwardRef<HTMLElement, DropdownProp
       getPopupContainer={getPopupContainer || getContextPopupContainer}
       transitionName={memoTransitionName}
       trigger={triggerActions}
-      overlay={renderOverlay}
+      overlay={() => layer.wrapPopup(renderOverlay())}
       placement={memoPlacement as React.ComponentProps<typeof RcDropdown>['placement']}
       onVisibleChange={onInnerOpenChange}
       overlayStyle={{ ...mergedRootStyles, zIndex }}
@@ -330,11 +329,6 @@ const Dropdown: CompoundedComponent = React.forwardRef<HTMLElement, DropdownProp
     </RcDropdown>
   );
 
-  if (zIndex) {
-    renderNode = (
-      <zIndexContext.Provider value={contextZIndex}>{renderNode}</zIndexContext.Provider>
-    );
-  }
 
   return renderNode;
 }) as CompoundedComponent;

@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Cascader by passing
 </docs>
 
 <script setup lang="ts">
-import type { CascaderEmits, CascaderProps } from '@sue/design-web-vue'
+import type { CascaderEmits, CascaderProps } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string

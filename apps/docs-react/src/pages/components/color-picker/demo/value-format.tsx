@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { ColorPicker, Space } from '@sue/design-web-react';
-import type { ColorPickerProps, GetProp } from '@sue/design-web-react';
+import { ColorPicker, Space } from '@w-sue/design-web-react';
+import type { ColorPickerProps, GetProp } from '@w-sue/design-web-react';
 
 type Color = Extract<GetProp<ColorPickerProps, 'value'>, string | { cleared: any }>;
 

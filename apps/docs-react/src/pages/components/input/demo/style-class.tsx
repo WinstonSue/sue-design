@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Input } from '@sue/design-web-react';
-import type { GetProp, GetProps } from '@sue/design-web-react';
+import { Flex, Input } from '@w-sue/design-web-react';
+import type { GetProp, GetProps } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const styles = createStaticStyles(({ css, cssVar }) => ({

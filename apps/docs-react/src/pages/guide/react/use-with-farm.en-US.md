@@ -31,13 +31,13 @@ Open the browser at http://localhost:9000. It renders a title saying `Farm with 
 
 Now we install `Sue Design` from yarn or npm or pnpm or bun.
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @w-sue/design-web-react --save' yarn='$ yarn add @w-sue/design-web-react' pnpm='$ pnpm install @w-sue/design-web-react --save' bun='$ bun add @w-sue/design-web-react'></InstallDependencies>
 
 Modify `src/main.tsx`, import Button component from `Sue Design`.
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 export function Main() {
   return (
@@ -56,7 +56,7 @@ Ref to the [Customize Theme documentation](/docs/react/customize-theme). Modify 
 
 ```tsx
 import React from 'react';
-import { Button, ConfigProvider } from '@sue/design-web-react';
+import { Button, ConfigProvider } from '@w-sue/design-web-react';
 
 export function Main() {
   return (

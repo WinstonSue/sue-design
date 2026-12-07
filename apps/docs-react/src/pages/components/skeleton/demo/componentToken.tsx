@@ -1,5 +1,5 @@
 import React from 'react';
-import { ConfigProvider, Skeleton } from '@sue/design-web-react';
+import { ConfigProvider, Skeleton } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <ConfigProvider

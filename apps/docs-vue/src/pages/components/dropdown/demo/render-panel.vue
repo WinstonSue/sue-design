@@ -1,7 +1,7 @@
 <script setup lang="ts">
 
 import { Smile } from '@lucide/vue'
-import { Dropdown } from '@sue/design-web-vue'
+import { Dropdown } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const InternalDropdown = (Dropdown as any)._InternalPanelDoNotUseOrYouWillBeFired

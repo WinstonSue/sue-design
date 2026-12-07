@@ -1,4 +1,4 @@
-import { Button, Popover, Space } from "@sue/design-web-react";
+import { Button, Popover, Space } from "@w-sue/design-web-react";
 
 export type FormErrorField = {
   name: Array<string | number>;

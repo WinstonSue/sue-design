@@ -8,7 +8,7 @@ Horizontal top navigation menu.
 
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 

@@ -5,7 +5,6 @@ import { filterEmpty } from '../../_util/core/props-util'
 import { computed, createVNode, defineComponent, isVNode, onMounted, shallowRef, Teleport, watch } from 'vue'
 import { useContextProvider } from './Context.tsx'
 import useDom from './useDom.tsx'
-import useEscKeyDown from './useEscKeyDown.ts'
 import useScrollLocker from './useScrollLocker.tsx'
 
 export type ContainerType = Element | DocumentFragment
@@ -111,10 +110,6 @@ const Portal = defineComponent<PortalProps>(
           || mergedContainer.value === document.body))),
     )
 
-    // ========================= Esc Keydown ==========================
-    useEscKeyDown(computed(() => !!props.open), (...args) => {
-      props.onEsc?.(...args)
-    })
 
     const elementEl = shallowRef()
     const setRef = (el: any) => {

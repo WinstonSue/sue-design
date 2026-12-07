@@ -9,6 +9,13 @@ demo:
     class: grid-demo-box
 ---
 
+## When To Use
+
+- Use Grid's `Row` and `Col` for a responsive 24-column layout. See Basic Grid.
+- Use gutter, offset, order, and flex alignment to control spacing and ordering. See Grid Gutter, Column offset, Grid sort, Typesetting, and Alignment.
+- Use responsive Grid props or `useBreakpoint` when the layout changes across breakpoints. See Responsive, More responsive, Flex Responsive, and useBreakpoint Hook.
+- Use Flex for simple one-dimensional alignment without column spans.
+
 ## Design concept
 
 <div class="grid-demo">

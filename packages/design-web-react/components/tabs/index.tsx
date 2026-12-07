@@ -1,3 +1,4 @@
+import { useOverlayLayer, usePopupState } from '../_util/overlayLayer';
 import { SueIcon } from '../_util/icon'
 import { Ellipsis, Plus, X } from 'lucide-react'
 import * as React from 'react';
@@ -191,6 +192,9 @@ const InternalTabs = React.forwardRef<TabsRef, TabsProps>((props, ref) => {
     },
   );
 
+  const [moreOpen, changeMoreOpen] = usePopupState(more?.visible, false, more?.onVisibleChange);
+  const moreLayer = useOverlayLayer({ open: moreOpen, zIndex: (more?.overlayStyle?.zIndex ?? mergedStyles.popup?.root?.zIndex) as number | undefined, onEscape: () => changeMoreOpen(false) });
+  React.useEffect(() => { if (!items?.length && moreOpen) changeMoreOpen(false); }, [items?.length, moreOpen]);
   return (
     <RcTabs
       ref={tabsRef}
@@ -220,7 +224,7 @@ const InternalTabs = React.forwardRef<TabsRef, TabsProps>((props, ref) => {
       }}
       styles={{
         ...mergedStyles,
-        popup: mergedStyles.popup?.root,
+        popup: { ...mergedStyles.popup?.root, zIndex: moreLayer.zIndex },
       }}
       style={mergedStyles.root}
       editable={editable}
@@ -228,6 +232,9 @@ const InternalTabs = React.forwardRef<TabsRef, TabsProps>((props, ref) => {
         icon: tabs?.more?.icon ?? tabs?.moreIcon ?? moreIcon ?? <SueIcon icon={Ellipsis} />,
         transitionName: `${rootPrefixCls}-slide-up`,
         ...more,
+        visible: moreOpen && moreLayer.allowed,
+        onVisibleChange: changeMoreOpen,
+        overlayStyle: { ...mergedStyles.popup?.root, ...more?.overlayStyle, zIndex: moreLayer.zIndex },
       }}
       prefixCls={prefixCls}
       animated={mergedAnimated}

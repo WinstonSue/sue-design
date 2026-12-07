@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { Check, CodeXml, Copy, ExternalLink } from 'lucide-react'
-import { Tooltip } from '@sue/design-web-react'
+import { Tooltip } from '@w-sue/design-web-react'
 import { DemoErrorBoundary } from './DemoErrorBoundary'
 import { CodeIframe } from './CodeIframe'
 import { getDemoLoader, getDemoSourceLoader } from '@/demo-registry'
@@ -85,7 +85,7 @@ export function CodeDemo(props: CodeDemoProps) {
   ].filter(Boolean).join(' ')
 
   const demoStyle = {
-    ...(background ? { background } : {}),
+    ...(background ? { background: background === 'grey' ? 'var(--docs-bg)' : background } : {}),
     ...(compact ? { padding: 0 } : {}),
   }
 
@@ -131,19 +131,19 @@ export function CodeDemo(props: CodeDemoProps) {
           {iframe
             ? (
                 <Tooltip title="Open in new tab">
-                  <a className="docs-react-demo-box-action" href={`/~demos/${id}`} target="_blank" rel="noreferrer">
+                  <a aria-label="Open in new tab" className="docs-react-demo-box-action" href={`/~demos/${id}`} target="_blank" rel="noreferrer">
                     <ExternalLink size="1em" />
                   </a>
                 </Tooltip>
               )
             : null}
           <Tooltip title={copied ? 'Copied' : 'Copy source'}>
-            <button type="button" className="docs-react-demo-box-action" onClick={handleCopy}>
+            <button type="button" className="docs-react-demo-box-action" aria-label={copied ? 'Copied' : 'Copy source'} onClick={handleCopy}>
               {copied ? <Check size="1em" /> : <Copy size="1em" />}
             </button>
           </Tooltip>
           <Tooltip title={showCode ? 'Hide code' : 'Show code'}>
-            <button type="button" className="docs-react-demo-box-action" onClick={() => setShowCode(v => !v)}>
+            <button type="button" className="docs-react-demo-box-action" aria-label={showCode ? 'Hide code' : 'Show code'} aria-expanded={showCode} onClick={() => setShowCode(v => !v)}>
               <CodeXml size="1em" />
             </button>
           </Tooltip>

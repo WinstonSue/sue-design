@@ -9,7 +9,7 @@ You can set the `maxCount` prop to control the max number of items can be select
 <script setup lang="ts">
 
 import { ChevronDown } from '@lucide/vue'
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const MAX_COUNT = 3

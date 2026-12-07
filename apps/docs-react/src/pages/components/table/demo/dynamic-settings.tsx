@@ -1,8 +1,8 @@
 import { ChevronDown } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import type { GetProp, RadioChangeEvent, TableProps } from '@sue/design-web-react';
-import { Form, Radio, Space, Switch, Table } from '@sue/design-web-react';
+import type { GetProp, RadioChangeEvent, TableProps } from '@w-sue/design-web-react';
+import { Form, Radio, Space, Switch, Table } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles((props) => {

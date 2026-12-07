@@ -1,7 +1,7 @@
 import { Clock } from 'lucide-react'
 import React from 'react';
 ;
-import { theme, Timeline } from '@sue/design-web-react';
+import { theme, Timeline } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const { token } = theme.useToken();

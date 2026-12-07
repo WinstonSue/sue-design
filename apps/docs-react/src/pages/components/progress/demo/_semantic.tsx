@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Progress, Segmented, Switch } from '@sue/design-web-react';
-import type { ProgressProps } from '@sue/design-web-react';
+import { Flex, Progress, Segmented, Switch } from '@w-sue/design-web-react';
+import type { ProgressProps } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

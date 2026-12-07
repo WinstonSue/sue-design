@@ -45,9 +45,7 @@ skip: true
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/bVonmOmmkuvybQxTDGTC.png" description="当有 icon 的情况时一般居于 icon 右上角；无 icon 的情况下一般位于标题后侧。">
 </ImagePreview>
 
-用于聚合型的消息提示，一般出现在通知图标或头像的右上角，通过醒目的视觉形式吸引用户眼球。
-
-> 注：相对重要和用户关联度更高的信息提示，使用数字精准提示；权重不高和不是用户特别关心的消息提示，使用红点做提示。
+徽标用于表达相关对象的数量或状态。数字是否出现，取决于数量能否帮助用户判断处理顺序。圆点仅表示有新内容，紧急程度以业务语义为准。普通消息入口优先只保留名称和图标。参见 [导航计数](/guide/spec/navigation-cn#navigation-counts)。
 
 ### 帮助
 
@@ -112,6 +110,8 @@ skip: true
 ---
 
 ## 结果反馈
+
+按作用范围分配视觉尺度。行内反馈放在字段或受影响对象旁；区域反馈保留所在任务的上下文；整页结果将状态标识、标题、对象摘要和已有操作组成同一阅读区。状态图形的实际尺寸应与它的视觉职责匹配。参见 [结果反馈的页面构图](/guide/spec/page-composition-cn#result)。
 
 操作过程中尽可能将状态的反馈给用户，即时的响应会给用户增加信赖感。
 

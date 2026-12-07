@@ -1,8 +1,8 @@
 import { Upload as UploadIcon } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Flex, Upload } from '@sue/design-web-react';
-import type { GetProp, UploadProps } from '@sue/design-web-react';
+import { Button, Flex, Upload } from '@w-sue/design-web-react';
+import type { GetProp, UploadProps } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

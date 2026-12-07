@@ -627,6 +627,8 @@ const getBaseStyle: GenerateStyle<MenuToken> = (token) => {
             flex: 'none',
             marginInlineStart: 'auto',
             paddingInlineStart: token.padding,
+            // Inline title content clips overflow, including the badge's outline.
+            paddingInlineEnd: lineWidth,
           },
         },
 

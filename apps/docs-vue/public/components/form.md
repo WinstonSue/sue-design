@@ -11,7 +11,7 @@
 Basic form usage.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const model = reactive({
@@ -62,7 +62,7 @@ const formRef = shallowRef<FormInstance>()
 Interact with form fields through form instance methods.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -364,7 +364,7 @@ Display required mark styles.
 ```vue
 <script setup lang="ts">
 import { Info } from '@lucide/vue'
-import type { FormProps } from '@sue/design-web-vue'
+import type { FormProps } from '@w-sue/design-web-vue'
 
 import { h, reactive } from 'vue'
 
@@ -545,8 +545,8 @@ const model = reactive({
 Use warningOnly rules without blocking submit.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
-import { message } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -672,8 +672,8 @@ const model = reactive({
 Validate only without triggering UI status updates.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
-import { message } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -1169,7 +1169,7 @@ Customized form controls.
 ```vue
 <script setup lang="ts">
 import type { PropType } from 'vue'
-import { InputNumber, Select } from '@sue/design-web-vue'
+import { InputNumber, Select } from '@w-sue/design-web-vue'
 import { defineComponent, h, reactive, ref, watch } from 'vue'
 
 type Currency = 'rmb' | 'dollar'
@@ -1308,7 +1308,7 @@ Coordinate data between multiple forms.
 ```vue
 <script setup lang="ts">
 import { Smile, User } from '@lucide/vue'
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 
 import { reactive, ref, shallowRef } from 'vue'
 
@@ -1512,7 +1512,7 @@ function handleFinish(values: any) {
 Registration form example.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { computed, reactive, ref, shallowRef, watch } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -1745,7 +1745,7 @@ Advanced search form with expand/collapse.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 
 import { computed, reactive, ref, shallowRef } from 'vue'
 
@@ -1833,7 +1833,7 @@ function handleReset() {
 Use form inside modal.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, ref, shallowRef } from 'vue'
 
 interface Values {
@@ -2094,7 +2094,7 @@ import { Smile } from '@lucide/vue'
 Toggle validation rules dynamically.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, ref, shallowRef, watch } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -2156,7 +2156,7 @@ async function handleCheck() {
 Validate fields based on other field values.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef, watch } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -2266,7 +2266,7 @@ function handleFinish(values: any) {
 When validation fails or manually scroll to the error field.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -2464,7 +2464,7 @@ function handleFinish(values: any) {
 You can customize the [semantic dom](#semantic-dom) style of Form by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { FormProps } from '@sue/design-web-vue'
+import type { FormProps } from '@w-sue/design-web-vue'
 import { reactive } from 'vue'
 
 const classes = {
@@ -2824,7 +2824,7 @@ Vue event names omit the React `on` prefix. For example, React `onValuesChange` 
 ### Methods {#form-methods}
 
 ```ts
-import { FormInstance } from '@sue/design-web-vue'
+import { FormInstance } from '@w-sue/design-web-vue'
 
 const formRef = ref<FormInstance>()
 ```

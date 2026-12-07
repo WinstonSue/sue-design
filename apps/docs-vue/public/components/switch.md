@@ -145,7 +145,7 @@ const theme = {
 You can customize the [semantic dom](#semantic-dom) style of Switch by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

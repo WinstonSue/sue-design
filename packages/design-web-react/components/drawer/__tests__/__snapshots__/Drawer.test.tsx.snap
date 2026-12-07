@@ -3,6 +3,7 @@
 exports[`Drawer > Drawer loading > have a spinner 1`] = `
 <div
   class="sue-drawer sue-drawer-right css-var-root sue-drawer-open sue-drawer-inline"
+  style="z-index: 2000;"
   tabindex="-1"
 >
   <div
@@ -82,6 +83,7 @@ exports[`Drawer > Drawer loading > have a spinner 1`] = `
 exports[`Drawer > Drawer mask blur className > should support closable placement with end 1`] = `
 <div
   class="sue-drawer sue-drawer-right css-var-root sue-drawer-open sue-drawer-inline"
+  style="z-index: 2000;"
   tabindex="-1"
 >
   <div
@@ -142,6 +144,7 @@ exports[`Drawer > Drawer mask blur className > should support closable placement
 exports[`Drawer > Drawer mask blur className > should support closable placement with start 1`] = `
 <div
   class="sue-drawer sue-drawer-right css-var-root sue-drawer-open sue-drawer-inline"
+  style="z-index: 2000;"
   tabindex="-1"
 >
   <div
@@ -203,6 +206,7 @@ exports[`Drawer > Drawer mask blur className > should support closable placement
 exports[`Drawer > className is test_drawer 1`] = `
 <div
   class="sue-drawer sue-drawer-right test_drawer css-var-root sue-drawer-open sue-drawer-inline"
+  style="z-index: 2000;"
   tabindex="-1"
 >
   <div
@@ -264,6 +268,7 @@ exports[`Drawer > className is test_drawer 1`] = `
 exports[`Drawer > closable is false 1`] = `
 <div
   class="sue-drawer sue-drawer-right css-var-root sue-drawer-open sue-drawer-inline"
+  style="z-index: 2000;"
   tabindex="-1"
 >
   <div
@@ -296,6 +301,7 @@ exports[`Drawer > getContainer return undefined 2`] = `
 <div>
   <div
     class="sue-drawer sue-drawer-right css-var-root sue-drawer-open sue-drawer-inline"
+    style="z-index: 2000;"
     tabindex="-1"
   >
     <div
@@ -358,6 +364,7 @@ exports[`Drawer > getContainer return undefined 2`] = `
 exports[`Drawer > have a title 1`] = `
 <div
   class="sue-drawer sue-drawer-right css-var-root sue-drawer-open sue-drawer-inline"
+  style="z-index: 2000;"
   tabindex="-1"
 >
   <div
@@ -426,6 +433,7 @@ exports[`Drawer > have a title 1`] = `
 exports[`Drawer > render correctly 1`] = `
 <div
   class="sue-drawer sue-drawer-right css-var-root sue-drawer-open sue-drawer-inline"
+  style="z-index: 2000;"
   tabindex="-1"
 >
   <div
@@ -487,6 +495,7 @@ exports[`Drawer > render correctly 1`] = `
 exports[`Drawer > render top drawer 1`] = `
 <div
   class="sue-drawer sue-drawer-top css-var-root sue-drawer-open sue-drawer-inline"
+  style="z-index: 2000;"
   tabindex="-1"
 >
   <div
@@ -548,7 +557,7 @@ exports[`Drawer > render top drawer 1`] = `
 exports[`Drawer > rootStyle and styles should work 1`] = `
 <div
   class="sue-drawer sue-drawer-right css-var-root sue-drawer-open sue-drawer-inline"
-  style="background-color: rgb(0, 136, 204);"
+  style="background-color: rgb(0, 136, 204); z-index: 2000;"
   tabindex="-1"
 >
   <div
@@ -616,6 +625,7 @@ exports[`Drawer > style migrate > styles props apply to drawer sections 1`] = `
 <div>
   <div
     class="sue-drawer sue-drawer-right css-var-root sue-drawer-open sue-drawer-inline"
+    style="z-index: 2000;"
     tabindex="-1"
   >
     <div
@@ -684,6 +694,7 @@ exports[`Drawer > style migrate > styles props apply to drawer sections 1`] = `
 exports[`Drawer > support closeIcon 1`] = `
 <div
   class="sue-drawer sue-drawer-right css-var-root sue-drawer-open sue-drawer-inline"
+  style="z-index: 2000;"
   tabindex="-1"
 >
   <div

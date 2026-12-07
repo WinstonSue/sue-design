@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, ConfigProvider, Flex, Popconfirm } from '@sue/design-web-react';
+import { Button, ConfigProvider, Flex, Popconfirm } from '@w-sue/design-web-react';
 
 const text = 'Are you sure to delete this task?';
 const description = 'Delete the task';

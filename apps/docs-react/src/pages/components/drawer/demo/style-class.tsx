@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Button, Drawer, Flex } from '@sue/design-web-react';
-import type { DrawerProps, GetProp } from '@sue/design-web-react';
+import { Button, Drawer, Flex } from '@w-sue/design-web-react';
+import type { DrawerProps, GetProp } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const lineStyle: React.CSSProperties = {

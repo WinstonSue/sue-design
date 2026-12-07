@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, QRCode } from '@sue/design-web-react';
+import { Flex, QRCode } from '@w-sue/design-web-react';
 
 const value = 'https://design.example';
 

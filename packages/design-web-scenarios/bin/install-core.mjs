@@ -1,398 +1,85 @@
-#!/usr/bin/env node
-
-import { cp, mkdir, readdir, readFile, rm, stat } from "node:fs/promises";
-import { spawnSync } from "node:child_process";
-import os from "node:os";
-import path from "node:path";
-
-const agentTargets = {
-  codex: { directory: ".codex", label: "Codex" },
-  cursor: { directory: ".cursor", label: "Cursor" },
-  claude: { directory: ".claude", label: "Claude" },
-};
-
-const fallbackTarget = {
-  directory: ".agents",
-  label: "Codex-compatible fallback",
-};
-
-function parseArgs(argv) {
-  const options = {
-    agents: [],
-    paths: [],
-    skillName: process.env.SKILL_NAME,
-    skillDir: process.env.SKILL_DIR,
-    global: false,
-    listTargets: false,
-    dryRun: false,
-  };
-
-  for (let index = 0; index < argv.length; index += 1) {
-    const arg = argv[index];
-    const next = argv[index + 1];
-
-    if (arg === "--agent" || arg === "-a") {
-      options.agents.push(parseAgent(requireValue(arg, next)));
-      index += 1;
-    } else if (arg === "--all") {
-      options.agents.push(...Object.keys(agentTargets));
-    } else if (arg === "--global" || arg === "-g") {
-      options.global = true;
-    } else if (arg === "--path" || arg === "-p") {
-      options.paths.push(requireValue(arg, next));
-      index += 1;
-    } else if (arg === "--skill-name") {
-      options.skillName = requireValue(arg, next);
-      index += 1;
-    } else if (arg === "--skill-dir") {
-      options.skillDir = requireValue(arg, next);
-      index += 1;
-    } else if (arg === "--force" || arg === "-f") {
-      // Kept as a no-op for backward compatibility. Existing skills are replaced by default.
-    } else if (arg === "--list-targets") {
-      options.listTargets = true;
-    } else if (arg === "--dry-run") {
-      options.dryRun = true;
-    } else if (arg === "--help" || arg === "-h") {
-      printHelp();
-      process.exit(0);
-    } else {
-      throw new Error(`Unknown argument: ${arg}`);
+import { access, readFile, writeFile, mkdir, mkdtemp, rename, rm, lstat } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
+import path from 'node:path';
+import os from 'node:os';
+const exists = async p => { try { await access(p); return true; } catch { return false; } };
+export async function installSkills(skills, options = {}) {
+    if (options.help) return { usage: 'skills install --target web|design|all [--agent codex|cursor|claude] [--all] [--global] [--path directory] [--dry-run] [--force]' };
+    let base = options.cwd ?? process.cwd();
+    if (options.global) base = os.homedir();
+    else try { base = execFileSync('git', ['rev-parse', '--show-toplevel'], { cwd: base, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim(); } catch {}
+    const agents = ['codex', 'cursor', 'claude'];
+    for (const agent of options.agents ?? []) if (!agents.includes(agent)) throw Error('Unknown agent ' + agent);
+    let roots = options.path ? [path.resolve(options.path)] : [];
+    if (!roots.length) {
+        const selected = options.all ? agents : options.agents?.length ? options.agents : await Promise.all(agents.map(async a => await exists(path.join(base, '.' + a)) ? a : null));
+        roots = selected.filter(Boolean).map(a => path.join(base, '.' + a, 'skills'));
+        if (!roots.length) roots = [path.join(base, '.agents/skills')];
     }
-  }
-
-  return options;
-}
-
-function requireValue(flag, value) {
-  if (!value || value.startsWith("-")) {
-    throw new Error(`${flag} requires a value`);
-  }
-  return value;
-}
-
-function parseAgent(value) {
-  if (!Object.hasOwn(agentTargets, value)) {
-    throw new Error(`Unknown agent "${value}". Expected one of: ${Object.keys(agentTargets).join(", ")}`);
-  }
-
-  return value;
-}
-
-function printHelp() {
-  console.log(`Usage: npx <skill-package> [options]
-
-Installs this package's skill folder into local AI agent skill directories.
-
-Options:
-  -a, --agent <name>      Install for codex, cursor, or claude. Repeatable.
-      --all               Install for all known agents.
-  -g, --global            Install into user-level agent directories.
-  -p, --path <dir>        Install into a custom skills directory. Repeatable.
-      --skill-name <name> Override the installed folder name.
-      --skill-dir <dir>   Override the source skill directory.
-      --list-targets      Print known target directories.
-      --dry-run           Print planned installs without writing.
-  -h, --help              Show this help.
-
-Default behavior:
-  - Without --global/--path, find the Git root and scan .codex, .cursor, and .claude there.
-  - With --global, scan ~/.codex, ~/.cursor, and ~/.claude.
-  - If none exists in the selected scope, install into .agents/skills as a fallback.
-`);
-}
-
-function expandHome(value) {
-  if (value === "~") {
-    return os.homedir();
-  }
-
-  if (value.startsWith("~/")) {
-    return path.join(os.homedir(), value.slice(2));
-  }
-
-  return value;
-}
-
-async function pathExists(targetPath) {
-  try {
-    await stat(targetPath);
-    return true;
-  } catch (error) {
-    if (error && error.code === "ENOENT") {
-      return false;
+    roots = [...new Set(roots)];
+    if (options.listTargets) return { roots };
+    for (const root of roots) {
+        if (await exists(root) && (await lstat(root)).isSymbolicLink()) throw Error('Symlink installation path: ' + root);
+        for (const skill of skills) if (await exists(path.join(root, skill.name)) && !options.force) throw Error('OUTPUT_CONFLICT: ' + path.join(root, skill.name));
     }
-
-    throw error;
-  }
-}
-
-async function listDirs(targetPath) {
-  try {
-    const entries = await readdir(targetPath, { withFileTypes: true });
-    return entries.filter((entry) => entry.isDirectory()).map((entry) => entry.name);
-  } catch (error) {
-    if (error && error.code === "ENOENT") {
-      return [];
-    }
-
-    throw error;
-  }
-}
-
-async function hasSkillFile(targetPath) {
-  return pathExists(path.join(targetPath, "SKILL.md"));
-}
-
-async function resolveSkillName(skillDir, explicitName) {
-  if (explicitName) {
-    return explicitName;
-  }
-
-  const skillFile = path.join(skillDir, "SKILL.md");
-  const content = await readFile(skillFile, "utf8");
-  const match = content.match(/^name:\s*(.+)$/m);
-
-  if (!match) {
-    throw new Error(`Could not find name in ${skillFile}`);
-  }
-
-  return unquoteYamlScalar(match[1].trim());
-}
-
-function unquoteYamlScalar(value) {
-  if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) {
+    const plan = roots.map(root => ({ root, skills: skills.map(s => s.name) }));
+    if (options.dryRun) return { dryRun: true, installations: plan };
+    const transactions = [];
     try {
-      return JSON.parse(value);
-    } catch {
-      return value.slice(1, -1);
+        // Prepare all targets before replacing any existing installation.
+        for (const root of roots) {
+            await mkdir(root, { recursive: true });
+            const staging = await mkdtemp(path.join(root, '.sue-skills-'));
+            const tx = { root, staging, moved: [], installed: [], prior: null, manifestWritten: false };
+            transactions.push(tx);
+            try { tx.prior = await readFile(path.join(root, '.sue-design-skills.json'), 'utf8'); } catch (e) { if (e.code !== 'ENOENT') throw e; }
+            if (tx.prior) JSON.parse(tx.prior);
+            for (const skill of skills) for (const [file, content] of Object.entries(skill.files)) {
+                if (file.includes('..') || path.isAbsolute(file)) throw Error('Invalid skill file');
+                const dest = path.join(staging, 'new', skill.name, file);
+                await mkdir(path.dirname(dest), { recursive: true });
+                await writeFile(dest, content);
+            }
+        }
+        for (const tx of transactions) {
+            for (const skill of skills) {
+                const dest = path.join(tx.root, skill.name);
+                if (await exists(dest)) { await rename(dest, path.join(tx.staging, skill.name)); tx.moved.push(skill.name); }
+                await rename(path.join(tx.staging, 'new', skill.name), dest);
+                tx.installed.push(skill.name);
+            }
+            const manifest = tx.prior ? JSON.parse(tx.prior) : { skills: {} };
+            for (const skill of skills) manifest.skills[skill.name] = { cliVersion: skill.cliVersion, hash: skill.hash };
+            tx.manifestWritten = true;
+            await writeFile(path.join(tx.root, '.sue-design-skills.json'), JSON.stringify(manifest, null, 2) + '\n');
+        }
+    } catch (error) {
+        for (const tx of [...transactions].reverse()) {
+            for (const name of tx.installed.reverse()) await rm(path.join(tx.root, name), { recursive: true, force: true });
+            for (const name of tx.moved.reverse()) await rename(path.join(tx.staging, name), path.join(tx.root, name));
+            if (tx.manifestWritten) {
+                if (tx.prior !== null) await writeFile(path.join(tx.root, '.sue-design-skills.json'), tx.prior);
+                else await rm(path.join(tx.root, '.sue-design-skills.json'), { force: true });
+            }
+        }
+        throw error;
+    } finally { for (const tx of transactions) await rm(tx.staging, { recursive: true, force: true }); }
+    return { dryRun: false, installations: plan };
+}
+export function installOptions(args) {
+    const options = { agents: [] };
+    for (let i = 0; i < args.length; i++) {
+        const arg = args[i];
+        if (['--global', '--all', '--force', '--dry-run', '--list-targets', '--help'].includes(arg)) options[arg === '--dry-run' ? 'dryRun' : arg === '--list-targets' ? 'listTargets' : arg.slice(2)] = true;
+        else if (arg === '--agent' || arg === '--path') {
+            const value = args[++i];
+            if (!value || value.startsWith('--')) throw Error(arg + ' requires a value');
+            if (arg === '--agent') options.agents.push(value); else options.path = value;
+        } else throw Error('Unknown option ' + arg);
     }
-  }
-
-  return value;
+    return options;
 }
 
-function resolveGitRoot() {
-  const result = spawnSync("git", ["rev-parse", "--show-toplevel"], {
-    cwd: process.cwd(),
-    encoding: "utf8",
-  });
-
-  const gitRoot = result.stdout?.trim();
-
-  if (result.status !== 0 || !gitRoot) {
-    throw new Error("Could not find a Git root. Run inside a Git repository, or use --global/--path.");
-  }
-
-  return path.resolve(gitRoot);
-}
-
-function resolveBaseRoot(options) {
-  return options.global ? os.homedir() : resolveGitRoot();
-}
-
-function scopeName(options) {
-  return options.global ? "global" : "project";
-}
-
-function agentDirectory(baseRoot, agent) {
-  return path.join(baseRoot, agentTargets[agent].directory);
-}
-
-function agentSkillsDirectory(baseRoot, agent) {
-  return path.join(agentDirectory(baseRoot, agent), "skills");
-}
-
-function fallbackSkillsDirectory(baseRoot) {
-  return path.join(baseRoot, fallbackTarget.directory, "skills");
-}
-
-function describeTargetBase(options, baseRoot) {
-  return options.global ? baseRoot : `Git root ${baseRoot}`;
-}
-
-async function resolveTargets(options) {
-  const customTargets = options.paths.map((targetPath) => ({
-    path: path.resolve(expandHome(targetPath)),
-    label: "custom",
-  }));
-
-  if (customTargets.length > 0) {
-    return dedupeTargets(customTargets);
-  }
-
-  const baseRoot = resolveBaseRoot(options);
-  const scope = scopeName(options);
-
-  if (options.agents.length > 0) {
-    return dedupeTargets(options.agents.map((agent) => ({
-      path: agentSkillsDirectory(baseRoot, agent),
-      label: `${scope} ${agentTargets[agent].label}`,
-    })));
-  }
-
-  const existingTargets = [];
-
-  for (const [agent, target] of Object.entries(agentTargets)) {
-    if (await pathExists(agentDirectory(baseRoot, agent))) {
-      existingTargets.push({
-        path: agentSkillsDirectory(baseRoot, agent),
-        label: `${scope} ${target.label}`,
-      });
-    }
-  }
-
-  if (existingTargets.length > 0) {
-    return dedupeTargets(existingTargets);
-  }
-
-  return [
-    {
-      path: fallbackSkillsDirectory(baseRoot),
-      label: `${scope} ${fallbackTarget.label}`,
-      fallback: true,
-      fallbackBase: describeTargetBase(options, baseRoot),
-    },
-  ];
-}
-
-function dedupeTargets(targets) {
-  const seen = new Set();
-  const result = [];
-
-  for (const target of targets) {
-    if (seen.has(target.path)) {
-      continue;
-    }
-
-    seen.add(target.path);
-    result.push(target);
-  }
-
-  return result;
-}
-
-async function installSkill({ sourceDir, skillName, targetRoot, dryRun }) {
-  const targetDir = path.join(targetRoot, skillName);
-  const targetExists = await pathExists(targetDir);
-
-  if (dryRun) {
-    return {
-      status: targetExists ? "would-replace" : "would-install",
-      targetDir,
-    };
-  }
-
-  await mkdir(targetRoot, { recursive: true });
-
-  if (targetExists) {
-    await rm(targetDir, { recursive: true, force: true });
-  }
-
-  await cp(sourceDir, targetDir, {
-    recursive: true,
-    filter: (source) => {
-      const relativeSource = path.relative(sourceDir, source);
-      return !relativeSource.split(path.sep).includes("node_modules");
-    },
-  });
-
-  return {
-    status: targetExists ? "replaced" : "installed",
-    targetDir,
-  };
-}
-
-async function main() {
-  const options = parseArgs(process.argv.slice(2));
-
-  if (options.listTargets) {
-    await printKnownTargets();
-    return;
-  }
-
-  if (!options.skillDir) {
-    throw new Error("Missing SKILL_DIR. Package bin wrappers should set this automatically.");
-  }
-
-  const sourceDir = path.resolve(options.skillDir);
-
-  if (!(await hasSkillFile(sourceDir))) {
-    throw new Error(`Skill source must contain SKILL.md: ${sourceDir}`);
-  }
-
-  const skillName = await resolveSkillName(sourceDir, options.skillName);
-  const targets = await resolveTargets(options);
-  const results = [];
-
-  for (const target of targets) {
-    if (target.fallback) {
-      console.log(`No .codex, .cursor, or .claude directory found under ${target.fallbackBase}; using fallback ${target.path}.`);
-    }
-  }
-
-  for (const target of targets) {
-    const result = await installSkill({
-      sourceDir,
-      skillName,
-      targetRoot: target.path,
-      dryRun: options.dryRun,
-    });
-    results.push({ ...result, label: target.label });
-  }
-
-  for (const result of results) {
-    const prefix = formatStatus(result.status);
-    console.log(`${prefix} ${skillName} -> ${result.targetDir} [${result.label}]`);
-  }
-}
-
-async function printKnownTargets() {
-  await printProjectTargets();
-  await printTargetGroup("global", os.homedir());
-}
-
-async function printProjectTargets() {
-  try {
-    await printTargetGroup("project", resolveGitRoot());
-  } catch (error) {
-    console.log(`project: unavailable (${error instanceof Error ? error.message : error})`);
-  }
-}
-
-async function printTargetGroup(scope, baseRoot) {
-  console.log(`${scope}: ${baseRoot}`);
-
-  for (const [agent, target] of Object.entries(agentTargets)) {
-    const targetPath = agentSkillsDirectory(baseRoot, agent);
-    const marker = (await pathExists(agentDirectory(baseRoot, agent))) ? "agent exists" : "agent not found";
-    const installed = (await listDirs(targetPath)).join(", ") || "none";
-    console.log(`  - ${targetPath} (${target.label}, ${marker}; installed: ${installed})`);
-  }
-
-  const fallbackPath = fallbackSkillsDirectory(baseRoot);
-  const fallbackMarker = (await pathExists(path.dirname(fallbackPath))) ? "agent exists" : "agent not found";
-  const fallbackInstalled = (await listDirs(fallbackPath)).join(", ") || "none";
-  console.log(`  - ${fallbackPath} (${fallbackTarget.label}, ${fallbackMarker}; installed: ${fallbackInstalled})`);
-}
-
-function formatStatus(status) {
-  if (status === "would-replace") {
-    return "Would replace";
-  }
-
-  if (status === "would-install") {
-    return "Would install";
-  }
-
-  if (status === "replaced") {
-    return "Replaced";
-  }
-
-  return "Installed";
-}
-
-main().catch((error) => {
-  console.error(error instanceof Error ? error.message : error);
-  process.exitCode = 1;
-});
+const skills=[{"name":"design-web-scenarios","target":"web","cliVersion":"0.3.0","hash":"2e7344a55b72b4e5c747fe86f9225b1c15e90fca5c027a8a52a776d0f80de586","files":{"SKILL.md":"---\nname: design-web-scenarios\ndescription: Sue Design 企业页面场景。用于企业页面场景相关任务，通过固定版本 CLI 按需查询、生成或校验。\n---\n\n# 企业页面场景\n\n先读 `rule show global.page-composition`，按主要对象和需要同时比较的内容选构图与密度。用 `rule list --layer page` 比较默认页面；topic visualization 覆盖概览、分析与明细，topic agent 覆盖会话、运行详情与产物。用 `rule show <规则 ID>` 读正文，从 related 选用局部模式；`rule list --layer pattern --topic agent` 可查工具记录、待确认、任务队列等跨页模式。样式任务使用宿主内容和状态的静态样本，操作与状态由宿主给出。需要现成示例时用 scenario list/show 和 template list/show。按宿主 React 或 Vue 选择 generate page，仅向指定目录生成。Step 和 Result 使用宿主内的组合布局。\n\nCLI 版本：0.3.0；Node >=22.12。首次公开发布后，从 npm 官方 registry 调用：\n\n```bash\nnpx --package @w-sue/design-cli@0.3.0 sue-design schema cli\nnpx --package @w-sue/design-cli@0.3.0 sue-design template list --target web\n```\n\nCLI 默认输出 JSON。先发现资源，再按资源 ID 或名称读取详情。生成与安装先用 --dry-run，冲突时核对清单后使用 --force。依赖安装、宿主接入与 Figma 实际执行由调用方完成。\n\n```bash\nnpx --package @w-sue/design-cli@0.3.0 sue-design generate page --template layout-flex --framework react --out ./pages/list --dry-run\n```\n"}}];
+const selected=process.env.SKILL_NAME?skills.filter(s=>s.name===process.env.SKILL_NAME):skills;
+try { console.log(JSON.stringify(await installSkills(selected.length?selected:skills,installOptions(process.argv.slice(2))))); } catch(e){ console.error(e.message);process.exitCode=1; }

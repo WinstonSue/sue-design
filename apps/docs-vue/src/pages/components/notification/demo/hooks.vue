@@ -9,7 +9,7 @@ Use `notification.useNotification` to get `contextHolder` with context accessibl
 <script setup lang="ts">
 
 import { Radius } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { defineComponent, h, inject, provide, reactive } from 'vue'
 
 const ContextKey = Symbol('notification-context')

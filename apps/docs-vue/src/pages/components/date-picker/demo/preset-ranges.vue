@@ -7,7 +7,7 @@ We can set preset ranges to RangePicker to improve user experience. Since `5.8.0
 </docs>
 
 <script setup lang="ts">
-import type { RangePickerProps } from '@sue/design-web-vue'
+import type { RangePickerProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { h } from 'vue'

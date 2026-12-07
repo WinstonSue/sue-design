@@ -1,8 +1,8 @@
 import { Star, Upload as UploadIcon } from 'lucide-react'
 import React from 'react';
 ;
-import type { UploadProps } from '@sue/design-web-react';
-import { Button, Upload } from '@sue/design-web-react';
+import type { UploadProps } from '@w-sue/design-web-react';
+import { Button, Upload } from '@w-sue/design-web-react';
 
 const props: UploadProps = {
   action: '/upload',

@@ -29,6 +29,8 @@ const ColumnResizeHandle = defineComponent({
     let startX = 0
     let startWidth = 0
     let lastWidth = 0
+    let changed = false
+    let table: HTMLTableElement | null = null
     let previousUserSelect = ''
     let pointerId: number | undefined
     let capture: HTMLElement | null = null
@@ -53,7 +55,7 @@ const ColumnResizeHandle = defineComponent({
     function finish(emitEnd: boolean) {
       const width = lastWidth
       cleanup()
-      if (emitEnd && props.columnId) {
+      if (emitEnd && changed && props.columnId) {
         context.columnResize?.onResizeEnd(props.columnId, width)
       }
     }
@@ -65,7 +67,7 @@ const ColumnResizeHandle = defineComponent({
       event.preventDefault()
       const delta = event.clientX - startX
       const signed = context.direction === 'rtl' ? -delta : delta
-      lastWidth = context.columnResize?.onResize(props.columnId, startWidth + signed) ?? lastWidth
+      resizeTo(startWidth + signed)
     }
 
     function onUp(event: PointerEvent) {
@@ -83,15 +85,24 @@ const ColumnResizeHandle = defineComponent({
       if (!columnResize || !props.columnId) {
         return
       }
-      const table = host?.closest('table')
-      if (table) {
-        const { snapshot, internal } = measureColumnResizeState(table)
-        columnResize.onStart(snapshot, internal)
-      }
+      table = host?.closest('table') ?? null
+      changed = false
       const measured = readSize(host)
       startWidth = measured || columnResize.getWidth?.(props.columnId) || readNumericWidth(props.width)
       lastWidth = clampColumnWidth(startWidth, props)
       startX = 0
+    }
+
+    function resizeTo(width: number) {
+      const columnResize = context.columnResize
+      const next = clampColumnWidth(width, props)
+      if (!columnResize || !props.columnId || next === lastWidth) return
+      if (!changed && table) {
+        const { snapshot, internal } = measureColumnResizeState(table)
+        columnResize.onStart(snapshot, internal)
+      }
+      changed = true
+      lastWidth = columnResize.onResize(props.columnId, next)
     }
 
     function onPointerDown(event: PointerEvent) {
@@ -144,8 +155,8 @@ const ColumnResizeHandle = defineComponent({
       if (!props.columnId) {
         return
       }
-      lastWidth = context.columnResize?.onResize(props.columnId, startWidth + direction * step) ?? lastWidth
-      context.columnResize?.onResizeEnd(props.columnId, lastWidth)
+      resizeTo(startWidth + direction * step)
+      if (changed) context.columnResize?.onResizeEnd(props.columnId, lastWidth)
     }
 
     function stop(event: Event) {

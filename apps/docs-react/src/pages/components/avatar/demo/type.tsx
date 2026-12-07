@@ -1,7 +1,7 @@
 import { User } from 'lucide-react'
 import React from 'react';
 ;
-import { Avatar, Space } from '@sue/design-web-react';
+import { Avatar, Space } from '@w-sue/design-web-react';
 
 const url = '/demo/logo.svg';
 

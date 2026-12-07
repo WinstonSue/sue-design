@@ -18,7 +18,7 @@ Horizontal top navigation menu.
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -93,7 +93,7 @@ Vertical menu with inline submenus.
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -190,7 +190,7 @@ Here is [a complete demo](/components/layout/#layout-demo-side) with sider layou
 ```vue
 <script setup lang="ts">
 import { Box, ChartPie, LayoutGrid, Mail, Monitor, PanelLeftClose, PanelLeftOpen } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -261,7 +261,7 @@ Click the menu and you will see that all the other menus gets collapsed to keep 
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -374,7 +374,7 @@ Submenus open as pop-ups.
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 function onClick(e: any) {
   console.log('click', e)
@@ -451,7 +451,7 @@ There are two built-in themes: `light` and `dark`. The default value is `light`.
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -535,7 +535,7 @@ You can config SubMenu theme with `theme` prop to enable different theme color e
 ```vue
 <script setup lang="ts">
 import { Mail } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 
@@ -595,7 +595,7 @@ Show the dynamic switching mode (between `inline` and `vertical`).
 ```vue
 <script setup lang="ts">
 import { Calendar as CalendarIcon, LayoutGrid, Link as LinkIcon, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -841,7 +841,7 @@ Customize menu item rendering with `labelRender`, `extraRender`, and `iconRender
 ```vue
 <script setup lang="ts">
 import { Clock } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -967,7 +967,7 @@ const items: MenuItemType[] = [
 You can customize the [semantic dom](#semantic-dom) style of Menu by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType, MenuProps } from '@sue/design-web-vue'
+import type { MenuItemType, MenuProps } from '@w-sue/design-web-vue'
 import { useCssModule } from 'vue'
 
 const moduleStyles = useCssModule()
@@ -1036,8 +1036,8 @@ const stylesFn: MenuProps['styles'] = (info) => {
 Use the `popupRender` prop to customize submenu popup rendering.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType, MenuProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType, MenuProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, h } from 'vue'
 
 const { token } = theme.useToken()

@@ -1,7 +1,7 @@
 import React from 'react';
-import { DatePicker, Space } from '@sue/design-web-react';
+import { DatePicker, Space } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
-import type { DatePickerProps } from '@sue/design-web-react';
+import type { DatePickerProps } from '@w-sue/design-web-react';
 import type { Dayjs } from 'dayjs';
 
 const { RangePicker } = DatePicker;

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { EditableParagraph, Slider } from '@sue/design-web-react';
+import { EditableParagraph, Slider } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [rows, setRows] = useState(1);

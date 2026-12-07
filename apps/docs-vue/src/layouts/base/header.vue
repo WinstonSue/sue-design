@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { Menu as MenuIcon } from '@lucide/vue'
-import type { MenuEmits } from '@sue/design-web-vue'
+import type { MenuEmits } from '@w-sue/design-web-vue'
 
-import { version } from '@sue/design-web-vue'
+import { version } from '@w-sue/design-web-vue'
 import { storeToRefs } from 'pinia'
 import { computed, ref, shallowRef, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
@@ -140,7 +140,7 @@ function getSiderMenuUrl(key: string) {
 
 <template>
   <header
-    class="sue-doc-header sticky top-0 z-1000 w-full sue-shadow-ter backdrop-blur-8px"
+    class="sue-doc-header sticky top-0 z-1000 w-full backdrop-blur-8px"
   >
     <sue-row>
       <sue-col :xxl="4" :xl="5" :lg="6" :md="6" :sm="24" :xs="24">
@@ -149,6 +149,8 @@ function getSiderMenuUrl(key: string) {
             v-if="isMobile"
             type="text"
             class="ml-12px text-18px"
+            :aria-label="locale === 'zh-CN' ? '打开导航' : 'Open navigation'"
+            :aria-expanded="drawerVisible"
             @click="drawerVisible = true"
           >
             <template #icon>

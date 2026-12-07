@@ -1,5 +1,12 @@
 # Layout
 
+## When To Use
+
+- Use `Layout` to compose the page shell with `Header`, `Sider`, `Content`, and `Footer`. See Basic Structure.
+- For common application shells, see Header-Content-Footer, Sider, Header-Sider, and Header Sider 2.
+- For navigation behavior, see Responsive, Fixed Header, Fixed Sider, and Custom trigger.
+- Use Grid or Flex to arrange page content inside the Layout shell.
+
 ## Specification
 
 ### Size
@@ -167,8 +174,8 @@ Generally, the mainnav is placed at the top of the page, and includes the logo, 
 Top-bottom structure is conformed with the top-bottom viewing habit, it's a classical navigation pattern of websites. This pattern demonstrates efficiency in the main workarea, while using some vertical space. And because the horizontal space of the navigation is limited, this pattern is not suitable for cases when the first level navigation contains many elements or links.
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -257,9 +264,9 @@ Both the top navigation and the sidebar, commonly used in documentation site.
 ```vue
 <script setup lang="ts">
 import { Bell, Laptop, User } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -383,9 +390,9 @@ Both the top navigation and the sidebar, commonly used in application site.
 ```vue
 <script setup lang="ts">
 import { Bell, Laptop, User } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -503,9 +510,9 @@ The level of the aside navigation is scalable. The first, second, and third leve
 ```vue
 <script setup lang="ts">
 import { ChartPie, ChevronLeft, ChevronRight, File, Monitor, User, Users } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -619,9 +626,9 @@ If you want to use a customized trigger, you can hide the default one.
 ```vue
 <script setup lang="ts">
 import { PanelLeftClose, PanelLeftOpen, Upload as UploadIcon, User, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -704,9 +711,9 @@ a-layout-sider supports responsive layout.
 ```vue
 <script setup lang="ts">
 import { Menu as MenuIcon, Upload as UploadIcon, User, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -797,8 +804,8 @@ function handleCollapse(collapsed: boolean, type: string) {
 Sticky Header is generally used to fix the top navigation to facilitate page switching.
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -891,9 +898,9 @@ When dealing with long content, a sticky sider can provide a better user experie
 ```vue
 <script setup lang="ts">
 import { ChartColumn, Cloud, LayoutGrid, Store, Upload as UploadIcon, User, Users, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()

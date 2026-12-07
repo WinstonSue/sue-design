@@ -71,7 +71,7 @@ demo:
 | styles | 用于自定义 Drawer 组件内部各语义化结构的行内 style，支持对象或函数 | DrawerStylesType | - | - |
 | title | 标题 | VueNode | - | - |
 | open | 抽屉是否可见，支持 `v-model:open` | boolean | false | - |
-| zIndex | 设置 Drawer 的 `z-index` | number | 1000 | - |
+| zIndex | 设置 Drawer 的 `z-index` | number | 动态分配 | - |
 
 ### 事件 {#events}
 
@@ -126,7 +126,7 @@ drawer.destroy()
 
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 
@@ -155,7 +155,7 @@ function openDrawer() {
 - `destroy`：关闭并销毁当前抽屉。
 - `update`：更新当前抽屉，支持对象更新和函数式更新。
 
-也可以从 `@sue/design-web-vue` 直接命名导入 `useDrawer`。
+也可以从 `@w-sue/design-web-vue` 直接命名导入 `useDrawer`。
 
 ## 类型 {#types}
 
@@ -184,6 +184,8 @@ function openDrawer() {
 | onResizeEnd | 结束拖拽回调 | () => void | - | - |
 
 ## 语义化 DOM {#semantic-dom}
+
+`body` 是抽屉的可滚动正文区，默认零内边距。表单、时间线和详情应放进内层业务容器，并用宿主项目的间距 token 设置内边距。需要通栏的内容可贴边。
 
 <demo src="./demo/_semantic.vue" simplify></demo>
 

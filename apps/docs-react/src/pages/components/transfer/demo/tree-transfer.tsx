@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { theme, Transfer, Tree } from '@sue/design-web-react';
-import type { GetProp, TransferProps, TreeDataNode } from '@sue/design-web-react';
+import { theme, Transfer, Tree } from '@w-sue/design-web-react';
+import type { GetProp, TransferProps, TreeDataNode } from '@w-sue/design-web-react';
 
 type TransferItem = GetProp<TransferProps, 'dataSource'>[number];
 

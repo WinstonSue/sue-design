@@ -7,7 +7,7 @@ Show all configured prop.
 </docs>
 
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 </script>

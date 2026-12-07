@@ -1,7 +1,7 @@
 import { CircleHelp, Minus, Plus } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Avatar, Badge, Button, Space, Switch } from '@sue/design-web-react';
+import { Avatar, Badge, Button, Space, Switch } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [count, setCount] = useState(5);

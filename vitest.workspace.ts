@@ -9,6 +9,7 @@ import { defineWorkspace } from 'vitest/config';
  * it does not re-apply a root environment or include glob.
  */
 export default defineWorkspace([
+  './packages/design-cli/vitest.config.ts',
   './packages/cssinjs/vitest.config.ts',
   './packages/design-web-vue/vitest.config.ts',
   reactUnit,

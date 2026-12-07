@@ -1,7 +1,7 @@
 import { User } from 'lucide-react'
 import React from 'react';
 ;
-import { Avatar, Flex, Segmented } from '@sue/design-web-react';
+import { Avatar, Flex, Segmented } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex gap="small" align="flex-start" vertical>

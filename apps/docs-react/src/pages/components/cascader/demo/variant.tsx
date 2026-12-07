@@ -1,5 +1,5 @@
 import React from 'react';
-import { Cascader, Flex } from '@sue/design-web-react';
+import { Cascader, Flex } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex vertical gap="medium">

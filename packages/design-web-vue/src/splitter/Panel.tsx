@@ -5,7 +5,7 @@ import { defineComponent } from 'vue'
 export const InternalPanel = defineComponent<InternalPanelProps>(
   (props, { slots, attrs }) => {
     return () => {
-      const { prefixCls, class: className, size, style = {}, destroyOnHidden } = props
+      const { id, prefixCls, class: className, size, style = {}, destroyOnHidden } = props
 
       const isHidden = size === 0
       const panelClassName = clsx(
@@ -19,6 +19,7 @@ export const InternalPanel = defineComponent<InternalPanelProps>(
       return (
         <div
           {...attrs}
+          id={id}
           class={panelClassName}
           style={{
             ...style,

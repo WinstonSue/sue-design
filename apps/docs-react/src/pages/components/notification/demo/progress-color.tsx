@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, ConfigProvider, notification } from '@sue/design-web-react';
+import { Button, ConfigProvider, notification } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const COLOR_BG = 'linear-gradient(135deg,#6253e1, #04befe)';

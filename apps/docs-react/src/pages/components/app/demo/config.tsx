@@ -1,5 +1,5 @@
 import React from 'react';
-import { App, Button, Space } from '@sue/design-web-react';
+import { App, Button, Space } from '@w-sue/design-web-react';
 
 // Sub page
 const Page: React.FC = () => {

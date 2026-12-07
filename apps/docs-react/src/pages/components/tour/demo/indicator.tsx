@@ -1,8 +1,8 @@
 import { Ellipsis } from 'lucide-react'
 import React, { useRef, useState } from 'react';
 ;
-import type { GetRef, TourProps } from '@sue/design-web-react';
-import { Button, Divider, Space, Tour } from '@sue/design-web-react';
+import type { GetRef, TourProps } from '@w-sue/design-web-react';
+import { Button, Divider, Space, Tour } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const ref1 = useRef<GetRef<typeof Button>>(null);

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Anchor, Col, Row } from '@sue/design-web-react';
+import { Anchor, Col, Row } from '@w-sue/design-web-react';
 
 const style: React.CSSProperties = {
   height: '30vh',

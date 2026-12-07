@@ -11,3 +11,5 @@ const Splitter = SplitterComp as CompoundedComponent;
 Splitter.Panel = Panel;
 
 export default Splitter;
+
+export type { SplitterDraggerAccessibility, SplitterDraggerInfo } from './interface';

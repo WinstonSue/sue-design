@@ -19,6 +19,7 @@ export { default as useLocale } from './useLocale';
 
 export const ANT_MARK = 'internalMark';
 export interface Locale {
+  Splitter?: Partial<import('../../../design-web-shared/src/splitterAccessibility').SplitterLocale>;
   locale: string;
   Pagination?: PaginationLocale;
   DatePicker?: DatePickerLocale;

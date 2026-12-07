@@ -341,7 +341,7 @@ You can customize the [semantic dom](#semantic-dom) style of Segmented by passin
 ```vue
 <script setup lang="ts">
 import { Cloud, Rocket, Zap } from '@lucide/vue'
-import type { SegmentedProps } from '@sue/design-web-vue'
+import type { SegmentedProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 

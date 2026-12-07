@@ -76,7 +76,7 @@ Sue Design 默认内置了一些组件交互动效让企业级页面更加富有
 自 6.0.0 起，我们提供了 `zeroRuntime` 模式来进一步提升应用性能。开启后，Sue Design 将不再在运行时生成组件样式，所以需要自行引入样式文件。
 
 ```tsx
-import '@sue/design-web-react/dist/sue.css';
+import '@w-sue/design-web-react/dist/sue.css';
 
 export default () => (
   <ConfigProvider theme={{ zeroRuntime: true }}>
@@ -85,7 +85,7 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` 发布时已经包在 `@layer sue` 里，不含 hashed className，也不含 DatePicker、TimePicker、Calendar。运行时 CSS-in-JS 才覆盖全部组件。
+`@w-sue/design-web-react/dist/sue.css` 发布时已经包在 `@layer sue` 里，不含 hashed className，也不含 DatePicker、TimePicker、Calendar。运行时 CSS-in-JS 才覆盖全部组件。
 
 - 只跑运行时：不要引入 `sue.css`。
 - `zeroRuntime: true` 再引入 `sue.css`：上面三个组件没有样式。
@@ -130,7 +130,7 @@ fs.writeFileSync('/path/to/somewhere', cssText);
 当你需要非 React 生命周期消费 Token 变量时，可以通过静态方法 `getDesignToken` 将其导出：
 
 ```jsx
-import { theme } from '@sue/design-web-react';
+import { theme } from '@w-sue/design-web-react';
 
 const { getDesignToken } = theme;
 
@@ -140,8 +140,8 @@ const globalToken = getDesignToken();
 `getDesignToken` 和 ConfigProvider 一样，支持传入 `theme` 属性，用于获取指定主题的 Design Token。
 
 ```tsx
-import type { ThemeConfig } from '@sue/design-web-react';
-import { theme } from '@sue/design-web-react';
+import type { ThemeConfig } from '@w-sue/design-web-react';
+import { theme } from '@w-sue/design-web-react';
 import { createRoot } from 'react-dom/client';
 
 const { getDesignToken, useToken } = theme;
@@ -237,7 +237,7 @@ const theme = {
 基本算法用于将 Seed Token 展开为 Map Token，比如由一个基本色算出一个梯度色板，或者由一个基本的圆角算出各种大小的圆角。算法可以单独使用，也可以任意地组合使用，比如可以将暗色算法和紧凑算法组合使用，得到一个暗色和紧凑相结合的主题。
 
 ```tsx
-import { theme } from '@sue/design-web-react';
+import { theme } from '@w-sue/design-web-react';
 
 const { darkAlgorithm, compactAlgorithm } = theme;
 
@@ -368,7 +368,7 @@ const legacyTheme = {
 ### 自定义 Frame 使用 foundation CSS
 
 ```css
-@import '@sue/design-spec/tokens.css';
+@import '@w-sue/design-spec/tokens.css';
 .custom-frame {
   background: var(--sue-gray-50);
   border-radius: var(--sue-radius-lg);

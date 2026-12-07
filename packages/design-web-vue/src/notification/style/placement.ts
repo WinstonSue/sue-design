@@ -1,9 +1,9 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { NotificationToken } from '.'
 
 import type { GenerateStyle } from '../../theme/internal'
 import type { NotificationPlacement } from '../interface'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { NotificationPlacements } from '../interface'
 
 type VerticalPlacement = 'top' | 'bottom'

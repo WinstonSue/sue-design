@@ -1,5 +1,5 @@
 import React from 'react';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 import dayjs from 'dayjs';
 import customParseFormat from 'dayjs/plugin/customParseFormat';
 

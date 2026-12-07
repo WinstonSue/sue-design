@@ -1,8 +1,8 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { AliasToken } from '../theme/interface'
 
 import type { CSSUtil } from '../theme/internal'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 
 export interface ArrowToken {
   /** @internal */

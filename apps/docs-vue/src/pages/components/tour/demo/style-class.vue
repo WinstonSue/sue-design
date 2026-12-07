@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Tour by passing obj
 </docs>
 
 <script setup lang="ts">
-import type { TourProps, TourStepItem } from '@sue/design-web-vue'
+import type { TourProps, TourStepItem } from '@w-sue/design-web-vue'
 import { computed, h, shallowRef } from 'vue'
 
 const ref1 = shallowRef()

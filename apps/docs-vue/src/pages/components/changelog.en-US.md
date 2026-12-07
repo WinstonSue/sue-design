@@ -6,7 +6,7 @@ title: Component Changelog
 
 ### Breaking Changes
 
-- Removed the `Steps` standard component, related exports, global component declaration, `ConfigProvider.steps`, and `theme.components.Steps`; step-flow generation guidance now lives in the `step` scenario in `@sue/design-web-scenarios`.
+- Removed the `Steps` standard component, related exports, global component declaration, `ConfigProvider.steps`, and `theme.components.Steps`; step-flow generation guidance now lives in the `step` scenario in `@w-sue/design-web-scenarios`.
 
 ## V1.3.3
 

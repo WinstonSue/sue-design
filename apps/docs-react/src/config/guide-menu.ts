@@ -41,6 +41,8 @@ const specAppendix: GuideMenuItem[] = [
   { key: '/guide/spec/shadow', label: '阴影', labelEn: 'Elevation' },
   { key: '/guide/spec/motion', label: '动效', labelEn: 'Motion' },
   { key: '/guide/spec/dark', label: '暗色', labelEn: 'Dark theme' },
+  { key: '/guide/spec/page-composition', label: '页面构图', labelEn: 'Page composition' },
+  { key: '/guide/spec/agent-interfaces', label: 'Agent 界面样式', labelEn: 'Agent interface styling' },
 ]
 
 export const guideMenuGroups: GuideMenuGroup[] = [

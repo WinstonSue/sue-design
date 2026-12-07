@@ -1,7 +1,7 @@
 import { Lock, User } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Checkbox, Flex, Form, Input } from '@sue/design-web-react';
+import { Button, Checkbox, Flex, Form, Input } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const onFinish = (values: any) => {

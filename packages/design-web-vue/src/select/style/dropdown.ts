@@ -1,4 +1,4 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 
 import type { GenerateStyle } from '../../theme/internal'
 import type { SelectToken } from './token'

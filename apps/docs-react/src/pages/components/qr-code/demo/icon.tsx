@@ -1,5 +1,5 @@
 import React from 'react';
-import { QRCode } from '@sue/design-web-react';
+import { QRCode } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <QRCode

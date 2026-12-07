@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Button, Card, Form, Input, Space, message } from "@sue/design-web-react";
+import { Button, Card, Form, Input, Space, message } from "@w-sue/design-web-react";
 
 type Values = {
   title: string;

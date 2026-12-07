@@ -16,6 +16,8 @@ demo:
 - 当选项少时（少于 5 项），建议直接将选项平铺，使用 [Radio](/components/radio) 是更好的选择。
 - 如果你正在寻找一个既可以输入又可以选择的控件，请使用 [AutoComplete](/components/auto-complete)。
 
+- 简单的单选可以使用原生 `<select>`，尤其需要系统选择器时。需要搜索、多选、自定义选项或统一弹层时使用 Sue `Select`。选项数量可辅助判断是否平铺。
+
 ## 示例 {#examples}
 
 <!-- prettier-ignore -->

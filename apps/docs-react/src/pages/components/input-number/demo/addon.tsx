@@ -1,7 +1,7 @@
 import { Settings } from 'lucide-react'
 import React from 'react';
 ;
-import { Cascader, InputNumber, Select, Space } from '@sue/design-web-react';
+import { Cascader, InputNumber, Select, Space } from '@w-sue/design-web-react';
 
 const selectBefore = (
   <Select

@@ -1,7 +1,7 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { SelectToken } from '../../select/style/token'
 
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { resetIcon } from '../../style'
 
 /**

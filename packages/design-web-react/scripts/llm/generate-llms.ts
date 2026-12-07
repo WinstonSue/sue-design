@@ -13,7 +13,7 @@ async function main() {
     docsDirs: ['components', 'guide'],
     frameworkTitle: 'Sue Design - React UI library',
     frameworkDescription:
-      'Sue Design provides React components aligned with `@sue/design-web-vue`, focusing on API parity and consistent visual semantics.',
+      'Sue Design provides React components aligned with `@w-sue/design-web-vue`, focusing on API parity and consistent visual semantics.',
     defaultDemoExt: 'tsx',
   })
 }

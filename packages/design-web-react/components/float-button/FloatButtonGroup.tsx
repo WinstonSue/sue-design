@@ -113,7 +113,7 @@ const FloatButtonGroup: React.FC<Readonly<FloatButtonGroupProps>> = (props) => {
   const mergedDisabled = customDisabled ?? disabled;
 
   // ============================ zIndex ============================
-  const [zIndex] = useZIndex('FloatButton', style?.zIndex as number);
+
 
   // ============================= Refs =============================
   const floatButtonGroupRef = React.useRef<HTMLDivElement>(null);
@@ -126,6 +126,8 @@ const FloatButtonGroup: React.FC<Readonly<FloatButtonGroupProps>> = (props) => {
   // ========================== Open ==========================
   const [open, setOpen] = useControlledState(false, customOpen);
 
+  const [zIndex, , menuLayer] = useZIndex('FloatButton', style?.zIndex as number, !!isMenuMode && open && !mergedDisabled, () => triggerOpen(false));
+  const closingGeneration = menuLayer.session.generation;
   const hoverTrigger = trigger === 'hover';
   const clickTrigger = trigger === 'click';
 
@@ -300,8 +302,8 @@ const FloatButtonGroup: React.FC<Readonly<FloatButtonGroupProps>> = (props) => {
         onMouseLeave={onMouseLeave}
       >
         {isMenuMode ? (
-          <CSSMotion visible={open} motionName={`${listCls}-motion`}>
-            {({ className: motionClassName }) => renderList(motionClassName)}
+          <CSSMotion visible={open && menuLayer.allowed} onVisibleChanged={visible => menuLayer.afterOpenChange(visible, closingGeneration)} motionName={`${listCls}-motion`}>
+            {({ className: motionClassName }) => menuLayer.wrap(renderList(motionClassName))}
           </CSSMotion>
         ) : (
           renderList()

@@ -1,7 +1,7 @@
 import { Download, Ellipsis, Heart, Mail, MessageSquare, Share2, Smartphone, Star, ThumbsUp, TriangleAlert } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Dropdown, Space, Tooltip } from '@sue/design-web-react';
+import { Button, Dropdown, Space, Tooltip } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <div>

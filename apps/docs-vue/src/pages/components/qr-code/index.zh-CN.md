@@ -29,7 +29,7 @@ group:
   <demo src="./demo/download.vue">下载二维码</demo>
   <demo src="./demo/errorLevel.vue">纠错比例</demo>
   <demo src="./demo/Popover.vue">高级用法</demo>
-  <!-- <demo src="./demo/style-class.vue" version="6.0.0">自定义语义结构的样式和类</demo> -->
+  <!-- -->
 </demo-group>
 
 ## API

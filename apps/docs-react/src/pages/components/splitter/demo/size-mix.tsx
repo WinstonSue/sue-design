@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Flex, Radio, Splitter } from '@sue/design-web-react';
+import { Flex, Radio, Splitter } from '@w-sue/design-web-react';
 
 const Desc: React.FC<Readonly<{ text?: string | number }>> = (props) => (
   <Flex justify="center" align="center" style={{ height: '100%' }}>

@@ -1,8 +1,8 @@
-import type { CSSInterpolation } from '@sue/cssinjs'
+import type { CSSInterpolation } from '@w-sue/cssinjs'
 import type { GenerateStyle } from '../../theme/internal'
 
 import type { PickerToken } from './token'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { mergeToken } from '../../theme/internal'
 import { genOverflowStyle, getMultipleSelectorUnit } from './util'
 

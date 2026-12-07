@@ -7,7 +7,7 @@ Fixed column only when scroll some distance, and scroll to stack other columns. 
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string

@@ -8,7 +8,7 @@ export default {
     themeEditor: '主题编辑器',
     aiThemeModal: {
       title: 'AI 主题编辑器',
-      content: '@sue/design-web-vue 与 Sue Design 使用了相同的主题变量体系，您可以直接使用 Sue Design 的 AI 主题编辑器为 @sue/design-web-vue 项目定制主题',
+      content: '@w-sue/design-web-vue 与 Sue Design 使用了相同的主题变量体系，您可以直接使用 Sue Design 的 AI 主题编辑器为 @w-sue/design-web-vue 项目定制主题',
       okText: '前往',
       cancelText: '取消',
     },

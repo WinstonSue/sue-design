@@ -8,7 +8,7 @@ Customize menu item rendering with `labelRender`, `extraRender`, and `iconRender
 
 <script setup lang="ts">
 import { Clock } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {

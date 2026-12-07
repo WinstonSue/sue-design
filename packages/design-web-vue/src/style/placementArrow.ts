@@ -1,8 +1,8 @@
-import type { CSSInterpolation, CSSObject } from '@sue/cssinjs'
+import type { CSSInterpolation, CSSObject } from '@w-sue/cssinjs'
 import type { AliasToken, TokenWithCommonCls } from '../theme/internal'
 
 import type { ArrowToken } from './roundedArrow'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { genCssVar } from '../theme/util/genStyleUtils'
 import { genRoundedArrow } from './roundedArrow'
 

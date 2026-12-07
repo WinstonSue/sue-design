@@ -1,5 +1,5 @@
 import React from 'react';
-import { QRCode, Space, theme } from '@sue/design-web-react';
+import { QRCode, Space, theme } from '@w-sue/design-web-react';
 
 const { useToken } = theme;
 

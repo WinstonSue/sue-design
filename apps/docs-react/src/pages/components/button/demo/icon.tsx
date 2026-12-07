@@ -1,7 +1,7 @@
 import { Search as SearchIcon } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Flex, Tooltip } from '@sue/design-web-react';
+import { Button, Flex, Tooltip } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex gap="small" vertical>

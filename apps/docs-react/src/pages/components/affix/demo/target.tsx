@@ -1,5 +1,5 @@
 import React from 'react';
-import { Affix, Button } from '@sue/design-web-react';
+import { Affix, Button } from '@w-sue/design-web-react';
 
 const containerStyle: React.CSSProperties = {
   width: '100%',

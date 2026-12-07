@@ -8,9 +8,9 @@ Upload files manually after `beforeUpload` returns `false`.
 
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([])

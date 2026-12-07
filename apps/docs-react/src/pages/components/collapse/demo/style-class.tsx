@@ -1,6 +1,6 @@
 import React from 'react';
-import type { CollapseProps, GetProp } from '@sue/design-web-react';
-import { Collapse, Flex } from '@sue/design-web-react';
+import type { CollapseProps, GetProp } from '@w-sue/design-web-react';
+import { Collapse, Flex } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

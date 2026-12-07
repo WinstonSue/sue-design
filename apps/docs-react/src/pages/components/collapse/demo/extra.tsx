@@ -1,8 +1,8 @@
 import { Settings } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import type { CollapseProps } from '@sue/design-web-react';
-import { Collapse, Select } from '@sue/design-web-react';
+import type { CollapseProps } from '@w-sue/design-web-react';
+import { Collapse, Select } from '@w-sue/design-web-react';
 
 const text = `
   A dog is a type of domesticated animal.

@@ -374,8 +374,8 @@ const icon = () => h(Smile)
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Alert 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { AlertProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { AlertProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

@@ -1,7 +1,7 @@
 import React from 'react';
-import type { SelectProps } from '@sue/design-web-react';
+import type { SelectProps } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
-import { Select } from '@sue/design-web-react';
+import { Select } from '@w-sue/design-web-react';
 
 const { Title } = Typography;
 

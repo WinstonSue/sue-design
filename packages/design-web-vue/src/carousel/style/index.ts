@@ -1,7 +1,7 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 
-import { Keyframes, unit } from '@sue/cssinjs'
+import { Keyframes, unit } from '@w-sue/cssinjs'
 import { resetComponent } from '../../style'
 import { genStyleHooks } from '../../theme/internal'
 

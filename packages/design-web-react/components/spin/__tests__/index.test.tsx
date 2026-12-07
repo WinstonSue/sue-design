@@ -72,7 +72,7 @@ describe('Spin', () => {
   });
 
   it('right style when fullscreen', () => {
-    const { container } = render(<Spin fullscreen spinning />);
+    const { baseElement: container } = render(<Spin fullscreen spinning />);
     const element = container.querySelector<HTMLDivElement>('.sue-spin-fullscreen');
     expect(element).not.toHaveStyle({ pointerEvents: 'none' });
   });
@@ -120,7 +120,7 @@ describe('Spin', () => {
       indicator: 'custom-indicator',
     };
     const { container } = render(<Spin styles={customStyles} classNames={customClassNames} />);
-    const { container: fullscreenContainer } = render(
+    const { baseElement: fullscreenContainer } = render(
       <Spin fullscreen styles={customStyles} classNames={customClassNames} />,
     );
     expect(container.querySelector('.custom-root'))?.toHaveStyle('background: rgb(255, 0, 0)');

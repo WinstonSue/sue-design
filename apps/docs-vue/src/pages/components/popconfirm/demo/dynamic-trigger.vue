@@ -7,7 +7,7 @@ Make it pop up under some conditions.
 </docs>
 
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const [messageApi, ContextHolder] = message.useMessage()

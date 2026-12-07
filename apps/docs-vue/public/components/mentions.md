@@ -10,7 +10,7 @@ When you need to mention someone or something.
 Basic usage.
 ```vue
 <script setup lang="ts">
-import type { MentionsOptionProps } from '@sue/design-web-vue'
+import type { MentionsOptionProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const value = ref<string>('@afc163')
@@ -73,7 +73,7 @@ Variants of Mentions, there are four variants: `outlined` `filled` `borderless` 
 async.
 ```vue
 <script setup lang="ts">
-import type { MentionsOptionProps } from '@sue/design-web-vue'
+import type { MentionsOptionProps } from '@w-sue/design-web-vue'
 import { debounce } from 'es-toolkit'
 import { computed, shallowRef } from 'vue'
 
@@ -176,8 +176,8 @@ function handleSearch(search: string) {
 Controlled mode, for example, to work with `Form`.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
-import { Mentions } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
+import { Mentions } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const model = reactive({
@@ -259,7 +259,7 @@ async function checkMention(_rule: any, value: string) {
 Customize Trigger Token by `prefix` props. Default to `@`, `Array<string>` also supported.
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits } from '@sue/design-web-vue'
+import type { MentionsEmits } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const mockData = {
@@ -299,7 +299,7 @@ const options = computed(() => {
 Configure `disabled` and `readOnly`.
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = ['afc163', 'zombiej', 'yesmeck'].map(value => ({
   value,
@@ -329,7 +329,7 @@ const options: MentionsProps['options'] = ['afc163', 'zombiej', 'yesmeck'].map(v
 Change the suggestions placement.
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -377,7 +377,7 @@ const customAllowClear = {
 Height autoSize.
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -403,7 +403,7 @@ const options: MentionsProps['options'] = [
 Add status to Mentions with `status`, which could be `error` or `warning`.
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits, MentionsProps } from '@sue/design-web-vue'
+import type { MentionsEmits, MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -452,7 +452,7 @@ const handleSelect: MentionsEmits['select'] = (option) => {
 You can customize the [semantic dom](#semantic-dom) style of Mentions by passing objects/functions through `classes` and `styles`. For example, set the textarea to be resizable.
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   { value: 'afc163', label: 'afc163' },
@@ -519,7 +519,7 @@ const stylesFn: MentionsProps['styles'] = ({ props }) => {
 autoSize debug
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits, MentionsProps } from '@sue/design-web-vue'
+import type { MentionsEmits, MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {

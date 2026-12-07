@@ -10,38 +10,38 @@ Before anything else, wrap the `App.vue` entry with `sue-app` so the runtime has
 </template>
 ```
 
-If you want to use atomic utility classes in an `@sue/design-web-vue` project and have those classes map directly to Sue Design CSS variables, use `@sue/design-web-vue/unocss`.
+If you want to use atomic utility classes in an `@w-sue/design-web-vue` project and have those classes map directly to Sue Design CSS variables, use `@w-sue/design-web-vue/unocss`.
 
 This package provides UnoCSS presets built around Sue Design design tokens. It is a good fit when you want to keep UnoCSS / Wind-style utilities while preserving runtime theming.
 
 ## Version Compatibility
 
-`@sue/design-web-vue/unocss` ships in lockstep with `@sue/design-web-vue`. Pick the matching version from the table below:
+`@w-sue/design-web-vue/unocss` ships in lockstep with `@w-sue/design-web-vue`. Pick the matching version from the table below:
 
-| `@sue/design-web-vue` | `@sue/design-web-vue/unocss` | Notes |
+| `@w-sue/design-web-vue` | `@w-sue/design-web-vue/unocss` | Notes |
 | --- | --- | --- |
 | `>=1.3.0` | `^1.1.0` | **Current recommended.** Spacing tokens are aligned with Sue Design 1.3.0 (`p-xxl`, `p-xxxl`, `m-xxxl` are removed) and many new semantic tokens are added (`primary-text`, `success-bg-hover`, `text-placeholder`, `bg-solid`, …). Also introduces the namespace-safe mode (`bg-ant-primary`). |
-| `<1.3.0` | `<1.1.0` | antdv before 1.3.0 still exposes the old spacing tokens. Pinning `@sue/design-web-vue/unocss@<1.1.0` avoids generating utilities that point at variables which no longer exist. |
+| `<1.3.0` | `<1.1.0` | antdv before 1.3.0 still exposes the old spacing tokens. Pinning `@w-sue/design-web-vue/unocss@<1.1.0` avoids generating utilities that point at variables which no longer exist. |
 
-> When you bump `@sue/design-web-vue` to 1.3.0, bump `@sue/design-web-vue/unocss` to `>=1.1.0` together. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/unocss` to the 1.0.x line.
+> When you bump `@w-sue/design-web-vue` to 1.3.0, bump `@w-sue/design-web-vue/unocss` to `>=1.1.0` together. If you are still on @w-sue/design-web-vue 1.2.x or earlier, pin `@w-sue/design-web-vue/unocss` to the 1.0.x line.
 
 ## Package Info
 
-- Package: `@sue/design-web-vue/unocss`
+- Package: `@w-sue/design-web-vue/unocss`
 - `peerDependencies`: `unocss >= 66.0.0`
 
 ## Installation
 
-For @sue/design-web-vue 1.3.0+:
+For @w-sue/design-web-vue 1.3.0+:
 
 ```bash
-pnpm add -D unocss @sue/design-web-vue/unocss@^1.1.0
+pnpm add -D unocss @w-sue/design-web-vue/unocss@^1.1.0
 ```
 
-For @sue/design-web-vue 1.2.x and earlier:
+For @w-sue/design-web-vue 1.2.x and earlier:
 
 ```bash
-pnpm add -D unocss @sue/design-web-vue/unocss@~1.0
+pnpm add -D unocss @w-sue/design-web-vue/unocss@~1.0
 ```
 
 ## When to use it
@@ -50,7 +50,7 @@ This package fits well when:
 
 - you are already using UnoCSS
 - you want to keep UnoCSS / Wind-style utility syntax
-- you want colors, radius, shadows, and typography utilities to follow `@sue/design-web-vue` CSS variables
+- you want colors, radius, shadows, and typography utilities to follow `@w-sue/design-web-vue` CSS variables
 - you need runtime theme switching instead of build-time fixed values
 
 If you are using Tailwind CSS, see the [Tailwind CSS](/docs/vue/tailwindcss) guide.
@@ -64,7 +64,7 @@ The default preset. It follows the regular UnoCSS Wind3-style structure and work
 ```ts
 // uno.config.ts
 import { defineConfig } from 'unocss'
-import { presetAntd } from '@sue/design-web-vue/unocss'
+import { presetAntd } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -93,7 +93,7 @@ If you want to keep UnoCSS but prefer Tailwind CSS v4-style theme key naming, us
 ```ts
 // uno.config.ts
 import { defineConfig } from 'unocss'
-import { presetAntdTailwind4 } from '@sue/design-web-vue/unocss'
+import { presetAntdTailwind4 } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -171,7 +171,7 @@ If you want to allow only `a-*` and `*-ant-*` utilities while disabling the lega
 ```ts
 // uno.config.ts
 import { defineConfig } from 'unocss'
-import { presetAntd } from '@sue/design-web-vue/unocss'
+import { presetAntd } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -190,7 +190,7 @@ export default defineConfig({
 - Padding: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`
 - Margin: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`, `xxl`
 
-> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because Sue Design 1.3.0 removed the underlying CSS variables. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/unocss` to the 1.0.x line.
+> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because Sue Design 1.3.0 removed the underlying CSS variables. If you are still on @w-sue/design-web-vue 1.2.x or earlier, pin `@w-sue/design-web-vue/unocss` to the 1.0.x line.
 
 ## Utility Examples
 

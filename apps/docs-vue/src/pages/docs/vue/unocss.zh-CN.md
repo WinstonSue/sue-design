@@ -12,38 +12,38 @@ title: UnoCSS
 </template>
 ```
 
-如果你希望在 `@sue/design-web-vue` 项目里使用原子化工具类，并且让这些工具类直接映射到 Sue Design 的 CSS 变量体系，可以使用 `@sue/design-web-vue/unocss`。
+如果你希望在 `@w-sue/design-web-vue` 项目里使用原子化工具类，并且让这些工具类直接映射到 Sue Design 的 CSS 变量体系，可以使用 `@w-sue/design-web-vue/unocss`。
 
 这个包提供了面向 Sue Design 设计 Token 的 UnoCSS 预设，适合希望继续使用 UnoCSS / Wind 风格语法，同时保持运行时主题切换能力的项目。
 
 ## 版本兼容
 
-`@sue/design-web-vue/unocss` 跟随 `@sue/design-web-vue` 一起演进，请按下表选择匹配的版本：
+`@w-sue/design-web-vue/unocss` 跟随 `@w-sue/design-web-vue` 一起演进，请按下表选择匹配的版本：
 
-| `@sue/design-web-vue` 版本 | `@sue/design-web-vue/unocss` 版本 | 说明 |
+| `@w-sue/design-web-vue` 版本 | `@w-sue/design-web-vue/unocss` 版本 | 说明 |
 | --- | --- | --- |
 | `>=1.3.0` | `^1.1.0` | 当前推荐版本。padding / margin token 与 1.3.0 对齐（移除了 `p-xxl`、`p-xxxl`、`m-xxxl`），并新增了 `primary-text`、`success-bg-hover`、`text-placeholder`、`bg-solid` 等 token；同时引入命名空间安全模式（`bg-ant-primary`） |
-| `<1.3.0` | `<1.1.0` | 1.3.0 之前的 antdv 使用的是旧的 spacing token，必须搭配 `@sue/design-web-vue/unocss@<1.1.0`，否则会出现 `p-xxl`、`m-xxxl` 等不存在的 CSS 变量 |
+| `<1.3.0` | `<1.1.0` | 1.3.0 之前的 antdv 使用的是旧的 spacing token，必须搭配 `@w-sue/design-web-vue/unocss@<1.1.0`，否则会出现 `p-xxl`、`m-xxxl` 等不存在的 CSS 变量 |
 
-> 升级 @sue/design-web-vue 到 1.3.0 时，请同时升级 `@sue/design-web-vue/unocss` 到 `>=1.1.0`；反过来如果你的 @sue/design-web-vue 仍在 1.2.x 以下，请固定 `@sue/design-web-vue/unocss` 在 1.0.x。
+> 升级 @w-sue/design-web-vue 到 1.3.0 时，请同时升级 `@w-sue/design-web-vue/unocss` 到 `>=1.1.0`；反过来如果你的 @w-sue/design-web-vue 仍在 1.2.x 以下，请固定 `@w-sue/design-web-vue/unocss` 在 1.0.x。
 
 ## 包信息
 
-- 包名：`@sue/design-web-vue/unocss`
+- 包名：`@w-sue/design-web-vue/unocss`
 - `peerDependencies`：`unocss >= 66.0.0`
 
 ## 安装
 
-搭配 @sue/design-web-vue 1.3.0+：
+搭配 @w-sue/design-web-vue 1.3.0+：
 
 ```bash
-pnpm add -D unocss @sue/design-web-vue/unocss@^1.1.0
+pnpm add -D unocss @w-sue/design-web-vue/unocss@^1.1.0
 ```
 
-搭配 @sue/design-web-vue 1.2.x 及更早：
+搭配 @w-sue/design-web-vue 1.2.x 及更早：
 
 ```bash
-pnpm add -D unocss @sue/design-web-vue/unocss@~1.0
+pnpm add -D unocss @w-sue/design-web-vue/unocss@~1.0
 ```
 
 ## 什么时候用它
@@ -52,7 +52,7 @@ pnpm add -D unocss @sue/design-web-vue/unocss@~1.0
 
 - 你已经在项目里使用 UnoCSS
 - 你希望复用 UnoCSS / Wind 风格的工具类习惯
-- 你希望颜色、圆角、阴影、字体等能力直接跟随 `@sue/design-web-vue` 的 CSS 变量
+- 你希望颜色、圆角、阴影、字体等能力直接跟随 `@w-sue/design-web-vue` 的 CSS 变量
 - 你需要运行时主题切换，而不是构建时写死主题值
 
 如果你正在使用 Tailwind CSS，可以查看 [Tailwind CSS](/docs/vue/tailwindcss) 文档。
@@ -66,7 +66,7 @@ pnpm add -D unocss @sue/design-web-vue/unocss@~1.0
 ```ts
 // uno.config.ts
 import { defineConfig } from 'unocss'
-import { presetAntd } from '@sue/design-web-vue/unocss'
+import { presetAntd } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -95,7 +95,7 @@ export default defineConfig({
 ```ts
 // uno.config.ts
 import { defineConfig } from 'unocss'
-import { presetAntdTailwind4 } from '@sue/design-web-vue/unocss'
+import { presetAntdTailwind4 } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -173,7 +173,7 @@ export default defineConfig({
 ```ts
 // uno.config.ts
 import { defineConfig } from 'unocss'
-import { presetAntd } from '@sue/design-web-vue/unocss'
+import { presetAntd } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -192,7 +192,7 @@ export default defineConfig({
 - Padding：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`
 - Margin：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`、`xxl`
 
-> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 Sue Design 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @sue/design-web-vue，请固定 `@sue/design-web-vue/unocss` 在 1.0.x。
+> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 Sue Design 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @w-sue/design-web-vue，请固定 `@w-sue/design-web-vue/unocss` 在 1.0.x。
 
 ## 工具类示例
 

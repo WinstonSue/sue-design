@@ -1,5 +1,6 @@
 import type { TriggerContextProps, UniqueShowOptions } from '../context'
 import Portal from '../../../modal/portal'
+import { useOverlayLayer } from '../../../_util/overlayLayer'
 import { classNames } from '../../../_util/core'
 import { isDOM } from '../../../_util/core/Dom/findDOMNode'
 import { computed, defineComponent, ref, shallowRef, watch } from 'vue'
@@ -28,6 +29,14 @@ const UniqueProvider = defineComponent<UniqueProviderProps>(
       return props.postTriggerProps(options.value) as UniqueShowOptions
     })
 
+    const layer = useOverlayLayer({
+      open,
+      zIndex: computed(() => mergedOptions.value?.zIndex ?? mergedOptions.value?.popupStyle?.zIndex),
+      activationKey: computed(() => mergedOptions.value?.id),
+      parent: () => mergedOptions.value?.parentLayer,
+      getDocument: () => mergedOptions.value?.target?.ownerDocument,
+      onEscape: event => mergedOptions.value?.onEsc?.({ top: true, event }),
+    })
     // =========================== Popup ============================
     const popupEle = shallowRef<HTMLDivElement | null>(null)
     const popupSize = ref<{
@@ -83,6 +92,7 @@ const UniqueProvider = defineComponent<UniqueProviderProps>(
       isOpenRef.value = isOpen
 
       delayInvoke(() => {
+        if (options.value?.id !== showOptions.id) options.value?.onDeactivate?.()
         trigger(showOptions)
       }, showOptions.delay)
     }
@@ -224,7 +234,7 @@ const UniqueProvider = defineComponent<UniqueProviderProps>(
                 )}
                 style={mergedOptions.value?.popupStyle}
                 target={mergedOptions.value?.target}
-                open={open.value}
+                open={layer.open.value}
                 keepDom={true}
                 fresh={true}
                 autoDestroy={false}
@@ -247,7 +257,8 @@ const UniqueProvider = defineComponent<UniqueProviderProps>(
                   y: arrowY.value,
                 }}
                 align={alignInfo.value}
-                zIndex={mergedOptions.value?.zIndex}
+                zIndex={layer.zIndex.value}
+                overlayLayer={layer}
                 mask={mergedOptions.value?.mask}
                 arrow={mergedOptions.value?.arrow}
                 motion={mergedOptions.value?.popupMotion}
@@ -258,7 +269,7 @@ const UniqueProvider = defineComponent<UniqueProviderProps>(
                   prefixCls={prefixCls!}
                   isMobile={false}
                   ready={ready.value}
-                  open={open.value}
+                  open={layer.open.value}
                   align={alignInfo.value}
                   offsetX={offsetX.value}
                   offsetY={offsetY.value}
@@ -274,7 +285,7 @@ const UniqueProvider = defineComponent<UniqueProviderProps>(
                     mergedOptions.value?.uniqueContainerClassName,
                     alignedClassName.value,
                   )}
-                  uniqueContainerStyle={mergedOptions?.value?.uniqueContainerStyle}
+                  uniqueContainerStyle={{ ...mergedOptions?.value?.uniqueContainerStyle, zIndex: layer.zIndex.value === undefined ? undefined : layer.zIndex.value - 1, pointerEvents: 'none' }}
                 />
               </Popup>
             </TriggerContextProvider>

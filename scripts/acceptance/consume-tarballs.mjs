@@ -2,17 +2,17 @@ import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { npmRegistryConfig, packageManager } from '../release-packages.mjs'
 
-const repoRoot = path.resolve(import.meta.dirname, '../..')
+const repoRoot = fileURLToPath(new URL('../../', import.meta.url))
 const packages = [
   'packages/design-spec',
   'packages/cssinjs',
   'packages/design-web-vue',
   'packages/design-web-react',
 ]
-const artifactDir = path.join(repoRoot, 'artifacts/tarballs')
-fs.rmSync(artifactDir, { recursive: true, force: true })
-fs.mkdirSync(artifactDir, { recursive: true })
+const artifactDir = fs.mkdtempSync(path.join(os.tmpdir(), 'w-sue-tarballs-'))
 
 const tarballs = []
 for (const pkg of packages) {
@@ -40,8 +40,8 @@ function rewriteSueDependencies(tarball) {
     const deps = manifest[field]
     if (!deps) continue
     for (const name of Object.keys(deps)) {
-      const local = installTarballs.find((file) => file.includes(name.replace('@sue/', '')))
-      if (name.startsWith('@sue/') && local && local !== tarball) {
+      const local = installTarballs.find((file) => file.includes(name.replace('@w-sue/', '')))
+      if (name.startsWith('@w-sue/') && local && local !== tarball) {
         deps[name] = `file:${local}`
       }
     }
@@ -63,11 +63,12 @@ const consumerPkg = {
   name: 'sue-tarball-consumer',
   private: true,
   type: 'module',
+  packageManager,
   dependencies: {
-    '@sue/design-spec': `file:${specTarball}`,
-    '@sue/cssinjs': `file:${cssinjsTarball}`,
-    '@sue/design-web-vue': `file:${vueTarball}`,
-    '@sue/design-web-react': `file:${reactTarball}`,
+    '@w-sue/design-spec': `file:${specTarball}`,
+    '@w-sue/cssinjs': `file:${cssinjsTarball}`,
+    '@w-sue/design-web-vue': `file:${vueTarball}`,
+    '@w-sue/design-web-react': `file:${reactTarball}`,
     react: '18.3.1',
     'react-dom': '18.3.1',
     vue: '3.5.38',
@@ -79,31 +80,32 @@ const consumerPkg = {
   },
   pnpm: {
     overrides: {
-      '@sue/design-spec': `file:${specTarball}`,
-      '@sue/cssinjs': `file:${cssinjsTarball}`,
-      '@sue/design-web-vue': `file:${vueTarball}`,
-      '@sue/design-web-react': `file:${reactTarball}`,
+      '@w-sue/design-spec': `file:${specTarball}`,
+      '@w-sue/cssinjs': `file:${cssinjsTarball}`,
+      '@w-sue/design-web-vue': `file:${vueTarball}`,
+      '@w-sue/design-web-react': `file:${reactTarball}`,
     },
   },
 }
 fs.writeFileSync(path.join(consumer, 'package.json'), JSON.stringify(consumerPkg, null, 2))
 fs.writeFileSync(path.join(consumer, 'pnpm-workspace.yaml'), 'packages: []\n')
+fs.writeFileSync(path.join(consumer, '.npmrc'), npmRegistryConfig)
 execFileSync('pnpm', ['install', '--ignore-workspace', '--ignore-scripts'], { cwd: consumer, stdio: 'inherit' })
 
 const probe = `
 import { createElement } from 'react'
 import { renderToString } from 'react-dom/server'
-import * as spec from '@sue/design-spec'
-import * as css from '@sue/cssinjs'
-import * as vue from '@sue/design-web-vue'
-import * as react from '@sue/design-web-react'
-import DatePicker from '@sue/design-web-react/date-picker'
-import generatePicker from '@sue/design-web-react/date-picker/generatePicker'
-import datePickerLocale from '@sue/design-web-react/date-picker/locale/en_US'
-import TimePicker from '@sue/design-web-react/time-picker'
-import timePickerLocale from '@sue/design-web-react/time-picker/locale/en_US'
-import Calendar from '@sue/design-web-react/calendar'
-import Pagination from '@sue/design-web-react/pagination'
+import * as spec from '@w-sue/design-spec'
+import * as css from '@w-sue/cssinjs'
+import * as vue from '@w-sue/design-web-vue'
+import * as react from '@w-sue/design-web-react'
+import DatePicker from '@w-sue/design-web-react/date-picker'
+import generatePicker from '@w-sue/design-web-react/date-picker/generatePicker'
+import datePickerLocale from '@w-sue/design-web-react/date-picker/locale/en_US'
+import TimePicker from '@w-sue/design-web-react/time-picker'
+import timePickerLocale from '@w-sue/design-web-react/time-picker/locale/en_US'
+import Calendar from '@w-sue/design-web-react/calendar'
+import Pagination from '@w-sue/design-web-react/pagination'
 if (!spec || !css || !vue || !react) throw new Error('missing root entry')
 if (!spec.foundation || !spec.tokens.darkAliasTokens) throw new Error('missing foundation exports')
 if (spec.foundation.gray.dark[100] !== '#181818') throw new Error('wrong dark foundation')
@@ -147,16 +149,16 @@ fs.writeFileSync(path.join(consumer, 'tsconfig.json'), JSON.stringify({
   files: ['types.ts'],
 }, null, 2))
 fs.writeFileSync(path.join(consumer, 'types.ts'), [
-  `import '@sue/design-spec'`,
-  `import '@sue/design-web-vue'`,
-  `import '@sue/design-web-react'`,
-  `import '@sue/design-web-react/date-picker'`,
-  `import '@sue/design-web-react/date-picker/generatePicker'`,
-  `import '@sue/design-web-react/date-picker/locale/en_US'`,
-  `import '@sue/design-web-react/time-picker'`,
-  `import '@sue/design-web-react/time-picker/locale/en_US'`,
-  `import '@sue/design-web-react/calendar'`,
-  `import '@sue/design-web-react/pagination'`,
+  `import '@w-sue/design-spec'`,
+  `import '@w-sue/design-web-vue'`,
+  `import '@w-sue/design-web-react'`,
+  `import '@w-sue/design-web-react/date-picker'`,
+  `import '@w-sue/design-web-react/date-picker/generatePicker'`,
+  `import '@w-sue/design-web-react/date-picker/locale/en_US'`,
+  `import '@w-sue/design-web-react/time-picker'`,
+  `import '@w-sue/design-web-react/time-picker/locale/en_US'`,
+  `import '@w-sue/design-web-react/calendar'`,
+  `import '@w-sue/design-web-react/pagination'`,
   '',
 ].join('\n'))
 execFileSync('pnpm', ['exec', 'tsc', '-p', 'tsconfig.json', '--pretty', 'false'], {

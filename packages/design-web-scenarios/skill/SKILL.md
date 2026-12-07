@@ -1,6 +1,6 @@
 ---
 name: design-web-scenarios
-description: 使用 @sue/design-web-vue 或 @sue/design-web-react 构建或评审企业后台业务场景的 skill。用于将常见企业后台布局结构、表单流程、筛选列表、异常状态等场景样例，以及通用实现协议，转译为不绑定具体项目路由的 Sue 基础组件组合、状态流和交互结构。
+description: 使用 @w-sue/design-web-vue 或 @w-sue/design-web-react 构建或评审企业后台业务场景的 skill。用于将常见企业后台布局结构、表单流程、筛选列表、异常状态等场景样例，以及通用实现协议，转译为不绑定具体项目路由的 Sue 基础组件组合、状态流和交互结构。
 ---
 
 # Sue Design Web 场景实现
@@ -11,8 +11,8 @@ description: 使用 @sue/design-web-vue 或 @sue/design-web-react 构建或评�
 
 先锁定宿主唯一组件包，再只使用该框架的 recipe：
 
-- `@sue/design-web-react`：导入 `@sue/design-web-react`，读取 `code/*.react.ts(x)` 和 PATTERNS 中的 React recipe。禁止复制 Vue `.value`、`v-model`、`#slot` 或 `@sue/design-web-vue` 导入。
-- `@sue/design-web-vue`：导入 `@sue/design-web-vue`，读取 `code/*.vue.ts(x)` 与 PATTERNS 中的 Vue recipe。
+- `@w-sue/design-web-react`：导入 `@w-sue/design-web-react`，读取 `code/*.react.ts(x)` 和 PATTERNS 中的 React recipe。禁止复制 Vue `.value`、`v-model`、`#slot` 或 `@w-sue/design-web-vue` 导入。
+- `@w-sue/design-web-vue`：导入 `@w-sue/design-web-vue`，读取 `code/*.vue.ts(x)` 与 PATTERNS 中的 Vue recipe。
 
 `SCENARIO.md` 只描述业务意图，实现以当前框架的 PATTERNS / `code/` 为准。
 
@@ -35,7 +35,7 @@ description: 使用 @sue/design-web-vue 或 @sue/design-web-react 构建或评�
 1. 先读宿主项目：框架、导航入口、权限、请求封装、状态管理、i18n、图标来源、样式约定、已有布局壳层。
 2. 再按业务能力选择“场景选择规则”，优先阅读该规则对应目录的 `SCENARIO.md`。
 3. 需要实现协议时，只阅读同一场景目录里的 `PATTERNS.md`；需要代码片段时，只读取同一目录、当前框架的 `code/`。
-4. 查基础组件 props、事件、插槽/children、主题 token 时，改用 `design-web-components`，并只打开当前框架的资料树。
+4. 查基础组件 props、事件、插槽/children、主题 token 时，按 `design-web-components` 的 CLI 指引查询当前框架。
 5. 遇到固定区 + 剩余内容区时，优先查“Flex 固定区 + 填充区布局”场景；筛选表格再叠加 `list-filter`。
 6. 如果 `packages/design-web-scenarios/src` 没有真实导出的场景组件，就在业务实现内组合当前框架的基础组件，不要虚构不存在的表格、表单或页面容器导入。
 7. 实现后检查响应式布局、加载/空/错误/权限状态、提交与键盘行为，以及所有导入是否真实存在于当前框架的公开导出。
@@ -44,8 +44,8 @@ description: 使用 @sue/design-web-vue 或 @sue/design-web-react 构建或评�
 
 - 企业后台场景资料提供样例、业务意图、信息架构和交互触发点；它们不是项目访问路径规范。
 - 通用实现协议提供抽象：请求协议、schema 渲染、valueType 映射、弹层表单生命周期、步骤流程等。
-- `@sue/design-web-vue` 与 `@sue/design-web-react` 提供基础组件：`Card`、`Form`、`Table`、`Modal`、`Drawer`、`Descriptions`、`Statistic`、`Tabs`、`Tag`、`Badge`、`Alert`、`Spin`、`Skeleton`、`Empty`、`Row`、`Col`、`message` 等。
-- `@sue/design-web-scenarios` 当前承载 skill、场景元数据和未来场景组件约定；没有实现的组件不要从包里导入。
+- `@w-sue/design-web-vue` 与 `@w-sue/design-web-react` 提供基础组件：`Card`、`Form`、`Table`、`Modal`、`Drawer`、`Descriptions`、`Statistic`、`Tabs`、`Tag`、`Badge`、`Alert`、`Spin`、`Skeleton`、`Empty`、`Row`、`Col`、`message` 等。
+- `@w-sue/design-web-scenarios` 当前承载 skill、场景元数据和未来场景组件约定；没有实现的组件不要从包里导入。
 - 不要把宿主产品的页面壳、插件导航或品牌主题写进本 skill。
 
 ## 选型原则

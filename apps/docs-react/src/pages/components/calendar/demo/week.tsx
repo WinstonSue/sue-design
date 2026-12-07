@@ -1,5 +1,5 @@
 import React from 'react';
-import { Calendar } from '@sue/design-web-react';
+import { Calendar } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <>

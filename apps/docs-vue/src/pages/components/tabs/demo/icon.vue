@@ -8,7 +8,7 @@ The Tab with Icon.
 
 <script setup lang="ts">
 import { MonitorSmartphone, Smartphone } from '@lucide/vue'
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 

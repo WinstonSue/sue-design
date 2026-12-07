@@ -1,9 +1,9 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { UploadToken } from '.'
 import type { GenerateStyle } from '../../theme/internal'
 
 import { blue } from '@ant-design/colors'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { clearFix, resetLucideSvg, textEllipsis } from '../../style'
 
 const genPictureStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {

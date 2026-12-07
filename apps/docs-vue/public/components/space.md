@@ -67,7 +67,7 @@ Vertical spacing between adjacent components.
 Customize space size.
 ```vue
 <script setup lang="ts">
-import type { SizeType } from '@sue/design-web-vue'
+import type { SizeType } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const size = ref<SizeType | 'customize'>('small')
@@ -665,7 +665,7 @@ Vertical compact button group.
 Customize semantic structure styles and class names. Supports both object and function forms.
 ```vue
 <script setup lang="ts">
-import type { SpaceProps } from '@sue/design-web-vue'
+import type { SpaceProps } from '@w-sue/design-web-vue'
 
 const classNamesObject: SpaceProps['classes'] = {
   root: 'demo-space-root',

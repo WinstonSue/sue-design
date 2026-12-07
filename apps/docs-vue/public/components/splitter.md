@@ -459,7 +459,7 @@ function handleDoubleClick() {
 Customize semantic structure styles and class names. Supports both object and function forms.
 ```vue
 <script setup lang="ts">
-import type { SplitterProps } from '@sue/design-web-vue'
+import type { SplitterProps } from '@w-sue/design-web-vue'
 
 const stylesObject: SplitterProps['styles'] = {
   root: { backgroundColor: '#fffbe6' },
@@ -535,6 +535,10 @@ const stylesFn: SplitterProps['styles'] = ({ props }) => {
 </style>
 ```
 
+## Keyboard and screen readers
+
+Tab focuses a resizable separator. Arrow keys move it by 1% of the container. Shift increases the step to 10%. The separator controls the preceding logical panel. Pass `id` to reuse a panel ID or let Splitter generate one. Use `draggerAccessibility({ index, value, min, max })` to return an accessible name, a heading ID, or value text. The index starts at zero and values describe the panel as a percentage of the container.
+
 ## API
 
 Common props ref：[Common props](/docs/vue/common-props)
@@ -548,6 +552,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | classes | Customize class for each semantic structure inside the component. Supports object or function | Record&lt;[SemanticDOM](#semantic-dom), string&gt; \| (info: &#123; props &#125;) =&gt; Record&lt;[SemanticDOM](#semantic-dom), string&gt; | - | - |
 | collapsibleIcon | Custom collapsible icon | &#123; start?: VueNode; end?: VueNode &#125; | - | 6.0.0 |
 | draggerIcon | Custom dragger icon | VueNode | - | 6.0.0 |
+| draggerAccessibility | Accessible name and value text for each separator | `SplitterDraggerAccessibility` | - | - |
 | lazy | Lazy rendering mode | boolean | false | 5.23.0 |
 | orientation | Layout direction | `vertical` \| `horizontal` | `horizontal` | - |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function | Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; \| (info: &#123; props &#125;) =&gt; Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; | - | - |
@@ -579,6 +584,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | collapsible | Enable collapsible | boolean \| &#123; start?: boolean; end?: boolean; showCollapsibleIcon?: boolean \| 'auto' &#125; | false | 5.28.0 |
 | defaultSize | Initial panel size, supports px and percentage | number \| string | - | - |
 | max | Maximum threshold, supports px and percentage | number \| string | - | - |
+| id | Panel element ID | `string` | - | - |
 | min | Minimum threshold, supports px and percentage | number \| string | - | - |
 | resizable | Whether to enable resize | boolean | true | - |
 | size | Controlled panel size, supports px and percentage | number \| string | - | - |

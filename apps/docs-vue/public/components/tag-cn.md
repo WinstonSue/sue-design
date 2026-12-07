@@ -121,7 +121,7 @@ const customs = ['#f50', '#2db7f5', '#87d068', '#108ee9']
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref, watch } from 'vue'
 
 const tagInputStyle: CSSProperties = {
@@ -414,7 +414,7 @@ import { CircleX } from '@lucide/vue'
 <script setup lang="ts">
 
 import { CircleCheck, CircleX } from '@lucide/vue'
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const selectedTags = ref<string[]>(['Books'])

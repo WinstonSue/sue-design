@@ -1,6 +1,6 @@
 import React from 'react'
-import type { CollapseProps } from '@sue/design-web-react'
-import { Collapse, theme } from '@sue/design-web-react'
+import type { CollapseProps } from '@w-sue/design-web-react'
+import { Collapse, theme } from '@w-sue/design-web-react'
 import SemanticPreview from '@/components/SemanticPreview'
 import useLocale from '@/hooks/useLocale'
 

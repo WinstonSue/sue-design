@@ -3,6 +3,7 @@ import type { DrawerPanelEvents } from './DrawerPanel'
 import type { DrawerPopupProps } from './DrawerPopup'
 import type { DrawerClassNames, DrawerStyles } from './inter'
 import Portal from '../../modal/portal'
+import { OverlayLayerProvider, useOverlayLayer } from '../../_util/overlayLayer'
 import canUseDom from '../../_util/core/Dom/canUseDom'
 import { omit } from '../../_util/core/utils/omit'
 import { computed, defineComponent, nextTick, shallowRef, watch } from 'vue'
@@ -86,10 +87,13 @@ const Drawer = defineComponent<DrawerProps>({
       { immediate: true },
     )
 
-    const internalAfterOpenChange = (nextVisible: boolean) => {
+    const internalAfterOpenChange = (nextVisible: boolean, generation: number) => {
+      if (generation !== layer.generation || (!nextVisible && layer.open.value)) return
       nextTick(() => {
-        animatedVisible.value = nextVisible
+        if (generation === layer.generation) animatedVisible.value = nextVisible
       })
+      if (!nextVisible && !layer.open.value)
+        layer.release(generation)
       mergedProps.value.afterOpenChange?.(nextVisible)
 
       if (!nextVisible && mergedProps.value?.focusTriggerAfterClose !== false && lastActiveRef.value) {
@@ -112,13 +116,23 @@ const Drawer = defineComponent<DrawerProps>({
 
     const onEsc: PortalProps['onEsc'] = ({ top, event }) => {
       const { keyboard } = rawProps
-      if (top && keyboard) {
+      if (top && keyboard !== false) {
         event.stopPropagation()
         rawProps?.onClose?.(event)
       }
     }
 
+    const layer = useOverlayLayer({
+      kind: 'scope',
+      trap: computed(() => rawProps.focusTrap !== false && rawProps.mask !== false),
+      restore: computed(() => rawProps.focusTriggerAfterClose !== false),
+      open: computed(() => !!rawProps.open),
+      zIndex: computed(() => rawProps.zIndex ?? rawProps.rootStyle?.zIndex),
+      onEscape: event => onEsc({ top: true, event }),
+    })
+
     return () => {
+      const closingGeneration = layer.generation
       mergedOpen.value = !!rawProps.open
       const mp = mergedProps.value
       if (!mp.forceRender && !animatedVisible.value && !mergedOpen.value && mp.destroyOnHidden) {
@@ -137,6 +151,7 @@ const Drawer = defineComponent<DrawerProps>({
       const popupNode = (
         <DrawerPopup
           {...omit(mp, ['onClose'])}
+          zIndex={layer.zIndex.value}
           {...eventHandlers}
           onClose={(e) => {
             mp?.onClose?.(e)
@@ -149,14 +164,14 @@ const Drawer = defineComponent<DrawerProps>({
           keyboard={mp.keyboard !== false}
           prefixCls={prefixCls.value}
           inline={mp.getContainer === false}
-          open={mergedOpen.value}
-          afterOpenChange={internalAfterOpenChange}
+          open={layer.open.value}
+          afterOpenChange={visible => internalAfterOpenChange(visible, closingGeneration)}
           v-slots={slots}
         />
       )
 
       return (
-        <Portal
+        <OverlayLayerProvider value={layer}><Portal
           open={mergedOpen.value || mp.forceRender || animatedVisible.value}
           autoDestroy={false}
           onEsc={onEsc}
@@ -164,7 +179,7 @@ const Drawer = defineComponent<DrawerProps>({
           autoLock={mp.mask !== false && (mergedOpen.value || animatedVisible.value)}
         >
           {popupNode}
-        </Portal>
+        </Portal></OverlayLayerProvider>
       )
     }
   },

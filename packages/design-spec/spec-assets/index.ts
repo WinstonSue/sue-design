@@ -17,3 +17,5 @@ export type {
   Tokens,
   VariantSchema,
 } from "./types.ts";
+
+export { overlayPolicy } from "./overlay.ts";

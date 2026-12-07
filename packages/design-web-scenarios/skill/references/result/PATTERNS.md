@@ -33,7 +33,7 @@
 
 ## React recipe
 
-不要导入不存在的 `Result`。用 `Flex` + 状态图标/插画 + 标题 + 动作区组合。Vue 与 React 结构相同，React 从 `@sue/design-web-react` 导入：
+不要导入不存在的 `Result`。用 `Flex` + 状态图标/插画 + 标题 + 动作区组合。Vue 与 React 结构相同，React 从 `@w-sue/design-web-react` 导入：
 
 ```tsx
 <Flex vertical align="center" gap="middle" style={{ padding: 48 }}>

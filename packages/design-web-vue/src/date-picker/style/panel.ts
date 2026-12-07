@@ -1,9 +1,9 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { GenerateStyle } from '../../theme/internal'
 import type { PickerToken, SharedPickerToken } from './token'
 
 import { FastColor } from '@ant-design/fast-color'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 
 const genPickerCellInnerStyle: GenerateStyle<SharedPickerToken, CSSObject> = (token) => {
   const {

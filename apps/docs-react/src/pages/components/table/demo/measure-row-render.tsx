@@ -1,9 +1,9 @@
 import { Search as SearchIcon } from 'lucide-react'
 import React, { useRef, useState } from 'react';
 ;
-import type { InputRef, TableColumnsType, TableColumnType } from '@sue/design-web-react';
-import { Button, Input, Space, Table } from '@sue/design-web-react';
-import type { FilterDropdownProps } from '@sue/design-web-react/table/interface';
+import type { InputRef, TableColumnsType, TableColumnType } from '@w-sue/design-web-react';
+import { Button, Input, Space, Table } from '@w-sue/design-web-react';
+import type { FilterDropdownProps } from '@w-sue/design-web-react/table/interface';
 import Highlighter from 'react-highlight-words';
 
 interface DataType {

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Tooltip } from '@sue/design-web-react';
+import { Button, Tooltip } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [disabled, setDisabled] = useState(true);

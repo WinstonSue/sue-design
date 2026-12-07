@@ -8,6 +8,7 @@ export const InternalPanel = forwardRef<
   React.PropsWithChildren<InternalPanelProps>
 >((props, ref) => {
   const {
+    id,
     prefixCls,
     className,
     children,
@@ -33,6 +34,7 @@ export const InternalPanel = forwardRef<
   return (
     <div
       ref={ref}
+      id={id}
       className={panelClassName}
       style={{
         ...style,

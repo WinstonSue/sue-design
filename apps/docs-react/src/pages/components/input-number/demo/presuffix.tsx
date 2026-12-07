@@ -1,7 +1,7 @@
 import { User } from 'lucide-react'
 import React from 'react';
 ;
-import { Flex, InputNumber, Space } from '@sue/design-web-react';
+import { Flex, InputNumber, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex vertical gap="medium">

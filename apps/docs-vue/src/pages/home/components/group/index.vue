@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const props = defineProps<{
   id?: string

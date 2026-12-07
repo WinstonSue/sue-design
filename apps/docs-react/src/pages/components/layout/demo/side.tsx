@@ -1,8 +1,8 @@
 import { ChartPie, File, Monitor, User, Users } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import type { MenuProps } from '@sue/design-web-react';
-import { Breadcrumb, Layout, Menu, theme } from '@sue/design-web-react';
+import type { MenuProps } from '@w-sue/design-web-react';
+import { Breadcrumb, Layout, Menu, theme } from '@w-sue/design-web-react';
 
 const { Header, Content, Footer, Sider } = Layout;
 

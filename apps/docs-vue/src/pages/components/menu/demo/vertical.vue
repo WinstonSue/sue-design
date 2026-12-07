@@ -8,7 +8,7 @@ Submenus open as pop-ups.
 
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 function onClick(e: any) {
   console.log('click', e)

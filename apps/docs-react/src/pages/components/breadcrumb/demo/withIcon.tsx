@@ -1,7 +1,7 @@
 import { House, User } from 'lucide-react'
 import React from 'react';
 ;
-import { Breadcrumb } from '@sue/design-web-react';
+import { Breadcrumb } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Breadcrumb

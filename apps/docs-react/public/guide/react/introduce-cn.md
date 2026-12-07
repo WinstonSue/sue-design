@@ -1,6 +1,6 @@
 # Sue Design of React
 
-`@sue/design-web-react` 是基于 Sue Design 设计体系的 React UI 组件库，适合企业级中后台产品与前台桌面网站。
+`@w-sue/design-web-react` 是基于 Sue Design 设计体系的 React UI 组件库，适合企业级中后台产品与前台桌面网站。
 
 ---
 
@@ -23,7 +23,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
-> `@sue/design-web-react` 面向现代浏览器，不再支持 Internet Explorer。
+> `@w-sue/design-web-react` 面向现代浏览器，不再支持 Internet Explorer。
 
 ## 版本
 
@@ -33,7 +33,9 @@
 
 **我们推荐使用 [npm](https://www.npmjs.com/) 或 [yarn](https://github.com/yarnpkg/yarn/) 或 [pnpm](https://pnpm.io/zh/) 或 [bun](https://bun.sh/) 的方式进行开发**，不仅可在开发环境轻松调试，也可放心地在生产环境打包部署使用，享受整个生态圈和工具链带来的诸多好处。
 
-<InstallDependencies npm='$ npm install @sue/design-web-react @sue/design-spec --save' yarn='$ yarn add @sue/design-web-react @sue/design-spec' pnpm='$ pnpm install @sue/design-web-react @sue/design-spec --save' bun='$ bun add @sue/design-web-react @sue/design-spec'></InstallDependencies>
+以下命令可在包首次公开发布到 npm 官方仓库后使用。
+
+<InstallDependencies npm='$ npm install @w-sue/design-web-react @w-sue/design-spec --save' yarn='$ yarn add @w-sue/design-web-react @w-sue/design-spec' pnpm='$ pnpm install @w-sue/design-web-react @w-sue/design-spec --save' bun='$ bun add @w-sue/design-web-react @w-sue/design-spec'></InstallDependencies>
 
 如果你的网络环境不佳，推荐使用 [cnpm](https://github.com/cnpm/cnpm)。
 
@@ -41,7 +43,7 @@
 
 在浏览器中使用 `script` 和 `link` 标签直接引入文件，并使用全局变量 `SueDesignWebReact`。
 
-我们在 npm 发布包内的 dist 目录下提供了 `design-web-react.js`。样式请使用 `@sue/design-spec/reset.css` 与 `@sue/design-web-react/dist/sue.css`。
+我们在 npm 发布包内的 dist 目录下提供了 `design-web-react.js`。样式请使用 `@w-sue/design-spec/reset.css` 与 `@w-sue/design-web-react/dist/sue.css`。
 
 > **强烈不推荐使用已构建文件**，这样无法按需加载，而且难以获得底层依赖模块的 bug 快速修复支持。
 
@@ -51,7 +53,7 @@
 
 ```jsx
 import React from 'react';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 
 const App = () => {
   return <DatePicker />;
@@ -62,11 +64,11 @@ export default App;
 
 ### 按需加载
 
-`@sue/design-web-react` 默认支持基于 ES modules 的 tree shaking。
+`@w-sue/design-web-react` 默认支持基于 ES modules 的 tree shaking。
 
 ### TypeScript
 
-`@sue/design-web-react` 使用 TypeScript 进行书写并提供了完整的定义文件。
+`@w-sue/design-web-react` 使用 TypeScript 进行书写并提供了完整的定义文件。
 
 ## 链接
 

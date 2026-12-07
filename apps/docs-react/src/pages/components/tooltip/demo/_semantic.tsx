@@ -1,6 +1,6 @@
 import React from 'react';
-import { Tooltip } from '@sue/design-web-react';
-import type { TooltipProps } from '@sue/design-web-react';
+import { Tooltip } from '@w-sue/design-web-react';
+import type { TooltipProps } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

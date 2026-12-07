@@ -1,7 +1,7 @@
 import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp, MessageSquare } from 'lucide-react'
 import React from 'react';
 ;
-import { Flex, FloatButton } from '@sue/design-web-react';
+import { Flex, FloatButton } from '@w-sue/design-web-react';
 
 const BOX_SIZE = 100;
 const BUTTON_SIZE = 40;

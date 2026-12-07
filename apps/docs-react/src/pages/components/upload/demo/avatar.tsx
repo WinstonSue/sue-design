@@ -1,8 +1,8 @@
 import { Loader2, Plus } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Flex, message, Upload } from '@sue/design-web-react';
-import type { GetProp, UploadProps } from '@sue/design-web-react';
+import { Flex, message, Upload } from '@w-sue/design-web-react';
+import type { GetProp, UploadProps } from '@w-sue/design-web-react';
 
 type FileType = Parameters<GetProp<UploadProps, 'beforeUpload'>>[0];
 

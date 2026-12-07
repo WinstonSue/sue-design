@@ -1,7 +1,7 @@
 import React from 'react';
-import { Button, Segmented, Space, Switch, Table } from '@sue/design-web-react';
+import { Button, Segmented, Space, Switch, Table } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
-import type { TableProps } from '@sue/design-web-react';
+import type { TableProps } from '@w-sue/design-web-react';
 
 interface RecordType {
   id: number;

@@ -26,6 +26,10 @@ Can be used to separate areas horizontally or vertically. When you need to freel
 <demo src="./demo/nested-in-tabs.tsx" debug>Nested in tabs</demo>
 <demo src="./demo/size-mix.tsx" debug>Size Mix</demo>
 
+## Keyboard and screen readers
+
+Tab focuses a resizable separator. Arrow keys move it by 1% of the container. Shift increases the step to 10%. The separator controls the preceding logical panel. Pass `id` to reuse a panel ID or let Splitter generate one. Use `draggerAccessibility({ index, value, min, max })` to return an accessible name, a heading ID, or value text. The index starts at zero and values describe the panel as a percentage of the container.
+
 ## API
 
 Common props ref：[Common props](/docs/react/common-props)
@@ -40,6 +44,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | collapsible | `motion` to enable collapse animation, `icon` to customize collapse icons | `{ motion?: boolean; icon?: { start?: ReactNode; end?: ReactNode } }` | - | 6.4.0 | × |
 | destroyOnHidden | Destroy panel content when collapsed (size is 0). Applies to all panels, can be overridden per panel | `boolean` | `false` | 6.4.0 | × |
 | draggerIcon | custom dragger icon | `ReactNode` | - | 6.0.0 | × |
+| draggerAccessibility | Accessible name and value text for each separator | `SplitterDraggerAccessibility` | - | - | - |
 | lazy | Lazy mode | `boolean` | `false` | 5.23.0 | × |
 | onCollapse | Callback when expanding or collapsing | `(collapsed: boolean[], sizes: number[]) => void` | - | 5.28.0 | × |
 | orientation | Orientation direction | `horizontal` \| `vertical` | `horizontal` |  | × |
@@ -58,6 +63,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | defaultSize | Initial panel size support number for px or 'percent%' usage | `number \| string` | - | - |
 | destroyOnHidden | Destroy panel content when collapsed (size is 0). Overrides Splitter's `destroyOnHidden` | `boolean` | - | 6.4.0 |
 | max | Maximum threshold support number for px or 'percent%' usage | `number \| string` | - | - |
+| id | Panel element ID | `string` | - | - |
 | min | Minimum threshold support number for px or 'percent%' usage | `number \| string` | - | - |
 | resizable | Whether to enable drag and drop | `boolean` | `true` | - |
 | size | Controlled panel size support number for px or 'percent%' usage | `number \| string` | - | - |

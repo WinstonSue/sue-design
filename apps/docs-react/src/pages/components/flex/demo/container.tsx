@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex } from '@sue/design-web-react';
+import { Flex } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(() => ({

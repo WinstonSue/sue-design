@@ -45,7 +45,7 @@ import MyPage2 from './myPage2.vue'
 </template>
 
 <script setup lang="ts">
-  import { App } from '@sue/design-web-vue';
+  import { App } from '@w-sue/design-web-vue';
 
   const { message, modal, notification } = App.useApp();
 
@@ -73,7 +73,7 @@ import MyPage2 from './myPage2.vue'
 ```html
 <!-- myPage2.vue -->
 <script setup lang="ts">
-  import { App } from '@sue/design-web-vue'
+  import { App } from '@w-sue/design-web-vue'
 
   const { message, modal, notification } = App.useApp();
 

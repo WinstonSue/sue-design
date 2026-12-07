@@ -8,9 +8,9 @@ You can customize the [semantic dom](#semantic-dom) style of the Dropdown by pas
 
 <script setup lang="ts">
 import { ChevronDown, LogOut, Settings } from '@lucide/vue'
-import type { DropdownProps, MenuItemType } from '@sue/design-web-vue'
+import type { DropdownProps, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

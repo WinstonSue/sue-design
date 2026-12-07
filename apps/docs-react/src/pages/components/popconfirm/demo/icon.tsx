@@ -1,7 +1,7 @@
 import { CircleHelp } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Popconfirm } from '@sue/design-web-react';
+import { Button, Popconfirm } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Popconfirm

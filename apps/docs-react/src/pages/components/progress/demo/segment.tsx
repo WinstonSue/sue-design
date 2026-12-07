@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Progress, Tooltip } from '@sue/design-web-react';
+import { Flex, Progress, Tooltip } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex gap="small" vertical>

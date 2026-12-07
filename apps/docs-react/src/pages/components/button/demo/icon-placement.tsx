@@ -1,7 +1,7 @@
 import { Search as SearchIcon } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Button, Divider, Flex, Radio, Space, Tooltip } from '@sue/design-web-react';
+import { Button, Divider, Flex, Radio, Space, Tooltip } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [position, setPosition] = useState<'start' | 'end'>('end');

@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
-import { Button, ConfigProvider, Flex, Popover, Segmented } from '@sue/design-web-react';
-import type { PopoverProps } from '@sue/design-web-react';
+import { Button, ConfigProvider, Flex, Popover, Segmented } from '@w-sue/design-web-react';
+import type { PopoverProps } from '@w-sue/design-web-react';
 
 const text = <span>Title</span>;
 

@@ -42,8 +42,8 @@ function renderGenerated() {
   const lines = [
     "/* eslint-disable */",
     "/**",
-    " * @generated from @sue/design-spec seedTokens — DO NOT EDIT.",
-    " * Regenerate: pnpm --filter @sue/design-spec run generate:web-seed",
+    " * @generated from @w-sue/design-spec seedTokens — DO NOT EDIT.",
+    " * Regenerate: pnpm --filter @w-sue/design-spec run generate:web-seed",
     " */",
     "export const specSeedTokens = {",
   ];
@@ -106,7 +106,7 @@ function renderShadowLayers() {
   const shadowLayers = Object.fromEntries(Object.entries(f.shadow).map(([name, layers]) =>
     [name, layers.map(name => f.elevation[name])]));
   return `/* eslint-disable */
-/** @generated from @sue/design-spec foundation — DO NOT EDIT. */
+/** @generated from @w-sue/design-spec foundation — DO NOT EDIT. */
 export const neutralPalette = ${JSON.stringify(f.neutralPalette, null, 2)} as const;
 export const gray = ${JSON.stringify(f.gray, null, 2)} as const;
 export const shadowLayers = ${JSON.stringify(shadowLayers, null, 2)} as const;
@@ -140,7 +140,7 @@ function foundationCss(mode) {
 
 function renderTokensCss() {
   const lines = [
-    "/* @generated from @sue/design-spec tokens — DO NOT EDIT. */",
+    "/* @generated from @w-sue/design-spec tokens — DO NOT EDIT. */",
     ":root, [data-theme=\"light\"] {",
     ...foundationCss("light"),
   ];

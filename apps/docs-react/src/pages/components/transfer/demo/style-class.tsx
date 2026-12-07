@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Transfer } from '@sue/design-web-react';
-import type { GetProp, TransferProps } from '@sue/design-web-react';
+import { Flex, Transfer } from '@w-sue/design-web-react';
+import type { GetProp, TransferProps } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token, css }) => ({

@@ -1,8 +1,8 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { UploadToken } from '.'
 
 import type { GenerateStyle } from '../../theme/internal'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { resetLucideSvg } from '../../style'
 
 const genDraggerStyle: GenerateStyle<UploadToken, CSSObject> = (token) => {

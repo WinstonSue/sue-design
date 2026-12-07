@@ -8,7 +8,7 @@ customize collapse/expand icon of tree node
 
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 

@@ -67,7 +67,8 @@ export interface SelectTriggerProps {
   popupAlign?: AlignType
   empty: boolean
 
-  onPopupVisibleChange?: ((visible: boolean) => void) | null
+  openOnTriggerClick?: boolean
+  onOpenChange?: (visible: boolean) => void
 
   onPopupMouseEnter: () => void
   onPopupMouseDown: (event: MouseEvent) => void
@@ -110,7 +111,8 @@ const SelectTrigger = defineComponent<
         transitionName,
         popupStyle,
         popupMatchSelectWidth,
-        onPopupVisibleChange,
+        openOnTriggerClick,
+        onOpenChange,
         placement,
         direction = 'ltr',
         builtinPlacements,
@@ -142,8 +144,8 @@ const SelectTrigger = defineComponent<
         <Trigger
           {...attrs}
           {...restProps}
-          showAction={onPopupVisibleChange ? ['click'] : []}
-          hideAction={onPopupVisibleChange ? ['click'] : []}
+          showAction={openOnTriggerClick ? ['click'] : []}
+          hideAction={openOnTriggerClick ? ['click'] : []}
           popupPlacement={placement || (direction === 'rtl' ? 'bottomRight' : 'bottomLeft')}
           builtinPlacements={mergedBuiltinPlacements.value}
           prefixCls={popupPrefixCls}
@@ -160,7 +162,7 @@ const SelectTrigger = defineComponent<
             [`${popupPrefixCls}-empty`]: empty,
           })}
           popupStyle={mergedPopupStyle}
-          onPopupVisibleChange={onPopupVisibleChange ?? undefined}
+          onOpenChange={onOpenChange}
         >
           {slots?.default?.()}
         </Trigger>

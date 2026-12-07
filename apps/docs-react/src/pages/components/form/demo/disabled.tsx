@@ -20,7 +20,7 @@ import {
   Tree,
   TreeSelect,
   Upload,
-} from '@sue/design-web-react';
+} from '@w-sue/design-web-react';
 
 const { RangePicker } = DatePicker;
 const { TextArea } = Input;

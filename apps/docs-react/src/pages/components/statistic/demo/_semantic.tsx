@@ -1,8 +1,8 @@
 import { ArrowUp } from 'lucide-react'
 import React from 'react';
 ;
-import { Statistic } from '@sue/design-web-react';
-import type { StatisticProps } from '@sue/design-web-react';
+import { Statistic } from '@w-sue/design-web-react';
+import type { StatisticProps } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

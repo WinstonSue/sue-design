@@ -1,5 +1,5 @@
 import React from 'react';
-import { Space, TreeSelect } from '@sue/design-web-react';
+import { Space, TreeSelect } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Space vertical style={{ width: '100%' }}>

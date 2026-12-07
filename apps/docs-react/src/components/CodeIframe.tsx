@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { Spin } from '@sue/design-web-react'
+import { Spin } from '@w-sue/design-web-react'
 import { useDocsTheme } from '@/context/DocsTheme'
 
 export function CodeIframe(props: { src: string; height?: string }) {

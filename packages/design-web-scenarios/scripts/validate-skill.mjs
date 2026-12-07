@@ -213,12 +213,11 @@ async function main() {
       throw new Error(`references/${relative} is outside a known scenario directory.`);
     }
 
-    if (entry.isFile() && entry.name.endsWith(".md") && !["SCENARIO.md", "PATTERNS.md"].includes(entry.name)) {
-      throw new Error(`Markdown reference must be SCENARIO.md or PATTERNS.md inside a scenario directory: ${relative}`);
-    }
-
-    if (entry.isFile() && entry.name === "PATTERNS.md" && path.basename(path.dirname(fullPath)) !== slug) {
-      throw new Error(`PATTERNS.md must live directly inside its scenario directory: ${relative}`);
+    if (entry.isFile() && entry.name.endsWith(".md")) {
+      if (!/^(SCENARIO|PATTERNS)(\.en-US)?\.md$/.test(entry.name) || relative !== slug + '/' + entry.name) {
+        throw new Error(`Place SCENARIO.md, PATTERNS.md, or an .en-US.md translation directly in its scenario directory: ${relative}`);
+      }
+      assertNoForbiddenPatterns(relative, await readFile(fullPath, 'utf8'));
     }
 
     if (entry.isDirectory() && entry.name === "code" && path.basename(path.dirname(fullPath)) !== slug) {
@@ -262,12 +261,12 @@ async function main() {
       }
       const codeContent = await readFile(path.join(codeDir, fileName), "utf8");
       if (isReactCode) {
-        if (/@sue\/design-web-vue/.test(codeContent) || /from ["']vue["']/.test(codeContent)) {
+        if (/@w-sue\/design-web-vue/.test(codeContent) || /from ["']vue["']/.test(codeContent)) {
           throw new Error(`${relative} is a React recipe but contains Vue imports.`);
         }
       }
       if (isVueCode) {
-        if (/@sue\/design-web-react/.test(codeContent) || /from ["']react["']/.test(codeContent)) {
+        if (/@w-sue\/design-web-react/.test(codeContent) || /from ["']react["']/.test(codeContent)) {
           throw new Error(`${relative} is a Vue recipe but contains React imports.`);
         }
       }

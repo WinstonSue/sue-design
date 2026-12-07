@@ -8,7 +8,7 @@ Use `mask={false}` to make Tour non-modal. At the meantime it is recommended to 
 
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 

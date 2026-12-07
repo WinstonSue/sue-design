@@ -15,9 +15,9 @@
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const fileList = ref([])
@@ -60,9 +60,9 @@ const onChange: UploadEmits['change'] = (info) => {
 ```vue
 <script setup lang="ts">
 import { Loader2, Plus } from '@lucide/vue'
-import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadProps } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -171,7 +171,7 @@ const handleChange: UploadEmits['change'] = async (info) => {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -223,7 +223,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 ```vue
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -336,7 +336,7 @@ function handleAfterOpenChange(visible: boolean) {
 ```vue
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -436,7 +436,7 @@ function handleAfterOpenChange(visible: boolean) {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -488,9 +488,9 @@ const handleChange: UploadEmits['change'] = (info) => {
 ```vue
 <script setup lang="ts">
 import { Inbox } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   const { status } = info.file
@@ -536,9 +536,9 @@ const handleDrop: UploadEmits['drop'] = (event) => {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   if (info.file?.status !== 'uploading') {
@@ -596,9 +596,9 @@ import { Upload as UploadIcon } from '@lucide/vue'
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([])
@@ -660,9 +660,9 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadProps } from '@w-sue/design-web-vue'
 
-import { message, Upload } from '@sue/design-web-vue'
+import { message, Upload } from '@w-sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   const isPng = file.type === 'image/png'
@@ -693,7 +693,7 @@ const handleChange: UploadEmits['change'] = (info) => {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadFile } from '@sue/design-web-vue'
+import type { UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -737,7 +737,7 @@ const defaultFileList: UploadFile[] = [
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadProps } from '@sue/design-web-vue'
+import type { UploadProps } from '@w-sue/design-web-vue'
 
 const previewFile: UploadProps['previewFile'] = (file) => {
   console.log('Your upload file:', file)
@@ -803,7 +803,7 @@ import { Upload as UploadIcon } from '@lucide/vue'
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadProps } from '@sue/design-web-vue'
+import type { UploadProps } from '@w-sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   return new Promise((resolve) => {
@@ -860,9 +860,9 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface OSSDataType {
@@ -965,7 +965,7 @@ const beforeUpload: UploadProps['beforeUpload'] = async (file) => {
 ```vue
 <script setup lang="ts">
 import { FileSpreadsheet, FileText, Image as ImageIcon, Loader2, Paperclip, Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -1098,7 +1098,7 @@ const iconRender: UploadProps['iconRender'] = (file, listType) => {
 ```vue
 <script setup lang="ts">
 import { Star, Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -1168,7 +1168,7 @@ const showUploadList: UploadProps['showUploadList'] = {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -1278,7 +1278,7 @@ function handleDrop(overUid: string, event: DragEvent) {
 配合 [antd-img-crop] 实现上传前裁切图片。
 ```vue
 <script setup lang="ts">
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -1378,9 +1378,9 @@ async function handlePreview(file: UploadFile) {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   if (info.file?.status !== 'uploading') {
@@ -1430,7 +1430,7 @@ function formatPercent(percent?: number) {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 const classes: UploadProps['classes'] = {
   root: 'upload-demo-root',
@@ -1534,7 +1534,7 @@ Component Token Debug.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {

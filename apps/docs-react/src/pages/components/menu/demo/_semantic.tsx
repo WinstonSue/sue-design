@@ -1,8 +1,8 @@
 import { LayoutGrid, Mail } from 'lucide-react'
 import React from 'react';
 ;
-import { Flex, Menu, Segmented } from '@sue/design-web-react';
-import type { MenuProps } from '@sue/design-web-react';
+import { Flex, Menu, Segmented } from '@w-sue/design-web-react';
+import type { MenuProps } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

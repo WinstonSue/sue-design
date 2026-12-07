@@ -1,6 +1,6 @@
 import React from 'react';
-import { Calendar } from '@sue/design-web-react';
-import type { CalendarProps } from '@sue/design-web-react';
+import { Calendar } from '@w-sue/design-web-react';
+import type { CalendarProps } from '@w-sue/design-web-react';
 import type { Dayjs } from 'dayjs';
 
 const App: React.FC = () => {

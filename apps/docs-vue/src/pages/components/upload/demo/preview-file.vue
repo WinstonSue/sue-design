@@ -8,7 +8,7 @@ Customize local preview. Can handle with non-image format files such as video.
 
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadProps } from '@sue/design-web-vue'
+import type { UploadProps } from '@w-sue/design-web-vue'
 
 const previewFile: UploadProps['previewFile'] = (file) => {
   console.log('Your upload file:', file)

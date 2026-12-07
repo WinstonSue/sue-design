@@ -1,6 +1,6 @@
 import React from 'react';
-import { Tabs } from '@sue/design-web-react';
-import type { TabsProps } from '@sue/design-web-react';
+import { Tabs } from '@w-sue/design-web-react';
+import type { TabsProps } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Avatar, Badge, Space } from '@sue/design-web-react';
+import { Avatar, Badge, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Space size="medium">

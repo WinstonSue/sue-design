@@ -8,6 +8,7 @@ coverage
 .vite
 .idea/
 .npmrc
+!/.npmrc
 .codex/
 .cursor/
 .claude/
@@ -18,3 +19,15 @@ apps/docs-react/src/assets/sue.css
 # Local browser acceptance evidence
 packages/design-web-react/test-results/
 artifacts/foundation-docs/
+artifacts/docs-appearance/
+
+# Generated agent distribution and asset index
+packages/design-web-skill/assets/catalog.json
+artifacts/agent-cli/
+
+# The private workspace Vite plugin uses three prebuilt entry points from source control.
+!/packages/vite-plugin-tsx-resolve-types/dist/
+/packages/vite-plugin-tsx-resolve-types/dist/*
+!/packages/vite-plugin-tsx-resolve-types/dist/index.cjs
+!/packages/vite-plugin-tsx-resolve-types/dist/index.d.ts
+!/packages/vite-plugin-tsx-resolve-types/dist/index.js

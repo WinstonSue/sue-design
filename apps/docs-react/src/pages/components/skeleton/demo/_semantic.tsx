@@ -1,5 +1,5 @@
 import React from 'react';
-import { Skeleton } from '@sue/design-web-react';
+import { Skeleton } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

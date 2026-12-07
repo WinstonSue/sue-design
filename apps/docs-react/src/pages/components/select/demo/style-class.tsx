@@ -1,8 +1,8 @@
 import { Meh } from 'lucide-react'
 import React from 'react';
 ;
-import { Flex, Select } from '@sue/design-web-react';
-import type { GetProp, SelectProps } from '@sue/design-web-react';
+import { Flex, Select } from '@w-sue/design-web-react';
+import type { GetProp, SelectProps } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

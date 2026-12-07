@@ -1,8 +1,8 @@
 import { ChartScatter } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import type { RadioChangeEvent } from '@sue/design-web-react';
-import { Divider, Flex, Form, Radio, Skeleton, Space, Switch } from '@sue/design-web-react';
+import type { RadioChangeEvent } from '@w-sue/design-web-react';
+import { Divider, Flex, Form, Radio, Skeleton, Space, Switch } from '@w-sue/design-web-react';
 
 type SizeType = 'large' | 'medium' | 'small';
 type ButtonShapeType = 'circle' | 'square' | 'round' | 'default';

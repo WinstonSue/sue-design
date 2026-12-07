@@ -7,7 +7,7 @@ allowBuilds:
   vue-demi: true
 
 overrides:
-  '@sue/cssinjs': link:packages/cssinjs
+  '@w-sue/cssinjs': link:packages/cssinjs
 
 catalog:
   flexsearch: ^0.8.212

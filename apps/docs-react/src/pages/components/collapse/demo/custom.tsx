@@ -1,8 +1,8 @@
 import { ChevronRight } from 'lucide-react'
 import type { CSSProperties } from 'react';
 import React from 'react';
-import type { CollapseProps } from '@sue/design-web-react';
-import { Collapse, theme } from '@sue/design-web-react';
+import type { CollapseProps } from '@w-sue/design-web-react';
+import { Collapse, theme } from '@w-sue/design-web-react';
 
 const text = `
   A dog is a type of domesticated animal.

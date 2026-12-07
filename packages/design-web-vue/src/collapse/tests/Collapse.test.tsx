@@ -339,7 +339,7 @@ describe('collapse', () => {
     expect(iconWrapper.exists()).toBe(false)
   })
 
-  // Note: sue-collapse-no-arrow class is added by @sue/design-web-vue's CollapsePanel wrapper,
+  // Note: sue-collapse-no-arrow class is added by @w-sue/design-web-vue's CollapsePanel wrapper,
   // but the items API renders the internal collapse Panel directly (bypassing the wrapper),
   // so that class never appears in the DOM. No test for it here.
   it('collapsePanel: showArrow=true (default) renders expand icon', () => {

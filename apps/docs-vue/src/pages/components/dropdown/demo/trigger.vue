@@ -8,7 +8,7 @@ The default trigger mode is `hover`, you can change it to `click`.
 
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {

@@ -1,7 +1,7 @@
 import { Smile } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Button, Checkbox, ConfigProvider, Radio, Select } from '@sue/design-web-react';
+import { Button, Checkbox, ConfigProvider, Radio, Select } from '@w-sue/design-web-react';
 
 // Sue Design site use `es` module for view
 // but do not replace related lib `lib` with `es`

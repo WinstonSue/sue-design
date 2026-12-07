@@ -57,11 +57,6 @@ export default function useDom(
     if (ele?.parentElement) {
       ele?.parentElement?.removeChild(ele)
     }
-    else {
-      if (appendedRef.value) {
-        document.body?.removeChild?.(ele)
-      }
-    }
 
     appendedRef.value = false
   }

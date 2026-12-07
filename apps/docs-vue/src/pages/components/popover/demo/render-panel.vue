@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Popover } from '@sue/design-web-vue'
+import { Popover } from '@w-sue/design-web-vue'
 
 const InternalPanel = Popover._InternalPanelDoNotUseOrYouWillBeFired
 </script>

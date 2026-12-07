@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, Descriptions, Divider, Switch } from '@sue/design-web-react';
-import type { DescriptionsProps } from '@sue/design-web-react';
+import { Button, Descriptions, Divider, Switch } from '@w-sue/design-web-react';
+import type { DescriptionsProps } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

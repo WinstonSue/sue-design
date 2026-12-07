@@ -1,5 +1,5 @@
 import React from 'react';
-import { Tooltip } from '@sue/design-web-react';
+import { Tooltip } from '@w-sue/design-web-react';
 
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalTooltip } = Tooltip;
 

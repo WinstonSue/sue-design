@@ -16,6 +16,9 @@
       "vue": [
         "./node_modules/vue"
       ],
+      "vue/jsx-runtime": [
+        "./node_modules/vue/jsx-runtime/index.d.ts"
+      ],
       "@vue/test-utils": [
         "./node_modules/@vue/test-utils"
       ]

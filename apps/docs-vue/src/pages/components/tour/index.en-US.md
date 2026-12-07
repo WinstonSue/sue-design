@@ -47,7 +47,7 @@ Common props ref：[Comon props](/docs/vue/common-props)
 | scrollIntoViewOptions | support pass custom scrollIntoView options | boolean \| ScrollIntoViewOptions | true | - |
 | indicatorsRender | Custom indicator | (current: number, total: number) =&gt; VueNode | - | - |
 | actionsRender | Custom action | (originNode: VueNode, info: &#123; current: number, total: number &#125;) =&gt; VueNode | - | - |
-| zIndex | Tour zIndex | number | 1001 | - |
+| zIndex | Tour zIndex | number | Dynamic | - |
 | getPopupContainer | Set the rendering node of Tour floating layer | (node: HTMLElement) =&gt; HTMLElement | () =&gt; document.body | - |
 | classes | Customize class for each semantic structure inside the component. Supports object or function. | TourClassNamesType | - | - |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | TourStylesType | - | - |

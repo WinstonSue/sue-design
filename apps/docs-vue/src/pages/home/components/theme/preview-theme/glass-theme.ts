@@ -1,7 +1,7 @@
-import type { ButtonProps, ConfigProviderProps } from '@sue/design-web-vue'
-import { clsx } from '@sue/design-web-vue/_util/core'
-import { theme } from '@sue/design-web-vue'
-import { createStyles } from '@sue/design-web-style'
+import type { ButtonProps, ConfigProviderProps } from '@w-sue/design-web-vue'
+import { clsx } from '@w-sue/design-web-vue/_util/core'
+import { theme } from '@w-sue/design-web-vue'
+import { createStyles } from '@w-sue/design-web-style'
 import { computed } from 'vue'
 
 const useStyles = createStyles(({ css, cssVar }) => {

@@ -1,9 +1,5 @@
 import React from 'react';
-
-const ZIndexContext = React.createContext<number | undefined>(undefined);
-
-if (process.env.NODE_ENV !== 'production') {
-  ZIndexContext.displayName = 'ZIndexContext';
-}
-
+import type { OverlaySession, OverlaySnapshot } from '../../../design-web-shared/src/overlayRegistry';
+const ZIndexContext = React.createContext<{ session: OverlaySession; snapshot: OverlaySnapshot } | undefined>(undefined);
+if (process.env.NODE_ENV !== 'production') ZIndexContext.displayName = 'OverlayContext';
 export default ZIndexContext;

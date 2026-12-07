@@ -25,6 +25,12 @@ describe('Splitter.SSR', () => {
     const div = document.createElement('div');
     div.innerHTML = str;
     document.body.appendChild(div);
+    const separator = div.querySelector('[role="separator"]');
+    expect(separator).toHaveAttribute('aria-label', 'Resize panel 1');
+    expect(separator?.getAttribute('aria-controls')).toBe(
+      div.querySelector('.sue-splitter-panel')?.id,
+    );
+
 
     expect(div.querySelectorAll('.sue-splitter-panel')[0]).toHaveStyle({
       flexBasis: '23px',

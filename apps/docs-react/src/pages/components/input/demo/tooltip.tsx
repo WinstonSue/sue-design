@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Input, Tooltip } from '@sue/design-web-react';
+import { Input, Tooltip } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles((props) => {

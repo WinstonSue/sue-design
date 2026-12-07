@@ -1,435 +1,47 @@
-import type { PropsWithChildren } from 'react';
-import React, { useEffect } from 'react';
-import { render } from '@testing-library/react';
-
-import { waitFakeTimer } from '../../../tests/utils';
-import type { ImageProps, MenuProps } from '../../index';
-import {
-  App,
-  AutoComplete,
-  Cascader,
-  ColorPicker,
-  DatePicker,
-  Drawer,
-  Dropdown,
-  FloatButton,
-  Image,
-  Menu,
-  Modal,
-  Popconfirm,
-  Popover,
-  Select,
-  Tooltip,
-  Tour,
-  TreeSelect,
-} from '../../index';
-import type { ZIndexConsumer, ZIndexContainer } from '../hooks/useZIndex';
-import { consumerBaseZIndexOffset, containerBaseZIndexOffset, useZIndex } from '../hooks/useZIndex';
-import { resetWarned } from '../warning';
-import ZIndexContext from '../zindexContext';
-
-// TODO: Remove this. Mock for React 19
-vi.mock('react-dom', async () => {
-  const realReactDOM = await vi.importActual<any>('react-dom');
-
-  if (realReactDOM.version.startsWith('19')) {
-    const realReactDOMClient = await vi.importActual<any>('react-dom/client');
-    realReactDOM.createRoot = realReactDOMClient.createRoot;
-  }
-
-  return realReactDOM;
-});
-
-const WrapWithProvider: React.FC<PropsWithChildren<{ container: ZIndexContainer }>> = ({
-  children,
-  container,
-}) => {
-  const [, contextZIndex] = useZIndex(container);
-  return <ZIndexContext.Provider value={contextZIndex}>{children}</ZIndexContext.Provider>;
-};
-
-const containerComponent: Partial<
-  Record<ZIndexContainer, React.FC<Readonly<PropsWithChildren<{ rootClassName?: string }>>>>
-> = {
-  Modal: ({ children, ...restProps }) => (
-    <Modal {...restProps} open>
-      {children}
-    </Modal>
-  ),
-  Drawer: ({ children, ...restProps }) => (
-    <Drawer {...restProps} open>
-      {children}
-    </Drawer>
-  ),
-  Popover: ({ children, ...restProps }) => (
-    <Popover {...restProps} open content="test">
-      {children}
-    </Popover>
-  ),
-  Popconfirm: ({ children, ...restProps }) => (
-    <Popconfirm {...restProps} open title="test">
-      {children}
-    </Popconfirm>
-  ),
-  Tooltip: ({ children, ...restProps }) => (
-    <Tooltip {...restProps} open title="test">
-      {children}
-    </Tooltip>
-  ),
-  Tour: ({ children, ...restProps }) => (
-    <Tour {...restProps} open steps={[{ title: 'cover title', description: children }]} />
-  ),
-};
-
-const options = [
-  {
-    label: 'Option 1',
-    value: '1',
-  },
-  {
-    label: 'Option 2',
-    value: '2',
-  },
+import * as React from 'react';
+import { act, fireEvent, render, waitFor } from '@testing-library/react';
+import { describe, expect, it } from 'vitest';
+import { AutoComplete, Cascader, ColorPicker, DatePicker, Dropdown, Modal, Popconfirm, Popover, Select, Tooltip, TreeSelect } from '../../index';
+import { getOverlayRegistry, useOverlayLayer } from '../overlayLayer';
+const options = [{ value: 'one', label: 'One' }];
+const cases: [string, () => React.ReactElement, string][] = [
+  ['Select', () => <Select open options={options} />, '.sue-select-dropdown'],
+  ['AutoComplete', () => <AutoComplete open options={options} />, '.sue-select-dropdown'],
+  ['TreeSelect', () => <TreeSelect open treeData={[{ value: 'one', title: 'One' }]} />, '.sue-select-dropdown'],
+  ['Cascader', () => <Cascader open options={options} />, '.sue-cascader-dropdown'],
+  ['DatePicker', () => <DatePicker open />, '.sue-picker-dropdown'],
+  ['RangePicker', () => <DatePicker.RangePicker open />, '.sue-picker-dropdown'],
+  ['Dropdown', () => <Dropdown open menu={{ items: [{ key: 'one', label: 'One' }] }}><button>target</button></Dropdown>, '.sue-dropdown'],
+  ['Popover', () => <Popover open content="content"><button>target</button></Popover>, '.sue-popover'],
+  ['Popconfirm', () => <Popconfirm open title="confirm"><button>target</button></Popconfirm>, '.sue-popconfirm'],
+  ['Tooltip', () => <Tooltip open title="tooltip"><button>target</button></Tooltip>, '.sue-tooltip'],
+  ['ColorPicker', () => <ColorPicker open />, '.sue-color-picker'],
 ];
-
-const items: MenuProps['items'] = [
-  {
-    label: 'Test',
-    key: 'SubMenu',
-    children: [
-      {
-        type: 'group',
-        label: 'Item 1',
-        children: [
-          {
-            label: 'Option 1',
-            key: 'setting:1',
-          },
-          {
-            label: 'Option 2',
-            key: 'setting:2',
-          },
-        ],
-      },
-      {
-        type: 'group',
-        label: 'Item 2',
-        children: [
-          {
-            label: 'Option 3',
-            key: 'setting:3',
-          },
-          {
-            label: 'Option 4',
-            key: 'setting:4',
-          },
-        ],
-      },
-    ],
-  },
-];
-
-const consumerComponent: Partial<
-  Record<ZIndexConsumer, React.FC<Readonly<{ rootClassName: string; ref?: React.Ref<any> }>>>
-> = {
-  SelectLike: ({ rootClassName, ref, ...props }) => (
-    <div ref={ref}>
-      <Select
-        {...props}
-        rootClassName={`${rootClassName} comp-item comp-Select`}
-        options={options}
-        open
-      />
-      <Cascader
-        {...props}
-        rootClassName={`${rootClassName} comp-item comp-Cascader`}
-        options={options}
-        open
-      />
-      <TreeSelect
-        {...props}
-        rootClassName={`${rootClassName} comp-item comp-TreeSelect`}
-        treeData={options}
-        open
-      />
-      <AutoComplete
-        {...props}
-        rootClassName={`${rootClassName} comp-item comp-AutoComplete`}
-        options={options}
-        open
-      />
-      <ColorPicker {...props} open rootClassName={`${rootClassName} comp-item comp-ColorPicker`} />
-    </div>
-  ),
-  Dropdown: (props) => (
-    <Dropdown
-      {...props}
-      menu={{
-        items: options.map((item) => ({
-          key: item.value,
-          label: item.label,
-        })),
-      }}
-      open
-    >
-      <button type="button">test</button>
-    </Dropdown>
-  ),
-  DatePicker: ({ rootClassName, ref, ...props }) => (
-    <div ref={ref}>
-      <DatePicker {...props} rootClassName={`${rootClassName} comp-item comp-DatePicker`} open />
-      <DatePicker.TimePicker
-        {...props}
-        rootClassName={`${rootClassName} comp-item comp-TimePicker`}
-        open
-      />
-    </div>
-  ),
-  Menu: (props) => <Menu {...props} items={items} defaultOpenKeys={['SubMenu']} />,
-  ImagePreview: ({ rootClassName }: ImageProps) => (
-    <>
-      <Image
-        src="xxx"
-        preview={{
-          open: true,
-          rootClassName: `${rootClassName} comp-item comp-ImagePreview`,
-        }}
-      />
-      <Image.PreviewGroup
-        preview={{
-          open: true,
-          rootClassName: `${rootClassName} comp-item comp-ImagePreviewGroup`,
-        }}
-      >
-        <Image src="xxx" />
-      </Image.PreviewGroup>
-    </>
-  ),
-};
-
-const getConsumerSelector = (baseSelector: string, consumer: ZIndexConsumer): string => {
-  let selector = baseSelector;
-  if (consumer === 'SelectLike') {
-    selector = ['Select', 'Cascader', 'TreeSelect', 'AutoComplete', 'ColorPicker']
-      .map((item) =>
-        item === 'ColorPicker'
-          ? `${baseSelector}.sue-popover-placement-bottomLeft`
-          : `${baseSelector}.comp-${item}.sue-slide-up`,
-      )
-      .join(',');
-  } else if (consumer === 'DatePicker') {
-    selector = ['DatePicker', 'TimePicker']
-      .map((item) => `${baseSelector}.comp-${item}.sue-picker-dropdown`)
-      .join(',');
-  } else if (['Menu'].includes(consumer)) {
-    selector = `${baseSelector}.sue-menu-submenu-placement-rightTop`;
-  } else if (consumer === 'ImagePreview') {
-    selector = ['ImagePreview', 'ImagePreviewGroup']
-      .map(
-        (item) =>
-          `${baseSelector}.comp-${item} .sue-image-preview-wrap, ${baseSelector}.comp-${item}.sue-image-preview-operations-wrapper`,
-      )
-      .join(',');
-  }
-  return selector;
-};
-
-describe('Test useZIndex hooks', () => {
-  beforeEach(() => {
-    resetWarned();
-    jest.useFakeTimers();
+describe('overlay hook and component ownership', () => {
+  it.each(cases)('%s starts at its owner +100', async (_name, popup, selector) => {
+    const view = render(<Modal open>{popup()}</Modal>);
+    await waitFor(() => expect(Number(document.querySelector<HTMLElement>(selector)?.style.zIndex)).toBe(2100));
+    expect(document.querySelector('.sue-modal-wrap')).toHaveStyle({ zIndex: 2000 });
+    view.unmount(); await act(async () => { await Promise.resolve(); });
+    expect(getOverlayRegistry(document).entries.size).toBe(0);
   });
-  afterEach(() => {
-    jest.useRealTimers();
+  it('does not reserve a layer for a closed or abandoned render in StrictMode', async () => {
+    function Item({ open }: { open: boolean }) { useOverlayLayer({ open }); return null; }
+    const view = render(<React.StrictMode><Item open={false} /></React.StrictMode>);
+    expect(getOverlayRegistry(document).entries.size).toBe(0);
+    view.rerender(<React.StrictMode><Item open /></React.StrictMode>);
+    expect(getOverlayRegistry(document).entries.size).toBe(1);
+    expect([...getOverlayRegistry(document).entries.values()][0].value).toBe(1100);
+    view.unmount(); await act(async () => { await Promise.resolve(); });
+    expect(getOverlayRegistry(document).entries.size).toBe(0);
   });
-  Object.keys(containerComponent).forEach((containerKey) => {
-    Object.keys(consumerComponent).forEach((key) => {
-      const containerZIndexValue = containerBaseZIndexOffset[containerKey as ZIndexContainer];
-      const consumerZIndexValue = consumerBaseZIndexOffset[key as ZIndexConsumer];
-      describe(`Test ${key} zIndex in ${containerKey}`, () => {
-        it('Test hooks', () => {
-          const fn = jest.fn();
-          const Child: React.FC = () => {
-            const [zIndex] = useZIndex(key as ZIndexConsumer);
-            useEffect(() => {
-              fn(zIndex);
-            }, [zIndex]);
-            return <div>Child</div>;
-          };
-
-          const Demo: React.FC = () => (
-            <WrapWithProvider container={containerKey as ZIndexContainer}>
-              <WrapWithProvider container={containerKey as ZIndexContainer}>
-                <WrapWithProvider container={containerKey as ZIndexContainer}>
-                  <Child />
-                </WrapWithProvider>
-              </WrapWithProvider>
-            </WrapWithProvider>
-          );
-          render(<Demo />);
-
-          expect(fn).toHaveBeenLastCalledWith(
-            1000 + containerZIndexValue * 3 + consumerZIndexValue,
-          );
-        });
-
-        it('Test Component', async () => {
-          const Container = containerComponent[containerKey as ZIndexContainer]!;
-          const Consumer = consumerComponent[key as ZIndexConsumer]!;
-
-          const Demo: React.FC = () => (
-            <>
-              <Consumer rootClassName="consumer1" />
-              <Container rootClassName="container1">
-                <Consumer rootClassName="consumer2" />
-                <Container rootClassName="container2">
-                  <Consumer rootClassName="consumer3" />
-                </Container>
-              </Container>
-            </>
-          );
-
-          const { unmount } = render(<Demo />);
-
-          await waitFakeTimer(1000);
-
-          const selector1 = getConsumerSelector('.consumer1', key as ZIndexConsumer);
-          const selector2 = getConsumerSelector('.consumer2', key as ZIndexConsumer);
-          const selector3 = getConsumerSelector('.consumer3', key as ZIndexConsumer);
-
-          if (['SelectLike', 'DatePicker', 'ImagePreview'].includes(key)) {
-            let comps = document.querySelectorAll<HTMLElement>(selector1);
-            comps.forEach((comp) => {
-              expect(comp).toHaveStyle({ zIndex: '' });
-            });
-            comps = document.querySelectorAll<HTMLElement>(selector2);
-            comps.forEach((comp) => {
-              const isColorPicker = comp?.className.includes('comp-ColorPicker');
-              const consumerOffset = isColorPicker
-                ? containerBaseZIndexOffset.Popover
-                : consumerZIndexValue;
-              const operOffset = comp.classList.contains('sue-image-preview-operations-wrapper')
-                ? 1
-                : 0;
-              expect(comp).toHaveStyle({
-                zIndex: 1000 + containerZIndexValue + consumerOffset + operOffset,
-              });
-            });
-
-            comps = document.querySelectorAll<HTMLElement>(selector3);
-            comps.forEach((comp) => {
-              const isColorPicker = comp?.className.includes('comp-ColorPicker');
-              const consumerOffset = isColorPicker
-                ? containerBaseZIndexOffset.Popover
-                : consumerZIndexValue;
-              const operOffset = comp.classList.contains('sue-image-preview-operations-wrapper')
-                ? 1
-                : 0;
-              expect(comp).toHaveStyle({
-                zIndex: 1000 + containerZIndexValue * 2 + consumerOffset + operOffset,
-              });
-            });
-          } else {
-            const element1 = document.querySelector<HTMLElement>(selector1);
-            const element2 = document.querySelector<HTMLElement>(selector2);
-            const element3 = document.querySelector<HTMLElement>(selector3);
-            expect(element1).toHaveStyle({ zIndex: key === 'Tour' ? 1001 : '' });
-            expect(element2).toHaveStyle({
-              zIndex: 1000 + containerZIndexValue + consumerZIndexValue,
-            });
-            expect(element3).toHaveStyle({
-              zIndex: 1000 + containerZIndexValue * 2 + consumerZIndexValue,
-            });
-          }
-          unmount();
-        }, 20000);
-      });
-    });
-  });
-
-  it('Modal static func should always use max zIndex', async () => {
-    jest.useFakeTimers();
-
-    const instance = Modal.confirm({
-      title: 'bamboo',
-      content: <Select open />,
-    });
-
-    await waitFakeTimer();
-
-    expect(document.querySelector('.sue-modal-wrap')).toHaveStyle({
-      zIndex: '2000',
-    });
-
-    expect(document.querySelector('.sue-select-dropdown')).toHaveStyle({
-      zIndex: '2050',
-    });
-
+  it('static confirm participates as a regular scope and releases on destroy', async () => {
+    const instance = Modal.confirm({ title: 'confirm', content: <Select open options={options} /> });
+    await waitFor(() => expect(document.querySelector('.sue-modal-wrap')).toHaveStyle({ zIndex: 2000 }));
+    expect(document.querySelector('.sue-select-dropdown')).toHaveStyle({ zIndex: 2100 });
     instance.destroy();
-
-    await waitFakeTimer();
-
-    // Clean up for static method
-    document.body.innerHTML = '';
-
-    jest.useRealTimers();
-  });
-
-  it('warning for too large zIndex auto offset', () => {
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-    render(
-      <Drawer open zIndex={999999999}>
-        <Tooltip open title="test">
-          <div>test</div>
-        </Tooltip>
-      </Drawer>,
-    );
-
-    expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [sue: Tooltip] `zIndex` is over design token `zIndexPopupBase` too much. It may cause unexpected override.',
-    );
-
-    errorSpy.mockRestore();
-  });
-
-  it('FloatButton support zIndex', () => {
-    const { container, rerender } = render(
-      <WrapWithProvider container="FloatButton">
-        <FloatButton />
-      </WrapWithProvider>,
-    );
-    const ele = container.querySelector<HTMLElement>('.sue-float-btn');
-    expect(ele).toHaveStyle({ zIndex: 1100 + containerBaseZIndexOffset.FloatButton });
-    rerender(
-      <WrapWithProvider container="FloatButton">
-        <FloatButton style={{ zIndex: 666 }} />
-      </WrapWithProvider>,
-    );
-    expect(ele).toHaveStyle({ zIndex: 666 });
-  });
-
-  it('not warning for static func', () => {
-    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-
-    const Demo = () => {
-      const { modal } = App.useApp();
-
-      React.useEffect(() => {
-        modal.confirm({ content: <Select open /> });
-      }, []);
-
-      return null;
-    };
-
-    render(
-      <App>
-        <Demo />
-      </App>,
-    );
-
-    expect(errorSpy).not.toHaveBeenCalled();
-
-    errorSpy.mockRestore();
+    await waitFor(() => expect(document.querySelector('.sue-modal')).toHaveClass('sue-zoom-leave-active'));
+    fireEvent.animationEnd(document.querySelector('.sue-modal')!);
+    await waitFor(() => expect(document.querySelector('.sue-modal-wrap')).toBeNull());
   });
 });

@@ -1,6 +1,6 @@
 import React from 'react';
-import type { PaginationProps } from '@sue/design-web-react';
-import { Pagination } from '@sue/design-web-react';
+import type { PaginationProps } from '@w-sue/design-web-react';
+import { Pagination } from '@w-sue/design-web-react';
 
 const onChange: PaginationProps['onChange'] = (pageNumber) => {
   console.log('Page: ', pageNumber);

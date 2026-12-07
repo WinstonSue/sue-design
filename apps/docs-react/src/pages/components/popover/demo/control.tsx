@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Popover } from '@sue/design-web-react';
+import { Button, Popover } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [open, setOpen] = useState(false);

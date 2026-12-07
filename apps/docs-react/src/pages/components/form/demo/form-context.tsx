@@ -1,9 +1,9 @@
 import { Smile, User } from 'lucide-react'
 import React, { useEffect, useRef, useState } from 'react';
 ;
-import { Avatar, Button, Flex, Form, Input, InputNumber, Modal, Space } from '@sue/design-web-react';
+import { Avatar, Button, Flex, Form, Input, InputNumber, Modal, Space } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
-import type { GetRef } from '@sue/design-web-react';
+import type { GetRef } from '@w-sue/design-web-react';
 
 type FormInstance = GetRef<typeof Form>;
 

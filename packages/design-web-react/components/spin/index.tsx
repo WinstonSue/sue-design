@@ -1,3 +1,5 @@
+import { createPortal } from 'react-dom';
+import { useOverlayLayer } from '../_util/overlayLayer';
 import * as React from 'react';
 import { clsx } from 'clsx';
 import { debounce } from 'throttle-debounce';
@@ -12,6 +14,10 @@ import useStyle from './style/index';
 import usePercent from './usePercent';
 
 export type SpinIndicator = React.ReactElement<HTMLElement>;
+
+const subscribePortal = () => () => {};
+const hasPortalDocument = () => typeof document !== 'undefined';
+const noServerPortal = () => false;
 
 export type SpinSemanticType = {
   classNames?: {
@@ -145,6 +151,8 @@ const Spin: SpinType = (props) => {
       props: mergedProps,
     },
   );
+  const portalReady = React.useSyncExternalStore(subscribePortal, hasPortalDocument, noServerPortal);
+  const layer = useOverlayLayer({ open: fullscreen && spinning && portalReady, kind: 'scope', zIndex: (style?.zIndex ?? contextStyle?.zIndex ?? mergedStyles.root?.zIndex) as number | undefined });
 
   // ======================= Indicator ========================
   const mergedIndicator = indicator ?? contextIndicator ?? defaultIndicator;
@@ -173,7 +181,7 @@ const Spin: SpinType = (props) => {
     </>
   );
 
-  return (
+  const node = (
     <div
       className={clsx(
         prefixCls,
@@ -197,6 +205,7 @@ const Spin: SpinType = (props) => {
         ...(!isNested ? mergedStyles.section : {}),
         ...contextStyle,
         ...style,
+        ...(fullscreen ? { zIndex: layer.zIndex } : {}),
       }}
       aria-live="polite"
       aria-busy={spinning}
@@ -226,6 +235,7 @@ const Spin: SpinType = (props) => {
       )}
     </div>
   );
+  return fullscreen ? portalReady ? layer.wrap(createPortal(node, document.body)) : null : node;
 };
 
 Spin.setDefaultIndicator = (indicator: React.ReactNode) => {

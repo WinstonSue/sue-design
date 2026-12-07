@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mentions } from '@sue/design-web-react';
+import { Mentions } from '@w-sue/design-web-react';
 
 const options = ['afc163', 'zombiej', 'yesmeck'].map((value) => ({
   value,

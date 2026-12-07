@@ -1,5 +1,5 @@
 import React from 'react';
-import { Slider } from '@sue/design-web-react';
+import { Slider } from '@w-sue/design-web-react';
 
 import SemanticPreview from '@/components/SemanticPreview';
 import useLocale from '@/hooks/useLocale';

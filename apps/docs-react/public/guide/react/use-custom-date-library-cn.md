@@ -16,7 +16,7 @@ Sue Design 默认使用 [Day.js](https://day.js.org) 来处理时间日期问题
 
 ```tsx
 import momentGenerateConfig from '@rc-component/picker/generate/moment';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 import type { Moment } from 'moment';
 
 const MyDatePicker = DatePicker.generatePicker<Moment>(momentGenerateConfig);
@@ -32,7 +32,7 @@ export default MyDatePicker;
 
 ```tsx
 import * as React from 'react';
-import type { PickerTimeProps } from '@sue/design-web-react/date-picker/generatePicker';
+import type { PickerTimeProps } from '@w-sue/design-web-react/date-picker/generatePicker';
 import type { Moment } from 'moment';
 
 import DatePicker from './DatePicker';
@@ -56,7 +56,7 @@ export default TimePicker;
 
 ```tsx
 import momentGenerateConfig from '@rc-component/picker/generate/moment';
-import { Calendar } from '@sue/design-web-react';
+import { Calendar } from '@w-sue/design-web-react';
 import type { Moment } from 'moment';
 
 const MyCalendar = Calendar.generateCalendar<Moment>(momentGenerateConfig);
@@ -81,7 +81,7 @@ export { default as TimePicker } from './TimePicker';
 修改 `src/App.tsx`，引入 `moment` 和自定义的组件。
 
 ```diff
-- import { DatePicker, Calendar } from '@sue/design-web-react';
+- import { DatePicker, Calendar } from '@w-sue/design-web-react';
 - import format from 'dayjs';
 
 + import { DatePicker, TimePicker, Calendar } from './components';
@@ -116,7 +116,7 @@ module.exports = {
 
 ```tsx
 import dateFnsGenerateConfig from '@rc-component/picker/generate/dateFns';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 
 const MyDatePicker = DatePicker.generatePicker<Date>(dateFnsGenerateConfig);
 
@@ -133,7 +133,7 @@ export default MyDatePicker;
 
 ```tsx
 import luxonGenerateConfig from '@rc-component/picker/generate/luxon';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 import type { DateTime } from 'luxon';
 
 const MyDatePicker = DatePicker.generatePicker<DateTime>(luxonGenerateConfig);
@@ -156,7 +156,7 @@ luxon 用户应该悉知，它本身没有 local 的实现。相反，它依赖�
 
 ```tsx
 import luxonGenerateConfig from '@rc-component/picker/generate/luxon';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 import type { DateTime } from 'luxon';
 
 const customLuxonConfig = {

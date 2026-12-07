@@ -1,4 +1,4 @@
-import type { CSSInterpolation, CSSObject } from '@sue/cssinjs'
+import type { CSSInterpolation, CSSObject } from '@w-sue/cssinjs'
 
 import type { AliasToken, CSSUtil, FullToken, OverrideComponent } from '../theme/internal'
 

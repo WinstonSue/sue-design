@@ -1,4 +1,4 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 
 import type { FullToken, GenerateStyle } from '../../theme/internal'
 import { resetLucideSvg } from '../../style'

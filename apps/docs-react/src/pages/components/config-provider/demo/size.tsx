@@ -11,8 +11,8 @@ import {
   Space,
   Table,
   Tabs,
-} from '@sue/design-web-react';
-import type { ConfigProviderProps } from '@sue/design-web-react';
+} from '@w-sue/design-web-react';
+import type { ConfigProviderProps } from '@w-sue/design-web-react';
 
 type SizeType = ConfigProviderProps['componentSize'];
 

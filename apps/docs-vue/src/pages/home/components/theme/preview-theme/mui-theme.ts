@@ -1,7 +1,7 @@
-import type { ButtonProps, ConfigProviderProps } from '@sue/design-web-vue'
-import raf from '@sue/design-web-vue/_util/core/raf'
-import { theme } from '@sue/design-web-vue'
-import { createStyles, cx } from '@sue/design-web-style'
+import type { ButtonProps, ConfigProviderProps } from '@w-sue/design-web-vue'
+import raf from '@w-sue/design-web-vue/_util/core/raf'
+import { theme } from '@w-sue/design-web-vue'
+import { createStyles, cx } from '@w-sue/design-web-style'
 import { computed } from 'vue'
 
 type WaveShowEffect = NonNullable<ConfigProviderProps['wave']>['showEffect']

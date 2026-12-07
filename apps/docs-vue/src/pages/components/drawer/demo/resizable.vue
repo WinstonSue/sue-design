@@ -7,7 +7,7 @@ Resizable drawer that allows users to adjust the drawer's width or height by dra
 </docs>
 
 <script setup lang="ts">
-import type { DrawerProps, RadioChangeEvent } from '@sue/design-web-vue'
+import type { DrawerProps, RadioChangeEvent } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)

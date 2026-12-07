@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Card, Flex } from '@sue/design-web-react';
+import { Button, Card, Flex } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
 
 const cardStyle: React.CSSProperties = {

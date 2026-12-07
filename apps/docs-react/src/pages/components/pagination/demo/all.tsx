@@ -1,5 +1,5 @@
 import React from 'react';
-import { Pagination } from '@sue/design-web-react';
+import { Pagination } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Pagination

@@ -1,7 +1,7 @@
 import { Headset, MessageSquare } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { FloatButton, Switch } from '@sue/design-web-react';
+import { FloatButton, Switch } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [open, setOpen] = useState<boolean>(true);

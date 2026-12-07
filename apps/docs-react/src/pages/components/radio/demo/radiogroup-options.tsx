@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import type { RadioChangeEvent } from '@sue/design-web-react';
-import { Radio } from '@sue/design-web-react';
-import type { CheckboxGroupProps } from '@sue/design-web-react/checkbox';
+import type { RadioChangeEvent } from '@w-sue/design-web-react';
+import { Radio } from '@w-sue/design-web-react';
+import type { CheckboxGroupProps } from '@w-sue/design-web-react/checkbox';
 
 const plainOptions: CheckboxGroupProps<string>['options'] = ['Apple', 'Pear', 'Orange'];
 

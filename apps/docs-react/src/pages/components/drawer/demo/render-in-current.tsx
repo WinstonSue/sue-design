@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Drawer, theme } from '@sue/design-web-react';
+import { Button, Drawer, theme } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const { token } = theme.useToken();

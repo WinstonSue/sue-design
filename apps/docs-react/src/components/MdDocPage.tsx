@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { useMemo } from 'react'
-import { Anchor } from '@sue/design-web-react'
+import { Anchor } from '@w-sue/design-web-react'
 import { SpecTokens } from './SpecTokens'
 import { CodeDemo } from './CodeDemo'
 import { ComponentTokenTable } from './ComponentTokenTable'
@@ -23,8 +23,8 @@ const INSTALL_RE = /<InstallDependencies\b([^>]*)>([\s\S]*?)<\/InstallDependenci
 
 function parseAttrs(attrStr: string): Record<string, string> {
   const attrs: Record<string, string> = {}
-  attrStr.replace(/(\w+)=("([^"]*)"|'([^']*)')/g, (_, key, _q, v1, v2) => {
-    attrs[key] = v1 ?? v2 ?? ''
+  attrStr.replace(/([\w-]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))?/g, (_, key, doubleQuoted, singleQuoted, unquoted) => {
+    attrs[key] = doubleQuoted ?? singleQuoted ?? unquoted ?? ''
     return ''
   })
   return attrs
@@ -184,6 +184,7 @@ export function MdDocPage(props: {
   headers?: DocHeaderItem[]
 }) {
   const { html, title, frontmatter, headers = [] } = props
+  const description = typeof frontmatter.description === 'string' ? frontmatter.description : ''
   const subtitle = typeof frontmatter.subtitle === 'string' ? frontmatter.subtitle : ''
   const nodes = useMemo(() => renderHtmlChunk(html, title || 'doc'), [html, title])
   const anchorItems = useMemo(() => toAnchorItems(headers), [headers])
@@ -193,6 +194,7 @@ export function MdDocPage(props: {
       <header className="docs-react-doc-header">
         <h1>{title}</h1>
         {subtitle ? <p className="docs-react-doc-subtitle">{subtitle}</p> : null}
+        {description ? <p className="docs-react-doc-description">{description}</p> : null}
       </header>
       {nodes}
       {anchorItems.length
@@ -209,7 +211,7 @@ function DocToc(props: { items: ReturnType<typeof toAnchorItems> }) {
     <aside className="docs-react-toc">
       <Anchor
         affix={false}
-        offsetTop={80}
+        offsetTop={88}
         items={props.items}
       />
     </aside>

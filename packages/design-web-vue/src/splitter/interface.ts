@@ -50,6 +50,9 @@ export type SplitterStylesType = SemanticStylesType<
   { dragger?: CSSProperties | DraggerSemanticStyles }
 >
 
+import type { SplitterDraggerAccessibility } from '../../../design-web-shared/src/splitterAccessibility'
+export type { SplitterDraggerAccessibility, SplitterDraggerInfo } from '../../../design-web-shared/src/splitterAccessibility'
+
 export interface SplitterProps extends ComponentBaseProps {
   classes?: SplitterClassNamesType
   styles?: SplitterStylesType
@@ -65,6 +68,7 @@ export interface SplitterProps extends ComponentBaseProps {
       end?: VueNode
     }
   }
+  draggerAccessibility?: SplitterDraggerAccessibility
   onDraggerDoubleClick?: (index: number) => void
   onResizeStart?: (sizes: number[]) => void
   onResize?: (sizes: number[]) => void
@@ -89,6 +93,7 @@ export interface SplitterSlots {
 }
 
 export interface PanelProps {
+  id?: string
   class?: string
   style?: CSSProperties
   min?: number | string

@@ -7,7 +7,7 @@ Use form inside modal.
 </docs>
 
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, ref, shallowRef } from 'vue'
 
 interface Values {

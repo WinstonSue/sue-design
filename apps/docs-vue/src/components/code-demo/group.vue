@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { VNode } from 'vue'
 import type { DocPage } from '@/composables/doc-page.ts'
-import { filterEmpty } from '@sue/design-web-vue/_util/core/props-util'
-import { computed, inject, onMounted, onUnmounted, ref, useSlots } from 'vue'
+import { filterEmpty } from '@w-sue/design-web-vue/_util/core/props-util'
+import { Comment, Text, computed, inject, onMounted, onUnmounted, ref, useSlots } from 'vue'
 
 defineOptions({
   name: 'DemoGroup',
@@ -17,7 +17,7 @@ const pageInfo = inject<DocPage | null>('__pageInfo__', null)
 const containerRef = ref<HTMLElement>()
 
 // 配置
-const gap = 8
+const gap = 24
 const minColumnWidth = 420 // 每列最小宽度，低于此值会减少列数
 
 const configuredCols = computed(() => {
@@ -38,7 +38,7 @@ const actualCols = computed(() => {
     return configured
 
   // 计算当前宽度能容纳的最大列数
-  // 公式：(containerWidth + gap) / (minColumnWidth + gap)
+  // CSS gap only occupies space between columns.
   const maxPossibleCols = Math.floor((containerWidth.value + gap) / (minColumnWidth + gap))
 
   // 取配置列数和可容纳列数的较小值，至少为 1
@@ -135,17 +135,17 @@ onUnmounted(() => {
 <style lang="less" scoped>
 .sue-doc-demo-group {
   display: flex;
-  margin: calc(var(--gap) * -1);
-  margin-bottom: 24px;
+  gap: var(--gap);
+  margin: 0 0 24px;
 }
 
 .sue-doc-demo-column {
   flex: 1;
-  padding: var(--gap);
+  min-width: 0;
   width: 0; // 配合 flex: 1 确保等宽
 
   :deep(> *) {
-    margin-bottom: calc(var(--gap) * 2);
+    margin-bottom: var(--gap);
 
     &:last-child {
       margin-bottom: 0;

@@ -80,7 +80,11 @@ export default function useResize(
     }
     const mergedIndex = confirmedIndex ?? movingIndex.value?.index ?? index
 
-    const numSizes = [...cacheSizes.value]
+    return resizePair(cacheSizes.value, mergedIndex, offset)
+  }
+
+  function resizePair(sizes: number[], mergedIndex: number, offset: number) {
+    const numSizes = [...sizes]
     const nextIndex = mergedIndex + 1
 
     // Get boundary
@@ -113,6 +117,9 @@ export default function useResize(
 
     return numSizes
   }
+
+  const onKeyboardResize = (index: number, offset: number) =>
+    resizePair(getPxSizes(), index, offset)
 
   const onOffsetEnd = () => {
     movingIndex.value = null
@@ -175,5 +182,5 @@ export default function useResize(
 
   const movingIndexValue = computed(() => movingIndex.value?.index)
 
-  return [onOffsetStart, onOffsetUpdate, onOffsetEnd, onCollapse, movingIndexValue] as const
+  return [onOffsetStart, onOffsetUpdate, onOffsetEnd, onCollapse, movingIndexValue, onKeyboardResize] as const
 }

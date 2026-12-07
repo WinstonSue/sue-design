@@ -1,5 +1,5 @@
 import React from 'react'
-import { Tag, useBreakpoint } from '@sue/design-web-react'
+import { Tag, useBreakpoint } from '@w-sue/design-web-react'
 
 const App: React.FC = () => {
   const screens = useBreakpoint()

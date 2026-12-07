@@ -1,6 +1,6 @@
 import React from 'react';
-import { Tree } from '@sue/design-web-react';
-import type { GetProps, TreeDataNode } from '@sue/design-web-react';
+import { Tree } from '@w-sue/design-web-react';
+import type { GetProps, TreeDataNode } from '@w-sue/design-web-react';
 
 type DirectoryTreeProps = GetProps<typeof Tree.DirectoryTree>;
 

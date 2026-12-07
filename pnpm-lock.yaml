@@ -216,9 +216,6 @@ importers:
       '@types/node':
         specifier: ^20.12.7
         version: 20.19.41
-      '@ylib/code-task-manager':
-        specifier: ^1.0.6
-        version: 1.0.6
       tinyglobby:
         specifier: ^0.2.17
         version: 0.2.17
@@ -261,10 +258,10 @@ importers:
       '@rc-component/virtual-list':
         specifier: ^1.4.0
         version: 1.4.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@sue/design-spec':
+      '@w-sue/design-spec':
         specifier: workspace:^
         version: link:../../packages/design-spec
-      '@sue/design-web-react':
+      '@w-sue/design-web-react':
         specifier: workspace:^
         version: link:../../packages/design-web-react
       antd-img-crop:
@@ -415,16 +412,16 @@ importers:
       '@lucide/vue':
         specifier: catalog:prod
         version: 1.47.0(vue@3.5.38(typescript@5.9.3))
-      '@sue/cssinjs':
+      '@w-sue/cssinjs':
         specifier: workspace:^
         version: link:../../packages/cssinjs
-      '@sue/design-spec':
+      '@w-sue/design-spec':
         specifier: workspace:^
         version: link:../../packages/design-spec
-      '@sue/design-web-style':
+      '@w-sue/design-web-style':
         specifier: workspace:^
         version: link:../../packages/design-web-style
-      '@sue/design-web-vue':
+      '@w-sue/design-web-vue':
         specifier: workspace:^
         version: link:../../packages/design-web-vue
       '@vue/compiler-sfc':
@@ -664,6 +661,21 @@ importers:
         specifier: ^3.5.38
         version: 3.5.38(typescript@5.9.3)
 
+  packages/design-cli:
+    devDependencies:
+      tsup:
+        specifier: ^8.0.2
+        version: 8.5.1(jiti@2.7.0)(postcss@8.5.15)(tsx@4.22.3)(typescript@5.9.3)
+      tsx:
+        specifier: ^4.19.2
+        version: 4.22.3
+      typescript:
+        specifier: ^5.4.5
+        version: 5.9.3
+      vitest:
+        specifier: ^1.6.0
+        version: 1.6.1(@types/node@20.19.41)(jsdom@24.1.3)(less@4.6.4)(lightningcss@1.32.0)
+
   packages/design-spec:
     devDependencies:
       tsdown:
@@ -705,9 +717,6 @@ importers:
       '@babel/runtime':
         specifier: ^7.29.2
         version: 7.29.7
-      '@rc-component/context':
-        specifier: ^2.0.1
-        version: 2.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@rc-component/cascader':
         specifier: ~1.17.0
         version: 1.17.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -720,6 +729,9 @@ importers:
       '@rc-component/color-picker':
         specifier: ~3.1.1
         version: 3.1.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@rc-component/context':
+        specifier: ^2.0.1
+        version: 2.0.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@rc-component/dialog':
         specifier: ~1.10.0
         version: 1.10.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -819,7 +831,7 @@ importers:
       '@rc-component/virtual-list':
         specifier: ^1.0.1
         version: 1.4.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@sue/design-spec':
+      '@w-sue/design-spec':
         specifier: workspace:^
         version: link:../design-spec
       clsx:
@@ -940,20 +952,20 @@ importers:
 
   packages/design-web-scenarios:
     dependencies:
-      '@sue/design-web-react':
-        specifier: workspace:>=0.0.3-beta.1
+      '@w-sue/design-web-react':
+        specifier: '>=0.0.3-beta.1'
         version: link:../design-web-react
-      '@sue/design-web-vue':
-        specifier: workspace:>=0.0.3-beta.1
+      '@w-sue/design-web-vue':
+        specifier: '>=0.0.3-beta.1'
         version: link:../design-web-vue
 
   packages/design-web-skill:
     dependencies:
-      '@sue/design-web-react':
-        specifier: workspace:>=0.0.3-beta.1
+      '@w-sue/design-web-react':
+        specifier: '>=0.0.3-beta.1'
         version: link:../design-web-react
-      '@sue/design-web-vue':
-        specifier: workspace:>=0.0.3-beta.1
+      '@w-sue/design-web-vue':
+        specifier: '>=0.0.3-beta.1'
         version: link:../design-web-vue
     devDependencies:
       tsx:
@@ -965,10 +977,10 @@ importers:
 
   packages/design-web-style:
     dependencies:
-      '@sue/cssinjs':
+      '@w-sue/cssinjs':
         specifier: workspace:^
         version: link:../cssinjs
-      '@sue/design-web-vue':
+      '@w-sue/design-web-vue':
         specifier: workspace:^
         version: link:../design-web-vue
       vue:
@@ -986,10 +998,10 @@ importers:
       '@lucide/vue':
         specifier: catalog:prod
         version: 1.47.0(vue@3.5.38(typescript@5.9.3))
-      '@sue/cssinjs':
+      '@w-sue/cssinjs':
         specifier: workspace:^
         version: link:../cssinjs
-      '@sue/design-spec':
+      '@w-sue/design-spec':
         specifier: workspace:^
         version: link:../design-spec
       '@vueuse/core':
@@ -3561,11 +3573,6 @@ packages:
     resolution: {integrity: sha512-bZpge9eSXwa4ToSiqJ7j6KRwhAsneMFoSz3LMWKQDkqimm3D/tbFlrklrs/IOqC8tEcYmXQZJ6N0UrjhBirVCg==}
     peerDependencies:
       vue: ^3.5.0
-
-  '@ylib/code-task-manager@1.0.6':
-    resolution: {integrity: sha512-0cv0+hXDqtoj/ylKT468MR+V3Ux2sM5SmDNDuAXru7uGgbrpSvRflUmZW7AIzOx3n+ODcTozIA7JxPlzIQc4xA==, tarball: https://packages.aliyun.com/6141c43fdd62cdb60fbbdbda/npm/npm-registry/@ylib/code-task-manager/-/@ylib/code-task-manager-1.0.6.tgz}
-    engines: {node: '>=18'}
-    hasBin: true
 
   abbrev@2.0.0:
     resolution: {integrity: sha512-6/mh1E2u2YgEsCHdY0Yx5oW+61gZU+1vXaoiHHrpKeuRNNgFvS+/jrwHiQhB5apAf5oB7UB7E19ol2R2LKH8hQ==}
@@ -8282,10 +8289,6 @@ snapshots:
   '@vueuse/shared@14.3.0(vue@3.5.38(typescript@5.9.3))':
     dependencies:
       vue: 3.5.38(typescript@5.9.3)
-
-  '@ylib/code-task-manager@1.0.6':
-    dependencies:
-      tinyglobby: 0.2.17
 
   abbrev@2.0.0: {}
 

@@ -1,10 +1,11 @@
 <script setup lang="ts">
 
-import { Check, Copy as CopyIcon, Pencil, Zap } from '@lucide/vue'
+import { Check, Copy as CopyIcon, Zap } from '@lucide/vue'
 import { aquaBlue, atomDark } from '@codesandbox/sandpack-themes'
 import { useClipboard, useDebounceFn } from '@vueuse/core'
 import { SandpackProvider } from 'sandpack-vue3'
 import demos from 'virtual:demos'
+import type { CSSProperties } from 'vue'
 import { computed, defineAsyncComponent, markRaw, shallowRef, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import CodeEditorBridge from '@/components/code-demo/code-editor-bridge.vue'
@@ -156,7 +157,7 @@ const titleRef = shallowRef<HTMLElement>()
 
 function handleStackBlitz() {
   if (activeSourceCode.value) {
-    const title = `${titleRef.value?.textContent || 'Sue Design Demo'} - @sue/design-web-vue@${antdvPkg.version}`
+    const title = `${titleRef.value?.textContent || 'Sue Design Demo'} - @w-sue/design-web-vue@${antdvPkg.version}`
     openStackBlitz(title, activeSourceCode.value)
   }
 }
@@ -168,9 +169,7 @@ const demoStyle = computed(() => {
     styles.overflow = 'hidden'
   }
   if (background) {
-    if (background === 'grey') {
-      styles.backgroundColor = 'var(--sue-color-bg-layout)'
-    }
+    styles.backgroundColor = background === 'grey' ? 'var(--docs-bg)' : background
   }
   return styles
 })
@@ -187,6 +186,7 @@ const cls = computed(() => {
   if (active.value) {
     cls.push('border-primary')
   }
+  if (compact) cls.push('sue-doc-demo-box-compact')
   if (simplify) {
     cls.push('sue-doc-demo-box-simplify')
   }
@@ -201,7 +201,7 @@ const cls = computed(() => {
 <template>
   <section v-if="!hidden" :id="id" class="sue-doc-demo-box border-solid border-color-split border-1px" :class="cls">
     <template v-if="simplify">
-      <section class="vp-raw sue-doc-demo-box-demo">
+      <section class="vp-raw sue-doc-demo-box-demo" :style="demoStyle">
         <component :is="component" v-if="demo?.component" />
       </section>
     </template>
@@ -228,29 +228,31 @@ const cls = computed(() => {
           <a ref="titleRef" :href="`#${id}`" @click="handleScroll">
             <slot />
           </a>
-          <a target="_blank" rel="noopener norreferrer" class="ml-xs sue-doc-demo-box-title-edit">
-            <Pencil class="color-text-tertiary" size="1em" />
-          </a>
         </div>
         <div v-if="description" class="pt-18px pb-24px px-12px sue-doc-demo-box-meta-description">
           <div v-html="description" />
         </div>
         <sue-flex class="sue-doc-demo-box-actions " wrap gap="middle">
-          <a class="sue-doc-demo-box-code-action" @click="handleStackBlitz">
+          <button type="button" class="sue-doc-demo-box-code-action" :aria-label="t('ui.codeDemo.action.stackblitz')" @click="handleStackBlitz">
             <sue-tooltip :title="t('ui.codeDemo.action.stackblitz')">
-              <Zap size="1em" />
+              <Zap :size="16" />
             </sue-tooltip>
-          </a>
-          <a class="sue-doc-demo-box-code-action" :href="`/~demos/${id}`" target="_blank" rel="noopener norreferrer">
+          </button>
+          <a class="sue-doc-demo-box-code-action" :aria-label="t('ui.codeDemo.action.externalLink')" :href="`/~demos/${id}`" target="_blank" rel="noopener norreferrer">
             <sue-tooltip :title="t('ui.codeDemo.action.externalLink')">
               <ExternalLink />
             </sue-tooltip>
           </a>
-          <div class="sue-doc-demo-box-expand-icon sue-doc-demo-box-code-action" @click="handleShowCode">
+          <button type="button" class="sue-doc-demo-box-code-action" :aria-label="t(`ui.codeDemo.action.${copied ? 'copied' : 'copy'}`)" @click="copy()">
+            <sue-tooltip :title="t(`ui.codeDemo.action.${copied ? 'copied' : 'copy'}`)">
+              <Check v-if="copied" :size="16" /><CopyIcon v-else :size="16" />
+            </sue-tooltip>
+          </button>
+          <button type="button" class="sue-doc-demo-box-expand-icon sue-doc-demo-box-code-action" :aria-label="t(`ui.codeDemo.action.${showCode ? 'expandedCode' : 'expandCode'}`)" :aria-expanded="showCode" @click="handleShowCode">
             <sue-tooltip :title="t(`ui.codeDemo.action.${showCode ? 'expandedCode' : 'expandCode'}`)">
               <ExpandIcon :expanded="showCode" />
             </sue-tooltip>
-          </div>
+          </button>
         </sue-flex>
       </section>
       <!-- Code editor (only when expanded) -->
@@ -267,10 +269,10 @@ const cls = computed(() => {
         </div>
         <div class="sue-doc-demo-box-code">
           <sue-tooltip :title="t(`ui.codeDemo.action.${copied ? 'copied' : 'copy'}`)">
-            <div class="sue-doc-demo-box-code-copy" :class="copied ? 'sue-doc-demo-box-code-copied' : ''" @click="copy()">
-              <CopyIcon v-if="!copied" size="1em" />
-              <Check v-else size="1em" />
-            </div>
+            <button type="button" :aria-label="t('ui.codeDemo.action.copy')" class="sue-doc-demo-box-code-copy" :class="copied ? 'sue-doc-demo-box-code-copied' : ''" @click="copy()">
+              <CopyIcon v-if="!copied" :size="16" />
+              <Check v-else :size="16" />
+            </button>
           </sue-tooltip>
           <SandpackProvider
             template="vite-vue-ts"
@@ -285,10 +287,10 @@ const cls = computed(() => {
           </SandpackProvider>
         </div>
         <!-- Collapse button at bottom -->
-        <div class="sue-doc-demo-box-collapse-btn" @click="handleShowCode">
+        <button type="button" class="sue-doc-demo-box-collapse-btn" @click="handleShowCode">
           <ExpandIcon :expanded="showCode" />
           <span>{{ t('ui.codeDemo.action.expandedCode') }}</span>
-        </div>
+        </button>
       </template>
     </template>
   </section>
@@ -373,7 +375,8 @@ const cls = computed(() => {
     transition: background-color 0.4s;
 
     a {
-      @apply color-text! decoration-none! font-500! text-16px!;
+      color: inherit;
+      text-decoration: none;
     }
 
     &-edit {
@@ -421,6 +424,9 @@ const cls = computed(() => {
     justify-content: center;
     gap: 6px;
     padding: 10px 0;
+    width: 100%;
+    border: 0;
+    font-family: inherit;
     border-top: 1px dashed var(--sue-color-split);
     cursor: pointer;
     color: var(--sue-color-text-secondary);

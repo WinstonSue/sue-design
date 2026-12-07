@@ -338,7 +338,7 @@ const DrawerPopup = defineComponent<DrawerPopupProps>(
       const containerStyle: CSSProperties = {
         ...rootStyle,
       }
-      if (zIndex) {
+      if (zIndex !== undefined) {
         containerStyle.zIndex = zIndex
       }
 

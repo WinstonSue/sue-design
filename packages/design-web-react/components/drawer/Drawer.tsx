@@ -12,7 +12,7 @@ import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
 import { isNumber } from '../_util/is';
 import { getTransitionName } from '../_util/motion';
 import { devUseWarning } from '../_util/warning';
-import zIndexContext from '../_util/zindexContext';
+import { OverlayLayerProvider } from '../_util/overlayLayer';
 import { ConfigContext } from '../config-provider';
 import { useComponentConfig } from '../config-provider/context';
 import { usePanelRef } from '../watermark/context';
@@ -175,10 +175,11 @@ const Drawer: React.FC<DrawerProps> & {
   // ============================ Refs ============================
   // Select `ant-drawer-content` by `panelRef`
   const innerPanelRef = usePanelRef();
-  const mergedPanelRef = composeRef(panelRef, innerPanelRef) as React.Ref<HTMLDivElement>;
+  const mergedPanelRef = composeRef(panelRef, innerPanelRef, (node: HTMLDivElement | null) => { if (node) contextZIndex.element = node; }) as React.Ref<HTMLDivElement>;
 
   // =========================== zIndex ===========================
-  const [zIndex, contextZIndex] = useZIndex('Drawer', rest.zIndex);
+  const [zIndex, contextZIndex, layer] = useZIndex('Drawer', rest.zIndex, !!open, event => { if (props.keyboard !== false) onClose?.(event as any); });
+  const closingGeneration = contextZIndex.generation;
 
   // ============================ Mask ============================
   const [mergedMask, maskBlurClassName, mergedMaskClosable] = useMergedMask(
@@ -237,9 +238,11 @@ const Drawer: React.FC<DrawerProps> & {
     }
   }
 
+  contextZIndex.options.trap = mergedFocusable.trap;
+  contextZIndex.options.restore = mergedFocusable.focusTriggerAfterClose;
   return (
     <ContextIsolator form space>
-      <zIndexContext.Provider value={contextZIndex}>
+      <OverlayLayerProvider session={contextZIndex}>
         <RcDrawer
           prefixCls={prefixCls}
           onClose={onClose}
@@ -258,7 +261,7 @@ const Drawer: React.FC<DrawerProps> & {
             wrapper: mergedStyles.wrapper,
             dragger: mergedStyles.dragger,
           }}
-          open={open}
+          open={open && layer.allowed}
           mask={mergedMask}
           maskClosable={mergedMaskClosable}
           push={push}
@@ -269,15 +272,15 @@ const Drawer: React.FC<DrawerProps> & {
           className={clsx(contextClassName, className)}
           rootClassName={drawerClassName}
           getContainer={getContainer}
-          afterOpenChange={afterOpenChange}
+          afterOpenChange={visible => { if (!visible && (closingGeneration !== contextZIndex.generation || contextZIndex.options.open)) return; layer.afterOpenChange(visible, closingGeneration); afterOpenChange?.(visible); }}
           panelRef={mergedPanelRef}
           zIndex={zIndex}
           {...(resizable ? { resizable } : {})}
           aria-labelledby={ariaLabelledby ?? ariaId}
           destroyOnHidden={destroyOnHidden}
           // Focusable
-          focusTriggerAfterClose={mergedFocusable.focusTriggerAfterClose}
-          focusTrap={mergedFocusable.trap}
+          focusTriggerAfterClose={false}
+          focusTrap={false}
         >
           <DrawerPanel
             prefixCls={prefixCls}
@@ -287,7 +290,7 @@ const Drawer: React.FC<DrawerProps> & {
             onClose={onClose}
           />
         </RcDrawer>
-      </zIndexContext.Provider>
+      </OverlayLayerProvider>
     </ContextIsolator>
   );
 };

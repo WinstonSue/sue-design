@@ -8,9 +8,9 @@
 
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadProps } from '@w-sue/design-web-vue'
 
-import { message, Upload } from '@sue/design-web-vue'
+import { message, Upload } from '@w-sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   const isPng = file.type === 'image/png'

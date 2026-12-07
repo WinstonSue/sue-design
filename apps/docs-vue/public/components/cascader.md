@@ -12,7 +12,7 @@
 Select multiple options. Disable the `checkbox` by adding the `disableCheckbox` property and selecting a specific item. The style of the disable can be modified by the className.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string | number
@@ -76,8 +76,8 @@ const onChange: CascaderEmits['change'] = (value) => {
 Shows a selected item in a box using `showCheckedStrategy`.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
-import { Cascader } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
+import { Cascader } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const SHOW_CHILD = Cascader.SHOW_CHILD
@@ -161,7 +161,7 @@ const value1 = shallowRef([['bamboo']])
 Cascade selection box of different sizes.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -333,7 +333,7 @@ Search and select options directly.
 > Now, `Cascader[showSearch]` doesn't support search on server, more info [#5547]
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -410,7 +410,7 @@ Load options lazily with `loadData`.
 > Note: `loadData` cannot work with `showSearch`.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface Option {
@@ -471,7 +471,7 @@ function loadData(selectedOptions: Option[]) {
 Custom field names.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   code: string
@@ -533,7 +533,7 @@ Use `prefix` to customize the prefix content, use `suffixIcon` to customize the 
 ```vue
 <script setup lang="ts">
 import { Smile } from '@lucide/vue'
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -788,7 +788,7 @@ Add status to Cascader with `status`, which could be `error` or `warning`.
 You can customize the [semantic dom](#semantic-dom) style of Cascader by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits, CascaderProps } from '@sue/design-web-vue'
+import type { CascaderEmits, CascaderProps } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -901,7 +901,7 @@ const onChange: CascaderEmits['change'] = (value) => {
 Used for inline view case.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface Option {

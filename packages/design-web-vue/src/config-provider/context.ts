@@ -1,4 +1,4 @@
-import type { DerivativeFunc } from '@sue/cssinjs'
+import type { DerivativeFunc } from '@w-sue/cssinjs'
 import type { CSSProperties, InjectionKey, Ref } from 'vue'
 import type { MaskType } from '../_util/hooks'
 import type { AnyObject, VueNode } from '../_util/type.ts'
@@ -178,9 +178,9 @@ export interface ThemeConfig {
    * @since 6.0.0
    * @example
    * ```tsx
-   * import { ConfigProvider } from '@sue/design-web-vue';
-   * import '@sue/design-spec/reset.css';
-   * import '@sue/design-web-vue/dist/sue.css';
+   * import { ConfigProvider } from '@w-sue/design-web-vue';
+   * import '@w-sue/design-spec/reset.css';
+   * import '@w-sue/design-web-vue/dist/sue.css';
    *
    * const Demo = () => (
    *   <ConfigProvider theme={{ zeroRuntime: true }}>

@@ -8,9 +8,9 @@ A button is on the left, and a related functional menu is on the right. You can 
 
 <script setup lang="ts">
 import { ChevronDown, Ellipsis, User } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 

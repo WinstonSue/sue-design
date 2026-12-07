@@ -1,6 +1,6 @@
 import React from 'react';
-import { ColorPicker, Flex, Space } from '@sue/design-web-react';
-import type { ColorPickerProps, GetProp } from '@sue/design-web-react';
+import { ColorPicker, Flex, Space } from '@w-sue/design-web-react';
+import type { ColorPickerProps, GetProp } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

@@ -15,7 +15,7 @@ Select different settings to see the result.
 
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 

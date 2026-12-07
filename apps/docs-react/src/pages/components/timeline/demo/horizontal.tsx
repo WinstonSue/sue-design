@@ -1,6 +1,6 @@
 import React from 'react';
-import { Divider, Flex, Timeline } from '@sue/design-web-react';
-import type { TimelineProps } from '@sue/design-web-react';
+import { Divider, Flex, Timeline } from '@w-sue/design-web-react';
+import type { TimelineProps } from '@w-sue/design-web-react';
 
 const sharedProps: TimelineProps = {
   orientation: 'horizontal',

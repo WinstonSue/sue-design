@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, useDrawer } from '@sue/design-web-react';
+import { Button, useDrawer } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [drawer, contextHolder] = useDrawer();

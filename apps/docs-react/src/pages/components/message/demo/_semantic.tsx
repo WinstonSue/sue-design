@@ -1,5 +1,5 @@
 import React from 'react';
-import { message } from '@sue/design-web-react';
+import { message } from '@w-sue/design-web-react';
 
 import SemanticPreview from '@/components/SemanticPreview';
 import useLocale from '@/hooks/useLocale';

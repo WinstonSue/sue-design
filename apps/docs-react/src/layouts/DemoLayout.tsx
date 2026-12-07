@@ -1,4 +1,4 @@
-import { theme } from '@sue/design-web-react'
+import { theme } from '@w-sue/design-web-react'
 import DemoStandalone from '@/pages/DemoStandalone'
 
 export default function DemoLayout() {

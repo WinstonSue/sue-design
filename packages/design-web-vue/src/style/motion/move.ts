@@ -1,7 +1,7 @@
-import type { CSSInterpolation } from '@sue/cssinjs'
+import type { CSSInterpolation } from '@w-sue/cssinjs'
 import type { AliasToken, TokenWithCommonCls } from '../../theme/internal'
 
-import { Keyframes } from '@sue/cssinjs'
+import { Keyframes } from '@w-sue/cssinjs'
 import { initMotion } from './motion'
 
 export const moveDownIn = new Keyframes('antMoveDownIn', {

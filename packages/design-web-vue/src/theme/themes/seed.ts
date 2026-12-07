@@ -19,7 +19,7 @@ export const defaultPresetColors: PresetColorType = {
 const seedToken: SeedToken = {
   // preset color palettes (package-local; not part of design-spec seedTokens)
   ...defaultPresetColors,
-  // SSOT: @sue/design-spec seedTokens (@generated seedTokens.generated.ts)
+  // SSOT: @w-sue/design-spec seedTokens (@generated seedTokens.generated.ts)
   ...specSeedTokens,
 }
 

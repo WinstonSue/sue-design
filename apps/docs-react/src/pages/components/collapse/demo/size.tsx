@@ -1,5 +1,5 @@
 import React from 'react';
-import { Collapse, Divider } from '@sue/design-web-react';
+import { Collapse, Divider } from '@w-sue/design-web-react';
 
 const text = `
   A dog is a type of domesticated animal.

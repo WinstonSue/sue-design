@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Tree } from '@sue/design-web-react';
-import type { GetProp, TreeProps } from '@sue/design-web-react';
+import { Flex, Tree } from '@w-sue/design-web-react';
+import type { GetProp, TreeProps } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

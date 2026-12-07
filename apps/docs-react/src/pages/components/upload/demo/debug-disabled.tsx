@@ -1,8 +1,8 @@
 import { Inbox, Plus, Upload as UploadIcon } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Space, Upload } from '@sue/design-web-react';
-import type { UploadFile } from '@sue/design-web-react';
+import { Button, Space, Upload } from '@w-sue/design-web-react';
+import type { UploadFile } from '@w-sue/design-web-react';
 
 const { Dragger } = Upload;
 

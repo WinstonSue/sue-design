@@ -32,6 +32,15 @@ To increase the information viewing and searching efficiency. To raise the conve
   </div>
 </div>
 
+## Implementation rules {#implementation}
+
+- Start with the object's title and identifying context. Follow with the facts, status, or conclusion most relevant to the user's task, and the available next action. Keep that reading order on narrow screens.
+- For information lookup, prioritize frequently used fields and related material. Use Descriptions for structured attributes.
+- For decisions and actions, lead with the reasons, requirements and limits that affect the next step. Show the conclusion and next action when available, the stage while processing, or the cause and available recovery when failed.
+- Use a flat layout for small sets of information. Group complex, independent material or use Tabs, with the view closest to the current task selected by default. Apply the panel spacing rule when using Tabs.
+- Put execution history, diagnostics and seldom-used metadata in the relevant secondary area. Keep information that affects the user's decision in the main area.
+- For document reading or review, give the document a readable line length before allocating supporting space to sources, comments, or change history. Align related labels and fields. Put an AI marker next to a provided AI summary. Check object title, state, and the active region with a long document and a narrow viewport.
+
 ## Typical Templates
 
 ### Basic Layouts

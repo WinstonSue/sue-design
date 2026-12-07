@@ -10,9 +10,9 @@ import type {
   PresetColorType,
   SeedToken,
 } from './interface'
-import { genCalc as calc, useStyleRegister } from '@sue/cssinjs'
+import { genCalc as calc, useStyleRegister } from '@w-sue/cssinjs'
 
-import { mergeToken, statistic, statisticToken } from '@sue/cssinjs/cssinjs-utils'
+import { mergeToken, statistic, statisticToken } from '@w-sue/cssinjs/cssinjs-utils'
 import { PresetColors } from './interface'
 import { getLineHeight } from './themes/shared/genFontSizes'
 import useToken from './useToken'
@@ -22,7 +22,7 @@ import useResetIconStyle from './util/useResetIconStyle'
 
 export { defaultConfig } from './context'
 
-export type { CSSUtil, TokenWithCommonCls } from '@sue/cssinjs/cssinjs-utils'
+export type { CSSUtil, TokenWithCommonCls } from '@w-sue/cssinjs/cssinjs-utils'
 export {
   calc,
   // generators

@@ -5,9 +5,9 @@ import type { TransformAction, TransformType } from '../hooks/useImageTransform'
 import type { ImgInfo } from '../Image'
 import type { FooterSemanticName } from './Footer'
 import Portal from '../../../modal/portal'
+import { OverlayLayerProvider, useOverlayLayer } from '../../../_util/overlayLayer'
 import { clsx } from '../../../_util/core'
 import canUseDom from '../../../_util/core/Dom/canUseDom'
-import { useLockFocus } from '../../../_util/core/Dom/focus'
 import { KeyCodeStr } from '../../../_util/core/KeyCode'
 import { getTransitionProps } from '../../../_util/core/utils/transition'
 import { computed, defineComponent, nextTick, shallowRef, Transition, watch, watchEffect } from 'vue'
@@ -323,6 +323,14 @@ const Preview = defineComponent<PreviewProps>(
       })
     })
 
+    const layer = useOverlayLayer({
+      kind: 'scope',
+      trap: computed(() => props.focusTrap !== false),
+      open: computed(() => !!props.open),
+      zIndex: computed(() => props.zIndex ?? props.styles?.root?.zIndex),
+      onEscape: () => props.onClose?.(),
+    })
+
     // ======================= Lock Scroll ========================
     const animatedVisible = shallowRef(props?.open ?? false)
     watch(() => props.open, (open) => {
@@ -339,8 +347,10 @@ const Preview = defineComponent<PreviewProps>(
       }
     })
 
-    const onVisibleChanged = (nextVisible: boolean) => {
+    const onVisibleChanged = (nextVisible: boolean, generation: number) => {
+      if (generation !== layer.generation || (!nextVisible && layer.open.value)) return
       if (!nextVisible) {
+        layer.release(generation)
         animatedVisible.value = false
         portalRender.value = false
         triggerRef.value?.focus?.()
@@ -357,18 +367,17 @@ const Preview = defineComponent<PreviewProps>(
       fallback: computed(() => props.fallback),
     })
     // =========================== Focus ============================
-    const focusTrap = computed(() => props.focusTrap ?? true)
-    useLockFocus(computed(() => !!(focusTrap.value && props.open && portalRender.value)), () => wrapperRef.value)
+    watch(wrapperRef, node => { if (node) layer.session.element = node })
 
     // ========================== Render ==========================
     return () => {
+      const closingGeneration = layer.generation
       const {
         prefixCls,
         rootClassName,
         src,
         alt,
         imageInfo,
-        open,
         closeIcon,
         getContainer,
         current = 0,
@@ -381,7 +390,6 @@ const Preview = defineComponent<PreviewProps>(
         classNames = {},
         styles = {},
         mousePosition,
-        zIndex,
         icons = {},
         movable = true,
         maskClosable = true,
@@ -430,9 +438,7 @@ const Preview = defineComponent<PreviewProps>(
         ...(styles.root ?? {}),
         ...(attrs as any).style,
       }
-      if (zIndex) {
-        mergedRootStyle.zIndex = zIndex
-      }
+      mergedRootStyle.zIndex = layer.zIndex.value
 
       const mergedRootCls = clsx(
         prefixCls,
@@ -444,10 +450,11 @@ const Preview = defineComponent<PreviewProps>(
         },
       )
 
+      const open = layer.open.value
       const transitionProps = getTransitionProps(motionName)
 
       return (
-        <Portal
+        <OverlayLayerProvider value={layer}><Portal
           open={open || animatedVisible.value || portalRender.value}
           getContainer={getContainer}
           autoLock={open || animatedVisible.value}
@@ -459,8 +466,8 @@ const Preview = defineComponent<PreviewProps>(
         >
           <Transition
             {...transitionProps}
-            onAfterEnter={() => onVisibleChanged(true)}
-            onAfterLeave={() => onVisibleChanged(false)}
+            onAfterEnter={() => onVisibleChanged(true, closingGeneration)}
+            onAfterLeave={() => onVisibleChanged(false, closingGeneration)}
           >
             {() => {
               if (!(portalRender.value && open)) {
@@ -547,7 +554,7 @@ const Preview = defineComponent<PreviewProps>(
               )
             }}
           </Transition>
-        </Portal>
+        </Portal></OverlayLayerProvider>
       )
     }
   },

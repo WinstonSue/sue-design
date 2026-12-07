@@ -1,5 +1,5 @@
 import React from 'react';
-import { Watermark } from '@sue/design-web-react';
+import { Watermark } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Watermark

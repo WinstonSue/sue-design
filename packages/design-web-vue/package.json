@@ -1,7 +1,7 @@
 {
-  "name": "@sue/design-web-vue",
+  "name": "@w-sue/design-web-vue",
   "type": "module",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Sue Design Vue3 Component Library",
   "author": {
     "email": "aibayanyu@gamil.com",
@@ -183,14 +183,14 @@
     "build:token": "run-p build:token-meta build:token-statistic",
     "build:style": "cross-env NODE_ENV=production  tsx ./scripts/style/build-style.ts",
     "prepublish": "pnpm build",
-    "bump": "bumpp --commit \"chore(release): @sue/design-web-vue %s\" --push --tag \"@sue/design-web-vue@%s\""
+    "bump": "bumpp --commit \"chore(release): @w-sue/design-web-vue %s\" --push --tag \"@w-sue/design-web-vue@%s\""
   },
   "dependencies": {
     "@ant-design/colors": "^7.2.1",
     "@ant-design/fast-color": "^3.0.1",
     "@lucide/vue": "catalog:prod",
-    "@sue/cssinjs": "workspace:^",
-    "@sue/design-spec": "workspace:^",
+    "@w-sue/cssinjs": "workspace:^",
+    "@w-sue/design-spec": "workspace:^",
     "@vueuse/core": "^10.11.1",
     "dayjs": "^1.11.21",
     "es-toolkit": "^1.49.0",
@@ -249,5 +249,9 @@
     "moment": {
       "optional": true
     }
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
   }
 }

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Col, Divider, Row } from '@sue/design-web-react';
+import { Col, Divider, Row } from '@w-sue/design-web-react';
 
 const style: React.CSSProperties = {
   padding: '8px 0',

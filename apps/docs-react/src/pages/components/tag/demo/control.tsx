@@ -1,8 +1,8 @@
 import { Plus } from 'lucide-react'
 import React, { useEffect, useRef, useState } from 'react';
 ;
-import type { InputRef } from '@sue/design-web-react';
-import { Flex, Input, Tag, theme, Tooltip } from '@sue/design-web-react';
+import type { InputRef } from '@w-sue/design-web-react';
+import { Flex, Input, Tag, theme, Tooltip } from '@w-sue/design-web-react';
 
 const tagInputStyle: React.CSSProperties = {
   width: 64,

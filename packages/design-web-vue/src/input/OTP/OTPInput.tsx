@@ -61,11 +61,11 @@ const OTPInput = defineComponent<
       syncSelection()
     }
 
-    const { className, style, restAttrs } = getAttrStyleAndClass(attrs)
-    const restInputProps = omit(props, ['prefixCls', 'index', 'onChange', 'onActiveChange', 'mask'])
-    const maskValue = typeof props.mask === 'string' ? props.mask : props.value
-
-    return () => (
+    return () => {
+      const { className, style, restAttrs } = getAttrStyleAndClass(attrs)
+      const restInputProps = omit(props, ['prefixCls', 'index', 'onChange', 'onActiveChange', 'mask'])
+      const maskValue = typeof props.mask === 'string' ? props.mask : props.value
+      return (
       <span class={`${props.prefixCls}-input-wrapper`} role="presentation">
         {props.mask && props.value !== '' && props.value !== undefined && (
           <span class={`${props.prefixCls}-mask-icon`} aria-hidden="true">
@@ -93,7 +93,8 @@ const OTPInput = defineComponent<
           }}
         />
       </span>
-    )
+      )
+    }
   },
   {
     name: 'SueInputOTPInput',

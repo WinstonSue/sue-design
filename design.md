@@ -56,7 +56,7 @@
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│     设计规范 / Design Token（@sue/design-spec SSOT）         │
+│     设计规范 / Design Token（@w-sue/design-spec SSOT）         │
 │     tokens + reset.css + tokens.css                         │
 ├─────────────────────────────────────────────────────────────┤
 │ 第一层   基础组件层（design-web-vue / design-web-react）    │

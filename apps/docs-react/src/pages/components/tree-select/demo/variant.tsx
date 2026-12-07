@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, TreeSelect } from '@sue/design-web-react';
+import { Flex, TreeSelect } from '@w-sue/design-web-react';
 
 const style: React.CSSProperties = {
   width: '100%',

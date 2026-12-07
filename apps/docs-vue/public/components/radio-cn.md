@@ -87,7 +87,7 @@ function toggleDisabled() {
 ```vue
 <script setup lang="ts">
 import { ChartColumn, ChartLine, ChartPie, ChartScatter } from '@lucide/vue'
-import type { RadioOptionType } from '@sue/design-web-vue'
+import type { RadioOptionType } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -164,7 +164,7 @@ const val = shallowRef(1)
 `block` 属性将使 Radio.Group 撑满父容器。
 ```vue
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web-vue'
+import type { CheckboxOptionType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const options: CheckboxOptionType[] = [
@@ -198,7 +198,7 @@ const value = shallowRef('Apple')
 通过配置 `options` 参数来渲染单选框。也可通过 `optionType` 参数来设置 Radio 类型。
 ```vue
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web-vue'
+import type { CheckboxOptionType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const plainOptions = ['Apple', 'Pear', 'Orange']
@@ -289,7 +289,7 @@ const value = shallowRef('a')
 可以为 Radio.Group 配置 `name` 参数，为组合内的 input 元素赋予相同的 `name` 属性，使浏览器把 Radio.Group 下的 Radio 真正看作是一组（例如可以通过方向键始终**在同一组内**更改选项）。
 ```vue
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web-vue'
+import type { CheckboxOptionType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const options: CheckboxOptionType[] = [

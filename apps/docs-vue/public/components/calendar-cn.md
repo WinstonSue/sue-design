@@ -23,7 +23,7 @@ const value = shallowRef()
 一个复杂的应用示例，用 `cellRender` 自定义需要渲染的数据。
 ```vue
 <script setup lang="ts">
-import type { BadgeProps } from '@sue/design-web-vue'
+import type { BadgeProps } from '@w-sue/design-web-vue'
 
 function getListData(value: any) {
   let listData: { type: string, content: string }[] = [] // Specify the type of listData
@@ -112,9 +112,9 @@ function getMonthData(value: any) {
 用于嵌套在空间有限的容器中。
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web-vue'
+import type { CalendarProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -164,9 +164,9 @@ function onSelect(value: Dayjs) {
 展示农历、节气等信息。
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web-vue'
+import type { CalendarProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import { HolidayUtil, Lunar } from 'lunar-typescript'
 import { ref } from 'vue'
@@ -393,7 +393,7 @@ function onSelect(value, selectInfo) {
 ```vue
 <script setup lang="ts">
 import type { Dayjs } from 'dayjs'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import dayLocaleData from 'dayjs/plugin/localeData'
 import 'dayjs/locale/zh-cn'
@@ -473,7 +473,7 @@ function getMonthOptions(value: Dayjs) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Calendar 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web-vue'
+import type { CalendarProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const classes = {

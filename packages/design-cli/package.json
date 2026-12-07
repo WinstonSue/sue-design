@@ -1,0 +1,35 @@
+{
+  "name": "@w-sue/design-cli",
+  "version": "0.3.0",
+  "description": "Sue Design 离线组件查询 CLI，面向开发者与第三方 agent",
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "bin": {
+    "sue-design": "./bin/sue-design.mjs"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "README.md",
+    "README.en-US.md"
+  ],
+  "scripts": {
+    "build": "tsx ../design-web-skill/scripts/validate-web-mapping-rules.mjs && tsx scripts/build-assets.ts && tsup src/main.ts --format esm --platform node --target node22 --out-dir dist --no-splitting && node scripts/pack-skills.mjs",
+    "prepack": "pnpm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "pnpm run build && vitest run --config vitest.config.ts --workspace vitest.workspace.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.4.5",
+    "tsup": "^8.0.2",
+    "vitest": "^1.6.0"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  }
+}

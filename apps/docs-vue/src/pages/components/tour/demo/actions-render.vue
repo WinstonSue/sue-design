@@ -8,9 +8,9 @@ Custom action.
 
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
-import { Button } from '@sue/design-web-vue'
+import { Button } from '@w-sue/design-web-vue'
 import { h, shallowRef } from 'vue'
 
 const ref1 = shallowRef()

@@ -4,15 +4,15 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { components } from "../../design-spec/spec-assets/index.ts";
-import { reactMappingRules, webMappingRules } from "../skill-references/skill-assets/index.ts";
+import { reactMappingRules, webMappingRules } from "../assets/mapping/index.ts";
 
 const packageRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const repoRoot = path.resolve(packageRoot, "../..");
 const validTargets = new Set(["vue3-tsx", "react"]);
 const validRenderStrategies = new Set(["component", "manual", "service"]);
 const expectedImportSource = {
-  "vue3-tsx": "@sue/design-web-vue",
-  react: "@sue/design-web-react",
+  "vue3-tsx": "@w-sue/design-web-vue",
+  react: "@w-sue/design-web-react",
 };
 
 const errors = [];

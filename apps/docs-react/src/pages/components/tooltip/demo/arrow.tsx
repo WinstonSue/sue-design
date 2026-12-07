@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
-import { Button, ConfigProvider, Flex, Segmented, Tooltip } from '@sue/design-web-react';
-import type { TooltipProps } from '@sue/design-web-react';
+import { Button, ConfigProvider, Flex, Segmented, Tooltip } from '@w-sue/design-web-react';
+import type { TooltipProps } from '@w-sue/design-web-react';
 
 const text = <span>prompt text</span>;
 

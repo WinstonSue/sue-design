@@ -7,6 +7,13 @@ cover: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*4i58ToAcxaYAAAAAAA
 coverDark: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*HdS6Q5vUCDcAAAAAAAAAAAAADrJ8AQ/original
 ---
 
+## When To Use
+
+- Use `Layout` to compose the page shell with `Header`, `Sider`, `Content`, and `Footer`. See Basic Structure.
+- For common application shells, see Header-Content-Footer, Sider, Header-Sider, and Header Sider 2.
+- For navigation behavior, see Responsive, Fixed Header, Fixed Sider, and Custom trigger.
+- Use Grid or Flex to arrange page content inside the Layout shell.
+
 ## Specification
 
 ### Size

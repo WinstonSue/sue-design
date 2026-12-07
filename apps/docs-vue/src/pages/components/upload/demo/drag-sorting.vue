@@ -14,7 +14,7 @@ By using `itemRender`, we can integrate upload with drag to implement drag sorti
 
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 

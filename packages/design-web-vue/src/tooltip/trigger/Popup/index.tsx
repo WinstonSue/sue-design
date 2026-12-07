@@ -1,4 +1,6 @@
 import type { PortalProps } from '../../../modal/portal'
+import type { OverlayLayer } from '../../../_util/overlayLayer'
+import { OverlayLayerProvider } from '../../../_util/overlayLayer'
 import type { ResizeObserverProps } from '../../../splitter/resize-observer'
 import type { CSSMotionProps } from '../../../_util/core/utils/transition'
 import type { CSSProperties } from 'vue'
@@ -34,6 +36,7 @@ export interface PopupProps {
   onPointerEnter?: (e: PointerEvent) => void
   onPointerDownCapture?: (e: PointerEvent) => void
   zIndex?: number
+  overlayLayer?: OverlayLayer
 
   mask?: boolean
   onVisibleChanged: (visible: boolean) => void
@@ -228,6 +231,8 @@ const Popup = defineComponent<PopupProps>(
             appear: true,
             ...(mergedPopupMotion || {}),
           }
+      if (props.overlayLayer && popupElementRef.value) props.overlayLayer.session.element = popupElementRef.value
+      const closingGeneration = props.overlayLayer?.generation
       const mergedTransitionProps = {
         appear: true,
         ...baseTransitionProps,
@@ -261,7 +266,11 @@ const Popup = defineComponent<PopupProps>(
           })
         },
         onAfterLeave: (element: Element) => {
+          if (props.open || (props.overlayLayer && closingGeneration !== props.overlayLayer.generation))
+            return
           baseTransitionProps.onAfterLeave?.(element)
+          if (!props.open)
+            props.overlayLayer?.release(closingGeneration)
           onVisibleChanged?.(false)
         },
       }
@@ -308,6 +317,7 @@ const Popup = defineComponent<PopupProps>(
                   zIndex,
                 },
                 props.style,
+                { zIndex },
               ]}
               onMouseenter={onMouseEnter}
               onMouseleave={onMouseLeave}
@@ -328,7 +338,9 @@ const Popup = defineComponent<PopupProps>(
                 />
               )}
 
-              {typeof props?.popup === 'function' ? (props as any).popup() : props.popup}
+              {props.overlayLayer
+                ? <OverlayLayerProvider value={props.overlayLayer}>{typeof props.popup === 'function' ? (props as any).popup() : props.popup}</OverlayLayerProvider>
+                : typeof props.popup === 'function' ? (props as any).popup() : props.popup}
             </div>
           </Transition>
           {slots?.default?.()}

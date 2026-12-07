@@ -7,7 +7,7 @@ Height autoSize.
 </docs>
 
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {

@@ -1,6 +1,6 @@
 import React, { useContext, useEffect, useRef, useState } from 'react';
-import type { GetRef, InputRef, TableProps } from '@sue/design-web-react';
-import { Button, Form, Input, Popconfirm, Table } from '@sue/design-web-react';
+import type { GetRef, InputRef, TableProps } from '@w-sue/design-web-react';
+import { Button, Form, Input, Popconfirm, Table } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles((props) => {

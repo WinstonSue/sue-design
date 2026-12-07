@@ -1,5 +1,5 @@
-import { ConfigProvider, theme } from '@sue/design-web-react'
-import { foundation } from '@sue/design-spec'
+import { ConfigProvider, theme } from '@w-sue/design-web-react'
+import { foundation } from '@w-sue/design-spec'
 
 export type SpecTokenGroup = 'gray' | 'alpha' | 'neutral' | 'radius' | 'elevation' | 'motion'
 const groups: SpecTokenGroup[] = ['gray', 'alpha', 'neutral', 'radius', 'elevation', 'motion']

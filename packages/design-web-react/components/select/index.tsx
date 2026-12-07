@@ -1,3 +1,4 @@
+import { usePopupState } from '../_util/overlayLayer';
 // TODO: 4.0 - codemod should help to change `filterOption` to support node props.
 import * as React from 'react';
 import type {
@@ -378,10 +379,8 @@ const InternalSelect = <
   }
 
   // ====================== zIndex =========================
-  const [zIndex] = useZIndex(
-    'SelectLike',
-    (mergedStyles.popup.root?.zIndex as number) ?? (mergedPopupStyle.zIndex as number),
-  );
+  const [popupOpen, changePopupOpen] = usePopupState(props.open, props.defaultOpen, onOpenChange);
+  const [zIndex, , layer] = useZIndex('SelectLike', (mergedStyles.popup.root?.zIndex as number) ?? (mergedPopupStyle.zIndex as number), popupOpen && !mergedDisabled, () => changePopupOpen(false));
 
   // ====================== Render =======================
   return (
@@ -415,8 +414,9 @@ const InternalSelect = <
       popupStyle={{ ...mergedStyles.popup.root, ...mergedPopupStyle, zIndex }}
       maxCount={isMultiple ? maxCount : undefined}
       tagRender={isMultiple ? tagRender : undefined}
-      popupRender={mergedPopupRender}
-      onPopupVisibleChange={onOpenChange}
+      popupRender={node => layer.wrapPopup(mergedPopupRender ? mergedPopupRender(node) : node)}
+      onPopupVisibleChange={changePopupOpen}
+      open={popupOpen && layer.allowed}
     />
   );
 };

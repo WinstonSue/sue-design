@@ -1,7 +1,7 @@
 import { ChevronDown } from 'lucide-react'
 import React from 'react';
 ;
-import { DatePicker, Dropdown, Space } from '@sue/design-web-react';
+import { DatePicker, Dropdown, Space } from '@w-sue/design-web-react';
 import dayjs from 'dayjs';
 import type { Dayjs } from 'dayjs';
 

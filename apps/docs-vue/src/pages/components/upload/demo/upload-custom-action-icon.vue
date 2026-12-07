@@ -8,7 +8,7 @@ Use `showUploadList` for custom action icons and extra information of files.
 
 <script setup lang="ts">
 import { Star, Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 

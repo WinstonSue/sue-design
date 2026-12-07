@@ -1,8 +1,8 @@
 import { Clock } from 'lucide-react'
 import React from 'react';
 ;
-import type { MenuProps } from '@sue/design-web-react';
-import { Menu } from '@sue/design-web-react';
+import type { MenuProps } from '@w-sue/design-web-react';
+import { Menu } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 type MenuItem = Required<MenuProps>['items'][number];

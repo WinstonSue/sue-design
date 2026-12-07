@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'vue'
-import { defineComponent, shallowRef, useAttrs, useSlots, watch } from 'vue'
+import { defineComponent, shallowRef, watch } from 'vue'
 import ConfigProvider from '../config-provider'
+import { providePureOverlay } from './overlayLayer'
 import { useBaseConfig } from '../config-provider/context.ts'
 
 export interface BaseProps {
@@ -10,15 +11,14 @@ export interface BaseProps {
 }
 
 export function withPureRenderTheme(Component: any) {
-  return (props: any) => {
-    const slots = useSlots()
-    const attrs = useAttrs()
-    return (
+  return defineComponent((props, { attrs, slots }) => {
+    providePureOverlay()
+    return () => (
       <ConfigProvider theme={{ token: { motion: false, zIndexPopupBase: 0 } }}>
         <Component {...{ ...props, ...attrs }} v-slots={slots} />
       </ConfigProvider>
     )
-  }
+  })
 }
 
 /* istanbul ignore next */

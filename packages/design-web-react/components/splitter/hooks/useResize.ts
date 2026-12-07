@@ -79,7 +79,11 @@ export default function useResize(
     }
     const mergedIndex = confirmedIndex ?? movingIndex?.index ?? index;
 
-    const numSizes = [...cacheSizes];
+    return resizePair(cacheSizes, mergedIndex, offset);
+  };
+
+  function resizePair(sizes: number[], mergedIndex: number, offset: number) {
+    const numSizes = [...sizes];
     const nextIndex = mergedIndex + 1;
 
     // Get boundary
@@ -111,7 +115,10 @@ export default function useResize(
     updateSizes(numSizes);
 
     return numSizes;
-  };
+  }
+
+  const onKeyboardResize = (index: number, offset: number) =>
+    resizePair(getPxSizes(), index, offset);
 
   const onOffsetEnd = () => {
     setMovingIndex(null);
@@ -169,5 +176,5 @@ export default function useResize(
     return currentSizes;
   };
 
-  return [onOffsetStart, onOffsetUpdate, onOffsetEnd, onCollapse, movingIndex?.index] as const;
+  return [onOffsetStart, onOffsetUpdate, onOffsetEnd, onCollapse, movingIndex?.index, onKeyboardResize] as const;
 }

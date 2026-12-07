@@ -1,7 +1,7 @@
 import { ClipboardCheck } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Space, Switch, TreeSelect } from '@sue/design-web-react';
+import { Space, Switch, TreeSelect } from '@w-sue/design-web-react';
 
 const treeData = [
   {

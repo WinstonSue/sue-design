@@ -26,6 +26,7 @@ export interface LocaleProviderProps {
   _ANT_MARK__?: string
 }
 export interface Locale {
+  Splitter?: Partial<import('../../../design-web-shared/src/splitterAccessibility').SplitterLocale>
   locale: string
   Pagination?: PaginationLocale
   DatePicker?: DatePickerLocale

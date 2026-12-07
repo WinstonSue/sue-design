@@ -12,7 +12,7 @@ const SCAN_DIRS = [
   'apps/docs-vue/src',
   'apps/prototype/src',
   'packages/design-spec/spec-assets',
-  'packages/design-web-skill/skill-references/skill-assets',
+  'packages/design-web-skill/assets/mapping',
   'packages/design-ui-skill/skill-assets',
 ]
 

@@ -1,5 +1,5 @@
 import pro from './pro'
-import sueDesign from '@sue/design-web-vue'
+import sueDesign from '@w-sue/design-web-vue'
 import { createPinia } from 'pinia'
 import { createApp } from 'vue'
 import DocHeading from '@/components/docs/heading.vue'
@@ -13,9 +13,10 @@ import StackBlitz from './components/stackblitz/index.vue'
 import ComponentTokenTable from './components/token/component-token-table.vue'
 import TokenTable from './components/token/token-table.vue'
 import './assets/styles/index.css'
-import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/sue.css'
+import '@w-sue/design-spec/reset.css'
+import '@w-sue/design-web-vue/dist/sue.css'
 import 'uno.css'
+import '../../docs-shared/styles.css'
 
 const app = createApp(App)
 const pinia = createPinia()

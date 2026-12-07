@@ -8,9 +8,9 @@ If you want to use a customized trigger, you can hide the default one.
 
 <script setup lang="ts">
 import { PanelLeftClose, PanelLeftOpen, Upload as UploadIcon, User, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()

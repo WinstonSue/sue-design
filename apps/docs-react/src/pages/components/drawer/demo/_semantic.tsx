@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Drawer } from '@sue/design-web-react';
+import { Button, Drawer } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

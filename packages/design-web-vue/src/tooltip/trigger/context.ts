@@ -1,4 +1,5 @@
 import type { PortalProps } from '../../modal/portal'
+import type { OverlayLayer } from '../../_util/overlayLayer'
 import type { CSSMotionProps } from '../../_util/core/utils/transition'
 import type { CSSProperties, InjectionKey, Ref } from 'vue'
 import type { TriggerProps } from './index'
@@ -34,6 +35,8 @@ export const TriggerContextProvider = defineComponent(
 // ==================== Unique ====================
 export interface UniqueShowOptions {
   id: string
+  parentLayer?: OverlayLayer
+  onDeactivate?: () => void
   popup: TriggerProps['popup']
   target: HTMLElement
   delay: number

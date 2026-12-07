@@ -1,6 +1,6 @@
-import type { ConfigProviderProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
-import { createStyles } from '@sue/design-web-style'
+import type { ConfigProviderProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
+import { createStyles } from '@w-sue/design-web-style'
 import { computed } from 'vue'
 
 const useStyles = createStyles(({ css, cssVar }) => {

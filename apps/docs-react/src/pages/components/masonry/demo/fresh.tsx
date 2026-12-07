@@ -1,5 +1,5 @@
 import React from 'react';
-import { Card, Masonry } from '@sue/design-web-react';
+import { Card, Masonry } from '@w-sue/design-web-react';
 
 function RandomHeightCard(props: { index: number; defaultHeight: number }) {
   const [height, setHeight] = React.useState(props.defaultHeight);

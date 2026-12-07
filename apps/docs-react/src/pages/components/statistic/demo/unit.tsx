@@ -1,7 +1,7 @@
 import { ThumbsUp } from 'lucide-react'
 import React from 'react';
 ;
-import { Col, Row, Statistic } from '@sue/design-web-react';
+import { Col, Row, Statistic } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Row gutter={16}>

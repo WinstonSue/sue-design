@@ -8,7 +8,7 @@ A loading indicator can be added to a button by setting the `loading` property.
 
 <script setup lang="ts">
 import { ChevronDown, Ellipsis } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Spin } from '@sue/design-web-react';
+import { Flex, Spin } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex align="center" gap="medium">

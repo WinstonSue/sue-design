@@ -1,4 +1,4 @@
-import { genCalc } from '@sue/cssinjs'
+import { genCalc } from '@w-sue/cssinjs'
 import { describe, expect, it } from 'vitest'
 
 import { genCompactItemStyle } from '../src/style/compact-item'

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Drawer } from '@sue/design-web-react';
+import { Button, Drawer } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [open, setOpen] = React.useState<boolean>(false);

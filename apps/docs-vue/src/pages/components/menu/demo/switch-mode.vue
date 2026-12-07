@@ -8,7 +8,7 @@ Show the dynamic switching mode (between `inline` and `vertical`).
 
 <script setup lang="ts">
 import { Calendar as CalendarIcon, LayoutGrid, Link as LinkIcon, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 

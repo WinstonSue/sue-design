@@ -1,5 +1,5 @@
 import React from 'react';
-import { Cascader, Space } from '@sue/design-web-react';
+import { Cascader, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Space vertical>

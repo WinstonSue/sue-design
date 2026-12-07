@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { SelectProps } from '@sue/design-web-react';
-import { Select, Space, Tooltip } from '@sue/design-web-react';
+import type { SelectProps } from '@w-sue/design-web-react';
+import { Select, Space, Tooltip } from '@w-sue/design-web-react';
 
 interface ItemProps {
   label: string;

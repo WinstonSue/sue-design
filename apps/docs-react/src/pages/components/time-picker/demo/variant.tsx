@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, TimePicker } from '@sue/design-web-react';
+import { Flex, TimePicker } from '@w-sue/design-web-react';
 
 const { RangePicker } = TimePicker;
 

@@ -26,20 +26,20 @@ export default defineConfig({
   resolve: {
     dedupe: ['react', 'react-dom', '@ant-design/cssinjs', '@ant-design/cssinjs-utils'],
     alias: [
-      { find: /^@sue\/design-spec$/, replacement: path.resolve(baseUrl, '../../packages/design-spec/src/index.ts') },
+      { find: /^@w-sue\/design-spec$/, replacement: path.resolve(baseUrl, '../../packages/design-spec/src/index.ts') },
       { find: '@', replacement: path.resolve(baseUrl, 'src') },
       { find: '@ant-design/cssinjs', replacement: cssinjsEntry },
       { find: '@ant-design/cssinjs-utils', replacement: cssinjsUtilsEntry },
       {
-        find: /^@sue\/design-web-react\/dist\/(.*)$/,
+        find: /^@w-sue\/design-web-react\/dist\/(.*)$/,
         replacement: path.resolve(baseUrl, '../../packages/design-web-react/dist/$1'),
       },
       {
-        find: /^@sue\/design-web-react$/,
+        find: /^@w-sue\/design-web-react$/,
         replacement: path.join(componentsRoot, 'index.ts'),
       },
       {
-        find: /^@sue\/design-web-react\/(.*)$/,
+        find: /^@w-sue\/design-web-react\/(.*)$/,
         replacement: `${componentsRoot}/$1`,
       },
       // Third-party packages such as antd-style still import `antd`.
@@ -64,6 +64,6 @@ export default defineConfig({
       'antd-style',
       'hoist-non-react-statics',
     ],
-    exclude: ['@sue/design-web-react', 'antd'],
+    exclude: ['@w-sue/design-web-react', 'antd'],
   },
 })

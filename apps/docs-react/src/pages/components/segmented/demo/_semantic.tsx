@@ -1,7 +1,7 @@
 import { LayoutGrid, Menu as MenuIcon } from 'lucide-react'
 import React from 'react';
 ;
-import { Segmented } from '@sue/design-web-react';
+import { Segmented } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

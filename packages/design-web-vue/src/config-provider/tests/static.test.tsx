@@ -1,5 +1,5 @@
 import { Smile } from '@lucide/vue'
-import { StyleProvider } from '@sue/cssinjs'
+import { StyleProvider } from '@w-sue/cssinjs'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import ConfigProvider from '..'
 import { ATTR_MARK } from '../../../../cssinjs/src/StyleContext'

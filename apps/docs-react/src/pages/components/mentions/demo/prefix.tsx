@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Mentions } from '@sue/design-web-react';
-import type { MentionsProps } from '@sue/design-web-react';
+import { Mentions } from '@w-sue/design-web-react';
+import type { MentionsProps } from '@w-sue/design-web-react';
 
 const MOCK_DATA = {
   '@': ['afc163', 'zombiej', 'yesmeck'],

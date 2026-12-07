@@ -10,7 +10,7 @@ async function main() {
   await generateLlmsSemantic({
     componentsDir: path.resolve(repoRoot, 'apps/docs-vue/src/pages/components'),
     siteDir: path.resolve(repoRoot, 'apps/docs-vue/public'),
-    packageName: '@sue/design-web-vue',
+    packageName: '@w-sue/design-web-vue',
   })
 }
 

@@ -7,7 +7,7 @@ autoSize debug
 </docs>
 
 <script setup lang="ts">
-import type { MentionsEmits, MentionsProps } from '@sue/design-web-vue'
+import type { MentionsEmits, MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {

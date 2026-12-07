@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Modal } from '@sue/design-web-react';
+import { Button, Modal } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);

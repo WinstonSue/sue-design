@@ -6,7 +6,7 @@ import { getRepoRoot, normalizePath } from './utils'
 export interface GenerateLlmsSemanticOptions {
   componentsDir: string
   siteDir: string
-  /** e.g. `@sue/design-web-vue` */
+  /** e.g. `@w-sue/design-web-vue` */
   packageName: string
 }
 

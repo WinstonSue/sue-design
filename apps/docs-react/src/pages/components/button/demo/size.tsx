@@ -1,8 +1,8 @@
 import { Download } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Button, Divider, Flex, Radio } from '@sue/design-web-react';
-import type { ConfigProviderProps } from '@sue/design-web-react';
+import { Button, Divider, Flex, Radio } from '@w-sue/design-web-react';
+import type { ConfigProviderProps } from '@w-sue/design-web-react';
 
 type SizeType = ConfigProviderProps['componentSize'];
 

@@ -80,7 +80,7 @@ export const router = createRouter({
       const targetId = decodeURIComponent(to.hash.slice(1))
       const element = await waitForHashTarget(targetId)
       if (element) {
-        const headerHeight = 70
+        const headerHeight = 88
         const rect = element.getBoundingClientRect()
         const scrollTop = window.pageYOffset || document.documentElement.scrollTop
         const targetTop = rect.top + scrollTop - headerHeight

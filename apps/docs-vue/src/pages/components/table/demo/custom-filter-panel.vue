@@ -12,7 +12,7 @@ Add the `boolean` type parameter `closeDropdown` to the function `clearFilters`.
 
 <script setup lang="ts">
 import { Search as SearchIcon } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 import { h, nextTick, ref } from 'vue'
 

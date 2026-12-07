@@ -10,7 +10,7 @@
 最简单的用法，展示可勾选，可选中，禁用，默认展开等功能。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -76,7 +76,7 @@ const onCheck: TreeEmits['check'] = (checkedKeys, info) => {
 受控操作示例
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -165,7 +165,7 @@ const onSelect: TreeEmits['select'] = (selectedKeysValue, info) => {
 将节点拖拽到其他节点内部或前后。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type Key = string | number
@@ -281,7 +281,7 @@ const onDrop: TreeEmits['drop'] = (info) => {
 点击展开节点，动态加载数据。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeProps } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type Key = string | number
@@ -338,7 +338,7 @@ const loadData: TreeProps['loadData'] = ({ key, children }) =>
 可搜索的树。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { computed, h, ref, watch } from 'vue'
 
 type Key = string | number
@@ -482,7 +482,7 @@ const treeData = computed(() => {
 ```vue
 <script lang="ts" setup>
 import { Check, ClipboardCheck, NotebookPen } from '@lucide/vue'
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -613,7 +613,7 @@ const leafSelectVal = ref('true')
 ```vue
 <script lang="ts" setup>
 import { ChevronDown, Frown, Meh, Smile } from '@lucide/vue'
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -651,7 +651,7 @@ const selectedKeys = ref(['0-0-0'])
 内置的目录树，`multiple` 模式支持 `ctrl(Windows)` / `command(Mac)` 复选。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 const treeData: TreeDataNode[] = [
   {
@@ -697,7 +697,7 @@ const onExpand: TreeEmits['expand'] = (keys, info) => {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -776,7 +776,7 @@ const onSelect: TreeEmits['select'] = (selectedKeys, info) => {
 使用 `height` 属性则切换为虚拟滚动。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 function dig(path = '0', level = 3) {
   const list: TreeDataNode[] = []
@@ -817,7 +817,7 @@ const treeData = dig()
 让节点占据一行。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -856,7 +856,7 @@ const selectedKeys = ref(['0-1'])
 大数据展示。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 const treeData: TreeDataNode[] = []
 
@@ -886,7 +886,7 @@ for (let i = 0; i < 100; i += 1) {
 多行树节点。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -955,7 +955,7 @@ const onCheck: TreeEmits['check'] = (checkedKeys, info) => {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Tree 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeProps } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [

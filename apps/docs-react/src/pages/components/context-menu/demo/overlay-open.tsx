@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { ContextMenuProps, MenuProps } from '@sue/design-web-react';
-import { ContextMenu, theme } from '@sue/design-web-react';
+import type { ContextMenuProps, MenuProps } from '@w-sue/design-web-react';
+import { ContextMenu, theme } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [open, setOpen] = useState(false);

@@ -1,7 +1,7 @@
 import { Clock } from 'lucide-react'
 import React from 'react';
 ;
-import { Timeline } from '@sue/design-web-react';
+import { Timeline } from '@w-sue/design-web-react';
 
 /** Equivalent JSX usage of Vue SFC `Timeline.Item`. */
 const App: React.FC = () => (

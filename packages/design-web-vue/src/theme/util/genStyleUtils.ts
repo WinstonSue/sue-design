@@ -1,6 +1,6 @@
-import type { GetCompUnitless } from '@sue/cssinjs'
+import type { GetCompUnitless } from '@w-sue/cssinjs'
 import type { AliasToken, ComponentTokenMap, SeedToken } from '../interface'
-import { genStyleUtils } from '@sue/cssinjs/cssinjs-utils'
+import { genStyleUtils } from '@w-sue/cssinjs/cssinjs-utils'
 import { computed } from 'vue'
 import { defaultIconPrefixCls, useConfig } from '../../config-provider/context'
 import { genCommonStyle, genIconStyle, genLinkStyle } from '../../style'

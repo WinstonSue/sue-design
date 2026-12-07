@@ -1,5 +1,5 @@
 import React from 'react';
-import { Masonry } from '@sue/design-web-react';
+import { Masonry } from '@w-sue/design-web-react';
 
 const imageList = [
   '/demo/photo-1.svg',

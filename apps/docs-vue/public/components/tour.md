@@ -11,7 +11,7 @@ The most basic usage.
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -75,7 +75,7 @@ Use `mask={false}` to make Tour non-modal. At the meantime it is recommended to 
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -137,7 +137,7 @@ const steps: TourStepItem[] = [
 Change the placement of the guide relative to the target, there are 12 placements available. When `target={null}` the guide will show in the center.
 ```vue
 <script setup lang="ts">
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const ref = shallowRef()
@@ -178,7 +178,7 @@ Custom mask style.
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -256,7 +256,7 @@ Custom indicator.
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -318,9 +318,9 @@ Custom action.
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
-import { Button } from '@sue/design-web-vue'
+import { Button } from '@w-sue/design-web-vue'
 import { h, shallowRef } from 'vue'
 
 const ref1 = shallowRef()
@@ -403,7 +403,7 @@ function actionsRender(originNode: any, info: { current: number, total: number }
 Using `gap` to control the radius of highlight area and the offset between highlight area and the element.
 ```vue
 <script setup lang="ts">
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 import { computed, ref, shallowRef } from 'vue'
 
 const tourNodeRef = shallowRef()
@@ -496,7 +496,7 @@ const gap = computed(() => {
 You can customize the [semantic dom](#semantic-dom) style of Tour by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TourProps, TourStepItem } from '@sue/design-web-vue'
+import type { TourProps, TourStepItem } from '@w-sue/design-web-vue'
 import { computed, h, shallowRef } from 'vue'
 
 const ref1 = shallowRef()
@@ -656,7 +656,7 @@ Common props ref：[Comon props](/docs/vue/common-props)
 | scrollIntoViewOptions | support pass custom scrollIntoView options | boolean \| ScrollIntoViewOptions | true | - |
 | indicatorsRender | Custom indicator | (current: number, total: number) =&gt; VueNode | - | - |
 | actionsRender | Custom action | (originNode: VueNode, info: &#123; current: number, total: number &#125;) =&gt; VueNode | - | - |
-| zIndex | Tour zIndex | number | 1001 | - |
+| zIndex | Tour zIndex | number | Dynamic | - |
 | getPopupContainer | Set the rendering node of Tour floating layer | (node: HTMLElement) =&gt; HTMLElement | () =&gt; document.body | - |
 | classes | Customize class for each semantic structure inside the component. Supports object or function. | TourClassNamesType | - | - |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | TourStylesType | - | - |

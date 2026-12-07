@@ -31,13 +31,13 @@ $ npm start
 
 现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 Sue Design。
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @w-sue/design-web-react --save' yarn='$ yarn add @w-sue/design-web-react' pnpm='$ pnpm install @w-sue/design-web-react --save' bun='$ bun add @w-sue/design-web-react'></InstallDependencies>
 
 修改 `src/main.tsx`，引入 Sue Design 的 Button 组件。
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 export function Main() {
   return (
@@ -56,7 +56,7 @@ export function Main() {
 
 ```tsx
 import React from 'react';
-import { Button, ConfigProvider } from '@sue/design-web-react';
+import { Button, ConfigProvider } from '@w-sue/design-web-react';
 
 export function Main() {
   return (

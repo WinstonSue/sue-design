@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Flex, Segmented } from '@sue/design-web-react';
+import { Button, Flex, Segmented } from '@w-sue/design-web-react';
 
 const Demo: React.FC = () => {
   const [options, setOptions] = useState(['Daily', 'Weekly', 'Monthly']);

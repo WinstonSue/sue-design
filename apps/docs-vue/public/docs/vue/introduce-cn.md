@@ -1,6 +1,6 @@
 # Sue Design
 
-`@sue/design-web-vue` 是基于 Sue Design 设计体系的 Vue 实现，提供了丰富的高质量 Vue 组件，帮助开发者快速构建现代化的 Web 应用。
+`@w-sue/design-web-vue` 是基于 Sue Design 设计体系的 Vue 实现，提供了丰富的高质量 Vue 组件，帮助开发者快速构建现代化的 Web 应用。
 
 <div class="pic-plus">
   <img width="150" draggable="false" src="../../../assets/vue.svg"/>
@@ -29,7 +29,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
-> `vue3` 之后不再支持 IE8。 `@sue/design-web-vue` 默认不支持 IE。推荐从`vue@3.5.x`版本开始使。
+> `vue3` 之后不再支持 IE8。 `@w-sue/design-web-vue` 默认不支持 IE。推荐从`vue@3.5.x`版本开始使。
 
 ## 版本
 
@@ -39,7 +39,9 @@
 
 **我们推荐使用 [npm](https://www.npmjs.com/) 或 [yarn] 或 [pnpm](https://pnpm.io/zh/) 或 [bun](https://bun.sh/) 的方式进行开发**，不仅可在开发环境轻松调试，也可放心地在生产环境打包部署使用，享受整个生态圈和工具链带来的诸多好处。
 
-<InstallDependencies npm='$ npm install @sue/design-web-vue @sue/design-spec --save' yarn='$ yarn add @sue/design-web-vue @sue/design-spec' pnpm='$ pnpm install @sue/design-web-vue @sue/design-spec --save' bun='$ bun add @sue/design-web-vue @sue/design-spec'></InstallDependencies>
+以下命令可在包首次公开发布到 npm 官方仓库后使用。
+
+<InstallDependencies npm='$ npm install @w-sue/design-web-vue @w-sue/design-spec --save' yarn='$ yarn add @w-sue/design-web-vue @w-sue/design-spec' pnpm='$ pnpm install @w-sue/design-web-vue @w-sue/design-spec --save' bun='$ bun add @w-sue/design-web-vue @w-sue/design-spec'></InstallDependencies>
 
 如果你的网络环境不佳，推荐使用 [cnpm]。
 
@@ -47,11 +49,11 @@
 
 在浏览器中使用 `script` 和 `link` 标签直接引入文件，并使用全局变量 `SueDesignWebVue`。
 
-推荐通过包路径引入样式（SSOT：`@sue/design-spec` + 本包 `sue.css`）：
+推荐通过包路径引入样式（SSOT：`@w-sue/design-spec` + 本包 `sue.css`）：
 
 ```ts
-import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/sue.css'
+import '@w-sue/design-spec/reset.css'
+import '@w-sue/design-web-vue/dist/sue.css'
 ```
 
 > **强烈不推荐使用已构建文件**，这样无法按需加载，而且难以获得底层依赖模块的 bug 快速修复支持。
@@ -65,8 +67,8 @@ import '@sue/design-web-vue/dist/sue.css'
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>浏览器引入 Demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/@sue/design-spec@latest/spec-assets/reset.css" rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/sue.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@w-sue/design-spec@latest/spec-assets/reset.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@w-sue/design-web-vue@latest/dist/sue.css" rel="stylesheet" />
   </head>
 
   <body>
@@ -77,7 +79,7 @@ import '@sue/design-web-vue/dist/sue.css'
 
     <script>window.process = { env: { NODE_ENV: 'production' } }</script>
     <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.global.js"></script>
-    <!-- dayjs + 所有依赖插件必须在 @sue/design-web-vue 之前加载 -->
+    <!-- dayjs + 所有依赖插件必须在 @w-sue/design-web-vue 之前加载 -->
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/dayjs.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/advancedFormat.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/customParseFormat.js"></script>
@@ -85,13 +87,13 @@ import '@sue/design-web-vue/dist/sue.css'
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekday.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekOfYear.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekYear.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/design-web-vue.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@w-sue/design-web-vue@latest/dist/design-web-vue.js"></script>
     <script>
       const { createApp } = Vue;
       const app = createApp({
         setup {
           return {
-            msg: "hello @sue/design-web-vue",
+            msg: "hello @w-sue/design-web-vue",
           };
         },
       });
@@ -112,11 +114,11 @@ import '@sue/design-web-vue/dist/sue.css'
 
 ### 按需加载
 
-`@sue/design-web-vue` 是一个完全的 Pure ESM 的项目，默认支持 tree shaking。
+`@w-sue/design-web-vue` 是一个完全的 Pure ESM 的项目，默认支持 tree shaking。
 
 ### TypeScript
 
-`@sue/design-web-vue` 使用 TypeScript 进行书写并提供了完整的定义文件。
+`@w-sue/design-web-vue` 使用 TypeScript 进行书写并提供了完整的定义文件。
 
 ## 链接
 

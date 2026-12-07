@@ -341,7 +341,7 @@ const value = ref('Weekly')
 ```vue
 <script setup lang="ts">
 import { Cloud, Rocket, Zap } from '@lucide/vue'
-import type { SegmentedProps } from '@sue/design-web-vue'
+import type { SegmentedProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 

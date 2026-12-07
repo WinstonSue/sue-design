@@ -1,7 +1,7 @@
 import { SquareX } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Mentions } from '@sue/design-web-react';
+import { Mentions } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [value, setValue] = useState('hello world');

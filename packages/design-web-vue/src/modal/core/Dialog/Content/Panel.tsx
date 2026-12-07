@@ -1,3 +1,4 @@
+import { useParentOverlayLayer } from '../../../../_util/overlayLayer'
 import type { MouseEventHandler } from '../../../../_util/core/EventInterface'
 import type { CSSProperties } from 'vue'
 import type { IDialogPropTypes } from '../../IDialogPropTypes'
@@ -26,15 +27,17 @@ export interface ContentRef {
 const Panel = defineComponent<PanelProps>(
   (props, { expose, slots }) => {
     // ================================= Refs =================================
+    const managedLayer = useParentOverlayLayer()
     const { setPanel } = useGetRefContext()
     const internalRef = shallowRef<HTMLDivElement>()
     const mergeRefFun = (el: HTMLDivElement) => {
       internalRef.value = el
+      if (managedLayer.value) managedLayer.value.session.element = el
       setPanel?.(el)
       props?.holderRef?.(el)
     }
     const [, registerAllowedElement] = useLockFocus(
-      computed(() => !!props.visible && !!props.isFixedPos && props.focusTrap !== false),
+      computed(() => !managedLayer.value && !!props.visible && !!props.isFixedPos && props.focusTrap !== false),
       () => internalRef.value!,
     )
     useFocusBoundaryProvider({
@@ -157,17 +160,18 @@ const Panel = defineComponent<PanelProps>(
         return modalRender ? modalRender(content) : content
       }
 
+      const explicitLabelledBy = props.dialogAria?.['aria-labelledby']
+      const explicitLabel = props.dialogAria?.['aria-label']
+
       return (
         <div
           key="dialog-element"
           role="dialog"
-          {
-            ...{
-              'aria-labelledby': title ? ariaId : null,
-            } as any
-          }
+          aria-labelledby={explicitLabelledBy || (!explicitLabel && title ? ariaId : undefined)}
+          aria-label={explicitLabelledBy ? undefined : explicitLabel}
+          aria-describedby={props.dialogAria?.['aria-describedby']}
           aria-modal="true"
-          ref={mergeRefFun}
+          ref={el => { if (el) mergeRefFun(el as HTMLDivElement) }}
           style={{ ...style, ...contentStyle }}
           class={[prefixCls, className]}
           onMousedown={onMouseDown}

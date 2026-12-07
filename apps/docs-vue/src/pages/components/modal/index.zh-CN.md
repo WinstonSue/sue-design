@@ -70,7 +70,7 @@ demo:
 | width | 宽度 | string \| number \| Partial<Record<Breakpoint, string \| number>> | 520 | - |
 | wrapClassName | 对话框外层容器的类名 | string | - | - |
 | wrapProps | 对话框外层容器属性 | Record<string, any> | - | - |
-| zIndex | 设置 Modal 的 `z-index` | number | 1000 | - |
+| zIndex | 设置 Modal 的 `z-index` | number | 动态分配 | - |
 
 ### 事件 {#events}
 
@@ -156,7 +156,7 @@ modal.destroy()
 | type | 对话框类型 | `info` \| `success` \| `error` \| `warn` \| `warning` \| `confirm` | `confirm` | - |
 | width | 宽度 | string \| number | 416 | - |
 | wrapClassName | 对话框外层容器的类名 | string | - | - |
-| zIndex | 设置 Modal 的 `z-index` | number | 1000 | - |
+| zIndex | 设置 Modal 的 `z-index` | number | 动态分配 | - |
 | onCancel | 点击取消回调，参数为关闭函数 | (close?: () => void) => void | - | - |
 | onOk | 点击确定回调，参数为关闭函数 | (close?: () => void) => void | - | - |
 
@@ -205,7 +205,7 @@ modal.destroy()
 
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { onMounted } from 'vue'
 
 const [modal, ContextHolder] = Modal.useModal()
@@ -254,9 +254,9 @@ Modal 在关闭时会通过 memo 防止内容跳动，如果内容更新后没�
 如果你仍然需要使用 `Modal.xxx` 静态方法，并希望它读取 `locale`、`theme` 或其他 ConfigProvider 配置，可以在应用初始化时统一配置一次 `holderRender`：
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>

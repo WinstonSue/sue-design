@@ -1,8 +1,8 @@
 import { Heart, Pencil, Share2 } from 'lucide-react'
 import React from 'react';
 ;
-import { Avatar, Button, Card, Flex } from '@sue/design-web-react';
-import type { CardMetaProps, CardProps, GetProp } from '@sue/design-web-react';
+import { Avatar, Button, Card, Flex } from '@w-sue/design-web-react';
+import type { CardMetaProps, CardProps, GetProp } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const { Meta } = Card;

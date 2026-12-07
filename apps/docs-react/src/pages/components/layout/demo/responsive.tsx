@@ -1,7 +1,7 @@
 import { Upload as UploadIcon, User, Video } from 'lucide-react'
 import React from 'react';
 ;
-import { Layout, Menu, theme } from '@sue/design-web-react';
+import { Layout, Menu, theme } from '@w-sue/design-web-react';
 
 const { Header, Content, Footer, Sider } = Layout;
 

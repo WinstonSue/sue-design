@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Pagination } from '@sue/design-web-react';
-import type { GetProp, PaginationProps } from '@sue/design-web-react';
+import { Flex, Pagination } from '@w-sue/design-web-react';
+import type { GetProp, PaginationProps } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

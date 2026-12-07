@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Divider, Space, Tooltip } from '@sue/design-web-react';
+import { Button, Divider, Space, Tooltip } from '@w-sue/design-web-react';
 
 const colors = [
   'pink',

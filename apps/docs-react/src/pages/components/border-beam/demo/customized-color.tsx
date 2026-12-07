@@ -1,7 +1,7 @@
 import React from 'react';
-import { BorderBeam, Card, Flex, Segmented, Tag } from '@sue/design-web-react';
+import { BorderBeam, Card, Flex, Segmented, Tag } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
-import type { BorderBeamGradient } from '@sue/design-web-react';
+import type { BorderBeamGradient } from '@w-sue/design-web-react';
 
 const presets: Array<{
   key: string;

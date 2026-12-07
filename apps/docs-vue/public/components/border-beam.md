@@ -25,7 +25,7 @@ Basic usage. Wrap any container with `BorderBeam` to add a continuous decorative
 Use the `color` prop to feed BorderBeam a solid color string or an array of gradient stops. `percent` accepts values from `0` to `100`; BorderBeam reserves tail space for the transparent fade automatically.
 ```vue
 <script setup lang="ts">
-import type { BorderBeamGradient } from '@sue/design-web-vue'
+import type { BorderBeamGradient } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface Preset {

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { genCalc } from '@sue/cssinjs';
+import { genCalc } from '@w-sue/cssinjs';
 import { tokens } from '../../../../design-spec/spec-assets/tokens';
 import getDesignToken from '../getDesignToken';
 import darkAlgorithm from '../themes/dark';

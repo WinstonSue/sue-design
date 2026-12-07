@@ -1,5 +1,5 @@
 import React, { useMemo, useRef, useState } from 'react';
-import { Avatar, Select, Spin } from '@sue/design-web-react';
+import { Avatar, Select, Spin } from '@w-sue/design-web-react';
 import debounce from 'lodash/debounce';
 
 interface UserValue {

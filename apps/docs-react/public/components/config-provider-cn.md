@@ -6,7 +6,7 @@ ConfigProvider 使用 React 的 [context](https://zh-hans.react.dev/learn/passin
 
 ```tsx
 import React from 'react';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 // ...
 const Demo: React.FC = () => (
@@ -35,6 +35,15 @@ export default Demo;
 <demo src="./demo/size.tsx">组件尺寸</demo>
 <demo src="./demo/theme.tsx">主题</demo>
 <demo src="./demo/wave.tsx">自定义波纹</demo>
+
+<demo src="./demo/overlay-layers.tsx">浮层范围</demo>
+
+<demo src="./demo/workspace-theme.tsx">工作区主题与设置导航</demo>
+<demo src="./demo/native-dialog.tsx">原生对话框中的下拉与反馈</demo>
+
+品牌覆盖同时设置 `Button.primaryColor`、`primaryBg`、`primaryHoverBg` 和 `primaryActiveBg`。原生表单规则限定在原生控件上，并与 Sue 共享控件高度。
+
+原生 `showModal()` 对话框内使用专用挂载节点。它与滚动区同级，下拉不受滚动裁切，反馈留在对话框内。Escape 先关下拉或最上层确认框，关闭后把焦点还给对应触发器。
 
 ## API
 
@@ -222,3 +231,15 @@ const {
 1. `ConfigProvider.config({ prefixCls: 'prefix-1' })`
 2. `ConfigProvider.config({ holderRender: (children) => <ConfigProvider prefixCls="prefix-2">{children}</ConfigProvider> })`
 3. `message.config({ prefixCls: 'prefix-3' })`
+
+## 浮层层级 {#overlay-layers}
+
+浮层按所属范围和实际打开顺序动态分配，不按组件的固定 z-index 排序。全局基线 `zIndexPopupBase` 默认为 1000。同一范围内，首个 Select、Popover、Tooltip、Dropdown、Picker、菜单等面板为基线 +100，后续每次 +1；普通面板嵌套共用范围。Modal、Drawer、图片预览、Tour、全屏 Spin 在当前普通最高值上 +1000，并建立新范围。
+
+例如：Select 1100 → Popover 1101 → 其他面板 1102 → Modal 2102 → Modal 内 Select 2202 → 内部面板 2203 → 新 Modal 3203。空栈首开 Modal 为 2000。
+
+页面面板始终低于 Modal；之后打开的页面面板继续使用页面范围，例如 1103。未碰撞时已有层级不变；页面范围追上 Modal 时，整体抬高前景范围及其自动分配的后代。
+
+Message、Notification 使用独立置顶序列；内容中打开的面板继承置顶范围。只在实际打开时登记，关闭动画结束后释放。关闭不压缩其他显示中的层级；全部关闭后恢复基线，内容更新和定位不占新层、不重建内容。
+
+显式 `zIndex`（包括 0）保持绝对覆盖语义，可覆盖自动优先级。组件 `zIndexPopup` 样式 token 是 CSS 后备值，不代表动态分配的最终层级。`getPopupContainer` / `getContainer` 只改变 DOM 挂载位置，仍受容器的 overflow 和 CSS 层叠上下文约束。

@@ -1,7 +1,7 @@
 import { CircleMinus, Plus } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Form, Input } from '@sue/design-web-react';
+import { Button, Form, Input } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles((props) => {

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Checkbox, InputNumber, Space } from '@sue/design-web-react';
+import { Checkbox, InputNumber, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [keyboard, setKeyboard] = useState(true);

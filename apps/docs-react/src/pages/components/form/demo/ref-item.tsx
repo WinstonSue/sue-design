@@ -1,6 +1,6 @@
 import React from 'react';
-import type { InputRef } from '@sue/design-web-react';
-import { Button, Form, Input } from '@sue/design-web-react';
+import type { InputRef } from '@w-sue/design-web-react';
+import { Button, Form, Input } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [form] = Form.useForm();

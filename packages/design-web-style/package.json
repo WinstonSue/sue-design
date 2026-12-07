@@ -1,5 +1,5 @@
 {
-  "name": "@sue/design-web-style",
+  "name": "@w-sue/design-web-style",
   "type": "module",
   "version": "0.0.1",
   "private": true,
@@ -14,8 +14,8 @@
   "module": "./src/index.ts",
   "types": "./src/index.ts",
   "dependencies": {
-    "@sue/cssinjs": "workspace:^",
-    "@sue/design-web-vue": "workspace:^",
+    "@w-sue/cssinjs": "workspace:^",
+    "@w-sue/design-web-vue": "workspace:^",
     "vue": "catalog:prod"
   }
 }

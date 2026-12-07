@@ -183,6 +183,9 @@ const genVariantStyle: GenerateStyle<ButtonToken, CSSObject> = (token) => {
           [varName('shadow')]: token.primaryShadow,
 
           [`&${componentCls}-variant-solid`]: {
+            [varName('solid-bg-color')]: token.primaryBg,
+            [varName('solid-bg-color-hover')]: token.primaryHoverBg,
+            [varName('solid-bg-color-active')]: token.primaryActiveBg,
             [varName('text-color')]: token.primaryColor,
             [varName('text-color-hover')]: varRef('text-color'),
             [varName('text-color-active')]: varRef('text-color'),

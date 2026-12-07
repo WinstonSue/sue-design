@@ -28,7 +28,7 @@ Used when the text needs to be converted into a QR Code.
 <demo src="./demo/download.vue">Download QRCode</demo>
 <demo src="./demo/errorLevel.vue">Error Level</demo>
 <demo src="./demo/Popover.vue">Advanced Usage</demo>
-<!-- <demo src="./demo/style-class.vue" version="6.0.0">Custom semantic dom styling</demo> -->
+<!-- -->
 
 ## API
 

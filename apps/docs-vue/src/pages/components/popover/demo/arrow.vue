@@ -7,7 +7,7 @@ Hide arrow by `arrow`.
 </docs>
 
 <script setup lang="ts">
-import type { PopoverProps } from '@sue/design-web-vue'
+import type { PopoverProps } from '@w-sue/design-web-vue'
 import { computed, h, shallowRef } from 'vue'
 
 const buttonWidth = shallowRef(80)

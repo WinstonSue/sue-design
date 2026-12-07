@@ -7,7 +7,7 @@ Component Token Debug.
 </docs>
 
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const value = ref('@')

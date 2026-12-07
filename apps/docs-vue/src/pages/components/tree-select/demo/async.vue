@@ -7,7 +7,7 @@ Asynchronous loading tree node.
 </docs>
 
 <script setup lang="ts">
-import type { TreeSelectEmits, TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectEmits, TreeSelectProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type TreeDataItem = NonNullable<TreeSelectProps['treeData']>[number]

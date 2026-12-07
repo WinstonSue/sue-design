@@ -1,7 +1,7 @@
 import { Lock, User } from 'lucide-react'
 import React, { useEffect, useState } from 'react';
 ;
-import { Button, Form, Input } from '@sue/design-web-react';
+import { Button, Form, Input } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [form] = Form.useForm();

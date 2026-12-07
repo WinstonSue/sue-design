@@ -7,7 +7,7 @@ You could display an arrow.
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {

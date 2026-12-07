@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Flex, Splitter } from '@sue/design-web-react';
+import { Flex, Splitter } from '@w-sue/design-web-react';
 
 const defaultSizes = ['30%', '40%', '30%'];
 

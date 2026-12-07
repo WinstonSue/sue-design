@@ -8,7 +8,7 @@ Disabled Style Debug.
 
 <script setup lang="ts">
 import { Inbox, Plus, Upload as UploadIcon } from '@lucide/vue'
-import type { UploadFile } from '@sue/design-web-vue'
+import type { UploadFile } from '@w-sue/design-web-vue'
 
 const fileList: UploadFile[] = [
   {

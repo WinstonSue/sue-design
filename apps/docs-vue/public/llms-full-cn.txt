@@ -609,7 +609,7 @@ URL: https://www.ylib.design/docs/vue/faq-cn.md
 
 请尝试使用 [ConfigProvider](/components/config-provider-cn#config-provider-demo-locale) 组件来包裹你的应用。
 
-如果日期组件的国际化仍未生效，请配置 `dayjs.locale('zh-cn')` 并**检查你本地的 `dayjs` 版本和 `@sue/design-web-vue` 依赖的 `dayjs` 版本是否一致**。
+如果日期组件的国际化仍未生效，请配置 `dayjs.locale('zh-cn')` 并**检查你本地的 `dayjs` 版本和 `@w-sue/design-web-vue` 依赖的 `dayjs` 版本是否一致**。
 
 ## 为什么时间类组件的国际化 locale 设置不生效？
 
@@ -629,7 +629,7 @@ dayjs.locale('zh-cn');
 npm ls dayjs
 ```
 
-一般来说，如果项目中依赖的 dayjs 版本和 @sue/design-web-vue 依赖的 dayjs 版本 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。
+一般来说，如果项目中依赖的 dayjs 版本和 @w-sue/design-web-vue 依赖的 dayjs 版本 无法兼容（semver 无法匹配，比如项目中的 dayjs 版本写死且较低），则会导致使用两个不同版本的 dayjs 实例，这样也会导致国际化失效。
 
 ---
 Title: LLMs.txt
@@ -696,35 +696,35 @@ Title: Nuxt支持
 URL: https://www.ylib.design/docs/vue/nuxt-cn.md
 ---
 
-`@sue/design-web-vue/nuxt` 是 `@sue/design-web-vue` 官方提供的 Nuxt 模块。
+`@w-sue/design-web-vue/nuxt` 是 `@w-sue/design-web-vue` 官方提供的 Nuxt 模块。
 
 ## 版本要求
 
 - Nuxt >= 4.0.0
 - Vue >= 3.5.0
-- @sue/design-web-vue >= 1.0.4
-- @sue/design-web-vue >= 1.0.1
+- @w-sue/design-web-vue >= 1.0.4
+- @w-sue/design-web-vue >= 1.0.1
 
 ## 安装
 
 ```shell
-npx nuxi@latest module add @sue/design-web-vue/nuxt
+npx nuxi@latest module add @w-sue/design-web-vue/nuxt
 ```
 
 或手动安装依赖：
 
 <InstallDependencies
-  npm='$ npm i -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  yarn='$ yarn add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  pnpm='$ pnpm add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  bun='$ bun add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
+  npm='$ npm i -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
+  yarn='$ yarn add -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
+  pnpm='$ pnpm add -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
+  bun='$ bun add -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
 />
 
 ## 配置
 
 ```ts
 export default defineNuxtConfig({
-  modules: ['@sue/design-web-vue/nuxt'],
+  modules: ['@w-sue/design-web-vue/nuxt'],
 })
 ```
 
@@ -753,7 +753,7 @@ import { House } from '@lucide/vue'
 
 ```ts
 export default defineNuxtConfig({
-  css: ['@sue/design-spec/reset.css'],
+  css: ['@w-sue/design-spec/reset.css'],
 })
 ```
 
@@ -762,8 +762,8 @@ export default defineNuxtConfig({
 ```ts
 export default defineNuxtConfig({
   css: [
-    '@sue/design-spec/reset.css',
-    '@sue/design-web-vue/dist/sue.css',
+    '@w-sue/design-spec/reset.css',
+    '@w-sue/design-web-vue/dist/sue.css',
   ],
 })
 ```
@@ -786,13 +786,13 @@ export default defineNuxtConfig({
 `assets/entry.css`
 
 ```css
-@import "@sue/design-spec/reset.css";
+@import "@w-sue/design-spec/reset.css";
 
 ```
 
 ```ts
 export default defineNuxtConfig({
-  modules: ['@sue/design-web-vue/nuxt'],
+  modules: ['@w-sue/design-web-vue/nuxt'],
   css: ['~/assets/entry.css'],
   Sue Design: {
     prefix: 'A',
@@ -806,7 +806,7 @@ Title: Sue Design
 URL: https://www.ylib.design/docs/vue/introduce-cn.md
 ---
 
-`@sue/design-web-vue` 是基于 Sue Design 设计体系的 Vue 实现，提供了丰富的高质量 Vue 组件，帮助开发者快速构建现代化的 Web 应用。
+`@w-sue/design-web-vue` 是基于 Sue Design 设计体系的 Vue 实现，提供了丰富的高质量 Vue 组件，帮助开发者快速构建现代化的 Web 应用。
 
 <div class="pic-plus">
   <img width="150" draggable="false" src="../../../assets/vue.svg"/>
@@ -835,7 +835,7 @@ URL: https://www.ylib.design/docs/vue/introduce-cn.md
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
-> `vue3` 之后不再支持 IE8。 `@sue/design-web-vue` 默认不支持 IE。推荐从`vue@3.5.x`版本开始使。
+> `vue3` 之后不再支持 IE8。 `@w-sue/design-web-vue` 默认不支持 IE。推荐从`vue@3.5.x`版本开始使。
 
 ## 版本
 
@@ -845,7 +845,9 @@ URL: https://www.ylib.design/docs/vue/introduce-cn.md
 
 **我们推荐使用 [npm](https://www.npmjs.com/) 或 [yarn] 或 [pnpm](https://pnpm.io/zh/) 或 [bun](https://bun.sh/) 的方式进行开发**，不仅可在开发环境轻松调试，也可放心地在生产环境打包部署使用，享受整个生态圈和工具链带来的诸多好处。
 
-<InstallDependencies npm='$ npm install @sue/design-web-vue @sue/design-spec --save' yarn='$ yarn add @sue/design-web-vue @sue/design-spec' pnpm='$ pnpm install @sue/design-web-vue @sue/design-spec --save' bun='$ bun add @sue/design-web-vue @sue/design-spec'></InstallDependencies>
+以下命令可在包首次公开发布到 npm 官方仓库后使用。
+
+<InstallDependencies npm='$ npm install @w-sue/design-web-vue @w-sue/design-spec --save' yarn='$ yarn add @w-sue/design-web-vue @w-sue/design-spec' pnpm='$ pnpm install @w-sue/design-web-vue @w-sue/design-spec --save' bun='$ bun add @w-sue/design-web-vue @w-sue/design-spec'></InstallDependencies>
 
 如果你的网络环境不佳，推荐使用 [cnpm]。
 
@@ -853,11 +855,11 @@ URL: https://www.ylib.design/docs/vue/introduce-cn.md
 
 在浏览器中使用 `script` 和 `link` 标签直接引入文件，并使用全局变量 `SueDesignWebVue`。
 
-推荐通过包路径引入样式（SSOT：`@sue/design-spec` + 本包 `sue.css`）：
+推荐通过包路径引入样式（SSOT：`@w-sue/design-spec` + 本包 `sue.css`）：
 
 ```ts
-import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/sue.css'
+import '@w-sue/design-spec/reset.css'
+import '@w-sue/design-web-vue/dist/sue.css'
 ```
 
 > **强烈不推荐使用已构建文件**，这样无法按需加载，而且难以获得底层依赖模块的 bug 快速修复支持。
@@ -871,8 +873,8 @@ import '@sue/design-web-vue/dist/sue.css'
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>浏览器引入 Demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/@sue/design-spec@latest/spec-assets/reset.css" rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/sue.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@w-sue/design-spec@latest/spec-assets/reset.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@w-sue/design-web-vue@latest/dist/sue.css" rel="stylesheet" />
   </head>
 
   <body>
@@ -883,7 +885,7 @@ import '@sue/design-web-vue/dist/sue.css'
 
     <script>window.process = { env: { NODE_ENV: 'production' } }</script>
     <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.global.js"></script>
-    <!-- dayjs + 所有依赖插件必须在 @sue/design-web-vue 之前加载 -->
+    <!-- dayjs + 所有依赖插件必须在 @w-sue/design-web-vue 之前加载 -->
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/dayjs.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/advancedFormat.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/customParseFormat.js"></script>
@@ -891,13 +893,13 @@ import '@sue/design-web-vue/dist/sue.css'
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekday.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekOfYear.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekYear.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/design-web-vue.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@w-sue/design-web-vue@latest/dist/design-web-vue.js"></script>
     <script>
       const { createApp } = Vue;
       const app = createApp({
         setup {
           return {
-            msg: "hello @sue/design-web-vue",
+            msg: "hello @w-sue/design-web-vue",
           };
         },
       });
@@ -918,11 +920,11 @@ import '@sue/design-web-vue/dist/sue.css'
 
 ### 按需加载
 
-`@sue/design-web-vue` 是一个完全的 Pure ESM 的项目，默认支持 tree shaking。
+`@w-sue/design-web-vue` 是一个完全的 Pure ESM 的项目，默认支持 tree shaking。
 
 ### TypeScript
 
-`@sue/design-web-vue` 使用 TypeScript 进行书写并提供了完整的定义文件。
+`@w-sue/design-web-vue` 使用 TypeScript 进行书写并提供了完整的定义文件。
 
 ## 链接
 
@@ -944,38 +946,38 @@ URL: https://www.ylib.design/docs/vue/tailwindcss-cn.md
 </template>
 ```
 
-如果你希望在 `@sue/design-web-vue` 项目中继续使用 Tailwind CSS，同时让工具类和 Sue Design 的设计 Token 保持一致，可以使用 `@sue/design-web-vue/tailwind`。
+如果你希望在 `@w-sue/design-web-vue` 项目中继续使用 Tailwind CSS，同时让工具类和 Sue Design 的设计 Token 保持一致，可以使用 `@w-sue/design-web-vue/tailwind`。
 
-这个插件会把 Sue Design 的 CSS 变量映射到 Tailwind 的主题系统中，让你在使用 `bg-primary`、`shadow-card`、`text-h1` 这类类名时，仍然能跟随 `@sue/design-web-vue` 的运行时主题变化。
+这个插件会把 Sue Design 的 CSS 变量映射到 Tailwind 的主题系统中，让你在使用 `bg-primary`、`shadow-card`、`text-h1` 这类类名时，仍然能跟随 `@w-sue/design-web-vue` 的运行时主题变化。
 
 ## 版本兼容
 
-`@sue/design-web-vue/tailwind` 跟随 `@sue/design-web-vue` 一起演进，请按下表选择匹配的版本：
+`@w-sue/design-web-vue/tailwind` 跟随 `@w-sue/design-web-vue` 一起演进，请按下表选择匹配的版本：
 
-| `@sue/design-web-vue` 版本 | `@sue/design-web-vue/tailwind` 版本 | 说明 |
+| `@w-sue/design-web-vue` 版本 | `@w-sue/design-web-vue/tailwind` 版本 | 说明 |
 | --- | --- | --- |
 | `>=1.3.0` | `^1.1.0` | 当前推荐版本。padding / margin token 与 1.3.0 对齐（移除了 `p-xxl`、`p-xxxl`、`m-xxxl`），并新增 `primary-text`、`success-bg-hover`、`text-placeholder`、`bg-solid` 等 token；同时新增 v4 命名空间安全入口 `compat.css` |
-| `<1.3.0` | `<1.1.0` | 1.3.0 之前的 antdv 使用的是旧的 spacing token，必须搭配 `@sue/design-web-vue/tailwind@<1.1.0`，否则会引用到已不存在的 CSS 变量 |
+| `<1.3.0` | `<1.1.0` | 1.3.0 之前的 antdv 使用的是旧的 spacing token，必须搭配 `@w-sue/design-web-vue/tailwind@<1.1.0`，否则会引用到已不存在的 CSS 变量 |
 
-> 升级 @sue/design-web-vue 到 1.3.0 时，请同时升级 `@sue/design-web-vue/tailwind` 到 `>=1.1.0`；反过来如果你的 @sue/design-web-vue 仍在 1.2.x 以下，请固定 `@sue/design-web-vue/tailwind` 在 1.0.x。
+> 升级 @w-sue/design-web-vue 到 1.3.0 时，请同时升级 `@w-sue/design-web-vue/tailwind` 到 `>=1.1.0`；反过来如果你的 @w-sue/design-web-vue 仍在 1.2.x 以下，请固定 `@w-sue/design-web-vue/tailwind` 在 1.0.x。
 
 ## 包信息
 
-- 包名：`@sue/design-web-vue/tailwind`
+- 包名：`@w-sue/design-web-vue/tailwind`
 - `peerDependencies`：`tailwindcss >= 3.0.0`
 
 ## 安装
 
-搭配 @sue/design-web-vue 1.3.0+：
+搭配 @w-sue/design-web-vue 1.3.0+：
 
 ```bash
-pnpm add -D tailwindcss @sue/design-web-vue/tailwind@^1.1.0
+pnpm add -D tailwindcss @w-sue/design-web-vue/tailwind@^1.1.0
 ```
 
-搭配 @sue/design-web-vue 1.2.x 及更早：
+搭配 @w-sue/design-web-vue 1.2.x 及更早：
 
 ```bash
-pnpm add -D tailwindcss @sue/design-web-vue/tailwind@~1.0
+pnpm add -D tailwindcss @w-sue/design-web-vue/tailwind@~1.0
 ```
 
 ## 什么时候用它
@@ -984,14 +986,14 @@ pnpm add -D tailwindcss @sue/design-web-vue/tailwind@~1.0
 
 - 你的项目已经在使用 Tailwind CSS
 - 你希望工具类与 Sue Design 设计 Token 对齐
-- 你希望保留 Tailwind 的开发体验，同时接入 `@sue/design-web-vue` 主题变量
+- 你希望保留 Tailwind 的开发体验，同时接入 `@w-sue/design-web-vue` 主题变量
 - 你需要运行时主题切换，而不是把颜色写死在构建产物里
 
 如果你更偏向 UnoCSS 方案，可以查看 [UnoCSS](/docs/vue/unocss) 文档。
 
 ## Tailwind CSS v4（推荐）
 
-Tailwind CSS v4 通过 `@theme` 机制接入主题变量。`@sue/design-web-vue/tailwind` 在 1.1.0 起提供 **两个并存入口**，你可以按项目需要二选一：
+Tailwind CSS v4 通过 `@theme` 机制接入主题变量。`@w-sue/design-web-vue/tailwind` 在 1.1.0 起提供 **两个并存入口**，你可以按项目需要二选一：
 
 | 入口 | 工具类示例 | 适用场景 |
 | --- | --- | --- |
@@ -1006,10 +1008,10 @@ Tailwind CSS v4 通过 `@theme` 机制接入主题变量。`@sue/design-web-vue/
 @import "tailwindcss";
 
 /* 二选一 —— 经典入口 */
-@import "@sue/design-web-vue/tailwind/theme.css";
+@import "@w-sue/design-web-vue/tailwind/theme.css";
 
 /* 或者 —— 命名空间安全入口（推荐） */
-@import "@sue/design-web-vue/tailwind/compat.css";
+@import "@w-sue/design-web-vue/tailwind/compat.css";
 ```
 
 ### 方式 2：动态生成主题 CSS
@@ -1020,7 +1022,7 @@ Tailwind CSS v4 通过 `@theme` 机制接入主题变量。`@sue/design-web-vue/
 import {
   generateCompatThemeCSS,
   generateThemeCSS,
-} from '@sue/design-web-vue/tailwind/v4'
+} from '@w-sue/design-web-vue/tailwind/v4'
 
 // 经典入口（默认 antPrefix='ant'）
 const css = generateThemeCSS({
@@ -1038,7 +1040,7 @@ const compatCss = generateCompatThemeCSS({
 
 ### compat.css 配置说明
 
-- `antPrefix`：@sue/design-web-vue CSS 变量前缀（对应 `ConfigProvider` 的 `prefixCls`）
+- `antPrefix`：@w-sue/design-web-vue CSS 变量前缀（对应 `ConfigProvider` 的 `prefixCls`）
 - `tokenPrefix`：注入 Tailwind v4 theme token 的命名空间，例如 `--color-ant-primary`、`--padding-ant-lg`、`--text-ant-lg`。同时会生成 `@utility p-ant-lg { padding: var(--padding-ant-lg) }` 这类安全的方向性 utility，避免覆盖 Tailwind 原生 `p-*`
 - `prefix`：额外的前缀 utility 写法（如 `sue-bg-primary`、`sue-p-lg`）。这些 utility 直接绑定到 antdv 变量，不依赖 `tokenPrefix`
 - `allowPrefixedUtilities`：是否生成上述前缀 utility。关闭后仅保留 `@theme inline` 中的 namespace token
@@ -1050,7 +1052,7 @@ const compatCss = generateCompatThemeCSS({
 ### 基础配置
 
 ```ts
-import antdPlugin from '@sue/design-web-vue/tailwind'
+import antdPlugin from '@w-sue/design-web-vue/tailwind'
 
 export default {
   content: ['./src/**/*.{vue,js,ts,jsx,tsx}'],
@@ -1061,7 +1063,7 @@ export default {
 ### 自定义配置
 
 ```ts
-import { createAntdPlugin } from '@sue/design-web-vue/tailwind'
+import { createAntdPlugin } from '@w-sue/design-web-vue/tailwind'
 
 export default {
   content: ['./src/**/*.{vue,js,ts,jsx,tsx}'],
@@ -1151,7 +1153,7 @@ export default {
 - Padding：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`
 - Margin：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`、`xxl`
 
-> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 Sue Design 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @sue/design-web-vue，请固定 `@sue/design-web-vue/tailwind` 在 1.0.x。
+> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 Sue Design 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @w-sue/design-web-vue，请固定 `@w-sue/design-web-vue/tailwind` 在 1.0.x。
 
 ## 1.3.0 新增的 token（1.1.0 起可用）
 
@@ -1173,7 +1175,7 @@ export default {
 
 ```vue
 <script setup lang="ts">
-import { ConfigProvider } from '@sue/design-web-vue'
+import { ConfigProvider } from '@w-sue/design-web-vue'
 </script>
 
 <template>
@@ -1206,38 +1208,38 @@ URL: https://www.ylib.design/docs/vue/unocss-cn.md
 </template>
 ```
 
-如果你希望在 `@sue/design-web-vue` 项目里使用原子化工具类，并且让这些工具类直接映射到 Sue Design 的 CSS 变量体系，可以使用 `@sue/design-web-vue/unocss`。
+如果你希望在 `@w-sue/design-web-vue` 项目里使用原子化工具类，并且让这些工具类直接映射到 Sue Design 的 CSS 变量体系，可以使用 `@w-sue/design-web-vue/unocss`。
 
 这个包提供了面向 Sue Design 设计 Token 的 UnoCSS 预设，适合希望继续使用 UnoCSS / Wind 风格语法，同时保持运行时主题切换能力的项目。
 
 ## 版本兼容
 
-`@sue/design-web-vue/unocss` 跟随 `@sue/design-web-vue` 一起演进，请按下表选择匹配的版本：
+`@w-sue/design-web-vue/unocss` 跟随 `@w-sue/design-web-vue` 一起演进，请按下表选择匹配的版本：
 
-| `@sue/design-web-vue` 版本 | `@sue/design-web-vue/unocss` 版本 | 说明 |
+| `@w-sue/design-web-vue` 版本 | `@w-sue/design-web-vue/unocss` 版本 | 说明 |
 | --- | --- | --- |
 | `>=1.3.0` | `^1.1.0` | 当前推荐版本。padding / margin token 与 1.3.0 对齐（移除了 `p-xxl`、`p-xxxl`、`m-xxxl`），并新增了 `primary-text`、`success-bg-hover`、`text-placeholder`、`bg-solid` 等 token；同时引入命名空间安全模式（`bg-ant-primary`） |
-| `<1.3.0` | `<1.1.0` | 1.3.0 之前的 antdv 使用的是旧的 spacing token，必须搭配 `@sue/design-web-vue/unocss@<1.1.0`，否则会出现 `p-xxl`、`m-xxxl` 等不存在的 CSS 变量 |
+| `<1.3.0` | `<1.1.0` | 1.3.0 之前的 antdv 使用的是旧的 spacing token，必须搭配 `@w-sue/design-web-vue/unocss@<1.1.0`，否则会出现 `p-xxl`、`m-xxxl` 等不存在的 CSS 变量 |
 
-> 升级 @sue/design-web-vue 到 1.3.0 时，请同时升级 `@sue/design-web-vue/unocss` 到 `>=1.1.0`；反过来如果你的 @sue/design-web-vue 仍在 1.2.x 以下，请固定 `@sue/design-web-vue/unocss` 在 1.0.x。
+> 升级 @w-sue/design-web-vue 到 1.3.0 时，请同时升级 `@w-sue/design-web-vue/unocss` 到 `>=1.1.0`；反过来如果你的 @w-sue/design-web-vue 仍在 1.2.x 以下，请固定 `@w-sue/design-web-vue/unocss` 在 1.0.x。
 
 ## 包信息
 
-- 包名：`@sue/design-web-vue/unocss`
+- 包名：`@w-sue/design-web-vue/unocss`
 - `peerDependencies`：`unocss >= 66.0.0`
 
 ## 安装
 
-搭配 @sue/design-web-vue 1.3.0+：
+搭配 @w-sue/design-web-vue 1.3.0+：
 
 ```bash
-pnpm add -D unocss @sue/design-web-vue/unocss@^1.1.0
+pnpm add -D unocss @w-sue/design-web-vue/unocss@^1.1.0
 ```
 
-搭配 @sue/design-web-vue 1.2.x 及更早：
+搭配 @w-sue/design-web-vue 1.2.x 及更早：
 
 ```bash
-pnpm add -D unocss @sue/design-web-vue/unocss@~1.0
+pnpm add -D unocss @w-sue/design-web-vue/unocss@~1.0
 ```
 
 ## 什么时候用它
@@ -1246,7 +1248,7 @@ pnpm add -D unocss @sue/design-web-vue/unocss@~1.0
 
 - 你已经在项目里使用 UnoCSS
 - 你希望复用 UnoCSS / Wind 风格的工具类习惯
-- 你希望颜色、圆角、阴影、字体等能力直接跟随 `@sue/design-web-vue` 的 CSS 变量
+- 你希望颜色、圆角、阴影、字体等能力直接跟随 `@w-sue/design-web-vue` 的 CSS 变量
 - 你需要运行时主题切换，而不是构建时写死主题值
 
 如果你正在使用 Tailwind CSS，可以查看 [Tailwind CSS](/docs/vue/tailwindcss) 文档。
@@ -1260,7 +1262,7 @@ pnpm add -D unocss @sue/design-web-vue/unocss@~1.0
 ```ts
 // uno.config.ts
 import { defineConfig } from 'unocss'
-import { presetAntd } from '@sue/design-web-vue/unocss'
+import { presetAntd } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -1289,7 +1291,7 @@ export default defineConfig({
 ```ts
 // uno.config.ts
 import { defineConfig } from 'unocss'
-import { presetAntdTailwind4 } from '@sue/design-web-vue/unocss'
+import { presetAntdTailwind4 } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -1367,7 +1369,7 @@ export default defineConfig({
 ```ts
 // uno.config.ts
 import { defineConfig } from 'unocss'
-import { presetAntd } from '@sue/design-web-vue/unocss'
+import { presetAntd } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -1386,7 +1388,7 @@ export default defineConfig({
 - Padding：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`
 - Margin：`xxs`、`xs`、`sm`、`md`、`lg`、`xl`、`xxl`
 
-> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 Sue Design 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @sue/design-web-vue，请固定 `@sue/design-web-vue/unocss` 在 1.0.x。
+> 1.1.0 起 `p-xxl`、`p-xxxl`、`m-xxxl` 不再生成，因为 Sue Design 1.3.0 已移除对应 CSS 变量。如果你仍在 1.2.x 及之前的 @w-sue/design-web-vue，请固定 `@w-sue/design-web-vue/unocss` 在 1.0.x。
 
 ## 工具类示例
 
@@ -1486,15 +1488,15 @@ Title: 国际化
 URL: https://www.ylib.design/docs/vue/i18n-cn.md
 ---
 
-`@sue/design-web-vue` 目前的默认文案是英文，如果需要使用其他语言，可以参考下面的方案。
+`@w-sue/design-web-vue` 目前的默认文案是英文，如果需要使用其他语言，可以参考下面的方案。
 
 ## ConfigProvider
 
-@sue/design-web-vue 提供了一个 Vue 组件 [ConfigProvider](/components/config-provider-cn) 用于全局配置国际化文案。
+@w-sue/design-web-vue 提供了一个 Vue 组件 [ConfigProvider](/components/config-provider-cn) 用于全局配置国际化文案。
 
 ```vue
 <script lang="ts" setup>
-import frFR from '@sue/design-web-vue/locale/fr_FR'
+import frFR from '@w-sue/design-web-vue/locale/fr_FR'
 </script>
 
 <template>
@@ -1604,7 +1606,7 @@ Sue Design 设计规范和技术上支持灵活的样式定制，以满足业务
 我们把影响主题的最小元素称为 **Design Token**。通过修改 Design Token，我们可以呈现出各种各样的主题或者组件。通过在 `ConfigProvider` 中传入 `theme` 属性，可以配置主题。
 
 :::warning
-`ConfigProvider` 对 `message.xxx`、`Modal.xxx`、`notification.xxx` 等静态方法不会生效，原因是在这些方法中，@sue/design-web-vue 会通过 `render` 动态创建新的 Vue 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
+`ConfigProvider` 对 `message.xxx`、`Modal.xxx`、`notification.xxx` 等静态方法不会生效，原因是在这些方法中，@w-sue/design-web-vue 会通过 `render` 动态创建新的 Vue 实体。其 context 与当前代码所在 context 并不相同，因而无法获取 context 信息。
 
 当你需要 context 信息（例如 ConfigProvider 配置的内容）时，可以通过 `Modal.useModal` 方法返回 modal 实体以及 contextHolder 节点，将其插入到你需要获取 context 位置即可。也可通过 [App 包裹组件](/components/app-cn) 简化 useModal 等方法需要手动植入 contextHolder 的问题。
 :::
@@ -1669,7 +1671,7 @@ Sue Design 设计规范和技术上支持灵活的样式定制，以满足业务
 </template>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 </script>
 ```
 
@@ -1731,7 +1733,7 @@ import { theme } from '@sue/design-web-vue'
 
 ### 禁用动画
 
-@sue/design-web-vue 默认内置了一些组件交互动效让企业级页面更加富有细节，在一些极端场景可能会影响页面交互性能，如需关闭动画可以 `token` 中的 `motion` 修改为 `false`：
+@w-sue/design-web-vue 默认内置了一些组件交互动效让企业级页面更加富有细节，在一些极端场景可能会影响页面交互性能，如需关闭动画可以 `token` 中的 `motion` 修改为 `false`：
 
 ```stackblitz {title="禁用动画"}
 <template>
@@ -1788,8 +1790,8 @@ onBeforeUnmount(() => {
 在`main.ts`中导入样式文件：
 
 ```ts
-import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/sue.css'
+import '@w-sue/design-spec/reset.css'
+import '@w-sue/design-web-vue/dist/sue.css'
 ```
 
 在`App.vue`中配置主题：
@@ -1801,7 +1803,7 @@ import '@sue/design-web-vue/dist/sue.css'
 </template>
 ```
 
-`@sue/design-spec/reset.css` 提供全局 reset；`@sue/design-web-vue/dist/sue.css` 包含所有组件样式，但不包含 hashed class。发布时 `sue.css` 已经包在 `@layer sue` 里，引入时不要再写 `layer(sue)`。
+`@w-sue/design-spec/reset.css` 提供全局 reset；`@w-sue/design-web-vue/dist/sue.css` 包含所有组件样式，但不包含 hashed class。发布时 `sue.css` 已经包在 `@layer sue` 里，引入时不要再写 `layer(sue)`。
 
 ### 动态切换
 
@@ -1886,7 +1888,7 @@ const primary = ref('#1677ff')
 </template>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue' // 或 @sue/design-web-vue
+import { theme } from '@w-sue/design-web-vue' // 或 @w-sue/design-web-vue
 
 const { useToken } = theme
 const { token } = useToken()
@@ -1900,10 +1902,10 @@ const { token } = useToken()
 #### 安装
 
 ```shell
-npm install -D @sue/design-web-vue/unocss
+npm install -D @w-sue/design-web-vue/unocss
 
 # 或者
-pnpm add -D @sue/design-web-vue/unocss
+pnpm add -D @w-sue/design-web-vue/unocss
 
 ```
 
@@ -1911,7 +1913,7 @@ pnpm add -D @sue/design-web-vue/unocss
 
 在`uno.config.ts`中引入插件：
 ```ts
-import { presetAntd } from '@sue/design-web-vue/unocss'
+import { presetAntd } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -1924,7 +1926,7 @@ export default defineConfig({
 
 请在`vscode`或者`webstorm`中安装`unocss`插件以获得更好的提示。
 
-默认我们在`unocss`的基础上增加了一些配置，如果你为了区分`unocss`和`@sue/design-web-vue`的token，可以使用`a-`前缀来使用类名:
+默认我们在`unocss`的基础上增加了一些配置，如果你为了区分`unocss`和`@w-sue/design-web-vue`的token，可以使用`a-`前缀来使用类名:
 
 ```vue
 <template>
@@ -1988,7 +1990,7 @@ const theme = {
 基本算法用于将 Seed Token 展开为 Map Token，比如由一个基本色算出一个梯度色板，或者由一个基本的圆角算出各种大小的圆角。算法可以单独使用，也可以任意地组合使用，比如可以将暗色算法和紧凑算法组合使用，得到一个暗色和紧凑相结合的主题。
 
 ```tsx
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { darkAlgorithm, compactAlgorithm } = theme
 
@@ -2119,7 +2121,7 @@ const legacyTheme = {
 ### 自定义 Frame 使用 foundation CSS
 
 ```css
-@import '@sue/design-spec/tokens.css';
+@import '@w-sue/design-spec/tokens.css';
 .custom-frame {
   background: var(--sue-gray-50);
   border-radius: var(--sue-radius-lg);
@@ -2158,7 +2160,7 @@ Sue Design 致力于提供给程序员**愉悦**的开发体验。
 
 ### 2. 使用组件
 
-直接用下面的代码替换 `App.vue` 的内容，用 Sfc 的方式直接使用 `@sue/design-web-vue` 组件。
+直接用下面的代码替换 `App.vue` 的内容，用 Sfc 的方式直接使用 `@w-sue/design-web-vue` 组件。
 
 ```vue
 <script setup lang="ts">
@@ -2182,29 +2184,29 @@ const value = ref
 
 ### 引入按需加载
 
-`@sue/design-web-vue`默认支持基于 ES modules 的 tree shaking，直接引入 `import { Button } from '@sue/design-web-vue';` 就会有按需加载的效果。
+`@w-sue/design-web-vue`默认支持基于 ES modules 的 tree shaking，直接引入 `import { Button } from '@w-sue/design-web-vue';` 就会有按需加载的效果。
 
 ### 借助`unplugin-vue-components`实现自动按需加载
 
 你可以通过 [unplugin-vue-components]来实现自动按需加载。
 
-我们提供了库适配器的库`@sue/design-web-vue/auto-import-resolver`
+我们提供了库适配器的库`@w-sue/design-web-vue/auto-import-resolver`
 
 #### 安装
 
 <InstallDependencies
-  npm='$ npm i @sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
-  yarn='$ yarn add @sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
-  pnpm='$ pnpm add @sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
-  bun='$ bun add @sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  npm='$ npm i @w-sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  yarn='$ yarn add @w-sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  pnpm='$ pnpm add @w-sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  bun='$ bun add @w-sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
 />
 
 #### 使用
 
-> 这里只介绍vite的使用方式，具体的请参考[@sue/design-web-vue/auto-import-resolver](https://www.npmjs.com/package/@sue/design-web-vue/auto-import-resolver)
+> 这里只介绍vite的使用方式，具体的请参考[@w-sue/design-web-vue/auto-import-resolver](https://www.npmjs.com/package/@w-sue/design-web-vue/auto-import-resolver)
 
 ```ts
-import { SueDesignResolver } from '@sue/design-web-vue/auto-import-resolver'
+import { SueDesignResolver } from '@w-sue/design-web-vue/auto-import-resolver'
 // vite.config.ts
 import Components from 'unplugin-vue-components/vite'
 
@@ -2222,144 +2224,35 @@ Title: 技能
 URL: https://www.ylib.design/docs/vue/skills-cn.md
 ---
 
-Agent Skills 是扩展 AI 功能的模块化能力。Sue Design Skills 为 AI Agent 提供 Sue Design 组件库的专业知识，让 AI 能够准确理解和使用组件。
+使用 `sue-design` 查询 Sue Design Vue 的组件 API、示例、主题 Token 和语义映射。查询可直接从终端运行。需要 Agent 工作流指引时，可安装轻量 Skills。
 
-## 什么是 Agent Skills？
+## 查询组件资料
 
-Agent Skills 是可重用的、基于文件系统的资源，为 AI Agent 提供特定领域的专业知识：工作流、上下文和最佳实践，将通用代理转变为专家。与提示不同（提示是对话级别的一次性任务指令），**Skills 按需加载，无需在多个对话中重复提供相同的指导**。
-
-### 为什么使用 Sue Design Skills？
-
-**主要优势**：
-- **专业化 AI**：为 Sue Design 组件开发定制功能，让 AI 成为组件库专家
-- **减少重复**：创建一次，自动使用。无需每次都告诉 AI 如何使用组件
-- **组合功能**：结合 Skills 构建复杂的组件开发工作流
-- **减少幻觉**：通过提供真实的文档和示例，避免 AI 生成不存在的 Props 或错误的用法
-- **离线可用**：Skills 将文档内容本地化，不依赖外部链接，确保稳定可靠
-
-## Skills 如何工作
-
-Skills 利用 AI Agent 的虚拟机环境提供超越仅使用提示可能实现的功能。AI Agent 在具有文件系统访问权限的虚拟机中运行，允许 Skills 作为包含指令、可执行代码和参考资料的目录存在。
-
-这种基于文件系统的架构支持**渐进式披露**：AI Agent 按需分阶段加载信息，而不是预先消耗上下文。
-
-### 三级加载机制
-
-Skills 可以包含三种类型的内容，每种在不同时间加载：
-
-| 级别 | 加载时间 | 令牌成本 | 内容 |
-|---|---|---|---|
-| **第 1 级：元数据** | 始终（启动时） | 约 100 个令牌 | YAML 前置数据中的 `name` 和 `description` |
-| **第 2 级：指令** | 触发 Skill 时 | 不到 5k 个令牌 | 包含指令和指导的 SKILL.md 主体 |
-| **第 3 级：资源** | 按需 | 实际上无限制 | 通过 bash 执行的捆绑文件，不将内容加载到上下文中 |
-
-**这意味着什么？**
-- AI Agent 启动时只知道「有一个 Sue Design Skill 可以帮助处理组件」
-- 当你请求「使用 Button 组件」时，AI 才加载 Button 的完整文档
-- 如果文档引用了示例代码，AI 会按需读取这些文件
-- 未使用的组件文档不会消耗任何上下文
-
-> 💡 **类比**：就像为新团队成员准备的入职指南。他们知道指南的存在（元数据），需要时打开相关章节（指令），必要时查看详细附录（资源）。
-
-## 安装
-
-::: tip 需要注意的是
-
-我们建议不要单独食用 Sue Design Skill 配合 [Antfu Skills 集合] 来使用更佳，如果你使用 `vue` 可以将 `vue` 的skill以及相关的 `skills` 全都导入以减少 `AI` 幻觉，让他的输出更为标准！
-
-:::
-
-通过 Skills CLI 安装 Sue Design 技能集：
+需要 Node ≥22.12。`0.3.0` 发布后，从宿主项目通过 npm 官方 registry 运行固定版本。资料随 CLI 分发，安装后可离线查询。
 
 ```bash
-npx skills add @sue/design-web-vue/skills
+npx --package @w-sue/design-cli@0.3.0 sue-design component show Button --framework vue --section API
+npx --package @w-sue/design-cli@0.3.0 sue-design example list button --framework vue
+npx --package @w-sue/design-cli@0.3.0 sue-design example show button basic --framework vue
 ```
 
-## 使用方法
+使用 `--locale zh-CN` 或 `--locale en-US` 指定文档语言。`token show` 查询主题 Token，`mapping show` 查询设计语义对应的组件或服务。示例标明 `vue-sfc` 格式。批量语义 DOM 可读取本站的 [`llms-semantic.json`](/llms-semantic.json)。
 
-安装后，AI Agent 会在与 Sue Design 组件相关的请求中**自动使用** Skills。为了获得最稳定的效果，建议在提示词前显式声明：
-
-```
-use @sue/design-web-vue skill, <你的需求>
-```
-
-这样可以显式触发技能；否则可能因匹配度不足导致触发不稳定。
-
-### 使用示例
-
-**基础组件开发**：
-```
-use @sue/design-web-vue skill, 创建一个包含表单验证的登录页面
-```
-
-**复杂交互**：
-```
-use @sue/design-web-vue skill, 实现一个带搜索、分页和筛选功能的数据表格
-```
-
-**组件定制**：
-```
-use @sue/design-web-vue skill, 根据 AGENTS.md 规范重构 Button 组件，确保 Props/Emits/Slots 定义正确
-```
-
-**问题诊断**：
-```
-use @sue/design-web-vue skill, 为什么我的 Form 组件验证不生效？
-```
-
-## 技术实现
-
-### Skill 结构
-
-Sue Design Skills 遵循标准 Skill 结构：
-
-```yaml
----
-name: @sue/design-web-vue
-description: Sue Design 组件库开发专家...
----
-
-# Sue Design 组件开发
-
-## 快速开始
-[组件开发工作流]
-
-## API 约定
-[Props/Emits/Slots 规范]
-
-## 示例
-有关具体组件用法，请参阅 [references/components/](references/components/)
-```
-
-### 生成流程
-
-1. **文档提取**：从 playground 提取组件文档的 markdown 文件
-2. **示例转换**：将 Vue SFC 示例转换为 markdown 格式
-3. **内容聚合**：将文档和示例复制到 `references/` 目录
-4. **元数据生成**：创建 YAML 前置数据和主指令
-5. **离线优化**：确保所有内容离线可用，不依赖外部链接
-
-生成脚本支持单语言输出，以减少 Skill 体积：
+发布前，可用本地包验证同一入口。
 
 ```bash
-pnpm run generate:en  # 生成英文版本
-pnpm run generate:zh  # 生成中文版本
+npx --package /absolute/path/w-sue-design-cli-0.3.0.tgz sue-design schema cli
 ```
 
-## 支持的AI平台
+## 安装或更新 Skills
 
-Sue Design Skills 作为**自定义 Skills** 可在多个 AI 平台使用：
+CLI 可安装 Web 实现、组件查询和页面场景指引。以 Codex 为例，发布后先预览安装路径，再移除 `--dry-run` 执行。Cursor 和 Claude Code 分别使用 `--agent cursor` 和 `--agent claude`。
 
-1. Claude Code
-2. Codex
-3. Github Copilot
-4. Cusor
-5. Antigravity
-6. ...
+```bash
+npx --package @w-sue/design-cli@0.3.0 sue-design skills install --target web --agent codex --dry-run
+```
 
-## 贡献
-
-该项目是一个**早期实验**，旨在为 AI Agent 提供面向 Sue Design 的专用技能。欢迎通过 [GitHub Issues] 提供反馈，帮助我们提升覆盖范围与准确性。
+已有旧 Skill 时，在预览命令中加 `--force`，确认选中的同名目录后移除 `--dry-run` 执行。`--force` 会替换这些目录。安装后可以用 `design-web-components` 查询组件用法，或用 `design-web-skill` 按宿主框架生成和评审页面。
 
 ---
 Title: 进阶使用
@@ -2370,12 +2263,12 @@ URL: https://www.ylib.design/docs/vue/compatible-style-cn.md
 
 Sue Design 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q=defaults)。默认情况下，我们使用了一些现代 CSS 特性来提高样式的可维护性和可扩展性，这些特性在旧版浏览器中可能不被支持，好在我们可以通过一些降级兼容方案来解决。
 
-| 特性 | @sue/design-web-vue 版本 | 兼容性 | 最低 Chrome 版本 | 降级兼容方案 |
+| 特性 | @w-sue/design-web-vue 版本 | 兼容性 | 最低 Chrome 版本 | 降级兼容方案 |
 | --- |---------------| --- | --- | --- |
 | [:where 选择器](https://developer.mozilla.org/en-US/docs/Web/CSS/:where) | `>=1.0.0`     | [caniuse](https://caniuse.com/?search=%3Awhere) | Chrome 88 | `<StyleProvider hashPriority="high">` |
 | [CSS 逻辑属性](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Logical_Properties) | `>=1.0.0`     | [caniuse](https://caniuse.com/css-logical-props) | Chrome 89 | `<StyleProvider transformers={[legacyLogicalPropertiesTransformer]}>` |
 
-如果你需要兼容旧版浏览器，请根据实际需求使用 `@sue/cssinjs` 的 [StyleProvider] 降级处理。
+如果你需要兼容旧版浏览器，请根据实际需求使用 `@w-sue/cssinjs` 的 [StyleProvider] 降级处理。
 
 ## `:where` 选择器
 
@@ -2385,7 +2278,7 @@ Sue Design 支持[最近 2 个版本的现代浏览器](https://browsersl.ist/#q
 - Chrome 最低支持版本：88
 - 默认启用：是
 
-Sue Design 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优先级，以减少用户升级时额外调整自定义样式的成本，不过 `:where` 语法的[兼容性](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)在低版本浏览器比较差。在某些场景下你如果需要支持旧版浏览器，你可以使用 `@sue/cssinjs` 取消默认的降权操作（请注意版本保持与 Sue Design 一致）：
+Sue Design 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优先级，以减少用户升级时额外调整自定义样式的成本，不过 `:where` 语法的[兼容性](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)在低版本浏览器比较差。在某些场景下你如果需要支持旧版浏览器，你可以使用 `@w-sue/cssinjs` 取消默认的降权操作（请注意版本保持与 Sue Design 一致）：
 
 ```vue
 <template>
@@ -2429,11 +2322,11 @@ Sue Design 的 CSS-in-JS 默认通过 `:where` 选择器降低 CSS Selector 优�
 - Chrome 最低支持版本：89
 - 默认启用：是
 
-为了统一 LTR 和 RTL 样式，Sue Design 使用了 CSS 逻辑属性。例如原 `margin-left` 使用 `margin-inline-start` 代替，使其在 LTR 和 RTL 下都为起始位置间距。如果你需要兼容旧版浏览器（如 360 浏览器、QQ 浏览器 等等），可以通过 `@sue/cssinjs` 的 `StyleProvider` 配置 `transformers` 将其转换：
+为了统一 LTR 和 RTL 样式，Sue Design 使用了 CSS 逻辑属性。例如原 `margin-left` 使用 `margin-inline-start` 代替，使其在 LTR 和 RTL 下都为起始位置间距。如果你需要兼容旧版浏览器（如 360 浏览器、QQ 浏览器 等等），可以通过 `@w-sue/cssinjs` 的 `StyleProvider` 配置 `transformers` 将其转换：
 
 ```vue
 <script lang="ts" setup>
-import { legacyLogicalPropertiesTransformer } from '@sue/cssinjs'
+import { legacyLogicalPropertiesTransformer } from '@w-sue/cssinjs'
 </script>
 
 <template>
@@ -2466,7 +2359,7 @@ import { legacyLogicalPropertiesTransformer } from '@sue/cssinjs'
 
 ```vue
 <script lang="ts" setup>
-import { autoPrefixTransformer } from '@sue/cssinjs'
+import { autoPrefixTransformer } from '@w-sue/cssinjs'
 </script>
 
 <template>
@@ -2530,7 +2423,7 @@ Sue Design 的样式会被封装在 `@layer` 中，以降低优先级：
 
 ```vue
 <script lang="ts" setup>
-import { px2remTransformer } from '@sue/cssinjs'
+import { px2remTransformer } from '@w-sue/cssinjs'
 
 const px2rem = px2remTransformer({
   rootValue: 32, // 32px = 1rem; @default 16
@@ -2578,10 +2471,10 @@ const px2rem = px2remTransformer({
 
 ## Shadow DOM 场景
 
-在 Shadow DOM 场景中，由于其添加 `<style />` 标签的方式与普通 DOM 不同，所以需要使用 `@sue/cssinjs` 的 `StyleProvider` 配置 `container` 属性用于设置插入位置：
+在 Shadow DOM 场景中，由于其添加 `<style />` 标签的方式与普通 DOM 不同，所以需要使用 `@w-sue/cssinjs` 的 `StyleProvider` 配置 `container` 属性用于设置插入位置：
 
 ```tsx
-import { StyleProvider } from '@sue/cssinjs'
+import { StyleProvider } from '@w-sue/cssinjs'
 import { render } from 'vue'
 
 const shadowRoot = someEle.attachShadow({ mode: 'open' })
@@ -2640,8 +2533,8 @@ render(
 @layer theme, base, reset, sue, components, utilities;
 
 @import "tailwindcss";
-@import "@sue/design-spec/reset.css" layer(reset);
-@import "@sue/design-web-vue/dist/sue.css";
+@import "@w-sue/design-spec/reset.css" layer(reset);
+@import "@w-sue/design-web-vue/dist/sue.css";
 ```
 
 `reset.css` 放进 `layer(reset)`，否则未分层的 reset 会压过 `@layer sue`。`sue.css` 发布时已经在 `@layer sue` 里，不要再加 `layer(sue)`。不使用静态文件时，去掉最后一行即可。
@@ -2709,7 +2602,7 @@ Title: 通用属性
 URL: https://www.ylib.design/docs/vue/common-props-cn.md
 ---
 
-> Tips: 以下通用属性适用于 @sue/design-web-vue 大部分组件，不支持的组件会单独说明。
+> Tips: 以下通用属性适用于 @w-sue/design-web-vue 大部分组件，不支持的组件会单独说明。
 
 | 参数        | 说明 | 类型 | 默认值 |
 |-----------| --- | --- | --- |
@@ -3217,8 +3110,8 @@ const icon = () => h(Smile)
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Alert 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { AlertProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { AlertProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -3712,7 +3605,7 @@ function onChange(link: string) {
 您可以通过 `classes` 和 `styles` 传入对象/函数可以自定义 Anchor 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { AnchorProps } from '@sue/design-web-vue'
+import type { AnchorProps } from '@w-sue/design-web-vue'
 
 const classesObject: AnchorProps['classes'] = {
   root: 'demo-anchor-root',
@@ -3893,7 +3786,7 @@ import MyPage2 from './myPage2.vue'
 </template>
 
 <script setup lang="ts">
-  import { App } from '@sue/design-web-vue';
+  import { App } from '@w-sue/design-web-vue';
 
   const { message, modal, notification } = App.useApp();
 
@@ -3921,7 +3814,7 @@ import MyPage2 from './myPage2.vue'
 ```html
 <!-- myPage2.vue -->
 <script setup lang="ts">
-  import { App } from '@sue/design-web-vue'
+  import { App } from '@w-sue/design-web-vue'
 
   const { message, modal, notification } = App.useApp();
 
@@ -5578,7 +5471,7 @@ URL: https://www.ylib.design/components/border-beam-cn.md
 通过 `color` 配置单色字符串或渐变停靠点数组，可以为流光指定主题。`percent` 使用 `0 ~ 100` 的输入区间，组件内部会自动为尾部透明过渡预留空间。
 ```vue
 <script setup lang="ts">
-import type { BorderBeamGradient } from '@sue/design-web-vue'
+import type { BorderBeamGradient } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface Preset {
@@ -5868,7 +5761,7 @@ const items = [
 ```vue
 <script lang="ts" setup>
 import { House, User } from '@lucide/vue'
-import type { BreadcrumbItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType } from '@w-sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {
@@ -5901,7 +5794,7 @@ const items: BreadcrumbItemType[] = [
 带有路由参数的。
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType } from '@w-sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {
@@ -5992,7 +5885,7 @@ const items = [
 自定义单独的分隔符。
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType } from '@w-sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {
@@ -6074,7 +5967,7 @@ const menuItems = [
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Breadcrumb 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbProps } from '@sue/design-web-vue'
+import type { BreadcrumbProps } from '@w-sue/design-web-vue'
 
 const classesObject = {
   root: 'demo-breadcrumb-root',
@@ -6208,7 +6101,7 @@ const item = {
 
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbProps } from '@sue/design-web-vue'
+import type { BreadcrumbProps } from '@w-sue/design-web-vue'
 import { RouterLink } from 'vue-router'
 
 const items: BreadcrumbProps['items'] = [
@@ -6300,7 +6193,7 @@ URL: https://www.ylib.design/components/button-cn.md
 同时设置 `color` 和 `variant` 属性，可以衍生出更多的变体按钮。
 ```vue
 <script setup lang="ts">
-import { useResponsive } from '@sue/design-web-vue'
+import { useResponsive } from '@w-sue/design-web-vue'
 
 const { xl } = useResponsive()
 </script>
@@ -6876,7 +6769,7 @@ function cancel() {
 ```vue
 <script setup lang="ts">
 import { Download } from '@lucide/vue'
-import type { SizeType } from '@sue/design-web-vue'
+import type { SizeType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -6973,7 +6866,7 @@ const size = ref<SizeType>('large')
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { MenuEmits } from '@sue/design-web-vue'
+import type { MenuEmits } from '@w-sue/design-web-vue'
 
 const onMenuClick: MenuEmits['click'] = (e) => {
   console.log('click', e)
@@ -7112,8 +7005,8 @@ import { Hexagon } from '@lucide/vue'
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Button 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { ButtonProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { ButtonProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -7202,7 +7095,7 @@ const stylesFn: ButtonProps['styles'] = (info) => {
 
 | 事件 | 说明 | 类型 | 版本 |
 | --- | --- | --- | --- |
-| `click` | 点击按钮时的回调 | (event: React.MouseEvent&lt;HTMLElement, MouseEvent&gt;) =&gt; void | - |
+| `click` | 点击按钮时的回调 | (event: MouseEvent) =&gt; void | - |
 
 #### 插槽 {#slots}
 
@@ -7325,7 +7218,7 @@ const value = shallowRef()
 一个复杂的应用示例，用 `cellRender` 自定义需要渲染的数据。
 ```vue
 <script setup lang="ts">
-import type { BadgeProps } from '@sue/design-web-vue'
+import type { BadgeProps } from '@w-sue/design-web-vue'
 
 function getListData(value: any) {
   let listData: { type: string, content: string }[] = [] // Specify the type of listData
@@ -7414,9 +7307,9 @@ function getMonthData(value: any) {
 用于嵌套在空间有限的容器中。
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web-vue'
+import type { CalendarProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -7466,9 +7359,9 @@ function onSelect(value: Dayjs) {
 展示农历、节气等信息。
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web-vue'
+import type { CalendarProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import { HolidayUtil, Lunar } from 'lunar-typescript'
 import { ref } from 'vue'
@@ -7695,7 +7588,7 @@ function onSelect(value, selectInfo) {
 ```vue
 <script setup lang="ts">
 import type { Dayjs } from 'dayjs'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import dayLocaleData from 'dayjs/plugin/localeData'
 import 'dayjs/locale/zh-cn'
@@ -7775,7 +7668,7 @@ function getMonthOptions(value: Dayjs) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Calendar 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web-vue'
+import type { CalendarProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const classes = {
@@ -8223,9 +8116,9 @@ import { Ellipsis, Pencil, Settings } from '@lucide/vue'
 ```vue
 <script setup lang="ts">
 import { Heart, Pencil, Share2 } from '@lucide/vue'
-import type { CardProps } from '@sue/design-web-vue'
+import type { CardProps } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const { token } = theme.useToken()
@@ -8517,7 +8410,7 @@ function onChange(currentSlide: number) {
 位置有 4 个方向。
 ```vue
 <script setup lang="ts">
-import type { CarouselProps } from '@sue/design-web-vue'
+import type { CarouselProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type DotPlacement = CarouselProps['dotPlacement']
@@ -8834,7 +8727,7 @@ const val = ref()
 默认值通过数组的方式指定。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -8890,7 +8783,7 @@ const onChange: CascaderEmits['change'] = (value) => {
 切换按钮和结果分开。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface Option {
@@ -8943,7 +8836,7 @@ const onChange: CascaderEmits['change'] = (_value, selectedOptions) => {
 通过移入展开下级菜单，点击完成选择。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -9006,7 +8899,7 @@ const displayRender = (labels: string[]) => labels[labels.length - 1]
 通过指定 options 里的 `disabled` 字段。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -9064,7 +8957,7 @@ const onChange: CascaderEmits['change'] = (value) => {
 这种交互允许只选中父级选项。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 interface Option {
@@ -9122,7 +9015,7 @@ const value = shallowRef()
 一次性选择多个选项。通过添加 `disableCheckbox` 属性,选择具体某一个`checkbox`禁用 。可以通过类名修改禁用的样式。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string | number
@@ -9186,8 +9079,8 @@ const onChange: CascaderEmits['change'] = (value) => {
 通过设置 `showCheckedStrategy` 选择回填方式。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
-import { Cascader } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
+import { Cascader } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const SHOW_CHILD = Cascader.SHOW_CHILD
@@ -9271,7 +9164,7 @@ const value1 = shallowRef([['bamboo']])
 不同大小的级联选择器。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -9443,7 +9336,7 @@ function getLabelKey(label: string, selectedOptions: Option[] | undefined, index
 > `Cascader[showSearch]` 暂不支持服务端搜索，更多信息见 [#5547]
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -9520,7 +9413,7 @@ function filter(inputValue: string, path: Option[]) {
 > 注意：`loadData` 与 `showSearch` 无法一起使用。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface Option {
@@ -9581,7 +9474,7 @@ function loadData(selectedOptions: Option[]) {
 自定义字段名。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   code: string
@@ -9643,7 +9536,7 @@ const onChange: CascaderEmits['change'] = (value) => {
 ```vue
 <script setup lang="ts">
 import { Smile } from '@lucide/vue'
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -9898,7 +9791,7 @@ Cascader 形态变体，可选 `outlined` `filled` `borderless` `underlined` 四
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Cascader 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits, CascaderProps } from '@sue/design-web-vue'
+import type { CascaderEmits, CascaderProps } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -10011,7 +9904,7 @@ const onChange: CascaderEmits['change'] = (value) => {
 适用于一些需要内嵌适用的场景。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface Option {
@@ -10393,8 +10286,8 @@ function onChange(checkedValues: any[]) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Checkbox 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { CheckboxProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { CheckboxProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const checked = ref(true)
@@ -10673,7 +10566,7 @@ const items = [
 嵌套折叠面板。
 ```vue
 <script setup lang="ts">
-import { Collapse } from '@sue/design-web-vue'
+import { Collapse } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const text = `
@@ -10754,9 +10647,9 @@ const items = [
 ```vue
 <script setup lang="ts">
 import { ChevronRight } from '@lucide/vue'
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, h } from 'vue'
 
 const text = `
@@ -10882,7 +10775,7 @@ function onChange(key: string[]) {
 ```vue
 <script setup lang="ts">
 import { Settings } from '@lucide/vue'
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -11040,7 +10933,7 @@ const disabledItems = [
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Collapse 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const text
@@ -11240,7 +11133,7 @@ URL: https://www.ylib.design/components/color-picker-cn.md
 通过 `value` 和 `onChange` 设置组件为受控模式，如果通过 `onChangeComplete` 受控则会锁定展示颜色。
 ```vue
 <script setup lang="ts">
-import type { Color, ColorValueType } from '@sue/design-web-vue'
+import type { Color, ColorValueType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const color = shallowRef<ColorValueType>('#1677ff')
@@ -11364,7 +11257,7 @@ const color = shallowRef('#1677ff')
 清除已选择的颜色。
 ```vue
 <script setup lang="ts">
-import type { ColorValueType } from '@sue/design-web-vue'
+import type { ColorValueType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const color = shallowRef<ColorValueType>('#1677ff')
@@ -11378,7 +11271,7 @@ const color = shallowRef<ColorValueType>('#1677ff')
 自定义颜色面板的触发器。
 ```vue
 <script setup lang="ts">
-import type { ColorValueType } from '@sue/design-web-vue'
+import type { ColorValueType } from '@w-sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 type Color = Extract<ColorValueType, string | { cleared: any }>
@@ -11411,7 +11304,7 @@ const bgColor = computed(() => {
 编码格式，支持 `HEX`、`HSB`、`RGB`。
 ```vue
 <script setup lang="ts">
-import type { ColorPickerProps, ColorValueType } from '@sue/design-web-vue'
+import type { ColorPickerProps, ColorValueType } from '@w-sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 type Color = Extract<ColorValueType, string | { cleared: any }>
@@ -11504,7 +11397,7 @@ const hsbValue = shallowRef('hsb(215, 91%, 100%)')
 ```vue
 <script setup lang="ts">
 import { generate, green, presetPalettes, red } from '@ant-design/colors'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 const { useToken } = theme
@@ -11536,7 +11429,7 @@ const presets = computed(() => genPresets({
 ```vue
 <script setup lang="ts">
 import { cyan, generate, green, presetPalettes, red } from '@ant-design/colors'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 const { useToken } = theme
@@ -11803,11 +11696,11 @@ ConfigProvider 使用 Vue 的 provide/inject 特性，只需在应用外围包�
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { ConfigProviderProps, TableProps, TourStepItem, UploadFile } from '@sue/design-web-vue'
+import type { ConfigProviderProps, TableProps, TourStepItem, UploadFile } from '@w-sue/design-web-vue'
 
-import { Modal, theme } from '@sue/design-web-vue'
-import enUS from '@sue/design-web-vue/locale/en_US'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import { Modal, theme } from '@w-sue/design-web-vue'
+import enUS from '@w-sue/design-web-vue/locale/en_US'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 import dayjs from 'dayjs'
 import { reactive, ref, shallowRef, watch } from 'vue'
 import 'dayjs/locale/zh-cn'
@@ -12030,7 +11923,7 @@ function confirm() {
 ```vue
 <script setup lang="ts">
 import { ChevronLeft, ChevronRight, Download, Minus, Plus, Search as SearchIcon, Smile } from '@lucide/vue'
-import type { ConfigProviderProps, TreeDataNode, TreeSelectEmits } from '@sue/design-web-vue'
+import type { ConfigProviderProps, TreeDataNode, TreeSelectEmits } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 
@@ -12645,7 +12538,7 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
 修改默认组件尺寸。
 ```vue
 <script setup lang="ts">
-import type { ConfigProviderProps, TableProps } from '@sue/design-web-vue'
+import type { ConfigProviderProps, TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type SizeType = ConfigProviderProps['componentSize']
@@ -12716,7 +12609,7 @@ const tabItems = [
 通过 `theme` 修改主题。
 ```vue
 <script setup lang="ts">
-import type { Color } from '@sue/design-web-vue'
+import type { Color } from '@w-sue/design-web-vue'
 import { computed, reactive } from 'vue'
 
 interface ThemeData {
@@ -12807,7 +12700,7 @@ function handleButtonColorChange(color: Color) {
 波纹效果带来了灵动性，可以通过 `component` 判断来自哪个组件。
 ```vue
 <script setup lang="ts">
-import type { ConfigProviderProps } from '@sue/design-web-vue'
+import type { ConfigProviderProps } from '@w-sue/design-web-vue'
 
 function createHolder(node: HTMLElement) {
   const { borderWidth } = getComputedStyle(node)
@@ -12924,8 +12817,8 @@ const configs: Array<{ name: string, wave: WaveConfig }> = [
 ```vue
 <script setup lang="ts">
 import { CircleAlert } from '@lucide/vue'
-import { StyleProvider } from '@sue/cssinjs'
-import { App, ConfigProvider, message, Modal, notification } from '@sue/design-web-vue'
+import { StyleProvider } from '@w-sue/cssinjs'
+import { App, ConfigProvider, message, Modal, notification } from '@w-sue/design-web-vue'
 import { h, onBeforeUnmount, onMounted } from 'vue'
 
 function holderRender(children: any) {
@@ -12989,7 +12882,7 @@ function showModal() {
 获取父级 `Provider` 的值。如 `DisabledContextProvider`、`SizeContextProvider`。
 ```vue
 <script setup lang="ts">
-import type { ConfigProviderProps } from '@sue/design-web-vue'
+import type { ConfigProviderProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 import ConfigDisplay from './use-config-display.vue'
 
@@ -13029,6 +12922,15 @@ const disabled = ref(true)
 </template>
 ```
 
+<demo src="./demo/overlay-layers.vue">浮层范围</demo>
+
+<demo src="./demo/workspace-theme.vue">工作区主题与设置导航</demo>
+<demo src="./demo/native-dialog.vue">原生对话框中的下拉与反馈</demo>
+
+品牌覆盖同时设置 `Button.primaryColor`、`primaryBg`、`primaryHoverBg` 和 `primaryActiveBg`。原生表单规则限定在原生控件上，并与 Sue 共享控件高度。
+
+原生 `showModal()` 对话框内使用专用挂载节点。它与滚动区同级，下拉不受滚动裁切，反馈留在对话框内。Escape 先关下拉或最上层确认框，关闭后把焦点还给对应触发器。
+
 ## API
 
 通用属性参考：[通用属性](/docs/vue/common-props)
@@ -13064,7 +12966,7 @@ const disabled = ref(true)
 设置 `Modal`、`Message`、`Notification` 静态方法配置，只会对非 hooks 的静态方法调用生效。
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 ConfigProvider.config({
@@ -13085,7 +12987,7 @@ ConfigProvider.config({
 获取父级 `Provider` 的值，如 `DisabledContextProvider`、`SizeContextProvider`。
 
 ```ts
-import { useConfig } from '@sue/design-web-vue/config-provider/context'
+import { useConfig } from '@w-sue/design-web-vue/config-provider/context'
 
 const config = useConfig
 const { componentDisabled, componentSize } = config.value
@@ -13208,13 +13110,25 @@ const { componentDisabled, componentSize } = config.value
 
 相关 issue: [#39045]
 
-Vite 生产模式下 cjs 默认导出需要使用 `enUS.default`。你可以直接从 `locale/` 入口引入，如 `import enUS from '@sue/design-web-vue/locale/en_US'`，保证开发和生产一致。
+Vite 生产模式下 cjs 默认导出需要使用 `enUS.default`。你可以直接从 `locale/` 入口引入，如 `import enUS from '@w-sue/design-web-vue/locale/en_US'`，保证开发和生产一致。
 
 ### `prefixCls` 的优先级（前者会被后者覆盖） {#faq-prefixcls-priority}
 
 1. ConfigProvider.config 设置 prefixCls 为 prefix-1
 2. ConfigProvider.config 设置 holderRender（内部包裹 ConfigProvider 并设置 prefix-2）
 3. message.config 设置 prefixCls 为 prefix-3
+
+## 浮层层级 {#overlay-layers}
+
+浮层按所属范围和实际打开顺序动态分配，不按组件的固定 z-index 排序。全局基线 `zIndexPopupBase` 默认为 1000。同一范围内，首个 Select、Popover、Tooltip、Dropdown、Picker、菜单等面板为基线 +100，后续每次 +1；普通面板嵌套共用范围。Modal、Drawer、图片预览、Tour、全屏 Spin 在当前普通最高值上 +1000，并建立新范围。
+
+例如：Select 1100 → Popover 1101 → 其他面板 1102 → Modal 2102 → Modal 内 Select 2202 → 内部面板 2203 → 新 Modal 3203。空栈首开 Modal 为 2000。
+
+页面面板始终低于 Modal；之后打开的页面面板继续使用页面范围，例如 1103。未碰撞时已有层级不变；页面范围追上 Modal 时，整体抬高前景范围及其自动分配的后代。
+
+Message、Notification 使用独立置顶序列；内容中打开的面板继承置顶范围。只在实际打开时登记，关闭动画结束后释放。关闭不压缩其他显示中的层级；全部关闭后恢复基线，内容更新和定位不占新层、不重建内容。
+
+显式 `zIndex`（包括 0）保持绝对覆盖语义，可覆盖自动优先级。组件 `zIndexPopup` 样式 token 是 CSS 后备值，不代表动态分配的最终层级。`getPopupContainer` / `getContainer` 只改变 DOM 挂载位置，仍受容器的 overflow 和 CSS 层叠上下文约束。
 
 ---
 Title: ContextMenu
@@ -13235,8 +13149,8 @@ URL: https://www.ylib.design/components/context-menu-cn.md
 最简单的右键菜单。弹出位置会跟随右键点击坐标。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -13277,8 +13191,8 @@ const { token } = theme.useToken()
 ```vue
 <script setup lang="ts">
 import { Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -13330,8 +13244,8 @@ const { token } = theme.useToken()
 传入的菜单里有多个层级。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -13403,8 +13317,8 @@ const { token } = theme.useToken()
 点击菜单项后会触发事件，用户可以通过相应的菜单项 key 进行不同的操作。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { message, theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { message, theme } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -13451,8 +13365,8 @@ const { token } = theme.useToken()
 使用 `popupRender` 对右键菜单进行自由扩展。如果你并不需要 Menu 内容，请直接使用 Popover 组件。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const items: MenuItemType[] = [
@@ -13516,8 +13430,8 @@ const areaStyle = computed(() => ({
 默认是点击关闭菜单，可以关闭此功能。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const open = ref(false)
@@ -13577,8 +13491,8 @@ const areaStyle = computed(() => ({
 ```vue
 <script setup lang="ts">
 import { LogOut, Settings } from '@lucide/vue'
-import type { ContextMenuProps, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { ContextMenuProps, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const { token } = theme.useToken()
@@ -13813,7 +13727,7 @@ const year = shallowRef()
 多选，不支持 `showTime` 以及 `picker="time"`。
 ```vue
 <script setup lang="ts">
-import type { DatePickerEmits } from '@sue/design-web-vue/date-picker/generatePicker/generateSinglePicker.tsx'
+import type { DatePickerEmits } from '@w-sue/design-web-vue/date-picker/generatePicker/generateSinglePicker.tsx'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { shallowRef } from 'vue'
@@ -13857,7 +13771,7 @@ const handleChange: DatePickerEmits<Dayjs>['change'] = (date, dateString) => {
 DatePicker 默认会根据 `picker` 的交互行为，自动选择是否需要确认按钮。你也可以通过 `needConfirm` 属性来手动设置是否需要确认按钮。当有 `needConfirm` 时，用户始终需要点击确认按钮才能完成选择。反之，则会在选择或者失去焦点时提交。
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const handleChange: DatePickerProps<Dayjs, false>['onChange'] = (date, dateString) => {
@@ -13906,7 +13820,7 @@ function handleChange(value: any) {
 使用 `format` 属性，可以自定义日期显示格式。当 `format` 为数组时，选择器输入框可以输入数组中任意一个有效格式。
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import customParseFormat from 'dayjs/plugin/customParseFormat'
 import { shallowRef } from 'vue'
@@ -14200,7 +14114,7 @@ function handleChange(date: any, dateString: string | string[]) {
 使用 `disabledDate` 的 `info.from` 来限制动态的日期区间选择。
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const getYearMonth = (date: Dayjs) => date.year() * 12 + date.month()
@@ -14264,7 +14178,7 @@ const disabled6MonthsDate: DatePickerProps['disabledDate'] = (current, { from, t
 可以预设常用的日期范围以提高用户体验。自 `5.8.0` 开始，preset value 支持回调函数返回值方式。
 ```vue
 <script setup lang="ts">
-import type { RangePickerProps } from '@sue/design-web-vue'
+import type { RangePickerProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { h } from 'vue'
@@ -14390,7 +14304,7 @@ const size = shallowRef<SizeType>('medium')
 使用 `cellRender` 插槽可以自定义单元格的内容和样式。
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const highlightStyle = {
@@ -14519,7 +14433,7 @@ function handleChange(date: any, dateString: string | string[]) {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { computed, h, ref, resolveComponent } from 'vue'
@@ -14738,8 +14652,8 @@ function handleRangeOpenChange(nextOpen: boolean) {
 通过 `locale` 配置支持特殊的年历格式。
 ```vue
 <script setup lang="ts">
-import en from '@sue/design-web-vue/date-picker/locale/en_US'
-import enUS from '@sue/design-web-vue/locale/en_US'
+import en from '@w-sue/design-web-vue/date-picker/locale/en_US'
+import enUS from '@w-sue/design-web-vue/locale/en_US'
 import dayjs from 'dayjs'
 import buddhistEra from 'dayjs/plugin/buddhistEra'
 import { shallowRef } from 'vue'
@@ -14841,8 +14755,8 @@ DatePicker 形态变体，可选 `outlined` `filled` `borderless` `underlined` �
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 DatePicker 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { useToken } = theme
 const { token } = useToken()
@@ -14887,7 +14801,7 @@ const stylesFn: DatePickerProps['styles'] = (info) => {
 可以通过 `placement` 手动指定弹出的位置。
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 type PlacementType = DatePickerProps['placement']
@@ -14970,7 +14884,7 @@ function handleChange(date: Dayjs | (Dayjs | null)[] | null, dateString: string 
 
 ```vue
 <script setup lang="ts">
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 import dayjs from 'dayjs'
 
 import 'dayjs/locale/zh-cn'
@@ -15725,7 +15639,7 @@ const items = [
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Descriptions 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { DescriptionsProps } from '@sue/design-web-vue'
+import type { DescriptionsProps } from '@w-sue/design-web-vue'
 
 const classes: DescriptionsProps['classes'] = {
   root: 'custom-descriptions-root',
@@ -15793,7 +15707,7 @@ const descriptionsProps: DescriptionsProps = {
 整行的展示。
 ```vue
 <script setup lang="ts">
-import type { DescriptionsItemType } from '@sue/design-web-vue'
+import type { DescriptionsItemType } from '@w-sue/design-web-vue'
 
 const items: DescriptionsItemType[] = [
   {
@@ -16060,7 +15974,7 @@ URL: https://www.ylib.design/components/divider-cn.md
 通过 `classes` 和 `styles` 传入对象/函数可以自定义分割线的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { DividerProps } from '@sue/design-web-vue'
+import type { DividerProps } from '@w-sue/design-web-vue'
 
 const classesObject: DividerProps['classes'] = {
   root: 'demo-divider-root',
@@ -16195,7 +16109,7 @@ function showDrawer() {
 通过 `Drawer.open` 命令式打开普通抽屉，并使用返回实例更新和关闭。
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 function openDrawer() {
   const instance = Drawer.open({
@@ -16227,7 +16141,7 @@ function openDrawer() {
 通过 `Drawer.useDrawer` 创建支持读取 context 的 `contextHolder`，适合在业务流程中命令式打开并更新抽屉。
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 
@@ -16261,7 +16175,7 @@ function openDrawer() {
 自定义位置，点击触发按钮抽屉从相应的位置滑出，点击遮罩区关闭。
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -16313,7 +16227,7 @@ function onClose() {
 可调整大小的抽屉，允许通过拖拽边缘来调整抽屉的宽度或高度。
 ```vue
 <script setup lang="ts">
-import type { DrawerProps, RadioChangeEvent } from '@sue/design-web-vue'
+import type { DrawerProps, RadioChangeEvent } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -16411,7 +16325,7 @@ function showLoading() {
 在 Sue Design 规范中，操作按钮建议放在抽屉的右上角，可以使用 `extra` 属性来实现。
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -16478,7 +16392,7 @@ function onClose() {
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -17015,7 +16929,7 @@ function onChildrenDrawerClose() {
 抽屉的默认宽度为 `378px`，另外还提供一个大号抽屉 `736px`，可以用 `size` 属性来设置。
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -17154,8 +17068,8 @@ function onClose() {
 通过 `classes` 和 `styles` 传入对象或者函数可以自定义 Drawer 组件的 [语义化结构](#semantic-dom) 样式。
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -17262,7 +17176,7 @@ const stylesFn: DrawerProps['styles'] = (info) => {
 | styles | 用于自定义 Drawer 组件内部各语义化结构的行内 style，支持对象或函数 | DrawerStylesType | - | - |
 | title | 标题 | VueNode | - | - |
 | open | 抽屉是否可见，支持 `v-model:open` | boolean | false | - |
-| zIndex | 设置 Drawer 的 `z-index` | number | 1000 | - |
+| zIndex | 设置 Drawer 的 `z-index` | number | 动态分配 | - |
 
 ### 事件 {#events}
 
@@ -17317,7 +17231,7 @@ drawer.destroy()
 
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 
@@ -17346,7 +17260,7 @@ function openDrawer() {
 - `destroy`：关闭并销毁当前抽屉。
 - `update`：更新当前抽屉，支持对象更新和函数式更新。
 
-也可以从 `@sue/design-web-vue` 直接命名导入 `useDrawer`。
+也可以从 `@w-sue/design-web-vue` 直接命名导入 `useDrawer`。
 
 ## 类型 {#types}
 
@@ -17376,6 +17290,8 @@ function openDrawer() {
 
 ## 语义化 DOM {#semantic-dom}
 
+`body` 是抽屉的可滚动正文区，默认零内边距。表单、时间线和详情应放进内层业务容器，并用宿主项目的间距 token 设置内边距。需要通栏的内容可贴边。
+
 <demo src="./demo/_semantic.vue" simplify></demo>
 
 ## 主题变量（Design Token）{#design-token}
@@ -17402,7 +17318,7 @@ URL: https://www.ylib.design/components/dropdown-cn.md
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Smile } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17456,7 +17372,7 @@ const href: Record<string, string> = {
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17501,7 +17417,7 @@ const items: MenuItemType[] = [
 支持 6 个弹出位置。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17616,7 +17532,7 @@ const href: Record<string, string> = {
 可以展示一个箭头。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17732,7 +17648,7 @@ const href: Record<string, string> = {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17784,7 +17700,7 @@ const href: Record<string, string> = {
 设置 `arrow` 并指定 `pointAtCenter: true` 后，箭头将指向目标元素的中心。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17900,7 +17816,7 @@ const href: Record<string, string> = {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17952,9 +17868,9 @@ const href: Record<string, string> = {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -17995,9 +17911,9 @@ const items: MenuItemType[] = [
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Ellipsis, User } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -18125,9 +18041,9 @@ const menuProps = {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const items: MenuItemType[] = [
@@ -18200,7 +18116,7 @@ const menuStyle = {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -18266,7 +18182,7 @@ const items: MenuItemType[] = [
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -18319,8 +18235,8 @@ function handleOpenChange(nextOpen: boolean, info: { source: 'trigger' | 'menu' 
 默认是移入触发菜单，可以点击鼠标右键触发。弹出菜单位置会跟随右键点击位置变动。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -18361,7 +18277,7 @@ const { token } = theme.useToken()
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Ellipsis } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -18444,7 +18360,7 @@ function enterLoading(index: number) {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -18484,9 +18400,9 @@ const items: MenuItemType[] = [
 ```vue
 <script setup lang="ts">
 import { ChevronDown, LogOut, Settings } from '@lucide/vue'
-import type { DropdownProps, MenuItemType } from '@sue/design-web-vue'
+import type { DropdownProps, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -19269,7 +19185,7 @@ URL: https://www.ylib.design/components/empty-cn.md
 选择内置图片。
 ```vue
 <script setup lang="ts">
-import { Empty } from '@sue/design-web-vue'
+import { Empty } from '@w-sue/design-web-vue'
 </script>
 
 <template>
@@ -20113,9 +20029,9 @@ import { CircleHelp } from '@lucide/vue'
 ```vue
 <script setup lang="ts">
 import { CircleHelp } from '@lucide/vue'
-import type { FloatButtonProps } from '@sue/design-web-vue'
+import type { FloatButtonProps } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -20309,7 +20225,7 @@ URL: https://www.ylib.design/components/form-cn.md
 基础表单用法。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const model = reactive({
@@ -20360,7 +20276,7 @@ const formRef = shallowRef<FormInstance>()
 通过表单实例方法与数据域交互。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -20662,7 +20578,7 @@ const variantOptions = [
 ```vue
 <script setup lang="ts">
 import { Info } from '@lucide/vue'
-import type { FormProps } from '@sue/design-web-vue'
+import type { FormProps } from '@w-sue/design-web-vue'
 
 import { h, reactive } from 'vue'
 
@@ -20843,8 +20759,8 @@ const model = reactive({
 使用 warningOnly 规则展示非阻塞提示。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
-import { message } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -20970,8 +20886,8 @@ const model = reactive({
 仅校验，不更新校验状态。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
-import { message } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -21467,7 +21383,7 @@ function handleFinish(values: any) {
 ```vue
 <script setup lang="ts">
 import type { PropType } from 'vue'
-import { InputNumber, Select } from '@sue/design-web-vue'
+import { InputNumber, Select } from '@w-sue/design-web-vue'
 import { defineComponent, h, reactive, ref, watch } from 'vue'
 
 type Currency = 'rmb' | 'dollar'
@@ -21606,7 +21522,7 @@ const model = reactive({
 ```vue
 <script setup lang="ts">
 import { Smile, User } from '@lucide/vue'
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 
 import { reactive, ref, shallowRef } from 'vue'
 
@@ -21810,7 +21726,7 @@ function handleFinish(values: any) {
 注册表单示例。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { computed, reactive, ref, shallowRef, watch } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -22043,7 +21959,7 @@ function handleFinish(values: any) {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 
 import { computed, reactive, ref, shallowRef } from 'vue'
 
@@ -22131,7 +22047,7 @@ function handleReset() {
 在弹窗中使用表单。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, ref, shallowRef } from 'vue'
 
 interface Values {
@@ -22392,7 +22308,7 @@ import { Smile } from '@lucide/vue'
 根据状态动态切换校验规则。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, ref, shallowRef, watch } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -22454,7 +22370,7 @@ async function handleCheck() {
 字段之间的依赖校验。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef, watch } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -22564,7 +22480,7 @@ function handleFinish(values: any) {
 校验失败时/手动滚动到错误字段。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -22762,7 +22678,7 @@ function handleFinish(values: any) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Form 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { FormProps } from '@sue/design-web-vue'
+import type { FormProps } from '@w-sue/design-web-vue'
 import { reactive } from 'vue'
 
 const classes = {
@@ -23122,7 +23038,7 @@ Vue 版本事件名省略 React 版本的 `on` 前缀，例如 React 的 `onValu
 ### 方法 {#form-methods}
 
 ```ts
-import { FormInstance } from '@sue/design-web-vue'
+import { FormInstance } from '@w-sue/design-web-vue'
 
 const formRef = ref<FormInstance>()
 ```
@@ -24118,7 +24034,7 @@ const rowCodeSingle = computed(() => {
 使用 `useBreakpoint` Hook 实现个性化布局，其中 `xs` 仅当满足最小宽度时生效。
 ```vue
 <script setup lang="ts">
-import { useBreakpoint } from '@sue/design-web-vue'
+import { useBreakpoint } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const screens = useBreakpoint()
@@ -25340,7 +25256,7 @@ function handleFocus(options: unknown) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Input 的[语义化结构](#semantic-input)样式。
 ```vue
 <script setup lang="ts">
-import type { InputOTPProps, InputPasswordProps, InputProps, InputSearchProps, TextAreaProps } from '@sue/design-web-vue'
+import type { InputOTPProps, InputPasswordProps, InputProps, InputSearchProps, TextAreaProps } from '@w-sue/design-web-vue'
 
 const classes: InputProps['classes'] = {
   root: 'effect',
@@ -25747,7 +25663,7 @@ const value = ref(1)
 通过 `formatter` 格式化数字，以展示具有具体含义的数据，往往需要配合 `parser` 一起使用。
 ```vue
 <script setup lang="ts">
-import type { InputNumberProps } from '@sue/design-web-vue'
+import type { InputNumberProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 function onChange(value: number | null) {
@@ -25990,7 +25906,7 @@ function handleFocus(options: unknown) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 InputNumber 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { InputNumberProps } from '@sue/design-web-vue'
+import type { InputNumberProps } from '@w-sue/design-web-vue'
 
 const shardStyle = {
   root: 'shard',
@@ -26266,8 +26182,8 @@ URL: https://www.ylib.design/components/layout-cn.md
 一般主导航放置于页面的顶端，从左自右依次为：logo、一级导航项、辅助菜单（用户、设置、通知等）。通常将内容放在固定尺寸（例如：1200px）内，整个页面排版稳定，不受用户终端显示器影响；上下级的结构符合用户上下浏览的习惯，也是较为经典的网站导航模式。页面上下切分的方式提高了主工作区域的信息展示效率，但在纵向空间上会有一些牺牲。此外，由于导航栏水平空间的限制，不适合那些一级导航项很多的信息结构。
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -26356,9 +26272,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 ```vue
 <script setup lang="ts">
 import { Bell, Laptop, User } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -26482,9 +26398,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 ```vue
 <script setup lang="ts">
 import { Bell, Laptop, User } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -26600,9 +26516,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 ```vue
 <script setup lang="ts">
 import { ChartPie, ChevronLeft, ChevronRight, File, Monitor, User, Users } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -26716,9 +26632,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 ```vue
 <script setup lang="ts">
 import { PanelLeftClose, PanelLeftOpen, Upload as UploadIcon, User, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -26801,9 +26717,9 @@ a-layout-sider 支持响应式布局。
 ```vue
 <script setup lang="ts">
 import { Menu as MenuIcon, Upload as UploadIcon, User, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -26894,8 +26810,8 @@ function handleCollapse(collapsed: boolean, type: string) {
 一般用于固定顶部导航，方便页面切换。
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -26988,9 +26904,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 ```vue
 <script setup lang="ts">
 import { ChartColumn, Cloud, LayoutGrid, Store, Upload as UploadIcon, User, Users, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -27280,7 +27196,7 @@ const items = imageList.map((img, index) => ({
 <script setup lang="ts">
 
 import { X } from '@lucide/vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -27366,7 +27282,7 @@ function handleLayoutChange(sortedItems: ItemType[]) {
 自定义语义化结构的样式和类名。支持对象和函数两种形式。
 ```vue
 <script setup lang="ts">
-import type { MasonryProps } from '@sue/design-web-vue'
+import type { MasonryProps } from '@w-sue/design-web-vue'
 
 interface MasonryItemType<T = any> {
   key: string
@@ -27551,7 +27467,7 @@ URL: https://www.ylib.design/components/mentions-cn.md
 基本使用。
 ```vue
 <script setup lang="ts">
-import type { MentionsOptionProps } from '@sue/design-web-vue'
+import type { MentionsOptionProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const value = ref<string>('@afc163')
@@ -27614,7 +27530,7 @@ Mentions 形态变体，可选 `outlined` `filled` `borderless` `underlined` 四
 匹配内容列表为异步返回时。
 ```vue
 <script setup lang="ts">
-import type { MentionsOptionProps } from '@sue/design-web-vue'
+import type { MentionsOptionProps } from '@w-sue/design-web-vue'
 import { debounce } from 'es-toolkit'
 import { computed, shallowRef } from 'vue'
 
@@ -27717,8 +27633,8 @@ function handleSearch(search: string) {
 受控模式，例如配合 Form 使用。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
-import { Mentions } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
+import { Mentions } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const model = reactive({
@@ -27800,7 +27716,7 @@ async function checkMention(_rule: any, value: string) {
 通过 `prefix` 属性自定义触发字符。默认为 `@`, 可以定义为数组。
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits } from '@sue/design-web-vue'
+import type { MentionsEmits } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const mockData = {
@@ -27840,7 +27756,7 @@ const options = computed(() => {
 通过 `disabled` 属性设置是否生效。通过 `readOnly` 属性设置是否只读。
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = ['afc163', 'zombiej', 'yesmeck'].map(value => ({
   value,
@@ -27870,7 +27786,7 @@ const options: MentionsProps['options'] = ['afc163', 'zombiej', 'yesmeck'].map(v
 向上展开建议。
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -27918,7 +27834,7 @@ const customAllowClear = {
 自适应内容高度。
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -27944,7 +27860,7 @@ const options: MentionsProps['options'] = [
 使用 `status` 为 Mentions 添加状态。可选 `error` 或者 `warning`。
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits, MentionsProps } from '@sue/design-web-vue'
+import type { MentionsEmits, MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -27993,7 +27909,7 @@ const handleSelect: MentionsEmits['select'] = (option) => {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Mentions 的[语义化结构](#semantic-dom)样式，例如设置文本框可缩放。
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   { value: 'afc163', label: 'afc163' },
@@ -28060,7 +27976,7 @@ const stylesFn: MentionsProps['styles'] = ({ props }) => {
 autoSize debug
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits, MentionsProps } from '@sue/design-web-vue'
+import type { MentionsEmits, MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -28176,7 +28092,7 @@ URL: https://www.ylib.design/components/menu-cn.md
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -28251,7 +28167,7 @@ const items: MenuItemType[] = [
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -28348,7 +28264,7 @@ const selectedKeys = ref(['1'])
 ```vue
 <script setup lang="ts">
 import { Box, ChartPie, LayoutGrid, Mail, Monitor, PanelLeftClose, PanelLeftOpen } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -28419,7 +28335,7 @@ const items: MenuItemType[] = [
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -28532,7 +28448,7 @@ function onOpenChange(openKeys: string[]) {
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 function onClick(e: any) {
   console.log('click', e)
@@ -28609,7 +28525,7 @@ const items: MenuItemType[] = [
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -28693,7 +28609,7 @@ function onClick(e: any) {
 ```vue
 <script setup lang="ts">
 import { Mail } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 
@@ -28753,7 +28669,7 @@ const items = computed<MenuItemType[]>(() => [
 ```vue
 <script setup lang="ts">
 import { Calendar as CalendarIcon, LayoutGrid, Link as LinkIcon, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -28999,7 +28915,7 @@ const selectedKeys = shallowRef(['1'])
 ```vue
 <script setup lang="ts">
 import { Clock } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -29125,7 +29041,7 @@ const items: MenuItemType[] = [
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Menu 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType, MenuProps } from '@sue/design-web-vue'
+import type { MenuItemType, MenuProps } from '@w-sue/design-web-vue'
 import { useCssModule } from 'vue'
 
 const moduleStyles = useCssModule()
@@ -29194,8 +29110,8 @@ const stylesFn: MenuProps['styles'] = (info) => {
 使用 `popupRender` 属性自定义弹出菜单的渲染。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType, MenuProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType, MenuProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, h } from 'vue'
 
 const { token } = theme.useToken()
@@ -29512,7 +29428,7 @@ URL: https://www.ylib.design/components/message-cn.md
 通过 `message.useMessage` 创建支持读取 context 的 `contextHolder`。请注意，我们推荐通过顶层注册的方式代替 `message` 静态方法，因为静态方法无法消费上下文，因而 ConfigProvider 的数据也不会生效。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -29532,7 +29448,7 @@ function info() {
 包括成功、失败、警告。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -29577,7 +29493,7 @@ function warning() {
 自定义时长 `10s`，默认时长为 `3s`。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -29601,7 +29517,7 @@ function success() {
 进行全局 loading，异步自行移除。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 function success() {
@@ -29626,7 +29542,7 @@ function success() {
 可以通过 then 接口在关闭后运行 callback。以上用例将在每个 message 将要结束时通过 then 显示新的 message。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 function success() {
@@ -29653,7 +29569,7 @@ function success() {
 使用 `style` 和 `class` 来定义样式。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -29681,7 +29597,7 @@ function success() {
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -29755,7 +29671,7 @@ function showFunctionStyle() {
 可以通过唯一的 `key` 来更新内容。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const key = 'updatable'
 
@@ -29788,7 +29704,7 @@ function openMessage() {
 静态方法无法消费 Context，不能动态响应 ConfigProvider 提供的各项配置，启用 `layer` 时还可能导致样式异常。请优先使用 hooks 版本或者 App 组件提供的 `message` 实例。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 function info() {
   message.info('This is an info message')
@@ -29895,7 +29811,7 @@ message.config({
 
 ```vue
 <script setup>
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = message.useMessage()
 </script>
@@ -29912,9 +29828,9 @@ const [api, ContextHolder] = message.useMessage()
 如果你仍然需要使用静态方法，并希望它读取 `locale`、`theme` 或其他 ConfigProvider 配置，可以在应用初始化时统一配置一次 `holderRender`：
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>
@@ -29973,7 +29889,7 @@ const open = shallowRef(false)
 通过 `Modal.open` 命令式打开普通对话框，并使用返回实例更新和关闭。
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 
 function openModal() {
   const instance = Modal.open({
@@ -30053,7 +29969,7 @@ function handleCancel() {
 遮罩效果。
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 
 const modalConfig = {
   title: 'Title',
@@ -30131,7 +30047,7 @@ function showLoading() {
 自定义 `Modal.confirm` 的页脚渲染函数，支持在原有确认按钮基础上进行扩展。
 ```vue
 <script setup lang="ts">
-import { Button, Modal } from '@sue/design-web-vue'
+import { Button, Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 function handleConfirm() {
@@ -30160,7 +30076,7 @@ function handleConfirm() {
 ```vue
 <script setup lang="ts">
 import type { InjectionKey, Ref } from 'vue'
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { computed, defineComponent, h, inject, provide, ref } from 'vue'
 
 const [modal, ContextModal] = Modal.useModal()
@@ -30285,7 +30201,7 @@ function hideModal() {
 通过返回的 instance 手动更新和关闭对话框。
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 
 const [modal, ContextHolder] = Modal.useModal()
 function countDown() {
@@ -30450,7 +30366,7 @@ const openResponsive = ref(false)
 静态方法无法消费 Context，不能动态响应 ConfigProvider 提供的各项配置，启用 `layer` 时还可能导致样式异常。请优先使用 hooks 版本或者 App 组件提供的 modal 实例。
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 function info() {
@@ -30508,7 +30424,7 @@ function warning() {
 <script setup lang="ts">
 
 import { CircleAlert } from '@lucide/vue'
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const confirm = Modal.confirm
@@ -30601,7 +30517,7 @@ function showPropsConfirm() {
 <script setup lang="ts">
 
 import { CircleAlert } from '@lucide/vue'
-import { Button, Modal } from '@sue/design-web-vue'
+import { Button, Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const confirm = Modal.confirm
@@ -30642,7 +30558,7 @@ function showConfirm() {
 通过 `classes` 和 `styles` 传入对象或者函数可以自定义 Modal 组件的 [语义化结构](#semantic-dom) 样式。
 ```vue
 <script setup lang="ts">
-import type { ModalProps } from '@sue/design-web-vue'
+import type { ModalProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const modalOpen = ref(false)
@@ -30796,7 +30712,7 @@ const sharedProps = computed<ModalProps>(() => ({
 | width | 宽度 | string \| number \| Partial<Record<Breakpoint, string \| number>> | 520 | - |
 | wrapClassName | 对话框外层容器的类名 | string | - | - |
 | wrapProps | 对话框外层容器属性 | Record<string, any> | - | - |
-| zIndex | 设置 Modal 的 `z-index` | number | 1000 | - |
+| zIndex | 设置 Modal 的 `z-index` | number | 动态分配 | - |
 
 ### 事件 {#events}
 
@@ -30882,7 +30798,7 @@ modal.destroy()
 | type | 对话框类型 | `info` \| `success` \| `error` \| `warn` \| `warning` \| `confirm` | `confirm` | - |
 | width | 宽度 | string \| number | 416 | - |
 | wrapClassName | 对话框外层容器的类名 | string | - | - |
-| zIndex | 设置 Modal 的 `z-index` | number | 1000 | - |
+| zIndex | 设置 Modal 的 `z-index` | number | 动态分配 | - |
 | onCancel | 点击取消回调，参数为关闭函数 | (close?: () => void) => void | - | - |
 | onOk | 点击确定回调，参数为关闭函数 | (close?: () => void) => void | - | - |
 
@@ -30931,7 +30847,7 @@ modal.destroy()
 
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { onMounted } from 'vue'
 
 const [modal, ContextHolder] = Modal.useModal()
@@ -30980,9 +30896,9 @@ Modal 在关闭时会通过 memo 防止内容跳动，如果内容更新后没�
 如果你仍然需要使用 `Modal.xxx` 静态方法，并希望它读取 `locale`、`theme` 或其他 ConfigProvider 配置，可以在应用初始化时统一配置一次 `holderRender`：
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>
@@ -31015,7 +30931,7 @@ URL: https://www.ylib.design/components/notification-cn.md
 <script setup lang="ts">
 
 import { Radius } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { defineComponent, h, inject, provide, reactive } from 'vue'
 
 const ContextKey = Symbol('notification-context')
@@ -31081,7 +30997,7 @@ function openNotification(placement: NotificationPlacement) {
 自定义通知框自动关闭的延时，默认 `4.5s`，取消自动关闭只要将该值设为 `0` 即可。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -31106,7 +31022,7 @@ function openNotification() {
 通知提醒框左侧有图标。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -31143,7 +31059,7 @@ function openNotificationWithIcon(type: NotificationType) {
 自定义关闭按钮的样式和文字。
 ```vue
 <script setup lang="ts">
-import { Button, notification, Space } from '@sue/design-web-vue'
+import { Button, notification, Space } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const [api, ContextHolder] = notification.useNotification()
@@ -31203,7 +31119,7 @@ function openNotification() {
 <script setup lang="ts">
 
 import { Smile } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const [api, ContextHolder] = notification.useNotification()
@@ -31231,7 +31147,7 @@ function openNotification() {
 <script lang="ts" setup>
 
 import { PanelBottom, PanelTop, Radius } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -31296,7 +31212,7 @@ function openNotification(placement: string) {
 使用 style 和 class 来定义样式。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -31324,7 +31240,7 @@ function openNotification() {
 可以通过唯一的 key 来更新内容。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const key = 'updatable'
 
@@ -31358,7 +31274,7 @@ function openNotification() {
 堆叠配置，默认开启。超过 3 个以上的消息会被自动收起，可以通过 `threshold` 来设置不会被收起的最大数量。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const enabled = ref(true)
@@ -31425,7 +31341,7 @@ function updateThreshold(value: number | null) {
 显示自动关闭通知框的进度条。
 ```vue
 <script lang="ts" setup>
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -31456,7 +31372,7 @@ function openNotification(pauseOnHover: boolean) {
 静态方法无法消费 Context，不能动态响应 ConfigProvider 提供的各项配置，启用 `layer` 时还可能导致样式异常。请优先使用 hooks 版本或者 App 组件提供的 `notification` 实例。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 function openNotification() {
   notification.open({
@@ -31479,7 +31395,7 @@ function openNotification() {
 通过配置组件 token 来自定义进度条颜色。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const COLOR_BG = 'linear-gradient(135deg, #6253e1, #04befe)'
 
@@ -31528,7 +31444,7 @@ function openNotification() {
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -31726,7 +31642,7 @@ notification.config({
 
 ```vue
 <script setup>
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 </script>
@@ -31743,9 +31659,9 @@ const [api, ContextHolder] = notification.useNotification()
 如果你仍然需要使用静态方法，并希望它读取 `locale`、`theme` 或其他 ConfigProvider 配置，可以在应用初始化时统一配置一次 `holderRender`：
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>
@@ -31802,7 +31718,7 @@ URL: https://www.ylib.design/components/pagination-cn.md
 改变每页显示条目数。
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web-vue'
+import type { PaginationEmits } from '@w-sue/design-web-vue'
 
 const handleShowSizeChange: PaginationEmits['showSizeChange'] = (current, pageSize) => {
   console.log(current, pageSize)
@@ -31831,7 +31747,7 @@ const handleShowSizeChange: PaginationEmits['showSizeChange'] = (current, pageSi
 快速跳转到某一页。
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web-vue'
+import type { PaginationEmits } from '@w-sue/design-web-vue'
 
 const handleChange: PaginationEmits['change'] = (pageNumber) => {
   console.log('Page: ', pageNumber)
@@ -31860,7 +31776,7 @@ const handleChange: PaginationEmits['change'] = (pageNumber) => {
 迷你版本。
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 </script>
@@ -31896,7 +31812,7 @@ const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 受控制的页码。
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web-vue'
+import type { PaginationEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const current = ref(3)
@@ -31915,7 +31831,7 @@ const handleChange: PaginationEmits['change'] = (page) => {
 通过设置 `showTotal` 展示总共有多少数据。
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 const showRangeTotal: PaginationProps['showTotal'] = (total, range) => `${range[0]}-${range[1]} of ${total} items`
@@ -31942,7 +31858,7 @@ const showRangeTotal: PaginationProps['showTotal'] = (total, range) => `${range[
 展示所有配置选项。
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 </script>
@@ -31960,7 +31876,7 @@ const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 修改上一步和下一步为文字链接。
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const itemRender: PaginationProps['itemRender'] = (_, type, originalElement) => {
@@ -31982,7 +31898,7 @@ const itemRender: PaginationProps['itemRender'] = (_, type, originalElement) => 
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Pagination 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 import { useCssModule } from 'vue'
 
 const moduleStyles = useCssModule()
@@ -32108,7 +32024,7 @@ URL: https://www.ylib.design/components/popconfirm-cn.md
 最简单的用法，支持确认标题和描述。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -32323,7 +32239,7 @@ onMounted(() => {
 可以判断是否需要弹出。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
@@ -32473,7 +32389,7 @@ function handleOpenChange() {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Popconfirm 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { PopconfirmProps } from '@sue/design-web-vue'
+import type { PopconfirmProps } from '@w-sue/design-web-vue'
 
 const classes: PopconfirmProps['classes'] = {
   container: 'demo-popconfirm-container',
@@ -32745,7 +32661,7 @@ const buttonWidth = 80
 通过 `arrow` 属性隐藏箭头。
 ```vue
 <script setup lang="ts">
-import type { PopoverProps } from '@sue/design-web-vue'
+import type { PopoverProps } from '@w-sue/design-web-vue'
 import { computed, h, shallowRef } from 'vue'
 
 const buttonWidth = shallowRef(80)
@@ -32940,8 +32856,8 @@ function handleClickChange(value: boolean) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Popover 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { PopoverProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { PopoverProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -33191,7 +33107,7 @@ function decline() {
 通过设置 `type="dashboard"`，可以很方便地实现仪表盘样式的进度条。
 ```vue
 <script setup lang="ts">
-import type { ProgressProps } from '@sue/design-web-vue'
+import type { ProgressProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type GapPlacement = NonNullable<ProgressProps['gapPlacement']>
@@ -33413,7 +33329,7 @@ const stepsGap = ref(7)
 通过 `classes` 和 `styles` 传入对象或者函数可以自定义 Progress 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { ProgressProps } from '@sue/design-web-vue'
+import type { ProgressProps } from '@w-sue/design-web-vue'
 
 const classes: ProgressProps['classes'] = {
   root: 'demo-progress-root',
@@ -33702,7 +33618,7 @@ function decline() {
 通过设置 `color` 自定义二维码颜色，通过设置 `bgColor` 自定义背景颜色。
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { useToken } = theme
 const { token } = useToken()
@@ -33719,7 +33635,7 @@ const { token } = useToken()
 下载二维码的简单实现。
 ```vue
 <script setup lang="ts">
-import type { QRCodeProps } from '@sue/design-web-vue'
+import type { QRCodeProps } from '@w-sue/design-web-vue'
 import { ref, useTemplateRef } from 'vue'
 
 const renderType = ref<QRCodeProps['type']>('canvas')
@@ -33766,7 +33682,7 @@ function downloadSvgQRCode() {
 通过设置 errorLevel 调整不同的容错等级。
 ```vue
 <script setup lang="ts">
-import type { QRCodeProps } from '@sue/design-web-vue'
+import type { QRCodeProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const level = ref<QRCodeProps['errorLevel']>('M')
@@ -33795,11 +33711,6 @@ defineOptions({ name: 'Popover' })
   </sue-popover>
 </template>
 ```
-### 自定义语义结构的样式和类
-
-Demo source not found: `demo/style-class.vue`
-
-> ENOENT: no such file or directory, open '/Users/winstonsue/personal/code/project/ui-design/apps/docs-vue/src/pages/components/qr-code/demo/style-class.vue'
 
 ## API
 
@@ -33951,7 +33862,7 @@ function toggleDisabled() {
 ```vue
 <script setup lang="ts">
 import { ChartColumn, ChartLine, ChartPie, ChartScatter } from '@lucide/vue'
-import type { RadioOptionType } from '@sue/design-web-vue'
+import type { RadioOptionType } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -34028,7 +33939,7 @@ const val = shallowRef(1)
 `block` 属性将使 Radio.Group 撑满父容器。
 ```vue
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web-vue'
+import type { CheckboxOptionType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const options: CheckboxOptionType[] = [
@@ -34062,7 +33973,7 @@ const value = shallowRef('Apple')
 通过配置 `options` 参数来渲染单选框。也可通过 `optionType` 参数来设置 Radio 类型。
 ```vue
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web-vue'
+import type { CheckboxOptionType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const plainOptions = ['Apple', 'Pear', 'Orange']
@@ -34153,7 +34064,7 @@ const value = shallowRef('a')
 可以为 Radio.Group 配置 `name` 参数，为组合内的 input 元素赋予相同的 `name` 属性，使浏览器把 Radio.Group 下的 Radio 真正看作是一组（例如可以通过方向键始终**在同一组内**更改选项）。
 ```vue
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web-vue'
+import type { CheckboxOptionType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const options: CheckboxOptionType[] = [
@@ -34391,7 +34302,7 @@ const val = ref(2.5)
 给评分组件加上文案展示。
 ```vue
 <script setup lang="ts">
-import type { RateProps } from '@sue/design-web-vue'
+import type { RateProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 function getDescTitle(value: number, desc: RateProps['tooltips']) {
@@ -34933,7 +34844,7 @@ const value = ref('Weekly')
 ```vue
 <script setup lang="ts">
 import { Cloud, Rocket, Zap } from '@lucide/vue'
-import type { SegmentedProps } from '@sue/design-web-vue'
+import type { SegmentedProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -35068,6 +34979,8 @@ URL: https://www.ylib.design/components/select-cn.md
 - 弹出一个下拉菜单给用户选择操作，用于代替原生的选择器，或者需要一个更优雅的多选器时。
 - 当选项少时（少于 5 项），建议直接将选项平铺，使用 [Radio](/components/radio) 是更好的选择。
 - 如果你正在寻找一个既可以输入又可以选择的控件，请使用 [AutoComplete](/components/auto-complete)。
+
+- 简单的单选可以使用原生 `<select>`，尤其需要系统选择器时。需要搜索、多选、自定义选项或统一弹层时使用 Sue `Select`。选项数量可辅助判断是否平铺。
 
 ## 示例 {#examples}
 
@@ -36082,7 +35995,7 @@ const value1 = shallowRef(['a10', 'c12', 'h17', 'j19'])
 Select 使用[虚拟滚动]以获得更好的性能，设置 `:virtual="false"` 可关闭。
 ```vue
 <script setup lang="ts">
-import type { SelectProps } from '@sue/design-web-vue'
+import type { SelectProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const options: SelectProps['options'] = []
@@ -37379,7 +37292,7 @@ import { Upload as UploadIcon } from '@lucide/vue'
 自定义间距大小。
 ```vue
 <script setup lang="ts">
-import type { SizeType } from '@sue/design-web-vue'
+import type { SizeType } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const size = ref<SizeType | 'customize'>('small')
@@ -37977,7 +37890,7 @@ import { h } from 'vue'
 自定义语义化结构的样式和类名。支持对象和函数两种形式。
 ```vue
 <script setup lang="ts">
-import type { SpaceProps } from '@sue/design-web-vue'
+import type { SpaceProps } from '@w-sue/design-web-vue'
 
 const classNamesObject: SpaceProps['classes'] = {
   root: 'demo-space-root',
@@ -38303,7 +38216,7 @@ onUnmounted(() => {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Spin 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { SpinProps } from '@sue/design-web-vue'
+import type { SpinProps } from '@w-sue/design-web-vue'
 
 const classes: SpinProps['classes'] = {
   root: 'demo-spin-root',
@@ -38946,7 +38859,7 @@ function handleDoubleClick() {
 自定义语义化结构的样式和类名。支持对象和函数两种形式。
 ```vue
 <script setup lang="ts">
-import type { SplitterProps } from '@sue/design-web-vue'
+import type { SplitterProps } from '@w-sue/design-web-vue'
 
 const stylesObject: SplitterProps['styles'] = {
   root: { backgroundColor: '#fffbe6' },
@@ -39022,6 +38935,10 @@ const stylesFn: SplitterProps['styles'] = ({ props }) => {
 </style>
 ```
 
+## 键盘与读屏
+
+Tab 聚焦可调整的分隔条，方向键调整尺寸，Shift 将步进从容器的 1% 放大到 10%。分隔条指向前一个逻辑面板。给面板传入 `id` 可复用已有标识，缺省时自动生成。通过 `draggerAccessibility({ index, value, min, max })` 返回可访问名称、标题 ID 或值文本，索引从 0 开始，数值为该面板占容器的百分比。
+
 ## API
 
 通用属性参考：[通用属性](/docs/vue/common-props)
@@ -39035,6 +38952,7 @@ const stylesFn: SplitterProps['styles'] = ({ props }) => {
 | classes | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | Record&lt;[SemanticDOM](#semantic-dom), string&gt; \| (info: &#123; props &#125;) =&gt; Record&lt;[SemanticDOM](#semantic-dom), string&gt; | - | - |
 | collapsibleIcon | 自定义折叠图标 | &#123; start?: VueNode; end?: VueNode &#125; | - | 6.0.0 |
 | draggerIcon | 自定义拖拽图标 | VueNode | - | 6.0.0 |
+| draggerAccessibility | 分隔条可访问名称和数值文本 | `SplitterDraggerAccessibility` | - | - |
 | lazy | 延迟渲染模式 | boolean | false | 5.23.0 |
 | orientation | 布局方向 | `vertical` \| `horizontal` | `horizontal` | - |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; \| (info: &#123; props &#125;) =&gt; Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; | - | - |
@@ -39066,6 +38984,7 @@ const stylesFn: SplitterProps['styles'] = ({ props }) => {
 | collapsible | 启用折叠 | boolean \| &#123; start?: boolean; end?: boolean; showCollapsibleIcon?: boolean \| 'auto' &#125; | false | 5.28.0 |
 | defaultSize | 面板初始大小，支持像素和百分比 | number \| string | - | - |
 | max | 最大阈值，支持像素和百分比 | number \| string | - | - |
+| id | 面板元素 ID | `string` | - | - |
 | min | 最小阈值，支持像素和百分比 | number \| string | - | - |
 | resizable | 是否启用拉伸 | boolean | true | - |
 | size | 受控面板大小，支持像素和百分比 | number \| string | - | - |
@@ -39225,7 +39144,7 @@ function onChange(val?: number) {
 ```vue
 <script setup lang="ts">
 import { ArrowDown, ArrowUp } from '@lucide/vue'
-import type { StatisticProps } from '@sue/design-web-vue'
+import type { StatisticProps } from '@w-sue/design-web-vue'
 
 const classes = {
   root: 'custom-statistic-root',
@@ -39504,7 +39423,7 @@ const theme = {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Switch 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -39676,7 +39595,7 @@ const columns = [
 简单的表格，最后一列是各种操作。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 interface DataType {
@@ -39773,7 +39692,7 @@ function tagColor(tag: string) {
 添加表格边框线，页头和页脚。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -39807,7 +39726,7 @@ const dataSource: DataType[] = [
 当使用 `rowSelection` 时，请设置 `rowSelection.preserveSelectedRowKeys` 属性以保留 `key`。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { reactive, ref } from 'vue'
 
 interface DataType {
@@ -39881,7 +39800,7 @@ fetchData()
 表格的分页设置。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type TablePagination = NonNullable<Exclude<TableProps['pagination'], boolean>>
@@ -40004,7 +39923,7 @@ function getTagColor(tag: string) {
 两种紧凑型的列表，小型列表只用于对话框内。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -40037,7 +39956,7 @@ const dataSource: DataType[] = [
 对于长表格，需要滚动才能查看表头和滚动条，那么现在可以设置跟随页面固定表头和滚动条。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -40128,7 +40047,7 @@ const fixedTop = ref(false)
 需要指定 column 的 `width` 属性，否则列头和内容可能不对齐。如果指定 `width` 不生效或出现白色垂直空隙，请尝试建议留一列不设宽度以适应弹性布局，或者检查是否有[超长连续字段破坏布局]。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -40168,7 +40087,7 @@ const dataSource: DataType[] = Array.from({ length: 100 }).map((_, i) => ({
 > 建议指定 `scroll.x` 为大于表格宽度的固定值或百分比。注意，且非固定列宽度之和不要超过 `scroll.x`。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -40232,7 +40151,7 @@ const dataSource: DataType[] = [
 > 建议指定 `scroll.x` 为大于表格宽度的固定值或百分比。注意，且非固定列宽度之和不要超过 `scroll.x`。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -40293,7 +40212,7 @@ const dataSource = Array.from({ length: 100 }).map<DataType>((_, i) => ({
 混合固定列，滚动到一定距离进行堆叠，推荐配合 `bordered` 使用。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -40356,7 +40275,7 @@ const dataSource: DataType[] = [
 两种紧凑型的列表，小型列表只用于对话框内。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -40394,7 +40313,7 @@ const dataSource: DataType[] = Array.from({ length: 200 }).map((_, key) => ({
 响应式配置列的展示。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -40428,7 +40347,7 @@ const dataSource: DataType[] = [
 `columns[n]` 可以内嵌 `children`，以渲染分组表头。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -40543,7 +40462,7 @@ const dataSource: DataType[] = Array.from({ length: 100 }).map((_, i) => ({
 表格支持行/列合并，当 `onCell` 里的单元格属性 `colSpan` 或者 `rowSpan` 设值为 0 时，设置的表格不会渲染。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 interface DataType {
@@ -40663,7 +40582,7 @@ const dataSource: DataType[] = [
 通过 `summary` 设置总结栏。使用 `Table.Summary.Cell` 同步 Column 的固定状态。你可以通过配置 `Table.Summary` 的 `fixed` 属性使其固定(`4.16.0` 支持)。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -40778,7 +40697,7 @@ const fixedDataSource = Array.from({ length: 20 }).map<FixedDataType>((_, i) => 
 自定义空状态。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 const columns: TableProps['columns'] = [
   { title: 'Name', dataIndex: 'name', key: 'name' },
@@ -40803,7 +40722,7 @@ const columns: TableProps['columns'] = [
 ```vue
 <script setup lang="ts">
 import { Search as SearchIcon } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 import { h, nextTick, ref } from 'vue'
 
@@ -40976,7 +40895,7 @@ function getDataIndex(column: any): DataIndex | null {
 `filterSearch` 用于开启筛选项的搜索，通过 `filterSearch:(input, record) => boolean` 设置自定义筛选方法
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -41037,7 +40956,7 @@ const handleChange: TableProps['onChange'] = (pagination, filters, sorter, extra
 可以使用 `filterMode` 来修改筛选菜单的 UI，可选值有 `menu`（默认）和 `tree`。
 ```vue
 <script setup lang="ts">
-import type { TableEmits, TableProps } from '@sue/design-web-vue'
+import type { TableEmits, TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -41125,7 +41044,7 @@ const handleChange: TableEmits['change'] = (pagination, filters, sorter, extra) 
 如果 `sortOrder` 或者 `defaultSortOrder` 的值为 `ascend` 或者 `descend`，则可以通过 `sorter` 的函数第三个参数获取当前排序的状态。该函数可以是 `function(a, b, sortOrder) { ... }` 的形式。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -41200,7 +41119,7 @@ const onChange: TableProps['onChange'] = (pagination, filters, sorter, extra) =>
 `column.sorter` 支持 `multiple` 字段以配置多列排序优先级。通过 `sorter.compare` 配置排序逻辑，你可以通过不设置该函数只启动多列排序的交互形式。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -41265,8 +41184,8 @@ const onChange: TableProps['onChange'] = (pagination, filters, sorter, extra) =>
 你可以通过 `Table.EXPAND_COLUMN` 和 `Table.SELECTION_COLUMN` 来控制选择和展开列的顺序。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -41329,7 +41248,7 @@ const dataSource: DataType[] = [
 使用 `hidden` 隐藏列。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -41390,7 +41309,7 @@ const dataSource: DataType[] = [
 使用自定义元素，我们可以采用原生来实现拖拽排序。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -41448,7 +41367,7 @@ const onRow: TableProps['onRow'] = record => ({
 使用原生api来实现一个拖拽操作列。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -41524,7 +41443,7 @@ const onRow: TableProps['onRow'] = record => ({
 开启 `resizableColumns` 后，拖拽表头边缘即可调整列宽。只会改变当前列，其他列保持原宽度。`resizable: false` 可禁用单列，`minWidth` 和 `maxWidth` 限制调整范围。组件会记住当前会话的宽度，并通过 `resizeColumnEnd` 把像素宽度和业务列交出来；刷新后把偏好写回 `columns[].width`。动态列请设置唯一 `key`。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -41612,7 +41531,7 @@ function saveColumnWidth(width: number, column: { title?: unknown, dataIndex?: u
 > 所有的数据都建议采用表单的形式来进行数据的收集和校验。
 ```vue
 <script setup lang="ts">
-import type { FormInstance, TableProps } from '@sue/design-web-vue'
+import type { FormInstance, TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -41736,7 +41655,7 @@ function cancel() {
 带单元格编辑功能的表格。
 ```vue
 <script setup lang="ts">
-import type { TableDataIndex, TableProps } from '@sue/design-web-vue'
+import type { TableDataIndex, TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -41863,7 +41782,7 @@ function handleDelete(key: string) {
 > 列头缩略暂不支持和排序筛选一起使用。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -41917,7 +41836,7 @@ const dataSource: DataType[] = [
 设置 `column.ellipsis.showTitle` 关闭单元格内容自动省略后默认的 `title` 提示, 使用 `Tooltip` 替代。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -42008,7 +41927,7 @@ const addressColumnKeys = new Set(['address 1', 'address 2', 'address 3', 'addre
 当表格内容较多不能一次性完全展示时。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -42080,8 +41999,8 @@ const dataSource: DataType[] = [
 使用 `expandedRowOffset` 自定义展开子表格偏移列数
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -42166,7 +42085,7 @@ const dataSource: DataType[] = [
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface ExpandedDataType {
   key: string
@@ -42349,7 +42268,7 @@ const expandable = {
 可以通过设置 `indentSize` 以控制每一层的缩进宽度。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -42464,7 +42383,7 @@ const rowSelection = computed<TableProps['rowSelection']>(() => ({
 > 默认点击 checkbox 触发选择行为。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -42549,8 +42468,8 @@ const rowSelection = computed<TableProps['rowSelection']>(() => ({
 通过 `rowSelection.selections` 自定义选择项，默认不显示下拉选项，设为 `true` 时显示默认选择项。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type TableRowSelection = TableProps['rowSelection']
@@ -42616,7 +42535,7 @@ const rowSelection = computed<TableRowSelection>(() => ({
 选择后进行操作，完成后清空选择，通过 `rowSelection.selectedRowKeys` 来控制选中项。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type TableRowSelection = TableProps['rowSelection']
@@ -42688,7 +42607,7 @@ const hasSelected = computed(() => selectedRowKeys.value.length > 0)
 > 3. 务必指定 `column.key`。
 ```vue
 <script setup lang="ts">
-import type { TableEmits, TableProps } from '@sue/design-web-vue'
+import type { TableEmits, TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type OnChange = NonNullable<TableEmits['change']>
@@ -42814,7 +42733,7 @@ function setAgeSort() {
 通过 `virtual` 开启虚拟滚动，此时 `scroll.x` 与 `scroll.y` 必须设置且为 `number` 类型。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface RecordType {
@@ -43023,7 +42942,7 @@ function scrollToIndex() {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Table 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key?: string
@@ -43186,7 +43105,7 @@ const stylesFn: TableProps['styles'] = (info) => {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 
@@ -43441,7 +43360,7 @@ function handleAction() {}
 通过 headerCell 与 bodyCell 插槽自定义表头和单元格内容。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataItem {
   key: string
@@ -43743,7 +43662,7 @@ Sue Design 依次提供了三级选项卡，分别用于不同的场景。
 默认选中第一项。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   {
@@ -43772,7 +43691,7 @@ const items: TabsProps['items'] = [
 禁用某一项。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   {
@@ -43802,7 +43721,7 @@ const items: TabsProps['items'] = [
 标签居中展示。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = Array.from({ length: 3 }).map((_, i) => {
   const id = String(i + 1)
@@ -43823,7 +43742,7 @@ const items: TabsProps['items'] = Array.from({ length: 3 }).map((_, i) => {
 ```vue
 <script setup lang="ts">
 import { MonitorSmartphone, Smartphone } from '@lucide/vue'
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -43848,7 +43767,7 @@ const items: TabsProps['items'] = icons.map((Icon, i) => {
 设置 `indicator` 属性，自定义指示条宽度和对齐方式。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const items: TabsProps['items'] = [
@@ -43935,7 +43854,7 @@ const activeKey = ref('0')
 可以在页签两边添加附加操作。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 import { computed, h, ref, resolveComponent } from 'vue'
 
 type PositionType = 'left' | 'right'
@@ -44163,7 +44082,7 @@ const items: TabItem[] = Array.from({ length: 3 }).map((_, i) => {
 另一种样式的页签，不提供对应的垂直样式。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 function onChange(key: string) {
   console.log(key)
@@ -44336,7 +44255,7 @@ function onEdit(targetKey: string | MouseEvent | KeyboardEvent, action: 'add' | 
 使用 `renderTabBar` 配合吸顶容器实现固定页签头。
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface TabItem {
@@ -44377,7 +44296,7 @@ const activeKey = ref('1')
 使用 `renderTabBar` 结合拖拽能力实现标签可排序。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type TabItem = NonNullable<TabsProps['items']>[number]
@@ -44463,7 +44382,7 @@ function handleDrop(overKey: string, event: DragEvent) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Tabs 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   { key: '1', label: 'Tab 1', content: 'Content of Tab Pane 1' },
@@ -44726,7 +44645,7 @@ const customs = ['#f50', '#2db7f5', '#87d068', '#108ee9']
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref, watch } from 'vue'
 
 const tagInputStyle: CSSProperties = {
@@ -45019,7 +44938,7 @@ import { CircleX } from '@lucide/vue'
 <script setup lang="ts">
 
 import { CircleCheck, CircleX } from '@lucide/vue'
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const selectedTags = ref<string[]>(['Books'])
@@ -45466,7 +45385,7 @@ const items = [
 <script setup lang="ts">
 
 import { Clock } from '@lucide/vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const { token } = theme.useToken()
@@ -46097,8 +46016,8 @@ function onChange(time: any, timeString: string) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 TimePicker 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { TimePickerProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { TimePickerProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { useToken } = theme
 const { token } = useToken()
@@ -46358,7 +46277,7 @@ const buttonWidth = 80
 支持显示、隐藏以及将箭头保持居中定位。
 ```vue
 <script setup lang="ts">
-import type { TooltipProps } from '@sue/design-web-vue'
+import type { TooltipProps } from '@w-sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 const buttonWidth = shallowRef(80)
@@ -46553,8 +46472,8 @@ const ComponentWithEvents = defineComponent({
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Tooltip 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { TooltipProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { TooltipProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -46735,7 +46654,7 @@ URL: https://www.ylib.design/components/tour-cn.md
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -46799,7 +46718,7 @@ const steps: TourStepItem[] = [
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -46861,7 +46780,7 @@ const steps: TourStepItem[] = [
 改变引导相对于目标的位置，共有 12 种位置可供选择。当 `target={null}` 时引导将会展示在正中央。
 ```vue
 <script setup lang="ts">
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const ref = shallowRef()
@@ -46902,7 +46821,7 @@ const steps: TourStepItem[] = [
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -46980,7 +46899,7 @@ const steps: TourStepItem[] = [
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -47042,9 +46961,9 @@ function indicatorsRender(current: number, total: number) {
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
-import { Button } from '@sue/design-web-vue'
+import { Button } from '@w-sue/design-web-vue'
 import { h, shallowRef } from 'vue'
 
 const ref1 = shallowRef()
@@ -47127,7 +47046,7 @@ function actionsRender(originNode: any, info: { current: number, total: number }
 使用 `gap` 参数来控制高亮区域的边距和圆角。
 ```vue
 <script setup lang="ts">
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 import { computed, ref, shallowRef } from 'vue'
 
 const tourNodeRef = shallowRef()
@@ -47220,7 +47139,7 @@ const gap = computed(() => {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Tour 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { TourProps, TourStepItem } from '@sue/design-web-vue'
+import type { TourProps, TourStepItem } from '@w-sue/design-web-vue'
 import { computed, h, shallowRef } from 'vue'
 
 const ref1 = shallowRef()
@@ -47380,7 +47299,7 @@ const stylesFn: TourProps['styles'] = (info) => {
 | scrollIntoViewOptions | 是否支持当前元素滚动到视窗内，也可传入配置指定滚动视窗的相关参数 | boolean \| ScrollIntoViewOptions | true | - |
 | indicatorsRender | 自定义指示器 | (current: number, total: number) =&gt; VueNode | - | - |
 | actionsRender | 自定义操作按钮 | (originNode: VueNode, info: &#123; current: number, total: number &#125;) =&gt; VueNode | - | - |
-| zIndex | Tour 的层级 | number | 1001 | - |
+| zIndex | Tour 的层级 | number | 动态分配 | - |
 | getPopupContainer | 设置 Tour 浮层的渲染节点，默认是 body | (node: HTMLElement) =&gt; HTMLElement | () =&gt; document.body | - |
 | classes | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | TourClassNamesType | - | - |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | TourStylesType | - | - |
@@ -47454,7 +47373,7 @@ URL: https://www.ylib.design/components/transfer-cn.md
 最基本的用法，展示了 `dataSource`、`targetKeys`、每行的渲染函数 `render` 以及回调函数 `change` `selectChange` `scroll` 的用法。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {
@@ -47510,7 +47429,7 @@ const handleScroll: TransferEmits['scroll'] = (direction, e) => {
 通过 `oneWay` 将 Transfer 转为单向样式。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {
@@ -47579,7 +47498,7 @@ const handleScroll: TransferEmits['scroll'] = (direction, e) => {
 带搜索框的穿梭框，可以自定义搜索函数。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -47644,7 +47563,7 @@ const handleSearch: TransferEmits['search'] = (direction, value) => {
 穿梭框高级用法，可配置操作文案，可定制宽高，可对底部进行自定义渲染。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -47727,7 +47646,7 @@ const panelStyles: TransferProps['styles'] = {
 自定义渲染每一个 Transfer Item，可用于渲染复杂数据。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { h, onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -47817,9 +47736,9 @@ const panelStyles: TransferProps['styles'] = {
 ```vue
 <script setup lang="ts">
 import { ChevronsLeft, ChevronsRight } from '@lucide/vue'
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 
-import { Button, message } from '@sue/design-web-vue'
+import { Button, message } from '@w-sue/design-web-vue'
 import { computed, h, ref } from 'vue'
 
 interface RecordType {
@@ -47922,7 +47841,7 @@ const actions = computed(() => [
 大数据下使用分页。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -47984,8 +47903,8 @@ const handleChange: TransferEmits['change'] = (newTargetKeys, direction, moveKey
 使用 Table 组件作为自定义渲染列表。
 ```vue
 <script setup lang="ts">
-import type { TableProps, TransferEmits, TransferProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps, TransferEmits, TransferProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -48129,7 +48048,7 @@ function tableOnRow(slot: ListSlotProps): TableProps['onRow'] {
 使用 Tree 组件作为自定义渲染列表。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface TreeNode {
@@ -48236,7 +48155,7 @@ const emptyData: any[] = []
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Transfers 的语义化结构样式。
 ```vue
 <script setup lang="ts">
-import type { TransferProps } from '@sue/design-web-vue'
+import type { TransferProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const mockData = Array.from({ length: 20 }).map<any>((_, i) => ({
@@ -48310,7 +48229,7 @@ const stylesFn: TransferProps['styles'] = (info) => {
 自定义穿梭框全选按钮的文字。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {
@@ -48453,7 +48372,7 @@ URL: https://www.ylib.design/components/tree-cn.md
 最简单的用法，展示可勾选，可选中，禁用，默认展开等功能。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -48519,7 +48438,7 @@ const onCheck: TreeEmits['check'] = (checkedKeys, info) => {
 受控操作示例
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -48608,7 +48527,7 @@ const onSelect: TreeEmits['select'] = (selectedKeysValue, info) => {
 将节点拖拽到其他节点内部或前后。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type Key = string | number
@@ -48724,7 +48643,7 @@ const onDrop: TreeEmits['drop'] = (info) => {
 点击展开节点，动态加载数据。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeProps } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type Key = string | number
@@ -48781,7 +48700,7 @@ const loadData: TreeProps['loadData'] = ({ key, children }) =>
 可搜索的树。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { computed, h, ref, watch } from 'vue'
 
 type Key = string | number
@@ -48925,7 +48844,7 @@ const treeData = computed(() => {
 ```vue
 <script lang="ts" setup>
 import { Check, ClipboardCheck, NotebookPen } from '@lucide/vue'
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -49056,7 +48975,7 @@ const leafSelectVal = ref('true')
 ```vue
 <script lang="ts" setup>
 import { ChevronDown, Frown, Meh, Smile } from '@lucide/vue'
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -49094,7 +49013,7 @@ const selectedKeys = ref(['0-0-0'])
 内置的目录树，`multiple` 模式支持 `ctrl(Windows)` / `command(Mac)` 复选。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 const treeData: TreeDataNode[] = [
   {
@@ -49140,7 +49059,7 @@ const onExpand: TreeEmits['expand'] = (keys, info) => {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -49219,7 +49138,7 @@ const onSelect: TreeEmits['select'] = (selectedKeys, info) => {
 使用 `height` 属性则切换为虚拟滚动。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 function dig(path = '0', level = 3) {
   const list: TreeDataNode[] = []
@@ -49260,7 +49179,7 @@ const treeData = dig()
 让节点占据一行。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -49299,7 +49218,7 @@ const selectedKeys = ref(['0-1'])
 大数据展示。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 const treeData: TreeDataNode[] = []
 
@@ -49329,7 +49248,7 @@ for (let i = 0; i < 100; i += 1) {
 多行树节点。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -49398,7 +49317,7 @@ const onCheck: TreeEmits['check'] = (checkedKeys, info) => {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Tree 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeProps } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -49637,7 +49556,7 @@ URL: https://www.ylib.design/components/tree-select-cn.md
 最简单的用法。
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const value = ref()
@@ -49726,7 +49645,7 @@ const onPopupScroll: TreeSelectEmits['popupScroll'] = (e) => {
 多选的树选择。
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData = [
@@ -49801,7 +49720,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 使用 `treeData` 把 JSON 数据直接生成树结构。
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData = [
@@ -49855,7 +49774,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 使用勾选框实现多选功能。
 ```vue
 <script setup lang="ts">
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const SHOW_PARENT = TreeSelect.SHOW_PARENT
@@ -49920,7 +49839,7 @@ function onChange(newValue: string[]) {
 异步加载树节点。
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits, TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectEmits, TreeSelectProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type TreeDataItem = NonNullable<TreeSelectProps['treeData']>[number]
@@ -50064,7 +49983,7 @@ const showIcon = ref(false)
 可以通过 `placement` 手动指定弹出的位置。
 ```vue
 <script setup lang="ts">
-import type { TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectProps } from '@w-sue/design-web-vue'
 import { ref, shallowRef } from 'vue'
 
 type Placement = NonNullable<TreeSelectProps['placement']>
@@ -50179,7 +50098,7 @@ const style = {
 <script setup lang="ts">
 
 import { ChevronDown } from '@lucide/vue'
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const MAX_COUNT = 3
@@ -50243,7 +50162,7 @@ const value = ref<string[]>(['child1-1'])
 <script setup lang="ts">
 
 import { ChevronDown } from '@lucide/vue'
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const MAX_COUNT = 2
@@ -50311,7 +50230,7 @@ const value = ref<string[]>([])
 ```vue
 <script setup lang="ts">
 import { Smile } from '@lucide/vue'
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -50405,7 +50324,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 TreeSelect 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectProps } from '@w-sue/design-web-vue'
 
 const classes: TreeSelectProps['classes'] = {
   root: 'custom-tree-select',
@@ -50671,9 +50590,9 @@ URL: https://www.ylib.design/components/upload-cn.md
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const fileList = ref([])
@@ -50716,9 +50635,9 @@ const onChange: UploadEmits['change'] = (info) => {
 ```vue
 <script setup lang="ts">
 import { Loader2, Plus } from '@lucide/vue'
-import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadProps } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -50827,7 +50746,7 @@ const handleChange: UploadEmits['change'] = async (info) => {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -50879,7 +50798,7 @@ const handleChange: UploadEmits['change'] = ({ file, fileList }) => {
 ```vue
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -50992,7 +50911,7 @@ function handleAfterOpenChange(visible: boolean) {
 ```vue
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -51092,7 +51011,7 @@ function handleAfterOpenChange(visible: boolean) {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -51144,9 +51063,9 @@ const handleChange: UploadEmits['change'] = (info) => {
 ```vue
 <script setup lang="ts">
 import { Inbox } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   const { status } = info.file
@@ -51192,9 +51111,9 @@ const handleDrop: UploadEmits['drop'] = (event) => {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   if (info.file?.status !== 'uploading') {
@@ -51252,9 +51171,9 @@ import { Upload as UploadIcon } from '@lucide/vue'
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([])
@@ -51316,9 +51235,9 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadProps } from '@w-sue/design-web-vue'
 
-import { message, Upload } from '@sue/design-web-vue'
+import { message, Upload } from '@w-sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   const isPng = file.type === 'image/png'
@@ -51349,7 +51268,7 @@ const handleChange: UploadEmits['change'] = (info) => {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadFile } from '@sue/design-web-vue'
+import type { UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -51393,7 +51312,7 @@ const defaultFileList: UploadFile[] = [
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadProps } from '@sue/design-web-vue'
+import type { UploadProps } from '@w-sue/design-web-vue'
 
 const previewFile: UploadProps['previewFile'] = (file) => {
   console.log('Your upload file:', file)
@@ -51459,7 +51378,7 @@ import { Upload as UploadIcon } from '@lucide/vue'
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadProps } from '@sue/design-web-vue'
+import type { UploadProps } from '@w-sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   return new Promise((resolve) => {
@@ -51516,9 +51435,9 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface OSSDataType {
@@ -51621,7 +51540,7 @@ const beforeUpload: UploadProps['beforeUpload'] = async (file) => {
 ```vue
 <script setup lang="ts">
 import { FileSpreadsheet, FileText, Image as ImageIcon, Loader2, Paperclip, Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -51754,7 +51673,7 @@ const iconRender: UploadProps['iconRender'] = (file, listType) => {
 ```vue
 <script setup lang="ts">
 import { Star, Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -51824,7 +51743,7 @@ const showUploadList: UploadProps['showUploadList'] = {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -51934,7 +51853,7 @@ function handleDrop(overUid: string, event: DragEvent) {
 配合 [antd-img-crop] 实现上传前裁切图片。
 ```vue
 <script setup lang="ts">
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -52034,9 +51953,9 @@ async function handlePreview(file: UploadFile) {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   if (info.file?.status !== 'uploading') {
@@ -52086,7 +52005,7 @@ function formatPercent(percent?: number) {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 const classes: UploadProps['classes'] = {
   root: 'upload-demo-root',
@@ -52190,7 +52109,7 @@ Component Token Debug.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -52487,7 +52406,7 @@ URL: https://www.ylib.design/components/watermark-cn.md
 通过自定义参数配置预览水印效果。
 ```vue
 <script setup lang="ts">
-import type { ColorValueType, WatermarkProps } from '@sue/design-web-vue'
+import type { ColorValueType, WatermarkProps } from '@w-sue/design-web-vue'
 import { computed, reactive } from 'vue'
 
 const formState = reactive({
@@ -52756,7 +52675,7 @@ URL: https://www.ylib.design/components/changelog-cn.md
 ### Breaking Changes
 
 - 根入口不再导出 React `Grid`。栅格请改用 `Row`、`Col` 和 `useBreakpoint`。
-- `@sue/design-spec` 根入口改为发布编译后的 JavaScript 与声明文件，不再直接暴露 TypeScript 源文件。
+- `@w-sue/design-spec` 根入口改为发布编译后的 JavaScript 与声明文件，不再直接暴露 TypeScript 源文件。
 - `tokens.css` 的变量名与 `token2CSSVar` 对齐，数值补上 `px`、`s` 或无单位。替换表见 `docs/reliability/tokens-css-renames.md`。
 - Vue `date-picker/generate` 只保留明确的 `dayjs`、`moment`、`date-fns`、`luxon` 子路径；时间 locale 指向 `time-picker/locale`。
 
@@ -52775,7 +52694,7 @@ URL: https://www.ylib.design/components/changelog-cn.md
 
 ### Breaking Changes
 
-- 移除 `Steps` 标准组件及相关导出、全局组件声明、`ConfigProvider.steps` 和 `theme.components.Steps` 配置；步骤流程生成指引迁移到 `@sue/design-web-scenarios` 的 `step` 场景。
+- 移除 `Steps` 标准组件及相关导出、全局组件声明、`ConfigProvider.steps` 和 `theme.components.Steps` 配置；步骤流程生成指引迁移到 `@w-sue/design-web-scenarios` 的 `step` 场景。
 
 ## V1.3.3
 

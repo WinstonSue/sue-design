@@ -7,8 +7,8 @@ Sticky Header is generally used to fix the top navigation to facilitate page swi
 </docs>
 
 <script setup lang="ts">
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()

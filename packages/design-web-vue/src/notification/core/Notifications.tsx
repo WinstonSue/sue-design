@@ -124,6 +124,7 @@ const Notifications = defineComponent<NotificationsProps>(
                 key={placement}
                 configList={placementConfigList}
                 placement={placement}
+                ownerDocument={container.ownerDocument ?? undefined}
                 prefixCls={prefixCls}
                 pauseOnHover={props.pauseOnHover}
                 classNames={props.classNames}

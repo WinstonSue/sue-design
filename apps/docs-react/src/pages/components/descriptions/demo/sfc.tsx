@@ -1,5 +1,5 @@
 import React from 'react';
-import { Badge, Descriptions } from '@sue/design-web-react';
+import { Badge, Descriptions } from '@w-sue/design-web-react';
 
 /** Equivalent JSX usage of Vue SFC `Descriptions.Item`. */
 const App: React.FC = () => (

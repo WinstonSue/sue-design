@@ -10,7 +10,7 @@ async function main() {
   await generateLlmsSemantic({
     componentsDir: path.resolve(repoRoot, 'apps/docs-react/src/pages/components'),
     siteDir: path.resolve(repoRoot, 'apps/docs-react/public'),
-    packageName: '@sue/design-web-react',
+    packageName: '@w-sue/design-web-react',
   })
 }
 

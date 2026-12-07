@@ -11,7 +11,7 @@
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -75,7 +75,7 @@ const steps: TourStepItem[] = [
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -137,7 +137,7 @@ const steps: TourStepItem[] = [
 改变引导相对于目标的位置，共有 12 种位置可供选择。当 `target={null}` 时引导将会展示在正中央。
 ```vue
 <script setup lang="ts">
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const ref = shallowRef()
@@ -178,7 +178,7 @@ const steps: TourStepItem[] = [
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -256,7 +256,7 @@ const steps: TourStepItem[] = [
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -318,9 +318,9 @@ function indicatorsRender(current: number, total: number) {
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
-import { Button } from '@sue/design-web-vue'
+import { Button } from '@w-sue/design-web-vue'
 import { h, shallowRef } from 'vue'
 
 const ref1 = shallowRef()
@@ -403,7 +403,7 @@ function actionsRender(originNode: any, info: { current: number, total: number }
 使用 `gap` 参数来控制高亮区域的边距和圆角。
 ```vue
 <script setup lang="ts">
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 import { computed, ref, shallowRef } from 'vue'
 
 const tourNodeRef = shallowRef()
@@ -496,7 +496,7 @@ const gap = computed(() => {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Tour 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { TourProps, TourStepItem } from '@sue/design-web-vue'
+import type { TourProps, TourStepItem } from '@w-sue/design-web-vue'
 import { computed, h, shallowRef } from 'vue'
 
 const ref1 = shallowRef()
@@ -656,7 +656,7 @@ const stylesFn: TourProps['styles'] = (info) => {
 | scrollIntoViewOptions | 是否支持当前元素滚动到视窗内，也可传入配置指定滚动视窗的相关参数 | boolean \| ScrollIntoViewOptions | true | - |
 | indicatorsRender | 自定义指示器 | (current: number, total: number) =&gt; VueNode | - | - |
 | actionsRender | 自定义操作按钮 | (originNode: VueNode, info: &#123; current: number, total: number &#125;) =&gt; VueNode | - | - |
-| zIndex | Tour 的层级 | number | 1001 | - |
+| zIndex | Tour 的层级 | number | 动态分配 | - |
 | getPopupContainer | 设置 Tour 浮层的渲染节点，默认是 body | (node: HTMLElement) =&gt; HTMLElement | () =&gt; document.body | - |
 | classes | 用于自定义组件内部各语义化结构的 class，支持对象或函数 | TourClassNamesType | - | - |
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | TourStylesType | - | - |

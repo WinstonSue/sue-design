@@ -1,8 +1,8 @@
 import type { CSSProperties } from 'vue'
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { resetComponent, resetLucideSvg } from '../../style'
 import { genStyleHooks, mergeToken } from '../../theme/internal'
 

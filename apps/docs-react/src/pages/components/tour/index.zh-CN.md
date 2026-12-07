@@ -47,7 +47,7 @@ description: 用于分步引导用户了解产品功能的气泡组件。
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | indicatorsRender | 自定义指示器 | `(current: number, total: number) => ReactNode` | - | 5.2.0 | × |
 | actionsRender | 自定义操作按钮 | `(originNode: ReactNode, info: { current: number, total: number }) => ReactNode` | - | 5.25.0 | × |
-| zIndex | Tour 的层级 | number | 1001 | 5.3.0 | × |
+| zIndex | Tour 的层级 | number | 动态分配 | 5.3.0 | × |
 | getPopupContainer | 设置 Tour 浮层的渲染节点，默认是 body | `(node: HTMLElement) => HTMLElement` | body | 5.12.0 | × |
 
 ### TourStep 引导步骤卡片

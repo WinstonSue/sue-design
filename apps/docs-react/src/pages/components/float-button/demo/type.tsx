@@ -1,7 +1,7 @@
 import { CircleHelp } from 'lucide-react'
 import React from 'react';
 ;
-import { FloatButton } from '@sue/design-web-react';
+import { FloatButton } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <>

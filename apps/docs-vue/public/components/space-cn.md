@@ -67,7 +67,7 @@ import { Upload as UploadIcon } from '@lucide/vue'
 自定义间距大小。
 ```vue
 <script setup lang="ts">
-import type { SizeType } from '@sue/design-web-vue'
+import type { SizeType } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const size = ref<SizeType | 'customize'>('small')
@@ -665,7 +665,7 @@ import { h } from 'vue'
 自定义语义化结构的样式和类名。支持对象和函数两种形式。
 ```vue
 <script setup lang="ts">
-import type { SpaceProps } from '@sue/design-web-vue'
+import type { SpaceProps } from '@w-sue/design-web-vue'
 
 const classNamesObject: SpaceProps['classes'] = {
   root: 'demo-space-root',

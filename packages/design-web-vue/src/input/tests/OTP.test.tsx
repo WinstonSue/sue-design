@@ -221,3 +221,13 @@ describe('otp', () => {
     expect(inputs[0]!.attributes('autofocus')).toBe('true')
   })
 })
+
+it('updates disabled state and masking after the OTP is mounted', async () => {
+  const wrapper = mount(OTP, { props: { value: '1234', length: 4, disabled: false, mask: true } })
+  expect(wrapper.find('input').attributes('disabled')).toBeUndefined()
+  await wrapper.setProps({ disabled: true, mask: '*' })
+  expect(wrapper.findAll('input').every(input => input.attributes('disabled') !== undefined)).toBe(true)
+  expect(wrapper.findAll('.sue-otp-mask-icon').every(icon => icon.text() === '*')).toBe(true)
+  await wrapper.setProps({ disabled: false })
+  expect(wrapper.find('input').attributes('disabled')).toBeUndefined()
+})

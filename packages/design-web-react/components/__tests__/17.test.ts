@@ -10,7 +10,7 @@ describe('antd legacy', () => {
     await import('..');
 
     expect(errorSpy).toHaveBeenCalledWith(
-      'Warning: [sue: version] @sue/design-web-react no longer supports React versions below 18. Please upgrade to React 18 or higher.',
+      'Warning: [sue: version] @w-sue/design-web-react no longer supports React versions below 18. Please upgrade to React 18 or higher.',
     );
   });
 });

@@ -1,6 +1,6 @@
-import type { ConfigProviderProps } from '@sue/design-web-vue'
+import type { ConfigProviderProps } from '@w-sue/design-web-vue'
 import type { ComputedRef } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'
 import useBootstrapTheme from './bootstrap-theme'

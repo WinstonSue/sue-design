@@ -1,6 +1,6 @@
 import React from 'react';
-import { Calendar, theme } from '@sue/design-web-react';
-import type { CalendarProps } from '@sue/design-web-react';
+import { Calendar, theme } from '@w-sue/design-web-react';
+import type { CalendarProps } from '@w-sue/design-web-react';
 import type { Dayjs } from 'dayjs';
 
 const onPanelChange = (value: Dayjs, mode: CalendarProps<Dayjs>['mode']) => {

@@ -58,7 +58,7 @@
 | style | Drawer 面板的样式，如需仅配置 body 部分，请使用 `styles.body` | CSSProperties | - |  | 5.7.0 |
 | styles | 用于自定义 Drawer 组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.10.0 |
 | title | 标题 | ReactNode | - |  | × |
-| zIndex | 设置 Drawer 的 `z-index` | number | 1000 |  | × |
+| zIndex | 设置 Drawer 的 `z-index` | number | 动态分配 |  | × |
 | onClose | 点击遮罩层或左上角叉或取消按钮的回调 | function(e) | - |  | × |
 | drawerRender | 自定义渲染抽屉 | (node: ReactNode) => ReactNode | - | 5.18.0 | × |
 
@@ -71,6 +71,8 @@
 | onResizeEnd   | 结束拖拽调整大小时的回调 | () => void             | -      | 6.0.0 |
 
 ## Semantic DOM {#semantic-dom}
+
+`body` 是抽屉的可滚动正文区，默认零内边距。表单、时间线和详情应放进内层业务容器，并用宿主项目的间距 token 设置内边距。需要通栏的内容可贴边。
 
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 

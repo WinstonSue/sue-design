@@ -1,7 +1,7 @@
 import { Smile } from 'lucide-react'
 import React from 'react';
 ;
-import { Alert, ConfigProvider } from '@sue/design-web-react';
+import { Alert, ConfigProvider } from '@w-sue/design-web-react';
 
 const icon = <Smile  />;
 

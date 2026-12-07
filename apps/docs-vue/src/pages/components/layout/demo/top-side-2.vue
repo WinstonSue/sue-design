@@ -8,9 +8,9 @@ Both the top navigation and the sidebar, commonly used in application site.
 
 <script setup lang="ts">
 import { Bell, Laptop, User } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

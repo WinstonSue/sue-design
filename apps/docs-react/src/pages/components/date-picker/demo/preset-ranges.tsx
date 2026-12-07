@@ -1,6 +1,6 @@
 import React from 'react';
-import type { TimeRangePickerProps } from '@sue/design-web-react';
-import { DatePicker, Space } from '@sue/design-web-react';
+import type { TimeRangePickerProps } from '@w-sue/design-web-react';
+import { DatePicker, Space } from '@w-sue/design-web-react';
 import dayjs from 'dayjs';
 import type { Dayjs } from 'dayjs';
 

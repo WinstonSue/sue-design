@@ -8,9 +8,9 @@ Customize the dropdown menu via `popupRender`. If you don't need the Menu conten
 
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const items: MenuItemType[] = [

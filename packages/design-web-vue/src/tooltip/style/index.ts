@@ -1,10 +1,10 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { ComputedRef } from 'vue'
 
 import type { ArrowOffsetToken } from '../../style/placementArrow'
 import type { ArrowToken } from '../../style/roundedArrow'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { resetComponent } from '../../style'
 import { initFadeMotion, initZoomMotion } from '../../style/motion'
 import getArrowStyle, {

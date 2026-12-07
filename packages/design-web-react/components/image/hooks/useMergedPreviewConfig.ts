@@ -1,3 +1,4 @@
+import { usePopupState, type useOverlayLayer } from '../../_util/overlayLayer';
 import React from 'react';
 import { clsx } from 'clsx';
 
@@ -15,15 +16,18 @@ const useMergedPreviewConfig = <T extends PreviewConfig | GroupPreviewConfig>(
   getContextPopupContainer: PreviewConfig['getContainer'],
   icons: PreviewConfig['icons'],
   defaultCover?: React.ReactNode,
-): (T & { blurClassName?: string; maskClosable?: boolean }) | null => {
-  const [zIndex] = useZIndex('ImagePreview', previewConfig?.zIndex);
+): readonly [(T & { blurClassName?: string; maskClosable?: boolean }) | null, ReturnType<typeof useOverlayLayer>] => {
+  const [previewOpen, changePreviewOpen] = usePopupState(previewConfig?.open, false);
+  const [zIndex, , layer] = useZIndex('ImagePreview', previewConfig?.zIndex, previewOpen && !!previewConfig, () => { changePreviewOpen(false); (previewConfig?.onOpenChange as any)?.(false, { current: 0 }); });
+  layer.session.options.trap = previewConfig?.focusTrap !== false;
+  const closingGeneration = layer.session.generation;
   const [mergedPreviewMask, blurClassName, mergedMaskClosable] = useMergedMask(
     previewConfig?.mask as MaskType,
     contextPreviewConfig?.mask as MaskType,
     `${prefixCls}-preview`,
   );
 
-  return React.useMemo(() => {
+  const config = React.useMemo(() => {
     if (!previewConfig) {
       return previewConfig;
     }
@@ -42,6 +46,12 @@ const useMergedPreviewConfig = <T extends PreviewConfig | GroupPreviewConfig>(
       icons,
       getContainer: getContainer ?? getContextPopupContainer,
       zIndex,
+      focusTrap: false,
+      actionsRender: (...args: any[]) => layer.wrapPopup((previewConfig?.actionsRender as any)?.(...args) ?? args[0]),
+      imageRender: (...args: any[]) => layer.wrapPopup((previewConfig?.imageRender as any)?.(...args) ?? args[0]),
+      open: previewOpen && layer.allowed,
+      onOpenChange: (...args: any[]) => { changePreviewOpen(args[0]); (previewConfig?.onOpenChange as any)?.(...args); },
+      afterOpenChange: (visible: boolean): void => { if (!visible && (closingGeneration !== layer.session.generation || layer.session.options.open)) return; layer.afterOpenChange(visible, closingGeneration); previewConfig?.afterOpenChange?.(visible); },
       closeIcon: closeIcon ?? contextCloseIcon,
       rootClassName: clsx(mergedRootClassName, previewRootClassName),
       mask: mergedPreviewMask,
@@ -49,6 +59,8 @@ const useMergedPreviewConfig = <T extends PreviewConfig | GroupPreviewConfig>(
       blurClassName: blurClassName.mask,
     };
   }, [
+    previewOpen,
+    layer.allowed,
     previewConfig,
     contextPreviewConfig,
     prefixCls,
@@ -61,6 +73,7 @@ const useMergedPreviewConfig = <T extends PreviewConfig | GroupPreviewConfig>(
     mergedMaskClosable,
     blurClassName,
   ]);
+  return [config, layer] as const;
 };
 
 export default useMergedPreviewConfig;

@@ -7,6 +7,7 @@ import type {
   NotificationStyles as NoticeStyles,
 } from '../Notification'
 import { clsx } from '../../../_util/core'
+import { OverlayLayerProvider, useOverlayLayer } from '../../../_util/overlayLayer'
 import { unrefElement } from '../../../_util/core/vueuse/unref-element'
 import { computed, defineComponent, ref, shallowRef, toRef, TransitionGroup, watch, watchEffect } from 'vue'
 
@@ -69,6 +70,7 @@ export interface NotificationListProps {
   configList?: NotificationListConfig[]
   prefixCls?: string
   placement: Placement
+  ownerDocument?: Document
   pauseOnHover?: boolean
   classNames?: NotificationClassNames
   styles?: NotificationStyles
@@ -125,6 +127,20 @@ const NotificationList = defineComponent<NotificationListProps>(
     const ctx = useNotificationContext()
 
     const configList = computed(() => props.configList ?? [])
+    const layer = useOverlayLayer({
+      open: computed(() => !!configList.value.length),
+      zIndex: computed(() => props.style?.zIndex ?? props.styles?.list?.zIndex ?? (ctx.value as any)?.styles?.list?.zIndex),
+      priority: true,
+      getDocument: () => props.ownerDocument,
+      passive: true,
+    })
+    watch(() => configList.value.map(item => String(item.key)), (next, previous) => {
+      if (previous && next.some(key => !previous.includes(key))) {
+        const doc = props.ownerDocument ?? (typeof document !== 'undefined' ? document : undefined)
+        if (doc)
+          layer.session.registry?.touch(layer.session)
+      }
+    })
     const keys = computed(() =>
       configList.value.map(config => ({ ...config, key: String(config.key) as Key })),
     )
@@ -171,6 +187,7 @@ const NotificationList = defineComponent<NotificationListProps>(
     // Notify when list becomes empty (after motion finished).
     const checkAllClosed = () => {
       if (configList.value.length === 0) {
+        layer.release()
         props.onAllRemoved?.(props.placement)
       }
     }
@@ -270,7 +287,7 @@ const NotificationList = defineComponent<NotificationListProps>(
         })
 
       return (
-        <div
+        <OverlayLayerProvider value={layer}><div ref={(node: any) => { if (node) layer.session.element = node }}
           class={clsx(
             prefixCls,
             listPrefixCls,
@@ -291,7 +308,7 @@ const NotificationList = defineComponent<NotificationListProps>(
           onMouseleave={() => {
             listHovering.value = false
           }}
-          style={{ ...nss?.list, ...style, ...((attrs as any).style ?? {}) } as CSSProperties}
+          style={{ ...nss?.list, ...style, ...((attrs as any).style ?? {}), zIndex: layer.zIndex.value } as CSSProperties}
         >
           <Content
             ref={contentRef as any}
@@ -310,7 +327,7 @@ const NotificationList = defineComponent<NotificationListProps>(
               {renderItems()}
             </TransitionGroup>
           </Content>
-        </div>
+        </div></OverlayLayerProvider>
       )
     }
   },

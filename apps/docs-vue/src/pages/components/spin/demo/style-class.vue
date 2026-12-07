@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Spin by passing obj
 </docs>
 
 <script setup lang="ts">
-import type { SpinProps } from '@sue/design-web-vue'
+import type { SpinProps } from '@w-sue/design-web-vue'
 
 const classes: SpinProps['classes'] = {
   root: 'demo-spin-root',

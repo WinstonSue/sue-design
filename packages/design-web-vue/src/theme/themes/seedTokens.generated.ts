@@ -1,7 +1,7 @@
 /* eslint-disable */
 /**
- * @generated from @sue/design-spec seedTokens — DO NOT EDIT.
- * Regenerate: pnpm --filter @sue/design-spec run generate:web-seed
+ * @generated from @w-sue/design-spec seedTokens — DO NOT EDIT.
+ * Regenerate: pnpm --filter @w-sue/design-spec run generate:web-seed
  */
 export const specSeedTokens = {
   colorPrimary: "#1677ff",

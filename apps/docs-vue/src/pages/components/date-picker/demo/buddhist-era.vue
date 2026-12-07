@@ -7,8 +7,8 @@ Use `locale` to support special calendar format.
 </docs>
 
 <script setup lang="ts">
-import en from '@sue/design-web-vue/date-picker/locale/en_US'
-import enUS from '@sue/design-web-vue/locale/en_US'
+import en from '@w-sue/design-web-vue/date-picker/locale/en_US'
+import enUS from '@w-sue/design-web-vue/locale/en_US'
 import dayjs from 'dayjs'
 import buddhistEra from 'dayjs/plugin/buddhistEra'
 import { shallowRef } from 'vue'

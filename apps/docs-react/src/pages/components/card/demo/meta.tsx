@@ -1,7 +1,7 @@
 import { Ellipsis, Pencil, Settings } from 'lucide-react'
 import React from 'react';
 ;
-import { Avatar, Card } from '@sue/design-web-react';
+import { Avatar, Card } from '@w-sue/design-web-react';
 
 const { Meta } = Card;
 

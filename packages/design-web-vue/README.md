@@ -1,13 +1,13 @@
-# @sue/design-web-vue
+# @w-sue/design-web-vue
 
-公司内部 Vue3 组件源码包，作为 `@sue/design-web-vue` 的统一组件库入口维护。
+公司内部 Vue3 组件源码包，作为 `@w-sue/design-web-vue` 的统一组件库入口维护。
 
 ## 项目定位
 
 - 维护 Sue Design Web 侧基础组件源码。
-- 对外保持统一入口 `@sue/design-web-vue`。
-- 当前不拆分 `@sue/design-web-vue/core` 或 `@sue/design-web-vue/extended` 子路径。
-- 场景侧最佳实现由 `@sue/design-web-scenarios` 承载。
+- 对外保持统一入口 `@w-sue/design-web-vue`。
+- 当前不拆分 `@w-sue/design-web-vue/core` 或 `@w-sue/design-web-vue/extended` 子路径。
+- 场景侧最佳实现由 `@w-sue/design-web-scenarios` 承载。
 
 ## 分层说明
 
@@ -18,7 +18,7 @@
 | `core` | 核心基础组件 | 高频、高稳定、高复用、低复杂度 | 传统组件库 |
 | `extended` | 扩展基础组件 | 低频、高稳定、高复用、低复杂度 | 传统组件库 |
 
-首版分类覆盖 `src/components.ts` 的真实公共组件导出。`@sue/design-web-vue` 当前仍是统一组件库入口，暂未拆分 `@sue/design-web-vue/core` 或 `@sue/design-web-vue/extended` 子路径；`core` 和 `extended` 先作为组件定位与生成侧分类使用。
+首版分类覆盖 `src/components.ts` 的真实公共组件导出。`@w-sue/design-web-vue` 当前仍是统一组件库入口，暂未拆分 `@w-sue/design-web-vue/core` 或 `@w-sue/design-web-vue/extended` 子路径；`core` 和 `extended` 先作为组件定位与生成侧分类使用。
 
 ## 组件清单
 
@@ -31,19 +31,19 @@ extended 组件清单（低频）：`Affix`, `Anchor`, `App`, `AutoComplete`, `A
 ## 安装
 
 ```bash
-npm install @sue/design-web-vue @sue/design-spec --save
+npm install @w-sue/design-web-vue @w-sue/design-spec --save
 ```
 
-pnpm / yarn / bun 同样需要同时安装 `@sue/design-spec`，以便按官方路径引入 `reset.css`。
+pnpm / yarn / bun 同样需要同时安装 `@w-sue/design-spec`，以便按官方路径引入 `reset.css`。
 
 ## 样式接入
 
 运行时 CSS-in-JS 是默认来源。`dist/sue.css` 是全量静态抽取（含日期、时间、日历），发布时已经包在 `@layer sue` 里。`zeroRuntime: true` 时引入它，运行时不再注入。不要写成 `@import ".../sue.css" layer(sue)`，否则会嵌套成 `sue.sue`。
 
 ```ts
-import '@sue/design-spec/reset.css'
+import '@w-sue/design-spec/reset.css'
 // zeroRuntime 时额外引入（文件内已是 @layer sue）：
-import '@sue/design-web-vue/dist/sue.css'
+import '@w-sue/design-web-vue/dist/sue.css'
 ```
 
 与 Tailwind v4 一起用时，先声明层顺序。`sue` 在 `base` 之后、`utilities` 之前：
@@ -52,25 +52,25 @@ import '@sue/design-web-vue/dist/sue.css'
 @layer theme, base, reset, sue, components, utilities;
 
 @import "tailwindcss";
-@import "@sue/design-spec/reset.css" layer(reset);
-@import "@sue/design-web-vue/dist/sue.css";
+@import "@w-sue/design-spec/reset.css" layer(reset);
+@import "@w-sue/design-web-vue/dist/sue.css";
 ```
 
 `StyleProvider` 的 `layer` 是布尔开关，运行时样式此时才进入 `@layer sue`。层顺序必须写在任何 `@layer sue` 之前，包括 SSR 注入的样式。
 
-- `reset` / seed token SSOT：`@sue/design-spec`
+- `reset` / seed token SSOT：`@w-sue/design-spec`
 - 全量组件 CSS：`pnpm run build:style` → `dist/sue.css`（不再提供 `antd.css` / `dist/reset.css`）
 - 详见仓库根目录 [docs/style-architecture.md](../../docs/style-architecture.md)
 
 ### Breaking（相对旧接入）
 
-- `@sue/design-web-vue/dist/antd.css` → `@sue/design-web-vue/dist/sue.css`
-- `@sue/design-web-vue/dist/reset.css` → `@sue/design-spec/reset.css`
+- `@w-sue/design-web-vue/dist/antd.css` → `@w-sue/design-web-vue/dist/sue.css`
+- `@w-sue/design-web-vue/dist/reset.css` → `@w-sue/design-spec/reset.css`
 
 ## 常用命令
 
 ```bash
-pnpm --filter @sue/design-web-vue run build
-pnpm --filter @sue/design-web-vue run build:style
-pnpm --filter @sue/design-web-vue test
+pnpm --filter @w-sue/design-web-vue run build
+pnpm --filter @w-sue/design-web-vue run build:style
+pnpm --filter @w-sue/design-web-vue test
 ```

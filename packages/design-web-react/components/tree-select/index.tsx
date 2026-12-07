@@ -1,3 +1,4 @@
+import { usePopupState } from '../_util/overlayLayer';
 import * as React from 'react';
 import type { BaseSelectRef } from '@rc-component/select';
 import type { TreeSelectProps as RcTreeSelectProps } from '@rc-component/tree-select';
@@ -358,7 +359,8 @@ const InternalTreeSelect: InternalTreeSelectRef = (props, ref) => {
   );
 
   // ============================ zIndex ============================
-  const [zIndex] = useZIndex('SelectLike', mergedStyles.popup?.root?.zIndex as number);
+  const [popupOpen, changePopupOpen] = usePopupState(props.open, props.defaultOpen, onOpenChange);
+  const [zIndex, , layer] = useZIndex('SelectLike', mergedStyles.popup?.root?.zIndex as number, popupOpen && !mergedDisabled, () => changePopupOpen(false));
 
   return (
     <RcTreeSelect
@@ -391,8 +393,9 @@ const InternalTreeSelect: InternalTreeSelectRef = (props, ref) => {
       treeMotion={null}
       popupClassName={mergedPopupClassName}
       popupStyle={{ ...mergedStyles.root, ...mergedStyles.popup?.root, zIndex }}
-      popupRender={mergedPopupRender}
-      onPopupVisibleChange={onOpenChange}
+      popupRender={node => layer.wrapPopup(mergedPopupRender ? mergedPopupRender(node) : node)}
+      onPopupVisibleChange={changePopupOpen}
+      open={popupOpen && layer.allowed}
       choiceTransitionName={getTransitionName(rootPrefixCls, '', choiceTransitionName)}
       transitionName={getTransitionName(rootPrefixCls, 'slide-up', transitionName)}
       treeExpandAction={treeExpandAction}

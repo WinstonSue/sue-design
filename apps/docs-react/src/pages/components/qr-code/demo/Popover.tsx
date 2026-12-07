@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Popover, QRCode } from '@sue/design-web-react';
+import { Button, Popover, QRCode } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Popover content={<QRCode value="https://design.example" bordered={false} />}>

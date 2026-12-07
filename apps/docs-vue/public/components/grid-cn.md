@@ -821,7 +821,7 @@ const rowCodeSingle = computed(() => {
 使用 `useBreakpoint` Hook 实现个性化布局，其中 `xs` 仅当满足最小宽度时生效。
 ```vue
 <script setup lang="ts">
-import { useBreakpoint } from '@sue/design-web-vue'
+import { useBreakpoint } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const screens = useBreakpoint()

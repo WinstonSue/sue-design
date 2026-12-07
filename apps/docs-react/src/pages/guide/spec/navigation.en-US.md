@@ -36,6 +36,13 @@ Vertical navigation is more flexible than horizontal one, menu items are easily 
 
 - More layouts with navigation: [Layout](/components/layout/).
 
+#### Navigation counts {#navigation-counts}
+
+- Use a label and icon for a general Inbox entry. Place an available unread count next to the Unread scope in the inbox.
+- Put a count in navigation when it changes whether someone should act now, as with a pending approvals queue. Use `Menu.items[].extra` for the accessory and truncate the title independently. Give the count its natural width and room for its outline. Include the complete name and count semantics in collapsed navigation.
+- A number expresses quantity and a dot indicates new content. Apply urgency as supplied by the host. Check long titles and `0`, `1`, `10`, and `99+` for legible counts, outlines, and focus.
+- Hide a zero action count by default. Confine truncation and clipping to the label container. At the narrowest navigation width, check that the final digit, plus sign, badge outline, and focus outline stay within visible bounds.
+
 ---
 
 ## Breadcrumb
@@ -56,6 +63,8 @@ Breadcrumb tell users where they are now among page hierarchy, and parent-child 
 ## Tabs
 
 Tabs categorize content, in order to present large amount of information in a limited space. User can easily switch among tab panels without transitioning from one page to another. Categories can be determined via business logics or states, label for each category should contain less than 15 characters.
+
+- Use a named navigation region for secondary views with their own locations or return paths. Put `aria-current="page"` on the current link. Give focus and hover their own visible cues, and keep the selected style tied to the current location. For example, use navigation for Preferences and Trash, and Tabs for Display and Files panels inside Preferences.
 
 ### Basic
 

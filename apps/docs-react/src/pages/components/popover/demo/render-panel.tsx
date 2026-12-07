@@ -1,5 +1,5 @@
 import React from 'react';
-import { Popover } from '@sue/design-web-react';
+import { Popover } from '@w-sue/design-web-react';
 
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalPopover } = Popover;
 

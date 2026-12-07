@@ -14,3 +14,5 @@ export type SplitterProps = InternalSplitterProps
 
 export const SplitterPanel = Panel
 export default Splitter
+
+export type { SplitterDraggerAccessibility, SplitterDraggerInfo } from './interface'

@@ -47,7 +47,7 @@ function showDrawer() {
 通过 `Drawer.open` 命令式打开普通抽屉，并使用返回实例更新和关闭。
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 function openDrawer() {
   const instance = Drawer.open({
@@ -79,7 +79,7 @@ function openDrawer() {
 通过 `Drawer.useDrawer` 创建支持读取 context 的 `contextHolder`，适合在业务流程中命令式打开并更新抽屉。
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 
@@ -113,7 +113,7 @@ function openDrawer() {
 自定义位置，点击触发按钮抽屉从相应的位置滑出，点击遮罩区关闭。
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -165,7 +165,7 @@ function onClose() {
 可调整大小的抽屉，允许通过拖拽边缘来调整抽屉的宽度或高度。
 ```vue
 <script setup lang="ts">
-import type { DrawerProps, RadioChangeEvent } from '@sue/design-web-vue'
+import type { DrawerProps, RadioChangeEvent } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -263,7 +263,7 @@ function showLoading() {
 在 Sue Design 规范中，操作按钮建议放在抽屉的右上角，可以使用 `extra` 属性来实现。
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -330,7 +330,7 @@ function onClose() {
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -867,7 +867,7 @@ function onChildrenDrawerClose() {
 抽屉的默认宽度为 `378px`，另外还提供一个大号抽屉 `736px`，可以用 `size` 属性来设置。
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -1006,8 +1006,8 @@ function onClose() {
 通过 `classes` 和 `styles` 传入对象或者函数可以自定义 Drawer 组件的 [语义化结构](#semantic-dom) 样式。
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -1114,7 +1114,7 @@ const stylesFn: DrawerProps['styles'] = (info) => {
 | styles | 用于自定义 Drawer 组件内部各语义化结构的行内 style，支持对象或函数 | DrawerStylesType | - | - |
 | title | 标题 | VueNode | - | - |
 | open | 抽屉是否可见，支持 `v-model:open` | boolean | false | - |
-| zIndex | 设置 Drawer 的 `z-index` | number | 1000 | - |
+| zIndex | 设置 Drawer 的 `z-index` | number | 动态分配 | - |
 
 ### 事件 {#events}
 
@@ -1169,7 +1169,7 @@ drawer.destroy()
 
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 
@@ -1198,7 +1198,7 @@ function openDrawer() {
 - `destroy`：关闭并销毁当前抽屉。
 - `update`：更新当前抽屉，支持对象更新和函数式更新。
 
-也可以从 `@sue/design-web-vue` 直接命名导入 `useDrawer`。
+也可以从 `@w-sue/design-web-vue` 直接命名导入 `useDrawer`。
 
 ## 类型 {#types}
 
@@ -1227,6 +1227,8 @@ function openDrawer() {
 | onResizeEnd | 结束拖拽回调 | () => void | - | - |
 
 ## 语义化 DOM {#semantic-dom}
+
+`body` 是抽屉的可滚动正文区，默认零内边距。表单、时间线和详情应放进内层业务容器，并用宿主项目的间距 token 设置内边距。需要通栏的内容可贴边。
 
 <demo src="./demo/_semantic.vue" simplify></demo>
 

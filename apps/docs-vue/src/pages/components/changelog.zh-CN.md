@@ -9,7 +9,7 @@ title: 更新日志
 ### Breaking Changes
 
 - 根入口不再导出 React `Grid`。栅格请改用 `Row`、`Col` 和 `useBreakpoint`。
-- `@sue/design-spec` 根入口改为发布编译后的 JavaScript 与声明文件，不再直接暴露 TypeScript 源文件。
+- `@w-sue/design-spec` 根入口改为发布编译后的 JavaScript 与声明文件，不再直接暴露 TypeScript 源文件。
 - `tokens.css` 的变量名与 `token2CSSVar` 对齐，数值补上 `px`、`s` 或无单位。替换表见 `docs/reliability/tokens-css-renames.md`。
 - Vue `date-picker/generate` 只保留明确的 `dayjs`、`moment`、`date-fns`、`luxon` 子路径；时间 locale 指向 `time-picker/locale`。
 
@@ -28,7 +28,7 @@ title: 更新日志
 
 ### Breaking Changes
 
-- 移除 `Steps` 标准组件及相关导出、全局组件声明、`ConfigProvider.steps` 和 `theme.components.Steps` 配置；步骤流程生成指引迁移到 `@sue/design-web-scenarios` 的 `step` 场景。
+- 移除 `Steps` 标准组件及相关导出、全局组件声明、`ConfigProvider.steps` 和 `theme.components.Steps` 配置；步骤流程生成指引迁移到 `@w-sue/design-web-scenarios` 的 `step` 场景。
 
 ## V1.3.3
 

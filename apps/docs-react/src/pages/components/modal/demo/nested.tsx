@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, message, Modal, notification, Select, Space, Switch } from '@sue/design-web-react';
+import { Button, message, Modal, notification, Select, Space, Switch } from '@w-sue/design-web-react';
 
 const options = [
   {

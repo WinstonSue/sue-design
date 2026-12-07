@@ -19,10 +19,10 @@ function resolveSubpath(sub: string): string {
 }
 
 function resolveDesignWebReact(id: string): string | null {
-  if (id === '@sue/design-web-react' || id === 'antd')
+  if (id === '@w-sue/design-web-react' || id === 'antd')
     return path.join(componentsRoot, 'index.ts')
 
-  const prefixes = ['@sue/design-web-react/', 'antd/es/', 'antd/lib/', 'antd/']
+  const prefixes = ['@w-sue/design-web-react/', 'antd/es/', 'antd/lib/', 'antd/']
   for (const prefix of prefixes) {
     if (id.startsWith(prefix))
       return resolveSubpath(id.slice(prefix.length))

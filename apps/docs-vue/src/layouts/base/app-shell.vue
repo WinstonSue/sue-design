@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import type { ConfigProviderProps } from '@sue/design-web-vue'
+import type { ConfigProviderProps } from '@w-sue/design-web-vue'
+import DocsSurface from './docs-surface.vue'
 
 interface Props {
   direction: ConfigProviderProps['direction']
@@ -17,9 +18,9 @@ defineProps<Props>()
       :direction="direction"
       :theme="theme"
     >
-      <sue-app>
+      <DocsSurface>
         <slot />
-      </sue-app>
+      </DocsSurface>
     </sue-config-provider>
   </sue-style-provider>
 </template>

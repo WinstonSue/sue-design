@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { GetProp, TreeSelectProps } from '@sue/design-web-react';
-import { TreeSelect } from '@sue/design-web-react';
+import type { GetProp, TreeSelectProps } from '@w-sue/design-web-react';
+import { TreeSelect } from '@w-sue/design-web-react';
 
 type DefaultOptionType = GetProp<TreeSelectProps, 'treeData'>[number];
 

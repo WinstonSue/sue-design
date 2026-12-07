@@ -674,7 +674,7 @@ When toggled, styles will downgrade CSS logical properties:
 Sue Design supports configuring `@layer` for unified css priority downgrade since `5.17.0`. After the downgrade, the style of Sue Design will always be lower than the default CSS selector priority, so that users can override the style (please be sure to check the browser compatibility of `@layer`).When enable `layer`, the child element **must** wrap `ConfigProvider` to update the icon-related styles:
 
 ```tsx
-import { ConfigProvider, StyleProvider } from '@sue/design-web-react';
+import { ConfigProvider, StyleProvider } from '@w-sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>
@@ -816,7 +816,7 @@ In some cases, you may need Sue Design to coexist with other style libraries, su
 As mentioned earlier, when using StyleProvider, you must wrap ConfigProvider to update icon-related styles:
 
 ```tsx
-import { ConfigProvider, StyleProvider } from '@sue/design-web-react';
+import { ConfigProvider, StyleProvider } from '@w-sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>
@@ -853,8 +853,8 @@ Declare layer order before importing Tailwind. `sue` sits after `base` and befor
 @layer theme, base, reset, sue, components, utilities;
 
 @import "tailwindcss";
-@import "@sue/design-spec/reset.css" layer(reset);
-@import "@sue/design-web-react/dist/sue.css";
+@import "@w-sue/design-spec/reset.css" layer(reset);
+@import "@w-sue/design-web-react/dist/sue.css";
 ```
 
 Put `reset.css` in `layer(reset)`. Unlayered reset would beat `@layer sue`. `sue.css` is already inside `@layer sue`; do not add `layer(sue)`. Omit the last import when you are not using the static file.
@@ -992,7 +992,7 @@ Sue Design has built-in interaction animations to make enterprise-level pages mo
 Starting from 6.0.0, we provide `zeroRuntime` mode to further improve application performance. When enabled, Sue Design will no longer generate component styles at runtime, so you need to manually import the style files.
 
 ```tsx
-import '@sue/design-web-react/dist/sue.css';
+import '@w-sue/design-web-react/dist/sue.css';
 
 export default () => (
   <ConfigProvider theme={{ zeroRuntime: true }}>
@@ -1001,7 +1001,7 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` is published already wrapped in `@layer sue`. It does not include hashed class names, and it does not include DatePicker, TimePicker, or Calendar. Runtime CSS-in-JS is what covers every component.
+`@w-sue/design-web-react/dist/sue.css` is published already wrapped in `@layer sue`. It does not include hashed class names, and it does not include DatePicker, TimePicker, or Calendar. Runtime CSS-in-JS is what covers every component.
 
 - Runtime only: do not import `sue.css`.
 - `zeroRuntime: true` plus `sue.css`: those three components have no styles.
@@ -1046,7 +1046,7 @@ If you want to consume the Design Token under the current theme, we provide `use
 When you need token out of React life cycle, you can use static function to get them:
 
 ```jsx
-import { theme } from '@sue/design-web-react';
+import { theme } from '@w-sue/design-web-react';
 
 const { getDesignToken } = theme;
 
@@ -1056,8 +1056,8 @@ const globalToken = getDesignToken();
 Same as ConfigProvider, `getDesignToken` could also accept a config object as `theme`:
 
 ```tsx
-import type { ThemeConfig } from '@sue/design-web-react';
-import { theme } from '@sue/design-web-react';
+import type { ThemeConfig } from '@w-sue/design-web-react';
+import { theme } from '@w-sue/design-web-react';
 import { createRoot } from 'react-dom/client';
 
 const { getDesignToken, useToken } = theme;
@@ -1153,7 +1153,7 @@ const theme = {
 The basic algorithm is used to expand the Seed Token into a Map Token, such as calculating a gradient color palette from a basic color, or calculating rounded corners of various sizes from a basic rounded corner. Algorithms can be used alone or in any combination, for example, dark and compact algorithms can be combined to get a dark and compact theme.
 
 ```tsx
-import { theme } from '@sue/design-web-react';
+import { theme } from '@w-sue/design-web-react';
 
 const { darkAlgorithm, compactAlgorithm } = theme;
 
@@ -1284,7 +1284,7 @@ For old dark surfaces use `algorithm: theme.darkAlgorithm` and overrides `colorB
 ### Foundation CSS for custom Frames
 
 ```css
-@import '@sue/design-spec/tokens.css';
+@import '@w-sue/design-spec/tokens.css';
 .custom-frame {
   background: var(--sue-gray-50);
   border-radius: var(--sue-radius-lg);
@@ -1312,8 +1312,8 @@ The default language of `Sue Design` is currently English. If you wish to use ot
 `Sue Design` provides a React Component [ConfigProvider](/components/config-provider) for configuring Sue Design locale text globally.
 
 ```jsx
-import { ConfigProvider } from '@sue/design-web-react';
-import frFR from '@sue/design-web-react/locale/fr_FR';
+import { ConfigProvider } from '@w-sue/design-web-react';
+import frFR from '@w-sue/design-web-react/locale/fr_FR';
 
 return (
   <ConfigProvider locale={frFR}>
@@ -1451,7 +1451,7 @@ Use `@sue-design/cssinjs@2.x` to extract style:
 ```tsx
 import React from 'react';
 import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
-import type Entity from '@sue/cssinjs';
+import type Entity from '@w-sue/cssinjs';
 import { renderToString } from 'react-dom/server';
 
 const App = () => {
@@ -1527,7 +1527,7 @@ If you want to use mixed themes or custom themes, you can use the following scri
 import fs from 'fs';
 import React from 'react';
 import { extractStyle } from '@sue-design/static-style-extract';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const outputPath = './public/sue.css';
 
@@ -1610,7 +1610,7 @@ If you're using a custom theme for your project, try baking in the following way
 
 ```tsx
 import { extractStyle } from '@sue-design/static-style-extract';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const cssText = extractStyle((node) => (
   <ConfigProvider
@@ -1631,7 +1631,7 @@ If you're using a mixed theme for your project, try baking in the following ways
 
 ```tsx
 import { extractStyle } from '@sue-design/static-style-extract';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const cssText = extractStyle((node) => (
   <>
@@ -1797,7 +1797,7 @@ For example:
 
 ```tsx
 import momentGenerateConfig from '@rc-component/picker/generate/moment';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 import type { Moment } from 'moment';
 
 const MyDatePicker = DatePicker.generatePicker<Moment>(momentGenerateConfig);
@@ -1813,7 +1813,7 @@ For example:
 
 ```tsx
 import * as React from 'react';
-import type { PickerTimeProps } from '@sue/design-web-react/date-picker/generatePicker';
+import type { PickerTimeProps } from '@w-sue/design-web-react/date-picker/generatePicker';
 import type { Moment } from 'moment';
 
 import DatePicker from './DatePicker';
@@ -1837,7 +1837,7 @@ For example:
 
 ```tsx
 import momentGenerateConfig from '@rc-component/picker/generate/moment';
-import { Calendar } from '@sue/design-web-react';
+import { Calendar } from '@w-sue/design-web-react';
 import type { Moment } from 'moment';
 
 const MyCalendar = Calendar.generateCalendar<Moment>(momentGenerateConfig);
@@ -1862,7 +1862,7 @@ export { default as TimePicker } from './TimePicker';
 Modify `src/App.tsx`,import `moment` and custom component.
 
 ```diff
-- import { DatePicker, Calendar } from '@sue/design-web-react';
+- import { DatePicker, Calendar } from '@w-sue/design-web-react';
 - import format from 'dayjs';
 
 + import { DatePicker, TimePicker, Calendar } from './components';
@@ -1897,7 +1897,7 @@ Code as follows:
 
 ```tsx
 import dateFnsGenerateConfig from '@rc-component/picker/generate/dateFns';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 
 const MyDatePicker = DatePicker.generatePicker<Date>(dateFnsGenerateConfig);
 
@@ -1914,7 +1914,7 @@ Create a `src/components/DatePicker.tsx` file, and implement the luxon based pic
 
 ```tsx
 import luxonGenerateConfig from '@rc-component/picker/generate/luxon';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 import type { DateTime } from 'luxon';
 
 const MyDatePicker = DatePicker.generatePicker<DateTime>(luxonGenerateConfig);
@@ -1937,7 +1937,7 @@ It is possible to customize these default luxon behaviors by adjusting the luxon
 
 ```tsx
 import luxonGenerateConfig from '@rc-component/picker/generate/luxon';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 import type { DateTime } from 'luxon';
 
 const customLuxonConfig = {
@@ -1953,6 +1953,84 @@ export default MyDatePicker;
 ```
 
 Note that by doing such customization, the resulting DatePicker behavior might be altered in unexpected ways, so make sure you are testing for edge cases.
+
+---
+Title: Agent interface styling
+URL: https://www.ylib.design/guide/spec/agent-interfaces.md
+---
+
+These rules take content, the current state, and available actions from the host. Conversation, run, and artifact workspaces share the regional patterns below. Those patterns can also appear in ordinary business workspaces. Examples can render a fixed state directly.
+
+## Conversation workspace {#conversation}
+
+- Fill the available workspace with the standalone conversation. Keep the header and composer in place and let message history take the remaining height and scroll vertically on its own. Anchor the composer to the workspace bottom even for a short exchange. At the end of the history, the last message must be readable in full. Keep input and send reachable on short screens and with a mobile keyboard open. Scroll a long answer and check that the composer’s bottom edge stays in place.
+- Use when reading a conversation and entering input are the main tasks. Order conversation identity, message history, and the available composer. Give long answers a stable line length and use headings, paragraphs, lists, and code blocks to organize content.
+- Use one continuous workspace surface for a standalone conversation by default. A lightweight bubble can distinguish a user prompt. Present agent replies as prose on the workspace surface. Group tool records, attachments, and code when their content calls for it. Give system records less weight than the answer, using the identities, states, and visible text supplied by the host.
+- Use one column in a narrow assistant panel and align the content and composer. Keep code and table overflow within their own regions.
+- Share a responsive reading column between history and the composer. Use the workspace gutters at ordinary widths and a wider-screen cap when it helps readability. Constrain the measure of long paragraphs within that column. Align input, attachments, and send to the same column and group the input surface when useful. Let wide code and tables use the space in their region and scroll locally, and allow standalone paths to wrap.
+- Avoid identical large cards for long answers, tool records, and brief questions. Check reading order and composer placement with a short exchange, a long answer with code, and a narrow side panel.
+
+## Run details {#run}
+
+- Use when one task's progress and history are the main content. Lead with the task name, current status, and any host-provided owner or time. Follow with current activity, earlier steps, and related artifacts.
+- Distinguish queued, running, waiting, completed, and failed with text and semantic styling. Show a percentage when the host supplies determinate progress. Use a written status and a static indicator for indeterminate progress. Respect reduced-motion preferences.
+- Keep exceptions and pending requests next to the related step. Use compact summaries for completed history. Tool parameters and logs belong in a secondary region.
+- When a run pauses for a human decision, keep a short history in chronological order and follow the relevant step with the confirmation if both fit on the first screen. If completed records push the decision's action and target below the fold, show the decision after the task identity and state. Summarize the triggering step within that group, then show the history in chronological order. Test both two and eight history entries with long labels and let content and viewport size determine the layout. Keep the usual ordering for running and completed views and use a completion marker for completed steps.
+- Avoid giving every step the same high contrast or relying on animation for status. Check with multiple steps and fixed states so the current task, its target, and exceptions are easy to find.
+
+## Artifact workspace {#artifact}
+
+- Give the current document, code, table, or image the width it needs when it is the main object. Separate its title from any available version, type, and actions. Keep conversation or history in a secondary region.
+- Wide screens can show preview and conversation side by side. On narrow screens, emphasize the current panel supplied by the host. Use a readable measure for documents and local scrolling for code and tables. Keep the preview title and object identity visible.
+- When artifact review is the primary task, put the preview before the conversation in reading order. Align the artifact title, first paragraph, or column headers to one leading edge. Give conversation and sources a quieter surface so a short document can still lead. On narrow screens keep the current pane identifiable. Wrap comparison columns when they can fit, and give wider content its own scrolling region with a visible overflow cue.
+- Avoid locking two panes to equal widths when it squeezes the preview. Check hierarchy and scroll boundaries with the same long document or wide code in both layouts.
+
+## Embedded assistant {#embedded-assistant}
+
+- An embedded assistant with a composer uses the host pane as its boundary. Keep the composer at the bottom of that pane. When the pane has a defined height, scroll its message history locally and preserve the host page’s own scrolling behavior.
+- In a sidebar or region of a business page, inherit the host grid, type, border, surfaces, and primary color. Give the assistant a clear region name. Keep the business object as the page's first-screen focus.
+- Organize identity, answer, sources, and available input in order. When space is tight, reduce the space occupied by the secondary summary so the answer and composer remain readable. Check wrapping and bottom spacing with long text in a narrow pane.
+
+## Tool record {#tool-record}
+
+- Summarize action, target, and status in one row. Place parameters, commands, output, or logs in a secondary region when the host-provided presentation state exposes them. Use monospace for code and paths and allow local scrolling or wrapping.
+- Group consecutive successes when the host supplies a group. Give waiting, failed, and current running states more contrast. Check collapsed, expanded, running, and failed samples with long paths and multiline output.
+
+## Pending confirmation {#confirmation}
+
+- Put the pending action, target, available impact description, and actions into one reading group. Lead with the concrete target. A command, file, or scope can occupy its own line. Follow host-supplied semantics and action hierarchy.
+- Keep the target and state legible when a confirmation has expired. Check normal, risk, and expired samples. A reader should understand what would happen to which object. A generic heading and two buttons leave that unclear.
+- Lead with a title that names the action, then show its supplied impact, target, and file. Keep the available actions within this group. For risks such as overwriting, bring the consequence forward and pair the text with a semantic indicator. An expired decision retains the object and expiration outcome, with controls determined by what the host makes available.
+
+## Citations {#citations}
+
+- Put each reference close to the sentence, paragraph, or value it supports. Order source title, origin, and any available locator in a source region. Use consistent numbers or labels. One source can be compact and many can form a group.
+- Keep an inline number attached to the end of the claim or value it supports when wrapping. Use the same numbering in the source area. Add link styling when the host supplies a destination.
+- Avoid a collection of unrelated-looking badges at the edge of an answer. Check recognition and wrapping with several sources, matching titles, and long URLs.
+
+## Inline AI suggestion {#inline-suggestion}
+
+- Apply an AI marker to the scope of the actual suggestion, such as a field, paragraph, row, or column. Keep the source and any supplied review state close to its content. Use the business page's ordinary surfaces and semantic states.
+- Use a neutral secondary surface and an explicit AI suggestion label to distinguish the suggestion from original records. When the host identifies a discrepancy, add an icon and semantic accent to the affected area. Check that a nearby success marker remains visually distinct.
+- Avoid an AI-themed skin across the whole page or relying on an icon alone. Check the boundary and accessible name with one suggestion among ordinary records.
+
+## Task queue and multiple agents {#queue}
+
+- Align task names, agent identities, current statuses, and available times. Show parallel task ownership through grouping, indentation, and text. Give pending requests and exceptions semantic indicators. Use a stable row layout for ordinary tasks.
+- Fill the workspace below the title with the standalone queue surface and keep its toolbar at the top. Rows take their natural height. When records overflow, scroll the list region. Give an embedded short queue the boundaries of its host panel. Prioritize task name and state on narrow screens. Use short and long collections to check the surface bottom edge, local scrolling, and distinct states.
+
+## Workflow canvas {#canvas}
+
+- When the host supplies nodes, connections, and states, lead with node name and type followed by the available state. Use consistent size and contrast for ports, connections, and direction. Keep selection outlines and error indicators distinguishable.
+- Extend the actual canvas and its grid to fill the available height below the title in a standalone workflow workspace. Keep node dimensions stable. On wide screens, give the canvas and node properties shared top and bottom boundaries. Keep wide graph overflow and long property scrolling in their own regions. Show the canvas first on narrow screens and offer a named, keyboard-operable switch to properties that preserves the selected node.
+- Match the properties heading to the selected node name and wrap or truncate long labels locally. Check the canvas bottom edge, local overflow, and properties switching with a fixed topology containing normal, selected, and failed nodes.
+
+## References
+
+- [VS Code tools](https://code.visualstudio.com/docs/agents/run/tools)
+- [GitHub agent sessions](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/manage-and-track-agents)
+- [Claude Artifacts](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
+- [Carbon Data Table](https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines)
 
 ---
 Title: AI
@@ -2478,69 +2556,35 @@ Title: AI
 URL: https://www.ylib.design/guide/react/skills.md
 ---
 
-Agent Skills are modular capabilities that extend AI agents. Sue Design React Skills give agents (including Cursor) specialized knowledge of `@sue/design-web-react`, so they can use components accurately.
+Use `sue-design` to query Sue Design React component APIs, examples, theme tokens, and semantic mappings. You can query from a terminal and optionally install lightweight Skills for agent workflows.
 
-## What are Agent Skills?
+## Query component references
 
-Agent Skills are reusable, file-system based resources that provide domain workflows, context, and best practices. Unlike one-off prompts, **Skills load on demand** and do not need to be repeated in every conversation.
-
-### Why use React Skills?
-
-- **Specialize the agent**: Teach Sue Design React components, props, and theming conventions
-- **Reduce repetition**: Install once; related requests pick up the guidance automatically
-- **Reduce hallucinations**: Ground answers in real docs and examples
-- **Cursor-friendly**: Works with Cursor Skills / Agent flows when discovered on disk
-
-## Installation
-
-Install via the Skills CLI (adjust the package path to match your registry):
+Requires Node ≥22.12. Once `0.3.0` is published, run the pinned version from the public npm registry in your host project. The bundled references are available offline after installation.
 
 ```bash
-npx @sue/design-web-skill
-npx --package @sue/design-web-skill design-web-components
-npx @sue/design-web-scenarios
+npx --package @w-sue/design-cli@0.3.0 sue-design component show Button --framework react --section API --locale en-US
+npx --package @w-sue/design-cli@0.3.0 sue-design example list button --framework react --locale en-US
+npx --package @w-sue/design-cli@0.3.0 sue-design example show button basic --framework react --locale en-US
 ```
 
-For Cursor project skills, you can also place a `SKILL.md` under `.cursor/skills` (or your team's skill directory) so the agent can discover it.
+Use `--locale zh-CN` or `--locale en-US` to select a language. Use `token show` for theme tokens and `mapping show` to find the component or service for a design semantic. Examples are labeled `react-tsx`. For bulk semantic DOM data, use this site's [`llms-semantic.json`](/llms-semantic.json).
 
-## Usage
+Before publication, verify the same entry point with a local tarball.
 
-For stable triggering, declare the skill explicitly:
-
-```
-use @sue/design-web-react skill, <your requirement>
+```bash
+npx --package /absolute/path/w-sue-design-cli-0.3.0.tgz sue-design schema cli
 ```
 
-### Examples
+## Install or upgrade Skills
 
-**Basic page**:
-```
-use @sue/design-web-react skill, create a login page with form validation
-```
+The CLI can install Web implementation, component lookup, and page scenario workflows. After publication, preview the destination with the command below, then remove `--dry-run` to install. For Cursor or Claude Code, use `--agent cursor` or `--agent claude`.
 
-**Table interactions**:
-```
-use @sue/design-web-react skill, implement a data table with search, pagination, and filters
+```bash
+npx --package @w-sue/design-cli@0.3.0 sue-design skills install --target web --agent codex --dry-run
 ```
 
-**Debugging**:
-```
-use @sue/design-web-react skill, why isn't my Form validation working?
-```
-
-## Relation to Vue Skills
-
-The Vue docs site ships Skills for `@sue/design-web-vue`. Install the same `@sue/design-web-skill` package; the skill routes by host framework. React and Vue **share design language and component coverage**, but APIs differ (Props / hooks / JSX). Do not mix Vue SFC examples into React work.
-
-## Supported platforms
-
-As a custom Skill, it can be used with:
-
-1. Cursor
-2. Claude Code
-3. Codex
-4. GitHub Copilot
-5. Other tools that support Agent Skills
+When upgrading, add `--force` to the preview command. Verify the selected same-name directories and remove `--dry-run` to replace them. Use `design-web-components` for component lookup and `design-web-skill` to generate or review pages for the host framework.
 
 ---
 Title: Alignment
@@ -2617,7 +2661,7 @@ If you have already set things up by following the [Use with create-react-app](/
 
 ```jsx
 import React, { useState } from 'react';
-import { DatePicker, message } from '@sue/design-web-react';
+import { DatePicker, message } from '@w-sue/design-web-react';
 import { createRoot } from 'react-dom/client';
 
 import './index.css';
@@ -2650,8 +2694,8 @@ You can view the list of components in the side menu of the Components page, suc
 Click the "Open in Editor" icon in the first example to open an editor with source code to use out-of-the-box. Now you can import the `Alert` component into the codesandbox:
 
 ```diff
-- import { DatePicker, message } from '@sue/design-web-react';
-+ import { DatePicker, message, Alert } from '@sue/design-web-react';
+- import { DatePicker, message } from '@w-sue/design-web-react';
++ import { DatePicker, message, Alert } from '@w-sue/design-web-react';
 ```
 
 Now add the following jsx inside the `render` function.
@@ -2690,7 +2734,7 @@ Jest does not support `esm` modules, and Sue Design uses them. In order to test 
 
 ## Import on Demand
 
-`Sue Design` supports tree shaking of ES modules, so using `import { Button } from '@sue/design-web-react';` would drop js code you didn't use.
+`Sue Design` supports tree shaking of ES modules, so using `import { Button } from '@w-sue/design-web-react';` would drop js code you didn't use.
 
 ## Customize your Workflow
 
@@ -2729,13 +2773,13 @@ Open the browser at http://localhost:9000. It renders a title saying `Farm with 
 
 Now we install `Sue Design` from yarn or npm or pnpm or bun.
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @w-sue/design-web-react --save' yarn='$ yarn add @w-sue/design-web-react' pnpm='$ pnpm install @w-sue/design-web-react --save' bun='$ bun add @w-sue/design-web-react'></InstallDependencies>
 
 Modify `src/main.tsx`, import Button component from `Sue Design`.
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 export function Main() {
   return (
@@ -2754,7 +2798,7 @@ Ref to the [Customize Theme documentation](/docs/react/customize-theme). Modify 
 
 ```tsx
 import React from 'react';
-import { Button, ConfigProvider } from '@sue/design-web-react';
+import { Button, ConfigProvider } from '@w-sue/design-web-react';
 
 export function Main() {
   return (
@@ -2795,13 +2839,13 @@ Open the browser at http://localhost:3000/. if you see the NEXT logo, it is cons
 
 Now we install `Sue Design` from yarn or npm or pnpm or bun.
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @w-sue/design-web-react --save' yarn='$ yarn add @w-sue/design-web-react' pnpm='$ pnpm install @w-sue/design-web-react --save' bun='$ bun add @w-sue/design-web-react'></InstallDependencies>
 
 Modify `src/app/page.tsx`, import Button component from `Sue Design`.
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 const Home = () => (
   <div className="App">
@@ -2912,7 +2956,7 @@ export default MyDocument;
 
 ```ts
 // theme/themeConfig.ts
-import type { ThemeConfig } from '@sue/design-web-react';
+import type { ThemeConfig } from '@w-sue/design-web-react';
 
 const theme: ThemeConfig = {
   token: {
@@ -2928,7 +2972,7 @@ export default theme;
 
 ```tsx
 import React from 'react';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 import type { AppProps } from 'next/app';
 
 import theme from './theme/themeConfig';
@@ -2946,7 +2990,7 @@ export default App;
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 const Home = () => (
   <div className="App">
@@ -3001,7 +3045,7 @@ Let take a look at Sue Design usage in the one of the example component generate
 
 ```tsx
 import { Create, useForm } from '@refinedev/antd';
-import { Form, Input } from '@sue/design-web-react';
+import { Form, Input } from '@w-sue/design-web-react';
 
 export const CategoryCreate = () => {
   const { formProps, saveButtonProps } = useForm();
@@ -3060,13 +3104,13 @@ Open the browser at http://localhost:3000. It renders a title saying `Rsbuild wi
 
 Now we install `Sue Design` from yarn or npm or pnpm or bun.
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @w-sue/design-web-react --save' yarn='$ yarn add @w-sue/design-web-react' pnpm='$ pnpm install @w-sue/design-web-react --save' bun='$ bun add @w-sue/design-web-react'></InstallDependencies>
 
 Modify `src/App.tsx`, import Button component from `Sue Design`.
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <div className="App">
@@ -3085,7 +3129,7 @@ Ref to the [Customize Theme documentation](/docs/react/customize-theme). Modify 
 
 ```tsx
 import React from 'react';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <ConfigProvider theme={{ token: { colorPrimary: '#00b96b' } }}>
@@ -3154,7 +3198,7 @@ Before starting the project, let's install some more dependencies that will be u
 
 ```bash
 $ pnpm i @umijs/plugins -D
-$ pnpm i @sue/design-web-react axios @sue-design/pro-components -S
+$ pnpm i @w-sue/design-web-react axios @sue-design/pro-components -S
 ```
 
 `@umijs/plugins` is the official plugin set of Umi, containing a large number of plugins such as valtio, react-query, styled-components, locale, access, qiankun, etc. `Sue Design` needs no introduction. `axios` is the request library; `@sue-design/pro-components` is the component used to generate the layouts.
@@ -3230,8 +3274,8 @@ Create a new `src/components/ProductList.tsx` file with the following code.
 
 ```tsx
 import React from 'react';
-import { Button, Popconfirm, Table } from '@sue/design-web-react';
-import type { TableProps } from '@sue/design-web-react';
+import { Button, Popconfirm, Table } from '@w-sue/design-web-react';
+import type { TableProps } from '@w-sue/design-web-react';
 
 interface DataType {
   id: string;
@@ -3523,13 +3567,13 @@ Below is the default directory structure.
 
 Now we install `Sue Design` from yarn or npm or pnpm or bun.
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @w-sue/design-web-react --save' yarn='$ yarn add @w-sue/design-web-react' pnpm='$ pnpm install @w-sue/design-web-react --save' bun='$ bun add @w-sue/design-web-react'></InstallDependencies>
 
 Modify `src/App.js`, import Button component from `Sue Design`.
 
 ```jsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 const App = () => (
   <div className="App">
@@ -4556,6 +4600,8 @@ Emphasis on presentation. The grid layout has no specific browsing order, and ea
 
 ### Search data
 
+Group title, path, and content matches for the same object. Link the object name to its details and expanded passages to their exact locations. Announce the object count politely when results settle. Keep focus on the scope control when changing scope and restore focus to the trigger when dismissing a search overlay. Keep filters and Clear available for an empty result.
+
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*pEyLSJsDgYIAAAAAAAAAAABkARQnAQ">
 </ImagePreview>
@@ -4665,6 +4711,8 @@ Click New, and the object editing area will appear at the button position, and t
 ### delete
 
 #### Delete directly
+
+After moving an item to Trash, show nearby confirmation and offer Undo. Keep Restore available in Trash. Before permanent deletion, confirm the object name and scope, and return focus to the trigger after cancellation.
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*rPUVTqeMzzgAAAAAAAAAAABkARQnAQ">
@@ -4858,6 +4906,15 @@ To increase the information viewing and searching efficiency. To raise the conve
     </div>
   </div>
 </div>
+
+## Implementation rules {#implementation}
+
+- Start with the object's title and identifying context. Follow with the facts, status, or conclusion most relevant to the user's task, and the available next action. Keep that reading order on narrow screens.
+- For information lookup, prioritize frequently used fields and related material. Use Descriptions for structured attributes.
+- For decisions and actions, lead with the reasons, requirements and limits that affect the next step. Show the conclusion and next action when available, the stage while processing, or the cause and available recovery when failed.
+- Use a flat layout for small sets of information. Group complex, independent material or use Tabs, with the view closest to the current task selected by default. Apply the panel spacing rule when using Tabs.
+- Put execution history, diagnostics and seldom-used metadata in the relevant secondary area. Keep information that affects the user's decision in the main area.
+- For document reading or review, give the document a readable line length before allocating supporting space to sources, comments, or change history. Align related labels and fields. Put an AI marker next to a provided AI summary. Check object title, state, and the active region with a long document and a narrow viewport.
 
 ## Typical Templates
 
@@ -5265,9 +5322,7 @@ The important global notification information actively pushed by the system is d
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/bVonmOmmkuvybQxTDGTC.png" description="When there is an icon, it is usually in the upper right corner of the icon; in the case of no icon, it is usually at the back of the title.">
 </ImagePreview>
 
-The message prompt for the aggregate type, generally appearing in the upper right corner of the notification icon or avatar, attracts the user's eye through a striking visual form.
-
-> Note: Relatively important and user-related information prompts, use digital precision prompts; weights are not high and are not the user's special concern message prompts, use red dot to make tips.
+A badge expresses a count or status for a related object. Show a number when its size helps a reader prioritize work. A dot indicates new content, while urgency follows the business meaning. A general inbox entry uses a label and icon by default. See [Navigation counts](/guide/spec/navigation#navigation-counts).
 
 ### Help
 
@@ -5332,6 +5387,8 @@ When the operation of the target element requires further confirmation by the us
 ---
 
 ## Result feedback
+
+Scale the treatment to the scope. Put inline feedback next to the affected field or object. Keep regional feedback in its task context. A full-page result groups the state indicator, heading, object summary, and available actions. Size the rendered indicator for its specific purpose. See [Results composition](/guide/spec/page-composition#result).
 
 Feedback of the status is given to the user as much as possible during the operation, and the immediate response will give the user a sense of trust.
 
@@ -5835,6 +5892,8 @@ In order to minimize communication cost, it is necessary to unify the size of th
 
 ## Adaptation
 
+Align page titles within a workspace before choosing the content width for each task. Tables can expand while forms and reading columns can stay narrow. Keep the main task in reading order on small screens, and contain table, code, and canvas overflow locally. Let long reading pages grow with their content. A surface that carries the full task fills the available workspace while rows and fields take their natural height. Give the parent a defined height when a region needs independent scrolling. See [Page composition](/guide/spec/page-composition).
+
 In the design process, the designer also needs to establish the concept of adaptation. Decision needs to made for things like whether a system needs to be adapted depends on the specific situation, and/or what are the blocks that needs dynamic layout. According to statistics, mainstream screen resolution includes 1920, 1440, and 1366. Some devices still have resolution of 1280.
 
 Sue Design's two typical adaptation type:
@@ -6271,6 +6330,13 @@ Vertical navigation is more flexible than horizontal one, menu items are easily 
 
 - More layouts with navigation: [Layout](/components/layout/).
 
+#### Navigation counts {#navigation-counts}
+
+- Use a label and icon for a general Inbox entry. Place an available unread count next to the Unread scope in the inbox.
+- Put a count in navigation when it changes whether someone should act now, as with a pending approvals queue. Use `Menu.items[].extra` for the accessory and truncate the title independently. Give the count its natural width and room for its outline. Include the complete name and count semantics in collapsed navigation.
+- A number expresses quantity and a dot indicates new content. Apply urgency as supplied by the host. Check long titles and `0`, `1`, `10`, and `99+` for legible counts, outlines, and focus.
+- Hide a zero action count by default. Confine truncation and clipping to the label container. At the narrowest navigation width, check that the final digit, plus sign, badge outline, and focus outline stay within visible bounds.
+
 ---
 
 ## Breadcrumb
@@ -6291,6 +6357,8 @@ Breadcrumb tell users where they are now among page hierarchy, and parent-child 
 ## Tabs
 
 Tabs categorize content, in order to present large amount of information in a limited space. User can easily switch among tab panels without transitioning from one page to another. Categories can be determined via business logics or states, label for each category should contain less than 15 characters.
+
+- Use a named navigation region for secondary views with their own locations or return paths. Put `aria-current="page"` on the current link. Give focus and hover their own visible cues, and keep the selected style tied to the current location. For example, use navigation for Preferences and Trash, and Tabs for Display and Files panels inside Preferences.
 
 ### Basic
 
@@ -6916,7 +6984,7 @@ Sue Design will have a strict discussion on the demand for new components to pre
 Sue Design expose the basic component definitions. For the unexposed props, you can get them via the utility types provided by Sue Design. For example:
 
 ```tsx
-import type { Checkbox, CheckboxProps, GetProp, GetProps, GetRef, Input } from '@sue/design-web-react';
+import type { Checkbox, CheckboxProps, GetProp, GetProps, GetRef, Input } from '@w-sue/design-web-react';
 
 // Get Props
 type CheckboxGroupProps = GetProps<typeof Checkbox.Group>;
@@ -7002,7 +7070,7 @@ Please ref document [Shadow Dom Usage](/docs/react/compatible-style#shadow-dom-u
 Config with SeedToken:
 
 ```jsx
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 <ConfigProvider theme={{ token: { motion: false } }}>
   <App />
@@ -7039,7 +7107,7 @@ When we try to set the form value using the `setFieldsValue` method in the form 
 
 ```tsx
 // This is not real world code, just for explain
-import { Form } from '@sue/design-web-react';
+import { Form } from '@w-sue/design-web-react';
 
 type Test = {
   value: string[] | null;
@@ -7084,11 +7152,11 @@ Currently, this problem is waiting for Next.js to give an official solution. The
 'use client';
 
 import React from 'react';
-import { Typography as OriginTypography } from '@sue/design-web-react';
-import type { LinkProps } from '@sue/design-web-react/typography/Link';
-import type { ParagraphProps } from '@sue/design-web-react/typography/Paragraph';
-import type { TextProps } from '@sue/design-web-react/typography/Text';
-import type { TitleProps } from '@sue/design-web-react/typography/Title';
+import { Typography as OriginTypography } from '@w-sue/design-web-react';
+import type { LinkProps } from '@w-sue/design-web-react/typography/Link';
+import type { ParagraphProps } from '@w-sue/design-web-react/typography/Paragraph';
+import type { TextProps } from '@w-sue/design-web-react/typography/Text';
+import type { TitleProps } from '@w-sue/design-web-react/typography/Title';
 
 const Title = React.forwardRef<HTMLElement, TitleProps & React.RefAttributes<HTMLElement>>(
   (props, ref) => <OriginTypography.Title ref={ref} {...props} />,
@@ -7247,6 +7315,82 @@ We accept sponsorship via the following platforms:
 > If you need invoices or reimbursement details, please follow the respective platform's flow and billing instructions.
 
 If you want to sponsor specific features or fixes, you can also check our IssueHunt board.
+
+---
+Title: Page composition
+URL: https://www.ylib.design/guide/spec/page-composition.md
+---
+
+## Shared composition {#foundation}
+
+- Identify the main object or task on the first screen. Put the information that best informs a decision first and use position, type size, area, and contrast to establish hierarchy. Each independent action group has at most one primary button.
+- Align titles to the shared workspace grid by default. When the page rule calls for the heading to share the leading edge of a single centered task surface, align the title to that surface. Use the top bar for useful global context and show the page title once. Preserve task order on small screens and contain overflow within code, tables, and canvases.
+- Center a standalone width-limited form horizontally in its available workspace. If the task requires simultaneous reference to other material, align the form and its reference within a two-pane grid.
+- Use Sue typography and spacing. The default body size and line height are 14/22. Use existing 8, 16, 24, and 32 px spacing steps to distinguish adjacent information, related items, groups, and page regions. Use alignment and spacing first. Reserve cards for content that needs independent reading, comparison, or action.
+- Keep the host brand recognizable through its mark, primary color, type, and selected states. Login and welcome areas can use distinctive brand imagery. Give content priority in work areas and pair semantic colors with text for running, success, warning, and error states.
+- Size each container for its role. A single primary surface or a pair of task panes fills the workspace available below or beside the navigation and title. Table headers, rows, field groups, and independent summary cards take their natural height. Leave spare space inside the work surface beneath a short list. Extend persistent navigation and split login backgrounds to the edge of their region. Use surface and text tokens for the active theme.
+- Identify the immediate decision and group its object, status, key differences, and next action. As content grows, keep values needed for comparison in the same view. Make explanations, full records, and history available on demand through discoverable entries usable by keyboard and touch. Restore the object and reading position on return. Follow this path with both sparse and large samples.
+- Choose a style using the user's requirements and the host brand. Default general workspaces to moderate density. Use type, area, spacing, and brand details to emphasize the current task. Choose a site-wide vintage editorial style for an explicit request or an established matching brand. Choose a dense control-room style for an explicit request or a task requiring simultaneous monitoring or row-by-row comparison of multiple objects. A contract comparison can use a compact layout locally.
+- When proposing several styles, vary navigation, composition, typography, or brand expression to suit the task. Use a short page to check shell and content boundaries. Use a long page to check the primary decision, access to supporting material, and the return path.
+
+## Login and single tasks {#login}
+
+- Use a narrow single column for a few credentials or one clear task. Read from product identity through the title, labeled inputs, primary action, and supporting links. Put field hints and errors next to their input and form-level feedback within the form.
+- Split the page when brand imagery or supporting information has independent value. On small screens, keep the product identity beside the form and collapse the secondary region. Give alternate sign-in methods, supporting links, and demo credentials the visual weight of their host-provided role.
+- Avoid giving marketing copy equal weight with the sign-in title, or styling secondary actions like the main action. On both desktop and mobile, check that a reader can quickly find the product name, first field, and primary action.
+
+## Collections and queues {#list}
+
+- Use for tables, search results, directories, approvals, or work queues. Order the first screen by title, existing scope and tools, then the collection. Use a table for column-by-column comparison. Use a list when titles, summaries, and dates are the main cues.
+- Choose the page rule by its primary task. A page called “Message Center” uses collections and queues (`page.list`) when users primarily filter, page through, and act on work records. Use the inbox (`page.inbox`) when they primarily read message titles, summaries, dates, and unread states.
+- Stretch a full-page collection surface across the available workspace width along the host grid and extend it to the bottom of the workspace below the title. Headers, rows, and pagination controls take their natural height. Leave spare space within the surface under a short collection. An embedded short collection takes its height from its host panel. Prefer the object name as the existing details entry point.
+- For repeatedly filtered and paged lists, keep the toolbar at the top, let the data region use the remaining height and scroll when needed, and dock a single pagination footer to the bottom of the collection surface. Align pagination to the inline end by default, the bottom right in a left-to-right interface. A count summary can sit at the inline start. Allow wrapping on small screens and keep the controls reachable. Show working pagination when the collection has multiple pages.
+- Keep empty collections, no matches, loading, and request errors in the collection region and retain the current scope. Place existing clear-filter or retry actions with the affected content.
+- Avoid duplicate pagination, stacked scrolling on the same axis, and tall empty tables with few records. Verify short and paged collections, and check that titles, statuses, and actions remain associated on small screens.
+- Keep search and other frequent filters visible on narrow screens and wrap the toolbar. Put less frequent fields behind a named More filters control. Show applied conditions, offer Clear, and expose Save view when it will be reused. Link record names to details and scroll wide tables inside their own region.
+
+## Form wizard {#form-step}
+
+- Center a standalone width-limited form horizontally in its available workspace and align fields and actions to the same leading edge. When review requires reference material, place the form and reference on the same two-pane grid. A short task can center vertically when there is room. On shorter screens, start at the top and allow scrolling to the actions.
+- Use a step layout when the host provides distinct stages. Put progress above the content. Input emphasizes required fields and review emphasizes labeled values. Keep pending and failure feedback in the affected stage.
+- When the host supplies a completion state, show a completed step treatment and make the page copy describe the result. In the result region, present the object name, any available reference, and the preferred next step.
+- On small screens, retain the current stage and its place in the sequence. Allow wrapping or use a vertical layout for long labels. Avoid simultaneous emphasis on active and finished states.
+- Open input, review, and completion samples directly. Verify their headings, reading order, and stage treatment, and measure the rendered completion indicator.
+
+## Settings and editing {#settings}
+
+- Center a standalone width-limited settings form horizontally in its available workspace. Start long settings pages at the top and place a shared save action after the groups it controls. Allocate a neighboring pane when people need to compare existing values or reference material.
+- Group settings by task and by the host's save scope. Keep names, descriptions, controls, and feedback close. Align a small set of related settings together. Rows work for compact options and can stack as name, description, and control on small screens.
+- Put immediate feedback next to the affected setting. Place a shared save action near the groups it applies to. When an edit requires comparing against existing values, keep the object context and a predictable field order.
+- When a single action saves multiple groups in one panel, give it a full-width footer with a boundary or secondary surface that differs from the dividers between groups. An action that saves one group belongs within that group. Align mixed controls on a common column on wide screens. Move a control below its description when either the available width or the text makes the association hard to scan.
+- Avoid one card per setting or mixing the page action with one field's help text. Check that long labels, help, and validation preserve the association with the right control.
+- For example, Settings is the top heading, Preferences and Trash are second-level headings for the active section, and their groups use third-level headings. Keep save feedback with the settings it applies to. In Trash, explain where items are restored and what permanent deletion does.
+
+## Inbox {#inbox}
+
+- Use for an inbox where readers primarily scan message titles, summaries, dates, and unread states. A page called “Message Center” whose primary task is to filter, page through, and act on work records uses collections and queues (`page.list`) and fills the available workspace width along the host grid.
+- Use a label and icon for the general entry in global navigation. At the top of the inbox, show the page title, existing scopes such as All and Unread, and actions that affect the current list. Place a host-provided unread count beside the unread scope.
+- Align titles, summaries, and dates across rows. Use the title for an existing link to the object. Indicate unread state with a readable text or shape and an accessible name.
+- Horizontally center a width-limited standalone inbox in its main workspace. Align the title to the leading edge of the panel and extend the panel to the workspace bottom. Start filters and messages at the top. Sparse message rows take their natural height, and the empty state keeps the same panel boundary. For long lists, scroll the message region while keeping scopes and actions above it. Use distinct copy for an empty inbox and an empty unread scope.
+- Avoid repeating an identical primary button in each row. Check alignment and truncation with read, unread, zero unread, and long-subject samples.
+
+## Results {#result}
+
+- Put inline feedback by the affected field and keep regional feedback in its task context. Use a page result when users need to understand a completion or interruption as a distinct outcome. Order the state indicator, result title, object or summary, and available actions.
+- For the form wizard completion example, use a 64 px state container, a rendered 40 px SVG, and a 24 px result title. Size the shape and its container separately and use semantic success color. Step and inline icons use a smaller scale. Include the object name and existing reference. Name the destination in the primary action.
+- Fit the width and spacing to the result content. Group more involved details separately below the summary and allow actions to wrap on small screens. Remove input instructions that conflict with the displayed stage.
+- For a result with a title, short summary, and one action group, put these elements in a compact reading group. Center a standalone result horizontally within its workspace, with the flow name and completed steps as context on the same axis. The sample panel has a maximum width of 640 px. If users need to compare surrounding objects or read several details, align to the host grid and group those details below the summary.
+- Check the painted glyph. The sample check occupies roughly 32 × 24 px inside its 40 px SVG. Check the stroke on both light and dark surfaces, compare its scale with the step icons, and read the result, object, and next action in sequence.
+- Avoid a large disc containing a body-size check or a surface that competes with the result title. Measure the SVG and its container in the browser and check semantic color, text, and action hierarchy.
+
+## Multi-region workspaces {#workspace}
+
+- When primary and supporting panes carry the full task, give them the boundaries of the available workspace. Keep evidence required for direct comparison together. In collection proofreading, show the current object, revision, both discrepancies, and the original text at the point of review. Provide access to completed records and restore the active review on return.
+- Identify the main object first and allocate the remaining space to a list, supporting material, properties, or history. Give documents a readable measure and give tables, code, and canvases room in their own region.
+- Give wide-screen primary and secondary panes shared top and bottom workspace boundaries while their contents take their natural height. If the panes no longer fit side by side, lead with the current region supplied by the host and use a named, keyboard-operable control to switch to secondary regions. Define the height boundary and accessible name of each pane that needs independent scrolling.
+- In a single-column layout with a host-selected object, put its name, state, and current task ahead of the other records, long history, and supporting material. Place secondary content after the task or in a host-provided switchable area. For a task spanning confirmation and artifact review, put the current artifact type and version next to the task heading or at the start of the decision. The artifact body can follow. Start with the selection list if no object is selected. Check that readers can identify the object, decision, and current version on the first screen with a long title and several history entries.
+- Avoid equal pane widths that squeeze the main object or overlapping scroll areas that bury context. Check long documents, wide tables, no selection, and narrow layouts.
+- At 390 px verify the collapsed sidebar, a named toggle, Escape to close, and focus restoration. Search, filters, the table, and row actions should remain reachable. Show the main area and sidebar together at desktop widths.
 
 ---
 Title: Provide an Invitation
@@ -7731,7 +7875,7 @@ Title: Sue Design of React
 URL: https://www.ylib.design/guide/react/introduce.md
 ---
 
-Following the Sue Design specification, we developed a React UI library `@sue/design-web-react` that contains a set of high quality components and demos for building rich, interactive user interfaces.
+Following the Sue Design specification, we developed a React UI library `@w-sue/design-web-react` that contains a set of high quality components and demos for building rich, interactive user interfaces.
 
 ---
 
@@ -7754,7 +7898,7 @@ Following the Sue Design specification, we developed a React UI library `@sue/de
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
-> `@sue/design-web-react` targets modern browsers and no longer supports Internet Explorer.
+> `@w-sue/design-web-react` targets modern browsers and no longer supports Internet Explorer.
 
 ## Version 
 
@@ -7764,7 +7908,9 @@ Following the Sue Design specification, we developed a React UI library `@sue/de
 
 **We recommend using [npm](https://www.npmjs.com/) or [yarn](https://github.com/yarnpkg/yarn/) or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/) to install**, it not only makes development easier, but also allow you to take advantage of the rich ecosystem of Javascript packages and tooling.
 
-<InstallDependencies npm='$ npm install @sue/design-web-react @sue/design-spec --save' yarn='$ yarn add @sue/design-web-react @sue/design-spec' pnpm='$ pnpm install @sue/design-web-react @sue/design-spec --save' bun='$ bun add @sue/design-web-react @sue/design-spec'></InstallDependencies>
+These commands are available after the first release to the public npm registry.
+
+<InstallDependencies npm='$ npm install @w-sue/design-web-react @w-sue/design-spec --save' yarn='$ yarn add @w-sue/design-web-react @w-sue/design-spec' pnpm='$ pnpm install @w-sue/design-web-react @w-sue/design-spec --save' bun='$ bun add @w-sue/design-web-react @w-sue/design-spec'></InstallDependencies>
 
 If you are in a bad network environment, you can try other registries and tools like [cnpm](https://github.com/cnpm/cnpm).
 
@@ -7772,7 +7918,7 @@ If you are in a bad network environment, you can try other registries and tools 
 
 Add `script` and `link` tags in your browser and use the global variable `SueDesignWebReact`.
 
-We provide `design-web-react.js` under the [dist](https://unpkg.com/browse/@sue/design-web-react/dist/) folder. Styles come from `@sue/design-spec/reset.css` and `@sue/design-web-react/dist/sue.css`.
+We provide `design-web-react.js` under the [dist](https://unpkg.com/browse/@w-sue/design-web-react/dist/) folder. Styles come from `@w-sue/design-spec/reset.css` and `@w-sue/design-web-react/dist/sue.css`.
 
 > **We strongly discourage loading the entire files** this will add bloat to your application and make it more difficult to receive bugfixes and updates.
 
@@ -7782,7 +7928,7 @@ We provide `design-web-react.js` under the [dist](https://unpkg.com/browse/@sue/
 
 ```jsx
 import React from 'react';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 
 const App = () => {
   return <DatePicker />;
@@ -7791,13 +7937,13 @@ const App = () => {
 export default App;
 ```
 
-### Use modularized @sue/design-web-react
+### Use modularized @w-sue/design-web-react
 
-`@sue/design-web-react` supports ES modules tree shaking by default.
+`@w-sue/design-web-react` supports ES modules tree shaking by default.
 
 ### TypeScript
 
-`@sue/design-web-react` provides a built-in ts definition.
+`@w-sue/design-web-react` provides a built-in ts definition.
 
 ## Links
 
@@ -8165,7 +8311,7 @@ When the data is highly aggregated, add details to your chart.
 <img class="preview-img no-padding good" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*YhWnS73vVvIAAAAAAAAAAABkARQnAQ" alt="Do">
 </ImagePreview>
 
-Try to highlight the primary information by placing it first on a screen. Limit the sum of modules to 5-9 to avoid information overload.
+Lead the first screen with the information most useful to the reader's decision. Each module answers a business question. The task and the available data determine how many modules are useful.
 
 <br />
 
@@ -8177,7 +8323,16 @@ Make good use of filtering capability. Let users observe the overview and check 
 
 ## Typical Templates
 
-### Presentation Dashboards
+### Presentation Dashboards {#overview}
+
+Place the most important metrics and their values or changes first. Follow with trends, breakdowns, or anomalies that explain those metrics. Put filters before the related data when readers need to change the scope.
+
+- Start with the decision a reader will make. An exception, key metric, or item to act on can lead. Use area and contrast to establish priority.
+- When a total appears alongside a subset that changes what the user should handle first, emphasize the subset count and qualifier near its existing entry point. For example, group “due today” with its count and give the pending total a supporting role. A monitoring overview can lead with its core metric or critical change. Ask what needs attention and which records it applies to when checking the first screen.
+- A delivery overview can group “2 due today” with the first project to handle and the action that opens it. Keep the weekly trend as brief context. As project or activity counts grow, provide access to the full projects and activity lists, with a return path to today’s task.
+- Use supporting regions for changes, causes, or actionable items. Trends require time series. For a single data snapshot, choose comparisons or details that help the decision.
+- On desktop, stretch the outer surfaces of cards presented together in a row so their top and bottom edges align. Let each card's content take its natural height. On narrower screens, let stacked cards size to their own content. Add a notice or longer content to one card and verify that the row stays aligned on desktop and only that card grows when stacked.
+- Avoid repeating the same status counts in cards and a distribution chart. With sparse data, verify that each module still answers its own question and that the key decision comes first.
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/antfincdn/dOPuiUwtR8/3ef4fa56-0272-4663-8353-e72055a404cc.png">
@@ -8213,7 +8368,9 @@ This type of dashboard provides an overview of the data for decision making. Usu
 
 Key indicator, scorecard, chart, map.
 
-### Analytics Dashboards
+### Analytics Dashboards {#analysis}
+
+Establish the analysis topic and filter scope, and lead with the comparison or trend that answers the main question. Group supporting views by dimension and use consistent units and time ranges.
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/antfincdn/HDGn37TfSL/0833d3e1-8126-4f89-a388-47a7f7c75cfe.png">
@@ -8235,7 +8392,9 @@ To analyze multiple dimension of data, surround the same topic.
 
 Key indicator, scorecard, filter, chart.
 
-### Detail Templates
+### Detail Templates {#detail}
+
+Identify the metric and filter scope first, then show the records needed to verify it. Use a table for multiple records and a chart when a trend supports the reading task.
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/antfincdn/cwc7oz1J2J/5f5f9885-b7f1-4183-b696-f666c939175a.png">
@@ -8364,7 +8523,7 @@ Help; Core Data; Shortcuts; To-Do List; Focus; Operational Modules.
 
 **Design Suggestions**
 
-- Display modules related to daily work, keeping the total number of modules between 5-9;
+- Display modules related to daily work. Let the task and available data determine the number of modules.
 - Present the most frequently used content on the first screen whenever possible;
 - Provide role-based differentiated views.
 
@@ -8654,7 +8813,7 @@ App provides upstream and downstream method calls through `Context`, because use
 
 ```tsx
 import React from 'react';
-import { App } from '@sue/design-web-react';
+import { App } from '@w-sue/design-web-react';
 
 const MyPage: React.FC = () => {
   const { message, notification, modal } = App.useApp();
@@ -8704,10 +8863,10 @@ The App component can only use the token in the `ConfigProvider`, if you need to
 
 ```tsx
 // Entry component
-import { App } from '@sue/design-web-react';
-import type { MessageInstance } from '@sue/design-web-react/message/interface';
-import type { ModalStaticFunctions } from '@sue/design-web-react/modal/confirm';
-import type { NotificationInstance } from '@sue/design-web-react/notification/interface';
+import { App } from '@w-sue/design-web-react';
+import type { MessageInstance } from '@w-sue/design-web-react/message/interface';
+import type { ModalStaticFunctions } from '@w-sue/design-web-react/modal/confirm';
+import type { NotificationInstance } from '@w-sue/design-web-react/notification/interface';
 
 let message: MessageInstance;
 let notification: NotificationInstance;
@@ -8727,7 +8886,7 @@ export { message, modal, notification };
 ```tsx
 // sub page
 import React from 'react';
-import { Button, Space } from '@sue/design-web-react';
+import { Button, Space } from '@w-sue/design-web-react';
 
 import { message } from './store';
 
@@ -9965,14 +10124,14 @@ Title: Component Changelog
 URL: https://www.ylib.design/components/changelog.md
 ---
 
-> Changelog aligned with `@sue/design-web-vue`; React package is `@sue/design-web-react`.
+> Changelog aligned with `@w-sue/design-web-vue`; React package is `@w-sue/design-web-react`.
 
 
 ## Unreleased
 
 ### Breaking Changes
 
-- Removed the `Steps` standard component, related exports, global component declaration, `ConfigProvider.steps`, and `theme.components.Steps`; step-flow generation guidance now lives in the `step` scenario in `@sue/design-web-scenarios`.
+- Removed the `Steps` standard component, related exports, global component declaration, `ConfigProvider.steps`, and `theme.components.Steps`; step-flow generation guidance now lives in the `step` scenario in `@w-sue/design-web-scenarios`.
 
 ## V1.3.3
 
@@ -10015,7 +10174,7 @@ This component provides a configuration to all React components underneath itsel
 
 ```tsx
 import React from 'react';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 // ...
 const Demo: React.FC = () => (
@@ -10044,6 +10203,15 @@ Some components use dynamic style to support wave effect. You can config `csp` p
 <demo src="./demo/size.tsx">Component size</demo>
 <demo src="./demo/theme.tsx">Theme</demo>
 <demo src="./demo/wave.tsx">Custom Wave</demo>
+
+<demo src="./demo/overlay-layers.tsx">Overlay scopes</demo>
+
+<demo src="./demo/workspace-theme.tsx">Workspace theme and settings navigation</demo>
+<demo src="./demo/native-dialog.tsx">Dropdowns and feedback in a native dialog</demo>
+
+Set `Button.primaryColor`, `primaryBg`, `primaryHoverBg`, and `primaryActiveBg` together for a brand theme. Scope existing form rules to native controls and use the same control height for native and Sue controls.
+
+With `showModal()`, mount popups and feedback inside the dialog in a sibling of the scrolling body. Escape dismisses the dropdown or frontmost confirmation first and focus returns to the corresponding trigger.
 
 ## API
 
@@ -10224,13 +10392,25 @@ Sue Design will dynamic create React instance by `ReactDOM.render` when call mes
 
 Related issue: #39045
 
-In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web-react/locale/en_US'` to make dev and production have the same behavior.
+In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@w-sue/design-web-react/locale/en_US'` to make dev and production have the same behavior.
 
 ### `prefixCls` priority(The former is covered by the latter) {#faq-prefixcls-priority}
 
 1. `ConfigProvider.config({ prefixCls: 'prefix-1' })`
 2. `ConfigProvider.config({ holderRender: (children) => <ConfigProvider prefixCls="prefix-2">{children}</ConfigProvider> })`
 3. `message.config({ prefixCls: 'prefix-3' })`
+
+## Overlay layers {#overlay-layers}
+
+Layers are allocated by ownership and actual opens, rather than fixed component z-indexes. The global `zIndexPopupBase` defaults to 1000. Within a scope, the first Select, Popover, Tooltip, Dropdown, Picker or menu panel starts at its anchor +100; later panels advance by 1. Nested ordinary panels share that scope. Modal, Drawer, image preview, Tour and fullscreen Spin add 1000 above the current ordinary maximum and establish a new scope.
+
+Example: Select 1100 → Popover 1101 → another panel 1102 → Modal 2102 → its Select 2202 → its next panel 2203 → another Modal 3203. The first Modal in an empty stack starts at 2000.
+
+Page panels remain below Modals. A late page panel continues its page sequence, for example 1103. Existing values remain stable until a lower scope reaches a foreground scope; that scope and its automatically allocated descendants then move upward together.
+
+Message and Notification use an independent top sequence. Panels opened inside their content inherit this priority. Layers register on actual opens and release after exit animations. Closing does not compact other visible layers; an empty stack resets to its baseline. Content updates and alignment neither allocate layers nor remount content.
+
+Explicit `zIndex`, including 0, remains an absolute override and can override automatic priority. Component `zIndexPopup` style tokens are CSS fallbacks, not the final dynamic layer. Custom `getPopupContainer` / `getContainer` targets retain their overflow and CSS stacking-context constraints.
 
 ---
 Title: ContextMenu
@@ -10352,7 +10532,7 @@ If there are special needs (only modifying single component language), Please us
 ```jsx
 // The default locale is en-US, if you want to use other locale, just set locale in entry file globally.
 // Make sure you import the relevant dayjs file as well, otherwise the locale won't change for all texts (e.g. range picker months)
-import locale from '@sue/design-web-react/locale/zh_CN';
+import locale from '@w-sue/design-web-react/locale/zh_CN';
 import dayjs from 'dayjs';
 
 import 'dayjs/locale/zh-cn';
@@ -10808,7 +10988,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | style | Style of Drawer panel. Use `styles.body` if want to config body only | CSSProperties | - |  | 5.7.0 |
 | styles | Customize inline style for each semantic structure inside the Drawer component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.10.0 |
 | title | The title for Drawer | ReactNode | - |  | × |
-| zIndex | The `z-index` of the Drawer | number | 1000 |  | × |
+| zIndex | The `z-index` of the Drawer | number | Dynamic |  | × |
 | onClose | Specify a callback that will be called when a user clicks mask, close button or Cancel button | function(e) | - |  | × |
 | drawerRender | Custom drawer content render | (node: ReactNode) => ReactNode | - | 5.18.0 | × |
 
@@ -10820,7 +11000,9 @@ Common props ref：[Common props](/docs/react/common-props)
 | onResize      | Callback during resizing    | (size: number) => void | -       | 6.0.0   |
 | onResizeEnd   | Callback when resize ends   | () => void             | -       | 6.0.0   |
 
-## Semantic DOM
+## Semantic DOM {#semantic-dom}
+
+The scrollable Drawer `body` has zero padding by default. Wrap forms, timelines, and detail content in an inner container and apply the host project's spacing token as padding. Full-bleed content can extend to the edges.
 
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 
@@ -13204,7 +13386,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | open | Whether the modal dialog is visible or not | boolean | false |  | × |
 | width | Width of the modal dialog | string \| number \| [Breakpoint](/components/grid#col) | 520 | Breakpoint: 5.23.0 | × |
 | wrapClassName | The class name of the container of the modal dialog | string | - |  | × |
-| zIndex | The `z-index` of the Modal | number | 1000 |  | × |
+| zIndex | The `z-index` of the Modal | number | Dynamic |  | × |
 | onCancel | Specify a function that will be called when a user clicks mask, close button on top right or Cancel button | function(e) | - |  | × |
 | onOk | Specify a function that will be called when a user clicks the OK button | function(e) | - |  | × |
 | afterOpenChange | Callback when the animation ends when Modal is turned on and off | (open: boolean) => void | - | 5.4.0 | × |
@@ -13251,7 +13433,7 @@ The items listed above are all functions, expecting a settings object as paramet
 | title | Title | ReactNode | - |  |
 | width | Width of the modal dialog | string \| number | 416 |  |
 | wrapClassName | The class name of the container of the modal dialog | string | - | 4.18.0 |
-| zIndex | The `z-index` of the Modal | number | 1000 |  |
+| zIndex | The `z-index` of the Modal | number | Dynamic |  |
 | onCancel | Click to onCancel the callback, the parameter is the closing function, if it returns a promise, resolve means normal closing, reject means not closing | function(close) | - |  |
 | onOk | Click to onOk the callback, the parameter is the closing function, if it returns a promise, resolve means normal closing, reject means not closing | function(close) | - |  |
 
@@ -14154,6 +14336,8 @@ URL: https://www.ylib.design/components/select.md
 - Utilizing [Radio](/components/radio/) is recommended when there are fewer total options (less than 5).
 - You probably need [AutoComplete](/components/auto-complete/) if you're looking for an input box that can be typed or selected.
 
+- Use native `<select>` for simple single selection, especially when the system picker is useful. Use Sue `Select` for search, multiple selection, custom options, or a shared popup experience. Option count helps decide whether to display choices inline.
+
 ## Examples
 
 <demo src="./demo/basic.tsx">Basic Usage</demo>
@@ -14700,6 +14884,10 @@ Can be used to separate areas horizontally or vertically. When you need to freel
 <demo src="./demo/nested-in-tabs.tsx" debug>Nested in tabs</demo>
 <demo src="./demo/size-mix.tsx" debug>Size Mix</demo>
 
+## Keyboard and screen readers
+
+Tab focuses a resizable separator. Arrow keys move it by 1% of the container. Shift increases the step to 10%. The separator controls the preceding logical panel. Pass `id` to reuse a panel ID or let Splitter generate one. Use `draggerAccessibility({ index, value, min, max })` to return an accessible name, a heading ID, or value text. The index starts at zero and values describe the panel as a percentage of the container.
+
 ## API
 
 Common props ref：[Common props](/docs/react/common-props)
@@ -14714,6 +14902,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | collapsible | `motion` to enable collapse animation, `icon` to customize collapse icons | `{ motion?: boolean; icon?: { start?: ReactNode; end?: ReactNode } }` | - | 6.4.0 | × |
 | destroyOnHidden | Destroy panel content when collapsed (size is 0). Applies to all panels, can be overridden per panel | `boolean` | `false` | 6.4.0 | × |
 | draggerIcon | custom dragger icon | `ReactNode` | - | 6.0.0 | × |
+| draggerAccessibility | Accessible name and value text for each separator | `SplitterDraggerAccessibility` | - | - | - |
 | lazy | Lazy mode | `boolean` | `false` | 5.23.0 | × |
 | onCollapse | Callback when expanding or collapsing | `(collapsed: boolean[], sizes: number[]) => void` | - | 5.28.0 | × |
 | orientation | Orientation direction | `horizontal` \| `vertical` | `horizontal` |  | × |
@@ -14732,6 +14921,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | defaultSize | Initial panel size support number for px or 'percent%' usage | `number \| string` | - | - |
 | destroyOnHidden | Destroy panel content when collapsed (size is 0). Overrides Splitter's `destroyOnHidden` | `boolean` | - | 6.4.0 |
 | max | Maximum threshold support number for px or 'percent%' usage | `number \| string` | - | - |
+| id | Panel element ID | `string` | - | - |
 | min | Minimum threshold support number for px or 'percent%' usage | `number \| string` | - | - |
 | resizable | Whether to enable drag and drop | `boolean` | `true` | - |
 | size | Controlled panel size support number for px or 'percent%' usage | `number \| string` | - | - |
@@ -15195,8 +15385,8 @@ Properties for row selection.
 
 ```tsx
 import React from 'react';
-import { Table } from '@sue/design-web-react';
-import type { TableColumnsType } from '@sue/design-web-react';
+import { Table } from '@w-sue/design-web-react';
+import type { TableColumnsType } from '@w-sue/design-web-react';
 
 interface User {
   key: number;
@@ -15746,7 +15936,7 @@ You can configure global unique display for Tooltip through ConfigProvider. When
 Note: After configuration, properties like `getContainer`, `arrow` etc. will be ignored.
 
 ```tsx
-import { Button, ConfigProvider, Space, Tooltip } from '@sue/design-web-react';
+import { Button, ConfigProvider, Space, Tooltip } from '@w-sue/design-web-react';
 
 export default () => (
   <ConfigProvider
@@ -15857,7 +16047,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | indicatorsRender | custom indicator | `(current: number, total: number) => ReactNode` | - | 5.2.0 | × |
 | actionsRender | custom action | `(originNode: ReactNode, info: { current: number, total: number }) => ReactNode` | - | 5.25.0 | × |
-| zIndex | Tour's zIndex | number | 1001 | 5.3.0 | × |
+| zIndex | Tour's zIndex | number | Dynamic | 5.3.0 | × |
 | getPopupContainer | Set the rendering node of Tour floating layer | `(node: HTMLElement) => HTMLElement` | body | 5.12.0 | × |
 
 ### TourStep

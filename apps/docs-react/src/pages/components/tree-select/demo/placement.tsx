@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { GetProp, RadioChangeEvent, TreeSelectProps } from '@sue/design-web-react';
-import { Radio, TreeSelect } from '@sue/design-web-react';
+import type { GetProp, RadioChangeEvent, TreeSelectProps } from '@w-sue/design-web-react';
+import { Radio, TreeSelect } from '@w-sue/design-web-react';
 
 type SelectCommonPlacement = GetProp<TreeSelectProps, 'placement'>;
 

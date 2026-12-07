@@ -1,5 +1,5 @@
 import React from 'react';
-import { ColorPicker } from '@sue/design-web-react';
+import { ColorPicker } from '@w-sue/design-web-react';
 
 export default () => {
   const [color, setColor] = React.useState<string>('#1677ff');

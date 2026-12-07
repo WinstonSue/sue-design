@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ThemeProvider } from '@sue/design-web-style'
+import { ThemeProvider } from '@w-sue/design-web-style'
 import { storeToRefs } from 'pinia'
 import { defineAsyncComponent } from 'vue'
 import { useLocale } from '@/composables/use-locale'

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, Form, Input } from '@sue/design-web-react';
-import type { FormItemProps } from '@sue/design-web-react';
+import { Button, Form, Input } from '@w-sue/design-web-react';
+import type { FormItemProps } from '@w-sue/design-web-react';
 
 const MyFormItemContext = React.createContext<(string | number)[]>([]);
 

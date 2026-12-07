@@ -1,7 +1,7 @@
 import { Clock } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Badge, Space, Switch } from '@sue/design-web-react';
+import { Badge, Space, Switch } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [show, setShow] = useState(true);

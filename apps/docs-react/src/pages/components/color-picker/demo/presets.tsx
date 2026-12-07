@@ -1,7 +1,7 @@
 import React from 'react';
 import { generate, green, presetPalettes, red } from '@ant-design/colors';
-import { ColorPicker, theme } from '@sue/design-web-react';
-import type { ColorPickerProps } from '@sue/design-web-react';
+import { ColorPicker, theme } from '@w-sue/design-web-react';
+import type { ColorPickerProps } from '@w-sue/design-web-react';
 
 type Presets = Required<ColorPickerProps>['presets'][number];
 

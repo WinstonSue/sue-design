@@ -1,6 +1,6 @@
 import React from 'react';
-import type { ColorPickerProps } from '@sue/design-web-react';
-import { ColorPicker, Flex } from '@sue/design-web-react';
+import type { ColorPickerProps } from '@w-sue/design-web-react';
+import { ColorPicker, Flex } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

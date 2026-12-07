@@ -7,8 +7,8 @@ You can customize the [semantic dom](#semantic-dom) style of Checkbox by passing
 </docs>
 
 <script setup lang="ts">
-import type { CheckboxProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { CheckboxProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const checked = ref(true)

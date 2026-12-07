@@ -23,7 +23,7 @@ const value = shallowRef()
 This component can be rendered by using `cellRender` with the data you need.
 ```vue
 <script setup lang="ts">
-import type { BadgeProps } from '@sue/design-web-vue'
+import type { BadgeProps } from '@w-sue/design-web-vue'
 
 function getListData(value: any) {
   let listData: { type: string, content: string }[] = [] // Specify the type of listData
@@ -112,9 +112,9 @@ function getMonthData(value: any) {
 Nested inside a container element for rendering in limited space.
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web-vue'
+import type { CalendarProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -164,9 +164,9 @@ function onSelect(value: Dayjs) {
 Display lunar calendar, solar terms and other information.
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web-vue'
+import type { CalendarProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import { HolidayUtil, Lunar } from 'lunar-typescript'
 import { ref } from 'vue'
@@ -393,7 +393,7 @@ Customize Calendar header content.
 ```vue
 <script setup lang="ts">
 import type { Dayjs } from 'dayjs'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import dayLocaleData from 'dayjs/plugin/localeData'
 import 'dayjs/locale/zh-cn'
@@ -473,7 +473,7 @@ function getMonthOptions(value: Dayjs) {
 You can customize the [semantic dom](#semantic-dom) style of Calendar by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web-vue'
+import type { CalendarProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const classes = {

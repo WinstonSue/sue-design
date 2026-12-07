@@ -1,5 +1,5 @@
 import React from 'react';
-import { Drawer } from '@sue/design-web-react';
+import { Drawer } from '@w-sue/design-web-react';
 
 /** Test usage. Do not use in your production. */
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalDrawer } = Drawer;

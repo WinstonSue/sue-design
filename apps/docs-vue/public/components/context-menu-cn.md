@@ -14,8 +14,8 @@
 最简单的右键菜单。弹出位置会跟随右键点击坐标。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -56,8 +56,8 @@ const { token } = theme.useToken()
 ```vue
 <script setup lang="ts">
 import { Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -109,8 +109,8 @@ const { token } = theme.useToken()
 传入的菜单里有多个层级。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -182,8 +182,8 @@ const { token } = theme.useToken()
 点击菜单项后会触发事件，用户可以通过相应的菜单项 key 进行不同的操作。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { message, theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { message, theme } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -230,8 +230,8 @@ const { token } = theme.useToken()
 使用 `popupRender` 对右键菜单进行自由扩展。如果你并不需要 Menu 内容，请直接使用 Popover 组件。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const items: MenuItemType[] = [
@@ -295,8 +295,8 @@ const areaStyle = computed(() => ({
 默认是点击关闭菜单，可以关闭此功能。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const open = ref(false)
@@ -356,8 +356,8 @@ const areaStyle = computed(() => ({
 ```vue
 <script setup lang="ts">
 import { LogOut, Settings } from '@lucide/vue'
-import type { ContextMenuProps, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { ContextMenuProps, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const { token } = theme.useToken()

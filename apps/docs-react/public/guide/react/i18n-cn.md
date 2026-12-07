@@ -7,7 +7,7 @@
 Sue Design 提供了一个 React 组件 [ConfigProvider](/components/config-provider-cn) 用于全局配置国际化文案。
 
 ```jsx
-import zhCN from '@sue/design-web-react/locale/zh_CN';
+import zhCN from '@w-sue/design-web-react/locale/zh_CN';
 
 // for date-picker i18n
 import 'dayjs/locale/zh-cn';

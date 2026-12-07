@@ -1,6 +1,6 @@
 import React from 'react';
-import { Select, Space } from '@sue/design-web-react';
-import type { SelectProps } from '@sue/design-web-react';
+import { Select, Space } from '@w-sue/design-web-react';
+import type { SelectProps } from '@w-sue/design-web-react';
 
 const options: SelectProps['options'] = [];
 

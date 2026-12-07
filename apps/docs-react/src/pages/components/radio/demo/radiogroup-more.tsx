@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { RadioChangeEvent, RadioGroupProps } from '@sue/design-web-react';
-import { Flex, Input, Radio } from '@sue/design-web-react';
+import type { RadioChangeEvent, RadioGroupProps } from '@w-sue/design-web-react';
+import { Flex, Input, Radio } from '@w-sue/design-web-react';
 
 const labelStyle: React.CSSProperties = {
   height: 32,

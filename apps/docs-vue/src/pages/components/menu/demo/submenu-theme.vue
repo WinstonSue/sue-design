@@ -8,7 +8,7 @@ You can config SubMenu theme with `theme` prop to enable different theme color e
 
 <script setup lang="ts">
 import { Mail } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 

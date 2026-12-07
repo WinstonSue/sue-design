@@ -6,6 +6,8 @@
 - Utilizing [Radio](/components/radio/) is recommended when there are fewer total options (less than 5).
 - You probably need [AutoComplete](/components/auto-complete/) if you're looking for an input box that can be typed or selected.
 
+- Use native `<select>` for simple single selection, especially when the system picker is useful. Use Sue `Select` for search, multiple selection, custom options, or a shared popup experience. Option count helps decide whether to display choices inline.
+
 ## Examples
 
 <demo src="./demo/basic.tsx">Basic Usage</demo>

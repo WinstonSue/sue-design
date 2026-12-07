@@ -59,7 +59,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | style | Style of Drawer panel. Use `styles.body` if want to config body only | CSSProperties | - |  | 5.7.0 |
 | styles | Customize inline style for each semantic structure inside the Drawer component. Supports object or function. | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.10.0 |
 | title | The title for Drawer | ReactNode | - |  | × |
-| zIndex | The `z-index` of the Drawer | number | 1000 |  | × |
+| zIndex | The `z-index` of the Drawer | number | Dynamic |  | × |
 | onClose | Specify a callback that will be called when a user clicks mask, close button or Cancel button | function(e) | - |  | × |
 | drawerRender | Custom drawer content render | (node: ReactNode) => ReactNode | - | 5.18.0 | × |
 
@@ -71,7 +71,9 @@ Common props ref：[Common props](/docs/react/common-props)
 | onResize      | Callback during resizing    | (size: number) => void | -       | 6.0.0   |
 | onResizeEnd   | Callback when resize ends   | () => void             | -       | 6.0.0   |
 
-## Semantic DOM
+## Semantic DOM {#semantic-dom}
+
+The scrollable Drawer `body` has zero padding by default. Wrap forms, timelines, and detail content in an inner container and apply the host project's spacing token as padding. Full-bleed content can extend to the edges.
 
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 

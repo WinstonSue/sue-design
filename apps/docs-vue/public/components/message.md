@@ -11,7 +11,7 @@
 Use `message.useMessage` to get `contextHolder` with context accessible issue. Please note that, we recommend to use top level registration instead of `message` static method, because static method cannot consume context, and ConfigProvider data will not work.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -31,7 +31,7 @@ function info() {
 Messages of success, error and warning types.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -76,7 +76,7 @@ function warning() {
 Customize message display duration from default `3s` to `10s`.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -100,7 +100,7 @@ function success() {
 Display a global loading indicator, which is dismissed by itself asynchronously.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 function success() {
@@ -125,7 +125,7 @@ function success() {
 `message` provides a promise interface for `onClose`. The above example will display a new message when the old message is about to close.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 function success() {
@@ -152,7 +152,7 @@ function success() {
 The `style` and `class` are available to customize Message.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -180,7 +180,7 @@ You can customize the [semantic dom](#semantic-dom) style of messages by passing
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -254,7 +254,7 @@ function showFunctionStyle() {
 Update message content with unique `key`.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const key = 'updatable'
 
@@ -287,7 +287,7 @@ function openMessage() {
 Static methods cannot consume Context provided by `ConfigProvider`. When enable `layer`, they may also cause style errors. Please use hooks version or `App` provided instance first.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 function info() {
   message.info('This is an info message')
@@ -394,7 +394,7 @@ Calling `message` methods will render a new instance which does not inherit the 
 
 ```vue
 <script setup>
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = message.useMessage()
 </script>
@@ -411,9 +411,9 @@ const [api, ContextHolder] = message.useMessage()
 If you still need to use static methods and want them to read `locale`, `theme`, or other ConfigProvider settings, configure a global `holderRender` once:
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>

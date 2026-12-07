@@ -1,8 +1,8 @@
 import { PanelBottom, PanelTop, Radius } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Divider, notification, Space } from '@sue/design-web-react';
-import type { NotificationArgsProps } from '@sue/design-web-react';
+import { Button, Divider, notification, Space } from '@w-sue/design-web-react';
+import type { NotificationArgsProps } from '@w-sue/design-web-react';
 
 type NotificationPlacement = NotificationArgsProps['placement'];
 

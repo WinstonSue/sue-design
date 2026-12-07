@@ -1,7 +1,7 @@
 import { RefreshCw, Upload as UploadIcon } from 'lucide-react'
 import React from 'react';
 ;
-import { ButtonLoading, Flex } from '@sue/design-web-react';
+import { ButtonLoading, Flex } from '@w-sue/design-web-react';
 
 function delay() {
   return new Promise<void>((resolve) => {

@@ -1,6 +1,6 @@
 import React from 'react';
-import type { BadgeProps, CalendarProps } from '@sue/design-web-react';
-import { Badge, Calendar } from '@sue/design-web-react';
+import type { BadgeProps, CalendarProps } from '@w-sue/design-web-react';
+import { Badge, Calendar } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 import type { Dayjs } from 'dayjs';
 

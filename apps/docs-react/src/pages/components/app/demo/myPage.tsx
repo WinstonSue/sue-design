@@ -1,5 +1,5 @@
 import React from 'react';
-import { App as AntApp, Button, Space } from '@sue/design-web-react';
+import { App as AntApp, Button, Space } from '@w-sue/design-web-react';
 
 const Page: React.FC = () => {
   const { message, modal, notification } = AntApp.useApp();

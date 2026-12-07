@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { PaginationProps } from '@sue/design-web-react';
-import { Pagination } from '@sue/design-web-react';
+import type { PaginationProps } from '@w-sue/design-web-react';
+import { Pagination } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [current, setCurrent] = useState(3);

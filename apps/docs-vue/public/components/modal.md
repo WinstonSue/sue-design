@@ -38,7 +38,7 @@ const open = shallowRef(false)
 Open a regular modal imperatively with `Modal.open`, then update and destroy it from the returned instance.
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 
 function openModal() {
   const instance = Modal.open({
@@ -118,7 +118,7 @@ function handleCancel() {
 mask effect.
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 
 const modalConfig = {
   title: 'Title',
@@ -196,7 +196,7 @@ function showLoading() {
 Customize the `Modal.confirm` footer render function to extend the default confirmation buttons.
 ```vue
 <script setup lang="ts">
-import { Button, Modal } from '@sue/design-web-vue'
+import { Button, Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 function handleConfirm() {
@@ -225,7 +225,7 @@ Use `Modal.useModal` to get `contextHolder` with context accessible issue. Only 
 ```vue
 <script setup lang="ts">
 import type { InjectionKey, Ref } from 'vue'
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { computed, defineComponent, h, inject, provide, ref } from 'vue'
 
 const [modal, ContextModal] = Modal.useModal()
@@ -350,7 +350,7 @@ function hideModal() {
 Manually updating and destroying a modal through instance.
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 
 const [modal, ContextHolder] = Modal.useModal()
 function countDown() {
@@ -515,7 +515,7 @@ const openResponsive = ref(false)
 Static methods cannot consume Context provided by ConfigProvider. When enable `layer`, they may also cause style errors. Please use hooks version or `App` provided instance first.
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 function info() {
@@ -573,7 +573,7 @@ Use `confirm()` to show a confirmation modal dialog. Let onCancel/onOk function 
 <script setup lang="ts">
 
 import { CircleAlert } from '@lucide/vue'
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const confirm = Modal.confirm
@@ -666,7 +666,7 @@ function showPropsConfirm() {
 <script setup lang="ts">
 
 import { CircleAlert } from '@lucide/vue'
-import { Button, Modal } from '@sue/design-web-vue'
+import { Button, Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const confirm = Modal.confirm
@@ -707,7 +707,7 @@ function showConfirm() {
 You can customize the [semantic dom](#semantic-dom) style of Modal by passing objects or functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { ModalProps } from '@sue/design-web-vue'
+import type { ModalProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const modalOpen = ref(false)
@@ -861,7 +861,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | width | Width of the modal dialog | string \| number \| Partial<Record<Breakpoint, string \| number>> | 520 | - |
 | wrapClassName | The class name of the container of the modal dialog | string | - | - |
 | wrapProps | Wrapper element props | Record<string, any> | - | - |
-| zIndex | The `z-index` of the Modal | number | 1000 | - |
+| zIndex | The `z-index` of the Modal | number | Dynamic | - |
 
 ### Events {#events}
 
@@ -946,7 +946,7 @@ The items listed above are all functions, expecting a settings object as paramet
 | type | Dialog type | `info` \| `success` \| `error` \| `warn` \| `warning` \| `confirm` | `confirm` | - |
 | width | Width of the modal dialog | string \| number | 416 | - |
 | wrapClassName | The class name of the container of the modal dialog | string | - | - |
-| zIndex | The `z-index` of the Modal | number | 1000 | - |
+| zIndex | The `z-index` of the Modal | number | Dynamic | - |
 | onCancel | Click to onCancel callback, the parameter is the closing function | (close?: () => void) => void | - | - |
 | onOk | Click to onOk callback, the parameter is the closing function | (close?: () => void) => void | - | - |
 
@@ -995,7 +995,7 @@ When you need using Context, you can use `contextHolder` which created by `Modal
 
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { onMounted } from 'vue'
 
 const [modal, ContextHolder] = Modal.useModal()
@@ -1044,9 +1044,9 @@ Modal static methods create an instance without context connection. When you nee
 If you still need to use `Modal.xxx` static methods and want them to read `locale`, `theme`, or other ConfigProvider settings, configure a global `holderRender` once:
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>

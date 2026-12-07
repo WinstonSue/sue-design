@@ -1,7 +1,8 @@
 import type { PortalProps } from '../portal'
 import type { IDialogPropTypes } from './IDialogPropTypes'
 import Portal from '../portal'
-import { defineComponent, shallowRef, watch } from 'vue'
+import { computed, defineComponent, shallowRef, watch } from 'vue'
+import { OverlayLayerProvider, useOverlayLayer } from '../../_util/overlayLayer'
 import { useRefProvide } from './context'
 import Dialog from './Dialog'
 
@@ -38,6 +39,11 @@ const DialogWrap = defineComponent<IDialogPropTypes>(
         props?.onClose?.(event)
       }
     }
+    const layer = useOverlayLayer({ kind: 'scope', trap: computed(() => props.focusTrap !== false), open: computed(() => !!props.visible),
+      restore: computed(() => props.focusTriggerAfterClose !== false),
+      zIndex: computed(() => props.zIndex ?? props.styles?.wrapper?.zIndex ?? props.wrapStyle?.zIndex),
+      onEscape: event => onEsc({ top: true, event }),
+    })
     watch(
       () => props.visible,
       () => {
@@ -50,6 +56,7 @@ const DialogWrap = defineComponent<IDialogPropTypes>(
       },
     )
     return () => {
+      const closingGeneration = layer.generation
       const {
         visible,
         getContainer,
@@ -65,7 +72,7 @@ const DialogWrap = defineComponent<IDialogPropTypes>(
         return null
       }
       return (
-        <Portal
+        <OverlayLayerProvider value={layer}><Portal
           open={(visible || forceRender || animatedVisible.value)}
           autoDestroy={false}
           onEsc={onEsc}
@@ -74,16 +81,20 @@ const DialogWrap = defineComponent<IDialogPropTypes>(
         >
           <Dialog
             {...restProps}
+            zIndex={layer.zIndex.value}
+            visible={layer.open.value}
             v-slots={slots}
             destroyOnHidden={destroyOnHidden}
             afterClose={() => {
+              if (closingGeneration !== layer.generation || layer.open.value) return
               const closableObj = props.closable && typeof props.closable === 'object' ? props.closable : {}
               closableObj.afterClose?.()
               afterClose?.()
+              layer.release(closingGeneration)
               animatedVisible.value = false
             }}
           />
-        </Portal>
+        </Portal></OverlayLayerProvider>
       )
     }
   },

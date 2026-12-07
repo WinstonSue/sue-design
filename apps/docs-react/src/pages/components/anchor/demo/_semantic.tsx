@@ -1,6 +1,6 @@
 import React from 'react';
-import { Anchor } from '@sue/design-web-react';
-import type { AnchorProps } from '@sue/design-web-react';
+import { Anchor } from '@w-sue/design-web-react';
+import type { AnchorProps } from '@w-sue/design-web-react';
 
 import SemanticPreview from '@/components/SemanticPreview';
 import useLocale from '@/hooks/useLocale';

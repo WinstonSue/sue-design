@@ -1,6 +1,6 @@
 import React from 'react';
-import { Tree } from '@sue/design-web-react';
-import type { TreeDataNode } from '@sue/design-web-react';
+import { Tree } from '@w-sue/design-web-react';
+import type { TreeDataNode } from '@w-sue/design-web-react';
 
 const treeData: TreeDataNode[] = [];
 

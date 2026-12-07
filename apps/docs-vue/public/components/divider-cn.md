@@ -191,7 +191,7 @@
 通过 `classes` 和 `styles` 传入对象/函数可以自定义分割线的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { DividerProps } from '@sue/design-web-vue'
+import type { DividerProps } from '@w-sue/design-web-vue'
 
 const classesObject: DividerProps['classes'] = {
   root: 'demo-divider-root',

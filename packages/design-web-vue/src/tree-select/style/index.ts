@@ -7,7 +7,7 @@ import type {
   GetDefaultToken,
 } from '../../theme/internal'
 import type { TreeSharedToken } from '../../tree/style'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { getStyle as getCheckboxStyle } from '../../checkbox/style'
 import { genStyleHooks, mergeToken } from '../../theme/internal'
 import { genTreeStyle, initComponentToken } from '../../tree/style'

@@ -16,7 +16,7 @@ We provide a new way to customize themes. With CSS-in-JS, the ability of theming
 We call the smallest element that affects the theme **Design Token**. By modifying the Design Token, we can present various themes or components. You can pass `theme` to `ConfigProvider` to customize theme.
 
 :::warning
-`ConfigProvider` will not take effect on static methods such as `message.xxx`, `Modal.xxx`, `notification.xxx`, because in these methods, @sue/design-web-vue will dynamically create new Vue entities through `render`. Its context is not the same as the context of the current code, so context information cannot be obtained.
+`ConfigProvider` will not take effect on static methods such as `message.xxx`, `Modal.xxx`, `notification.xxx`, because in these methods, @w-sue/design-web-vue will dynamically create new Vue entities through `render`. Its context is not the same as the context of the current code, so context information cannot be obtained.
 
 When you need context information (such as the content configured by ConfigProvider), you can use the `Modal.useModal` method to return the modal entity and the contextHolder node. Just insert it where you need to get the context, or you can use [App Component](/components/app) to simplify the problem of using Modal and other methods that need to manually implant the contextHolder.
 :::
@@ -81,7 +81,7 @@ You can switch algorithms by modifying the `algorithm` property of `theme` in Co
 </template>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 </script>
 ```
 
@@ -143,7 +143,7 @@ In version `>= 1.0.0`, component tokens support the `algorithm` property, which 
 
 ### Disable Motion
 
-@sue/design-web-vue has built-in interaction animations to make enterprise-level pages more detailed. In some extreme scenarios, it may affect the performance of page interaction. If you need to turn off the animation, try setting `motion` of `token` to `false`:
+@w-sue/design-web-vue has built-in interaction animations to make enterprise-level pages more detailed. In some extreme scenarios, it may affect the performance of page interaction. If you need to turn off the animation, try setting `motion` of `token` to `false`:
 
 ```stackblitz {title="Disable Motion"}
 <template>
@@ -200,8 +200,8 @@ This configuration is static and cannot be dynamically configured through `Confi
 Import the style file in `main.ts`:
 
 ```ts
-import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/sue.css'
+import '@w-sue/design-spec/reset.css'
+import '@w-sue/design-web-vue/dist/sue.css'
 ```
 
 Configure the theme in `App.vue`:
@@ -213,7 +213,7 @@ Configure the theme in `App.vue`:
 </template>
 ```
 
-`@sue/design-spec/reset.css` provides the global reset; `@sue/design-web-vue/dist/sue.css` contains all component styles, but does not include hashed className. The published file is already wrapped in `@layer sue`. Do not add `layer(sue)` when importing it.
+`@w-sue/design-spec/reset.css` provides the global reset; `@w-sue/design-web-vue/dist/sue.css` contains all component styles, but does not include hashed className. The published file is already wrapped in `@layer sue`. Do not add `layer(sue)` when importing it.
 
 ### Switch Themes Dynamically
 
@@ -298,7 +298,7 @@ If you want to consume the Design Token under the current theme, we provide `use
 </template>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue' // or @sue/design-web-vue
+import { theme } from '@w-sue/design-web-vue' // or @w-sue/design-web-vue
 
 const { useToken } = theme
 const { token } = useToken()
@@ -312,10 +312,10 @@ Normally we recommend using atomic CSS to consume Design Token. We provide a Uno
 #### Installation
 
 ```shell
-npm install -D @sue/design-web-vue/unocss
+npm install -D @w-sue/design-web-vue/unocss
 
 # or
-pnpm add -D @sue/design-web-vue/unocss
+pnpm add -D @w-sue/design-web-vue/unocss
 
 ```
 
@@ -323,7 +323,7 @@ pnpm add -D @sue/design-web-vue/unocss
 
 Import the plugin in `uno.config.ts`:
 ```ts
-import { presetAntd } from '@sue/design-web-vue/unocss'
+import { presetAntd } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -336,7 +336,7 @@ export default defineConfig({
 
 Please install the `unocss` extension in `vscode` or `webstorm` for better hints.
 
-By default, we have added some configurations on top of `unocss`. If you want to distinguish between `unocss` and `@sue/design-web-vue` tokens, you can use the `a-` prefix for class names:
+By default, we have added some configurations on top of `unocss`. If you want to distinguish between `unocss` and `@w-sue/design-web-vue` tokens, you can use the `a-` prefix for class names:
 
 ```vue
 <template>
@@ -400,7 +400,7 @@ const theme = {
 The basic algorithm is used to expand the Seed Token into a Map Token, such as calculating a gradient color palette from a basic color, or calculating rounded corners of various sizes from a basic rounded corner. Algorithms can be used alone or in any combination, for example, dark and compact algorithms can be combined to get a dark and compact theme.
 
 ```tsx
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { darkAlgorithm, compactAlgorithm } = theme
 
@@ -531,7 +531,7 @@ For old dark surfaces use `algorithm: theme.darkAlgorithm` and overrides `colorB
 ### Foundation CSS for custom Frames
 
 ```css
-@import '@sue/design-spec/tokens.css';
+@import '@w-sue/design-spec/tokens.css';
 .custom-frame {
   background: var(--sue-gray-50);
   border-radius: var(--sue-radius-lg);

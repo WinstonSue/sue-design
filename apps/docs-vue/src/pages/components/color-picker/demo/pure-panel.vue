@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ColorPicker } from '@sue/design-web-vue'
+import { ColorPicker } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const PureRenderColorPicker = (ColorPicker as any)._InternalPanelDoNotUseOrYouWillBeFired

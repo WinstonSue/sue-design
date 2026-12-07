@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react';
-import type { InputRef } from '@sue/design-web-react';
-import { Button, Input, Space, Switch } from '@sue/design-web-react';
+import type { InputRef } from '@w-sue/design-web-react';
+import { Button, Input, Space, Switch } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const inputRef = useRef<InputRef>(null);

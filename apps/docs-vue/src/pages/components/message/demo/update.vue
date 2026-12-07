@@ -7,7 +7,7 @@ Update message content with unique `key`.
 </docs>
 
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const key = 'updatable'
 

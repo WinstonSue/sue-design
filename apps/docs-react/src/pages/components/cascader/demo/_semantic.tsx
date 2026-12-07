@@ -1,5 +1,5 @@
 import React from 'react'
-import { Cascader } from '@sue/design-web-react'
+import { Cascader } from '@w-sue/design-web-react'
 import SemanticPreview from '@/components/SemanticPreview'
 import useLocale from '@/hooks/useLocale'
 

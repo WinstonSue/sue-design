@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Flex } from '@sue/design-web-react';
+import { Button, Flex } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex vertical gap="small" style={{ width: '100%' }}>

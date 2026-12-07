@@ -1,6 +1,6 @@
 import React from 'react';
-import { Popconfirm } from '@sue/design-web-react';
-import type { PopconfirmProps } from '@sue/design-web-react';
+import { Popconfirm } from '@w-sue/design-web-react';
+import type { PopconfirmProps } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

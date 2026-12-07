@@ -19,7 +19,7 @@ export const SueIcon = React.forwardRef<SVGSVGElement, SueIconProps>((props, ref
     filled,
     className,
     style,
-    size = '1em',
+    size,
     color = 'currentColor',
     strokeWidth,
     absoluteStrokeWidth,
@@ -30,7 +30,10 @@ export const SueIcon = React.forwardRef<SVGSVGElement, SueIconProps>((props, ref
   } = props;
 
   const classes = clsx(SUE_ICON_CLS, spin && `${SUE_ICON_CLS}-spin`, className);
+  const cssSize = typeof size === 'string' && /^\d+(?:\.\d+)?$/.test(size.trim()) ? Number(size) : size;
   const mergedStyle: React.CSSProperties = {
+    // Presentation attributes alone lose to the shared Lucide 1em reset.
+    ...(cssSize != null ? { width: cssSize, height: cssSize } : undefined),
     ...style,
     ...(rotate != null ? { transform: `rotate(${rotate}deg)` } : undefined),
   };
@@ -41,7 +44,7 @@ export const SueIcon = React.forwardRef<SVGSVGElement, SueIconProps>((props, ref
       ref={ref}
       className={classes}
       style={mergedStyle}
-      size={size}
+      size={size ?? '1em'}
       color={color}
       strokeWidth={filled ? 0 : (strokeWidth ?? 2)}
       absoluteStrokeWidth={absoluteStrokeWidth}

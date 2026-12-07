@@ -1,3 +1,6 @@
+import { getSplitterCollapseLabel, getSplitterPanelRange, getSplitterResizeLabel } from '../../../design-web-shared/src/splitterAccessibility';
+import useLocale from '../locale/useLocale';
+import { useOverlayLayer } from '../_util/overlayLayer';
 /* eslint-disable react/no-array-index-key */
 import React, { useState } from 'react';
 import ResizeObserver from '@rc-component/resize-observer';
@@ -33,6 +36,7 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
     children,
     destroyOnHidden,
     draggerIcon,
+    draggerAccessibility,
     rootClassName,
     onDraggerDoubleClick,
     onResizeStart,
@@ -57,6 +61,8 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
   // ======================== Direct ========================
   const [mergedOrientation, isVertical] = useOrientation(orientation, vertical);
 
+  const splitterId = React.useId();
+  const [locale] = useLocale('Splitter');
   const isRTL = direction === 'rtl';
   const reverse = !isVertical && isRTL;
 
@@ -100,7 +106,7 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
   // ====================== Resizable =======================
   const resizableInfos = useResizable(items, itemPxSizes, reverse);
 
-  const [onOffsetStart, onOffsetUpdate, onOffsetEnd, onCollapse, movingIndex] = useResize(
+  const [onOffsetStart, onOffsetUpdate, onOffsetEnd, onCollapse, movingIndex, resizeByKeyboard] = useResize(
     items,
     resizableInfos,
     itemPtgSizes,
@@ -131,6 +137,13 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
     if (!lazyEnd) {
       onResizeEnd?.(itemPxSizes);
     }
+  });
+
+  const onKeyboardResize = useEvent((index: number, offset: number) => {
+    onResizeStart?.(itemPxSizes);
+    const sizes = resizeByKeyboard(index, reverse ? -offset : offset);
+    onResize?.(sizes);
+    onResizeEnd?.(sizes);
   });
 
   const onInternalCollapse = useEvent((index: number, type: 'start' | 'end') => {
@@ -185,6 +198,8 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
   );
 
   // ======================== Render ========================
+  const dragLayer = useOverlayLayer({ open: isNumber(movingIndex) });
+  React.useEffect(() => { if (!isNumber(movingIndex)) dragLayer.release(); }, [movingIndex]);
   const maskCls = `${prefixCls}-mask`;
 
   const stackSizes = React.useMemo(() => {
@@ -206,6 +221,7 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
         {items.map((item, idx) => {
           const panelProps = {
             ...item,
+            id: item.id ?? `${splitterId}-panel-${idx}`,
             className: clsx(mergedClassNames.panel, item.className),
             style: { ...mergedStyles.panel, ...item.style },
           };
@@ -225,6 +241,8 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
 
           const resizableInfo = resizableInfos[idx];
           if (resizableInfo) {
+            const range = getSplitterPanelRange(idx, itemPtgSizes, itemPtgMinSizes, itemPtgMaxSizes);
+            const accessible = draggerAccessibility?.(range);
             const prevStackSize = Number.isFinite(stackSizes[idx - 1]) ? stackSizes[idx - 1] : 0;
             const nextStackSize = Number.isFinite(stackSizes[idx + 1]) ? stackSizes[idx + 1] : 1;
             const ariaMinStart = prevStackSize + itemPtgMinSizes[idx];
@@ -246,6 +264,14 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
                 draggerClassName={mergedClassNames.dragger}
                 draggerIcon={draggerIcon}
                 collapsibleIcon={collapsible?.icon}
+                draggerRange={range}
+                draggerLabel={accessible?.['aria-label'] ?? getSplitterResizeLabel(idx, locale)}
+                draggerLabelledBy={accessible?.['aria-labelledby']}
+                draggerValueText={accessible?.['aria-valuetext']}
+                controls={panelProps.id}
+                collapseStartLabel={getSplitterCollapseLabel(idx, 'start', reverse, itemPxSizes, locale)}
+                collapseEndLabel={getSplitterCollapseLabel(idx, 'end', reverse, itemPxSizes, locale)}
+                onKeyboardResize={onKeyboardResize}
                 ariaNow={stackSizes[idx] * 100}
                 ariaMin={Math.max(ariaMinStart, ariaMinEnd) * 100}
                 ariaMax={Math.min(ariaMaxStart, ariaMaxEnd) * 100}
@@ -279,7 +305,7 @@ const Splitter: React.FC<React.PropsWithChildren<SplitterProps>> = (props) => {
 
         {/* Fake mask for cursor */}
         {isNumber(movingIndex) && (
-          <div aria-hidden className={clsx(maskCls, `${maskCls}-${mergedOrientation}`)} />
+          <div aria-hidden style={{ zIndex: dragLayer.zIndex }} className={clsx(maskCls, `${maskCls}-${mergedOrientation}`)} />
         )}
       </div>
     </ResizeObserver>

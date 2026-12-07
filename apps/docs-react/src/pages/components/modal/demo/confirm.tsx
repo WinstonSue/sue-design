@@ -1,7 +1,7 @@
 import { CircleAlert } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Modal, Space } from '@sue/design-web-react';
+import { Button, Modal, Space } from '@w-sue/design-web-react';
 
 const { confirm } = Modal;
 

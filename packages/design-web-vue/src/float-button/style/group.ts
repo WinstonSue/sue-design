@@ -1,8 +1,8 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { FloatButtonToken } from '.'
 
 import type { GenerateStyle } from '../../theme/interface'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { resetComponent } from '../../style'
 import { genCssVar } from '../../theme/util/genStyleUtils'
 

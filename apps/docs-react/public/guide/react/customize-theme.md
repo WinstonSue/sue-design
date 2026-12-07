@@ -70,7 +70,7 @@ Sue Design has built-in interaction animations to make enterprise-level pages mo
 Starting from 6.0.0, we provide `zeroRuntime` mode to further improve application performance. When enabled, Sue Design will no longer generate component styles at runtime, so you need to manually import the style files.
 
 ```tsx
-import '@sue/design-web-react/dist/sue.css';
+import '@w-sue/design-web-react/dist/sue.css';
 
 export default () => (
   <ConfigProvider theme={{ zeroRuntime: true }}>
@@ -79,7 +79,7 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` is published already wrapped in `@layer sue`. It does not include hashed class names, and it does not include DatePicker, TimePicker, or Calendar. Runtime CSS-in-JS is what covers every component.
+`@w-sue/design-web-react/dist/sue.css` is published already wrapped in `@layer sue`. It does not include hashed class names, and it does not include DatePicker, TimePicker, or Calendar. Runtime CSS-in-JS is what covers every component.
 
 - Runtime only: do not import `sue.css`.
 - `zeroRuntime: true` plus `sue.css`: those three components have no styles.
@@ -124,7 +124,7 @@ If you want to consume the Design Token under the current theme, we provide `use
 When you need token out of React life cycle, you can use static function to get them:
 
 ```jsx
-import { theme } from '@sue/design-web-react';
+import { theme } from '@w-sue/design-web-react';
 
 const { getDesignToken } = theme;
 
@@ -134,8 +134,8 @@ const globalToken = getDesignToken();
 Same as ConfigProvider, `getDesignToken` could also accept a config object as `theme`:
 
 ```tsx
-import type { ThemeConfig } from '@sue/design-web-react';
-import { theme } from '@sue/design-web-react';
+import type { ThemeConfig } from '@w-sue/design-web-react';
+import { theme } from '@w-sue/design-web-react';
 import { createRoot } from 'react-dom/client';
 
 const { getDesignToken, useToken } = theme;
@@ -231,7 +231,7 @@ const theme = {
 The basic algorithm is used to expand the Seed Token into a Map Token, such as calculating a gradient color palette from a basic color, or calculating rounded corners of various sizes from a basic rounded corner. Algorithms can be used alone or in any combination, for example, dark and compact algorithms can be combined to get a dark and compact theme.
 
 ```tsx
-import { theme } from '@sue/design-web-react';
+import { theme } from '@w-sue/design-web-react';
 
 const { darkAlgorithm, compactAlgorithm } = theme;
 
@@ -362,7 +362,7 @@ For old dark surfaces use `algorithm: theme.darkAlgorithm` and overrides `colorB
 ### Foundation CSS for custom Frames
 
 ```css
-@import '@sue/design-spec/tokens.css';
+@import '@w-sue/design-spec/tokens.css';
 .custom-frame {
   background: var(--sue-gray-50);
   border-radius: var(--sue-radius-lg);

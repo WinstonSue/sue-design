@@ -108,7 +108,7 @@ Sue Design will have a strict discussion on the demand for new components to pre
 Sue Design expose the basic component definitions. For the unexposed props, you can get them via the utility types provided by Sue Design. For example:
 
 ```tsx
-import type { Checkbox, CheckboxProps, GetProp, GetProps, GetRef, Input } from '@sue/design-web-react';
+import type { Checkbox, CheckboxProps, GetProp, GetProps, GetRef, Input } from '@w-sue/design-web-react';
 
 // Get Props
 type CheckboxGroupProps = GetProps<typeof Checkbox.Group>;
@@ -194,7 +194,7 @@ Please ref document [Shadow Dom Usage](/docs/react/compatible-style#shadow-dom-u
 Config with SeedToken:
 
 ```jsx
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 <ConfigProvider theme={{ token: { motion: false } }}>
   <App />
@@ -231,7 +231,7 @@ When we try to set the form value using the `setFieldsValue` method in the form 
 
 ```tsx
 // This is not real world code, just for explain
-import { Form } from '@sue/design-web-react';
+import { Form } from '@w-sue/design-web-react';
 
 type Test = {
   value: string[] | null;
@@ -276,11 +276,11 @@ Currently, this problem is waiting for Next.js to give an official solution. The
 'use client';
 
 import React from 'react';
-import { Typography as OriginTypography } from '@sue/design-web-react';
-import type { LinkProps } from '@sue/design-web-react/typography/Link';
-import type { ParagraphProps } from '@sue/design-web-react/typography/Paragraph';
-import type { TextProps } from '@sue/design-web-react/typography/Text';
-import type { TitleProps } from '@sue/design-web-react/typography/Title';
+import { Typography as OriginTypography } from '@w-sue/design-web-react';
+import type { LinkProps } from '@w-sue/design-web-react/typography/Link';
+import type { ParagraphProps } from '@w-sue/design-web-react/typography/Paragraph';
+import type { TextProps } from '@w-sue/design-web-react/typography/Text';
+import type { TitleProps } from '@w-sue/design-web-react/typography/Title';
 
 const Title = React.forwardRef<HTMLElement, TitleProps & React.RefAttributes<HTMLElement>>(
   (props, ref) => <OriginTypography.Title ref={ref} {...props} />,

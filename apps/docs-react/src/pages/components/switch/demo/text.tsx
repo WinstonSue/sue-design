@@ -1,7 +1,7 @@
 import { Check, Frown, Smile, X } from 'lucide-react'
 import React from 'react';
 ;
-import { Flex, Switch } from '@sue/design-web-react';
+import { Flex, Switch } from '@w-sue/design-web-react';
 
 const Demo: React.FC = () => (
   <Flex gap="medium" align="flex-start" justify="flex-start" vertical>

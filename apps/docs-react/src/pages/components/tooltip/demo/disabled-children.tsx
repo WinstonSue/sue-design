@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Checkbox, Input, InputNumber, Select, Space, Tooltip } from '@sue/design-web-react';
+import { Button, Checkbox, Input, InputNumber, Select, Space, Tooltip } from '@w-sue/design-web-react';
 
 const WrapperTooltip: React.FC<React.PropsWithChildren> = (props) => (
   <Tooltip title="Thanks for using Sue Design. Have a nice day !" {...props} />

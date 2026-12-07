@@ -59,7 +59,7 @@ Common props ref：[Common props](/docs/react/common-props)
 | open | Whether the modal dialog is visible or not | boolean | false |  | × |
 | width | Width of the modal dialog | string \| number \| [Breakpoint](/components/grid#col) | 520 | Breakpoint: 5.23.0 | × |
 | wrapClassName | The class name of the container of the modal dialog | string | - |  | × |
-| zIndex | The `z-index` of the Modal | number | 1000 |  | × |
+| zIndex | The `z-index` of the Modal | number | Dynamic |  | × |
 | onCancel | Specify a function that will be called when a user clicks mask, close button on top right or Cancel button | function(e) | - |  | × |
 | onOk | Specify a function that will be called when a user clicks the OK button | function(e) | - |  | × |
 | afterOpenChange | Callback when the animation ends when Modal is turned on and off | (open: boolean) => void | - | 5.4.0 | × |
@@ -106,7 +106,7 @@ The items listed above are all functions, expecting a settings object as paramet
 | title | Title | ReactNode | - |  |
 | width | Width of the modal dialog | string \| number | 416 |  |
 | wrapClassName | The class name of the container of the modal dialog | string | - | 4.18.0 |
-| zIndex | The `z-index` of the Modal | number | 1000 |  |
+| zIndex | The `z-index` of the Modal | number | Dynamic |  |
 | onCancel | Click to onCancel the callback, the parameter is the closing function, if it returns a promise, resolve means normal closing, reject means not closing | function(close) | - |  |
 | onOk | Click to onOk the callback, the parameter is the closing function, if it returns a promise, resolve means normal closing, reject means not closing | function(close) | - |  |
 

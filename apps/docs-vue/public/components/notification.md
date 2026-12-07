@@ -16,7 +16,7 @@ Use `notification.useNotification` to get `contextHolder` with context accessibl
 <script setup lang="ts">
 
 import { Radius } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { defineComponent, h, inject, provide, reactive } from 'vue'
 
 const ContextKey = Symbol('notification-context')
@@ -82,7 +82,7 @@ function openNotification(placement: NotificationPlacement) {
 `Duration` can be used to specify how long the notification stays open. After the duration time elapses, the notification closes automatically. If not specified, default value is 4.5 seconds. If you set the value to 0, the notification box will never close automatically.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -107,7 +107,7 @@ function openNotification() {
 A notification box with a icon at the left side.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -144,7 +144,7 @@ function openNotificationWithIcon(type: NotificationType) {
 To customize the style or font of the close button.
 ```vue
 <script setup lang="ts">
-import { Button, notification, Space } from '@sue/design-web-vue'
+import { Button, notification, Space } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const [api, ContextHolder] = notification.useNotification()
@@ -204,7 +204,7 @@ The icon can be customized to any VueNode.
 <script setup lang="ts">
 
 import { Smile } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const [api, ContextHolder] = notification.useNotification()
@@ -232,7 +232,7 @@ A notification box can appear from the `top` `bottom` `topLeft` `topRight` `bott
 <script lang="ts" setup>
 
 import { PanelBottom, PanelTop, Radius } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -297,7 +297,7 @@ function openNotification(placement: string) {
 The style and class are available to customize Notification.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -325,7 +325,7 @@ function openNotification() {
 Update content with a unique key.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const key = 'updatable'
 
@@ -359,7 +359,7 @@ function openNotification() {
 Stack configuration, enabled by default. More than 3 notifications will be automatically stacked, and could be changed by `threshold`.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const enabled = ref(true)
@@ -426,7 +426,7 @@ function updateThreshold(value: number | null) {
 Show progress bar for auto-closing notification.
 ```vue
 <script lang="ts" setup>
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -457,7 +457,7 @@ function openNotification(pauseOnHover: boolean) {
 Static methods cannot consume Context provided by `ConfigProvider`. When enable `layer`, they may also cause style errors. Please use hooks version or `App` provided instance first.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 function openNotification() {
   notification.open({
@@ -480,7 +480,7 @@ function openNotification() {
 Customize the progress bar color by configuring the component token.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const COLOR_BG = 'linear-gradient(135deg, #6253e1, #04befe)'
 
@@ -529,7 +529,7 @@ You can customize the [semantic dom](#semantic-dom) style of Notification by pas
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -727,7 +727,7 @@ Calling `notification` methods will render a new instance which does not inherit
 
 ```vue
 <script setup>
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 </script>
@@ -744,9 +744,9 @@ const [api, ContextHolder] = notification.useNotification()
 If you still need to use static methods and want them to read `locale`, `theme`, or other ConfigProvider settings, configure a global `holderRender` once:
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>

@@ -1,7 +1,7 @@
 import { User } from 'lucide-react'
 import React from 'react';
 ;
-import { AutoComplete, Flex, Input } from '@sue/design-web-react';
+import { AutoComplete, Flex, Input } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles((props) => {

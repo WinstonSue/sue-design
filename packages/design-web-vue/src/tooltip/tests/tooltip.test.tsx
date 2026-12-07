@@ -1,6 +1,7 @@
 import type { TooltipPlacement } from '..'
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { defineComponent, nextTick, ref } from 'vue'
+import { enableAutoUnmount } from '@vue/test-utils'
 import Tooltip from '..'
 import getPlacements from '../../_util/placements'
 import Button from '../../button'
@@ -15,6 +16,8 @@ import { isTooltipOpen } from './util'
 import mountTest from '/@tests/shared/mountTest'
 import rtlTest from '/@tests/shared/rtlTest'
 import { mount, waitFakeTimer } from '/@tests/utils'
+
+enableAutoUnmount(afterEach)
 
 async function flushTooltipTimer() {
   await waitFakeTimer(150, 10)

@@ -19,12 +19,14 @@
     {
       "name": "sue-design",
       "packages": [
-        "@sue/design-spec",
-        "@sue/cssinjs",
-        "@sue/design-web-vue",
-        "@sue/design-web-react",
-        "@sue/design-web-scenarios",
-        "@sue/design-web-skill"
+        "@w-sue/design-spec",
+        "@w-sue/cssinjs",
+        "@w-sue/design-web-vue",
+        "@w-sue/design-web-react",
+        "@w-sue/design-cli",
+        "@w-sue/design-web-scenarios",
+        "@w-sue/design-web-skill",
+        "@w-sue/design-ui-skill"
       ]
     }
   ]

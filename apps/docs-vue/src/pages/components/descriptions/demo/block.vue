@@ -7,7 +7,7 @@ Display of the entire line.
 </docs>
 
 <script setup lang="ts">
-import type { DescriptionsItemType } from '@sue/design-web-vue'
+import type { DescriptionsItemType } from '@w-sue/design-web-vue'
 
 const items: DescriptionsItemType[] = [
   {

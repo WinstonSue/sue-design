@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { Button, message, Transfer } from '@sue/design-web-react';
+import { Button, message, Transfer } from '@w-sue/design-web-react';
 import { ChevronsLeft, ChevronsRight } from 'lucide-react';
-import type { TransferProps } from '@sue/design-web-react';
+import type { TransferProps } from '@w-sue/design-web-react';
 
 interface RecordType {
   key: string;

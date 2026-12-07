@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of the InputNumber by 
 </docs>
 
 <script setup lang="ts">
-import type { InputNumberProps } from '@sue/design-web-vue'
+import type { InputNumberProps } from '@w-sue/design-web-vue'
 
 const shardStyle = {
   root: 'shard',

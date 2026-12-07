@@ -7,7 +7,7 @@ Passing the `name` property to all `input[type="radio"]` that are in the same Ra
 </docs>
 
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web-vue'
+import type { CheckboxOptionType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const options: CheckboxOptionType[] = [

@@ -8,7 +8,7 @@ Tree with connected line between nodes, turn on by `showLine`, customize the pre
 
 <script lang="ts" setup>
 import { Check, ClipboardCheck, NotebookPen } from '@lucide/vue'
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 

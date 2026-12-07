@@ -131,7 +131,7 @@ export default () => (
 Sue Design 从 `5.17.0` 起支持配置 `layer` 进行统一降权。经过降权后，Sue Design 的样式将始终低于默认的 CSS 选择器优先级，以便于用户进行样式覆盖（请务必注意检查 `@layer` 浏览器兼容性）。StyleProvider 开启 `layer` 时，子元素**必须**包裹 ConfigProvider 以更新图标相关样式：
 
 ```tsx | pure
-import { ConfigProvider, StyleProvider } from '@sue/design-web-react';
+import { ConfigProvider, StyleProvider } from '@w-sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>
@@ -243,7 +243,7 @@ root.render(
 如前所述，使用 StyleProvider 时必须包裹 ConfigProvider 以更新图标相关样式：
 
 ```tsx
-import { ConfigProvider, StyleProvider } from '@sue/design-web-react';
+import { ConfigProvider, StyleProvider } from '@w-sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>
@@ -280,8 +280,8 @@ export default () => (
 @layer theme, base, reset, sue, components, utilities;
 
 @import "tailwindcss";
-@import "@sue/design-spec/reset.css" layer(reset);
-@import "@sue/design-web-react/dist/sue.css";
+@import "@w-sue/design-spec/reset.css" layer(reset);
+@import "@w-sue/design-web-react/dist/sue.css";
 ```
 
 `reset.css` 放进 `layer(reset)`，否则未分层的 reset 会压过 `@layer sue`。`sue.css` 发布时已经在 `@layer sue` 里，不要再加 `layer(sue)`。不使用静态文件时，去掉最后一行即可。

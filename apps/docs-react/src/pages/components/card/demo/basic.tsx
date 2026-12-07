@@ -1,5 +1,5 @@
 import React from 'react';
-import { Card, Space } from '@sue/design-web-react';
+import { Card, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Space vertical size={16}>

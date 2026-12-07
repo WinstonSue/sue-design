@@ -15,8 +15,8 @@ export type CustomComponent<P = AnyObject> = React.ComponentType<P> | string;
  * Get component props
  * @example
  * ```ts
- * import { Checkbox } from '@sue/design-web-react'
- * import type { GetProps } from '@sue/design-web-react';
+ * import { Checkbox } from '@w-sue/design-web-react'
+ * import type { GetProps } from '@w-sue/design-web-react';
  *
  * type CheckboxGroupProps = GetProps<typeof Checkbox.Group>
  *
@@ -39,8 +39,8 @@ export type GetProps<T extends React.ComponentType<any> | object> =
  * Get component props by component name
  * @example
  * ```ts
- * import { Select } from '@sue/design-web-react';
- * import type { GetProp, SelectProps } from '@sue/design-web-react';
+ * import { Select } from '@w-sue/design-web-react';
+ * import type { GetProp, SelectProps } from '@w-sue/design-web-react';
  *
  * type SelectOption1 = GetProp<SelectProps, 'options'>[number];
  * // or
@@ -74,8 +74,8 @@ type ExtractRefAttributesRef<T> = T extends React.RefAttributes<infer P> ? P : n
  * Get component ref
  * @example
  * ```ts
- * import { Input } from '@sue/design-web-react';
- * import type { GetRef } from '@sue/design-web-react';
+ * import { Input } from '@w-sue/design-web-react';
+ * import type { GetRef } from '@w-sue/design-web-react';
  *
  * type InputRef = GetRef<typeof Input>;
  * ```

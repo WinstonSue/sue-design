@@ -8,9 +8,9 @@ An event will be triggered when you click menu items, in which you can make diff
 
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 

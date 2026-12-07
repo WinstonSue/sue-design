@@ -15,8 +15,8 @@ const output = path.resolve(repoRoot, 'apps/docs-vue/src/assets/token.json')
 
 let antd: Record<string, any> = {}
 let statistic: Record<string, { global: string[], component: Record<string, string | number> }> = {}
-let createCache: typeof import('@sue/cssinjs').createCache
-let StyleProvider: typeof import('@sue/cssinjs').StyleProvider
+let createCache: typeof import('@w-sue/cssinjs').createCache
+let StyleProvider: typeof import('@w-sue/cssinjs').StyleProvider
 
 const bar = new cliProgress.SingleBar(
   {
@@ -181,11 +181,11 @@ async function main() {
     ;(globalThis as any).CSSINJS_STATISTIC = true
   }
 
-  const cssinjs = await import('@sue/cssinjs')
+  const cssinjs = await import('@w-sue/cssinjs')
   createCache = cssinjs.createCache
   StyleProvider = cssinjs.StyleProvider
 
-  const cssinjsUtils = await import('@sue/cssinjs/cssinjs-utils')
+  const cssinjsUtils = await import('@w-sue/cssinjs/cssinjs-utils')
   statistic = cssinjsUtils.statistic
 
   const antdModule = await import('../../dist/components.js')

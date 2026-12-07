@@ -1,8 +1,8 @@
 import { Inbox } from 'lucide-react'
 import React from 'react';
 ;
-import type { UploadProps } from '@sue/design-web-react';
-import { message, Upload } from '@sue/design-web-react';
+import type { UploadProps } from '@w-sue/design-web-react';
+import { message, Upload } from '@w-sue/design-web-react';
 
 const { Dragger } = Upload;
 

@@ -16,7 +16,7 @@ You can gain full control over filelist by configuring `fileList`. You can accom
 
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 

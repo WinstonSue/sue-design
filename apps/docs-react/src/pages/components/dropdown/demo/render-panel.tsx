@@ -1,7 +1,7 @@
 import { Smile } from 'lucide-react'
 import React from 'react';
 ;
-import { Dropdown } from '@sue/design-web-react';
+import { Dropdown } from '@w-sue/design-web-react';
 
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalDropdown } = Dropdown;
 

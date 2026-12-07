@@ -14,7 +14,7 @@ import { isNonNullable, isNumber, isPlainObject } from '../_util/is';
 import { getTransitionName } from '../_util/motion';
 import type { Breakpoint } from '../_util/responsiveObserver';
 import { canUseDocElement } from '../_util/styleChecker';
-import ZIndexContext from '../_util/zindexContext';
+import { OverlayLayerProvider } from '../_util/overlayLayer';
 import { ConfigContext } from '../config-provider';
 import { useComponentConfig } from '../config-provider/context';
 import useCSSVarCls from '../config-provider/hooks/useCSSVarCls';
@@ -193,10 +193,11 @@ const Modal: React.FC<ModalProps> = (props) => {
   // Select `ant-modal-container` by `panelRef`
   const panelClassName = `.${prefixCls}-${modalRender ? 'render' : 'container'}`;
   const innerPanelRef = usePanelRef(panelClassName);
-  const mergedPanelRef = composeRef(panelRef, innerPanelRef) as React.Ref<HTMLDivElement>;
+  const mergedPanelRef = composeRef(panelRef, innerPanelRef, (node: HTMLDivElement | null) => { if (node) contextZIndex.element = node; }) as React.Ref<HTMLDivElement>;
 
   // ============================ zIndex ============================
-  const [zIndex, contextZIndex] = useZIndex('Modal', customizeZIndex);
+  const [zIndex, contextZIndex, layer] = useZIndex('Modal', customizeZIndex, !!open, event => { if (props.keyboard !== false) handleCancel(event as any); });
+  const closingGeneration = contextZIndex.generation;
 
   const mergedProps: ModalProps = {
     ...props,
@@ -255,9 +256,11 @@ const Modal: React.FC<ModalProps> = (props) => {
   }, [prefixCls, responsiveWidth]);
 
   // =========================== Render ===========================
+  contextZIndex.options.trap = mergedFocusable.trap;
+  contextZIndex.options.restore = mergedFocusable.focusTriggerAfterClose;
   return (
     <ContextIsolator form space>
-      <ZIndexContext.Provider value={contextZIndex}>
+      <OverlayLayerProvider session={contextZIndex}>
         <Dialog
           width={numWidth}
           {...restProps}
@@ -267,7 +270,9 @@ const Modal: React.FC<ModalProps> = (props) => {
           rootClassName={clsx(hashId, rootClassName, cssVarCls, rootCls, dialogClassNames.root)}
           rootStyle={dialogStyles.root}
           footer={dialogFooter}
-          visible={open}
+          visible={open && layer.allowed}
+          afterOpenChange={visible => { if (!visible && (closingGeneration !== contextZIndex.generation || contextZIndex.options.open)) return; layer.afterOpenChange(visible, closingGeneration); props.afterOpenChange?.(visible); }}
+          afterClose={() => { if (closingGeneration !== contextZIndex.generation || contextZIndex.options.open) return; layer.release(closingGeneration); props.afterClose?.(); }}
           mousePosition={customizeMousePosition ?? mousePosition}
           onClose={handleCancel as DialogProps['onClose']}
           closable={mergedClosable}
@@ -288,8 +293,8 @@ const Modal: React.FC<ModalProps> = (props) => {
           destroyOnHidden={destroyOnHidden}
           modalRender={mergedModalRender}
           // Focusable
-          focusTriggerAfterClose={mergedFocusable.focusTriggerAfterClose}
-          focusTrap={mergedFocusable.trap}
+          focusTriggerAfterClose={false}
+          focusTrap={false}
         >
           {loading ? (
             <Skeleton
@@ -302,7 +307,7 @@ const Modal: React.FC<ModalProps> = (props) => {
             semanticContent
           )}
         </Dialog>
-      </ZIndexContext.Provider>
+      </OverlayLayerProvider>
     </ContextIsolator>
   );
 };

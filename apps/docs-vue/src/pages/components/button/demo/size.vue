@@ -12,7 +12,7 @@ If a large or small button is desired, set the `size` property to either `large`
 
 <script setup lang="ts">
 import { Download } from '@lucide/vue'
-import type { SizeType } from '@sue/design-web-vue'
+import type { SizeType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 

@@ -14,7 +14,7 @@ Sue Design has 3 types of Tabs for different situations.
 Default activate first tab.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   {
@@ -43,7 +43,7 @@ const items: TabsProps['items'] = [
 Disabled a tab.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   {
@@ -73,7 +73,7 @@ const items: TabsProps['items'] = [
 Centered tabs.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = Array.from({ length: 3 }).map((_, i) => {
   const id = String(i + 1)
@@ -94,7 +94,7 @@ The Tab with Icon.
 ```vue
 <script setup lang="ts">
 import { MonitorSmartphone, Smartphone } from '@lucide/vue'
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -119,7 +119,7 @@ const items: TabsProps['items'] = icons.map((Icon, i) => {
 Set `indicator` prop to custom indicator size and align.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const items: TabsProps['items'] = [
@@ -206,7 +206,7 @@ const activeKey = ref('0')
 You can add extra actions to the right or left or even both side of Tabs.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 import { computed, h, ref, resolveComponent } from 'vue'
 
 type PositionType = 'left' | 'right'
@@ -434,7 +434,7 @@ const items: TabItem[] = Array.from({ length: 3 }).map((_, i) => {
 Another type of Tabs, which doesn't support vertical mode.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 function onChange(key: string) {
   console.log(key)
@@ -607,7 +607,7 @@ function onEdit(targetKey: string | MouseEvent | KeyboardEvent, action: 'add' | 
 Use `renderTabBar` with a sticky container to pin the tab bar.
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface TabItem {
@@ -648,7 +648,7 @@ const activeKey = ref('1')
 Use `renderTabBar` with drag support to reorder tabs.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type TabItem = NonNullable<TabsProps['items']>[number]
@@ -734,7 +734,7 @@ function handleDrop(overKey: string, event: DragEvent) {
 You can customize the [semantic dom](#semantic-dom) style of Tabs by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   { key: '1', label: 'Tab 1', content: 'Content of Tab Pane 1' },

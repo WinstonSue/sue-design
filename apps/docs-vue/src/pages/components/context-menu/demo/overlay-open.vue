@@ -7,8 +7,8 @@ The default is to close the menu when you click on menu items, this feature can 
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const open = ref(false)

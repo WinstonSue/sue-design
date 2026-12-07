@@ -1,6 +1,6 @@
 import React from 'react';
-import { Checkbox } from '@sue/design-web-react';
-import type { CheckboxProps } from '@sue/design-web-react';
+import { Checkbox } from '@w-sue/design-web-react';
+import type { CheckboxProps } from '@w-sue/design-web-react';
 
 const onChange: CheckboxProps['onChange'] = (e) => {
   console.log(`checked = ${e.target.checked}`);

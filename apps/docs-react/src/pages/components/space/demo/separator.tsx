@@ -1,5 +1,5 @@
 import React from 'react';
-import { Divider, Space } from '@sue/design-web-react';
+import { Divider, Space } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
 
 const App: React.FC = () => (

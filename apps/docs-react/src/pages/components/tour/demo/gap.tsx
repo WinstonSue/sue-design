@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
-import { Button, Col, Row, Slider, Space, Tour } from '@sue/design-web-react';
+import { Button, Col, Row, Slider, Space, Tour } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
-import type { TourProps } from '@sue/design-web-react';
+import type { TourProps } from '@w-sue/design-web-react';
 
 const { Text } = Typography;
 

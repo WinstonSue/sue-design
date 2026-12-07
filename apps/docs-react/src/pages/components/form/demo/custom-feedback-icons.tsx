@@ -1,7 +1,7 @@
 import { Bell, SquareX } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Form, Input, Mentions, Tooltip } from '@sue/design-web-react';
+import { Button, Form, Input, Mentions, Tooltip } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 import uniqueId from 'lodash/uniqueId';
 

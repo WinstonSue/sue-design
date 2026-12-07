@@ -1,7 +1,7 @@
 import { Hexagon } from 'lucide-react'
 import React from 'react';
 ;
-import { Avatar } from '@sue/design-web-react';
+import { Avatar } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Avatar

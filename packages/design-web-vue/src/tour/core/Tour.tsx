@@ -2,6 +2,7 @@ import type { TriggerRef } from '../../tooltip/trigger'
 import type { CSSProperties } from 'vue'
 import type { TourProps, TourStepInfo } from './interface'
 import { Trigger } from '../../tooltip/trigger'
+import { useOverlayLayer } from '../../_util/overlayLayer'
 import { clsx } from '../../_util/core'
 import { computed, defineComponent, nextTick, onBeforeUnmount, shallowRef, unref, watch } from 'vue'
 import { useClosable } from './hooks/useClosable'
@@ -183,6 +184,13 @@ const Tour = defineComponent<TourProps>(
       }
     }
 
+    const layer = useOverlayLayer({
+      kind: 'scope',
+      open: mergedOpen,
+      zIndex: computed(() => props.zIndex),
+      onEscape: event => handleEscClose({ top: true, event }),
+    })
+
     const isEditableTarget = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement
       if (!target)
@@ -246,7 +254,7 @@ const Tour = defineComponent<TourProps>(
         renderPanel,
         rootClassName,
         animated,
-        zIndex = 1001,
+        zIndex: _zIndex,
         getPopupContainer,
         className,
         style,
@@ -325,7 +333,7 @@ const Tour = defineComponent<TourProps>(
             getPopupContainer={getPopupContainer}
             styles={styles}
             classNames={classNames}
-            zIndex={zIndex}
+            zIndex={layer.zIndex.value}
             prefixCls={prefixCls.value}
             pos={posInfo.value as any}
             showMask={mergedShowMask}
@@ -350,7 +358,8 @@ const Tour = defineComponent<TourProps>(
             popup={popupElement}
             forceRender={false}
             autoDestroy
-            zIndex={zIndex}
+            zIndex={layer.zIndex.value}
+            overlayLayer={layer}
             arrow={!!mergedArrow.value}
             onPopupAlign={onPopupAlign}
           >

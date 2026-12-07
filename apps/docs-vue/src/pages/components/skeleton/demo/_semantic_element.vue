@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { SegmentedOptions } from '@sue/design-web-vue'
+import type { SegmentedOptions } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

@@ -1,4 +1,4 @@
-import type { CSSInterpolation, CSSObject } from '@sue/cssinjs'
+import type { CSSInterpolation, CSSObject } from '@w-sue/cssinjs'
 
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 import { genStyleHooks, mergeToken } from '../../theme/internal'

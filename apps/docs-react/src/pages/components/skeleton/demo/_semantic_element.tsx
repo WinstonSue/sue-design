@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Divider, Flex, Segmented, Skeleton } from '@sue/design-web-react';
+import { Divider, Flex, Segmented, Skeleton } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

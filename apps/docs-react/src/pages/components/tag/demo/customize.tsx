@@ -1,7 +1,7 @@
 import { CircleX } from 'lucide-react'
 import React from 'react';
 ;
-import { Flex, Tag } from '@sue/design-web-react';
+import { Flex, Tag } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex gap="small" align="center" wrap>

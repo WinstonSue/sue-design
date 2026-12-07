@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
-import type { GetProp, TableProps } from '@sue/design-web-react';
-import { Table } from '@sue/design-web-react';
-import type { SorterResult } from '@sue/design-web-react/table/interface';
+import type { GetProp, TableProps } from '@w-sue/design-web-react';
+import { Table } from '@w-sue/design-web-react';
+import type { SorterResult } from '@w-sue/design-web-react/table/interface';
 
 type ColumnsType<T extends object = object> = TableProps<T>['columns'];
 

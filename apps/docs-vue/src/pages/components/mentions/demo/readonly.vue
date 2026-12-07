@@ -7,7 +7,7 @@ Configure `disabled` and `readOnly`.
 </docs>
 
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = ['afc163', 'zombiej', 'yesmeck'].map(value => ({
   value,

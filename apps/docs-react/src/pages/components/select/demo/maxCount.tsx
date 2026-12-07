@@ -1,7 +1,7 @@
 import { ChevronDown } from 'lucide-react'
 import React from 'react';
 ;
-import { Select } from '@sue/design-web-react';
+import { Select } from '@w-sue/design-web-react';
 
 const MAX_COUNT = 3;
 

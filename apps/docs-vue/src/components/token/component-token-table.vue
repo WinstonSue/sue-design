@@ -1,7 +1,7 @@
 <script setup lang="ts">
 
 import { ChevronRight, CircleHelp, Link as LinkIcon } from '@lucide/vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 import { useLocale } from '@/composables/use-locale'
 import tokenMetaRes from '../../assets/token-meta.json'

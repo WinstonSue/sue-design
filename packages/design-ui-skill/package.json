@@ -1,33 +1,33 @@
 {
-  "name": "@sue/design-ui-skill",
-  "version": "0.1.0",
-  "description": "Sue Design 设计稿生成 skill：基于 design-spec 生成 Figma 设计稿",
+  "name": "@w-sue/design-ui-skill",
+  "version": "0.3.0",
+  "description": "Design document, semantic component and token skills",
   "type": "module",
   "bin": {
     "design-ui-skill": "./bin/install.mjs",
     "sue-design-ui-skill": "./bin/install.mjs"
   },
-  "exports": {
-    ".": {
-      "types": "./skill-assets/index.ts",
-      "import": "./skill-assets/index.ts",
-      "default": "./skill-assets/index.ts"
-    }
-  },
   "scripts": {
-    "build": "npm run skill:aggregate",
-    "prepack": "npm run build",
-    "skill:aggregate": "node ../design-web-skill/scripts/aggregate-skill.mjs --package-root . --input skill --output dist/design-ui-skill --resource ../design-spec/spec-assets:references/design-spec --resource skill-assets:references/skill-assets --rewrite packages/design-spec/spec-assets=references/design-spec --rewrite packages/design-ui-skill/skill-assets=references/skill-assets",
-    "skill:validate": "node scripts/validate-figma-render-rules.mjs",
-    "typecheck": "tsc --noEmit"
+    "build": "pnpm run skill:aggregate",
+    "prepack": "pnpm run build",
+    "skill:aggregate": "node ../../scripts/agent/build-skills.mjs --package design-ui-skill",
+    "skill:validate": "node ../../scripts/agent/validate-skills.mjs"
   },
   "files": [
     "bin",
-    "dist",
-    "skill-assets"
+    "dist"
   ],
   "devDependencies": {
     "tsx": "^4.19.2",
     "typescript": "^5.4.5"
+  },
+  "skills": [
+    "./dist/sue-design-ui",
+    "./dist/sue-design-ui-tokens",
+    "./dist/sue-design-ui-components"
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
   }
 }

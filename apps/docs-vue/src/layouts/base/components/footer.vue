@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { FastColor } from '@ant-design/fast-color'
-import { theme } from '@sue/design-web-vue'
-import getAlphaColor from '@sue/design-web-vue/theme/util/getAlphaColor'
+import { theme } from '@w-sue/design-web-vue'
+import getAlphaColor from '@w-sue/design-web-vue/theme/util/getAlphaColor'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'
 import { shouldShowBeian } from '@/utils/beian'

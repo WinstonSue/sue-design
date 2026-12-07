@@ -85,7 +85,7 @@ const InternalPreviewGroup: React.FC<PreviewGroupProps> = ({
     [direction],
   );
 
-  const mergedPreview = useMergedPreviewConfig(
+  const [mergedPreview] = useMergedPreviewConfig(
     // Preview config
     previewConfig,
     contextPreviewConfig,

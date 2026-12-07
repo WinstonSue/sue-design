@@ -7,7 +7,7 @@ The default width (or height) of Drawer is `378px`, and there is a preset large 
 </docs>
 
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)

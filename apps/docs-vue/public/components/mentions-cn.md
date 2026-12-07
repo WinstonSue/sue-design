@@ -10,7 +10,7 @@
 基本使用。
 ```vue
 <script setup lang="ts">
-import type { MentionsOptionProps } from '@sue/design-web-vue'
+import type { MentionsOptionProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const value = ref<string>('@afc163')
@@ -73,7 +73,7 @@ Mentions 形态变体，可选 `outlined` `filled` `borderless` `underlined` 四
 匹配内容列表为异步返回时。
 ```vue
 <script setup lang="ts">
-import type { MentionsOptionProps } from '@sue/design-web-vue'
+import type { MentionsOptionProps } from '@w-sue/design-web-vue'
 import { debounce } from 'es-toolkit'
 import { computed, shallowRef } from 'vue'
 
@@ -176,8 +176,8 @@ function handleSearch(search: string) {
 受控模式，例如配合 Form 使用。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
-import { Mentions } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
+import { Mentions } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const model = reactive({
@@ -259,7 +259,7 @@ async function checkMention(_rule: any, value: string) {
 通过 `prefix` 属性自定义触发字符。默认为 `@`, 可以定义为数组。
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits } from '@sue/design-web-vue'
+import type { MentionsEmits } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const mockData = {
@@ -299,7 +299,7 @@ const options = computed(() => {
 通过 `disabled` 属性设置是否生效。通过 `readOnly` 属性设置是否只读。
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = ['afc163', 'zombiej', 'yesmeck'].map(value => ({
   value,
@@ -329,7 +329,7 @@ const options: MentionsProps['options'] = ['afc163', 'zombiej', 'yesmeck'].map(v
 向上展开建议。
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -377,7 +377,7 @@ const customAllowClear = {
 自适应内容高度。
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -403,7 +403,7 @@ const options: MentionsProps['options'] = [
 使用 `status` 为 Mentions 添加状态。可选 `error` 或者 `warning`。
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits, MentionsProps } from '@sue/design-web-vue'
+import type { MentionsEmits, MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -452,7 +452,7 @@ const handleSelect: MentionsEmits['select'] = (option) => {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Mentions 的[语义化结构](#semantic-dom)样式，例如设置文本框可缩放。
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   { value: 'afc163', label: 'afc163' },
@@ -519,7 +519,7 @@ const stylesFn: MentionsProps['styles'] = ({ props }) => {
 autoSize debug
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits, MentionsProps } from '@sue/design-web-vue'
+import type { MentionsEmits, MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {

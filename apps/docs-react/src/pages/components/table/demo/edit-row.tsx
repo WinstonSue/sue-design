@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import type { TableColumnsType } from '@sue/design-web-react';
+import type { TableColumnsType } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
-import { Form, Input, InputNumber, Popconfirm, Table } from '@sue/design-web-react';
+import { Form, Input, InputNumber, Popconfirm, Table } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles((props) => {

@@ -204,8 +204,8 @@ function onChange(checkedValues: any[]) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Checkbox 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { CheckboxProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { CheckboxProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const checked = ref(true)

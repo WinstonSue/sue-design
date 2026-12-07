@@ -13,8 +13,8 @@ Top-bottom structure is conformed with the top-bottom viewing habit, it's a clas
 </docs>
 
 <script setup lang="ts">
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()

@@ -46,7 +46,7 @@
 注意：配置后 `getContainer`、`arrow` 等属性将会失效。
 
 ```tsx
-import { Button, ConfigProvider, Space, Tooltip } from '@sue/design-web-react';
+import { Button, ConfigProvider, Space, Tooltip } from '@w-sue/design-web-react';
 
 export default () => (
   <ConfigProvider

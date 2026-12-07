@@ -7,8 +7,8 @@ Use `expandedRowOffset` to customize the offset of the expanded sub-table column
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number

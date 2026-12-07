@@ -139,7 +139,7 @@ const items = [
 嵌套折叠面板。
 ```vue
 <script setup lang="ts">
-import { Collapse } from '@sue/design-web-vue'
+import { Collapse } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const text = `
@@ -220,9 +220,9 @@ const items = [
 ```vue
 <script setup lang="ts">
 import { ChevronRight } from '@lucide/vue'
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, h } from 'vue'
 
 const text = `
@@ -348,7 +348,7 @@ function onChange(key: string[]) {
 ```vue
 <script setup lang="ts">
 import { Settings } from '@lucide/vue'
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -506,7 +506,7 @@ const disabledItems = [
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Collapse 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const text

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Splitter } from '@sue/design-web-react';
-import type { SplitterProps } from '@sue/design-web-react';
+import { Splitter } from '@w-sue/design-web-react';
+import type { SplitterProps } from '@w-sue/design-web-react';
 
 import SemanticPreview from '@/components/SemanticPreview';
 import useLocale from '@/hooks/useLocale';

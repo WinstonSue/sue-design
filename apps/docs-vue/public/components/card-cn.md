@@ -350,9 +350,9 @@ import { Ellipsis, Pencil, Settings } from '@lucide/vue'
 ```vue
 <script setup lang="ts">
 import { Heart, Pencil, Share2 } from '@lucide/vue'
-import type { CardProps } from '@sue/design-web-vue'
+import type { CardProps } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const { token } = theme.useToken()

@@ -1,8 +1,8 @@
 import { Info } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Button, Form, Input, Radio, Tag } from '@sue/design-web-react';
-import type { FormProps } from '@sue/design-web-react';
+import { Button, Form, Input, Radio, Tag } from '@w-sue/design-web-react';
+import type { FormProps } from '@w-sue/design-web-react';
 
 type RequiredMark = boolean | 'optional' | 'customize';
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mentions } from '@sue/design-web-react';
+import { Mentions } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Mentions

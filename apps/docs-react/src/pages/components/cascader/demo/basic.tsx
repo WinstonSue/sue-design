@@ -1,7 +1,7 @@
 import React from 'react';
-import type { CascaderProps } from '@sue/design-web-react';
-import { Cascader } from '@sue/design-web-react';
-import type { HTMLAriaDataAttributes } from '@sue/design-web-react/_util/aria-data-attrs';
+import type { CascaderProps } from '@w-sue/design-web-react';
+import { Cascader } from '@w-sue/design-web-react';
+import type { HTMLAriaDataAttributes } from '@w-sue/design-web-react/_util/aria-data-attrs';
 
 type Option = {
   value: string;

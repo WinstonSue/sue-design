@@ -23,13 +23,13 @@ Open the browser at http://localhost:3000/. if you see the NEXT logo, it is cons
 
 Now we install `Sue Design` from yarn or npm or pnpm or bun.
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @w-sue/design-web-react --save' yarn='$ yarn add @w-sue/design-web-react' pnpm='$ pnpm install @w-sue/design-web-react --save' bun='$ bun add @w-sue/design-web-react'></InstallDependencies>
 
 Modify `src/app/page.tsx`, import Button component from `Sue Design`.
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 const Home = () => (
   <div className="App">
@@ -140,7 +140,7 @@ export default MyDocument;
 
 ```ts
 // theme/themeConfig.ts
-import type { ThemeConfig } from '@sue/design-web-react';
+import type { ThemeConfig } from '@w-sue/design-web-react';
 
 const theme: ThemeConfig = {
   token: {
@@ -156,7 +156,7 @@ export default theme;
 
 ```tsx
 import React from 'react';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 import type { AppProps } from 'next/app';
 
 import theme from './theme/themeConfig';
@@ -174,7 +174,7 @@ export default App;
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 const Home = () => (
   <div className="App">

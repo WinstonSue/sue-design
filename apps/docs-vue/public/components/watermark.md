@@ -38,7 +38,7 @@ Specify the image address via `image`. To ensure that the image is high definiti
 Preview the watermark effect by configuring custom parameters.
 ```vue
 <script setup lang="ts">
-import type { ColorValueType, WatermarkProps } from '@sue/design-web-vue'
+import type { ColorValueType, WatermarkProps } from '@w-sue/design-web-vue'
 import { computed, reactive } from 'vue'
 
 const formState = reactive({

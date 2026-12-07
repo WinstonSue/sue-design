@@ -1,7 +1,7 @@
 {
-  "name": "@sue/design-web-scenarios",
-  "version": "0.0.6",
-  "description": "Sue Design Web 场景实现 skill：指导使用 @sue/design-web-vue 或 @sue/design-web-react 编写企业级页面",
+  "name": "@w-sue/design-web-scenarios",
+  "version": "0.3.0",
+  "description": "Sue Design Web 场景实现 skill：指导使用 @w-sue/design-web-vue 或 @w-sue/design-web-react 编写企业级页面",
   "type": "module",
   "bin": {
     "design-web-scenarios": "./bin/install.mjs",
@@ -18,10 +18,10 @@
     }
   },
   "scripts": {
-    "build": "npm run skill:aggregate",
+    "build": "pnpm run skill:aggregate",
     "prepack": "npm run build",
-    "skill:aggregate": "node ../design-web-skill/scripts/aggregate-skill.mjs --package-root . --input skill --output dist/design-web-scenarios",
-    "skill:validate": "npm run typecheck && node scripts/validate-skill.mjs",
+    "skill:aggregate": "node ../../scripts/agent/build-skills.mjs --package design-web-scenarios",
+    "skill:validate": "node ../../scripts/agent/validate-skills.mjs && node scripts/validate-skill.mjs",
     "typecheck": "tsc --noEmit"
   },
   "files": [
@@ -30,15 +30,19 @@
     "src"
   ],
   "peerDependencies": {
-    "@sue/design-web-react": "workspace:>=0.0.3-beta.1",
-    "@sue/design-web-vue": "workspace:>=0.0.3-beta.1"
+    "@w-sue/design-web-react": ">=0.0.3-beta.1",
+    "@w-sue/design-web-vue": ">=0.0.3-beta.1"
   },
   "peerDependenciesMeta": {
-    "@sue/design-web-react": {
+    "@w-sue/design-web-react": {
       "optional": true
     },
-    "@sue/design-web-vue": {
+    "@w-sue/design-web-vue": {
       "optional": true
     }
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
   }
 }

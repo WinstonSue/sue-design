@@ -720,14 +720,6 @@ export const BaseSelect = defineComponent<
       // ========================== Custom Input ==========================
       // Only works in `combobox`
       const customizeInputElement = (mode.value === 'combobox' && typeof getInputElement.value === 'function' && getInputElement.value()) || null
-      // Used for raw custom input trigger
-      let onTriggerVisibleChange: ((newOpen: boolean) => void) | undefined
-      if (mergedComponents.value?.root) {
-        onTriggerVisibleChange = (newOpen: boolean) => {
-          triggerOpen(newOpen)
-        }
-      }
-
       // ============================= Suffix =============================
       const mergedSuffixIconFn = () => {
         const nextSuffix = props.suffix
@@ -823,7 +815,8 @@ export const BaseSelect = defineComponent<
           builtinPlacements={builtinPlacements}
           getPopupContainer={getPopupContainer}
           empty={emptyOptions}
-          onPopupVisibleChange={onTriggerVisibleChange}
+          openOnTriggerClick={!!mergedComponents.value?.root}
+          onOpenChange={triggerOpen}
           onPopupMouseEnter={onPopupMouseEnter}
           onPopupMouseDown={onInternalMouseDown}
           onPopupBlur={onRootBlur}

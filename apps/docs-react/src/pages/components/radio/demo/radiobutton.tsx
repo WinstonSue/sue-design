@@ -1,6 +1,6 @@
 import React from 'react';
-import type { RadioChangeEvent } from '@sue/design-web-react';
-import { Flex, Radio } from '@sue/design-web-react';
+import type { RadioChangeEvent } from '@w-sue/design-web-react';
+import { Flex, Radio } from '@w-sue/design-web-react';
 
 const onChange = (e: RadioChangeEvent) => {
   console.log(`radio checked:${e.target.value}`);

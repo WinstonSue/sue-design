@@ -1,5 +1,5 @@
 import React from 'react';
-import { Divider } from '@sue/design-web-react';
+import { Divider } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <>

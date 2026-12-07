@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
-import { Input, Tree } from '@sue/design-web-react';
-import type { TreeDataNode } from '@sue/design-web-react';
+import { Input, Tree } from '@w-sue/design-web-react';
+import type { TreeDataNode } from '@w-sue/design-web-react';
 
 const { Search } = Input;
 

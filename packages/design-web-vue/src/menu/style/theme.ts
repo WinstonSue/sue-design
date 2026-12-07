@@ -1,7 +1,7 @@
-import type { CSSInterpolation } from '@sue/cssinjs'
+import type { CSSInterpolation } from '@w-sue/cssinjs'
 import type { MenuToken } from '.'
 
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { genFocusOutline } from '../../style'
 
 const accessibilityFocus = (token: MenuToken) => genFocusOutline(token)

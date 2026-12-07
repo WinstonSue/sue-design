@@ -1,7 +1,7 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { genFocusOutline, genFocusStyle, resetComponent, resetLucideSvg, textEllipsis } from '../../style'
 import { slideDownIn, slideDownOut, slideUpIn, slideUpOut } from '../../style/motion'
 import { genStyleHooks, mergeToken } from '../../theme/internal'

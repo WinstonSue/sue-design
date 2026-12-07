@@ -25,7 +25,7 @@
 通过 `color` 配置单色字符串或渐变停靠点数组，可以为流光指定主题。`percent` 使用 `0 ~ 100` 的输入区间，组件内部会自动为尾部透明过渡预留空间。
 ```vue
 <script setup lang="ts">
-import type { BorderBeamGradient } from '@sue/design-web-vue'
+import type { BorderBeamGradient } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface Preset {

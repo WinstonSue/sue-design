@@ -1,8 +1,9 @@
 import { FastColor } from '@ant-design/fast-color';
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { CSSProperties } from 'vue'
 import type { FullToken, GenStyleFn, GetDefaultToken, PresetColorKey } from '../../theme/internal'
 
+import { getPrimaryButtonBackgrounds } from '../../../../design-web-shared/src/primaryButtonBackgrounds'
 import { AggregationColor } from '../../color-picker/color'
 import { isBright } from '../../color-picker/components/ColorPresets'
 import { PresetColors } from '../../theme/interface'
@@ -40,6 +41,21 @@ export interface ComponentToken {
    * @descEN Text color of primary button
    */
   primaryColor: string
+  /**
+   * @desc 实心主按钮背景色
+   * @descEN Background color of the solid primary button
+   */
+  primaryBg: string
+  /**
+   * @desc 实心主按钮悬停背景色
+   * @descEN Background color of the solid primary button on hover
+   */
+  primaryHoverBg: string
+  /**
+   * @desc 实心主按钮按下背景色
+   * @descEN Background color of the solid primary button while pressed
+   */
+  primaryActiveBg: string
   /**
    * @desc 默认按钮文本颜色
    * @descEN Text color of default button
@@ -267,6 +283,7 @@ export const prepareComponentToken: GetDefaultToken<'Button'> = (token) => {
     primaryShadow: 'none',
     dangerShadow: 'none',
     primaryColor: token.colorTextLightSolid,
+    ...getPrimaryButtonBackgrounds(token),
     dangerColor: token.colorTextLightSolid,
     defaultGhostColor: token.colorBgContainer,
     ghostBg: 'transparent',

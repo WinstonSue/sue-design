@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { Button, Divider, InputNumber, notification, Space, Switch } from '@sue/design-web-react';
+import { Button, Divider, InputNumber, notification, Space, Switch } from '@w-sue/design-web-react';
 
 const Context = React.createContext({ name: 'Default' });
 

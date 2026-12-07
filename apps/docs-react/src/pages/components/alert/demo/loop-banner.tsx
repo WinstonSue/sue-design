@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert } from '@sue/design-web-react';
+import { Alert } from '@w-sue/design-web-react';
 import Marquee from 'react-fast-marquee';
 
 const App: React.FC = () => (

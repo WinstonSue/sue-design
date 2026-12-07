@@ -17,7 +17,6 @@ import type { AdjustOverflow, PlacementsConfig } from '../_util/placements';
 import getPlacements from '../_util/placements';
 import { cloneElement, isFragment } from '../_util/reactNode';
 import type { LiteralUnion } from '../_util/type';
-import ZIndexContext from '../_util/zindexContext';
 import { useComponentConfig } from '../config-provider/context';
 import useCSSVarCls from '../config-provider/hooks/useCSSVarCls';
 import TableMeasureRowContext from '../table/TableMeasureRowContext';
@@ -219,7 +218,8 @@ const InternalTooltip = React.forwardRef<TooltipRef, InternalTooltipProps>((prop
 
   const noTitle = !title && !overlay && title !== 0; // overlay for old version compatibility
 
-  const onInternalOpenChange = (vis: boolean) => {
+  const onInternalOpenChange = (vis: boolean): void => {
+    if (vis) layer.session.setSuspended(false);
     setOpen(noTitle ? false : vis);
     if (!noTitle && onOpenChange) {
       onOpenChange(vis);
@@ -309,7 +309,8 @@ const InternalTooltip = React.forwardRef<TooltipRef, InternalTooltipProps>((prop
   );
 
   // ============================ zIndex ============================
-  const [zIndex, contextZIndex] = useZIndex('Tooltip', restProps.zIndex);
+  const [zIndex, contextZIndex, layer] = useZIndex('Tooltip', restProps.zIndex ?? mergedStyles.root?.zIndex as number, !!tempOpen, () => onInternalOpenChange(false));
+  const closingGeneration = contextZIndex.generation;
 
   const containerStyle: React.CSSProperties = {
     ...mergedStyles.container,
@@ -343,10 +344,10 @@ const InternalTooltip = React.forwardRef<TooltipRef, InternalTooltipProps>((prop
         arrow: mergedStyles.arrow,
       }}
       ref={tooltipRef}
-      overlay={memoOverlayWrapper}
-      visible={tempOpen}
+      overlay={layer.wrapPopup(memoOverlayWrapper)}
+      visible={tempOpen && layer.allowed}
       onVisibleChange={onInternalOpenChange}
-      afterVisibleChange={afterOpenChange}
+      afterVisibleChange={visible => { if (!visible && (closingGeneration !== contextZIndex.generation || contextZIndex.options.open)) return; layer.afterOpenChange(visible, closingGeneration); afterOpenChange?.(visible); }}
       arrowContent={<span className={`${prefixCls}-arrow-content`} />}
       motion={{
         motionName: getTransitionName(
@@ -365,7 +366,7 @@ const InternalTooltip = React.forwardRef<TooltipRef, InternalTooltipProps>((prop
     </RcTooltip>
   );
 
-  return <ZIndexContext.Provider value={contextZIndex}>{content}</ZIndexContext.Provider>;
+  return content;
 });
 
 type CompoundedComponent = typeof InternalTooltip & {

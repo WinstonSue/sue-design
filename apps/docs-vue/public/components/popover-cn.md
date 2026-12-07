@@ -137,7 +137,7 @@ const buttonWidth = 80
 通过 `arrow` 属性隐藏箭头。
 ```vue
 <script setup lang="ts">
-import type { PopoverProps } from '@sue/design-web-vue'
+import type { PopoverProps } from '@w-sue/design-web-vue'
 import { computed, h, shallowRef } from 'vue'
 
 const buttonWidth = shallowRef(80)
@@ -332,8 +332,8 @@ function handleClickChange(value: boolean) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Popover 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { PopoverProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { PopoverProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

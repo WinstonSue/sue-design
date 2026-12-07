@@ -46,7 +46,7 @@ Through the `type` syntactic sugar, use the preset button styles: `primary` butt
 You can set the `color` and `variant` attributes at the same time can derive more variant buttons.
 ```vue
 <script setup lang="ts">
-import { useResponsive } from '@sue/design-web-vue'
+import { useResponsive } from '@w-sue/design-web-vue'
 
 const { xl } = useResponsive()
 </script>
@@ -602,7 +602,7 @@ If a large or small button is desired, set the `size` property to either `large`
 ```vue
 <script setup lang="ts">
 import { Download } from '@lucide/vue'
-import type { SizeType } from '@sue/design-web-vue'
+import type { SizeType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -745,7 +745,7 @@ If you need several buttons, we recommend that you use 1 primary button + n seco
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { MenuEmits } from '@sue/design-web-vue'
+import type { MenuEmits } from '@w-sue/design-web-vue'
 
 const onMenuClick: MenuEmits['click'] = (e) => {
   console.log('click', e)
@@ -844,8 +844,8 @@ import { Hexagon } from '@lucide/vue'
 You can customize the [semantic dom](#semantic-dom) style of Button by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { ButtonProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { ButtonProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

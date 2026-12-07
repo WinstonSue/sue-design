@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { ColorPicker } from '@sue/design-web-react';
-import type { ColorPickerProps, GetProp } from '@sue/design-web-react';
+import { ColorPicker } from '@w-sue/design-web-react';
+import type { ColorPickerProps, GetProp } from '@w-sue/design-web-react';
 
 const { _InternalPanelDoNotUseOrYouWillBeFired: PureRenderColorPicker } = ColorPicker;
 

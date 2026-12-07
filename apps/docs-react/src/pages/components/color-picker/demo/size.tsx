@@ -1,5 +1,5 @@
 import React from 'react';
-import { ColorPicker, Space } from '@sue/design-web-react';
+import { ColorPicker, Space } from '@w-sue/design-web-react';
 
 const Demo = () => (
   <Space>

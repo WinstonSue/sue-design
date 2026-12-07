@@ -1,8 +1,8 @@
 import { House, User } from 'lucide-react'
 import React from 'react';
 ;
-import { Breadcrumb } from '@sue/design-web-react';
-import type { BreadcrumbProps } from '@sue/design-web-react';
+import { Breadcrumb } from '@w-sue/design-web-react';
+import type { BreadcrumbProps } from '@w-sue/design-web-react';
 
 import SemanticPreview from '@/components/SemanticPreview';
 import useLocale from '@/hooks/useLocale';

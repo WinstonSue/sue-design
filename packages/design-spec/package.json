@@ -1,6 +1,6 @@
 {
-  "name": "@sue/design-spec",
-  "version": "0.2.0",
+  "name": "@w-sue/design-spec",
+  "version": "0.3.0",
   "description": "Sue Design 规范资产包：中立设计规范、语义组件与 token 资产",
   "type": "module",
   "exports": {
@@ -34,5 +34,9 @@
     "tsdown": "0.15.12",
     "tsx": "^4.19.2",
     "typescript": "^5.4.5"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
   }
 }

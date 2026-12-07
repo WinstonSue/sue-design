@@ -1,7 +1,7 @@
 import { Smile } from 'lucide-react'
 import React from 'react';
 ;
-import { DatePicker, Flex, Segmented } from '@sue/design-web-react';
+import { DatePicker, Flex, Segmented } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

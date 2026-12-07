@@ -7,7 +7,7 @@ Table with editable cells.
 </docs>
 
 <script setup lang="ts">
-import type { TableDataIndex, TableProps } from '@sue/design-web-vue'
+import type { TableDataIndex, TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {

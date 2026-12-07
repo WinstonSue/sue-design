@@ -1,5 +1,5 @@
 import React from 'react';
-import { DatePicker, Flex } from '@sue/design-web-react';
+import { DatePicker, Flex } from '@w-sue/design-web-react';
 
 const { RangePicker } = DatePicker;
 

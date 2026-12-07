@@ -220,18 +220,22 @@ describe('spin', () => {
 
   // ===================== fullscreen =====================
 
-  it('should apply fullscreen class', () => {
+  it('should apply fullscreen class', async () => {
     const wrapper = mount(Spin, {
       props: { fullscreen: true },
     })
-    expect(wrapper.find(`.${prefixCls}`).classes()).toContain(`${prefixCls}-fullscreen`)
+    await nextTick()
+    expect(document.body.querySelector(`.${prefixCls}`)?.classList).toContain(`${prefixCls}-fullscreen`)
+    wrapper.unmount()
   })
 
-  it('fullscreen should render section wrapper', () => {
+  it('fullscreen should render section wrapper', async () => {
     const wrapper = mount(Spin, {
       props: { fullscreen: true },
     })
-    expect(wrapper.find(`.${prefixCls}-section`).exists()).toBe(true)
+    await nextTick()
+    expect(document.body.querySelector(`.${prefixCls}-section`)).not.toBeNull()
+    wrapper.unmount()
   })
 
   // ===================== full =====================
@@ -481,13 +485,15 @@ describe('spin', () => {
         default: () => h('div', 'Content'),
       },
     })
-    expect(wrapper.html()).toMatchSnapshot()
+    expect(wrapper.get(`.${prefixCls}`).html()).toMatchSnapshot()
   })
 
-  it('should match snapshot (fullscreen)', () => {
+  it('should match snapshot (fullscreen)', async () => {
     const wrapper = mount(Spin, {
       props: { fullscreen: true },
     })
-    expect(wrapper.html()).toMatchSnapshot()
+    await nextTick()
+    expect(document.body.querySelector(`.${prefixCls}-fullscreen`)).toMatchSnapshot()
+    wrapper.unmount()
   })
 })

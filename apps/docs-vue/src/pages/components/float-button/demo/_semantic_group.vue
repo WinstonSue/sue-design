@@ -1,7 +1,7 @@
 <script setup lang="ts">
 
 import { Bell, Bug, Lightbulb } from '@lucide/vue'
-import { FloatButton } from '@sue/design-web-vue'
+import { FloatButton } from '@w-sue/design-web-vue'
 import { computed, h } from 'vue'
 import { SemanticPreview } from '@/components/semantic'
 import { useComponentLocale } from '@/composables/use-locale'

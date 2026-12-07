@@ -1,8 +1,8 @@
 import { Volume2 } from 'lucide-react'
 import React from 'react';
 ;
-import { Input, Space } from '@sue/design-web-react';
-import type { GetProps } from '@sue/design-web-react';
+import { Input, Space } from '@w-sue/design-web-react';
+import type { GetProps } from '@w-sue/design-web-react';
 
 type SearchProps = GetProps<typeof Input.Search>;
 

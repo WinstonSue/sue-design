@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Popconfirm } from '@sue/design-web-vue'
+import { Popconfirm } from '@w-sue/design-web-vue'
 
 const InternalPopconfirm = Popconfirm._InternalPanelDoNotUseOrYouWillBeFired
 </script>

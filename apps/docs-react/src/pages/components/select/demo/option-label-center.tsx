@@ -1,5 +1,5 @@
 import React from 'react';
-import { AutoComplete, Cascader, Flex, Form, Input, Select, Space, TreeSelect } from '@sue/design-web-react';
+import { AutoComplete, Cascader, Flex, Form, Input, Select, Space, TreeSelect } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
 
 const options = [

@@ -129,7 +129,7 @@ const Image: CompositionImage<ImageProps> = (props) => {
   const previewConfig = usePreviewConfig(preview);
   const contextPreviewConfig = usePreviewConfig(contextPreview);
 
-  const mergedPreviewConfig = useMergedPreviewConfig(
+  const [mergedPreviewConfig] = useMergedPreviewConfig(
     // Preview config
     previewConfig,
     contextPreviewConfig,

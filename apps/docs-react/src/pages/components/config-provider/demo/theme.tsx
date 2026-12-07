@@ -9,8 +9,8 @@ import {
   InputNumber,
   Space,
   Switch,
-} from '@sue/design-web-react';
-import type { ColorPickerProps, GetProp } from '@sue/design-web-react';
+} from '@w-sue/design-web-react';
+import type { ColorPickerProps, GetProp } from '@w-sue/design-web-react';
 
 type Color = Extract<GetProp<ColorPickerProps, 'value'>, { cleared: any }>;
 

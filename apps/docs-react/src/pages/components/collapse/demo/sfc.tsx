@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Collapse, Tag } from '@sue/design-web-react';
+import { Collapse, Tag } from '@w-sue/design-web-react';
 
 /** Equivalent JSX usage of Vue SFC `Collapse.Panel`. */
 const App: React.FC = () => {

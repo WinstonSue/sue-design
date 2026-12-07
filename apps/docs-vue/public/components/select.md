@@ -6,6 +6,8 @@
 - Utilizing [Radio](/components/radio) is recommended when there are fewer total options (less than 5).
 - You probably need [AutoComplete](/components/auto-complete) if you're looking for an input box that can be typed or selected.
 
+- Use native `<select>` for simple single selection, especially when the system picker is useful. Use Sue `Select` for search, multiple selection, custom options, or a shared popup experience. Option count helps decide whether to display choices inline.
+
 ## Examples {#examples}
 
 <!-- prettier-ignore -->
@@ -1019,7 +1021,7 @@ const value1 = shallowRef(['a10', 'c12', 'h17', 'j19'])
 Select use [virtual scroll] which get better performance, turn off it by setting `:virtual="false"`.
 ```vue
 <script setup lang="ts">
-import type { SelectProps } from '@sue/design-web-vue'
+import type { SelectProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const options: SelectProps['options'] = []

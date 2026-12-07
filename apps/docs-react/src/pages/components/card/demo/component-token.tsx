@@ -1,7 +1,7 @@
 import { Ellipsis, Pencil, Settings } from 'lucide-react'
 import React from 'react';
 ;
-import { Card, ConfigProvider } from '@sue/design-web-react';
+import { Card, ConfigProvider } from '@w-sue/design-web-react';
 
 export default () => (
   <ConfigProvider

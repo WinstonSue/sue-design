@@ -8,7 +8,7 @@ Component Token Debug.
 
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {

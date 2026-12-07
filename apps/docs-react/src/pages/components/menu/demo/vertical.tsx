@@ -1,8 +1,8 @@
 import { LayoutGrid, Mail, Settings } from 'lucide-react'
 import React from 'react';
 ;
-import type { MenuProps } from '@sue/design-web-react';
-import { Menu } from '@sue/design-web-react';
+import type { MenuProps } from '@w-sue/design-web-react';
+import { Menu } from '@w-sue/design-web-react';
 
 type MenuItem = Required<MenuProps>['items'][number];
 

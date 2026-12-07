@@ -37,7 +37,7 @@ const val = ref(2.5)
 给评分组件加上文案展示。
 ```vue
 <script setup lang="ts">
-import type { RateProps } from '@sue/design-web-vue'
+import type { RateProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 function getDescTitle(value: number, desc: RateProps['tooltips']) {

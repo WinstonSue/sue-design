@@ -39,7 +39,7 @@ The icon should be placed in front of the text.
 ```vue
 <script lang="ts" setup>
 import { House, User } from '@lucide/vue'
-import type { BreadcrumbItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType } from '@w-sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {
@@ -72,7 +72,7 @@ const items: BreadcrumbItemType[] = [
 With route params.
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType } from '@w-sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {
@@ -163,7 +163,7 @@ const items = [
 Customize separator for each other.
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType } from '@w-sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {
@@ -245,7 +245,7 @@ const menuItems = [
 You can customize the [semantic dom](#semantic-dom) style of Breadcrumb by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbProps } from '@sue/design-web-vue'
+import type { BreadcrumbProps } from '@w-sue/design-web-vue'
 
 const classesObject = {
   root: 'demo-breadcrumb-root',
@@ -379,7 +379,7 @@ The link of Breadcrumb item targets `#` by default, you can use `itemRender` slo
 
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbProps } from '@sue/design-web-vue'
+import type { BreadcrumbProps } from '@w-sue/design-web-vue'
 import { RouterLink } from 'vue-router'
 
 const items: BreadcrumbProps['items'] = [

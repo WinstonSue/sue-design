@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Flex, Splitter, Switch } from '@sue/design-web-react';
-import type { SplitterProps } from '@sue/design-web-react';
+import { Flex, Splitter, Switch } from '@w-sue/design-web-react';
+import type { SplitterProps } from '@w-sue/design-web-react';
 
 const Desc: React.FC<Readonly<{ text?: string | number }>> = (props) => (
   <Flex justify="center" align="center" style={{ height: '100%' }}>

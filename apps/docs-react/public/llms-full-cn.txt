@@ -555,6 +555,84 @@ URL: https://www.ylib.design/llms-semantic-cn.md
 - `trigger`: 上传按钮容器，包含按钮样式、禁用状态、隐藏控制等样式
 
 ---
+Title: Agent 界面样式
+URL: https://www.ylib.design/guide/spec/agent-interfaces-cn.md
+---
+
+本指引以宿主提供的内容、当前状态和可用操作为输入。会话、运行详情和产物工作区共用下方局部模式，也可把模式嵌入普通工作台。样例可直接渲染一份固定状态。
+
+## 会话工作区 {#conversation}
+
+- 独立会话填充所属工作区。标题和输入区保留位置，消息历史占用剩余高度并独立纵向滚动。短对话的输入区也贴工作区底部。滚到底时末条消息可完整阅读。短屏及手机键盘展开时，输入框与发送操作仍可到达。用长回答实际滚动历史，检查输入区的底边保持稳定。
+- 用于以阅读对话和输入为主要任务的页面。顺序为会话身份、消息记录、已有输入区。长回答保持稳定行长，用标题、段落、列表和代码块区分内容层级。
+- 独立会话默认使用连续的工作区底面。用户提问可用轻量气泡区分，Agent 回复默认在底面上直接排正文。工具记录、附件和代码按内容独立分组，系统记录的视觉权重低于回答。按宿主给出的身份、状态和可见片段呈现。
+- 侧栏中的嵌入式助手缩为单列，正文与输入沿一条对齐线。代码和宽表的溢出限制在其自身区域。
+- 历史和输入控件共用一条随可用宽度变化的阅读列，普通宽度用工作区内边距，超宽时可适度限宽。长段落可在阅读列内控制行长。输入、附件和发送操作沿同一列对齐，输入表面可独立成组。宽代码和表格用本区空间并局部滚动，单独展示的路径可安全换行。
+- 避免把长回答、工具记录与稀疏问句都放进相同的大卡片。以短对话、带代码的长回答和窄侧栏验证阅读顺序与输入区。
+
+## 运行详情 {#run}
+
+- 用于以一项任务的进展和记录为主的页面。先显示任务名、当前状态及宿主提供的归属或时间，再陈列当前活动、历史步骤和相关产物。
+- 用文字和语义样式区分排队、运行、等待、完成和失败。确定进度由宿主提供时可呈现百分比。未知进度使用状态文字和静态标识；动效遵循减少动态效果设置。
+- 等待项和异常靠近相关步骤。历史成功记录按紧凑摘要排列；工具参数和日志位于次级区域。
+- 等待人工决定时，简短历史和完整确认区能同屏，就沿时间顺序把确认区跟在相关步骤之后。如果完成记录将动作和目标推到首屏之外，把当前决定提到任务身份和状态之后，简述触发该决定的步骤，随后按时间顺序展示历史。用两条和八条历史以及长标签实测首屏，按内容和视口决定版式。执行中或已完成时保持正常步骤顺序，已完成的步骤用完成标记。
+- 避免每一步都使用相同高对比色或用动画代替状态说明。用多步日志和各类固定状态验证当前环节、动作对象和异常能被迅速找到。
+
+## 产物工作区 {#artifact}
+
+- 当前文档、代码、表格或图像是主要对象时，先给产物可读宽度。产物标题与宿主提供的版本、类型和可用操作分层呈现，会话或历史保留在辅助区。
+- 宽屏可并排显示预览与会话，窄屏突出宿主指定的当前面板。文档采用稳定行长；代码、表格在自己的区域滚动。保留预览标题和对象身份。
+- 当产物是首要任务时，让预览在阅读顺序中先于会话。让产物标题、第一段正文或表头沿同一基线，会话与来源沿用视觉权重较低的辅助表面。较短的文档也应保有稳定主次。窄屏先保留当前面板身份；比较所需列能通过换行放下时采用换行，必须横向滚动的宽数据保留局部滚动并提供可辨认的溢出线索。
+- 避免将两栏锁成等宽，使预览挤成窄条。用同一份长文或宽代码，在并排和单面板下验证主次和滚动边界。
+
+## 嵌入式助手 {#embedded-assistant}
+
+- 有输入区的嵌入式助手以所属面板为边界，输入区贴面板底部。有明确可用高度时由面板内的消息历史滚动，宿主页面保留自己的滚动行为。
+- 作为普通业务页侧栏或局部区域时，继承宿主网格、字体、边框、表面与主色，给助手区域一个清楚的名称。原页面仍以业务对象为首屏焦点。
+- 内容按身份、回答、来源和已有输入排列。空间不足时减少次级摘要的高度，让主要回答和输入保持可见。用窄栏长文本检查换行与底部留白。
+
+## 工具记录 {#tool-record}
+
+- 一行摘要呈现动作、对象与状态。符合宿主当前展示状态时，在次级区域表达参数、命令、输出或日志。用等宽字体呈现代码和路径，提供局部滚动或换行。
+- 连续成功记录可按宿主提供的分组呈现；等待、失败和当前运行提高对比度。用收起、展开、运行与失败四个固定样本检查状态、长路径和多行输出。
+
+## 待确认摘要 {#confirmation}
+
+- 将待确认动作、作用对象、已有影响说明与可用操作放进同一阅读组。把具体对象放在首段，命令、文件或范围可独立成行。采用宿主指定的语义与按钮主次。
+- 已失效状态仍应清楚显示作用对象与状态文字。用普通、风险和已失效样本检查读者能回答“将对什么做什么”。避免只有泛化标题和两枚按钮。
+- 用能描述动作的标题，紧接着给出已有影响、目标和文件。在同一组内呈现宿主提供的动作。覆盖等风险状态把影响放在靠前的位置，用文字和语义标识共同表达。确认失效时保留对象与失效说明，动作区遵循宿主给出的可用操作。
+
+## 来源引用 {#citations}
+
+- 引用标识靠近它支持的句子、段落或数据。来源区按标题、出处、宿主已有定位信息排序；相关信息使用一致的编号或标签。单条可简写，多条可另成组。
+- 让行内编号随支持的句尾或数据换行，避免独占下一行，来源区和正文沿用同一编号顺序。宿主提供跳转目标时使用链接样式。
+- 避免将一组无关联徽标放在回答边缘。用多个来源、同一标题和长网址验证可辨认性与换行。
+
+## 内嵌 AI 建议 {#inline-suggestion}
+
+- AI 标识跟随实际建议范围，例如一个字段、一段摘要、一行或一列。把来源、待核对或其他宿主状态放在相关内容附近，沿用普通业务页的表面与语义状态。
+- 默认用中性次级表面和明确的 AI 建议标签区分原始资料。宿主标明存在差异或需要关注时，以图形与语义标识强调这一小块内容，旁边存在成功状态时仍能单独辨认二者。
+- 避免用 AI 专属配色覆盖整页或仅凭一枚通用图标区分。用一项建议混在普通记录中的固定样本验证边界与可读名称。
+
+## 任务队列与多 Agent {#queue}
+
+- 对齐任务名、Agent 身份、当前状态和已有时间。并行任务通过分组、缩进和文字标明归属。等待确认与异常项使用语义标识，普通任务使用稳定的行式布局。
+- 独立任务队列的主表面填充标题下方的可用工作区，工具栏常驻顶部。记录行按内容取高，超出时只滚动列表。嵌入其他页面的短队列沿用所在面板的边界。窄屏优先保留任务名和状态。用少量及大量记录验证主表面底边、局部滚动和多种状态。
+
+## 编排画布 {#canvas}
+
+- 宿主给出节点、连接与状态时，节点先显示名称与类型，随后呈现宿主提供的状态。端口、连线和方向使用稳定的尺度与对比度；选中轮廓和错误标识分别可辨认。
+- 独立编排页让实际画布与网格一起填充标题下方的可用高度，节点尺寸随内容保持稳定。宽屏画布与节点属性栏共用工作区上下边界，宽图及较长属性在所属区域滚动。窄屏默认显示画布，并提供具名且可通过键盘操作的属性切换，切换时保留当前节点。
+- 属性侧栏标题与当前节点名称一致，长标签优先换行或局部省略。用一张固定拓扑和普通、选中、异常节点验证画布底边、局部溢出及属性切换。
+
+## 参考
+
+- [VS Code 工具调用](https://code.visualstudio.com/docs/agents/run/tools)
+- [GitHub Agent 会话](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/manage-and-track-agents)
+- [Claude Artifacts](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
+- [Carbon Data Table](https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines)
+
+---
 Title: AI
 URL: https://www.ylib.design/guide/react/cli-cn.md
 ---
@@ -1078,76 +1156,42 @@ Title: AI
 URL: https://www.ylib.design/guide/react/skills-cn.md
 ---
 
-Agent Skills 是扩展 AI 功能的模块化能力。Sue Design React Skills 为 AI Agent（含 Cursor）提供组件库专业知识，让 AI 能准确理解并使用 `@sue/design-web-react`。
+使用 `sue-design` 查询 Sue Design React 的组件 API、示例、主题 Token 和语义映射。查询可直接从终端运行。需要 Agent 工作流指引时，可安装轻量 Skills。
 
-## 什么是 Agent Skills？
+## 查询组件资料
 
-Agent Skills 是可重用的、基于文件系统的资源，为 AI Agent 提供特定领域的工作流、上下文和最佳实践。与一次性提示不同，**Skills 按需加载，无需在多个对话中重复相同指导**。
-
-### 为什么使用 React Skills？
-
-- **专业化 AI**：让 Agent 熟悉 Sue Design React 的组件、Props 与主题约定
-- **减少重复**：安装一次，相关请求自动带上规范
-- **减少幻觉**：以真实文档与示例约束生成结果
-- **适配 Cursor**：可在 Cursor Skills / Agent 流程中按需触发
-
-## 安装
-
-通过 Skills CLI 安装（包路径以仓库实际发布为准）：
+需要 Node ≥22.12。`0.3.0` 发布后，从宿主项目通过 npm 官方 registry 运行固定版本。资料随 CLI 分发，安装后可离线查询。
 
 ```bash
-npx @sue/design-web-skill
-npx --package @sue/design-web-skill design-web-components
-npx @sue/design-web-scenarios
+npx --package @w-sue/design-cli@0.3.0 sue-design component show Button --framework react --section API
+npx --package @w-sue/design-cli@0.3.0 sue-design example list button --framework react
+npx --package @w-sue/design-cli@0.3.0 sue-design example show button basic --framework react
 ```
 
-若团队使用 Cursor 项目级 skill，也可将相关 `SKILL.md` 放到仓库的 `.cursor/skills` 或约定目录中，由 Agent 自动发现。
+使用 `--locale zh-CN` 或 `--locale en-US` 指定文档语言。`token show` 查询主题 Token，`mapping show` 查询设计语义对应的组件或服务。示例标明 `react-tsx` 格式。批量语义 DOM 可读取本站的 [`llms-semantic.json`](/llms-semantic.json)。
 
-## 使用方法
+发布前，可用本地包验证同一入口。
 
-安装后，在与组件相关的请求前显式声明更稳定：
-
-```
-use @sue/design-web-react skill, <你的需求>
+```bash
+npx --package /absolute/path/w-sue-design-cli-0.3.0.tgz sue-design schema cli
 ```
 
-### 使用示例
+## 安装或更新 Skills
 
-**基础页面**：
-```
-use @sue/design-web-react skill, 创建一个包含表单验证的登录页面
-```
+CLI 可安装 Web 实现、组件查询和页面场景指引。以 Codex 为例，发布后先预览安装路径，再移除 `--dry-run` 执行。Cursor 和 Claude Code 分别使用 `--agent cursor` 和 `--agent claude`。
 
-**表格交互**：
-```
-use @sue/design-web-react skill, 实现带搜索、分页和筛选的数据表格
+```bash
+npx --package @w-sue/design-cli@0.3.0 sue-design skills install --target web --agent codex --dry-run
 ```
 
-**问题诊断**：
-```
-use @sue/design-web-react skill, 为什么我的 Form 校验不生效？
-```
-
-## 与 Vue Skills 的关系
-
-Vue 文档站提供 `@sue/design-web-vue` 对应 Skills。请安装同一套 `@sue/design-web-skill`，由 skill 按宿主框架分流。React 与 Vue **共享设计语言与组件清单**，但 API（Props / hooks / JSX）不同，避免混用 Vue SFC 示例。
-
-## 支持的平台
-
-可作为自定义 Skill 在以下环境使用：
-
-1. Cursor
-2. Claude Code
-3. Codex
-4. GitHub Copilot
-5. 其他支持 Agent Skills 的工具
+已有旧 Skill 时，在预览命令中加 `--force`，确认选中的同名目录后移除 `--dry-run` 执行。`--force` 会替换这些目录。安装后可以用 `design-web-components` 查询组件用法，或用 `design-web-skill` 按宿主框架生成和评审页面。
 
 ---
 Title: Sue Design of React
 URL: https://www.ylib.design/guide/react/introduce-cn.md
 ---
 
-`@sue/design-web-react` 是基于 Sue Design 设计体系的 React UI 组件库，适合企业级中后台产品与前台桌面网站。
+`@w-sue/design-web-react` 是基于 Sue Design 设计体系的 React UI 组件库，适合企业级中后台产品与前台桌面网站。
 
 ---
 
@@ -1170,7 +1214,7 @@ URL: https://www.ylib.design/guide/react/introduce-cn.md
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
-> `@sue/design-web-react` 面向现代浏览器，不再支持 Internet Explorer。
+> `@w-sue/design-web-react` 面向现代浏览器，不再支持 Internet Explorer。
 
 ## 版本
 
@@ -1180,7 +1224,9 @@ URL: https://www.ylib.design/guide/react/introduce-cn.md
 
 **我们推荐使用 [npm](https://www.npmjs.com/) 或 [yarn](https://github.com/yarnpkg/yarn/) 或 [pnpm](https://pnpm.io/zh/) 或 [bun](https://bun.sh/) 的方式进行开发**，不仅可在开发环境轻松调试，也可放心地在生产环境打包部署使用，享受整个生态圈和工具链带来的诸多好处。
 
-<InstallDependencies npm='$ npm install @sue/design-web-react @sue/design-spec --save' yarn='$ yarn add @sue/design-web-react @sue/design-spec' pnpm='$ pnpm install @sue/design-web-react @sue/design-spec --save' bun='$ bun add @sue/design-web-react @sue/design-spec'></InstallDependencies>
+以下命令可在包首次公开发布到 npm 官方仓库后使用。
+
+<InstallDependencies npm='$ npm install @w-sue/design-web-react @w-sue/design-spec --save' yarn='$ yarn add @w-sue/design-web-react @w-sue/design-spec' pnpm='$ pnpm install @w-sue/design-web-react @w-sue/design-spec --save' bun='$ bun add @w-sue/design-web-react @w-sue/design-spec'></InstallDependencies>
 
 如果你的网络环境不佳，推荐使用 [cnpm](https://github.com/cnpm/cnpm)。
 
@@ -1188,7 +1234,7 @@ URL: https://www.ylib.design/guide/react/introduce-cn.md
 
 在浏览器中使用 `script` 和 `link` 标签直接引入文件，并使用全局变量 `SueDesignWebReact`。
 
-我们在 npm 发布包内的 dist 目录下提供了 `design-web-react.js`。样式请使用 `@sue/design-spec/reset.css` 与 `@sue/design-web-react/dist/sue.css`。
+我们在 npm 发布包内的 dist 目录下提供了 `design-web-react.js`。样式请使用 `@w-sue/design-spec/reset.css` 与 `@w-sue/design-web-react/dist/sue.css`。
 
 > **强烈不推荐使用已构建文件**，这样无法按需加载，而且难以获得底层依赖模块的 bug 快速修复支持。
 
@@ -1198,7 +1244,7 @@ URL: https://www.ylib.design/guide/react/introduce-cn.md
 
 ```jsx
 import React from 'react';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 
 const App = () => {
   return <DatePicker />;
@@ -1209,11 +1255,11 @@ export default App;
 
 ### 按需加载
 
-`@sue/design-web-react` 默认支持基于 ES modules 的 tree shaking。
+`@w-sue/design-web-react` 默认支持基于 ES modules 的 tree shaking。
 
 ### TypeScript
 
-`@sue/design-web-react` 使用 TypeScript 进行书写并提供了完整的定义文件。
+`@w-sue/design-web-react` 使用 TypeScript 进行书写并提供了完整的定义文件。
 
 ## 链接
 
@@ -1538,7 +1584,7 @@ Sue Design 对新增组件需求会进行严格的讨论，以防止 API 腐败�
 Sue Design 会透出基本组件定义。对于未透出属性，你可以通过 Sue Design 提供的工具类型来获取。例如：
 
 ```tsx
-import type { Checkbox, CheckboxProps, GetProp, GetProps, GetRef, Input } from '@sue/design-web-react';
+import type { Checkbox, CheckboxProps, GetProp, GetProps, GetRef, Input } from '@w-sue/design-web-react';
 
 // Get Props
 type CheckboxGroupProps = GetProps<typeof Checkbox.Group>;
@@ -1630,7 +1676,7 @@ message/notification/Modal.confirm 等静态方法不同于 `<Button />` 的渲�
 通过 SeedToken 可以很方便的实现：
 
 ```jsx
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 <ConfigProvider theme={{ token: { motion: false } }}>
   <App />
@@ -1667,7 +1713,7 @@ import { ConfigProvider } from '@sue/design-web-react';
 
 ```tsx
 // This is not real world code, just for explain
-import { Form } from '@sue/design-web-react';
+import { Form } from '@w-sue/design-web-react';
 
 type Test = {
   value: string[] | null;
@@ -1712,11 +1758,11 @@ Error: Cannot access .Option on the server. You cannot dot into a client module 
 'use client';
 
 import React from 'react';
-import { Typography as OriginTypography } from '@sue/design-web-react';
-import type { LinkProps } from '@sue/design-web-react/typography/Link';
-import type { ParagraphProps } from '@sue/design-web-react/typography/Paragraph';
-import type { TextProps } from '@sue/design-web-react/typography/Text';
-import type { TitleProps } from '@sue/design-web-react/typography/Title';
+import { Typography as OriginTypography } from '@w-sue/design-web-react';
+import type { LinkProps } from '@w-sue/design-web-react/typography/Link';
+import type { ParagraphProps } from '@w-sue/design-web-react/typography/Paragraph';
+import type { TextProps } from '@w-sue/design-web-react/typography/Text';
+import type { TitleProps } from '@w-sue/design-web-react/typography/Title';
 
 const Title = React.forwardRef<HTMLElement, TitleProps & React.RefAttributes<HTMLElement>>(
   (props, ref) => <OriginTypography.Title ref={ref} {...props} />,
@@ -2153,9 +2199,7 @@ URL: https://www.ylib.design/guide/spec/feedback-cn.md
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/rmsportal/bVonmOmmkuvybQxTDGTC.png" description="当有 icon 的情况时一般居于 icon 右上角；无 icon 的情况下一般位于标题后侧。">
 </ImagePreview>
 
-用于聚合型的消息提示，一般出现在通知图标或头像的右上角，通过醒目的视觉形式吸引用户眼球。
-
-> 注：相对重要和用户关联度更高的信息提示，使用数字精准提示；权重不高和不是用户特别关心的消息提示，使用红点做提示。
+徽标用于表达相关对象的数量或状态。数字是否出现，取决于数量能否帮助用户判断处理顺序。圆点仅表示有新内容，紧急程度以业务语义为准。普通消息入口优先只保留名称和图标。参见 [导航计数](/guide/spec/navigation-cn#navigation-counts)。
 
 ### 帮助
 
@@ -2220,6 +2264,8 @@ URL: https://www.ylib.design/guide/spec/feedback-cn.md
 ---
 
 ## 结果反馈
+
+按作用范围分配视觉尺度。行内反馈放在字段或受影响对象旁；区域反馈保留所在任务的上下文；整页结果将状态标识、标题、对象摘要和已有操作组成同一阅读区。状态图形的实际尺寸应与它的视觉职责匹配。参见 [结果反馈的页面构图](/guide/spec/page-composition-cn#result)。
 
 操作过程中尽可能将状态的反馈给用户，即时的响应会给用户增加信赖感。
 
@@ -2602,14 +2648,14 @@ Sue Design React 致力于提供给程序员**愉悦**的开发体验。
 
 ```jsx
 import React, { useState } from 'react';
-import { ConfigProvider, DatePicker, message } from '@sue/design-web-react';
+import { ConfigProvider, DatePicker, message } from '@w-sue/design-web-react';
 // 由于 Sue Design 组件的默认文案是英文，所以需要修改为中文
 import dayjs from 'dayjs';
 import { createRoot } from 'react-dom/client';
 
 import 'dayjs/locale/zh-cn';
 
-import zhCN from '@sue/design-web-react/locale/zh_CN';
+import zhCN from '@w-sue/design-web-react/locale/zh_CN';
 
 import './index.css';
 
@@ -2645,8 +2691,8 @@ createRoot(document.getElementById('root')).render(<App />);
 然后依照演示代码的写法，在之前的 codesandbox 里修改 `index.js`，首先在 `import` 内引入 Alert 组件：
 
 ```diff
-- import { ConfigProvider, DatePicker, message } from '@sue/design-web-react';
-+ import { ConfigProvider, DatePicker, message, Alert } from '@sue/design-web-react';
+- import { ConfigProvider, DatePicker, message } from '@w-sue/design-web-react';
++ import { ConfigProvider, DatePicker, message, Alert } from '@w-sue/design-web-react';
 ```
 
 然后在 `render` 内添加相应的 jsx 代码：
@@ -2675,7 +2721,7 @@ createRoot(document.getElementById('root')).render(<App />);
 
 ## 按需加载
 
-`Sue Design` 默认支持基于 ES modules 的 tree shaking，直接引入 `import { Button } from '@sue/design-web-react';` 就会有按需加载的效果。
+`Sue Design` 默认支持基于 ES modules 的 tree shaking，直接引入 `import { Button } from '@w-sue/design-web-react';` 就会有按需加载的效果。
 
 ## 自行构建
 
@@ -2714,13 +2760,13 @@ $ npm start
 
 现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 Sue Design。
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @w-sue/design-web-react --save' yarn='$ yarn add @w-sue/design-web-react' pnpm='$ pnpm install @w-sue/design-web-react --save' bun='$ bun add @w-sue/design-web-react'></InstallDependencies>
 
 修改 `src/main.tsx`，引入 Sue Design 的 Button 组件。
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 export function Main() {
   return (
@@ -2739,7 +2785,7 @@ export function Main() {
 
 ```tsx
 import React from 'react';
-import { Button, ConfigProvider } from '@sue/design-web-react';
+import { Button, ConfigProvider } from '@w-sue/design-web-react';
 
 export function Main() {
   return (
@@ -2780,13 +2826,13 @@ $ npm run dev
 
 现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 Sue Design。
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @w-sue/design-web-react --save' yarn='$ yarn add @w-sue/design-web-react' pnpm='$ pnpm install @w-sue/design-web-react --save' bun='$ bun add @w-sue/design-web-react'></InstallDependencies>
 
 修改 `src/app/page.tsx`，引入 Sue Design 的按钮组件。
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 const Home = () => (
   <div className="App">
@@ -2897,7 +2943,7 @@ export default MyDocument;
 
 ```ts
 // theme/themeConfig.ts
-import type { ThemeConfig } from '@sue/design-web-react';
+import type { ThemeConfig } from '@w-sue/design-web-react';
 
 const theme: ThemeConfig = {
   token: {
@@ -2913,7 +2959,7 @@ export default theme;
 
 ```tsx
 import React from 'react';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 import type { AppProps } from 'next/app';
 
 import theme from './theme/themeConfig';
@@ -2931,7 +2977,7 @@ export default App;
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 const Home = () => (
   <div className="App">
@@ -2986,7 +3032,7 @@ $ npm run dev
 
 ```tsx
 import { Create, useForm } from '@refinedev/antd';
-import { Form, Input } from '@sue/design-web-react';
+import { Form, Input } from '@w-sue/design-web-react';
 
 export const CategoryCreate = () => {
   const { formProps, saveButtonProps } = useForm();
@@ -3045,13 +3091,13 @@ $ npm run dev
 
 现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 Sue Design。
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @w-sue/design-web-react --save' yarn='$ yarn add @w-sue/design-web-react' pnpm='$ pnpm install @w-sue/design-web-react --save' bun='$ bun add @w-sue/design-web-react'></InstallDependencies>
 
 修改 `src/App.tsx`，引入 Sue Design 的 Button 组件。
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <div className="App">
@@ -3070,7 +3116,7 @@ export default App;
 
 ```tsx
 import React from 'react';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <ConfigProvider theme={{ token: { colorPrimary: '#00b96b' } }}>
@@ -3139,7 +3185,7 @@ $ pnpm create umi
 
 ```bash
 $ pnpm i @umijs/plugins -D
-$ pnpm i @sue/design-web-react axios @sue-design/pro-components -S
+$ pnpm i @w-sue/design-web-react axios @sue-design/pro-components -S
 ```
 
 其中 `@umijs/plugins` 是 Umi 的官方插件集，包含了 valtio、react-query、styled-components、locale、access、qiankun 等大量插件，可让用户通过配置的方式一键开启和使用；`Sue Design` 就不用介绍了；`axios` 是请求库；`@sue-design/pro-components` 是用于生成中后台布局的组件。（这里将运行时依赖和编译时依赖分别保存到 dependencies 和 devDependencies，是目前社区推荐的方式）
@@ -3215,8 +3261,8 @@ export default defineConfig({
 
 ```tsx
 import React from 'react';
-import { Button, Popconfirm, Table } from '@sue/design-web-react';
-import type { TableProps } from '@sue/design-web-react';
+import { Button, Popconfirm, Table } from '@w-sue/design-web-react';
+import type { TableProps } from '@w-sue/design-web-react';
 
 interface DataType {
   id: string;
@@ -3508,13 +3554,13 @@ $ npm run dev
 
 现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 Sue Design。
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @w-sue/design-web-react --save' yarn='$ yarn add @w-sue/design-web-react' pnpm='$ pnpm install @w-sue/design-web-react --save' bun='$ bun add @w-sue/design-web-react'></InstallDependencies>
 
 修改 `src/App.js`，引入 Sue Design 的按钮组件。
 
 ```jsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 const App = () => (
   <div className="App">
@@ -3727,6 +3773,13 @@ URL: https://www.ylib.design/guide/spec/navigation-cn.md
 
 - 更多常用导航布局可以参考 [Layout 组件](/components/layout-cn)。
 
+#### 导航计数 {#navigation-counts}
+
+- 普通「消息中心」侧栏项默认只显示图标和名称。已有未读数时，放在消息页的「未读」范围旁。
+- 只有数量会改变用户是否立即处理时，才放在导航上，例如「待我审批」。用 `Menu.items[].extra` 分配附件，标题单独省略。附件保持自然宽度，为描边留出空间；折叠导航也提供完整的名称与计数语义。
+- 数字表达数量，圆点表达有新内容。紧急程度由宿主状态提供。用长标题和 `0`、`1`、`10`、`99+` 检查附件数字、外描边和焦点是否可见。
+- 行动计数为 0 时默认隐藏徽标。将文字的省略与裁切限制在文字容器内。检查计数的最后一位、加号、描边和焦点轮廓在最窄导航下仍落在可见边界内。
+
 ---
 
 ## 面包屑（Breadcrumb）
@@ -3747,6 +3800,8 @@ URL: https://www.ylib.design/guide/spec/navigation-cn.md
 ## 标签页（Tabs）
 
 标签页把大量信息进行分类展示，用户可以方便地切换标签，而不必跳转页面进行比较浏览，可以在有限的显示区域内展示更多信息。分类可根据业务类别、业务状态或者操作类型等并列关系来分，分类标题长度为 2-6 个中文字。
+
+- 具名导航区域中的二级视图各有页面位置或独立返回路径时，在当前链接上用 `aria-current="page"`。保持焦点轮廓和悬停可辨，选中样式只跟随当前位置。例如设置中的「偏好设置／回收站」使用导航，偏好设置内的「显示／文件」使用与面板关联的 Tabs。
 
 ### 基本样式
 
@@ -4202,7 +4257,7 @@ URL: https://www.ylib.design/guide/spec/research-workbench-cn.md
 
 **设计建议**
 
-- 展示与日常工作相关模块，将总模块数量控制在 5-9 个；
+- 展示与日常工作相关的模块。模块数量以任务和已有数据为准；
 - 尽量在首屏呈现最常使用的内容；
 - 提供基于角色的差异化视图。
 
@@ -4351,6 +4406,8 @@ URL: https://www.ylib.design/guide/spec/layout-cn.md
 为了尽可能减少沟通与理解的成本，有必要在组织内部统一设计板的尺寸。蚂蚁中台设计团队统一的画板尺寸为 1440。
 
 ## 适配
+
+同一工作台中，先统一页面标题的起线，再按任务确定正文宽度。表格可以铺开，表单和阅读区可以收窄。窄屏沿用主要任务的阅读顺序，表格、代码和画布在自身区域处理溢出。阅读长页按内容取高。承担整页任务的表面填充可用工作区，内部的行和字段按内容取高。需要独立滚动时，由父区提供明确高度。参见 [页面构图](/guide/spec/page-composition-cn)。
 
 在设计过程中，设计师还需要建立适配的概念，根据具体情况判断系统是否需要进行适配，以及哪些区块需要考虑动态布局。据统计，使用中台系统的用户的主流分辨率主要为 1920、1440 和 1366，个别系统还存在 1280 的显示设备。
 
@@ -4937,6 +4994,8 @@ URL: https://www.ylib.design/guide/spec/data-list-cn.md
 
 ### 搜索
 
+当同一对象通过标题、路径或正文多次命中时，按对象聚合。用对象名打开详情，展开片段后允许直接跳到具体位置。更新完成后礼貌播报对象命中数。切换搜索范围时保持焦点在范围控件，关闭搜索浮层后将焦点还给触发器。无匹配时保留筛选和清空入口。
+
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*agcCS5eHy2UAAAAAAAAAAABkARQnAQ">
 </ImagePreview>
@@ -5011,6 +5070,8 @@ URL: https://www.ylib.design/guide/spec/data-list-cn.md
 点击新建，在按钮位置出现对象编辑区，完成新建后即在该位置展示该新建对象。虚线新建按钮位置放在列表首或尾。
 
 ### 删除
+
+移到回收站后，在操作附近确认结果并提供撤回，回收站另有还原入口。永久删除前确认对象名称和影响范围，取消后恢复到原操作。
 
 #### 直接删除
 
@@ -5114,7 +5175,7 @@ URL: https://www.ylib.design/guide/spec/visualization-page-cn.md
 <img class="preview-img no-padding good" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*YhWnS73vVvIAAAAAAAAAAABkARQnAQ" alt="正确示范">
 </ImagePreview>
 
-尽量在一屏中突出核心指示，将总模块数量控制在 5-9 个，避免信息过载。
+首屏突出最能帮助用户判断的信息。每个模块回答一个业务问题，模块数量随任务与已有数据决定。
 
 <br />
 
@@ -5126,7 +5187,16 @@ URL: https://www.ylib.design/guide/spec/visualization-page-cn.md
 
 ## 典型模板
 
-### 概览
+### 概览 {#overview}
+
+首屏先显示最重要的指标和值或变化。其后用趋势、分布或异常解释指标。只在用户需要调整范围时，将筛选器放在关联数据区域之前。
+
+- 从用户打开概览要做的判断出发。主要判断可以是异常、关键指标或待处理对象，用视觉面积和对比度表达优先级。
+- 当待处理总数和会改变用户处理顺序的子集同时出现时，突出子集的数量、限定条件和已有入口，例如把「今天到期」与数量放在一起，把待处理总数留作上下文。纯监测概览则突出核心指标或关键变化。用首屏提问检验用户能否先说出该处理的对象与范围。
+- 交付概览可把「2 项今天到期」、首个应处理的项目和处理入口放在一起。本周趋势作为简要上下文。项目或活动增多时，通过完整项目和活动入口继续查看，返回后仍能定位到今日任务。
+- 后续区域说明变化、原因或可行动对象。用时间序列画趋势。只有一份数据快照时，优先提供能帮助判断的对比或明细。
+- 桌面上作为一组并排呈现的卡片，外框随同一行拉伸并对齐上下边缘，卡内内容按自然高度排列。窄屏改为堆叠时，各卡按内容取高。验收时在其中一张卡加入提示或长内容，检查桌面同排仍然对齐，窄屏只有该卡随内容增高。
+- 反例是将同一组状态数量同时做成指标卡和分布图。用少量数据预览时，应能指出每个模块独立回答的问题，且关键判断仍在阅读顺序前面。
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*wM0lTJPh4tcAAAAAAAAAAABkARQnAQ">
@@ -5162,7 +5232,9 @@ URL: https://www.ylib.design/guide/spec/visualization-page-cn.md
 
 核心数据；指标卡模块；图表区；地图；仪表盘；
 
-### 分析
+### 分析 {#analysis}
+
+先固定分析主题和筛选范围，首屏呈现能回答主要问题的比较或趋势。其后按维度分区，相关小图保持一致的单位和时间范围。
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*FSvoSbvL89YAAAAAAAAAAABkARQnAQ">
@@ -5184,7 +5256,9 @@ URL: https://www.ylib.design/guide/spec/visualization-page-cn.md
 
 核心数据；指标卡模块；筛选器；图表区；
 
-### 明细
+### 明细 {#detail}
+
+先说明当前指标和筛选范围，再展示能核对来源的记录。多条记录使用表格，趋势需要辅助解读时才加入图表。
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*ihooQ69yX18AAAAAAAAAAABkARQnAQ">
@@ -6966,6 +7040,15 @@ URL: https://www.ylib.design/guide/spec/detail-page-cn.md
   </div>
 </div>
 
+## 实施规则 {#implementation}
+
+- 首屏先呈现对象标题和用于确认身份的信息。随后呈现与用户任务最相关的事实、状态或结论，以及当前可执行的下一步。窄屏保持同一阅读顺序。
+- 信息查阅时，把最常用的字段和相关资料放在前面，用描述列表整理结构化字段。
+- 判断与处理时，把能影响下一步的原因、要求和限制放在前面。已有结论时展示结论与下一步，处理中展示阶段，失败时展示原因和可用的恢复入口。
+- 内容少时直接平铺。复杂且用途相对独立的资料可用 Tabs 或分组承载，并默认打开最贴近当前任务的一组。使用 Tabs 时引用面板留白规则。
+- 执行历史、诊断和低频元数据安排在对应的辅助区。把会改变判断的关键信息留在主区。
+- 以阅读或审阅文档为主时，先保证文档行长，再为来源、批注或变更记录分配辅助区域。相同字段或标签保持对齐；局部 AI 摘要的标识放在摘要附近。用长文档和窄屏检查对象标题、状态与可见区域是否易于辨认。
+
 ## 如何设计
 
 ### 基础布局
@@ -7323,7 +7406,7 @@ export default () => (
 Sue Design 从 `5.17.0` 起支持配置 `layer` 进行统一降权。经过降权后，Sue Design 的样式将始终低于默认的 CSS 选择器优先级，以便于用户进行样式覆盖（请务必注意检查 `@layer` 浏览器兼容性）。StyleProvider 开启 `layer` 时，子元素**必须**包裹 ConfigProvider 以更新图标相关样式：
 
 ```tsx | pure
-import { ConfigProvider, StyleProvider } from '@sue/design-web-react';
+import { ConfigProvider, StyleProvider } from '@w-sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>
@@ -7435,7 +7518,7 @@ root.render(
 如前所述，使用 StyleProvider 时必须包裹 ConfigProvider 以更新图标相关样式：
 
 ```tsx
-import { ConfigProvider, StyleProvider } from '@sue/design-web-react';
+import { ConfigProvider, StyleProvider } from '@w-sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>
@@ -7472,8 +7555,8 @@ export default () => (
 @layer theme, base, reset, sue, components, utilities;
 
 @import "tailwindcss";
-@import "@sue/design-spec/reset.css" layer(reset);
-@import "@sue/design-web-react/dist/sue.css";
+@import "@w-sue/design-spec/reset.css" layer(reset);
+@import "@w-sue/design-web-react/dist/sue.css";
 ```
 
 `reset.css` 放进 `layer(reset)`，否则未分层的 reset 会压过 `@layer sue`。`sue.css` 发布时已经在 `@layer sue` 里，不要再加 `layer(sue)`。不使用静态文件时，去掉最后一行即可。
@@ -7611,7 +7694,7 @@ Sue Design 默认内置了一些组件交互动效让企业级页面更加富有
 自 6.0.0 起，我们提供了 `zeroRuntime` 模式来进一步提升应用性能。开启后，Sue Design 将不再在运行时生成组件样式，所以需要自行引入样式文件。
 
 ```tsx
-import '@sue/design-web-react/dist/sue.css';
+import '@w-sue/design-web-react/dist/sue.css';
 
 export default () => (
   <ConfigProvider theme={{ zeroRuntime: true }}>
@@ -7620,7 +7703,7 @@ export default () => (
 );
 ```
 
-`@sue/design-web-react/dist/sue.css` 发布时已经包在 `@layer sue` 里，不含 hashed className，也不含 DatePicker、TimePicker、Calendar。运行时 CSS-in-JS 才覆盖全部组件。
+`@w-sue/design-web-react/dist/sue.css` 发布时已经包在 `@layer sue` 里，不含 hashed className，也不含 DatePicker、TimePicker、Calendar。运行时 CSS-in-JS 才覆盖全部组件。
 
 - 只跑运行时：不要引入 `sue.css`。
 - `zeroRuntime: true` 再引入 `sue.css`：上面三个组件没有样式。
@@ -7665,7 +7748,7 @@ fs.writeFileSync('/path/to/somewhere', cssText);
 当你需要非 React 生命周期消费 Token 变量时，可以通过静态方法 `getDesignToken` 将其导出：
 
 ```jsx
-import { theme } from '@sue/design-web-react';
+import { theme } from '@w-sue/design-web-react';
 
 const { getDesignToken } = theme;
 
@@ -7675,8 +7758,8 @@ const globalToken = getDesignToken();
 `getDesignToken` 和 ConfigProvider 一样，支持传入 `theme` 属性，用于获取指定主题的 Design Token。
 
 ```tsx
-import type { ThemeConfig } from '@sue/design-web-react';
-import { theme } from '@sue/design-web-react';
+import type { ThemeConfig } from '@w-sue/design-web-react';
+import { theme } from '@w-sue/design-web-react';
 import { createRoot } from 'react-dom/client';
 
 const { getDesignToken, useToken } = theme;
@@ -7772,7 +7855,7 @@ const theme = {
 基本算法用于将 Seed Token 展开为 Map Token，比如由一个基本色算出一个梯度色板，或者由一个基本的圆角算出各种大小的圆角。算法可以单独使用，也可以任意地组合使用，比如可以将暗色算法和紧凑算法组合使用，得到一个暗色和紧凑相结合的主题。
 
 ```tsx
-import { theme } from '@sue/design-web-react';
+import { theme } from '@w-sue/design-web-react';
 
 const { darkAlgorithm, compactAlgorithm } = theme;
 
@@ -7903,7 +7986,7 @@ const legacyTheme = {
 ### 自定义 Frame 使用 foundation CSS
 
 ```css
-@import '@sue/design-spec/tokens.css';
+@import '@w-sue/design-spec/tokens.css';
 .custom-frame {
   background: var(--sue-gray-50);
   border-radius: var(--sue-radius-lg);
@@ -7931,7 +8014,7 @@ URL: https://www.ylib.design/guide/react/i18n-cn.md
 Sue Design 提供了一个 React 组件 [ConfigProvider](/components/config-provider-cn) 用于全局配置国际化文案。
 
 ```jsx
-import zhCN from '@sue/design-web-react/locale/zh_CN';
+import zhCN from '@w-sue/design-web-react/locale/zh_CN';
 
 // for date-picker i18n
 import 'dayjs/locale/zh-cn';
@@ -8074,7 +8157,7 @@ URL: https://www.ylib.design/guide/react/server-side-rendering-cn.md
 ```tsx
 import React from 'react';
 import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
-import type Entity from '@sue/cssinjs';
+import type Entity from '@w-sue/cssinjs';
 import { renderToString } from 'react-dom/server';
 
 const App = () => {
@@ -8150,7 +8233,7 @@ fs.writeFileSync(outputPath, css);
 import fs from 'fs';
 import React from 'react';
 import { extractStyle } from '@sue-design/static-style-extract';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const outputPath = './public/sue.css';
 
@@ -8233,7 +8316,7 @@ export default function App({ Component, pageProps }: AppProps) {
 
 ```tsx
 import { extractStyle } from '@sue-design/static-style-extract';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const cssText = extractStyle((node) => (
   <ConfigProvider
@@ -8254,7 +8337,7 @@ const cssText = extractStyle((node) => (
 
 ```tsx
 import { extractStyle } from '@sue-design/static-style-extract';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const cssText = extractStyle((node) => (
   <>
@@ -8418,7 +8501,7 @@ Sue Design 默认使用 [Day.js](https://day.js.org) 来处理时间日期问题
 
 ```tsx
 import momentGenerateConfig from '@rc-component/picker/generate/moment';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 import type { Moment } from 'moment';
 
 const MyDatePicker = DatePicker.generatePicker<Moment>(momentGenerateConfig);
@@ -8434,7 +8517,7 @@ export default MyDatePicker;
 
 ```tsx
 import * as React from 'react';
-import type { PickerTimeProps } from '@sue/design-web-react/date-picker/generatePicker';
+import type { PickerTimeProps } from '@w-sue/design-web-react/date-picker/generatePicker';
 import type { Moment } from 'moment';
 
 import DatePicker from './DatePicker';
@@ -8458,7 +8541,7 @@ export default TimePicker;
 
 ```tsx
 import momentGenerateConfig from '@rc-component/picker/generate/moment';
-import { Calendar } from '@sue/design-web-react';
+import { Calendar } from '@w-sue/design-web-react';
 import type { Moment } from 'moment';
 
 const MyCalendar = Calendar.generateCalendar<Moment>(momentGenerateConfig);
@@ -8483,7 +8566,7 @@ export { default as TimePicker } from './TimePicker';
 修改 `src/App.tsx`，引入 `moment` 和自定义的组件。
 
 ```diff
-- import { DatePicker, Calendar } from '@sue/design-web-react';
+- import { DatePicker, Calendar } from '@w-sue/design-web-react';
 - import format from 'dayjs';
 
 + import { DatePicker, TimePicker, Calendar } from './components';
@@ -8518,7 +8601,7 @@ module.exports = {
 
 ```tsx
 import dateFnsGenerateConfig from '@rc-component/picker/generate/dateFns';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 
 const MyDatePicker = DatePicker.generatePicker<Date>(dateFnsGenerateConfig);
 
@@ -8535,7 +8618,7 @@ export default MyDatePicker;
 
 ```tsx
 import luxonGenerateConfig from '@rc-component/picker/generate/luxon';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 import type { DateTime } from 'luxon';
 
 const MyDatePicker = DatePicker.generatePicker<DateTime>(luxonGenerateConfig);
@@ -8558,7 +8641,7 @@ luxon 用户应该悉知，它本身没有 local 的实现。相反，它依赖�
 
 ```tsx
 import luxonGenerateConfig from '@rc-component/picker/generate/luxon';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 import type { DateTime } from 'luxon';
 
 const customLuxonConfig = {
@@ -8614,6 +8697,82 @@ URL: https://www.ylib.design/guide/spec/shadow-cn.md
 CSS foundation 的发丝线默认 1px，在分辨率至少 1.5dppx 时为 .5px。运行时阴影维持确定性的 1px。带箭头浮层要检查接缝；自带边框的卡片要检查双边。
 
 <SpecTokens group="elevation" />
+
+---
+Title: 页面构图
+URL: https://www.ylib.design/guide/spec/page-composition-cn.md
+---
+
+## 共用构图 {#foundation}
+
+- 先标出首屏的主要对象或任务，把最能帮助用户判断的内容放在阅读顺序前面。用位置、字阶、面积与对比度形成层级。一个独立按钮区最多一个主按钮。
+- 同一工作台默认沿共享网格对齐页面标题。若当前页只有一个居中的任务面板且页面规则要求标题与之共用起线，沿该面板对齐。顶栏呈现有用的全局上下文，页面标题只需出现一次。窄屏按任务顺序重排，代码、宽表格和画布在各自区域处理溢出。
+- 单一限宽表单在可用主区内水平居中。有需要同时核对的辅助资料时，表单与资料在主副栏内对齐。
+- 采用 Sue 的字号、行高和间距。正文默认 14/22；可用 8、16、24、32 px 的现有间距尺度区分相邻信息、组内、组间和页面区块。用对齐和间距先完成分组，只有需要独立浏览、比较或操作的内容才值得单独成卡。
+- 宿主品牌通过标识、主色、排版和选中态保持辨识度。登录和欢迎区域可以使用有独立表达价值的品牌图形。工作区域以内容为主，运行、成功、警告与错误使用对应的语义颜色和文字。
+- 按职责确定容器尺寸。承担整页任务的单一主表面，或共同承载任务的主副面板，填充导航和标题之外的可用工作区。表头、数据行、字段组与独立摘要卡按内容取高。短列表的余白留在工作表面内。常驻导航与登录分栏的背景延伸到所属区域底部。深浅主题分别选用对应的表面与文字 token。
+- 先确定用户此刻要做的判断，把对象、状态、关键差异和下一步组织在一起。内容增长时，需要同时比较的值留在同一视野。补充解释、完整记录和历史可以按需查看，入口应可发现，键盘和触屏均能到达，返回时保留对象与阅读位置。用少量和大量记录检查这条任务路径。
+- 选风格时先遵循用户要求与宿主品牌。通用工作台默认适中密度，用字阶、面积、留白和品牌细节突出当前任务。整站复古编辑风适用于明确要求或已有相应品牌语言的产品。整站高密度调度或仪控风适用于明确要求，或确需同时监控、逐行比对多个对象的任务。合同差异等比较区域可以局部紧凑。
+- 提出多个风格方向时，从导航、构图、排版和品牌表达中选择适合任务的变化。用短页面检查外壳和任务内容的边界，用长页面检查主要判断、辅助资料入口与返回路径。
+
+## 登录与单一任务 {#login}
+
+- 少量凭据或一项明确任务采用紧凑单栏。阅读顺序为品牌或产品身份、任务标题、标签与输入、主操作、辅助入口。账号格式提示和字段错误紧邻相关字段，整表反馈放在表单范围内。
+- 品牌区域有合适的图形或独立信息时可采用分栏。窄屏收起辅助区域，并在表单侧保留产品身份。辅助链接、备用登录方式和演示凭据按照宿主提供的内容降级呈现。
+- 避免大字号标语与登录标题争夺焦点，避免把主操作与辅助入口做成等强度。验收时检查桌面与手机均可迅速看到产品名、首个字段与主操作。
+
+## 集合与队列 {#list}
+
+- 用于表格、搜索结果、目录、审批或处理队列。首屏按标题、已有范围与工具、对象集合排列。逐列比较结构化数据用表格，标题、摘要和时点更重要时用列表。
+- 按主要任务选择页面规则。例如，「消息中心」以筛选、分页和处理工单等业务记录为主时，使用集合与队列（`page.list`）。以阅读标题、摘要、时间和未读状态为主时，使用收件箱（`page.inbox`）。
+- 承担整页任务的集合表面沿宿主网格铺满可用工作区宽度，并延伸至标题下方的工作区底部。表头、记录和分页控件按内容取高，短集合的余白留在表面内部。嵌入其他页面的短集合随所在面板取高。对象名优先承载已有详情入口。
+- 对持续筛选、翻页的列表，将工具栏留在顶部，数据区占用剩余高度并按需滚动，分页底栏固定在集合表面底部。分页控件默认沿行内末端对齐，中文界面即右下角。条数摘要可放在起始侧，窄屏允许换行，分页保持可达。实际存在多页时显示可操作的分页。
+- 普通空集合、筛选无匹配、加载和请求失败分别在集合区表达，保留标题和已有筛选语境。有清空或重试操作时，将它放在受影响的区域。
+- 避免同一页面出现两处分页、同一滚动轴叠加滚动或为几条数据拉出大片空表。验收时分别渲染短集合和多页记录，并检查窄屏下标题、状态与操作的对应关系。
+- 在窄屏保留搜索等高频筛选，允许工具行换行。把低频条件收进有具名触发器的「更多筛选」，显示已应用条件并提供清空。需要复用时才提供保存当前视图。用记录名称打开详情，宽表只在表格区域横向滚动。
+
+## 分步表单 {#form-step}
+
+- 单一限宽表单在可用主区内水平居中，字段与操作共用起线。核对需要参考资料时，把表单与资料沿主副栏网格排列。短任务在有充足余高时可以垂直居中，高度不足时从顶部阅读并可滚到操作区。
+- 当宿主给出多个清晰阶段时使用分步构图。步骤标识位于正文上方，填写态突出必要输入，确认态先展示可核对的标签和值。等待提交和失败反馈留在当前阶段。
+- 宿主给出完成状态时，完成标识替换当前步骤的数字强调，页面主文案同步表达结果。将对象名称、已有编号和首选下一步放进结果区。
+- 短流程在窄屏上保留当前阶段与总体位置，长标签允许换行，也可将步骤变为纵向。避免同时突出尚在进行和已经完成。
+- 验收时直接打开填写、确认和完成样本，检查标题、阅读顺序和当前状态是否一致，并单独测量完成态的视觉尺度。
+
+## 设置和编辑 {#settings}
+
+- 单一限宽设置表单在可用主区内水平居中。长设置页从顶部阅读，统一保存位于它负责的各组之后。需要同时对照已有值或资料时，为它们分配旁栏。
+- 按用户任务和宿主给定的保存范围分组，将名称、说明、控件和反馈就近排列。少量相关设置共用对齐基线。选项精简时可用行式布局，窄屏按名称、说明、控件换行。
+- 即时生效的反馈靠近受影响的项；统一保存的操作放在它负责的设置组附近。对象编辑需要与现有值核对时，用稳定的字段排列保留对象上下文。
+- 当同一个操作保存卡内多个组时，把它放在跨组的页脚，利用通栏边界或次级表面和组间分隔区分。只作用于一组时，放在该组内。桌面上将异构控件沿同一列对齐；说明变长或空间紧张时，将控件放到对应说明下方。
+- 避免每个设置项各占一张卡，或把页面级主操作混进单项说明。验收时检查长标签、帮助文案和错误反馈出现后，仍能看出哪个控件对应哪一项。
+- 例如「设置」使用一级标题，「偏好设置」和「回收站」是当前栏目的二级标题，栏目内各组使用三级标题。保存反馈靠近负责保存的组。回收站说明还原位置和永久删除的后果。
+
+## 消息中心 {#inbox}
+
+- 用于以阅读消息标题、摘要、时间和未读状态为主的收件箱。名为「消息中心」的页面若主要用于筛选、分页和处理业务记录，使用集合与队列（`page.list`），沿宿主网格铺满可用工作区宽度。
+- 全局入口默认只呈现名称和图标。消息页首依次呈现标题、已有“全部 / 未读”等范围及作用于当前列表的操作。宿主提供未读计数时，可在未读范围旁显示。
+- 消息行按标题、摘要和时间形成稳定列。宿主已有对象入口时优先交给标题；未读用可辨认的文字或图形加可访问名称表达。
+- 独立消息中心在主区水平居中限宽，标题与面板的起线对齐。面板从标题下方延伸到工作区底部，筛选与消息从顶部排列。少量消息的行高随内容，空状态沿用同一面板边界。长列表只在消息区按需滚动，保留上方范围和操作。空消息与没有未读分别使用对应说明。
+- 避免每条重复一个同样的主按钮。验收时用已读、未读、未读为零和长主题四份固定内容检查对齐与省略。
+
+## 结果反馈 {#result}
+
+- 行内反馈对准受影响字段，区域反馈保留当前任务上下文，整页结果用于需单独理解完成或中断结论的场合。按状态标识、结果标题、业务对象或摘要、已有操作的顺序组织。
+- 流程成功样例使用 64 px 状态容器、40 px 实际 SVG 和 24 px 结果标题。容器和图形各自定尺，使用语义成功色；步骤图标与行内标识使用更小尺度。提供对象名和已有编号，主动作使用指向具体目标的文案。
+- 把结果区域宽度和间距收在内容附近。较复杂的结果详情可在摘要后独立成组。窄屏允许按钮换行。描述当前的状态与影响，移除与已完成状态冲突的填写提示。
+- 完成态仅有标题、短摘要和一组动作时，将它们放在一个紧凑阅读组。独立结果在所属工作区内横向居中，流程名称和已完成步骤降为同轴的背景信息。样例面板最大宽度为 640 px。结果仍需与周边对象对照，或有多项详情可读时，沿宿主网格对齐并在摘要后分组。
+- 按实际绘出的笔画验收图标。样例的勾在 40 px SVG 内实际约为 32 × 24 px。至少核对浅色和深色下的笔画、结果与步骤的尺度差，以及能否连贯读出结果、对象和下一步。
+- 避免用大圆盘包裹正文大小的勾，或让背景和边框比结果文字更醒目。验收时在浏览器测量 SVG 和容器，并检查语义色、文字与动作层级。
+
+## 多区域工作区 {#workspace}
+
+- 主副区域承载整页任务时，共用可用工作区的边界。需要直接比较的内容同时可见。以馆藏校对为例，当前对象、修订版本、两处差异和原文对照排在待处理位置，已完成记录从历史入口查看，返回后继续当前校对。
+- 确定当前主要对象，再给列表、辅助资料、属性或历史分配剩余空间。文档优先保证可读行长，表格、代码和画布优先保证其内容区宽度。
+- 桌面主副面板共用工作区的上下边界，内侧正文和字段按内容取高。空间不足以并排时，先呈现宿主指定的当前区域，并用具名、可通过键盘操作的入口切换其余区域。给需要独立滚动的面板明确的高度边界和可访问名称。
+- 窄屏改单列且宿主已给出当前对象时，先呈现该对象的名称、当前状态和当前任务区。其他对象、长历史和辅助资料排在任务区之后，或放入宿主已有的切换区域。任务同时跨确认和产物审阅时，将当前产物类型与版本作为紧凑的上下文放在任务标题旁或确认区首段，产物正文可在后面阅读。没有选中对象时，从选择列表开始。用长对象名和多条历史验证首屏是否能读出正在处理的对象、决定及当前版本。
+- 避免两个面板等宽压缩主要对象，或让双重滚动隐藏标题与上下文。用长文、宽表、无选中对象和窄屏状态验证各区域。
+- 用 390 px 检查侧栏默认折叠、具名开关、Escape 关闭和焦点返回，并检查搜索、筛选、表格和行操作都能到达。宽屏同时呈现主区和侧栏。
 
 ---
 Title: Affix
@@ -8849,7 +9008,7 @@ App 组件通过 `Context` 提供上下文方法调用，因而 useApp 需要作
 
 ```tsx
 import React from 'react';
-import { App } from '@sue/design-web-react';
+import { App } from '@w-sue/design-web-react';
 
 const MyPage: React.FC = () => {
   const { message, notification, modal } = App.useApp();
@@ -8899,10 +9058,10 @@ App 组件只能在 `ConfigProvider` 之下才能使用 Design Token，如果需
 
 ```tsx
 // Entry component
-import { App } from '@sue/design-web-react';
-import type { MessageInstance } from '@sue/design-web-react/message/interface';
-import type { ModalStaticFunctions } from '@sue/design-web-react/modal/confirm';
-import type { NotificationInstance } from '@sue/design-web-react/notification/interface';
+import { App } from '@w-sue/design-web-react';
+import type { MessageInstance } from '@w-sue/design-web-react/message/interface';
+import type { ModalStaticFunctions } from '@w-sue/design-web-react/modal/confirm';
+import type { NotificationInstance } from '@w-sue/design-web-react/notification/interface';
 
 let message: MessageInstance;
 let notification: NotificationInstance;
@@ -8922,7 +9081,7 @@ export { message, notification, modal };
 ```tsx
 // sub page
 import React from 'react';
-import { Button, Space } from '@sue/design-web-react';
+import { Button, Space } from '@w-sue/design-web-react';
 
 import { message } from './store';
 
@@ -10177,7 +10336,7 @@ ConfigProvider 使用 React 的 [context](https://zh-hans.react.dev/learn/passin
 
 ```tsx
 import React from 'react';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 // ...
 const Demo: React.FC = () => (
@@ -10206,6 +10365,15 @@ export default Demo;
 <demo src="./demo/size.tsx">组件尺寸</demo>
 <demo src="./demo/theme.tsx">主题</demo>
 <demo src="./demo/wave.tsx">自定义波纹</demo>
+
+<demo src="./demo/overlay-layers.tsx">浮层范围</demo>
+
+<demo src="./demo/workspace-theme.tsx">工作区主题与设置导航</demo>
+<demo src="./demo/native-dialog.tsx">原生对话框中的下拉与反馈</demo>
+
+品牌覆盖同时设置 `Button.primaryColor`、`primaryBg`、`primaryHoverBg` 和 `primaryActiveBg`。原生表单规则限定在原生控件上，并与 Sue 共享控件高度。
+
+原生 `showModal()` 对话框内使用专用挂载节点。它与滚动区同级，下拉不受滚动裁切，反馈留在对话框内。Escape 先关下拉或最上层确认框，关闭后把焦点还给对应触发器。
 
 ## API
 
@@ -10394,6 +10562,18 @@ const {
 2. `ConfigProvider.config({ holderRender: (children) => <ConfigProvider prefixCls="prefix-2">{children}</ConfigProvider> })`
 3. `message.config({ prefixCls: 'prefix-3' })`
 
+## 浮层层级 {#overlay-layers}
+
+浮层按所属范围和实际打开顺序动态分配，不按组件的固定 z-index 排序。全局基线 `zIndexPopupBase` 默认为 1000。同一范围内，首个 Select、Popover、Tooltip、Dropdown、Picker、菜单等面板为基线 +100，后续每次 +1；普通面板嵌套共用范围。Modal、Drawer、图片预览、Tour、全屏 Spin 在当前普通最高值上 +1000，并建立新范围。
+
+例如：Select 1100 → Popover 1101 → 其他面板 1102 → Modal 2102 → Modal 内 Select 2202 → 内部面板 2203 → 新 Modal 3203。空栈首开 Modal 为 2000。
+
+页面面板始终低于 Modal；之后打开的页面面板继续使用页面范围，例如 1103。未碰撞时已有层级不变；页面范围追上 Modal 时，整体抬高前景范围及其自动分配的后代。
+
+Message、Notification 使用独立置顶序列；内容中打开的面板继承置顶范围。只在实际打开时登记，关闭动画结束后释放。关闭不压缩其他显示中的层级；全部关闭后恢复基线，内容更新和定位不占新层、不重建内容。
+
+显式 `zIndex`（包括 0）保持绝对覆盖语义，可覆盖自动优先级。组件 `zIndexPopup` 样式 token 是 CSS 后备值，不代表动态分配的最终层级。`getPopupContainer` / `getContainer` 只改变 DOM 挂载位置，仍受容器的 overflow 和 CSS 层叠上下文约束。
+
 ---
 Title: ContextMenu
 URL: https://www.ylib.design/components/context-menu-cn.md
@@ -10514,7 +10694,7 @@ URL: https://www.ylib.design/components/date-picker-cn.md
 ```jsx
 // 默认语言为 en-US，如果你需要设置其他语言，推荐在入口文件全局设置 locale
 // 确保还导入相关的 dayjs 文件，否则所有文本的区域设置都不会更改（例如范围选择器月份）
-import locale from '@sue/design-web-react/locale/zh_CN';
+import locale from '@w-sue/design-web-react/locale/zh_CN';
 import dayjs from 'dayjs';
 
 import 'dayjs/locale/zh-cn';
@@ -10963,7 +11143,7 @@ URL: https://www.ylib.design/components/drawer-cn.md
 | style | Drawer 面板的样式，如需仅配置 body 部分，请使用 `styles.body` | CSSProperties | - |  | 5.7.0 |
 | styles | 用于自定义 Drawer 组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 5.10.0 |
 | title | 标题 | ReactNode | - |  | × |
-| zIndex | 设置 Drawer 的 `z-index` | number | 1000 |  | × |
+| zIndex | 设置 Drawer 的 `z-index` | number | 动态分配 |  | × |
 | onClose | 点击遮罩层或左上角叉或取消按钮的回调 | function(e) | - |  | × |
 | drawerRender | 自定义渲染抽屉 | (node: ReactNode) => ReactNode | - | 5.18.0 | × |
 
@@ -10976,6 +11156,8 @@ URL: https://www.ylib.design/components/drawer-cn.md
 | onResizeEnd   | 结束拖拽调整大小时的回调 | () => void             | -      | 6.0.0 |
 
 ## Semantic DOM {#semantic-dom}
+
+`body` 是抽屉的可滚动正文区，默认零内边距。表单、时间线和详情应放进内层业务容器，并用宿主项目的间距 token 设置内边距。需要通栏的内容可贴边。
 
 <demo src="./demo/_semantic.tsx" simplify="true"></demo>
 
@@ -13359,7 +13541,7 @@ URL: https://www.ylib.design/components/modal-cn.md
 | open | 对话框是否可见 | boolean | - |  | × |
 | width | 宽度 | string \| number \| [Breakpoint](/components/grid-cn#col) | 520 | Breakpoint: 5.23.0 | × |
 | wrapClassName | 对话框外层容器的类名 | string | - |  | × |
-| zIndex | 设置 Modal 的 `z-index` | number | 1000 |  | × |
+| zIndex | 设置 Modal 的 `z-index` | number | 动态分配 |  | × |
 | onCancel | 点击遮罩层或右上角叉或取消按钮的回调 | function(e) | - |  | × |
 | onOk | 点击确定回调 | function(e) | - |  | × |
 | afterOpenChange | 打开和关闭 Modal 时动画结束后的回调 | (open: boolean) => void | - | 5.4.0 | × |
@@ -13406,7 +13588,7 @@ URL: https://www.ylib.design/components/modal-cn.md
 | title | 标题 | ReactNode | - |  |
 | width | 宽度 | string \| number | 416 |  |
 | wrapClassName | 对话框外层容器的类名 | string | - | 4.18.0 |
-| zIndex | 设置 Modal 的 `z-index` | number | 1000 |  |
+| zIndex | 设置 Modal 的 `z-index` | number | 动态分配 |  |
 | onCancel | 点击取消回调，参数为关闭函数，若返回 promise 时 resolve 为正常关闭, reject 为不关闭 | function(close) | - |  |
 | onOk | 点击确定回调，参数为关闭函数，若返回 promise 时 resolve 为正常关闭, reject 为不关闭 | function(close) | - |  |
 
@@ -14305,6 +14487,8 @@ URL: https://www.ylib.design/components/select-cn.md
 - 当选项少时（少于 5 项），建议直接将选项平铺，使用 [Radio](/components/radio-cn/) 是更好的选择。
 - 如果你在寻找一个可输可选的输入框，那你可能需要 [AutoComplete](/components/auto-complete-cn/)。
 
+- 简单的单选可以使用原生 `<select>`，尤其需要系统选择器时。需要搜索、多选、自定义选项或统一弹层时使用 Sue `Select`。选项数量可辅助判断是否平铺。
+
 ## 代码演示 {#examples}
 
 <demo src="./demo/basic.tsx">基本使用</demo>
@@ -14854,6 +15038,10 @@ URL: https://www.ylib.design/components/splitter-cn.md
 <demo src="./demo/nested-in-tabs.tsx" debug>标签页中嵌套</demo>
 <demo src="./demo/size-mix.tsx" debug>尺寸混合</demo>
 
+## 键盘与读屏
+
+Tab 聚焦可调整的分隔条，方向键调整尺寸，Shift 将步进从容器的 1% 放大到 10%。分隔条指向前一个逻辑面板。给面板传入 `id` 可复用已有标识，缺省时自动生成。通过 `draggerAccessibility({ index, value, min, max })` 返回可访问名称、标题 ID 或值文本，索引从 0 开始，数值为该面板占容器的百分比。
+
 ## API
 
 通用属性参考：[通用属性](/docs/react/common-props)
@@ -14868,6 +15056,7 @@ URL: https://www.ylib.design/components/splitter-cn.md
 | collapsible | `motion` 是否开启折叠动画，`icon` 自定义折叠图标 | `{ motion?: boolean; icon?: { start?: ReactNode; end?: ReactNode } }` | - | 6.4.0 | × |
 | destroyOnHidden | 折叠时（size 为 0）销毁面板内容，应用于所有面板，可在单个面板上覆盖 | `boolean` | `false` | 6.4.0 | × |
 | draggerIcon | 拖拽图标 | `ReactNode` | - | 6.0.0 | × |
+| draggerAccessibility | 分隔条可访问名称和数值文本 | `SplitterDraggerAccessibility` | - | - | - |
 | lazy | 延迟渲染模式 | `boolean` | `false` | 5.23.0 | × |
 | onCollapse | 展开-收起时回调 | `(collapsed: boolean[], sizes: number[]) => void` | - | 5.28.0 | × |
 | orientation | 布局方向 | `horizontal` \| `vertical` | `horizontal` | - | × |
@@ -14886,6 +15075,7 @@ URL: https://www.ylib.design/components/splitter-cn.md
 | defaultSize | 初始面板大小，支持数字 px 或者文字 '百分比%' 类型 | `number \| string` | - | - |
 | destroyOnHidden | 折叠时（size 为 0）销毁面板内容，覆盖 Splitter 的 `destroyOnHidden` | `boolean` | - | 6.4.0 |
 | max | 最大阈值，支持数字 px 或者文字 '百分比%' 类型 | `number \| string` | - | - |
+| id | 面板元素 ID | `string` | - | - |
 | min | 最小阈值，支持数字 px 或者文字 '百分比%' 类型 | `number \| string` | - | - |
 | resizable | 是否开启拖拽伸缩 | `boolean` | `true` | - |
 | size | 受控面板大小，支持数字 px 或者文字 '百分比%' 类型 | `number \| string` | - | - |
@@ -15350,8 +15540,8 @@ const columns = [
 
 ```tsx
 import React from 'react';
-import { Table } from '@sue/design-web-react';
-import type { TableColumnsType } from '@sue/design-web-react';
+import { Table } from '@w-sue/design-web-react';
+import type { TableColumnsType } from '@w-sue/design-web-react';
 
 interface User {
   key: number;
@@ -15900,7 +16090,7 @@ URL: https://www.ylib.design/components/tooltip-cn.md
 注意：配置后 `getContainer`、`arrow` 等属性将会失效。
 
 ```tsx
-import { Button, ConfigProvider, Space, Tooltip } from '@sue/design-web-react';
+import { Button, ConfigProvider, Space, Tooltip } from '@w-sue/design-web-react';
 
 export default () => (
   <ConfigProvider
@@ -16011,7 +16201,7 @@ URL: https://www.ylib.design/components/tour-cn.md
 | styles | 用于自定义组件内部各语义化结构的行内 style，支持对象或函数 | Record<[SemanticDOM](#semantic-dom), CSSProperties> \| (info: { props })=> Record<[SemanticDOM](#semantic-dom), CSSProperties> | - |  | 6.0.0 |
 | indicatorsRender | 自定义指示器 | `(current: number, total: number) => ReactNode` | - | 5.2.0 | × |
 | actionsRender | 自定义操作按钮 | `(originNode: ReactNode, info: { current: number, total: number }) => ReactNode` | - | 5.25.0 | × |
-| zIndex | Tour 的层级 | number | 1001 | 5.3.0 | × |
+| zIndex | Tour 的层级 | number | 动态分配 | 5.3.0 | × |
 | getPopupContainer | 设置 Tour 浮层的渲染节点，默认是 body | `(node: HTMLElement) => HTMLElement` | body | 5.12.0 | × |
 
 ### TourStep 引导步骤卡片
@@ -16765,14 +16955,14 @@ Title: 更新日志
 URL: https://www.ylib.design/components/changelog-cn.md
 ---
 
-> 本文档对齐 `@sue/design-web-vue` 变更节奏；React 包为 `@sue/design-web-react`。
+> 本文档对齐 `@w-sue/design-web-vue` 变更节奏；React 包为 `@w-sue/design-web-react`。
 
 
 ## Unreleased
 
 ### Breaking Changes
 
-- 移除 `Steps` 标准组件及相关导出、全局组件声明、`ConfigProvider.steps` 和 `theme.components.Steps` 配置；步骤流程生成指引迁移到 `@sue/design-web-scenarios` 的 `step` 场景。
+- 移除 `Steps` 标准组件及相关导出、全局组件声明、`ConfigProvider.steps` 和 `theme.components.Steps` 配置；步骤流程生成指引迁移到 `@w-sue/design-web-scenarios` 的 `step` 场景。
 
 ## V1.3.3
 

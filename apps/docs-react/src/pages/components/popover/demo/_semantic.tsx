@@ -1,6 +1,6 @@
 import React from 'react';
-import { Popover } from '@sue/design-web-react';
-import type { PopoverProps } from '@sue/design-web-react';
+import { Popover } from '@w-sue/design-web-react';
+import type { PopoverProps } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

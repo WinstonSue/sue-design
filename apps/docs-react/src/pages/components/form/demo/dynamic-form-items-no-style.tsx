@@ -1,7 +1,7 @@
 import { CircleMinus, Plus } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Form, Input, Space } from '@sue/design-web-react';
+import { Button, Form, Input, Space } from '@w-sue/design-web-react';
 
 const onFinish = (values: any) => {
   console.log('Received values of form:', values);

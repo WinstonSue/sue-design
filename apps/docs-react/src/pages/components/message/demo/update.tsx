@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, message } from '@sue/design-web-react';
+import { Button, message } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [messageApi, contextHolder] = message.useMessage();

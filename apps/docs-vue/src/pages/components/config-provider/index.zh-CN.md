@@ -48,6 +48,15 @@ ConfigProvider 使用 Vue 的 provide/inject 特性，只需在应用外围包�
   <demo src="./demo/use-config.vue">获取配置</demo>
 </demo-group>
 
+<demo src="./demo/overlay-layers.vue">浮层范围</demo>
+
+<demo src="./demo/workspace-theme.vue">工作区主题与设置导航</demo>
+<demo src="./demo/native-dialog.vue">原生对话框中的下拉与反馈</demo>
+
+品牌覆盖同时设置 `Button.primaryColor`、`primaryBg`、`primaryHoverBg` 和 `primaryActiveBg`。原生表单规则限定在原生控件上，并与 Sue 共享控件高度。
+
+原生 `showModal()` 对话框内使用专用挂载节点。它与滚动区同级，下拉不受滚动裁切，反馈留在对话框内。Escape 先关下拉或最上层确认框，关闭后把焦点还给对应触发器。
+
 ## API
 
 通用属性参考：[通用属性](/docs/vue/common-props)
@@ -83,7 +92,7 @@ ConfigProvider 使用 Vue 的 provide/inject 特性，只需在应用外围包�
 设置 `Modal`、`Message`、`Notification` 静态方法配置，只会对非 hooks 的静态方法调用生效。
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 ConfigProvider.config({
@@ -104,7 +113,7 @@ ConfigProvider.config({
 获取父级 `Provider` 的值，如 `DisabledContextProvider`、`SizeContextProvider`。
 
 ```ts
-import { useConfig } from '@sue/design-web-vue/config-provider/context'
+import { useConfig } from '@w-sue/design-web-vue/config-provider/context'
 
 const config = useConfig
 const { componentDisabled, componentSize } = config.value
@@ -227,10 +236,22 @@ const { componentDisabled, componentSize } = config.value
 
 相关 issue: [#39045]
 
-Vite 生产模式下 cjs 默认导出需要使用 `enUS.default`。你可以直接从 `locale/` 入口引入，如 `import enUS from '@sue/design-web-vue/locale/en_US'`，保证开发和生产一致。
+Vite 生产模式下 cjs 默认导出需要使用 `enUS.default`。你可以直接从 `locale/` 入口引入，如 `import enUS from '@w-sue/design-web-vue/locale/en_US'`，保证开发和生产一致。
 
 ### `prefixCls` 的优先级（前者会被后者覆盖） {#faq-prefixcls-priority}
 
 1. ConfigProvider.config 设置 prefixCls 为 prefix-1
 2. ConfigProvider.config 设置 holderRender（内部包裹 ConfigProvider 并设置 prefix-2）
 3. message.config 设置 prefixCls 为 prefix-3
+
+## 浮层层级 {#overlay-layers}
+
+浮层按所属范围和实际打开顺序动态分配，不按组件的固定 z-index 排序。全局基线 `zIndexPopupBase` 默认为 1000。同一范围内，首个 Select、Popover、Tooltip、Dropdown、Picker、菜单等面板为基线 +100，后续每次 +1；普通面板嵌套共用范围。Modal、Drawer、图片预览、Tour、全屏 Spin 在当前普通最高值上 +1000，并建立新范围。
+
+例如：Select 1100 → Popover 1101 → 其他面板 1102 → Modal 2102 → Modal 内 Select 2202 → 内部面板 2203 → 新 Modal 3203。空栈首开 Modal 为 2000。
+
+页面面板始终低于 Modal；之后打开的页面面板继续使用页面范围，例如 1103。未碰撞时已有层级不变；页面范围追上 Modal 时，整体抬高前景范围及其自动分配的后代。
+
+Message、Notification 使用独立置顶序列；内容中打开的面板继承置顶范围。只在实际打开时登记，关闭动画结束后释放。关闭不压缩其他显示中的层级；全部关闭后恢复基线，内容更新和定位不占新层、不重建内容。
+
+显式 `zIndex`（包括 0）保持绝对覆盖语义，可覆盖自动优先级。组件 `zIndexPopup` 样式 token 是 CSS 后备值，不代表动态分配的最终层级。`getPopupContainer` / `getContainer` 只改变 DOM 挂载位置，仍受容器的 overflow 和 CSS 层叠上下文约束。

@@ -8,7 +8,7 @@ The most basic usage.
 
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 

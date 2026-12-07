@@ -45,6 +45,8 @@ Emphasis on presentation. The grid layout has no specific browsing order, and ea
 
 ### Search data
 
+Group title, path, and content matches for the same object. Link the object name to its details and expanded passages to their exact locations. Announce the object count politely when results settle. Keep focus on the scope control when changing scope and restore focus to the trigger when dismissing a search overlay. Keep filters and Clear available for an empty result.
+
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*pEyLSJsDgYIAAAAAAAAAAABkARQnAQ">
 </ImagePreview>
@@ -154,6 +156,8 @@ Click New, and the object editing area will appear at the button position, and t
 ### delete
 
 #### Delete directly
+
+After moving an item to Trash, show nearby confirmation and offer Undo. Keep Restore available in Trash. Before permanent deletion, confirm the object name and scope, and return focus to the trigger after cancellation.
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*rPUVTqeMzzgAAAAAAAAAAABkARQnAQ">

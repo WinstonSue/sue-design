@@ -358,9 +358,9 @@ import { CircleHelp } from '@lucide/vue'
 ```vue
 <script setup lang="ts">
 import { CircleHelp } from '@lucide/vue'
-import type { FloatButtonProps } from '@sue/design-web-vue'
+import type { FloatButtonProps } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

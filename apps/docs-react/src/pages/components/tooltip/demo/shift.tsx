@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Tooltip } from '@sue/design-web-react';
+import { Button, Tooltip } from '@w-sue/design-web-react';
 
 const style: React.CSSProperties = {
   width: '300vw',

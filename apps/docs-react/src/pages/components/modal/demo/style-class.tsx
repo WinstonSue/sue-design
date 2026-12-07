@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Button, Flex, Modal } from '@sue/design-web-react';
-import type { GetProp, ModalProps } from '@sue/design-web-react';
+import { Button, Flex, Modal } from '@w-sue/design-web-react';
+import type { GetProp, ModalProps } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const lineStyle: React.CSSProperties = {

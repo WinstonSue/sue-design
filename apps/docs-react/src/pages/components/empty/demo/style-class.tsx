@@ -1,6 +1,6 @@
 import React from 'react';
-import type { EmptyProps, GetProp } from '@sue/design-web-react';
-import { Button, Empty, Flex } from '@sue/design-web-react';
+import type { EmptyProps, GetProp } from '@w-sue/design-web-react';
+import { Button, Empty, Flex } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const emptySharedProps: EmptyProps = {

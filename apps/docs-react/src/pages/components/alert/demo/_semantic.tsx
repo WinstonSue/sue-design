@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert, Button, Flex } from '@sue/design-web-react';
+import { Alert, Button, Flex } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

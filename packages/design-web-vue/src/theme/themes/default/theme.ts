@@ -1,4 +1,4 @@
-import { createTheme } from '@sue/cssinjs'
+import { createTheme } from '@w-sue/cssinjs'
 import defaultDerivative from './index'
 
 const defaultTheme = createTheme(defaultDerivative)

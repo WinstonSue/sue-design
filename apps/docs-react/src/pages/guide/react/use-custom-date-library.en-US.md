@@ -23,7 +23,7 @@ For example:
 
 ```tsx
 import momentGenerateConfig from '@rc-component/picker/generate/moment';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 import type { Moment } from 'moment';
 
 const MyDatePicker = DatePicker.generatePicker<Moment>(momentGenerateConfig);
@@ -39,7 +39,7 @@ For example:
 
 ```tsx
 import * as React from 'react';
-import type { PickerTimeProps } from '@sue/design-web-react/date-picker/generatePicker';
+import type { PickerTimeProps } from '@w-sue/design-web-react/date-picker/generatePicker';
 import type { Moment } from 'moment';
 
 import DatePicker from './DatePicker';
@@ -63,7 +63,7 @@ For example:
 
 ```tsx
 import momentGenerateConfig from '@rc-component/picker/generate/moment';
-import { Calendar } from '@sue/design-web-react';
+import { Calendar } from '@w-sue/design-web-react';
 import type { Moment } from 'moment';
 
 const MyCalendar = Calendar.generateCalendar<Moment>(momentGenerateConfig);
@@ -88,7 +88,7 @@ export { default as TimePicker } from './TimePicker';
 Modify `src/App.tsx`,import `moment` and custom component.
 
 ```diff
-- import { DatePicker, Calendar } from '@sue/design-web-react';
+- import { DatePicker, Calendar } from '@w-sue/design-web-react';
 - import format from 'dayjs';
 
 + import { DatePicker, TimePicker, Calendar } from './components';
@@ -123,7 +123,7 @@ Code as follows:
 
 ```tsx
 import dateFnsGenerateConfig from '@rc-component/picker/generate/dateFns';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 
 const MyDatePicker = DatePicker.generatePicker<Date>(dateFnsGenerateConfig);
 
@@ -140,7 +140,7 @@ Create a `src/components/DatePicker.tsx` file, and implement the luxon based pic
 
 ```tsx
 import luxonGenerateConfig from '@rc-component/picker/generate/luxon';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 import type { DateTime } from 'luxon';
 
 const MyDatePicker = DatePicker.generatePicker<DateTime>(luxonGenerateConfig);
@@ -163,7 +163,7 @@ It is possible to customize these default luxon behaviors by adjusting the luxon
 
 ```tsx
 import luxonGenerateConfig from '@rc-component/picker/generate/luxon';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 import type { DateTime } from 'luxon';
 
 const customLuxonConfig = {

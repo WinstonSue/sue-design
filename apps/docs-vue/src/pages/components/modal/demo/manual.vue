@@ -7,7 +7,7 @@ Manually updating and destroying a modal through instance.
 </docs>
 
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 
 const [modal, ContextHolder] = Modal.useModal()
 function countDown() {

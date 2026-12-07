@@ -7,8 +7,8 @@ You can customize the [semantic dom](#semantic-dom) style of Popover by passing 
 </docs>
 
 <script setup lang="ts">
-import type { PopoverProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { PopoverProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

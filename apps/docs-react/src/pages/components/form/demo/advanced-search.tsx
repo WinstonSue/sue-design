@@ -1,7 +1,7 @@
 import { ChevronDown } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Button, Col, Form, Input, Row, Select, Space, theme } from '@sue/design-web-react';
+import { Button, Col, Form, Input, Row, Select, Space, theme } from '@w-sue/design-web-react';
 
 const AdvancedSearchForm = () => {
   const { token } = theme.useToken();

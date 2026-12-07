@@ -8,7 +8,7 @@ A group of radio components.
 
 <script setup lang="ts">
 import { ChartColumn, ChartLine, ChartPie, ChartScatter } from '@lucide/vue'
-import type { RadioOptionType } from '@sue/design-web-vue'
+import type { RadioOptionType } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 

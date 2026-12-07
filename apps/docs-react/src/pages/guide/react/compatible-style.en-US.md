@@ -106,7 +106,7 @@ When toggled, styles will downgrade CSS logical properties:
 Sue Design supports configuring `@layer` for unified css priority downgrade since `5.17.0`. After the downgrade, the style of Sue Design will always be lower than the default CSS selector priority, so that users can override the style (please be sure to check the browser compatibility of `@layer`).When enable `layer`, the child element **must** wrap `ConfigProvider` to update the icon-related styles:
 
 ```tsx
-import { ConfigProvider, StyleProvider } from '@sue/design-web-react';
+import { ConfigProvider, StyleProvider } from '@w-sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>
@@ -248,7 +248,7 @@ In some cases, you may need Sue Design to coexist with other style libraries, su
 As mentioned earlier, when using StyleProvider, you must wrap ConfigProvider to update icon-related styles:
 
 ```tsx
-import { ConfigProvider, StyleProvider } from '@sue/design-web-react';
+import { ConfigProvider, StyleProvider } from '@w-sue/design-web-react';
 
 export default () => (
   <StyleProvider layer>
@@ -285,8 +285,8 @@ Declare layer order before importing Tailwind. `sue` sits after `base` and befor
 @layer theme, base, reset, sue, components, utilities;
 
 @import "tailwindcss";
-@import "@sue/design-spec/reset.css" layer(reset);
-@import "@sue/design-web-react/dist/sue.css";
+@import "@w-sue/design-spec/reset.css" layer(reset);
+@import "@w-sue/design-web-react/dist/sue.css";
 ```
 
 Put `reset.css` in `layer(reset)`. Unlayered reset would beat `@layer sue`. `sue.css` is already inside `@layer sue`; do not add `layer(sue)`. Omit the last import when you are not using the static file.

@@ -67,7 +67,7 @@ const year = shallowRef()
 多选，不支持 `showTime` 以及 `picker="time"`。
 ```vue
 <script setup lang="ts">
-import type { DatePickerEmits } from '@sue/design-web-vue/date-picker/generatePicker/generateSinglePicker.tsx'
+import type { DatePickerEmits } from '@w-sue/design-web-vue/date-picker/generatePicker/generateSinglePicker.tsx'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { shallowRef } from 'vue'
@@ -111,7 +111,7 @@ const handleChange: DatePickerEmits<Dayjs>['change'] = (date, dateString) => {
 DatePicker 默认会根据 `picker` 的交互行为，自动选择是否需要确认按钮。你也可以通过 `needConfirm` 属性来手动设置是否需要确认按钮。当有 `needConfirm` 时，用户始终需要点击确认按钮才能完成选择。反之，则会在选择或者失去焦点时提交。
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const handleChange: DatePickerProps<Dayjs, false>['onChange'] = (date, dateString) => {
@@ -160,7 +160,7 @@ function handleChange(value: any) {
 使用 `format` 属性，可以自定义日期显示格式。当 `format` 为数组时，选择器输入框可以输入数组中任意一个有效格式。
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import customParseFormat from 'dayjs/plugin/customParseFormat'
 import { shallowRef } from 'vue'
@@ -454,7 +454,7 @@ function handleChange(date: any, dateString: string | string[]) {
 使用 `disabledDate` 的 `info.from` 来限制动态的日期区间选择。
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const getYearMonth = (date: Dayjs) => date.year() * 12 + date.month()
@@ -518,7 +518,7 @@ const disabled6MonthsDate: DatePickerProps['disabledDate'] = (current, { from, t
 可以预设常用的日期范围以提高用户体验。自 `5.8.0` 开始，preset value 支持回调函数返回值方式。
 ```vue
 <script setup lang="ts">
-import type { RangePickerProps } from '@sue/design-web-vue'
+import type { RangePickerProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { h } from 'vue'
@@ -644,7 +644,7 @@ const size = shallowRef<SizeType>('medium')
 使用 `cellRender` 插槽可以自定义单元格的内容和样式。
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const highlightStyle = {
@@ -773,7 +773,7 @@ function handleChange(date: any, dateString: string | string[]) {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { computed, h, ref, resolveComponent } from 'vue'
@@ -992,8 +992,8 @@ function handleRangeOpenChange(nextOpen: boolean) {
 通过 `locale` 配置支持特殊的年历格式。
 ```vue
 <script setup lang="ts">
-import en from '@sue/design-web-vue/date-picker/locale/en_US'
-import enUS from '@sue/design-web-vue/locale/en_US'
+import en from '@w-sue/design-web-vue/date-picker/locale/en_US'
+import enUS from '@w-sue/design-web-vue/locale/en_US'
 import dayjs from 'dayjs'
 import buddhistEra from 'dayjs/plugin/buddhistEra'
 import { shallowRef } from 'vue'
@@ -1095,8 +1095,8 @@ DatePicker 形态变体，可选 `outlined` `filled` `borderless` `underlined` �
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 DatePicker 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { useToken } = theme
 const { token } = useToken()
@@ -1141,7 +1141,7 @@ const stylesFn: DatePickerProps['styles'] = (info) => {
 可以通过 `placement` 手动指定弹出的位置。
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 type PlacementType = DatePickerProps['placement']
@@ -1224,7 +1224,7 @@ function handleChange(date: Dayjs | (Dayjs | null)[] | null, dateString: string 
 
 ```vue
 <script setup lang="ts">
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 import dayjs from 'dayjs'
 
 import 'dayjs/locale/zh-cn'

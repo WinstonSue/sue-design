@@ -1,7 +1,7 @@
 import { X } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Card, Form, Input, Space } from '@sue/design-web-react';
+import { Button, Card, Form, Input, Space } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
 
 const App: React.FC = () => {

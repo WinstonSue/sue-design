@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Input } from '@sue/design-web-react';
+import { Flex, Input } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
 import { runes } from 'runes2';
 

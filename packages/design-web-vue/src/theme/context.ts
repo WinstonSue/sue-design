@@ -1,4 +1,4 @@
-import type { Theme } from '@sue/cssinjs'
+import type { Theme } from '@w-sue/cssinjs'
 import type { InjectionKey, Ref } from 'vue'
 
 import type { AliasToken, MapToken, OverrideToken, SeedToken } from './interface'
@@ -37,9 +37,9 @@ export interface DesignTokenProviderProps {
    * @since 6.0.0
    * @example
    * ```tsx
-   * import { ConfigProvider } from '@sue/design-web-vue';
-   * import '@sue/design-spec/reset.css';
-   * import '@sue/design-web-vue/dist/sue.css';
+   * import { ConfigProvider } from '@w-sue/design-web-vue';
+   * import '@w-sue/design-spec/reset.css';
+   * import '@w-sue/design-web-vue/dist/sue.css';
    *
    * const Demo = () => (
    *   <ConfigProvider theme={{ zeroRuntime: true }}>

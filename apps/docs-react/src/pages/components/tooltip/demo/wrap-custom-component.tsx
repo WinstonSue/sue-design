@@ -1,5 +1,5 @@
 import React from 'react';
-import { Tooltip } from '@sue/design-web-react';
+import { Tooltip } from '@w-sue/design-web-react';
 
 const ComponentWithEvents = React.forwardRef<HTMLSpanElement, React.HTMLAttributes<HTMLElement>>(
   (props, ref) => (

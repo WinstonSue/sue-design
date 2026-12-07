@@ -12,7 +12,7 @@
 最简单的用法，支持确认标题和描述。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -227,7 +227,7 @@ onMounted(() => {
 可以判断是否需要弹出。
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
@@ -377,7 +377,7 @@ function handleOpenChange() {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Popconfirm 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { PopconfirmProps } from '@sue/design-web-vue'
+import type { PopconfirmProps } from '@w-sue/design-web-vue'
 
 const classes: PopconfirmProps['classes'] = {
   container: 'demo-popconfirm-container',

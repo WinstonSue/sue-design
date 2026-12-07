@@ -9,7 +9,7 @@ Dynamically add and remove items. The `layoutChange` event provides column infor
 <script setup lang="ts">
 
 import { X } from '@lucide/vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()

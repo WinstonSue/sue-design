@@ -1,5 +1,5 @@
 import React from 'react';
-import { Tabs } from '@sue/design-web-react';
+import { Tabs } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Tabs

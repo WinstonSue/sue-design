@@ -8,7 +8,7 @@ If uploaded file is a picture, the thumbnail can be shown. `IE8/9` do not suppor
 
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadFile } from '@sue/design-web-vue'
+import type { UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {

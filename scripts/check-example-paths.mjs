@@ -3,10 +3,10 @@ import path from 'node:path'
 
 const roots = ['apps/docs-vue', 'apps/docs-react', 'README.md']
 const forbidden = [
-  /@sue\/design-web-react\/es\//,
-  /@sue\/design-web-vue\/core\//,
-  /@sue\/design-web-react\/lib\//,
-  /@sue\/design-web-vue\/es\//,
+  /@w-sue\/design-web-react\/es\//,
+  /@w-sue\/design-web-vue\/core\//,
+  /@w-sue\/design-web-react\/lib\//,
+  /@w-sue\/design-web-vue\/es\//,
 ]
 
 const files = []

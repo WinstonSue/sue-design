@@ -1,8 +1,8 @@
 import { ChevronDown } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import type { DropdownProps, MenuProps } from '@sue/design-web-react';
-import { Dropdown, Space } from '@sue/design-web-react';
+import type { DropdownProps, MenuProps } from '@w-sue/design-web-react';
+import { Dropdown, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [open, setOpen] = useState(false);

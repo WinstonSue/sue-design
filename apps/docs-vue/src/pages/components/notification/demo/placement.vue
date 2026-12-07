@@ -9,7 +9,7 @@ A notification box can appear from the `top` `bottom` `topLeft` `topRight` `bott
 <script lang="ts" setup>
 
 import { PanelBottom, PanelTop, Radius } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 

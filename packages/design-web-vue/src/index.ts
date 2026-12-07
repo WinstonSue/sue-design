@@ -1,6 +1,6 @@
 import type { App, Plugin } from 'vue'
 import type { SizeType } from './config-provider/SizeContext'
-import { StyleProvider } from '@sue/cssinjs'
+import { StyleProvider } from '@w-sue/cssinjs'
 import * as components from './components'
 import version from './version'
 

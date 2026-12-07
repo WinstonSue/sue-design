@@ -1,8 +1,8 @@
 import { ChartColumn, Cloud, LayoutGrid, Store, Upload as UploadIcon, User, Users, Video } from 'lucide-react'
 import React from 'react';
 ;
-import type { MenuProps } from '@sue/design-web-react';
-import { Layout, Menu, theme } from '@sue/design-web-react';
+import type { MenuProps } from '@w-sue/design-web-react';
+import { Layout, Menu, theme } from '@w-sue/design-web-react';
 
 const { Header, Content, Footer, Sider } = Layout;
 

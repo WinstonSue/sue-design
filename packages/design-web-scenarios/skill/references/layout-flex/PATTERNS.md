@@ -43,7 +43,7 @@ Vue 列表把响应式字段留在 `.value` 上。若表格导出 `full`，可�
 
 ## React recipe
 
-React 不要使用 Vue `.value`。`Table full` 若未从 `@sue/design-web-react` 导出，就把表格放进 `container="fill"`，用 `scroll.y` 或填充区滚动，不要虚构 `full`。完整片段见 `code/toolbar-fill.react.tsx`。
+React 不要使用 Vue `.value`。`Table full` 若未从 `@w-sue/design-web-react` 导出，就把表格放进 `container="fill"`，用 `scroll.y` 或填充区滚动，不要虚构 `full`。完整片段见 `code/toolbar-fill.react.tsx`。
 
 ## 使用前检查
 

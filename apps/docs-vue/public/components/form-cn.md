@@ -11,7 +11,7 @@
 基础表单用法。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const model = reactive({
@@ -62,7 +62,7 @@ const formRef = shallowRef<FormInstance>()
 通过表单实例方法与数据域交互。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -364,7 +364,7 @@ const variantOptions = [
 ```vue
 <script setup lang="ts">
 import { Info } from '@lucide/vue'
-import type { FormProps } from '@sue/design-web-vue'
+import type { FormProps } from '@w-sue/design-web-vue'
 
 import { h, reactive } from 'vue'
 
@@ -545,8 +545,8 @@ const model = reactive({
 使用 warningOnly 规则展示非阻塞提示。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
-import { message } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -672,8 +672,8 @@ const model = reactive({
 仅校验，不更新校验状态。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
-import { message } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -1169,7 +1169,7 @@ function handleFinish(values: any) {
 ```vue
 <script setup lang="ts">
 import type { PropType } from 'vue'
-import { InputNumber, Select } from '@sue/design-web-vue'
+import { InputNumber, Select } from '@w-sue/design-web-vue'
 import { defineComponent, h, reactive, ref, watch } from 'vue'
 
 type Currency = 'rmb' | 'dollar'
@@ -1308,7 +1308,7 @@ const model = reactive({
 ```vue
 <script setup lang="ts">
 import { Smile, User } from '@lucide/vue'
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 
 import { reactive, ref, shallowRef } from 'vue'
 
@@ -1512,7 +1512,7 @@ function handleFinish(values: any) {
 注册表单示例。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { computed, reactive, ref, shallowRef, watch } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -1745,7 +1745,7 @@ function handleFinish(values: any) {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 
 import { computed, reactive, ref, shallowRef } from 'vue'
 
@@ -1833,7 +1833,7 @@ function handleReset() {
 在弹窗中使用表单。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, ref, shallowRef } from 'vue'
 
 interface Values {
@@ -2094,7 +2094,7 @@ import { Smile } from '@lucide/vue'
 根据状态动态切换校验规则。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, ref, shallowRef, watch } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -2156,7 +2156,7 @@ async function handleCheck() {
 字段之间的依赖校验。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef, watch } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -2266,7 +2266,7 @@ function handleFinish(values: any) {
 校验失败时/手动滚动到错误字段。
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -2464,7 +2464,7 @@ function handleFinish(values: any) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Form 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { FormProps } from '@sue/design-web-vue'
+import type { FormProps } from '@w-sue/design-web-vue'
 import { reactive } from 'vue'
 
 const classes = {
@@ -2824,7 +2824,7 @@ Vue 版本事件名省略 React 版本的 `on` 前缀，例如 React 的 `onValu
 ### 方法 {#form-methods}
 
 ```ts
-import { FormInstance } from '@sue/design-web-vue'
+import { FormInstance } from '@w-sue/design-web-vue'
 
 const formRef = ref<FormInstance>()
 ```

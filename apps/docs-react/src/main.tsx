@@ -4,9 +4,10 @@ import { StyleProvider } from '@ant-design/cssinjs'
 import { RouterProvider, createBrowserRouter } from 'react-router-dom'
 import { routes } from './routes'
 import './styles.css'
-import '@sue/design-spec/reset.css'
-import '@sue/design-web-react/dist/sue.css'
+import '@w-sue/design-spec/reset.css'
+import '@w-sue/design-web-react/dist/sue.css'
 import './styles/markdown.css'
+import '../../docs-shared/styles.css'
 
 const router = createBrowserRouter(routes)
 

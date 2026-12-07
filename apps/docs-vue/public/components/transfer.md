@@ -17,7 +17,7 @@ One or more elements can be selected from either column, one click on the proper
 The most basic usage of `Transfer` involves providing the source data and target keys arrays, plus the rendering and some callback functions.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {
@@ -73,7 +73,7 @@ const handleScroll: TransferEmits['scroll'] = (direction, e) => {
 Use `oneWay` to make Transfer the one way style.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {
@@ -142,7 +142,7 @@ const handleScroll: TransferEmits['scroll'] = (direction, e) => {
 Transfer with a search box.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -209,7 +209,7 @@ Advanced Usage of Transfer.
 You can customize the labels of the transfer buttons, the width and height of the columns, and what should be displayed in the footer.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -292,7 +292,7 @@ const panelStyles: TransferProps['styles'] = {
 Customize each Transfer Item, allowing you to render a complex datasource.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { h, onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -382,9 +382,9 @@ Note:
 ```vue
 <script setup lang="ts">
 import { ChevronsLeft, ChevronsRight } from '@lucide/vue'
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 
-import { Button, message } from '@sue/design-web-vue'
+import { Button, message } from '@w-sue/design-web-vue'
 import { computed, h, ref } from 'vue'
 
 interface RecordType {
@@ -487,7 +487,7 @@ const actions = computed(() => [
 Store a large amount of items with pagination.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -549,8 +549,8 @@ const handleChange: TransferEmits['change'] = (newTargetKeys, direction, moveKey
 Use the Table component as the customize render list.
 ```vue
 <script setup lang="ts">
-import type { TableProps, TransferEmits, TransferProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps, TransferEmits, TransferProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -694,7 +694,7 @@ function tableOnRow(slot: ListSlotProps): TableProps['onRow'] {
 Customize the render list with a Tree component.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface TreeNode {
@@ -801,7 +801,7 @@ const emptyData: any[] = []
 You can customize the semantic dom style of Transfers by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TransferProps } from '@sue/design-web-vue'
+import type { TransferProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const mockData = Array.from({ length: 20 }).map<any>((_, i) => ({
@@ -875,7 +875,7 @@ const stylesFn: TransferProps['styles'] = (info) => {
 Custom the labels for select all checkboxes.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {

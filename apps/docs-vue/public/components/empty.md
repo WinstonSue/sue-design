@@ -18,7 +18,7 @@ Basic empty state.
 Choose built-in image.
 ```vue
 <script setup lang="ts">
-import { Empty } from '@sue/design-web-vue'
+import { Empty } from '@w-sue/design-web-vue'
 </script>
 
 <template>

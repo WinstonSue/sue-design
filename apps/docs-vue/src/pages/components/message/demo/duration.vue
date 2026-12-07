@@ -7,7 +7,7 @@ Customize message display duration from default `3s` to `10s`.
 </docs>
 
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 

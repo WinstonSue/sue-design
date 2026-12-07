@@ -7,7 +7,7 @@ Extra actions should be placed at corner of drawer in Sue Design, you can use `e
 </docs>
 
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)

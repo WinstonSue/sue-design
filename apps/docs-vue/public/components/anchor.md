@@ -361,7 +361,7 @@ Replace path in browser history, so back button returns to previous page instead
 You can customize the [semantic dom](#semantic-dom) style of Anchor by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { AnchorProps } from '@sue/design-web-vue'
+import type { AnchorProps } from '@w-sue/design-web-vue'
 
 const classesObject: AnchorProps['classes'] = {
   root: 'demo-anchor-root',

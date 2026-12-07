@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Form, Input, Select, Space, Tooltip } from '@sue/design-web-react';
+import { Button, Form, Input, Select, Space, Tooltip } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
 
 const onFinish = (values: any) => {

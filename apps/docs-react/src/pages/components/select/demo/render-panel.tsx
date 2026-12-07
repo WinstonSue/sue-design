@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Select, Switch } from '@sue/design-web-react';
+import { Flex, Select, Switch } from '@w-sue/design-web-react';
 
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalSelect } = Select;
 

@@ -10,7 +10,7 @@ Almost anything can be represented in a tree structure. Examples include directo
 The most basic usage, tell you how to use checkable, selectable, disabled, defaultExpandKeys, and etc.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -76,7 +76,7 @@ const onCheck: TreeEmits['check'] = (checkedKeys, info) => {
 Controlled mode lets parent nodes reflect the status of child nodes more intelligently.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -165,7 +165,7 @@ const onSelect: TreeEmits['select'] = (selectedKeysValue, info) => {
 Drag treeNode to insert after the other treeNode or insert into the other parent TreeNode.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type Key = string | number
@@ -281,7 +281,7 @@ const onDrop: TreeEmits['drop'] = (info) => {
 To load data asynchronously when click to expand a treeNode.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeProps } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type Key = string | number
@@ -338,7 +338,7 @@ const loadData: TreeProps['loadData'] = ({ key, children }) =>
 Searchable Tree.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { computed, h, ref, watch } from 'vue'
 
 type Key = string | number
@@ -482,7 +482,7 @@ Tree with connected line between nodes, turn on by `showLine`, customize the pre
 ```vue
 <script lang="ts" setup>
 import { Check, ClipboardCheck, NotebookPen } from '@lucide/vue'
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -613,7 +613,7 @@ You can customize icons for different nodes.
 ```vue
 <script lang="ts" setup>
 import { ChevronDown, Frown, Meh, Smile } from '@lucide/vue'
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -651,7 +651,7 @@ const selectedKeys = ref(['0-0-0'])
 Built-in directory tree. `multiple` support `ctrl(Windows)` / `command(Mac)` selection.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 const treeData: TreeDataNode[] = [
   {
@@ -697,7 +697,7 @@ customize collapse/expand icon of tree node
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -776,7 +776,7 @@ const onSelect: TreeEmits['select'] = (selectedKeys, info) => {
 Use virtual list through `height` prop.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 function dig(path = '0', level = 3) {
   const list: TreeDataNode[] = []
@@ -817,7 +817,7 @@ const treeData = dig()
 Make tree nodes fill the remaining horizontal space.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -856,7 +856,7 @@ const selectedKeys = ref(['0-1'])
 Plenty of tree nodes.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 const treeData: TreeDataNode[] = []
 
@@ -886,7 +886,7 @@ for (let i = 0; i < 100; i += 1) {
 Multiple line tree node.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -955,7 +955,7 @@ const onCheck: TreeEmits['check'] = (checkedKeys, info) => {
 You can customize the [semantic dom](#semantic-dom) style of Tree by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeProps } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [

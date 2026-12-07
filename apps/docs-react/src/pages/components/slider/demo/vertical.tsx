@@ -1,6 +1,6 @@
 import React from 'react';
-import { Slider } from '@sue/design-web-react';
-import type { SliderSingleProps } from '@sue/design-web-react';
+import { Slider } from '@w-sue/design-web-react';
+import type { SliderSingleProps } from '@w-sue/design-web-react';
 
 const style: React.CSSProperties = {
   display: 'inline-block',

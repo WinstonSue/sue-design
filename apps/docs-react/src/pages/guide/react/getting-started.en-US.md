@@ -35,7 +35,7 @@ If you have already set things up by following the [Use with create-react-app](/
 
 ```jsx
 import React, { useState } from 'react';
-import { DatePicker, message } from '@sue/design-web-react';
+import { DatePicker, message } from '@w-sue/design-web-react';
 import { createRoot } from 'react-dom/client';
 
 import './index.css';
@@ -68,8 +68,8 @@ You can view the list of components in the side menu of the Components page, suc
 Click the "Open in Editor" icon in the first example to open an editor with source code to use out-of-the-box. Now you can import the `Alert` component into the codesandbox:
 
 ```diff
-- import { DatePicker, message } from '@sue/design-web-react';
-+ import { DatePicker, message, Alert } from '@sue/design-web-react';
+- import { DatePicker, message } from '@w-sue/design-web-react';
++ import { DatePicker, message, Alert } from '@w-sue/design-web-react';
 ```
 
 Now add the following jsx inside the `render` function.
@@ -108,7 +108,7 @@ Jest does not support `esm` modules, and Sue Design uses them. In order to test 
 
 ## Import on Demand
 
-`Sue Design` supports tree shaking of ES modules, so using `import { Button } from '@sue/design-web-react';` would drop js code you didn't use.
+`Sue Design` supports tree shaking of ES modules, so using `import { Button } from '@w-sue/design-web-react';` would drop js code you didn't use.
 
 ## Customize your Workflow
 

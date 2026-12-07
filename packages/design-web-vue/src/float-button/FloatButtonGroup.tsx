@@ -12,7 +12,7 @@ import { getTransitionProps } from '../_util/core/utils/transition'
 import { omit } from 'es-toolkit'
 import { computed, defineComponent, nextTick, onBeforeUnmount, onMounted, shallowRef, Transition, watch } from 'vue'
 import { pureAttrs, useMergeSemantic, useToArr, useToProps } from '../_util/hooks'
-import { useZIndex } from '../_util/hooks/useZIndex'
+import { OverlayLayerProvider, useOverlayLayer } from '../_util/overlayLayer'
 import { getSlotPropsFnRun, toPropsRefs } from '../_util/tools'
 import { useComponentBaseConfig } from '../config-provider/context'
 import useCSSVarCls from '../config-provider/hooks/useCSSVarCls'
@@ -155,16 +155,18 @@ const InternalFloatButtonGroup = defineComponent<
     const individual = computed(() => mergedShape.value === 'circle')
     const mergedType = computed(() => type.value ?? 'default')
 
-    // ============================ zIndex ============================
-    const [zIndex] = useZIndex('FloatButton', computed(() => style.value?.zIndex as number | undefined))
-    const zIndexStyle = computed(() => (zIndex.value === undefined ? undefined : { zIndex: zIndex.value }))
-
     const open = shallowRef(props.open ?? props.defaultOpen ?? false)
     watch(() => props.open, (val) => {
       open.value = !!val
     })
 
     const triggerMode = computed(() => trigger.value && ['click', 'hover'].includes(trigger.value))
+    const layer = useOverlayLayer({
+      open: computed(() => !!triggerMode.value && open.value && !!filterEmpty(slots.default?.() ?? []).length),
+      zIndex: computed(() => style.value?.zIndex),
+      onEscape: () => triggerOpen(false),
+    })
+    const zIndexStyle = computed(() => triggerMode.value && layer.zIndex.value !== undefined ? { zIndex: layer.zIndex.value } : undefined)
     const hoverTrigger = computed(() => trigger.value === 'hover')
     const clickTrigger = computed(() => trigger.value === 'click')
 
@@ -286,6 +288,7 @@ const InternalFloatButtonGroup = defineComponent<
     })
 
     return () => {
+      const closingGeneration = layer.generation
       const closeIcon = getSlotPropsFnRun(slots, props, 'closeIcon')
       const icon = getSlotPropsFnRun(slots, props, 'icon')
       const _contextCloseIcon = getSlotPropsFnRun({}, {
@@ -384,8 +387,8 @@ const InternalFloatButtonGroup = defineComponent<
           >
             {triggerMode.value
               ? (
-                  <Transition {...transitionProps}>
-                    {open.value ? renderList() : null}
+                  <Transition {...transitionProps} onAfterLeave={() => { if (!open.value) layer.release(closingGeneration) }}>
+                    {open.value ? <OverlayLayerProvider value={layer}>{renderList()}</OverlayLayerProvider> : null}
                   </Transition>
                 )
               : renderList()}

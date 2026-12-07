@@ -6,8 +6,8 @@
     "baseUrl": ".",
     "paths": {
       "@/*": ["./src/*"],
-      "@sue/cssinjs": ["../../packages/cssinjs/src/index.ts"],
-      "@sue/cssinjs/cssinjs-utils": ["../../packages/cssinjs/src/cssinjs-utils/index.ts"],
+      "@w-sue/cssinjs": ["../../packages/cssinjs/src/index.ts"],
+      "@w-sue/cssinjs/cssinjs-utils": ["../../packages/cssinjs/src/cssinjs-utils/index.ts"],
       "@sue/pro": ["./src/pro/index.ts"],
       "@sue/pro/*": ["./src/pro/*"]
     },

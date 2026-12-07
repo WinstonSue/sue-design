@@ -20,6 +20,8 @@ In order to minimize communication cost, it is necessary to unify the size of th
 
 ## Adaptation
 
+Align page titles within a workspace before choosing the content width for each task. Tables can expand while forms and reading columns can stay narrow. Keep the main task in reading order on small screens, and contain table, code, and canvas overflow locally. Let long reading pages grow with their content. A surface that carries the full task fills the available workspace while rows and fields take their natural height. Give the parent a defined height when a region needs independent scrolling. See [Page composition](/guide/spec/page-composition).
+
 In the design process, the designer also needs to establish the concept of adaptation. Decision needs to made for things like whether a system needs to be adapted depends on the specific situation, and/or what are the blocks that needs dynamic layout. According to statistics, mainstream screen resolution includes 1920, 1440, and 1366. Some devices still have resolution of 1280.
 
 Sue Design's two typical adaptation type:

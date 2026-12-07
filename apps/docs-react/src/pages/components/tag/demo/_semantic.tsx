@@ -1,7 +1,7 @@
 import { Hexagon } from 'lucide-react'
 import React from 'react';
 ;
-import { Tag } from '@sue/design-web-react';
+import { Tag } from '@w-sue/design-web-react';
 
 import SemanticPreview from '@/components/SemanticPreview';
 import useLocale from '@/hooks/useLocale';

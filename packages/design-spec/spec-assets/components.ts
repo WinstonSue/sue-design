@@ -492,8 +492,7 @@ export const components = {
         },
         tokenUsage: {
             "popupBg": "colorBgElevated",
-            "padding": "Dropdown.paddingBlock",
-            "zIndex": "Dropdown.zIndexPopup"
+            "padding": "Dropdown.paddingBlock"
         },
         props: [
             "trigger",

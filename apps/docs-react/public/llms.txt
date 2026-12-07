@@ -1,6 +1,6 @@
 # Sue Design - React UI library
 
-- Sue Design provides React components aligned with `@sue/design-web-vue`, focusing on API parity and consistent visual semantics.
+- Sue Design provides React components aligned with `@w-sue/design-web-vue`, focusing on API parity and consistent visual semantics.
 
 ## Navigation
 
@@ -17,6 +17,7 @@
 - [Advanced](https://www.ylib.design/guide/react/i18n.md)
 - [Advanced](https://www.ylib.design/guide/react/server-side-rendering.md)
 - [Advanced](https://www.ylib.design/guide/react/use-custom-date-library.md)
+- [Agent interface styling](https://www.ylib.design/guide/spec/agent-interfaces.md)
 - [AI](https://www.ylib.design/guide/react/cli.md)
 - [AI](https://www.ylib.design/guide/react/design-md.md)
 - [AI](https://www.ylib.design/guide/react/for-agents.md)
@@ -64,6 +65,7 @@
 - [Other](https://www.ylib.design/guide/react/faq.md)
 - [Other](https://www.ylib.design/guide/react/recommendation.md)
 - [Others](https://www.ylib.design/guide/react/sponsor.md)
+- [Page composition](https://www.ylib.design/guide/spec/page-composition.md)
 - [Provide an Invitation](https://www.ylib.design/guide/spec/invitation.md)
 - [Proximity](https://www.ylib.design/guide/spec/proximity.md)
 - [Radius](https://www.ylib.design/guide/spec/radius.md)
@@ -80,6 +82,7 @@
 
 ## Docs (CN)
 
+- [Agent 界面样式](https://www.ylib.design/guide/spec/agent-interfaces-cn.md)
 - [AI](https://www.ylib.design/guide/react/cli-cn.md)
 - [AI](https://www.ylib.design/guide/react/design-md-cn.md)
 - [AI](https://www.ylib.design/guide/react/for-agents-cn.md)
@@ -146,6 +149,7 @@
 - [进阶使用](https://www.ylib.design/guide/react/use-custom-date-library-cn.md)
 - [重复](https://www.ylib.design/guide/spec/repetition-cn.md)
 - [阴影](https://www.ylib.design/guide/spec/shadow-cn.md)
+- [页面构图](https://www.ylib.design/guide/spec/page-composition-cn.md)
 
 ## Component Docs (EN)
 

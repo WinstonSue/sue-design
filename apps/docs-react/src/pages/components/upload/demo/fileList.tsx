@@ -1,8 +1,8 @@
 import { Upload as UploadIcon } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import type { UploadFile, UploadProps } from '@sue/design-web-react';
-import { Button, Upload } from '@sue/design-web-react';
+import type { UploadFile, UploadProps } from '@w-sue/design-web-react';
+import { Button, Upload } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [fileList, setFileList] = useState<UploadFile[]>([

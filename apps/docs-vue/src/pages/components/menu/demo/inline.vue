@@ -8,7 +8,7 @@ Vertical menu with inline submenus.
 
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 

@@ -1,8 +1,8 @@
 import { ChevronDown } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Divider, Dropdown, Space, theme } from '@sue/design-web-react';
-import type { MenuProps } from '@sue/design-web-react';
+import { Button, Divider, Dropdown, Space, theme } from '@w-sue/design-web-react';
+import type { MenuProps } from '@w-sue/design-web-react';
 
 const { useToken } = theme;
 

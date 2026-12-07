@@ -7,7 +7,7 @@ Wave effect brings dynamic. Use `component` to determine which component uses it
 </docs>
 
 <script setup lang="ts">
-import type { ConfigProviderProps } from '@sue/design-web-vue'
+import type { ConfigProviderProps } from '@w-sue/design-web-vue'
 
 function createHolder(node: HTMLElement) {
   const { borderWidth } = getComputedStyle(node)

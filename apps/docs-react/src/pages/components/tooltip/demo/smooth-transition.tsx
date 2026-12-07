@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, ConfigProvider, Flex, Tooltip } from '@sue/design-web-react';
+import { Button, ConfigProvider, Flex, Tooltip } from '@w-sue/design-web-react';
 
 const SharedButton = ({ placement = 'top' }: { placement?: 'top' | 'bottom' }) => (
   <Tooltip title="Hello, Sue Design!" placement={placement}>

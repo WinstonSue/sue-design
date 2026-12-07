@@ -95,7 +95,7 @@ const value = ref(1)
 Display value within it's situation with `formatter`, and we usually use `parser` at the same time.
 ```vue
 <script setup lang="ts">
-import type { InputNumberProps } from '@sue/design-web-vue'
+import type { InputNumberProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 function onChange(value: number | null) {
@@ -338,7 +338,7 @@ function handleFocus(options: unknown) {
 You can customize the [semantic dom](#semantic-dom) style of the InputNumber by passing objects/functions through
 ```vue
 <script setup lang="ts">
-import type { InputNumberProps } from '@sue/design-web-vue'
+import type { InputNumberProps } from '@w-sue/design-web-vue'
 
 const shardStyle = {
   root: 'shard',

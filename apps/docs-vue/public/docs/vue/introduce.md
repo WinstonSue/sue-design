@@ -1,6 +1,6 @@
 # Sue Design
 
-Following the Sue Design specification, we developed a Vue UI library `@sue/design-web-vue` that contains a set of high quality components for building rich, interactive user interfaces.
+Following the Sue Design specification, we developed a Vue UI library `@w-sue/design-web-vue` that contains a set of high quality components for building rich, interactive user interfaces.
 
 <div class="pic-plus">
   <img width="150" draggable="false" src="../../../assets/vue.svg"/>
@@ -29,7 +29,7 @@ Following the Sue Design specification, we developed a Vue UI library `@sue/desi
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
-> Dropped support of IE8 after `vue3`. `@sue/design-web-vue` does not support IE by default. We recommend starting from `vue@3.5.x` version.
+> Dropped support of IE8 after `vue3`. `@w-sue/design-web-vue` does not support IE by default. We recommend starting from `vue@3.5.x` version.
 
 ## Version
 
@@ -39,7 +39,9 @@ Following the Sue Design specification, we developed a Vue UI library `@sue/desi
 
 **We recommend using [npm](https://www.npmjs.com/) or [yarn] or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/) to install**, it not only makes development easier, but also allow you to take advantage of the rich ecosystem of Javascript packages and tooling.
 
-<InstallDependencies npm='$ npm install @sue/design-web-vue @sue/design-spec --save' yarn='$ yarn add @sue/design-web-vue @sue/design-spec' pnpm='$ pnpm install @sue/design-web-vue @sue/design-spec --save' bun='$ bun add @sue/design-web-vue @sue/design-spec'></InstallDependencies>
+These commands are available after the first release to the public npm registry.
+
+<InstallDependencies npm='$ npm install @w-sue/design-web-vue @w-sue/design-spec --save' yarn='$ yarn add @w-sue/design-web-vue @w-sue/design-spec' pnpm='$ pnpm install @w-sue/design-web-vue @w-sue/design-spec --save' bun='$ bun add @w-sue/design-web-vue @w-sue/design-spec'></InstallDependencies>
 
 If you are in a bad network environment, you can try other registries and tools like [cnpm].
 
@@ -47,11 +49,11 @@ If you are in a bad network environment, you can try other registries and tools 
 
 Add `script` and `link` tags in your browser and use the global variable `SueDesignWebVue`.
 
-Prefer package imports (SSOT: `@sue/design-spec` + this package’s `sue.css`):
+Prefer package imports (SSOT: `@w-sue/design-spec` + this package’s `sue.css`):
 
 ```ts
-import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/sue.css'
+import '@w-sue/design-spec/reset.css'
+import '@w-sue/design-web-vue/dist/sue.css'
 ```
 
 > **We strongly discourage loading the entire files** this will add bloat to your application and make it more difficult to receive bugfixes and updates.
@@ -65,8 +67,8 @@ import '@sue/design-web-vue/dist/sue.css'
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Import in browser demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/@sue/design-spec@latest/spec-assets/reset.css" rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/sue.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@w-sue/design-spec@latest/spec-assets/reset.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@w-sue/design-web-vue@latest/dist/sue.css" rel="stylesheet" />
   </head>
 
   <body>
@@ -77,7 +79,7 @@ import '@sue/design-web-vue/dist/sue.css'
 
     <script>window.process = { env: { NODE_ENV: 'production' } }</script>
     <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.global.js"></script>
-    <!-- dayjs + all dependent plugins must be loaded before @sue/design-web-vue -->
+    <!-- dayjs + all dependent plugins must be loaded before @w-sue/design-web-vue -->
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/dayjs.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/advancedFormat.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/customParseFormat.js"></script>
@@ -85,13 +87,13 @@ import '@sue/design-web-vue/dist/sue.css'
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekday.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekOfYear.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekYear.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/design-web-vue.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@w-sue/design-web-vue@latest/dist/design-web-vue.js"></script>
     <script>
       const { createApp } = Vue;
       const app = createApp({
         setup {
           return {
-            msg: "hello @sue/design-web-vue",
+            msg: "hello @w-sue/design-web-vue",
           };
         },
       });
@@ -110,13 +112,13 @@ import '@sue/design-web-vue/dist/sue.css'
 </template>
 ```
 
-### Use modularized @sue/design-web-vue
+### Use modularized @w-sue/design-web-vue
 
-`@sue/design-web-vue` is a Pure ESM project and supports ES modules tree shaking by default.
+`@w-sue/design-web-vue` is a Pure ESM project and supports ES modules tree shaking by default.
 
 ### TypeScript
 
-`@sue/design-web-vue` is written in TypeScript with complete definitions.
+`@w-sue/design-web-vue` is written in TypeScript with complete definitions.
 
 ## Links
 

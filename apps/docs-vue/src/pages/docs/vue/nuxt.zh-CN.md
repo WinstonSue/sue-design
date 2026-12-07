@@ -2,35 +2,35 @@
 title: Nuxt支持
 ---
 
-`@sue/design-web-vue/nuxt` 是 `@sue/design-web-vue` 官方提供的 Nuxt 模块。
+`@w-sue/design-web-vue/nuxt` 是 `@w-sue/design-web-vue` 官方提供的 Nuxt 模块。
 
 ## 版本要求
 
 - Nuxt >= 4.0.0
 - Vue >= 3.5.0
-- @sue/design-web-vue >= 1.0.4
-- @sue/design-web-vue >= 1.0.1
+- @w-sue/design-web-vue >= 1.0.4
+- @w-sue/design-web-vue >= 1.0.1
 
 ## 安装
 
 ```shell
-npx nuxi@latest module add @sue/design-web-vue/nuxt
+npx nuxi@latest module add @w-sue/design-web-vue/nuxt
 ```
 
 或手动安装依赖：
 
 <InstallDependencies
-  npm='$ npm i -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  yarn='$ yarn add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  pnpm='$ pnpm add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  bun='$ bun add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
+  npm='$ npm i -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
+  yarn='$ yarn add -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
+  pnpm='$ pnpm add -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
+  bun='$ bun add -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
 />
 
 ## 配置
 
 ```ts
 export default defineNuxtConfig({
-  modules: ['@sue/design-web-vue/nuxt'],
+  modules: ['@w-sue/design-web-vue/nuxt'],
 })
 ```
 
@@ -59,7 +59,7 @@ import { House } from '@lucide/vue'
 
 ```ts
 export default defineNuxtConfig({
-  css: ['@sue/design-spec/reset.css'],
+  css: ['@w-sue/design-spec/reset.css'],
 })
 ```
 
@@ -68,8 +68,8 @@ export default defineNuxtConfig({
 ```ts
 export default defineNuxtConfig({
   css: [
-    '@sue/design-spec/reset.css',
-    '@sue/design-web-vue/dist/sue.css',
+    '@w-sue/design-spec/reset.css',
+    '@w-sue/design-web-vue/dist/sue.css',
   ],
 })
 ```
@@ -92,13 +92,13 @@ export default defineNuxtConfig({
 `assets/entry.css`
 
 ```css
-@import "@sue/design-spec/reset.css";
+@import "@w-sue/design-spec/reset.css";
 
 ```
 
 ```ts
 export default defineNuxtConfig({
-  modules: ['@sue/design-web-vue/nuxt'],
+  modules: ['@w-sue/design-web-vue/nuxt'],
   css: ['~/assets/entry.css'],
   Sue Design: {
     prefix: 'A',

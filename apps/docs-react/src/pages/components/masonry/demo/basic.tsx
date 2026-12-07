@@ -1,6 +1,6 @@
 import React from 'react';
-import { Card, Masonry } from '@sue/design-web-react';
-import type { MasonryProps } from '@sue/design-web-react';
+import { Card, Masonry } from '@w-sue/design-web-react';
+import type { MasonryProps } from '@w-sue/design-web-react';
 
 type MasonryItemType = NonNullable<MasonryProps<number>['items']>[number];
 

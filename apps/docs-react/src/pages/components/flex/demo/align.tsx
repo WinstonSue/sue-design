@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, Flex, Segmented } from '@sue/design-web-react';
-import type { FlexProps } from '@sue/design-web-react';
+import { Button, Flex, Segmented } from '@w-sue/design-web-react';
+import type { FlexProps } from '@w-sue/design-web-react';
 
 const boxStyle: React.CSSProperties = {
   width: '100%',

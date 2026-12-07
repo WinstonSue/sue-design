@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Radio } from '@sue/design-web-react';
-import type { CheckboxGroupProps } from '@sue/design-web-react/checkbox';
+import { Flex, Radio } from '@w-sue/design-web-react';
+import type { CheckboxGroupProps } from '@w-sue/design-web-react/checkbox';
 
 const options: CheckboxGroupProps<string>['options'] = [
   { label: 'Apple', value: 'Apple' },

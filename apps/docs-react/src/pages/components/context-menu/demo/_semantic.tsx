@@ -1,8 +1,8 @@
 import { Pencil, Save, Trash2 } from 'lucide-react'
 import React from 'react';
 ;
-import { ContextMenu } from '@sue/design-web-react';
-import type { ContextMenuProps, MenuProps } from '@sue/design-web-react';
+import { ContextMenu } from '@w-sue/design-web-react';
+import type { ContextMenuProps, MenuProps } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

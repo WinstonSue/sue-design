@@ -1,3 +1,4 @@
+import { normalizeMaskConfig } from '../_util/hooks'
 import { SueIcon } from '../_util/icon'
 import { CircleAlert, CircleCheck, CircleX, Info } from '@lucide/vue'
 import type { SlotsType } from 'vue'
@@ -7,14 +8,12 @@ import type { ModalFuncProps, ModalLocale } from './interface'
 import { clsx } from '../_util/core'
 import { getTransitionName } from '../_util/core/utils/transition'
 import { computed, defineComponent } from 'vue'
-import { CONTAINER_MAX_OFFSET, normalizeMaskConfig } from '../_util/hooks'
 import isNonNullable from '../_util/isNonNullable.ts'
 import { getSlotPropsFnRun } from '../_util/tools.ts'
 import { devUseWarning, isDev } from '../_util/warning'
 import { useComponentBaseConfig } from '../config-provider/context'
 import ConfigProvider from '../config-provider/index'
 import useLocale from '../locale/useLocale'
-import { useToken } from '../theme/internal'
 import ConfirmCancelBtn from './components/ConfirmCancelBtn'
 import ConfirmOkBtn from './components/ConfirmOkBtn'
 import { useModalProvider } from './context'
@@ -177,8 +176,7 @@ const ConfirmDialog = defineComponent<ConfirmDialogProps>(
       okButtonProps: contextOkButtonProps,
     } = useComponentBaseConfig('modal', props, ['okButtonProps', 'cancelButtonProps'])
 
-    const [, token] = useToken()
-    const mergedZIndex = computed(() => props.zIndex ?? token.value.zIndexPopupBase + CONTAINER_MAX_OFFSET)
+    const mergedZIndex = computed(() => props.zIndex)
 
     return () => {
       const {

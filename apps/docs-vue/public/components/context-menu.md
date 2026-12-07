@@ -14,8 +14,8 @@ Use ContextMenu to show a command menu when the user right-clicks a region or el
 The most basic context menu. The pop-up position follows the right-click coordinates.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -56,8 +56,8 @@ The context menu with shortcut.
 ```vue
 <script setup lang="ts">
 import { Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -109,8 +109,8 @@ const { token } = theme.useToken()
 The menu has multiple levels.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -182,8 +182,8 @@ const { token } = theme.useToken()
 An event will be triggered when you click menu items, in which you can make different operations according to item's key.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { message, theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { message, theme } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -230,8 +230,8 @@ const { token } = theme.useToken()
 Customize the context menu via `popupRender`. If you don't need the Menu content, use the Popover component directly.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const items: MenuItemType[] = [
@@ -295,8 +295,8 @@ const areaStyle = computed(() => ({
 The default is to close the menu when you click on menu items, this feature can be turned off.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const open = ref(false)
@@ -356,8 +356,8 @@ You can customize the [semantic dom](#semantic-dom) style of the ContextMenu by 
 ```vue
 <script setup lang="ts">
 import { LogOut, Settings } from '@lucide/vue'
-import type { ContextMenuProps, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { ContextMenuProps, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const { token } = theme.useToken()

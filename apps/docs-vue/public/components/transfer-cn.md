@@ -17,7 +17,7 @@
 最基本的用法，展示了 `dataSource`、`targetKeys`、每行的渲染函数 `render` 以及回调函数 `change` `selectChange` `scroll` 的用法。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {
@@ -73,7 +73,7 @@ const handleScroll: TransferEmits['scroll'] = (direction, e) => {
 通过 `oneWay` 将 Transfer 转为单向样式。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {
@@ -142,7 +142,7 @@ const handleScroll: TransferEmits['scroll'] = (direction, e) => {
 带搜索框的穿梭框，可以自定义搜索函数。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -207,7 +207,7 @@ const handleSearch: TransferEmits['search'] = (direction, value) => {
 穿梭框高级用法，可配置操作文案，可定制宽高，可对底部进行自定义渲染。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -290,7 +290,7 @@ const panelStyles: TransferProps['styles'] = {
 自定义渲染每一个 Transfer Item，可用于渲染复杂数据。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { h, onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -380,9 +380,9 @@ const panelStyles: TransferProps['styles'] = {
 ```vue
 <script setup lang="ts">
 import { ChevronsLeft, ChevronsRight } from '@lucide/vue'
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 
-import { Button, message } from '@sue/design-web-vue'
+import { Button, message } from '@w-sue/design-web-vue'
 import { computed, h, ref } from 'vue'
 
 interface RecordType {
@@ -485,7 +485,7 @@ const actions = computed(() => [
 大数据下使用分页。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -547,8 +547,8 @@ const handleChange: TransferEmits['change'] = (newTargetKeys, direction, moveKey
 使用 Table 组件作为自定义渲染列表。
 ```vue
 <script setup lang="ts">
-import type { TableProps, TransferEmits, TransferProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps, TransferEmits, TransferProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -692,7 +692,7 @@ function tableOnRow(slot: ListSlotProps): TableProps['onRow'] {
 使用 Tree 组件作为自定义渲染列表。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface TreeNode {
@@ -799,7 +799,7 @@ const emptyData: any[] = []
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Transfers 的语义化结构样式。
 ```vue
 <script setup lang="ts">
-import type { TransferProps } from '@sue/design-web-vue'
+import type { TransferProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const mockData = Array.from({ length: 20 }).map<any>((_, i) => ({
@@ -873,7 +873,7 @@ const stylesFn: TransferProps['styles'] = (info) => {
 自定义穿梭框全选按钮的文字。
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {

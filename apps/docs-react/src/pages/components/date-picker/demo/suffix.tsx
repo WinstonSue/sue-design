@@ -1,7 +1,7 @@
 import { Smile } from 'lucide-react'
 import React from 'react';
 ;
-import { DatePicker, Space } from '@sue/design-web-react';
+import { DatePicker, Space } from '@w-sue/design-web-react';
 import type { Dayjs } from 'dayjs';
 
 const smileIcon = <Smile  />;

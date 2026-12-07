@@ -12,7 +12,7 @@ Here is [a complete demo](/components/layout/#layout-demo-side) with sider layou
 
 <script setup lang="ts">
 import { Box, ChartPie, LayoutGrid, Mail, Monitor, PanelLeftClose, PanelLeftOpen } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 

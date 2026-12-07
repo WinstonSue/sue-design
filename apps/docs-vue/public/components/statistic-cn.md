@@ -140,7 +140,7 @@ function onChange(val?: number) {
 ```vue
 <script setup lang="ts">
 import { ArrowDown, ArrowUp } from '@lucide/vue'
-import type { StatisticProps } from '@sue/design-web-vue'
+import type { StatisticProps } from '@w-sue/design-web-vue'
 
 const classes = {
   root: 'custom-statistic-root',

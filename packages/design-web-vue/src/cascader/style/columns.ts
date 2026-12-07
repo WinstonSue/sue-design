@@ -1,8 +1,8 @@
-import type { CSSInterpolation } from '@sue/cssinjs'
+import type { CSSInterpolation } from '@w-sue/cssinjs'
 import type { CascaderToken } from '.'
 
 import type { GenerateStyle } from '../../theme/internal'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { getStyle as getCheckboxStyle } from '../../checkbox/style'
 import { textEllipsis } from '../../style'
 

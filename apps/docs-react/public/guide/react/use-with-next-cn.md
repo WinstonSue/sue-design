@@ -23,13 +23,13 @@ $ npm run dev
 
 现在从 yarn 或 npm 或 pnpm 或 bun 安装并引入 Sue Design。
 
-<InstallDependencies npm='$ npm install @sue/design-web-react --save' yarn='$ yarn add @sue/design-web-react' pnpm='$ pnpm install @sue/design-web-react --save' bun='$ bun add @sue/design-web-react'></InstallDependencies>
+<InstallDependencies npm='$ npm install @w-sue/design-web-react --save' yarn='$ yarn add @w-sue/design-web-react' pnpm='$ pnpm install @w-sue/design-web-react --save' bun='$ bun add @w-sue/design-web-react'></InstallDependencies>
 
 修改 `src/app/page.tsx`，引入 Sue Design 的按钮组件。
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 const Home = () => (
   <div className="App">
@@ -140,7 +140,7 @@ export default MyDocument;
 
 ```ts
 // theme/themeConfig.ts
-import type { ThemeConfig } from '@sue/design-web-react';
+import type { ThemeConfig } from '@w-sue/design-web-react';
 
 const theme: ThemeConfig = {
   token: {
@@ -156,7 +156,7 @@ export default theme;
 
 ```tsx
 import React from 'react';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 import type { AppProps } from 'next/app';
 
 import theme from './theme/themeConfig';
@@ -174,7 +174,7 @@ export default App;
 
 ```tsx
 import React from 'react';
-import { Button } from '@sue/design-web-react';
+import { Button } from '@w-sue/design-web-react';
 
 const Home = () => (
   <div className="App">

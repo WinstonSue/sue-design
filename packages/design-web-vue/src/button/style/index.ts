@@ -1,8 +1,8 @@
-import type { CSSInterpolation, CSSObject } from '@sue/cssinjs'
+import type { CSSInterpolation, CSSObject } from '@w-sue/cssinjs'
 import type { GenerateStyle } from '../../theme/internal'
 
 import type { ButtonToken, ComponentToken } from './token'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { genFocusStyle, resetIcon, resetLucideSvg } from '../../style'
 import { genNoMotionStyle } from '../../style/motion'
 import { genStyleHooks, mergeToken } from '../../theme/internal'

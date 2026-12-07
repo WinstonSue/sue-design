@@ -7,7 +7,7 @@ We can customize the rendering of the cells in the calendar by providing a `cell
 </docs>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const highlightStyle = {

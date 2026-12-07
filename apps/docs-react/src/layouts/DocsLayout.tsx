@@ -1,8 +1,8 @@
 import { Link, Outlet, useLocation, useNavigate } from 'react-router-dom'
-import { Button, FloatButton, Menu } from '@sue/design-web-react'
-import type { MenuProps } from '@sue/design-web-react'
-import { ChevronLeft, ChevronRight, Moon, Sun } from 'lucide-react'
-import { useEffect, useMemo } from 'react'
+import { Button, Drawer, FloatButton, Menu } from '@w-sue/design-web-react'
+import type { MenuProps } from '@w-sue/design-web-react'
+import { ChevronLeft, ChevronRight, Menu as MenuIcon, Moon, Sun } from 'lucide-react'
+import { useEffect, useMemo, useState } from 'react'
 import { guideMenuGroups } from '@/config/guide-menu'
 import { menuEntries, menuGroups } from '@/config/menu.generated'
 import { localePath, useDocsTheme } from '@/context/DocsTheme'
@@ -25,6 +25,7 @@ function flattenKeys(items: MenuItem[]): string[] {
 
 export default function DocsLayout() {
   useCopyCode()
+  const [navigationOpen, setNavigationOpen] = useState(false)
   const location = useLocation()
   const navigate = useNavigate()
   const { locale, dark, toggleDark } = useDocsTheme()
@@ -74,6 +75,8 @@ export default function DocsLayout() {
 
   const headerSelected = isGuide ? '/guide/react/introduce' : '/components/overview'
 
+  useEffect(() => { setNavigationOpen(false) }, [location.pathname])
+
   useEffect(() => {
     if (!location.hash)
       return
@@ -85,8 +88,9 @@ export default function DocsLayout() {
   }, [location.hash, location.pathname])
 
   return (
-    <div className="docs-react-layout">
+    <div className={`docs-react-layout ${location.pathname === '/' ? 'docs-react-layout-home' : 'docs-page'}`}>
       <header className="docs-react-header">
+        <Button className="docs-react-mobile-toggle" type="text" aria-label={locale === 'zh-CN' ? '打开导航' : 'Open navigation'} aria-expanded={navigationOpen} icon={<MenuIcon size={18} />} onClick={() => setNavigationOpen(true)} />
         <Link to="/" className="docs-react-brand">
           <span className="docs-react-brand-mark" />
           Sue Design React
@@ -112,7 +116,7 @@ export default function DocsLayout() {
           >
             {locale === 'zh-CN' ? 'En' : '中'}
           </Button>
-          <Button type="text" icon={dark ? <Sun size="1em" /> : <Moon size="1em" />} onClick={toggleDark} />
+          <Button aria-label={locale === 'zh-CN' ? '切换主题' : 'Toggle theme'} type="text" icon={dark ? <Sun size="1em" /> : <Moon size="1em" />} onClick={toggleDark} />
         </div>
       </header>
       <div className="docs-react-body">
@@ -161,6 +165,22 @@ export default function DocsLayout() {
           </footer>
         </main>
       </div>
+      <Drawer
+        title={locale === 'zh-CN' ? '文档导航' : 'Documentation'}
+        open={navigationOpen}
+        onClose={() => setNavigationOpen(false)}
+        placement="left"
+        width="min(320px, 90vw)"
+        className="docs-react-mobile-navigation"
+      >
+        <nav aria-label={locale === 'zh-CN' ? '文档导航' : 'Documentation'}>
+          <div className="docs-react-mobile-sections">
+            <Link to={`/guide/react/introduce${suffix}`}>{locale === 'zh-CN' ? '指南' : 'Guide'}</Link>
+            <Link to={`/components/overview${suffix}`}>{locale === 'zh-CN' ? '组件' : 'Components'}</Link>
+          </div>
+          <Menu key={String(isGuide)} mode="inline" selectedKeys={[basePath]} defaultOpenKeys={siderItems.map(item => String(item?.key ?? ''))} items={siderItems} onClick={(info) => { navigate(`${info.key}${suffix}`); setNavigationOpen(false) }} />
+        </nav>
+      </Drawer>
       <FloatButton.BackTop />
     </div>
   )

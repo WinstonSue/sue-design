@@ -1,9 +1,9 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { CSSProperties } from 'vue'
 import type { NotificationToken } from '../../notification/style'
 
 import type { GenerateStyle, GenStyleFn, GetDefaultToken } from '../../theme/internal'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { CONTAINER_MAX_OFFSET } from '../../_util/hooks'
 import { prepareNotificationToken, sharedGenerateStyle } from '../../notification/style'
 import { genListItemSharedStyle } from '../../notification/style/notification'

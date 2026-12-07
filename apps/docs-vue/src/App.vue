@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useCopyCode } from '@/components/code-demo/copy-code'

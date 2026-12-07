@@ -1,6 +1,6 @@
 import React from 'react';
-import { Calendar, Flex } from '@sue/design-web-react';
-import type { CalendarProps, GetProp } from '@sue/design-web-react';
+import { Calendar, Flex } from '@w-sue/design-web-react';
+import type { CalendarProps, GetProp } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 import type { Dayjs } from 'dayjs';
 

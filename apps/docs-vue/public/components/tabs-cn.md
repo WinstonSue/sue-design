@@ -16,7 +16,7 @@ Sue Design 依次提供了三级选项卡，分别用于不同的场景。
 默认选中第一项。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   {
@@ -45,7 +45,7 @@ const items: TabsProps['items'] = [
 禁用某一项。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   {
@@ -75,7 +75,7 @@ const items: TabsProps['items'] = [
 标签居中展示。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = Array.from({ length: 3 }).map((_, i) => {
   const id = String(i + 1)
@@ -96,7 +96,7 @@ const items: TabsProps['items'] = Array.from({ length: 3 }).map((_, i) => {
 ```vue
 <script setup lang="ts">
 import { MonitorSmartphone, Smartphone } from '@lucide/vue'
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -121,7 +121,7 @@ const items: TabsProps['items'] = icons.map((Icon, i) => {
 设置 `indicator` 属性，自定义指示条宽度和对齐方式。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const items: TabsProps['items'] = [
@@ -208,7 +208,7 @@ const activeKey = ref('0')
 可以在页签两边添加附加操作。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 import { computed, h, ref, resolveComponent } from 'vue'
 
 type PositionType = 'left' | 'right'
@@ -436,7 +436,7 @@ const items: TabItem[] = Array.from({ length: 3 }).map((_, i) => {
 另一种样式的页签，不提供对应的垂直样式。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 function onChange(key: string) {
   console.log(key)
@@ -609,7 +609,7 @@ function onEdit(targetKey: string | MouseEvent | KeyboardEvent, action: 'add' | 
 使用 `renderTabBar` 配合吸顶容器实现固定页签头。
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface TabItem {
@@ -650,7 +650,7 @@ const activeKey = ref('1')
 使用 `renderTabBar` 结合拖拽能力实现标签可排序。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type TabItem = NonNullable<TabsProps['items']>[number]
@@ -736,7 +736,7 @@ function handleDrop(overKey: string, event: DragEvent) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Tabs 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   { key: '1', label: 'Tab 1', content: 'Content of Tab Pane 1' },

@@ -8,8 +8,8 @@ You can customize the [semantic dom](#semantic-dom) style of the ContextMenu by 
 
 <script setup lang="ts">
 import { LogOut, Settings } from '@lucide/vue'
-import type { ContextMenuProps, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { ContextMenuProps, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const { token } = theme.useToken()

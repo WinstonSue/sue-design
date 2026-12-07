@@ -12,8 +12,8 @@ import {
   verticalListSortingStrategy,
 } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
-import { Button, Table } from '@sue/design-web-react';
-import type { TableColumnsType } from '@sue/design-web-react';
+import { Button, Table } from '@w-sue/design-web-react';
+import type { TableColumnsType } from '@w-sue/design-web-react';
 
 interface DataType {
   key: string;

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Form, Input, Modal, Radio } from '@sue/design-web-react';
+import { Button, Form, Input, Modal, Radio } from '@w-sue/design-web-react';
 
 interface Values {
   title?: string;

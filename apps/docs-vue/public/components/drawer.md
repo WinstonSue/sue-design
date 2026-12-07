@@ -47,7 +47,7 @@ function showDrawer() {
 Open a regular drawer imperatively with `Drawer.open`, then update and destroy it from the returned instance.
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 function openDrawer() {
   const instance = Drawer.open({
@@ -79,7 +79,7 @@ function openDrawer() {
 Use `Drawer.useDrawer` to create a context-aware `contextHolder` and open or update drawers imperatively in a workflow.
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 
@@ -113,7 +113,7 @@ function openDrawer() {
 The Drawer can appear from any edge of the screen.
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -165,7 +165,7 @@ function onClose() {
 Resizable drawer that allows users to adjust the drawer's width or height by dragging the edge.
 ```vue
 <script setup lang="ts">
-import type { DrawerProps, RadioChangeEvent } from '@sue/design-web-vue'
+import type { DrawerProps, RadioChangeEvent } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -263,7 +263,7 @@ function showLoading() {
 Extra actions should be placed at corner of drawer in Sue Design, you can use `extra` prop for that.
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -330,7 +330,7 @@ Render in current dom. custom container, check `getContainer`.
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -867,7 +867,7 @@ function onChildrenDrawerClose() {
 The default width (or height) of Drawer is `378px`, and there is a preset large size `736px`.
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -1006,8 +1006,8 @@ function onClose() {
 You can customize the [semantic dom](#semantic-dom) style of Drawer by passing objects or functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -1114,7 +1114,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | styles | Customize inline style for each semantic structure inside the Drawer component. Supports object or function. | DrawerStylesType | - | - |
 | title | The title for Drawer | VueNode | - | - |
 | open | Whether the Drawer dialog is visible or not, support `v-model:open` | boolean | false | - |
-| zIndex | The `z-index` of the Drawer | number | 1000 | - |
+| zIndex | The `z-index` of the Drawer | number | Dynamic | - |
 
 ### Events
 
@@ -1169,7 +1169,7 @@ Use `Drawer.useDrawer()` when you need to open a Drawer imperatively while still
 
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 
@@ -1198,7 +1198,7 @@ function openDrawer() {
 - `destroy`: Close and destroy current drawer.
 - `update`: Update current drawer. Supports object update and functional update.
 
-You can also import `useDrawer` directly from `@sue/design-web-vue`.
+You can also import `useDrawer` directly from `@w-sue/design-web-vue`.
 
 ## Types
 
@@ -1227,6 +1227,8 @@ You can also import `useDrawer` directly from `@sue/design-web-vue`.
 | onResizeEnd | Callback when resize ends | () => void | - | - |
 
 ## Semantic DOM {#semantic-dom}
+
+The scrollable Drawer `body` has zero padding by default. Wrap forms, timelines, and detail content in an inner container and apply the host project's spacing token as padding. Full-bleed content can extend to the edges.
 
 <demo src="./demo/_semantic.vue" simplify></demo>
 

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { CarouselProps, RadioChangeEvent } from '@sue/design-web-react';
-import { Carousel, Radio } from '@sue/design-web-react';
+import type { CarouselProps, RadioChangeEvent } from '@w-sue/design-web-react';
+import { Carousel, Radio } from '@w-sue/design-web-react';
 
 type DotPlacement = CarouselProps['dotPlacement'];
 

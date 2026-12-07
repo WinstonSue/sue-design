@@ -1,4 +1,4 @@
-<!-- @generated from @sue/design-spec; run generate:design-md -->
+<!-- @generated from @w-sue/design-spec; run generate:design-md -->
 
 # Sue Design 0.2 视觉语言 / Visual language
 

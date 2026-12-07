@@ -1,6 +1,6 @@
 export const baseConfig = {
   'App.vue': '',
-  'design-web-vue.js': `import DesignWebVue from '@sue/design-web-vue'
+  'design-web-vue.js': `import DesignWebVue from '@w-sue/design-web-vue'
 import { getCurrentInstance } from 'vue'
 
 let installed = false
@@ -15,8 +15,8 @@ export function setupDesignWebVue() {
 
 export function loadStyle() {
   const styles = [
-    'https://cdn.jsdelivr.net/npm/@sue/design-spec@latest/spec-assets/reset.css',
-    'https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/sue.css',
+    'https://cdn.jsdelivr.net/npm/@w-sue/design-spec@latest/spec-assets/reset.css',
+    'https://cdn.jsdelivr.net/npm/@w-sue/design-web-vue@latest/dist/sue.css',
   ].map((style) => {
     return new Promise((resolve, reject) => {
       const link = document.createElement('link')
@@ -36,7 +36,7 @@ export function loadStyle() {
     "jsx": "preserve",
     "module": "ESNext",
     "moduleResolution": "Bundler",
-    "types": ["@sue/design-web-vue/global.d.ts"],
+    "types": ["@w-sue/design-web-vue/global.d.ts"],
     "allowImportingTsExtensions": true,
     "allowJs": true,
     "checkJs": true
@@ -47,7 +47,7 @@ export function loadStyle() {
 }
 `,
   'PlaygroundMain.vue': `<script setup>
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { setupDesignWebVue } from './design-web-vue.js'
 import App from './App.vue'
@@ -83,8 +83,8 @@ onUnmounted(() => observer?.disconnect())
   "imports": {
     "vue": "https://cdn.jsdelivr.net/npm/@vue/runtime-dom@latest/dist/runtime-dom.esm-browser.js",
     "@vue/shared": "https://cdn.jsdelivr.net/npm/@vue/shared@latest/dist/shared.esm-bundler.js",
-    "@sue/design-web-vue": "https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/design-web-vue.esm.js",
-    "@sue/design-web-vue/": "https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/"
+    "@w-sue/design-web-vue": "https://cdn.jsdelivr.net/npm/@w-sue/design-web-vue@latest/dist/design-web-vue.esm.js",
+    "@w-sue/design-web-vue/": "https://cdn.jsdelivr.net/npm/@w-sue/design-web-vue@latest/"
   },
   "scopes": {}
 }`,
@@ -100,7 +100,7 @@ function toBase64(str: string) {
 export function loadPlaygroundUrl(code: string) {
   const baseUrl = 'https://play.@sue/design-web-vue.com/#'
   const defaultCode = `<script setup lang="ts">
-import { version as designWebVueVersion } from '@sue/design-web-vue'
+import { version as designWebVueVersion } from '@w-sue/design-web-vue'
 import { ref, version as vueVersion } from 'vue'
 
 const msg = ref('Hello World!')
@@ -110,7 +110,7 @@ const msg = ref('Hello World!')
   <h1>{{ msg }}</h1>
   <sue-input v-model:value="msg" />
 
-  <p>@sue/design-web-vue {{ designWebVueVersion }} + Vue {{ vueVersion }}</p>
+  <p>@w-sue/design-web-vue {{ designWebVueVersion }} + Vue {{ vueVersion }}</p>
 </template>
 `
   baseConfig['App.vue'] = code || defaultCode

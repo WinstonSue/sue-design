@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ChevronLeft, ChevronRight } from '@lucide/vue'
-import type { MenuProps } from '@sue/design-web-vue'
+import type { DocsMenuItem } from '@/config/menu/interface'
+import type { MenuProps } from '@w-sue/design-web-vue'
 
 import { storeToRefs } from 'pinia'
 import { computed } from 'vue'
@@ -12,7 +13,7 @@ import Footer from './components/footer.vue'
 
 const { isMobile } = useMobile()
 const appStore = useAppStore()
-const { siderMenus, siderKey, siderOpenKeys, siderLocales, locale, direction, darkMode } = storeToRefs(appStore)
+const { siderMenus, siderKey, siderOpenKeys, siderLocales, locale, darkMode } = storeToRefs(appStore)
 const { anchorItems } = useDocPage()
 const router = useRouter()
 const route = useRoute()
@@ -31,7 +32,7 @@ const handleMenuClick: MenuProps['onClick'] = (info) => {
 }
 
 const pageTurning = computed(() => {
-  const menus: DocsMenuItem[] = siderMenus.value.reduce(
+  const menus: DocsMenuItem[] = siderMenus.value.reduce<DocsMenuItem[]>(
     (pre, current) => {
       if (current.children) {
         return [...pre, ...current.children]
@@ -68,8 +69,8 @@ const pageTurning = computed(() => {
 </script>
 
 <template>
-  <main class="sue-doc-main mt-xl flex">
-    <sue-col v-if="!isMobile" class="sue-doc-main-sider" :xxl="4" :xl="5" :lg="6" :md="6" :sm="24" :xs="24">
+  <main class="sue-doc-main docs-page">
+    <aside v-if="!isMobile" class="sue-doc-main-sider">
       <sue-menu
         class="sue-doc-main-sider-menu"
         :items="siderMenus"
@@ -96,12 +97,12 @@ const pageTurning = computed(() => {
           </template>
         </template>
       </sue-menu>
-    </sue-col>
-    <sue-col :xxl="20" :xl="19" :lg="18" :md="18" :sm="24" :xs="24">
+    </aside>
+    <div class="sue-doc-main-content">
       <section v-if="!isMobile" class="sue-doc-main-section">
-        <sue-anchor :items="anchorItems" class="sue-doc-main-sider-anchor" :offset-top="70" :affix="false" />
+        <sue-anchor :items="anchorItems" class="sue-doc-main-sider-anchor" :offset-top="88" :affix="false" />
       </section>
-      <article class="mt--16px" :class="[isMobile ? 'px-16px' : direction === 'ltr' ? 'pl-48px pr-164px' : 'pr-48px pl-164px']">
+      <article class="sue-doc-article">
         <slot />
         <!-- prev and next -->
         <div class="sue-doc-main-section-pageTurning">
@@ -122,7 +123,7 @@ const pageTurning = computed(() => {
         </div>
       </article>
       <Footer />
-    </sue-col>
+    </div>
   </main>
 </template>
 

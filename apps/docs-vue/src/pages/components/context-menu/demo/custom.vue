@@ -7,8 +7,8 @@ Customize the context menu via `popupRender`. If you don't need the Menu content
 </docs>
 
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const items: MenuItemType[] = [

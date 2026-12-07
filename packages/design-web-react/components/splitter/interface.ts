@@ -17,6 +17,9 @@ export type SplitterSemanticType = {
 
 export type SplitterSemanticAllType = GenerateSemantic<SplitterSemanticType, SplitterProps>;
 
+import type { SplitterDraggerAccessibility } from '../../../design-web-shared/src/splitterAccessibility';
+export type { SplitterDraggerAccessibility, SplitterDraggerInfo } from '../../../design-web-shared/src/splitterAccessibility';
+
 export interface SplitterProps {
   prefixCls?: string;
   className?: string;
@@ -38,6 +41,7 @@ export interface SplitterProps {
   vertical?: boolean;
   destroyOnHidden?: boolean;
   draggerIcon?: React.ReactNode;
+  draggerAccessibility?: SplitterDraggerAccessibility;
   onDraggerDoubleClick?: (index: number) => void;
   onResizeStart?: (sizes: number[]) => void;
   onResize?: (sizes: number[]) => void;
@@ -47,6 +51,7 @@ export interface SplitterProps {
 }
 
 export interface PanelProps {
+  id?: string;
   className?: string;
   style?: React.CSSProperties;
   min?: number | string;

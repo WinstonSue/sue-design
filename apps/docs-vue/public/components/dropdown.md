@@ -11,7 +11,7 @@ The most basic dropdown menu.
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Smile } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -65,7 +65,7 @@ The dropdown menu with shortcut.
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -110,7 +110,7 @@ const items: MenuItemType[] = [
 Support 6 placements.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -225,7 +225,7 @@ const href: Record<string, string> = {
 You could display an arrow.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -341,7 +341,7 @@ Divider and disabled menu item.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -393,7 +393,7 @@ const href: Record<string, string> = {
 Set `arrow` with `pointAtCenter: true`, the arrow will point to the center of the target element.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -509,7 +509,7 @@ The default trigger mode is `hover`, you can change it to `click`.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -561,9 +561,9 @@ An event will be triggered when you click menu items, in which you can make diff
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -604,9 +604,9 @@ A button is on the left, and a related functional menu is on the right. You can 
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Ellipsis, User } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -734,9 +734,9 @@ Customize the dropdown menu via `popupRender`. If you don't need the Menu conten
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const items: MenuItemType[] = [
@@ -809,7 +809,7 @@ The menu has multiple levels.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -875,7 +875,7 @@ The default is to close the menu when you click on menu items, this feature can 
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -928,8 +928,8 @@ function handleOpenChange(nextOpen: boolean, info: { source: 'trigger' | 'menu' 
 The default trigger mode is `hover`, you can change it to `contextMenu`. The pop-up menu position will follow the right-click position.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -970,7 +970,7 @@ A loading indicator can be added to a button by setting the `loading` property.
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Ellipsis } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -1053,7 +1053,7 @@ Configure the `selectable` property in `menu` to enable selectable ability.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -1093,9 +1093,9 @@ You can customize the [semantic dom](#semantic-dom) style of the Dropdown by pas
 ```vue
 <script setup lang="ts">
 import { ChevronDown, LogOut, Settings } from '@lucide/vue'
-import type { DropdownProps, MenuItemType } from '@sue/design-web-vue'
+import type { DropdownProps, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

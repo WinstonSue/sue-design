@@ -54,7 +54,7 @@ When the data is highly aggregated, add details to your chart.
 <img class="preview-img no-padding good" src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*YhWnS73vVvIAAAAAAAAAAABkARQnAQ" alt="Do">
 </ImagePreview>
 
-Try to highlight the primary information by placing it first on a screen. Limit the sum of modules to 5-9 to avoid information overload.
+Lead the first screen with the information most useful to the reader's decision. Each module answers a business question. The task and the available data determine how many modules are useful.
 
 <br />
 
@@ -66,7 +66,16 @@ Make good use of filtering capability. Let users observe the overview and check 
 
 ## Typical Templates
 
-### Presentation Dashboards
+### Presentation Dashboards {#overview}
+
+Place the most important metrics and their values or changes first. Follow with trends, breakdowns, or anomalies that explain those metrics. Put filters before the related data when readers need to change the scope.
+
+- Start with the decision a reader will make. An exception, key metric, or item to act on can lead. Use area and contrast to establish priority.
+- When a total appears alongside a subset that changes what the user should handle first, emphasize the subset count and qualifier near its existing entry point. For example, group “due today” with its count and give the pending total a supporting role. A monitoring overview can lead with its core metric or critical change. Ask what needs attention and which records it applies to when checking the first screen.
+- A delivery overview can group “2 due today” with the first project to handle and the action that opens it. Keep the weekly trend as brief context. As project or activity counts grow, provide access to the full projects and activity lists, with a return path to today’s task.
+- Use supporting regions for changes, causes, or actionable items. Trends require time series. For a single data snapshot, choose comparisons or details that help the decision.
+- On desktop, stretch the outer surfaces of cards presented together in a row so their top and bottom edges align. Let each card's content take its natural height. On narrower screens, let stacked cards size to their own content. Add a notice or longer content to one card and verify that the row stays aligned on desktop and only that card grows when stacked.
+- Avoid repeating the same status counts in cards and a distribution chart. With sparse data, verify that each module still answers its own question and that the key decision comes first.
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/antfincdn/dOPuiUwtR8/3ef4fa56-0272-4663-8353-e72055a404cc.png">
@@ -102,7 +111,9 @@ This type of dashboard provides an overview of the data for decision making. Usu
 
 Key indicator, scorecard, chart, map.
 
-### Analytics Dashboards
+### Analytics Dashboards {#analysis}
+
+Establish the analysis topic and filter scope, and lead with the comparison or trend that answers the main question. Group supporting views by dimension and use consistent units and time ranges.
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/antfincdn/HDGn37TfSL/0833d3e1-8126-4f89-a388-47a7f7c75cfe.png">
@@ -124,7 +135,9 @@ To analyze multiple dimension of data, surround the same topic.
 
 Key indicator, scorecard, filter, chart.
 
-### Detail Templates
+### Detail Templates {#detail}
+
+Identify the metric and filter scope first, then show the records needed to verify it. Use a table for multiple records and a chart when a trend supports the reading task.
 
 <ImagePreview>
 <img class="preview-img no-padding" src="https://gw.alipayobjects.com/zos/antfincdn/cwc7oz1J2J/5f5f9885-b7f1-4183-b696-f666c939175a.png">

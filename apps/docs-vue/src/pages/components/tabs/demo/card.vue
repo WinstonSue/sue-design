@@ -7,7 +7,7 @@ Another type of Tabs, which doesn't support vertical mode.
 </docs>
 
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 function onChange(key: string) {
   console.log(key)

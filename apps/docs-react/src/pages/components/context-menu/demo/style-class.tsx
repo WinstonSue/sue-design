@@ -1,8 +1,8 @@
 import { LogOut, Settings } from 'lucide-react'
 import React from 'react';
 ;
-import { ContextMenu, Flex, Space, theme } from '@sue/design-web-react';
-import type { ContextMenuProps, GetProp, MenuProps } from '@sue/design-web-react';
+import { ContextMenu, Flex, Space, theme } from '@w-sue/design-web-react';
+import type { ContextMenuProps, GetProp, MenuProps } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

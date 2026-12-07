@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Mentions } from '@sue/design-web-react';
+import { Flex, Mentions } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Flex vertical gap="medium">

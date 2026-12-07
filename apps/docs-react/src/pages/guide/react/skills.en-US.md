@@ -7,66 +7,32 @@ title: Skills
 tag: New
 ---
 
-Agent Skills are modular capabilities that extend AI agents. Sue Design React Skills give agents (including Cursor) specialized knowledge of `@sue/design-web-react`, so they can use components accurately.
+Use `sue-design` to query Sue Design React component APIs, examples, theme tokens, and semantic mappings. You can query from a terminal and optionally install lightweight Skills for agent workflows.
 
-## What are Agent Skills?
+## Query component references
 
-Agent Skills are reusable, file-system based resources that provide domain workflows, context, and best practices. Unlike one-off prompts, **Skills load on demand** and do not need to be repeated in every conversation.
-
-### Why use React Skills?
-
-- **Specialize the agent**: Teach Sue Design React components, props, and theming conventions
-- **Reduce repetition**: Install once; related requests pick up the guidance automatically
-- **Reduce hallucinations**: Ground answers in real docs and examples
-- **Cursor-friendly**: Works with Cursor Skills / Agent flows when discovered on disk
-
-## Installation
-
-Install via the Skills CLI (adjust the package path to match your registry):
+Requires Node ≥22.12. Once `0.3.0` is published, run the pinned version from the public npm registry in your host project. The bundled references are available offline after installation.
 
 ```bash
-npx @sue/design-web-skill
-npx --package @sue/design-web-skill design-web-components
-npx @sue/design-web-scenarios
+npx --package @w-sue/design-cli@0.3.0 sue-design component show Button --framework react --section API --locale en-US
+npx --package @w-sue/design-cli@0.3.0 sue-design example list button --framework react --locale en-US
+npx --package @w-sue/design-cli@0.3.0 sue-design example show button basic --framework react --locale en-US
 ```
 
-For Cursor project skills, you can also place a `SKILL.md` under `.cursor/skills` (or your team's skill directory) so the agent can discover it.
+Use `--locale zh-CN` or `--locale en-US` to select a language. Use `token show` for theme tokens and `mapping show` to find the component or service for a design semantic. Examples are labeled `react-tsx`. For bulk semantic DOM data, use this site's [`llms-semantic.json`](/llms-semantic.json).
 
-## Usage
+Before publication, verify the same entry point with a local tarball.
 
-For stable triggering, declare the skill explicitly:
-
-```
-use @sue/design-web-react skill, <your requirement>
+```bash
+npx --package /absolute/path/w-sue-design-cli-0.3.0.tgz sue-design schema cli
 ```
 
-### Examples
+## Install or upgrade Skills
 
-**Basic page**:
-```
-use @sue/design-web-react skill, create a login page with form validation
-```
+The CLI can install Web implementation, component lookup, and page scenario workflows. After publication, preview the destination with the command below, then remove `--dry-run` to install. For Cursor or Claude Code, use `--agent cursor` or `--agent claude`.
 
-**Table interactions**:
-```
-use @sue/design-web-react skill, implement a data table with search, pagination, and filters
+```bash
+npx --package @w-sue/design-cli@0.3.0 sue-design skills install --target web --agent codex --dry-run
 ```
 
-**Debugging**:
-```
-use @sue/design-web-react skill, why isn't my Form validation working?
-```
-
-## Relation to Vue Skills
-
-The Vue docs site ships Skills for `@sue/design-web-vue`. Install the same `@sue/design-web-skill` package; the skill routes by host framework. React and Vue **share design language and component coverage**, but APIs differ (Props / hooks / JSX). Do not mix Vue SFC examples into React work.
-
-## Supported platforms
-
-As a custom Skill, it can be used with:
-
-1. Cursor
-2. Claude Code
-3. Codex
-4. GitHub Copilot
-5. Other tools that support Agent Skills
+When upgrading, add `--force` to the preview command. Verify the selected same-name directories and remove `--dry-run` to replace them. Use `design-web-components` for component lookup and `design-web-skill` to generate or review pages for the host framework.

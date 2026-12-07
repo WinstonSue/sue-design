@@ -1,7 +1,7 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { AliasToken, GenerateStyle } from '../theme/internal'
 
-import { Keyframes, unit } from '@sue/cssinjs'
+import { Keyframes, unit } from '@w-sue/cssinjs'
 
 export const textEllipsis: CSSObject = {
   overflow: 'hidden',

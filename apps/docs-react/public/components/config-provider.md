@@ -6,7 +6,7 @@ This component provides a configuration to all React components underneath itsel
 
 ```tsx
 import React from 'react';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 // ...
 const Demo: React.FC = () => (
@@ -35,6 +35,15 @@ Some components use dynamic style to support wave effect. You can config `csp` p
 <demo src="./demo/size.tsx">Component size</demo>
 <demo src="./demo/theme.tsx">Theme</demo>
 <demo src="./demo/wave.tsx">Custom Wave</demo>
+
+<demo src="./demo/overlay-layers.tsx">Overlay scopes</demo>
+
+<demo src="./demo/workspace-theme.tsx">Workspace theme and settings navigation</demo>
+<demo src="./demo/native-dialog.tsx">Dropdowns and feedback in a native dialog</demo>
+
+Set `Button.primaryColor`, `primaryBg`, `primaryHoverBg`, and `primaryActiveBg` together for a brand theme. Scope existing form rules to native controls and use the same control height for native and Sue controls.
+
+With `showModal()`, mount popups and feedback inside the dialog in a sibling of the scrolling body. Escape dismisses the dropdown or frontmost confirmation first and focus returns to the corresponding trigger.
 
 ## API
 
@@ -215,10 +224,22 @@ Sue Design will dynamic create React instance by `ReactDOM.render` when call mes
 
 Related issue: #39045
 
-In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web-react/locale/en_US'` to make dev and production have the same behavior.
+In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@w-sue/design-web-react/locale/en_US'` to make dev and production have the same behavior.
 
 ### `prefixCls` priority(The former is covered by the latter) {#faq-prefixcls-priority}
 
 1. `ConfigProvider.config({ prefixCls: 'prefix-1' })`
 2. `ConfigProvider.config({ holderRender: (children) => <ConfigProvider prefixCls="prefix-2">{children}</ConfigProvider> })`
 3. `message.config({ prefixCls: 'prefix-3' })`
+
+## Overlay layers {#overlay-layers}
+
+Layers are allocated by ownership and actual opens, rather than fixed component z-indexes. The global `zIndexPopupBase` defaults to 1000. Within a scope, the first Select, Popover, Tooltip, Dropdown, Picker or menu panel starts at its anchor +100; later panels advance by 1. Nested ordinary panels share that scope. Modal, Drawer, image preview, Tour and fullscreen Spin add 1000 above the current ordinary maximum and establish a new scope.
+
+Example: Select 1100 → Popover 1101 → another panel 1102 → Modal 2102 → its Select 2202 → its next panel 2203 → another Modal 3203. The first Modal in an empty stack starts at 2000.
+
+Page panels remain below Modals. A late page panel continues its page sequence, for example 1103. Existing values remain stable until a lower scope reaches a foreground scope; that scope and its automatically allocated descendants then move upward together.
+
+Message and Notification use an independent top sequence. Panels opened inside their content inherit this priority. Layers register on actual opens and release after exit animations. Closing does not compact other visible layers; an empty stack resets to its baseline. Content updates and alignment neither allocate layers nor remount content.
+
+Explicit `zIndex`, including 0, remains an absolute override and can override automatic priority. Component `zIndexPopup` style tokens are CSS fallbacks, not the final dynamic layer. Custom `getPopupContainer` / `getContainer` targets retain their overflow and CSS stacking-context constraints.

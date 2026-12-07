@@ -503,7 +503,7 @@ const items = [
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Descriptions 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { DescriptionsProps } from '@sue/design-web-vue'
+import type { DescriptionsProps } from '@w-sue/design-web-vue'
 
 const classes: DescriptionsProps['classes'] = {
   root: 'custom-descriptions-root',
@@ -571,7 +571,7 @@ const descriptionsProps: DescriptionsProps = {
 整行的展示。
 ```vue
 <script setup lang="ts">
-import type { DescriptionsItemType } from '@sue/design-web-vue'
+import type { DescriptionsItemType } from '@w-sue/design-web-vue'
 
 const items: DescriptionsItemType[] = [
   {

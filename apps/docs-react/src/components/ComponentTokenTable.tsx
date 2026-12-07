@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { theme } from '@sue/design-web-react'
+import { theme } from '@w-sue/design-web-react'
 import tokenDataRes from '../../../docs-vue/src/assets/token.json'
 import tokenMetaRes from '../../../docs-vue/src/assets/token-meta.json'
 

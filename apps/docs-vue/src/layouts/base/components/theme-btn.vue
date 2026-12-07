@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { Hexagon, Link as LinkIcon, Minimize2, Moon, Palette, RefreshCw, Store, Sun } from '@lucide/vue'
-import type { MenuProps } from '@sue/design-web-vue'
+import type { MenuProps } from '@w-sue/design-web-vue'
 
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { storeToRefs } from 'pinia'
 import { computed, h } from 'vue'
 import ThemeIcon from '@/components/icons/theme.vue'
@@ -112,7 +112,7 @@ function handleMenuClick(info: { key: string, domEvent: MouseEvent }) {
     placement="bottomRight"
     @menu-click="handleMenuClick"
   >
-    <sue-button type="text" class="text-16px">
+    <sue-button type="text" class="text-16px" :aria-label="appStore.locale === 'zh-CN' ? '切换主题' : 'Toggle theme'">
       <template #icon>
         <ThemeIcon />
       </template>

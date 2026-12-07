@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { TreeSelect } from '@sue/design-web-react';
+import { TreeSelect } from '@w-sue/design-web-react';
 import { ChevronDown } from 'lucide-react';
 
 const treeData = [

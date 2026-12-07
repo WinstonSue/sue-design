@@ -1,8 +1,8 @@
 import { Calendar as CalendarIcon, LayoutGrid, Link as LinkIcon, Mail, Settings } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Divider, Menu, Switch } from '@sue/design-web-react';
-import type { GetProp, MenuProps } from '@sue/design-web-react';
+import { Divider, Menu, Switch } from '@w-sue/design-web-react';
+import type { GetProp, MenuProps } from '@w-sue/design-web-react';
 
 type MenuTheme = GetProp<MenuProps, 'theme'>;
 

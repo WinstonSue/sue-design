@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { Button, Transfer } from '@sue/design-web-react';
-import type { TransferProps } from '@sue/design-web-react';
+import { Button, Transfer } from '@w-sue/design-web-react';
+import type { TransferProps } from '@w-sue/design-web-react';
 
 interface RecordType {
   key: string;

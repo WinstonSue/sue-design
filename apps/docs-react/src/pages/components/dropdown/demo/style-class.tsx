@@ -1,8 +1,8 @@
 import { ChevronDown, LogOut, Settings } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Dropdown, Flex, Space } from '@sue/design-web-react';
-import type { DropdownProps, GetProp, MenuProps } from '@sue/design-web-react';
+import { Button, Dropdown, Flex, Space } from '@w-sue/design-web-react';
+import type { DropdownProps, GetProp, MenuProps } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

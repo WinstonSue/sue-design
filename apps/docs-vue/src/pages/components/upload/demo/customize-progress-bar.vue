@@ -8,9 +8,9 @@ Use `progress` for customize progress bar.
 
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   if (info.file?.status !== 'uploading') {

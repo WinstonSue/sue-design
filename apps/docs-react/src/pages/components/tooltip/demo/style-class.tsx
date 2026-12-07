@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, Flex, Tooltip } from '@sue/design-web-react';
-import type { GetProp, TooltipProps } from '@sue/design-web-react';
+import { Button, Flex, Tooltip } from '@w-sue/design-web-react';
+import type { GetProp, TooltipProps } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

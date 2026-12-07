@@ -36,7 +36,7 @@ More pages.
 Change `pageSize`.
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web-vue'
+import type { PaginationEmits } from '@w-sue/design-web-vue'
 
 const handleShowSizeChange: PaginationEmits['showSizeChange'] = (current, pageSize) => {
   console.log(current, pageSize)
@@ -65,7 +65,7 @@ const handleShowSizeChange: PaginationEmits['showSizeChange'] = (current, pageSi
 Jump to a page directly.
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web-vue'
+import type { PaginationEmits } from '@w-sue/design-web-vue'
 
 const handleChange: PaginationEmits['change'] = (pageNumber) => {
   console.log('Page: ', pageNumber)
@@ -94,7 +94,7 @@ const handleChange: PaginationEmits['change'] = (pageNumber) => {
 Mini size pagination.
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 </script>
@@ -130,7 +130,7 @@ Simple mode.
 Controlled page number.
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web-vue'
+import type { PaginationEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const current = ref(3)
@@ -149,7 +149,7 @@ const handleChange: PaginationEmits['change'] = (page) => {
 You can show the total number of data by setting `showTotal`.
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 const showRangeTotal: PaginationProps['showTotal'] = (total, range) => `${range[0]}-${range[1]} of ${total} items`
@@ -176,7 +176,7 @@ const showRangeTotal: PaginationProps['showTotal'] = (total, range) => `${range[
 Show all configured prop.
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 </script>
@@ -194,7 +194,7 @@ const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 Use text link for prev and next button.
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const itemRender: PaginationProps['itemRender'] = (_, type, originalElement) => {
@@ -216,7 +216,7 @@ const itemRender: PaginationProps['itemRender'] = (_, type, originalElement) => 
 You can customize the [semantic dom](#semantic-dom) style of Pagination by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 import { useCssModule } from 'vue'
 
 const moduleStyles = useCssModule()

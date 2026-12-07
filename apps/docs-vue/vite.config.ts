@@ -49,23 +49,23 @@ export default defineConfig({
     alias: [
       {
         // Static CSS comes from package dist (build:style), not src alias.
-        find: /^@sue\/design-web-vue\/dist\/(.*)$/,
+        find: /^@w-sue\/design-web-vue\/dist\/(.*)$/,
         replacement: path.resolve(baseUrl, '../../packages/design-web-vue/dist/$1'),
       },
       {
-        find: /^@sue\/design-web-vue$/,
+        find: /^@w-sue\/design-web-vue$/,
         replacement: path.resolve(baseUrl, '../../packages/design-web-vue/src'),
       },
       {
-        find: /^@sue\/design-web-vue\//,
+        find: /^@w-sue\/design-web-vue\//,
         replacement: `${path.resolve(baseUrl, '../../packages/design-web-vue/src')}/`,
       },
       {
-        find: /^@sue\/cssinjs$/,
+        find: /^@w-sue\/cssinjs$/,
         replacement: path.resolve(baseUrl, '../../packages/cssinjs/src'),
       },
       {
-        find: /^@sue\/cssinjs\//,
+        find: /^@w-sue\/cssinjs\//,
         replacement: `${path.resolve(baseUrl, '../../packages/cssinjs/src')}/`,
       },
       {

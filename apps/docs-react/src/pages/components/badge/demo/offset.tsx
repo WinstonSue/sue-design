@@ -1,5 +1,5 @@
 import React from 'react';
-import { Avatar, Badge } from '@sue/design-web-react';
+import { Avatar, Badge } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Badge count={5} offset={[10, 10]}>

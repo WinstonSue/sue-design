@@ -51,7 +51,7 @@ Before starting the project, let's install some more dependencies that will be u
 
 ```bash
 $ pnpm i @umijs/plugins -D
-$ pnpm i @sue/design-web-react axios @sue-design/pro-components -S
+$ pnpm i @w-sue/design-web-react axios @sue-design/pro-components -S
 ```
 
 `@umijs/plugins` is the official plugin set of Umi, containing a large number of plugins such as valtio, react-query, styled-components, locale, access, qiankun, etc. `Sue Design` needs no introduction. `axios` is the request library; `@sue-design/pro-components` is the component used to generate the layouts.
@@ -127,8 +127,8 @@ Create a new `src/components/ProductList.tsx` file with the following code.
 
 ```tsx
 import React from 'react';
-import { Button, Popconfirm, Table } from '@sue/design-web-react';
-import type { TableProps } from '@sue/design-web-react';
+import { Button, Popconfirm, Table } from '@w-sue/design-web-react';
+import type { TableProps } from '@w-sue/design-web-react';
 
 interface DataType {
   id: string;

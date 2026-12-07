@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Form, Input } from '@sue/design-web-react';
+import { Button, Form, Input } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Form

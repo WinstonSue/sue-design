@@ -1,8 +1,8 @@
 import { FileSpreadsheet, FileText, Image as ImageIcon, Loader2, Paperclip, Plus } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Image, Upload } from '@sue/design-web-react';
-import type { GetProp, UploadFile, UploadProps } from '@sue/design-web-react';
+import { Image, Upload } from '@w-sue/design-web-react';
+import type { GetProp, UploadFile, UploadProps } from '@w-sue/design-web-react';
 
 type FileType = Parameters<GetProp<UploadProps, 'beforeUpload'>>[0];
 

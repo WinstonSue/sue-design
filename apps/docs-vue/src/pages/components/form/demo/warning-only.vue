@@ -7,8 +7,8 @@ Use warningOnly rules without blocking submit.
 </docs>
 
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
-import { message } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()

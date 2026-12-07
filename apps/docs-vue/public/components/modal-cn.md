@@ -38,7 +38,7 @@ const open = shallowRef(false)
 通过 `Modal.open` 命令式打开普通对话框，并使用返回实例更新和关闭。
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 
 function openModal() {
   const instance = Modal.open({
@@ -118,7 +118,7 @@ function handleCancel() {
 遮罩效果。
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 
 const modalConfig = {
   title: 'Title',
@@ -196,7 +196,7 @@ function showLoading() {
 自定义 `Modal.confirm` 的页脚渲染函数，支持在原有确认按钮基础上进行扩展。
 ```vue
 <script setup lang="ts">
-import { Button, Modal } from '@sue/design-web-vue'
+import { Button, Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 function handleConfirm() {
@@ -225,7 +225,7 @@ function handleConfirm() {
 ```vue
 <script setup lang="ts">
 import type { InjectionKey, Ref } from 'vue'
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { computed, defineComponent, h, inject, provide, ref } from 'vue'
 
 const [modal, ContextModal] = Modal.useModal()
@@ -350,7 +350,7 @@ function hideModal() {
 通过返回的 instance 手动更新和关闭对话框。
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 
 const [modal, ContextHolder] = Modal.useModal()
 function countDown() {
@@ -515,7 +515,7 @@ const openResponsive = ref(false)
 静态方法无法消费 Context，不能动态响应 ConfigProvider 提供的各项配置，启用 `layer` 时还可能导致样式异常。请优先使用 hooks 版本或者 App 组件提供的 modal 实例。
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 function info() {
@@ -573,7 +573,7 @@ function warning() {
 <script setup lang="ts">
 
 import { CircleAlert } from '@lucide/vue'
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const confirm = Modal.confirm
@@ -666,7 +666,7 @@ function showPropsConfirm() {
 <script setup lang="ts">
 
 import { CircleAlert } from '@lucide/vue'
-import { Button, Modal } from '@sue/design-web-vue'
+import { Button, Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const confirm = Modal.confirm
@@ -707,7 +707,7 @@ function showConfirm() {
 通过 `classes` 和 `styles` 传入对象或者函数可以自定义 Modal 组件的 [语义化结构](#semantic-dom) 样式。
 ```vue
 <script setup lang="ts">
-import type { ModalProps } from '@sue/design-web-vue'
+import type { ModalProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const modalOpen = ref(false)
@@ -861,7 +861,7 @@ const sharedProps = computed<ModalProps>(() => ({
 | width | 宽度 | string \| number \| Partial<Record<Breakpoint, string \| number>> | 520 | - |
 | wrapClassName | 对话框外层容器的类名 | string | - | - |
 | wrapProps | 对话框外层容器属性 | Record<string, any> | - | - |
-| zIndex | 设置 Modal 的 `z-index` | number | 1000 | - |
+| zIndex | 设置 Modal 的 `z-index` | number | 动态分配 | - |
 
 ### 事件 {#events}
 
@@ -947,7 +947,7 @@ modal.destroy()
 | type | 对话框类型 | `info` \| `success` \| `error` \| `warn` \| `warning` \| `confirm` | `confirm` | - |
 | width | 宽度 | string \| number | 416 | - |
 | wrapClassName | 对话框外层容器的类名 | string | - | - |
-| zIndex | 设置 Modal 的 `z-index` | number | 1000 | - |
+| zIndex | 设置 Modal 的 `z-index` | number | 动态分配 | - |
 | onCancel | 点击取消回调，参数为关闭函数 | (close?: () => void) => void | - | - |
 | onOk | 点击确定回调，参数为关闭函数 | (close?: () => void) => void | - | - |
 
@@ -996,7 +996,7 @@ modal.destroy()
 
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { onMounted } from 'vue'
 
 const [modal, ContextHolder] = Modal.useModal()
@@ -1045,9 +1045,9 @@ Modal 在关闭时会通过 memo 防止内容跳动，如果内容更新后没�
 如果你仍然需要使用 `Modal.xxx` 静态方法，并希望它读取 `locale`、`theme` 或其他 ConfigProvider 配置，可以在应用初始化时统一配置一次 `holderRender`：
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>

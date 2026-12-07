@@ -7,7 +7,7 @@ Hover to expand sub menu, click to select option.
 </docs>
 
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string

@@ -8,7 +8,7 @@ Use `measureRowRender` to fix  .
 
 <script setup lang="ts">
 import { Funnel, Search as SearchIcon } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 

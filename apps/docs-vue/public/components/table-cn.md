@@ -56,7 +56,7 @@ const columns = [
 简单的表格，最后一列是各种操作。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 interface DataType {
@@ -153,7 +153,7 @@ function tagColor(tag: string) {
 添加表格边框线，页头和页脚。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -187,7 +187,7 @@ const dataSource: DataType[] = [
 当使用 `rowSelection` 时，请设置 `rowSelection.preserveSelectedRowKeys` 属性以保留 `key`。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { reactive, ref } from 'vue'
 
 interface DataType {
@@ -261,7 +261,7 @@ fetchData()
 表格的分页设置。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type TablePagination = NonNullable<Exclude<TableProps['pagination'], boolean>>
@@ -384,7 +384,7 @@ function getTagColor(tag: string) {
 两种紧凑型的列表，小型列表只用于对话框内。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -417,7 +417,7 @@ const dataSource: DataType[] = [
 对于长表格，需要滚动才能查看表头和滚动条，那么现在可以设置跟随页面固定表头和滚动条。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -508,7 +508,7 @@ const fixedTop = ref(false)
 需要指定 column 的 `width` 属性，否则列头和内容可能不对齐。如果指定 `width` 不生效或出现白色垂直空隙，请尝试建议留一列不设宽度以适应弹性布局，或者检查是否有[超长连续字段破坏布局]。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -548,7 +548,7 @@ const dataSource: DataType[] = Array.from({ length: 100 }).map((_, i) => ({
 > 建议指定 `scroll.x` 为大于表格宽度的固定值或百分比。注意，且非固定列宽度之和不要超过 `scroll.x`。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -612,7 +612,7 @@ const dataSource: DataType[] = [
 > 建议指定 `scroll.x` 为大于表格宽度的固定值或百分比。注意，且非固定列宽度之和不要超过 `scroll.x`。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -673,7 +673,7 @@ const dataSource = Array.from({ length: 100 }).map<DataType>((_, i) => ({
 混合固定列，滚动到一定距离进行堆叠，推荐配合 `bordered` 使用。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -736,7 +736,7 @@ const dataSource: DataType[] = [
 两种紧凑型的列表，小型列表只用于对话框内。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -774,7 +774,7 @@ const dataSource: DataType[] = Array.from({ length: 200 }).map((_, key) => ({
 响应式配置列的展示。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -808,7 +808,7 @@ const dataSource: DataType[] = [
 `columns[n]` 可以内嵌 `children`，以渲染分组表头。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -923,7 +923,7 @@ const dataSource: DataType[] = Array.from({ length: 100 }).map((_, i) => ({
 表格支持行/列合并，当 `onCell` 里的单元格属性 `colSpan` 或者 `rowSpan` 设值为 0 时，设置的表格不会渲染。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 interface DataType {
@@ -1043,7 +1043,7 @@ const dataSource: DataType[] = [
 通过 `summary` 设置总结栏。使用 `Table.Summary.Cell` 同步 Column 的固定状态。你可以通过配置 `Table.Summary` 的 `fixed` 属性使其固定(`4.16.0` 支持)。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -1158,7 +1158,7 @@ const fixedDataSource = Array.from({ length: 20 }).map<FixedDataType>((_, i) => 
 自定义空状态。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 const columns: TableProps['columns'] = [
   { title: 'Name', dataIndex: 'name', key: 'name' },
@@ -1183,7 +1183,7 @@ const columns: TableProps['columns'] = [
 ```vue
 <script setup lang="ts">
 import { Search as SearchIcon } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 import { h, nextTick, ref } from 'vue'
 
@@ -1356,7 +1356,7 @@ function getDataIndex(column: any): DataIndex | null {
 `filterSearch` 用于开启筛选项的搜索，通过 `filterSearch:(input, record) => boolean` 设置自定义筛选方法
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -1417,7 +1417,7 @@ const handleChange: TableProps['onChange'] = (pagination, filters, sorter, extra
 可以使用 `filterMode` 来修改筛选菜单的 UI，可选值有 `menu`（默认）和 `tree`。
 ```vue
 <script setup lang="ts">
-import type { TableEmits, TableProps } from '@sue/design-web-vue'
+import type { TableEmits, TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -1505,7 +1505,7 @@ const handleChange: TableEmits['change'] = (pagination, filters, sorter, extra) 
 如果 `sortOrder` 或者 `defaultSortOrder` 的值为 `ascend` 或者 `descend`，则可以通过 `sorter` 的函数第三个参数获取当前排序的状态。该函数可以是 `function(a, b, sortOrder) { ... }` 的形式。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -1580,7 +1580,7 @@ const onChange: TableProps['onChange'] = (pagination, filters, sorter, extra) =>
 `column.sorter` 支持 `multiple` 字段以配置多列排序优先级。通过 `sorter.compare` 配置排序逻辑，你可以通过不设置该函数只启动多列排序的交互形式。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -1645,8 +1645,8 @@ const onChange: TableProps['onChange'] = (pagination, filters, sorter, extra) =>
 你可以通过 `Table.EXPAND_COLUMN` 和 `Table.SELECTION_COLUMN` 来控制选择和展开列的顺序。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -1709,7 +1709,7 @@ const dataSource: DataType[] = [
 使用 `hidden` 隐藏列。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -1770,7 +1770,7 @@ const dataSource: DataType[] = [
 使用自定义元素，我们可以采用原生来实现拖拽排序。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -1828,7 +1828,7 @@ const onRow: TableProps['onRow'] = record => ({
 使用原生api来实现一个拖拽操作列。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -1904,7 +1904,7 @@ const onRow: TableProps['onRow'] = record => ({
 开启 `resizableColumns` 后，拖拽表头边缘即可调整列宽。只会改变当前列，其他列保持原宽度。`resizable: false` 可禁用单列，`minWidth` 和 `maxWidth` 限制调整范围。组件会记住当前会话的宽度，并通过 `resizeColumnEnd` 把像素宽度和业务列交出来；刷新后把偏好写回 `columns[].width`。动态列请设置唯一 `key`。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -1992,7 +1992,7 @@ function saveColumnWidth(width: number, column: { title?: unknown, dataIndex?: u
 > 所有的数据都建议采用表单的形式来进行数据的收集和校验。
 ```vue
 <script setup lang="ts">
-import type { FormInstance, TableProps } from '@sue/design-web-vue'
+import type { FormInstance, TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -2116,7 +2116,7 @@ function cancel() {
 带单元格编辑功能的表格。
 ```vue
 <script setup lang="ts">
-import type { TableDataIndex, TableProps } from '@sue/design-web-vue'
+import type { TableDataIndex, TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -2243,7 +2243,7 @@ function handleDelete(key: string) {
 > 列头缩略暂不支持和排序筛选一起使用。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -2297,7 +2297,7 @@ const dataSource: DataType[] = [
 设置 `column.ellipsis.showTitle` 关闭单元格内容自动省略后默认的 `title` 提示, 使用 `Tooltip` 替代。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -2388,7 +2388,7 @@ const addressColumnKeys = new Set(['address 1', 'address 2', 'address 3', 'addre
 当表格内容较多不能一次性完全展示时。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -2460,8 +2460,8 @@ const dataSource: DataType[] = [
 使用 `expandedRowOffset` 自定义展开子表格偏移列数
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -2546,7 +2546,7 @@ const dataSource: DataType[] = [
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface ExpandedDataType {
   key: string
@@ -2729,7 +2729,7 @@ const expandable = {
 可以通过设置 `indentSize` 以控制每一层的缩进宽度。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -2844,7 +2844,7 @@ const rowSelection = computed<TableProps['rowSelection']>(() => ({
 > 默认点击 checkbox 触发选择行为。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -2929,8 +2929,8 @@ const rowSelection = computed<TableProps['rowSelection']>(() => ({
 通过 `rowSelection.selections` 自定义选择项，默认不显示下拉选项，设为 `true` 时显示默认选择项。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type TableRowSelection = TableProps['rowSelection']
@@ -2996,7 +2996,7 @@ const rowSelection = computed<TableRowSelection>(() => ({
 选择后进行操作，完成后清空选择，通过 `rowSelection.selectedRowKeys` 来控制选中项。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type TableRowSelection = TableProps['rowSelection']
@@ -3068,7 +3068,7 @@ const hasSelected = computed(() => selectedRowKeys.value.length > 0)
 > 3. 务必指定 `column.key`。
 ```vue
 <script setup lang="ts">
-import type { TableEmits, TableProps } from '@sue/design-web-vue'
+import type { TableEmits, TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type OnChange = NonNullable<TableEmits['change']>
@@ -3194,7 +3194,7 @@ function setAgeSort() {
 通过 `virtual` 开启虚拟滚动，此时 `scroll.x` 与 `scroll.y` 必须设置且为 `number` 类型。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface RecordType {
@@ -3403,7 +3403,7 @@ function scrollToIndex() {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Table 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key?: string
@@ -3566,7 +3566,7 @@ const stylesFn: TableProps['styles'] = (info) => {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 
@@ -3821,7 +3821,7 @@ function handleAction() {}
 通过 headerCell 与 bodyCell 插槽自定义表头和单元格内容。
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataItem {
   key: string

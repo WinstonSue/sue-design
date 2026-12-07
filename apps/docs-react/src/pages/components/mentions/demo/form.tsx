@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Form, Mentions, Space } from '@sue/design-web-react';
+import { Button, Form, Mentions, Space } from '@w-sue/design-web-react';
 
 const { getMentions } = Mentions;
 

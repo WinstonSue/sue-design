@@ -1,7 +1,7 @@
 import { Search as SearchIcon } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Input, Select, Space } from '@sue/design-web-react';
+import { Button, Input, Select, Space } from '@w-sue/design-web-react';
 
 const { Search } = Input;
 

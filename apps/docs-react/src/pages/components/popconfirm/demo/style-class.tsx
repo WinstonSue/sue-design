@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, Flex, Popconfirm } from '@sue/design-web-react';
-import type { GetProp, PopconfirmProps } from '@sue/design-web-react';
+import { Button, Flex, Popconfirm } from '@w-sue/design-web-react';
+import type { GetProp, PopconfirmProps } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

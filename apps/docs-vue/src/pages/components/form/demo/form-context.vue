@@ -8,7 +8,7 @@ Coordinate data between multiple forms.
 
 <script setup lang="ts">
 import { Smile, User } from '@lucide/vue'
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 
 import { reactive, ref, shallowRef } from 'vue'
 

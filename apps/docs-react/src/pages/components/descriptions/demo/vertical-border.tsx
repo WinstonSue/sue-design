@@ -1,6 +1,6 @@
 import React from 'react';
-import { Badge, Descriptions } from '@sue/design-web-react';
-import type { DescriptionsProps } from '@sue/design-web-react';
+import { Badge, Descriptions } from '@w-sue/design-web-react';
+import type { DescriptionsProps } from '@w-sue/design-web-react';
 
 const items: DescriptionsProps['items'] = [
   {

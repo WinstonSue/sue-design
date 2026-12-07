@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, ContextMenu, Divider, Space, theme } from '@sue/design-web-react';
-import type { MenuProps } from '@sue/design-web-react';
+import { Button, ContextMenu, Divider, Space, theme } from '@w-sue/design-web-react';
+import type { MenuProps } from '@w-sue/design-web-react';
 
 const { useToken } = theme;
 

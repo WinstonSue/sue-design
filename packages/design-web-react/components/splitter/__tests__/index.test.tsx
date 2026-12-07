@@ -21,6 +21,9 @@ import ConfigProvider from '../../config-provider';
 import type { SplitterSemanticAllType } from '../interface';
 import SplitBar from '../SplitBar';
 
+// Match the observer registry used by triggerResize() in this suite.
+vi.mock('@rc-component/resize-observer', () => vi.importActual('@rc-component/resize-observer/es/index.js'));
+
 type PanelProps = GetProps<typeof Splitter.Panel>;
 
 const resizeSplitter = async () => {
@@ -209,6 +212,7 @@ describe('Splitter', () => {
           onOffsetStart={onOffsetStart}
           onOffsetUpdate={jest.fn()}
           onOffsetEnd={jest.fn()}
+          onKeyboardResize={jest.fn()}
           onCollapse={jest.fn()}
         />,
       );

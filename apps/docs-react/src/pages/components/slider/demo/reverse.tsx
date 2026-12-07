@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Slider, Switch } from '@sue/design-web-react';
+import { Slider, Switch } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [reverse, setReverse] = useState(true);

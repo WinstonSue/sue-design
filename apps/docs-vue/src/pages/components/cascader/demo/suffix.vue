@@ -8,7 +8,7 @@ Use `prefix` to customize the prefix content, use `suffixIcon` to customize the 
 
 <script setup lang="ts">
 import { Smile } from '@lucide/vue'
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 

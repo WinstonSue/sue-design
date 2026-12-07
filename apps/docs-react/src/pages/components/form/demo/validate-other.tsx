@@ -16,7 +16,7 @@ import {
   Space,
   Switch,
   Upload,
-} from '@sue/design-web-react';
+} from '@w-sue/design-web-react';
 
 const formItemLayout = {
   labelCol: { span: 6 },

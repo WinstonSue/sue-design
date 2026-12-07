@@ -1,8 +1,8 @@
 import { Smile } from 'lucide-react'
 import React from 'react';
 ;
-import { Space, TimePicker } from '@sue/design-web-react';
-import type { TimePickerProps } from '@sue/design-web-react';
+import { Space, TimePicker } from '@w-sue/design-web-react';
+import type { TimePickerProps } from '@w-sue/design-web-react';
 import dayjs from 'dayjs';
 import customParseFormat from 'dayjs/plugin/customParseFormat';
 

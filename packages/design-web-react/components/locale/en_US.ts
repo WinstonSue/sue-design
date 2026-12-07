@@ -9,6 +9,11 @@ const typeTemplate = '${label} is not a valid ${type}';
 
 const localeValues: Locale = {
   locale: 'en',
+  Splitter: {
+    resizePanel: 'Resize panel {index}',
+    collapsePanel: 'Collapse panel {index}',
+    expandPanel: 'Expand panel {index}',
+  },
   Pagination,
   DatePicker,
   TimePicker,

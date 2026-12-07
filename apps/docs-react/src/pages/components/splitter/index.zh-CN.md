@@ -27,6 +27,10 @@ description: 自由切分指定区域
 <demo src="./demo/nested-in-tabs.tsx" debug>标签页中嵌套</demo>
 <demo src="./demo/size-mix.tsx" debug>尺寸混合</demo>
 
+## 键盘与读屏
+
+Tab 聚焦可调整的分隔条，方向键调整尺寸，Shift 将步进从容器的 1% 放大到 10%。分隔条指向前一个逻辑面板。给面板传入 `id` 可复用已有标识，缺省时自动生成。通过 `draggerAccessibility({ index, value, min, max })` 返回可访问名称、标题 ID 或值文本，索引从 0 开始，数值为该面板占容器的百分比。
+
 ## API
 
 通用属性参考：[通用属性](/docs/react/common-props)
@@ -41,6 +45,7 @@ description: 自由切分指定区域
 | collapsible | `motion` 是否开启折叠动画，`icon` 自定义折叠图标 | `{ motion?: boolean; icon?: { start?: ReactNode; end?: ReactNode } }` | - | 6.4.0 | × |
 | destroyOnHidden | 折叠时（size 为 0）销毁面板内容，应用于所有面板，可在单个面板上覆盖 | `boolean` | `false` | 6.4.0 | × |
 | draggerIcon | 拖拽图标 | `ReactNode` | - | 6.0.0 | × |
+| draggerAccessibility | 分隔条可访问名称和数值文本 | `SplitterDraggerAccessibility` | - | - | - |
 | lazy | 延迟渲染模式 | `boolean` | `false` | 5.23.0 | × |
 | onCollapse | 展开-收起时回调 | `(collapsed: boolean[], sizes: number[]) => void` | - | 5.28.0 | × |
 | orientation | 布局方向 | `horizontal` \| `vertical` | `horizontal` | - | × |
@@ -59,6 +64,7 @@ description: 自由切分指定区域
 | defaultSize | 初始面板大小，支持数字 px 或者文字 '百分比%' 类型 | `number \| string` | - | - |
 | destroyOnHidden | 折叠时（size 为 0）销毁面板内容，覆盖 Splitter 的 `destroyOnHidden` | `boolean` | - | 6.4.0 |
 | max | 最大阈值，支持数字 px 或者文字 '百分比%' 类型 | `number \| string` | - | - |
+| id | 面板元素 ID | `string` | - | - |
 | min | 最小阈值，支持数字 px 或者文字 '百分比%' 类型 | `number \| string` | - | - |
 | resizable | 是否开启拖拽伸缩 | `boolean` | `true` | - |
 | size | 受控面板大小，支持数字 px 或者文字 '百分比%' 类型 | `number \| string` | - | - |

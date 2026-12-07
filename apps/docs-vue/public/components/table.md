@@ -56,7 +56,7 @@ const columns = [
 Simple table with actions.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 interface DataType {
@@ -153,7 +153,7 @@ function tagColor(tag: string) {
 Add border, title and footer for table.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -185,7 +185,7 @@ This example shows how to fetch and present data from a remote server, and how t
 Setting `rowSelection.preserveSelectedRowKeys` to keep the `key` when enable selection.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { reactive, ref } from 'vue'
 
 interface DataType {
@@ -259,7 +259,7 @@ fetchData()
 Table pagination settings.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type TablePagination = NonNullable<Exclude<TableProps['pagination'], boolean>>
@@ -384,7 +384,7 @@ There are two compacted table sizes: `medium` and `small`. The `small` size is u
 <style>#table-demo-size h4 { margin-bottom: 16px; }</style>
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -417,7 +417,7 @@ const dataSource: DataType[] = [
 For long table，need to scroll to view the header and scroll bar，then you can now set the fixed header and scroll bar to follow the page.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -508,7 +508,7 @@ Display large amounts of data in scrollable view.
 > Specify width of columns if header and cell do not align properly. If specified width is not working or have gutter between columns, please try to leave one column at least without width to fit fluid layout, or make sure no [long word to break table layout].
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -548,7 +548,7 @@ To fix some columns and scroll inside other columns, and you must set `scroll.x`
 > A fixed value which is greater than table width for `scroll.x` is recommended. The sum of unfixed columns should not greater than `scroll.x`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -612,7 +612,7 @@ A Solution for displaying large amounts of data with long columns.
 > A fixed value which is greater than table width for `scroll.x` is recommended. The sum of unfixed columns should not greater than `scroll.x`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -673,7 +673,7 @@ const dataSource = Array.from({ length: 100 }).map<DataType>((_, i) => ({
 Fixed column only when scroll some distance, and scroll to stack other columns. Recommend use with `bordered`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -736,7 +736,7 @@ const dataSource: DataType[] = [
 There are two compacted table sizes: `medium` and `small`. The `small` size is used in Modals only.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -774,7 +774,7 @@ const dataSource: DataType[] = Array.from({ length: 200 }).map((_, key) => ({
 Responsive columns.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -808,7 +808,7 @@ const dataSource: DataType[] = [
 Group table head with `columns[n].children`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -923,7 +923,7 @@ Table column title supports `colSpan` that set in `column`.
 Table cell supports `colSpan` and `rowSpan` that set in onCell return object. When each of them is set to `0`, the cell will not be rendered.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 interface DataType {
@@ -1043,7 +1043,7 @@ const dataSource: DataType[] = [
 Set summary content by `summary` prop. Sync column fixed status with `Table.Summary.Cell`. You can fixed it by set `Table.Summary` `fixed` prop(since `4.16.0`).
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -1158,7 +1158,7 @@ const fixedDataSource = Array.from({ length: 20 }).map<FixedDataType>((_, i) => 
 Custom empty status.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 const columns: TableProps['columns'] = [
   { title: 'Name', dataIndex: 'name', key: 'name' },
@@ -1183,7 +1183,7 @@ Add the `boolean` type parameter `closeDropdown` to the function `clearFilters`.
 ```vue
 <script setup lang="ts">
 import { Search as SearchIcon } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 import { h, nextTick, ref } from 'vue'
 
@@ -1356,7 +1356,7 @@ function getDataIndex(column: any): DataIndex | null {
 `filterSearch` is used to enable search of filter items, and you can set a custom filter method through `filterSearch:(input, record) => boolean`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -1419,7 +1419,7 @@ You can use `filterMode` to change default filter interface, options: `menu`(def
 > `filterSearch` is used for making filter dropdown items searchable.
 ```vue
 <script setup lang="ts">
-import type { TableEmits, TableProps } from '@sue/design-web-vue'
+import type { TableEmits, TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -1507,7 +1507,7 @@ Use `defaultSortOrder` to make a column sorted by default.
 If a `sortOrder` or `defaultSortOrder` is specified with the value `ascend` or `descend`, you can access this value from within the function passed to the `sorter` as explained above. Such a function can take the form: `function(a, b, sortOrder) { ... }`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -1582,7 +1582,7 @@ const onChange: TableProps['onChange'] = (pagination, filters, sorter, extra) =>
 `column.sorter` support `multiple` to config the priority of sort columns. Though `sorter.compare` to customize compare function. You can also leave it empty to use the interactive only.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -1647,8 +1647,8 @@ const onChange: TableProps['onChange'] = (pagination, filters, sorter, extra) =>
 You can control the order of the expand and select columns by using `Table.EXPAND_COLUMN` and `Table.SELECTION_COLUMN`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -1711,7 +1711,7 @@ const dataSource: DataType[] = [
 Hide columns with `hidden`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -1772,7 +1772,7 @@ const dataSource: DataType[] = [
 With custom elements, we can achieve drag-and-drop sorting using native browser APIs.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -1830,7 +1830,7 @@ const onRow: TableProps['onRow'] = record => ({
 Implement a drag-and-drop operation column using native browser APIs.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -1906,7 +1906,7 @@ const onRow: TableProps['onRow'] = record => ({
 Turn on `resizableColumns` to drag a header edge and resize that column. Other columns keep their widths. Set `resizable: false` to disable one column, and use `minWidth` / `maxWidth` as the bounds. The table keeps the result for the current session and emits `resizeColumnEnd` with the pixel width and column. Write the preference back to `columns[].width` after reload. Give dynamic columns a stable `key`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -1993,7 +1993,7 @@ Table with editable rows.
 > It is recommended to use forms to collect and validate data.
 ```vue
 <script setup lang="ts">
-import type { FormInstance, TableProps } from '@sue/design-web-vue'
+import type { FormInstance, TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -2117,7 +2117,7 @@ function cancel() {
 Table with editable cells.
 ```vue
 <script setup lang="ts">
-import type { TableDataIndex, TableProps } from '@sue/design-web-vue'
+import type { TableDataIndex, TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -2244,7 +2244,7 @@ Ellipsis cell content via setting `column.ellipsis`.
 > Cannot ellipsis table header with sorters and filters for now.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -2298,7 +2298,7 @@ const dataSource: DataType[] = [
 Ellipsis cell content via setting `column.ellipsis.showTitle`, use `Tooltip` instead of the html title attribute.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -2389,7 +2389,7 @@ const addressColumnKeys = new Set(['address 1', 'address 2', 'address 3', 'addre
 When there's too much information to show and the table can't display all at once.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -2461,8 +2461,8 @@ const dataSource: DataType[] = [
 Use `expandedRowOffset` to customize the offset of the expanded sub-table columns index
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -2547,7 +2547,7 @@ Showing more detailed info of every row.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface ExpandedDataType {
   key: string
@@ -2730,7 +2730,7 @@ Display tree structure data in Table when there is field key `children` in dataS
 You can control the indent width by setting `indentSize`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -2845,7 +2845,7 @@ Rows can be selectable by making first column as a selectable column. You can us
 > selection happens when clicking checkbox by default.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -2930,8 +2930,8 @@ const rowSelection = computed<TableProps['rowSelection']>(() => ({
 Use `rowSelection.selections` custom selections, default no select dropdown, show default selections via setting to `true`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type TableRowSelection = TableProps['rowSelection']
@@ -2997,7 +2997,7 @@ const rowSelection = computed<TableRowSelection>(() => ({
 To perform operations and clear selections after selecting some rows, use `rowSelection.selectedRowKeys` to control selected rows.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type TableRowSelection = TableProps['rowSelection']
@@ -3069,7 +3069,7 @@ Control filters and sorters by `filteredValue` and `sortOrder`.
 > 3. `column.key` is required.
 ```vue
 <script setup lang="ts">
-import type { TableEmits, TableProps } from '@sue/design-web-vue'
+import type { TableEmits, TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type OnChange = NonNullable<TableEmits['change']>
@@ -3195,7 +3195,7 @@ function setAgeSort() {
 Set `virtual` to enable virtual scroll, and `scroll.x` and `scroll.y` must be set at the same time with `number` type.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface RecordType {
@@ -3404,7 +3404,7 @@ function scrollToIndex() {
 You can customize the [semantic dom](#semantic-dom) style of Table by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key?: string
@@ -3574,7 +3574,7 @@ Select different settings to see the result.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 
@@ -3829,7 +3829,7 @@ function handleAction() {}
 Customize header and body cells via the headerCell and bodyCell slots.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataItem {
   key: string

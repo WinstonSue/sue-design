@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Button, Space } from '@sue/design-web-react'
+import { Button, Space } from '@w-sue/design-web-react'
 import { useDocsTheme } from '@/context/DocsTheme'
 
 export default function Home() {
@@ -10,7 +10,7 @@ export default function Home() {
       <h1>Sue Design React</h1>
       <p>
         {isZh
-          ? '公司内部 React 组件库文档，与 Vue 文档站并列，组件行为对齐 @sue/design-web-vue。'
+          ? '公司内部 React 组件库文档，与 Vue 文档站并列，组件行为对齐 @w-sue/design-web-vue。'
           : 'Internal React component library docs, paired with the Vue docs site.'}
       </p>
       <Space size="middle">

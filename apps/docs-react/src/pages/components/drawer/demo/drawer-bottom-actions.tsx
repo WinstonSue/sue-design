@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Drawer, Flex, Space } from '@sue/design-web-react';
+import { Button, Drawer, Flex, Space } from '@w-sue/design-web-react';
 
 /**
  * Vue uses Flex `container="full|fill|fixed"`. React Flex has no `container` prop;

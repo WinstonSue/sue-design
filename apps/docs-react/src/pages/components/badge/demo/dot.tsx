@@ -1,7 +1,7 @@
 import { Bell } from 'lucide-react'
 import React from 'react';
 ;
-import { Badge, Space } from '@sue/design-web-react';
+import { Badge, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Space>

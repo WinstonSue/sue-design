@@ -1,6 +1,6 @@
 import React from 'react';
-import type { StatisticTimerProps } from '@sue/design-web-react';
-import { Col, Row, Statistic } from '@sue/design-web-react';
+import type { StatisticTimerProps } from '@w-sue/design-web-react';
+import { Col, Row, Statistic } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const { Timer } = Statistic;

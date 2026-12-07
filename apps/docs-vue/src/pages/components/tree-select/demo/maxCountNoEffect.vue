@@ -9,7 +9,7 @@ When `showCheckedStrategy=SHOW_PARENT` or `showCheckedStrategy=SHOW_ALL` and `tr
 <script setup lang="ts">
 
 import { ChevronDown } from '@lucide/vue'
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const MAX_COUNT = 2

@@ -1,7 +1,7 @@
 import type { ThemeConfig } from '../config-provider/context'
 
 import type { AliasToken } from './interface'
-import { createTheme, getComputedToken } from '@sue/cssinjs'
+import { createTheme, getComputedToken } from '@w-sue/cssinjs'
 import defaultTheme from './themes/default/theme'
 import seedToken from './themes/seed'
 import formatToken from './util/alias'

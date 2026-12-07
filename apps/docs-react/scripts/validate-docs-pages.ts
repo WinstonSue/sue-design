@@ -55,7 +55,7 @@ function resolveDemoPath(mdFile: string, src: string): string {
 
 function parseNamedImports(code: string): string[] {
   const names: string[] = []
-  const re = /import\s+(?:type\s+)?\{([^}]+)\}\s+from\s+['"]@sue\/design-web-react['"]/g
+  const re = /import\s+(?:type\s+)?\{([^}]+)\}\s+from\s+['"]@w-sue\/design-web-react['"]/g
   let m: RegExpExecArray | null
   while ((m = re.exec(code)) !== null) {
     for (const part of m[1].split(',')) {

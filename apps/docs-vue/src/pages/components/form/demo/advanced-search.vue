@@ -8,7 +8,7 @@ Advanced search form with expand/collapse.
 
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 
 import { computed, reactive, ref, shallowRef } from 'vue'
 

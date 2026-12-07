@@ -1,9 +1,9 @@
 import { ChevronLeft, ChevronRight, Download, Minus, Plus, Search as SearchIcon, Smile } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import type { ConfigProviderProps, RadioChangeEvent } from '@sue/design-web-react';
+import type { ConfigProviderProps, RadioChangeEvent } from '@w-sue/design-web-react';
 import Steps from '@/components/docs-steps';
-import { Badge, Button, Cascader, Col, ConfigProvider, Divider, Flex, Input, InputNumber, Modal, Pagination, Radio, Rate, Row, Select, Space, Switch, Tree, TreeSelect } from '@sue/design-web-react';
+import { Badge, Button, Cascader, Col, ConfigProvider, Divider, Flex, Input, InputNumber, Modal, Pagination, Radio, Rate, Row, Select, Space, Switch, Tree, TreeSelect } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 type DirectionType = ConfigProviderProps['direction'];

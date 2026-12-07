@@ -7,7 +7,7 @@ Plenty of tree nodes.
 </docs>
 
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 const treeData: TreeDataNode[] = []
 

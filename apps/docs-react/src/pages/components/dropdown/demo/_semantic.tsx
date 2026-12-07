@@ -1,8 +1,8 @@
 import { ChevronDown, Pencil, Save, Trash2 } from 'lucide-react'
 import React from 'react';
 ;
-import { Dropdown, Space } from '@sue/design-web-react';
-import type { DropdownProps, MenuProps } from '@sue/design-web-react';
+import { Dropdown, Space } from '@w-sue/design-web-react';
+import type { DropdownProps, MenuProps } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

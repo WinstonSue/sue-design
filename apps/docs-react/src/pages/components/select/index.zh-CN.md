@@ -12,6 +12,8 @@ description: 下拉选择器。
 - 当选项少时（少于 5 项），建议直接将选项平铺，使用 [Radio](/components/radio-cn/) 是更好的选择。
 - 如果你在寻找一个可输可选的输入框，那你可能需要 [AutoComplete](/components/auto-complete-cn/)。
 
+- 简单的单选可以使用原生 `<select>`，尤其需要系统选择器时。需要搜索、多选、自定义选项或统一弹层时使用 Sue `Select`。选项数量可辅助判断是否平铺。
+
 ## 代码演示 {#examples}
 
 <demo src="./demo/basic.tsx">基本使用</demo>

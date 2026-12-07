@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert, Flex, Spin } from '@sue/design-web-react';
+import { Alert, Flex, Spin } from '@w-sue/design-web-react';
 
 const contentStyle: React.CSSProperties = {
   padding: 50,

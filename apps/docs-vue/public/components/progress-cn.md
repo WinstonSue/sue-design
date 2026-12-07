@@ -127,7 +127,7 @@ function decline() {
 通过设置 `type="dashboard"`，可以很方便地实现仪表盘样式的进度条。
 ```vue
 <script setup lang="ts">
-import type { ProgressProps } from '@sue/design-web-vue'
+import type { ProgressProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type GapPlacement = NonNullable<ProgressProps['gapPlacement']>
@@ -349,7 +349,7 @@ const stepsGap = ref(7)
 通过 `classes` 和 `styles` 传入对象或者函数可以自定义 Progress 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { ProgressProps } from '@sue/design-web-vue'
+import type { ProgressProps } from '@w-sue/design-web-vue'
 
 const classes: ProgressProps['classes'] = {
   root: 'demo-progress-root',

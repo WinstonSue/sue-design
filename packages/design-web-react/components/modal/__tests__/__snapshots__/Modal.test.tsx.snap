@@ -54,9 +54,11 @@ exports[`Modal > render correctly 1`] = `
     >
       <div
         class="sue-modal-mask sue-fade-appear sue-fade-appear-start sue-fade"
+        style="z-index: 2000;"
       />
       <div
         class="sue-modal-wrap"
+        style="z-index: 2000;"
       >
         <div
           aria-modal="true"
@@ -140,9 +142,11 @@ exports[`Modal > render without footer 1`] = `
     >
       <div
         class="sue-modal-mask sue-fade-appear sue-fade-appear-start sue-fade"
+        style="z-index: 2000;"
       />
       <div
         class="sue-modal-wrap"
+        style="z-index: 2000;"
       >
         <div
           aria-modal="true"
@@ -206,9 +210,11 @@ exports[`Modal > support closeIcon 1`] = `
 >
   <div
     class="sue-modal-mask sue-fade-appear sue-fade-appear-start sue-fade"
+    style="z-index: 2000;"
   />
   <div
     class="sue-modal-wrap"
+    style="z-index: 2000;"
   >
     <div
       aria-modal="true"

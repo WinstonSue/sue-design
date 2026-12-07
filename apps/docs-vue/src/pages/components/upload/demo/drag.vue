@@ -12,9 +12,9 @@ We can upload several files at once in modern browsers by giving the input the `
 
 <script setup lang="ts">
 import { Inbox } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   const { status } = info.file

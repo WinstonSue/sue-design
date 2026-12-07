@@ -1,5 +1,5 @@
 import { computed, defineComponent, type PropType } from "vue";
-import { Button, Popover, Space } from "@sue/design-web-vue";
+import { Button, Popover, Space } from "@w-sue/design-web-vue";
 
 export type FormErrorField = {
   name: Array<string | number>;

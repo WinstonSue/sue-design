@@ -69,7 +69,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | width | Width of the modal dialog | string \| number \| Partial<Record<Breakpoint, string \| number>> | 520 | - |
 | wrapClassName | The class name of the container of the modal dialog | string | - | - |
 | wrapProps | Wrapper element props | Record<string, any> | - | - |
-| zIndex | The `z-index` of the Modal | number | 1000 | - |
+| zIndex | The `z-index` of the Modal | number | Dynamic | - |
 
 ### Events {#events}
 
@@ -154,7 +154,7 @@ The items listed above are all functions, expecting a settings object as paramet
 | type | Dialog type | `info` \| `success` \| `error` \| `warn` \| `warning` \| `confirm` | `confirm` | - |
 | width | Width of the modal dialog | string \| number | 416 | - |
 | wrapClassName | The class name of the container of the modal dialog | string | - | - |
-| zIndex | The `z-index` of the Modal | number | 1000 | - |
+| zIndex | The `z-index` of the Modal | number | Dynamic | - |
 | onCancel | Click to onCancel callback, the parameter is the closing function | (close?: () => void) => void | - | - |
 | onOk | Click to onOk callback, the parameter is the closing function | (close?: () => void) => void | - | - |
 
@@ -203,7 +203,7 @@ When you need using Context, you can use `contextHolder` which created by `Modal
 
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { onMounted } from 'vue'
 
 const [modal, ContextHolder] = Modal.useModal()
@@ -252,9 +252,9 @@ Modal static methods create an instance without context connection. When you nee
 If you still need to use `Modal.xxx` static methods and want them to read `locale`, `theme`, or other ConfigProvider settings, configure a global `holderRender` once:
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>

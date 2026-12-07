@@ -1,9 +1,9 @@
 import React from 'react';
-import { Card, Divider, Flex, Masonry } from '@sue/design-web-react';
+import { Card, Divider, Flex, Masonry } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
-import type { GetProp, MasonryProps } from '@sue/design-web-react';
+import type { GetProp, MasonryProps } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
-import type { MasonryItemType } from '@sue/design-web-react/masonry/MasonryItem';
+import type { MasonryItemType } from '@w-sue/design-web-react/masonry/MasonryItem';
 
 const { Title } = Typography;
 

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Card, Col, Divider, Input, Row, Space, Tag } from '@sue/design-web-react'
+import { Card, Col, Divider, Input, Row, Space, Tag } from '@w-sue/design-web-react'
 import { Search } from 'lucide-react'
 import { menuEntries, menuGroups } from '@/config/menu.generated'
 import { useDocsTheme } from '@/context/DocsTheme'

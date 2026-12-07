@@ -105,12 +105,13 @@ const DrawerPanel = defineComponent<DrawerPanelProps>(
       },
     )
 
-    const customCloseIconRender = (icon: VueNode) => {
+    const customCloseIconRender = (icon: VueNode, options?: { disabled?: boolean }) => {
       icon = getSlotPropsFnRun({}, { icon }, 'icon')
       const { onClose, prefixCls } = props
       return (
         <button
           type="button"
+          disabled={options?.disabled}
           onClick={onClose}
           class={clsx(
             `${prefixCls}-close`,

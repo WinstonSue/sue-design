@@ -1,7 +1,7 @@
 <script setup lang="ts">
 
 import { Check, ChevronDown, Hexagon, X } from '@lucide/vue'
-import { message, Modal, theme, Tooltip } from '@sue/design-web-vue'
+import { message, Modal, theme, Tooltip } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'
 import Tilt from './tilt.vue'

@@ -8,7 +8,7 @@ You can customize icons for different nodes.
 
 <script lang="ts" setup>
 import { ChevronDown, Frown, Meh, Smile } from '@lucide/vue'
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 

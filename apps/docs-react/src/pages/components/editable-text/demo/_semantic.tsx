@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { EditableParagraph, Flex, Switch } from '@sue/design-web-react';
+import { EditableParagraph, Flex, Switch } from '@w-sue/design-web-react';
 
 import SemanticPreview from '@/components/SemanticPreview';
 import useLocale from '@/hooks/useLocale';

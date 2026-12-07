@@ -1,5 +1,5 @@
 import type { DialogProps } from './core'
-import type { AppContext, CSSProperties } from 'vue'
+import type { AppContext, AriaAttributes, CSSProperties } from 'vue'
 import type { MaskType, SemanticClassNamesType, SemanticStylesType } from '../_util/hooks'
 import type { ClosableType } from '../_util/hooks/useClosable'
 import type { Breakpoint } from '../_util/responsiveObserver'
@@ -56,6 +56,7 @@ interface ModalCommonProps
     | 'classNames'
     | 'styles'
     | 'modalRender'
+    | 'dialogAria'
     | 'rootStyle'
     | 'style'
     | OmitFocusType
@@ -68,7 +69,7 @@ interface ModalCommonProps
 
 type getContainerFunc = () => HTMLElement
 
-export interface ModalProps extends ModalCommonProps {
+export interface ModalProps extends ModalCommonProps, Pick<AriaAttributes, 'aria-label' | 'aria-labelledby' | 'aria-describedby'> {
   /** Whether the modal dialog is visible or not */
   open?: boolean
   /** The modal dialog's title */

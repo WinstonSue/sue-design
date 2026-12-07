@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Divider, Space } from '@sue/design-web-react';
+import { Button, Divider, Space } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

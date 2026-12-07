@@ -7,7 +7,7 @@ The most basic usage of `Transfer` involves providing the source data and target
 </docs>
 
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {

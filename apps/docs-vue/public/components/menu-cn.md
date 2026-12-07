@@ -18,7 +18,7 @@
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -93,7 +93,7 @@ const items: MenuItemType[] = [
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -190,7 +190,7 @@ const selectedKeys = ref(['1'])
 ```vue
 <script setup lang="ts">
 import { Box, ChartPie, LayoutGrid, Mail, Monitor, PanelLeftClose, PanelLeftOpen } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -261,7 +261,7 @@ const items: MenuItemType[] = [
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -374,7 +374,7 @@ function onOpenChange(openKeys: string[]) {
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 function onClick(e: any) {
   console.log('click', e)
@@ -451,7 +451,7 @@ const items: MenuItemType[] = [
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -535,7 +535,7 @@ function onClick(e: any) {
 ```vue
 <script setup lang="ts">
 import { Mail } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 
@@ -595,7 +595,7 @@ const items = computed<MenuItemType[]>(() => [
 ```vue
 <script setup lang="ts">
 import { Calendar as CalendarIcon, LayoutGrid, Link as LinkIcon, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -841,7 +841,7 @@ const selectedKeys = shallowRef(['1'])
 ```vue
 <script setup lang="ts">
 import { Clock } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -967,7 +967,7 @@ const items: MenuItemType[] = [
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Menu 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType, MenuProps } from '@sue/design-web-vue'
+import type { MenuItemType, MenuProps } from '@w-sue/design-web-vue'
 import { useCssModule } from 'vue'
 
 const moduleStyles = useCssModule()
@@ -1036,8 +1036,8 @@ const stylesFn: MenuProps['styles'] = (info) => {
 使用 `popupRender` 属性自定义弹出菜单的渲染。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType, MenuProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType, MenuProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, h } from 'vue'
 
 const { token } = theme.useToken()

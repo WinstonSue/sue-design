@@ -257,10 +257,14 @@ const InternalMenu = forwardRef<RcMenuRef, InternalMenuProps>((props, ref) => {
     });
   }, [expandIcon, overrideObj?.expandIcon, menu?.expandIcon, prefixCls]);
 
+  const [internalOpenKeys, setInternalOpenKeys] = React.useState(props.defaultOpenKeys ?? []);
+  const overlayOpenKeys = props.openKeys ?? internalOpenKeys;
   // ======================== Context ==========================
   const contextValue = React.useMemo<MenuContextProps>(
     () => ({
       prefixCls,
+      openKeys: overlayOpenKeys,
+      closeSubMenu: key => { const keys = overlayOpenKeys.filter(item => item !== key); if (props.openKeys === undefined) setInternalOpenKeys(keys); props.onOpenChange?.(keys); },
       inlineCollapsed: mergedInlineCollapsed || false,
       direction,
       firstLevel: true,
@@ -272,6 +276,8 @@ const InternalMenu = forwardRef<RcMenuRef, InternalMenuProps>((props, ref) => {
       styles: mergedStyles as MenuContextProps['styles'],
     }),
     [
+      overlayOpenKeys,
+      props.onOpenChange,
       prefixCls,
       mergedInlineCollapsed,
       direction,
@@ -307,6 +313,8 @@ const InternalMenu = forwardRef<RcMenuRef, InternalMenuProps>((props, ref) => {
           selectable={mergedSelectable}
           onClick={onItemClick}
           {...passedProps}
+          openKeys={props.openKeys}
+          onOpenChange={keys => { if (props.openKeys === undefined) setInternalOpenKeys(keys); props.onOpenChange?.(keys); }}
           inlineCollapsed={mergedInlineCollapsed}
           style={mergedStyles.root}
           className={menuClassName}

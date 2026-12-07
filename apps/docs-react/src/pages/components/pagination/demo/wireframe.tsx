@@ -1,5 +1,5 @@
 import React from 'react';
-import { ConfigProvider, Pagination } from '@sue/design-web-react';
+import { ConfigProvider, Pagination } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <ConfigProvider theme={{ token: { wireframe: true } }}>

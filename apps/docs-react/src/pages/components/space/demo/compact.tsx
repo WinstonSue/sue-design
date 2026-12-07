@@ -14,7 +14,7 @@ import {
   TimePicker,
   Tooltip,
   TreeSelect,
-} from '@sue/design-web-react';
+} from '@w-sue/design-web-react';
 
 const { TreeNode } = TreeSelect;
 

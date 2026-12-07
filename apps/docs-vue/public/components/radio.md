@@ -87,7 +87,7 @@ A group of radio components.
 ```vue
 <script setup lang="ts">
 import { ChartColumn, ChartLine, ChartPie, ChartScatter } from '@lucide/vue'
-import type { RadioOptionType } from '@sue/design-web-vue'
+import type { RadioOptionType } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -164,7 +164,7 @@ const val = shallowRef(1)
 The `block` property will make a Radio.Group fit to its parent width.
 ```vue
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web-vue'
+import type { CheckboxOptionType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const options: CheckboxOptionType[] = [
@@ -198,7 +198,7 @@ const value = shallowRef('Apple')
 Render radios by configuring `options`. Radio type can also be set through the `optionType` parameter.
 ```vue
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web-vue'
+import type { CheckboxOptionType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const plainOptions = ['Apple', 'Pear', 'Orange']
@@ -289,7 +289,7 @@ const value = shallowRef('a')
 Passing the `name` property to all `input[type="radio"]` that are in the same Radio.Group. It is usually used to let the browser see your Radio.Group as a real "group" and keep the default behavior. For example, using left/right keyboard arrow to change your selection that in the same Radio.Group.
 ```vue
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web-vue'
+import type { CheckboxOptionType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const options: CheckboxOptionType[] = [

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, notification, Space } from '@sue/design-web-react';
-import type { GetProp, NotificationArgsProps } from '@sue/design-web-react';
+import { Button, notification, Space } from '@w-sue/design-web-react';
+import type { GetProp, NotificationArgsProps } from '@w-sue/design-web-react';
 
 const defaultStyles: GetProp<NotificationArgsProps, 'styles', 'Return'> = {
   root: {

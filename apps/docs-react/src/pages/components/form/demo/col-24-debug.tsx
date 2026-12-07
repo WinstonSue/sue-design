@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Divider, Form, Input, Select } from '@sue/design-web-react';
+import { Button, Divider, Form, Input, Select } from '@w-sue/design-web-react';
 
 const sharedItem = (
   <Form.Item

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, notification } from '@sue/design-web-react';
+import { Button, notification } from '@w-sue/design-web-react';
 
 /** Test usage. Do not use in your production. */
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalPanel } = notification;

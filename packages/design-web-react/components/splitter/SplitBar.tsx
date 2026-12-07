@@ -1,3 +1,5 @@
+import { getSplitterKeyDirection, restoreSplitterCollapseFocus } from '../../../design-web-shared/src/splitterAccessibility';
+import type { SplitterDraggerInfo } from '../../../design-web-shared/src/splitterAccessibility';
 import { SueIcon } from '../_util/icon'
 import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp } from 'lucide-react'
 import React, { useRef, useState } from 'react';
@@ -31,6 +33,14 @@ export interface SplitBarProps {
   onOffsetEnd: (lazyEnd?: boolean) => void;
   onCollapse: (index: number, type: 'start' | 'end') => void;
   vertical: boolean;
+  draggerRange?: SplitterDraggerInfo;
+  draggerLabel?: string;
+  draggerLabelledBy?: string;
+  draggerValueText?: string;
+  controls?: string;
+  collapseStartLabel?: string;
+  collapseEndLabel?: string;
+  onKeyboardResize: (index: number, offset: number) => void;
   ariaNow: number;
   ariaMin: number;
   ariaMax: number;
@@ -73,6 +83,22 @@ const SplitBar: React.FC<SplitBarProps> = (props) => {
   } = props;
 
   const splitBarPrefixCls = `${prefixCls}-bar`;
+
+  const separatorRef = useRef<HTMLDivElement>(null);
+  const startControlRef = useRef<HTMLDivElement>(null);
+  const endControlRef = useRef<HTMLDivElement>(null);
+  const collapsedFrom = useRef<{ element: HTMLDivElement; type: 'start' | 'end' }>();
+  useLayoutEffect(() => {
+    const pending = collapsedFrom.current;
+    if (pending) {
+      collapsedFrom.current = undefined;
+      restoreSplitterCollapseFocus(
+        pending.element,
+        (pending.type === 'start' ? endControlRef : startControlRef).current,
+        separatorRef.current,
+      );
+    }
+  }, [startCollapsible, endCollapsible]);
 
   const lastClickTimeRef = useRef<number>(0);
   const [varName] = genCssVar(rootPrefixCls, 'splitter');
@@ -139,31 +165,18 @@ const SplitBar: React.FC<SplitBarProps> = (props) => {
   const onCollapseKeyDown = (e: React.KeyboardEvent<HTMLDivElement>, type: 'start' | 'end') => {
     if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
+      collapsedFrom.current = { element: e.currentTarget, type };
       onCollapse(index, type);
     }
   };
 
   const onDraggerKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
-    if (!resizable) {
-      return;
-    }
-    const step = (e.shiftKey ? 0.1 : 0.01) * (containerSize || 0);
-    let delta = 0;
-    if (vertical) {
-      if (e.key === 'ArrowUp') delta = -step;
-      if (e.key === 'ArrowDown') delta = step;
-    } else {
-      if (e.key === 'ArrowLeft') delta = -step;
-      if (e.key === 'ArrowRight') delta = step;
-    }
-    if (!delta) {
+    const direction = getSplitterKeyDirection(e.key, vertical);
+    if (!resizable || !containerSize || !direction) {
       return;
     }
     e.preventDefault();
-    const constrained = getConstrainedOffset(delta);
-    onOffsetStart(index);
-    onOffsetUpdate(index, vertical ? 0 : constrained, vertical ? constrained : 0);
-    onOffsetEnd();
+    props.onKeyboardResize(index, direction * (e.shiftKey ? 0.1 : 0.01) * containerSize);
   };
 
   const getVisibilityClass = (mode: ShowCollapsibleIconMode): string => {
@@ -293,12 +306,17 @@ const SplitBar: React.FC<SplitBarProps> = (props) => {
         onKeyDown={onDraggerKeyDown}
         onDoubleClick={() => onDraggerDoubleClick?.(index)}
         tabIndex={resizable ? 0 : -1}
+        ref={separatorRef}
         role="separator"
+        aria-controls={props.controls}
+        aria-label={props.draggerLabelledBy ? undefined : props.draggerLabel}
+        aria-labelledby={props.draggerLabelledBy}
+        aria-valuetext={props.draggerValueText}
         aria-disabled={!resizable}
         aria-orientation={vertical ? 'horizontal' : 'vertical'}
-        aria-valuenow={getValidNumber(ariaNow)}
-        aria-valuemin={getValidNumber(ariaMin)}
-        aria-valuemax={getValidNumber(ariaMax)}
+        aria-valuenow={props.draggerRange?.value ?? getValidNumber(ariaNow)}
+        aria-valuemin={props.draggerRange?.min ?? getValidNumber(ariaMin)}
+        aria-valuemax={props.draggerRange?.max ?? getValidNumber(ariaMax)}
       >
         {draggerIcon !== undefined ? (
           <div className={clsx(`${splitBarPrefixCls}-dragger-icon`)}>{draggerIcon}</div>
@@ -318,7 +336,8 @@ const SplitBar: React.FC<SplitBarProps> = (props) => {
           )}
           role="button"
           tabIndex={0}
-          aria-label="Toggle start panel"
+          ref={startControlRef}
+          aria-label={props.collapseStartLabel}
           onClick={() => onCollapse(index, 'start')}
           onKeyDown={(e) => onCollapseKeyDown(e, 'start')}
         >
@@ -346,7 +365,8 @@ const SplitBar: React.FC<SplitBarProps> = (props) => {
           )}
           role="button"
           tabIndex={0}
-          aria-label="Toggle end panel"
+          ref={endControlRef}
+          aria-label={props.collapseEndLabel}
           onClick={() => onCollapse(index, 'end')}
           onKeyDown={(e) => onCollapseKeyDown(e, 'end')}
         >

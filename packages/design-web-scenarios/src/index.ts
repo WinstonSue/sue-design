@@ -3,7 +3,7 @@ export type DesignWebScenarioComponentStatus = "available" | "recipe" | "planned
 export interface DesignWebScenarioComponent {
   name: string;
   status: DesignWebScenarioComponentStatus;
-  source: "@sue/design-web-scenarios" | "recipe";
+  source: "@w-sue/design-web-scenarios" | "recipe";
   description?: string;
   category?: string;
   patterns?: readonly string[];
@@ -32,6 +32,7 @@ export const designWebScenarioComponents = [
     codeReferences: [
       "references/list-filter/code/list-filter.vue.tsx",
       "references/list-filter/code/list-filter.react.tsx",
+      "references/list-filter/code/workspace.css",
     ],
     patterns: ["filter", "table", "empty", "error", "loading"],
   },

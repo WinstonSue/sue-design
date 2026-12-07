@@ -3,7 +3,7 @@ order: 0
 title: Sue Design of React
 ---
 
-Following the Sue Design specification, we developed a React UI library `@sue/design-web-react` that contains a set of high quality components and demos for building rich, interactive user interfaces.
+Following the Sue Design specification, we developed a React UI library `@w-sue/design-web-react` that contains a set of high quality components and demos for building rich, interactive user interfaces.
 
 ---
 
@@ -26,7 +26,7 @@ Following the Sue Design specification, we developed a React UI library `@sue/de
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
-> `@sue/design-web-react` targets modern browsers and no longer supports Internet Explorer.
+> `@w-sue/design-web-react` targets modern browsers and no longer supports Internet Explorer.
 
 ## Version 
 
@@ -36,7 +36,9 @@ Following the Sue Design specification, we developed a React UI library `@sue/de
 
 **We recommend using [npm](https://www.npmjs.com/) or [yarn](https://github.com/yarnpkg/yarn/) or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/) to install**, it not only makes development easier, but also allow you to take advantage of the rich ecosystem of Javascript packages and tooling.
 
-<InstallDependencies npm='$ npm install @sue/design-web-react @sue/design-spec --save' yarn='$ yarn add @sue/design-web-react @sue/design-spec' pnpm='$ pnpm install @sue/design-web-react @sue/design-spec --save' bun='$ bun add @sue/design-web-react @sue/design-spec'></InstallDependencies>
+These commands are available after the first release to the public npm registry.
+
+<InstallDependencies npm='$ npm install @w-sue/design-web-react @w-sue/design-spec --save' yarn='$ yarn add @w-sue/design-web-react @w-sue/design-spec' pnpm='$ pnpm install @w-sue/design-web-react @w-sue/design-spec --save' bun='$ bun add @w-sue/design-web-react @w-sue/design-spec'></InstallDependencies>
 
 If you are in a bad network environment, you can try other registries and tools like [cnpm](https://github.com/cnpm/cnpm).
 
@@ -44,7 +46,7 @@ If you are in a bad network environment, you can try other registries and tools 
 
 Add `script` and `link` tags in your browser and use the global variable `SueDesignWebReact`.
 
-We provide `design-web-react.js` under the [dist](https://unpkg.com/browse/@sue/design-web-react/dist/) folder. Styles come from `@sue/design-spec/reset.css` and `@sue/design-web-react/dist/sue.css`.
+We provide `design-web-react.js` under the [dist](https://unpkg.com/browse/@w-sue/design-web-react/dist/) folder. Styles come from `@w-sue/design-spec/reset.css` and `@w-sue/design-web-react/dist/sue.css`.
 
 > **We strongly discourage loading the entire files** this will add bloat to your application and make it more difficult to receive bugfixes and updates.
 
@@ -54,7 +56,7 @@ We provide `design-web-react.js` under the [dist](https://unpkg.com/browse/@sue/
 
 ```jsx
 import React from 'react';
-import { DatePicker } from '@sue/design-web-react';
+import { DatePicker } from '@w-sue/design-web-react';
 
 const App = () => {
   return <DatePicker />;
@@ -63,13 +65,13 @@ const App = () => {
 export default App;
 ```
 
-### Use modularized @sue/design-web-react
+### Use modularized @w-sue/design-web-react
 
-`@sue/design-web-react` supports ES modules tree shaking by default.
+`@w-sue/design-web-react` supports ES modules tree shaking by default.
 
 ### TypeScript
 
-`@sue/design-web-react` provides a built-in ts definition.
+`@w-sue/design-web-react` provides a built-in ts definition.
 
 ## Links
 

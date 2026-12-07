@@ -1,6 +1,6 @@
 import * as React from 'react';
-import { Button, Space } from '@sue/design-web-react';
-import type { GetProp, SpaceProps } from '@sue/design-web-react';
+import { Button, Space } from '@w-sue/design-web-react';
+import type { GetProp, SpaceProps } from '@w-sue/design-web-react';
 
 const classNamesObject: SpaceProps['classNames'] = {
   root: 'demo-space-root',

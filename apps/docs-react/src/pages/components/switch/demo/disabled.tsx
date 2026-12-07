@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Space, Switch } from '@sue/design-web-react';
+import { Button, Space, Switch } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [disabled, setDisabled] = useState(true);

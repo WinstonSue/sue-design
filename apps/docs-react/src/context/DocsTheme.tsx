@@ -1,9 +1,16 @@
-import type { ReactNode } from 'react'
+import type { CSSProperties, ReactNode } from 'react'
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
-import { App, ConfigProvider, theme } from '@sue/design-web-react'
-import enUS from '@sue/design-web-react/locale/en_US'
-import zhCN from '@sue/design-web-react/locale/zh_CN'
+import { App, ConfigProvider, theme } from '@w-sue/design-web-react'
+import enUS from '@w-sue/design-web-react/locale/en_US'
+import zhCN from '@w-sue/design-web-react/locale/zh_CN'
+
+import { docsThemeStyle } from '../../../docs-shared/theme'
+
+function DocsSurface({ children }: { children: ReactNode }) {
+  const { token } = theme.useToken()
+  return <App className="docs-site" style={docsThemeStyle(token) as CSSProperties}>{children}</App>
+}
 
 export type DocsLocale = 'zh-CN' | 'en-US'
 
@@ -90,9 +97,9 @@ export function DocsThemeProvider(props: { children: ReactNode }) {
           algorithm: dark ? theme.darkAlgorithm : theme.defaultAlgorithm,
         }}
       >
-        <App>
+        <DocsSurface>
           {props.children}
-        </App>
+        </DocsSurface>
       </ConfigProvider>
     </DocsThemeContext.Provider>
   )

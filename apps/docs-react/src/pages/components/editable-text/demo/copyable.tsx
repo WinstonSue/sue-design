@@ -1,7 +1,7 @@
 import { Smile } from 'lucide-react'
 import React from 'react';
 ;
-import { EditableParagraph, EditableText } from '@sue/design-web-react';
+import { EditableParagraph, EditableText } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <>

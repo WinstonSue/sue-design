@@ -1,7 +1,7 @@
 import { Info, Lock, User } from 'lucide-react'
 import React from 'react';
 ;
-import { Input, Tooltip } from '@sue/design-web-react';
+import { Input, Tooltip } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <>

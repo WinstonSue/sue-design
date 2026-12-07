@@ -1,8 +1,8 @@
 import { ArrowUp } from 'lucide-react'
 import React from 'react';
 ;
-import { Flex, Statistic } from '@sue/design-web-react';
-import type { GetProp, StatisticProps } from '@sue/design-web-react';
+import { Flex, Statistic } from '@w-sue/design-web-react';
+import type { GetProp, StatisticProps } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

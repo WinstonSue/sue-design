@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Checkbox, Divider } from '@sue/design-web-react';
-import type { CheckboxProps } from '@sue/design-web-react';
+import { Checkbox, Divider } from '@w-sue/design-web-react';
+import type { CheckboxProps } from '@w-sue/design-web-react';
 
 const CheckboxGroup = Checkbox.Group;
 

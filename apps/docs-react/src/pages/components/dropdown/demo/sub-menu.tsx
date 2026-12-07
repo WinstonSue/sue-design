@@ -1,8 +1,8 @@
 import { ChevronDown } from 'lucide-react'
 import React from 'react';
 ;
-import type { MenuProps } from '@sue/design-web-react';
-import { Dropdown, Space } from '@sue/design-web-react';
+import type { MenuProps } from '@w-sue/design-web-react';
+import { Dropdown, Space } from '@w-sue/design-web-react';
 
 const items: MenuProps['items'] = [
   {

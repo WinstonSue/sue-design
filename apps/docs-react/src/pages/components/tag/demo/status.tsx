@@ -1,7 +1,7 @@
 import { CircleAlert, CircleCheck, CircleX, Clock, RefreshCw } from 'lucide-react'
 import React from 'react';
 ;
-import { Divider, Flex, Tag } from '@sue/design-web-react';
+import { Divider, Flex, Tag } from '@w-sue/design-web-react';
 
 const variants = ['filled', 'solid', 'outlined'] as const;
 const presets = [

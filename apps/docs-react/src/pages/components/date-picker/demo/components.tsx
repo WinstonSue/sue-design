@@ -1,7 +1,7 @@
 import React from 'react';
-import type { DatePickerProps } from '@sue/design-web-react';
+import type { DatePickerProps } from '@w-sue/design-web-react';
 import Typography from '@/components/docs-typography';
-import { Button, DatePicker, Flex, Slider, Space } from '@sue/design-web-react';
+import { Button, DatePicker, Flex, Slider, Space } from '@w-sue/design-web-react';
 import dayjs from 'dayjs';
 import type { Dayjs } from 'dayjs';
 

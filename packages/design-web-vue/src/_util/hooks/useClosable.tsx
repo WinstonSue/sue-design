@@ -43,12 +43,16 @@ interface ClosableCollection {
   closeIcon?: VueNode
 }
 
+export interface CloseIconRenderOptions {
+  disabled?: boolean
+}
+
 interface FallbackCloseCollection extends ClosableCollection {
   /**
    * Some components need to wrap CloseIcon twice,
    * this method will be executed once after the final CloseIcon is calculated
    */
-  closeIconRender?: (closeIcon: VNodeChild) => VNodeChild
+  closeIconRender?: (closeIcon: VNodeChild, options?: CloseIconRenderOptions) => VNodeChild
 }
 
 export interface UseClosableParams {
@@ -56,7 +60,7 @@ export interface UseClosableParams {
   closeIcon?: RenderNodeFn
   defaultClosable?: boolean
   defaultCloseIcon?: RenderNodeFn
-  customCloseIconRender?: (closeIcon: VNodeChild) => VNodeChild
+  customCloseIconRender?: (closeIcon: VNodeChild, options?: CloseIconRenderOptions) => VNodeChild
   context?: ContextClosable
 }
 
@@ -87,6 +91,10 @@ function useClosableConfig(closableCollection?: Ref<ClosableCollection | null>) 
 /** Use same object to support `useMemo` optimization */
 const EmptyFallbackCloseCollection: FallbackCloseCollection = {}
 
+function readClosableDisabled(config: ClosableType | boolean | null | undefined) {
+  return typeof config === 'object' && config !== null ? !!config.disabled : false
+}
+
 export default function useClosable(
   propCloseCollection?: Ref<ClosableCollection>,
   contextCloseCollection?: Ref<ClosableCollection | null>,
@@ -97,9 +105,6 @@ export default function useClosable(
   const contextCloseConfig = useClosableConfig(contextCloseCollection)
   // 预留的多语言的部分
   const [contextLocale] = useLocale('global', defaultLocale.global)
-  const closeBtnIsDisabled = computed(() => {
-    return typeof propCloseConfig.value !== 'boolean' ? !!propCloseConfig.value?.disabled : false
-  })
   const mergedFallbackCloseCollection = computed(() => {
     return {
       closeIcon: <SueIcon icon={X} />,
@@ -129,6 +134,7 @@ export default function useClosable(
     // ============= Fallback Default ==============
     return !mergedFallbackCloseCollection.value.closable ? false : mergedFallbackCloseCollection.value
   })
+  const closeBtnIsDisabled = computed(() => readClosableDisabled(mergedClosableConfig.value))
 
   // Calculate the final closeIcon
   return computed(() => {
@@ -143,7 +149,9 @@ export default function useClosable(
     if (mergedCloseIcon !== null && mergedCloseIcon !== undefined) {
       // Wrap the closeIcon if needed
       if (closeIconRender) {
-        mergedCloseIcon = closeIconRender(mergedCloseIcon)
+        mergedCloseIcon = closeIconRender(mergedCloseIcon, {
+          disabled: closeBtnIsDisabled.value,
+        })
         if (Array.isArray(mergedCloseIcon)) {
           mergedCloseIcon = filterEmpty(mergedCloseIcon)?.[0]
         }
@@ -267,7 +275,7 @@ export function computeClosable(
 
   const mergedConfig = mergeClosableConfigs(propConfig, contextConfig, mergedFallback)
 
-  const closeBtnIsDisabled = typeof mergedConfig !== 'boolean' ? !!(mergedConfig as any)?.disabled : false
+  const closeBtnIsDisabled = readClosableDisabled(mergedConfig)
   if (mergedConfig === false) {
     return [false, null, closeBtnIsDisabled, {}]
   }

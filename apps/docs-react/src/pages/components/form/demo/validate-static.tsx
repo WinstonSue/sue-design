@@ -11,7 +11,7 @@ import {
   Select,
   TimePicker,
   TreeSelect,
-} from '@sue/design-web-react';
+} from '@w-sue/design-web-react';
 
 const formItemLayout = {
   labelCol: {

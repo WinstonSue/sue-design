@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert, Form, Input } from '@sue/design-web-react';
+import { Alert, Form, Input } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Form name="trigger" style={{ maxWidth: 600 }} layout="vertical" autoComplete="off">

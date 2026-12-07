@@ -1,5 +1,5 @@
 import React from 'react';
-import { AutoComplete, Flex, Switch } from '@sue/design-web-react';
+import { AutoComplete, Flex, Switch } from '@w-sue/design-web-react';
 
 const { _InternalPanelDoNotUseOrYouWillBeFired: InternalAutoComplete } = AutoComplete;
 

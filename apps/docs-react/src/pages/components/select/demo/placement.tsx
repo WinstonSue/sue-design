@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { RadioChangeEvent, SelectProps } from '@sue/design-web-react';
-import { Radio, Select } from '@sue/design-web-react';
+import type { RadioChangeEvent, SelectProps } from '@w-sue/design-web-react';
+import { Radio, Select } from '@w-sue/design-web-react';
 
 type SelectCommonPlacement = SelectProps['placement'];
 

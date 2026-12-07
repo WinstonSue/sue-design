@@ -37,7 +37,7 @@ Let take a look at Sue Design usage in the one of the example component generate
 
 ```tsx
 import { Create, useForm } from '@refinedev/antd';
-import { Form, Input } from '@sue/design-web-react';
+import { Form, Input } from '@w-sue/design-web-react';
 
 export const CategoryCreate = () => {
   const { formProps, saveButtonProps } = useForm();

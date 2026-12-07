@@ -1,7 +1,7 @@
 import { Highlighter } from 'lucide-react'
 import React, { useMemo, useState } from 'react';
 ;
-import { EditableParagraph, EditableText, Radio } from '@sue/design-web-react';
+import { EditableParagraph, EditableText, Radio } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [editableStr, setEditableStr] = useState('This is an editable text.');

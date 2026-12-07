@@ -1,5 +1,5 @@
 // Style as status component
-import type { CSSInterpolation } from '@sue/cssinjs'
+import type { CSSInterpolation } from '@w-sue/cssinjs'
 
 import type { TagToken } from '.'
 import { prepareComponentToken, prepareToken } from '.'

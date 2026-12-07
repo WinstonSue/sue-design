@@ -1,8 +1,8 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { SharedComponentToken, SharedInputToken } from '../../input/style/token'
 
 import type { FullToken, GenerateStyle, GenStyleFn, GetDefaultToken } from '../../theme/internal'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import {
   genBasicInputStyle,
   genInputLargeStyle,

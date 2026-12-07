@@ -1,7 +1,7 @@
 import { Meh, Smile } from 'lucide-react'
 import React from 'react';
 ;
-import { Select, Space } from '@sue/design-web-react';
+import { Select, Space } from '@w-sue/design-web-react';
 
 const smileIcon = <Smile  />;
 const mehIcon = <Meh  />;

@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { ConfigProvider, theme } from '@sue/design-web-vue'
+import { ConfigProvider, theme } from '@w-sue/design-web-vue'
 import { storeToRefs } from 'pinia'
 import { computed, onBeforeUnmount, onMounted, watch } from 'vue'
 import { applyThemeToDOM } from '@/composables/theme'

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const InternalPanel = notification._InternalPanelDoNotUseOrYouWillBeFired
 </script>

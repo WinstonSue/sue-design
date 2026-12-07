@@ -1,7 +1,7 @@
 <script setup lang="ts">
 
 import { Link as LinkIcon } from '@lucide/vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'
 

@@ -1,7 +1,7 @@
 import { Ellipsis, Pencil, Settings } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Avatar, Card, Flex, Switch } from '@sue/design-web-react';
+import { Avatar, Card, Flex, Switch } from '@w-sue/design-web-react';
 
 const actions: React.ReactNode[] = [
   <Pencil key="edit" />,

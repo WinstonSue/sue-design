@@ -1,5 +1,5 @@
 import React from 'react';
-import { Flex, Layout } from '@sue/design-web-react';
+import { Flex, Layout } from '@w-sue/design-web-react';
 
 const { Header, Footer, Sider, Content } = Layout;
 

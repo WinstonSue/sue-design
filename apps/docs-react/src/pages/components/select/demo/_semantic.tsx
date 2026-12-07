@@ -1,5 +1,5 @@
 import React from 'react'
-import { Select } from '@sue/design-web-react'
+import { Select } from '@w-sue/design-web-react'
 import SemanticPreview from '@/components/SemanticPreview'
 import useLocale from '@/hooks/useLocale'
 

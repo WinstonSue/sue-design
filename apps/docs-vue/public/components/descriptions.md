@@ -503,7 +503,7 @@ Support SFC mode with full `items` + `contentRender` case.
 You can customize the [semantic dom](#semantic-dom) style of Descriptions by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { DescriptionsProps } from '@sue/design-web-vue'
+import type { DescriptionsProps } from '@w-sue/design-web-vue'
 
 const classes: DescriptionsProps['classes'] = {
   root: 'custom-descriptions-root',
@@ -571,7 +571,7 @@ const descriptionsProps: DescriptionsProps = {
 Display of the entire line.
 ```vue
 <script setup lang="ts">
-import type { DescriptionsItemType } from '@sue/design-web-vue'
+import type { DescriptionsItemType } from '@w-sue/design-web-vue'
 
 const items: DescriptionsItemType[] = [
   {

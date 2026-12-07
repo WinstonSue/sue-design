@@ -17,7 +17,7 @@ Use `@sue-design/cssinjs@2.x` to extract style:
 ```tsx
 import React from 'react';
 import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
-import type Entity from '@sue/cssinjs';
+import type Entity from '@w-sue/cssinjs';
 import { renderToString } from 'react-dom/server';
 
 const App = () => {
@@ -93,7 +93,7 @@ If you want to use mixed themes or custom themes, you can use the following scri
 import fs from 'fs';
 import React from 'react';
 import { extractStyle } from '@sue-design/static-style-extract';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const outputPath = './public/sue.css';
 
@@ -176,7 +176,7 @@ If you're using a custom theme for your project, try baking in the following way
 
 ```tsx
 import { extractStyle } from '@sue-design/static-style-extract';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const cssText = extractStyle((node) => (
   <ConfigProvider
@@ -197,7 +197,7 @@ If you're using a mixed theme for your project, try baking in the following ways
 
 ```tsx
 import { extractStyle } from '@sue-design/static-style-extract';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const cssText = extractStyle((node) => (
   <>

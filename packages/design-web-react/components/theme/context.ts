@@ -35,9 +35,9 @@ export interface DesignTokenProviderProps {
    * @since 6.0.0
    * @example
    * ```tsx
-   * import { ConfigProvider } from '@sue/design-web-react';
-   * import '@sue/design-spec/reset.css';
-   * import '@sue/design-web-react/dist/sue.css';
+   * import { ConfigProvider } from '@w-sue/design-web-react';
+   * import '@w-sue/design-spec/reset.css';
+   * import '@w-sue/design-web-react/dist/sue.css';
    *
    * const Demo = () => (
    *   <ConfigProvider theme={{ zeroRuntime: true }}>

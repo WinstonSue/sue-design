@@ -8,7 +8,7 @@ Components which support rtl direction are listed here, you can toggle the direc
 
 <script setup lang="ts">
 import { ChevronLeft, ChevronRight, Download, Minus, Plus, Search as SearchIcon, Smile } from '@lucide/vue'
-import type { ConfigProviderProps, TreeDataNode, TreeSelectEmits } from '@sue/design-web-vue'
+import type { ConfigProviderProps, TreeDataNode, TreeSelectEmits } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 

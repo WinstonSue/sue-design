@@ -1,8 +1,8 @@
 import { Cloud, Rocket, Zap } from 'lucide-react'
 import React from 'react';
 ;
-import { Flex, Segmented } from '@sue/design-web-react';
-import type { GetProp, SegmentedProps } from '@sue/design-web-react';
+import { Flex, Segmented } from '@w-sue/design-web-react';
+import type { GetProp, SegmentedProps } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

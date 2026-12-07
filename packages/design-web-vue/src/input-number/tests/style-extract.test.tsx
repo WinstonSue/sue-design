@@ -1,4 +1,4 @@
-import { createCache, extractStyle, StyleProvider } from '@sue/cssinjs'
+import { createCache, extractStyle, StyleProvider } from '@w-sue/cssinjs'
 import { describe, expect, it } from 'vitest'
 import { createSSRApp, h } from 'vue'
 import { renderToString } from 'vue/server-renderer'

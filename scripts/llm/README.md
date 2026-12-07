@@ -1,6 +1,6 @@
 # Shared LLM docs pipeline
 
-Shared generators for `@sue/design-web-vue` and `@sue/design-web-react`.
+Shared generators for `@w-sue/design-web-vue` and `@w-sue/design-web-react`.
 
 - `generateLlms` — scan docs markdown + demos → `llms.txt` / `llms-full*.txt`
 - `generateLlmsSemantic` — scan `_semantic*` demos → `llms-semantic*.md|json`
@@ -13,6 +13,6 @@ Package entrypoints (thin wrappers only — no local utils duplicate):
 Run:
 
 ```bash
-pnpm --filter @sue/design-web-vue build:llm
-pnpm --filter @sue/design-web-react build:llm
+pnpm --filter @w-sue/design-web-vue build:llm
+pnpm --filter @w-sue/design-web-react build:llm
 ```

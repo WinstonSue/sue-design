@@ -36,7 +36,7 @@
 改变每页显示条目数。
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web-vue'
+import type { PaginationEmits } from '@w-sue/design-web-vue'
 
 const handleShowSizeChange: PaginationEmits['showSizeChange'] = (current, pageSize) => {
   console.log(current, pageSize)
@@ -65,7 +65,7 @@ const handleShowSizeChange: PaginationEmits['showSizeChange'] = (current, pageSi
 快速跳转到某一页。
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web-vue'
+import type { PaginationEmits } from '@w-sue/design-web-vue'
 
 const handleChange: PaginationEmits['change'] = (pageNumber) => {
   console.log('Page: ', pageNumber)
@@ -94,7 +94,7 @@ const handleChange: PaginationEmits['change'] = (pageNumber) => {
 迷你版本。
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 </script>
@@ -130,7 +130,7 @@ const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 受控制的页码。
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web-vue'
+import type { PaginationEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const current = ref(3)
@@ -149,7 +149,7 @@ const handleChange: PaginationEmits['change'] = (page) => {
 通过设置 `showTotal` 展示总共有多少数据。
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 const showRangeTotal: PaginationProps['showTotal'] = (total, range) => `${range[0]}-${range[1]} of ${total} items`
@@ -176,7 +176,7 @@ const showRangeTotal: PaginationProps['showTotal'] = (total, range) => `${range[
 展示所有配置选项。
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 </script>
@@ -194,7 +194,7 @@ const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 修改上一步和下一步为文字链接。
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const itemRender: PaginationProps['itemRender'] = (_, type, originalElement) => {
@@ -216,7 +216,7 @@ const itemRender: PaginationProps['itemRender'] = (_, type, originalElement) => 
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Pagination 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 import { useCssModule } from 'vue'
 
 const moduleStyles = useCssModule()

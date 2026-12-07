@@ -8,9 +8,9 @@ Customize the background, border, margin styles and icon for each panel.
 
 <script setup lang="ts">
 import { ChevronRight } from '@lucide/vue'
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, h } from 'vue'
 
 const text = `

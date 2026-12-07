@@ -70,7 +70,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | styles | Customize inline style for each semantic structure inside the Drawer component. Supports object or function. | DrawerStylesType | - | - |
 | title | The title for Drawer | VueNode | - | - |
 | open | Whether the Drawer dialog is visible or not, support `v-model:open` | boolean | false | - |
-| zIndex | The `z-index` of the Drawer | number | 1000 | - |
+| zIndex | The `z-index` of the Drawer | number | Dynamic | - |
 
 ### Events
 
@@ -125,7 +125,7 @@ Use `Drawer.useDrawer()` when you need to open a Drawer imperatively while still
 
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 
@@ -154,7 +154,7 @@ function openDrawer() {
 - `destroy`: Close and destroy current drawer.
 - `update`: Update current drawer. Supports object update and functional update.
 
-You can also import `useDrawer` directly from `@sue/design-web-vue`.
+You can also import `useDrawer` directly from `@w-sue/design-web-vue`.
 
 ## Types
 
@@ -183,6 +183,8 @@ You can also import `useDrawer` directly from `@sue/design-web-vue`.
 | onResizeEnd | Callback when resize ends | () => void | - | - |
 
 ## Semantic DOM {#semantic-dom}
+
+The scrollable Drawer `body` has zero padding by default. Wrap forms, timelines, and detail content in an inner container and apply the host project's spacing token as padding. Full-bleed content can extend to the edges.
 
 <demo src="./demo/_semantic.vue" simplify></demo>
 

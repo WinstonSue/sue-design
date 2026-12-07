@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Progress } from '@sue/design-web-react';
-import type { ProgressProps } from '@sue/design-web-react';
+import { Flex, Progress } from '@w-sue/design-web-react';
+import type { ProgressProps } from '@w-sue/design-web-react';
 
 const twoColors: ProgressProps['strokeColor'] = {
   '0%': '#108ee9',

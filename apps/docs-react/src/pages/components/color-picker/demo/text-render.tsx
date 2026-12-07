@@ -1,7 +1,7 @@
 import { ChevronDown } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { ColorPicker, Space } from '@sue/design-web-react';
+import { ColorPicker, Space } from '@w-sue/design-web-react';
 
 const Demo = () => {
   const [open, setOpen] = useState(false);

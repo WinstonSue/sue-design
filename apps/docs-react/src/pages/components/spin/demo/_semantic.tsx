@@ -1,6 +1,6 @@
 import React from 'react';
-import { Spin } from '@sue/design-web-react';
-import type { SpinProps } from '@sue/design-web-react';
+import { Spin } from '@w-sue/design-web-react';
+import type { SpinProps } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

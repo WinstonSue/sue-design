@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of TreeSelect by passi
 </docs>
 
 <script setup lang="ts">
-import type { TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectProps } from '@w-sue/design-web-vue'
 
 const classes: TreeSelectProps['classes'] = {
   root: 'custom-tree-select',

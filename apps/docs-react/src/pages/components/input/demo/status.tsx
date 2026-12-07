@@ -1,7 +1,7 @@
 import { Clock } from 'lucide-react'
 import React from 'react';
 
-import { Input, Space } from '@sue/design-web-react';
+import { Input, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Space vertical style={{ width: '100%' }}>

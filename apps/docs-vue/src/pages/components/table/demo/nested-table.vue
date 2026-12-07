@@ -8,7 +8,7 @@ Showing more detailed info of every row.
 
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface ExpandedDataType {
   key: string

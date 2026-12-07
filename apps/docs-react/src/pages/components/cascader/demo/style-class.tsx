@@ -1,6 +1,6 @@
 import React from 'react';
-import { Cascader, Flex } from '@sue/design-web-react';
-import type { CascaderProps, GetProp } from '@sue/design-web-react';
+import { Cascader, Flex } from '@w-sue/design-web-react';
+import type { CascaderProps, GetProp } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => {

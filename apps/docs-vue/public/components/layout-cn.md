@@ -165,8 +165,8 @@
 一般主导航放置于页面的顶端，从左自右依次为：logo、一级导航项、辅助菜单（用户、设置、通知等）。通常将内容放在固定尺寸（例如：1200px）内，整个页面排版稳定，不受用户终端显示器影响；上下级的结构符合用户上下浏览的习惯，也是较为经典的网站导航模式。页面上下切分的方式提高了主工作区域的信息展示效率，但在纵向空间上会有一些牺牲。此外，由于导航栏水平空间的限制，不适合那些一级导航项很多的信息结构。
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -255,9 +255,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 ```vue
 <script setup lang="ts">
 import { Bell, Laptop, User } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -381,9 +381,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 ```vue
 <script setup lang="ts">
 import { Bell, Laptop, User } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -499,9 +499,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 ```vue
 <script setup lang="ts">
 import { ChartPie, ChevronLeft, ChevronRight, File, Monitor, User, Users } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -615,9 +615,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 ```vue
 <script setup lang="ts">
 import { PanelLeftClose, PanelLeftOpen, Upload as UploadIcon, User, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -700,9 +700,9 @@ a-layout-sider 支持响应式布局。
 ```vue
 <script setup lang="ts">
 import { Menu as MenuIcon, Upload as UploadIcon, User, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -793,8 +793,8 @@ function handleCollapse(collapsed: boolean, type: string) {
 一般用于固定顶部导航，方便页面切换。
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -887,9 +887,9 @@ const breadcrumbItems: BreadcrumbItemType[] = [
 ```vue
 <script setup lang="ts">
 import { ChartColumn, Cloud, LayoutGrid, Store, Upload as UploadIcon, User, Users, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()

@@ -18,7 +18,7 @@
 选择内置图片。
 ```vue
 <script setup lang="ts">
-import { Empty } from '@sue/design-web-vue'
+import { Empty } from '@w-sue/design-web-vue'
 </script>
 
 <template>

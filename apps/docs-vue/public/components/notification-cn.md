@@ -16,7 +16,7 @@
 <script setup lang="ts">
 
 import { Radius } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { defineComponent, h, inject, provide, reactive } from 'vue'
 
 const ContextKey = Symbol('notification-context')
@@ -82,7 +82,7 @@ function openNotification(placement: NotificationPlacement) {
 自定义通知框自动关闭的延时，默认 `4.5s`，取消自动关闭只要将该值设为 `0` 即可。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -107,7 +107,7 @@ function openNotification() {
 通知提醒框左侧有图标。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -144,7 +144,7 @@ function openNotificationWithIcon(type: NotificationType) {
 自定义关闭按钮的样式和文字。
 ```vue
 <script setup lang="ts">
-import { Button, notification, Space } from '@sue/design-web-vue'
+import { Button, notification, Space } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const [api, ContextHolder] = notification.useNotification()
@@ -204,7 +204,7 @@ function openNotification() {
 <script setup lang="ts">
 
 import { Smile } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const [api, ContextHolder] = notification.useNotification()
@@ -232,7 +232,7 @@ function openNotification() {
 <script lang="ts" setup>
 
 import { PanelBottom, PanelTop, Radius } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -297,7 +297,7 @@ function openNotification(placement: string) {
 使用 style 和 class 来定义样式。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -325,7 +325,7 @@ function openNotification() {
 可以通过唯一的 key 来更新内容。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const key = 'updatable'
 
@@ -359,7 +359,7 @@ function openNotification() {
 堆叠配置，默认开启。超过 3 个以上的消息会被自动收起，可以通过 `threshold` 来设置不会被收起的最大数量。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const enabled = ref(true)
@@ -426,7 +426,7 @@ function updateThreshold(value: number | null) {
 显示自动关闭通知框的进度条。
 ```vue
 <script lang="ts" setup>
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -457,7 +457,7 @@ function openNotification(pauseOnHover: boolean) {
 静态方法无法消费 Context，不能动态响应 ConfigProvider 提供的各项配置，启用 `layer` 时还可能导致样式异常。请优先使用 hooks 版本或者 App 组件提供的 `notification` 实例。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 function openNotification() {
   notification.open({
@@ -480,7 +480,7 @@ function openNotification() {
 通过配置组件 token 来自定义进度条颜色。
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const COLOR_BG = 'linear-gradient(135deg, #6253e1, #04befe)'
 
@@ -529,7 +529,7 @@ function openNotification() {
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -727,7 +727,7 @@ notification.config({
 
 ```vue
 <script setup>
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 </script>
@@ -744,9 +744,9 @@ const [api, ContextHolder] = notification.useNotification()
 如果你仍然需要使用静态方法，并希望它读取 `locale`、`theme` 或其他 ConfigProvider 配置，可以在应用初始化时统一配置一次 `holderRender`：
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>

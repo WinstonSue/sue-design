@@ -1,7 +1,7 @@
 import { Frown, Meh, Smile } from 'lucide-react'
 import React from 'react';
 ;
-import { Flex, Rate } from '@sue/design-web-react';
+import { Flex, Rate } from '@w-sue/design-web-react';
 
 const customIcons: Record<number, React.ReactNode> = {
   1: <Frown  />,

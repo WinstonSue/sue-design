@@ -1,6 +1,6 @@
 import React from 'react';
-import { InputNumber } from '@sue/design-web-react';
-import type { InputNumberProps } from '@sue/design-web-react';
+import { InputNumber } from '@w-sue/design-web-react';
+import type { InputNumberProps } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

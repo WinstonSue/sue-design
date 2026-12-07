@@ -107,7 +107,7 @@ const buttonWidth = 80
 支持显示、隐藏以及将箭头保持居中定位。
 ```vue
 <script setup lang="ts">
-import type { TooltipProps } from '@sue/design-web-vue'
+import type { TooltipProps } from '@w-sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 const buttonWidth = shallowRef(80)
@@ -302,8 +302,8 @@ const ComponentWithEvents = defineComponent({
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Tooltip 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { TooltipProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { TooltipProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

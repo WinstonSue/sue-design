@@ -9,7 +9,7 @@ Generating a set of Tags by array, you can add and remove dynamically.
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref, watch } from 'vue'
 
 const tagInputStyle: CSSProperties = {

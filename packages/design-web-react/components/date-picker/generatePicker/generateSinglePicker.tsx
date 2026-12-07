@@ -1,3 +1,4 @@
+import { usePopupState } from '../../_util/overlayLayer';
 import * as React from 'react';
 import { forwardRef, useContext, useImperativeHandle } from 'react';
 import RCPicker from '@rc-component/picker';
@@ -168,7 +169,8 @@ const generatePicker = <DateType extends AnyObject = AnyObject>(
       const locale = merge(contextLocale, (props.locale || {}) as PickerLocale);
 
       // ============================ zIndex ============================
-      const [zIndex] = useZIndex('DatePicker', mergedStyles?.popup?.root?.zIndex as number);
+      const [popupOpen, changePopupOpen] = usePopupState(props.open, props.defaultOpen, props.onOpenChange);
+    const [zIndex, , layer] = useZIndex('DatePicker', mergedStyles?.popup?.root?.zIndex as number, popupOpen && mergedDisabled !== true, () => changePopupOpen(false));
       return (
         <ContextIsolator space>
           <RCPicker<DateType>
@@ -185,6 +187,9 @@ const generatePicker = <DateType extends AnyObject = AnyObject>(
             onCalendarChange={onCalendarChange}
             {...additionalProps}
             {...restProps}
+            open={popupOpen && layer.allowed}
+            onOpenChange={changePopupOpen}
+            panelRender={node => layer.wrapPopup(props.panelRender ? props.panelRender(node) : node)}
             locale={locale!.lang}
             getPopupContainer={customizeGetPopupContainer || getPopupContainer}
             generateConfig={generateConfig}

@@ -4,19 +4,19 @@
 
 | Layer | Package | Responsibility |
 |-------|---------|----------------|
-| Spec SSOT | `@sue/design-spec` | foundation / seed / light-dark aliases / component contracts, `reset.css`, optional `tokens.css` |
-| Web implementation | `@sue/design-web-vue` / `@sue/design-web-react` | CSS-in-JS component styles + `dist/sue.css` extract |
+| Spec SSOT | `@w-sue/design-spec` | foundation / seed / light-dark aliases / component contracts, `reset.css`, optional `tokens.css` |
+| Web implementation | `@w-sue/design-web-vue` / `@w-sue/design-web-react` | CSS-in-JS component styles + `dist/sue.css` extract |
 | Consumers | `apps/docs-*`, business apps | Import package paths only; never commit generated CSS |
 
 ```text
-@sue/design-spec
+@w-sue/design-spec
   ├── spec-assets/{foundation,tokens}.ts (SSOT)
   ├── spec-assets/reset.css
   └── spec-assets/tokens.css     (@generated)
         │
         ├── {seedTokens,foundation}.generated.ts → design-web-vue / design-web-react seed.ts
         │
-@sue/design-web-*  build:style → dist/sue.css
+@w-sue/design-web-*  build:style → dist/sue.css
         │
 apps / business → reset.css + runtime CSS-in-JS, or sue.css when zeroRuntime
 ```
@@ -35,7 +35,7 @@ Do not write `@import ".../sue.css" layer(sue)`. The file is already in `@layer 
 **Runtime only**
 
 ```ts
-import '@sue/design-spec/reset.css'
+import '@w-sue/design-spec/reset.css'
 // do not import sue.css
 ```
 
@@ -60,13 +60,13 @@ Declare order before any `@layer sue` rule, including SSR-injected runtime style
 @layer theme, base, reset, sue, components, utilities;
 
 @import "tailwindcss";
-@import "@sue/design-spec/reset.css" layer(reset);
-@import "@sue/design-web-react/dist/sue.css";
-/* Vue: @sue/design-web-vue/dist/sue.css */
+@import "@w-sue/design-spec/reset.css" layer(reset);
+@import "@w-sue/design-web-react/dist/sue.css";
+/* Vue: @w-sue/design-web-vue/dist/sue.css */
 ```
 
 ```tsx
-import { ConfigProvider, StyleProvider } from '@sue/design-web-react'
+import { ConfigProvider, StyleProvider } from '@w-sue/design-web-react'
 
 <StyleProvider layer>
   <ConfigProvider>{children}</ConfigProvider>
@@ -82,10 +82,10 @@ import { ConfigProvider, StyleProvider } from '@sue/design-web-react'
 ## Build commands
 
 ```bash
-pnpm --filter @sue/design-spec run generate:web-seed   # seed + tokens.css
-pnpm --filter @sue/design-spec run design-spec:validate # assets + seed drift check
-pnpm --filter @sue/design-web-vue run build:style       # dist/sue.css
-pnpm --filter @sue/design-web-react run build:style     # dist/sue.css (vitest extract)
+pnpm --filter @w-sue/design-spec run generate:web-seed   # seed + tokens.css
+pnpm --filter @w-sue/design-spec run design-spec:validate # assets + seed drift check
+pnpm --filter @w-sue/design-web-vue run build:style       # dist/sue.css
+pnpm --filter @w-sue/design-web-react run build:style     # dist/sue.css (vitest extract)
 ```
 
 Docs apps run `build:style` in `predev` / `prebuild` so `dist/sue.css` exists before Vite starts.
@@ -94,8 +94,8 @@ Docs apps run `build:style` in `predev` / `prebuild` so `dist/sue.css` exists be
 
 | Change | Package bump |
 |--------|----------------|
-| reset / seedTokens / tokens.css | `@sue/design-spec` |
-| Component style / `sue.css` content | corresponding `@sue/design-web-*` |
+| reset / seedTokens / tokens.css | `@w-sue/design-spec` |
+| Component style / `sue.css` content | corresponding `@w-sue/design-web-*` |
 | Remove `antd.css` / `dist/reset.css` paths | major (already applied in this migration) |
 
 ## Token flow

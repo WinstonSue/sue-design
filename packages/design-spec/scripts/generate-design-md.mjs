@@ -8,7 +8,7 @@ const cell = value => String(value).replace(/\n/g, ' ').replace(/\|/g, '\\|');
 const table = (entries) => ['| Token | Value |', '| --- | --- |', ...entries.map(([key, value]) => `| ${key} | ${cell(value)} |`)].join('\n');
 const f = tokens.foundation;
 const sections = [
-  '<!-- @generated from @sue/design-spec; run generate:design-md -->',
+  '<!-- @generated from @w-sue/design-spec; run generate:design-md -->',
   '# Sue Design 0.2 视觉语言 / Visual language',
   '中性色组织内容；Sue 蓝 #1677ff 用于行动、选中与聚焦。组件使用 alias/component token；自定义 Frame 使用 foundation。正文 14/22；运行时控件高度 28/32/36。中文不使用负字距。',
   'Neutrals organize content. Sue blue marks actions, selection and focus. Keep body text 14/22 and runtime controls 28/32/36. Do not use negative tracking for Chinese.',
@@ -33,7 +33,7 @@ sections.push('## Component patterns and constraints',
 const output = `${sections.join('\n\n')}\n`;
 if (process.argv.includes('--check')) {
   const current = await readFile(target, 'utf8').catch(() => '');
-  if (current !== output) { console.error('design.md drift: run pnpm --filter @sue/design-spec generate:design-md'); process.exitCode = 1; }
+  if (current !== output) { console.error('design.md drift: run pnpm --filter @w-sue/design-spec generate:design-md'); process.exitCode = 1; }
 } else {
   await writeFile(target, output);
   console.log('Generated apps/docs-react/public/design.md');

@@ -6,6 +6,8 @@ import type { TriggerContextProps } from './context.ts'
 import type { ActionType, AlignType, AnimationType, ArrowPos, ArrowTypeOuter, BuildInPlacements } from './interface'
 import type { MobileConfig } from './Popup'
 import Portal from '../../modal/portal'
+import type { OverlayLayer } from '../../_util/overlayLayer'
+import { useOverlayLayer, useParentOverlayLayer } from '../../_util/overlayLayer'
 import { useResizeObserver } from '../../splitter/resize-observer'
 import { classNames } from '../../_util/core'
 import { getShadowRoot } from '../../_util/core/Dom/shadow'
@@ -49,6 +51,8 @@ export interface TriggerProps {
   prefixCls?: string
 
   zIndex?: number
+  /** @internal Reuse a logical owner, e.g. Tour. */
+  overlayLayer?: OverlayLayer
 
   onPopupAlign?: (element: HTMLElement, align: AlignType) => void
 
@@ -142,6 +146,7 @@ export function generateTrigger(PortalComponent: any = Portal) {
       // ========================== Context ===========================
       const subPopupElements = ref<Record<string, HTMLElement | null>>({})
       const parentContext = useTriggerContext()
+      const parentLayer = useParentOverlayLayer()
       const context = computed<TriggerContextProps>(() => {
         return {
           registerSubPopup(id, subPopupEle) {
@@ -245,6 +250,7 @@ export function generateTrigger(PortalComponent: any = Portal) {
 
       // ============================ Open ============================
       const internalOpen = shallowRef(props?.defaultPopupVisible ?? false)
+      const uniqueInactive = shallowRef(false)
 
       if (props.popupVisible !== undefined) {
         internalOpen.value = props.popupVisible
@@ -252,15 +258,24 @@ export function generateTrigger(PortalComponent: any = Portal) {
 
       // Render still use props as first priority
       const mergedOpen = computed(() => {
-        return props?.popupVisible ?? internalOpen.value
+        return (props?.popupVisible ?? internalOpen.value) && !uniqueInactive.value && parentLayer.value?.open.value !== false
       })
 
+      const useUniquePopup = computed(() => !!(uniqueContext && props.unique && !parentContext?.value))
+      const ownLayer = useOverlayLayer({
+        open: computed(() => !!mergedOpen.value && !useUniquePopup.value && !props.overlayLayer),
+        zIndex: computed(() => props.zIndex ?? props.popupStyle?.zIndex),
+        getDocument: () => targetEle.value?.ownerDocument,
+        onEscape: () => triggerOpen(false),
+      })
+      const layer = computed(() => props.overlayLayer ?? ownLayer)
       const isOpen = () => mergedOpen.value
 
       watch(
         () => props.popupVisible,
         async (nextVisible) => {
           if (nextVisible !== undefined) {
+            if (nextVisible) uniqueInactive.value = false
             await nextTick()
             internalOpen.value = nextVisible
           }
@@ -281,6 +296,8 @@ export function generateTrigger(PortalComponent: any = Portal) {
           builtinPlacements: props.builtinPlacements,
           popupAlign: props.popupAlign,
           zIndex: props.zIndex,
+          parentLayer: parentLayer.value,
+          onDeactivate: () => { internalTriggerOpen(false); uniqueInactive.value = true },
           mask: props.mask,
           maskClosable: props.maskClosable,
           popupMotion: props.popupMotion,
@@ -298,7 +315,7 @@ export function generateTrigger(PortalComponent: any = Portal) {
       // If there is a parentContext, don't call uniqueContext methods
 
       watch([mergedOpen, targetEle], () => {
-        if (uniqueContext && props.unique && targetEle.value && !openUncontrolled.value && !parentContext?.value) {
+        if (useUniquePopup.value && targetEle.value && !openUncontrolled.value) {
           if (mergedOpen.value) {
             const enterDelay = props.mouseEnterDelay ?? 0
             uniqueContext?.show(getUniqueOptions(enterDelay) as any, isOpen)
@@ -315,7 +332,9 @@ export function generateTrigger(PortalComponent: any = Portal) {
       })
 
       const internalTriggerOpen = (nextOpen: boolean) => {
-        if (mergedOpen.value !== nextOpen) {
+        const wasOpen = mergedOpen.value
+        if (nextOpen) uniqueInactive.value = false
+        if (wasOpen !== nextOpen) {
           internalOpen.value = nextOpen
           props?.onOpenChange?.(nextOpen)
         }
@@ -336,12 +355,13 @@ export function generateTrigger(PortalComponent: any = Portal) {
 
         // If UniqueContext exists and not controlled, pass delay to Provider instead of handling it internally
         // If there is a parentContext, don't call uniqueContext methods
-        if (uniqueContext && props.unique && openUncontrolled.value && !parentContext?.value) {
+        if (useUniquePopup.value && openUncontrolled.value) {
+          internalTriggerOpen(nextOpen)
           if (nextOpen) {
             uniqueContext?.show(getUniqueOptions(delay) as any, isOpen)
           }
           else {
-            uniqueContext.hide(delay)
+            uniqueContext?.hide(delay)
           }
           return
         }
@@ -761,12 +781,10 @@ export function generateTrigger(PortalComponent: any = Portal) {
           ref: setTargetRef,
         })
         const {
-          unique,
           prefixCls,
           popup,
           popupClassName,
           popupStyle,
-          zIndex,
           fresh,
           onPopupClick,
           mask,
@@ -780,7 +798,7 @@ export function generateTrigger(PortalComponent: any = Portal) {
         return (
           <>
             {triggerNode}
-            {rendedRef.value && targetEle.value && (!uniqueContext || !unique) && (
+            {rendedRef.value && targetEle.value && !useUniquePopup.value && (
               <TriggerContextProvider {...context.value}>
                 <Popup
                   portal={PortalComponent}
@@ -793,9 +811,10 @@ export function generateTrigger(PortalComponent: any = Portal) {
                   onMouseEnter={onPopupMouseEnter}
                   onMouseLeave={onPopupMouseLeave}
                   onPointerEnter={onPopupMouseEnter}
-                  zIndex={zIndex}
+                  zIndex={layer.value.zIndex.value}
+                  overlayLayer={layer.value}
                   // Open
-                  open={mergedOpen.value}
+                  open={layer.value.open.value}
                   keepDom={inMotion.value}
                   fresh={fresh}
                   // Click

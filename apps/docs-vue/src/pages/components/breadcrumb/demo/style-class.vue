@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Breadcrumb by passi
 </docs>
 
 <script setup lang="ts">
-import type { BreadcrumbProps } from '@sue/design-web-vue'
+import type { BreadcrumbProps } from '@w-sue/design-web-vue'
 
 const classesObject = {
   root: 'demo-breadcrumb-root',

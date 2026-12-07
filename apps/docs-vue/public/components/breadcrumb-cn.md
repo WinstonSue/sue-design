@@ -39,7 +39,7 @@ const items = [
 ```vue
 <script lang="ts" setup>
 import { House, User } from '@lucide/vue'
-import type { BreadcrumbItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType } from '@w-sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {
@@ -72,7 +72,7 @@ const items: BreadcrumbItemType[] = [
 带有路由参数的。
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType } from '@w-sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {
@@ -163,7 +163,7 @@ const items = [
 自定义单独的分隔符。
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType } from '@w-sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {
@@ -245,7 +245,7 @@ const menuItems = [
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Breadcrumb 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbProps } from '@sue/design-web-vue'
+import type { BreadcrumbProps } from '@w-sue/design-web-vue'
 
 const classesObject = {
   root: 'demo-breadcrumb-root',
@@ -379,7 +379,7 @@ const item = {
 
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbProps } from '@sue/design-web-vue'
+import type { BreadcrumbProps } from '@w-sue/design-web-vue'
 import { RouterLink } from 'vue-router'
 
 const items: BreadcrumbProps['items'] = [

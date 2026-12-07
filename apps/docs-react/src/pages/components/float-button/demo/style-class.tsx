@@ -1,8 +1,8 @@
 import { CircleHelp } from 'lucide-react'
 import React from 'react';
 ;
-import { FloatButton } from '@sue/design-web-react';
-import type { FloatButtonProps, GetProp } from '@sue/design-web-react';
+import { FloatButton } from '@w-sue/design-web-react';
+import type { FloatButtonProps, GetProp } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyles = createStyles(({ token }) => ({

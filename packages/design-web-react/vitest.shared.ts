@@ -15,10 +15,10 @@ export function reactProject(options: {
     plugins: [react()],
     resolve: {
       alias: [
-        { find: /^@sue\/design-web-react$/, replacement: r('components/index.ts') },
-        { find: /^@sue\/design-web-react\/(.*)$/, replacement: r('components/$1') },
-        { find: /^@sue\/cssinjs$/, replacement: r('../cssinjs/src/index.ts') },
-        { find: /^@sue\/cssinjs\/(.*)$/, replacement: r('../cssinjs/src/$1') },
+        { find: /^@w-sue\/design-web-react$/, replacement: r('components/index.ts') },
+        { find: /^@w-sue\/design-web-react\/(.*)$/, replacement: r('components/$1') },
+        { find: /^@w-sue\/cssinjs$/, replacement: r('../cssinjs/src/index.ts') },
+        { find: /^@w-sue\/cssinjs\/(.*)$/, replacement: r('../cssinjs/src/$1') },
         { find: /\.(css|less)$/, replacement: 'identity-obj-proxy' },
       ],
     },

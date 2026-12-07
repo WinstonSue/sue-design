@@ -204,6 +204,7 @@ const Dialog = defineComponent<IDialogPropTypes>(
               ref={contentRef}
               closable={closable}
               ariaId={ariaId}
+              dialogAria={props.dialogAria}
               prefixCls={prefixCls!}
               visible={!!visible}
               isFixedPos={isFixedPos.value}

@@ -7,7 +7,7 @@ You can customize the [semantic dom](#semantic-dom) style of Mentions by passing
 </docs>
 
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   { value: 'afc163', label: 'afc163' },

@@ -7,7 +7,7 @@ Disable option by specifying the `disabled` property in `options`.
 </docs>
 
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string

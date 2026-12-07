@@ -1,7 +1,7 @@
 import { Pencil, User } from 'lucide-react'
 import React from 'react';
 ;
-import { Input } from '@sue/design-web-react';
+import { Input } from '@w-sue/design-web-react';
 
 import useLocale from '@/hooks/useLocale';
 import SemanticPreview from '@/components/SemanticPreview';

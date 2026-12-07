@@ -1,8 +1,8 @@
 import { ChevronDown } from 'lucide-react'
 import React from 'react';
 ;
-import type { TableColumnsType } from '@sue/design-web-react';
-import { Badge, Dropdown, Space, Table } from '@sue/design-web-react';
+import type { TableColumnsType } from '@w-sue/design-web-react';
+import { Badge, Dropdown, Space, Table } from '@w-sue/design-web-react';
 
 interface ExpandedDataType {
   key: React.Key;

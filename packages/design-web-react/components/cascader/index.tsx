@@ -1,3 +1,4 @@
+import { usePopupState } from '../_util/overlayLayer';
 import * as React from 'react';
 import type {
   BaseOptionType,
@@ -364,7 +365,8 @@ const Cascader = React.forwardRef<CascaderRef, CascaderProps<any>>((props, ref) 
   const mergedPopupStyle = { ...mergedStyles.popup.root };
 
   // ============================ zIndex ============================
-  const [zIndex] = useZIndex('SelectLike', mergedPopupStyle?.zIndex as number);
+  const [popupOpen, changePopupOpen] = usePopupState(props.open, props.defaultOpen, onOpenChange);
+  const [zIndex, , layer] = useZIndex('SelectLike', mergedPopupStyle?.zIndex as number, popupOpen && !mergedDisabled, () => changePopupOpen(false));
 
   const mergedPopupClassName = clsx(
     `${cascaderPrefixCls}-dropdown`,
@@ -422,8 +424,9 @@ const Cascader = React.forwardRef<CascaderRef, CascaderProps<any>>((props, ref) 
       popupClassName={mergedPopupClassName}
       popupPrefixCls={customizePrefixCls || cascaderPrefixCls}
       popupStyle={{ ...mergedPopupStyle, zIndex }}
-      popupRender={mergedPopupRender}
-      onPopupVisibleChange={onOpenChange}
+      popupRender={node => layer.wrapPopup(mergedPopupRender ? mergedPopupRender(node) : node)}
+      onPopupVisibleChange={changePopupOpen}
+      open={popupOpen && layer.allowed}
       choiceTransitionName={getTransitionName(rootPrefixCls, '', choiceTransitionName)}
       transitionName={getTransitionName(rootPrefixCls, 'slide-up', transitionName)}
       getPopupContainer={getPopupContainer || getContextPopupContainer}

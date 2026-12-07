@@ -1,6 +1,7 @@
 import { SueIcon } from '../_util/icon'
 import { X } from '@lucide/vue'
 import type { DialogProps } from './core'
+import type { DialogAria } from './core/IDialogPropTypes'
 import type { SlotsType } from 'vue'
 import type { Breakpoint } from '../_util/responsiveObserver'
 import type { ModalClassNamesType, ModalEmits, ModalProps, ModalSlots, ModalStylesType, MousePosition } from './interface'
@@ -224,6 +225,7 @@ const Modal = defineComponent<
         getContainer: customizeGetContainer,
       } = props
       const { className, style: attrStyle, restAttrs: rawRestAttrs } = getAttrStyleAndClass(attrs)
+      const dialogAria = resolveDialogAria(props, rawRestAttrs)
       const restAttrs = omit(rawRestAttrs, [
         'footer',
         'okText',
@@ -287,7 +289,14 @@ const Modal = defineComponent<
         'mousePosition',
         'focusTriggerAfterClose',
         'panelRef',
+        'aria-label',
+        'aria-labelledby',
+        'aria-describedby',
         'focusable',
+        'aria-label',
+        'aria-labelledby',
+        'aria-describedby',
+        'dialogAria',
       ] as any)
 
       const titleNode = getSlotPropsFnRun(slots, props, 'title')
@@ -337,6 +346,7 @@ const Modal = defineComponent<
               }}
               styles={mergedStyles.value}
               panelRef={mergedPanelRef}
+              dialogAria={dialogAria}
               destroyOnHidden={destroyOnHidden}
               modalRender={mergedModalRender}
             >
@@ -361,5 +371,30 @@ const Modal = defineComponent<
     inheritAttrs: false,
   },
 )
+
+function ariaString(value: unknown) {
+  return typeof value === 'string' && value.length > 0 ? value : undefined
+}
+
+function readAria(
+  props: InternalModalProps,
+  attrs: Record<string, unknown>,
+  name: 'aria-label' | 'aria-labelledby' | 'aria-describedby',
+) {
+  const camelName = name.replace(/-([a-z])/g, (_, char: string) => char.toUpperCase())
+  const propRecord = props as unknown as Record<string, unknown>
+  return ariaString(propRecord[name] ?? propRecord[camelName] ?? attrs[name] ?? attrs[camelName])
+}
+
+function resolveDialogAria(
+  props: InternalModalProps,
+  attrs: Record<string, unknown>,
+): DialogAria {
+  return {
+    'aria-labelledby': readAria(props, attrs, 'aria-labelledby'),
+    'aria-label': readAria(props, attrs, 'aria-label'),
+    'aria-describedby': readAria(props, attrs, 'aria-describedby'),
+  }
+}
 
 export default Modal

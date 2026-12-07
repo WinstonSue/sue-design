@@ -1,7 +1,7 @@
 import { Frown, Smile } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Flex, Slider } from '@sue/design-web-react';
+import { Flex, Slider } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 import { clsx } from 'clsx';
 

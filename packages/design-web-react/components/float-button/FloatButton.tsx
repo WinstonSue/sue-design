@@ -6,7 +6,6 @@ import { omit } from '@rc-component/util';
 import { clsx } from 'clsx';
 
 import convertToTooltipProps from '../_util/convertToTooltipProps';
-import { useZIndex } from '../_util/hooks';
 import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
 import { devUseWarning } from '../_util/warning';
@@ -136,7 +135,7 @@ const InternalFloatButton = React.forwardRef<FloatButtonElement, FloatButtonProp
 
   // ============================ zIndex ============================
 
-  const [zIndex] = useZIndex('FloatButton', style?.zIndex as number);
+  const zIndex = style?.zIndex;
 
   const mergedStyle: React.CSSProperties = { ...style, zIndex };
 

@@ -1,6 +1,6 @@
 import React from 'react';
-import type { FormProps } from '@sue/design-web-react';
-import { Button, DatePicker, Form } from '@sue/design-web-react';
+import type { FormProps } from '@w-sue/design-web-react';
+import { Button, DatePicker, Form } from '@w-sue/design-web-react';
 import dayjs from 'dayjs';
 
 const dateTimestamp = dayjs('2024-01-01').valueOf();

@@ -28,9 +28,9 @@ Note:
 
 <script setup lang="ts">
 import { ChevronsLeft, ChevronsRight } from '@lucide/vue'
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 
-import { Button, message } from '@sue/design-web-vue'
+import { Button, message } from '@w-sue/design-web-vue'
 import { computed, h, ref } from 'vue'
 
 interface RecordType {

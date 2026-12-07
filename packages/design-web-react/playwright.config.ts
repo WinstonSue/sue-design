@@ -1,6 +1,7 @@
 import { defineConfig, devices } from '@playwright/test'
 
 const port = Number(process.env.SUE_BROWSER_TEST_PORT || 4179)
+const vuePort = port + 1
 
 export default defineConfig({
   testDir: './tests/browser',
@@ -14,11 +15,19 @@ export default defineConfig({
     baseURL: `http://127.0.0.1:${port}`,
     trace: 'retain-on-failure',
   },
-  webServer: {
-    command: `pnpm exec vite --config tests/browser/vite.config.ts --port ${port} --strictPort`,
-    port,
-    reuseExistingServer: false,
-  },
+  webServer: [
+    {
+      command: `pnpm exec vite --config tests/browser/vite.config.ts --port ${port} --strictPort`,
+      port,
+      reuseExistingServer: false,
+    },
+    {
+      command: `pnpm exec vite --config tests/browser/vite.config.ts --port ${vuePort} --strictPort`,
+      cwd: '../design-web-vue',
+      port: vuePort,
+      reuseExistingServer: false,
+    },
+  ],
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
     { name: 'firefox', use: { ...devices['Desktop Firefox'] } },

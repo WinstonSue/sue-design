@@ -8,7 +8,7 @@ Custom menu, external selection panel.
 
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { computed, h, ref, resolveComponent } from 'vue'

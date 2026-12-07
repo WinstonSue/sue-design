@@ -137,7 +137,7 @@ const buttonWidth = 80
 Hide arrow by `arrow`.
 ```vue
 <script setup lang="ts">
-import type { PopoverProps } from '@sue/design-web-vue'
+import type { PopoverProps } from '@w-sue/design-web-vue'
 import { computed, h, shallowRef } from 'vue'
 
 const buttonWidth = shallowRef(80)
@@ -332,8 +332,8 @@ function handleClickChange(value: boolean) {
 You can customize the [semantic dom](#semantic-dom) style of Popover by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { PopoverProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { PopoverProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

@@ -46,7 +46,7 @@ function onChange(currentSlide: number) {
 位置有 4 个方向。
 ```vue
 <script setup lang="ts">
-import type { CarouselProps } from '@sue/design-web-vue'
+import type { CarouselProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type DotPlacement = CarouselProps['dotPlacement']

@@ -6,8 +6,8 @@
     "module": "esnext",
     "moduleResolution": "Bundler",
     "paths": {
-      "@sue/design-web-react": ["./components/index.ts"],
-      "@sue/design-web-react/*": ["./components/*"]
+      "@w-sue/design-web-react": ["./components/index.ts"],
+      "@w-sue/design-web-react/*": ["./components/*"]
     },
     "resolvePackageJsonExports": true,
     "strict": true,

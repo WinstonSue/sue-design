@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { message, Modal, notification, Select } from '@sue/design-web-vue'
+import { message, Modal, notification, Select } from '@w-sue/design-web-vue'
 import { h, ref } from 'vue'
 
 const options = [

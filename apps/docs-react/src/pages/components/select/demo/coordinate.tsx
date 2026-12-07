@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Select, Space } from '@sue/design-web-react';
+import { Select, Space } from '@w-sue/design-web-react';
 
 const cityData = {
   Zhejiang: ['Hangzhou', 'Ningbo', 'Wenzhou'],

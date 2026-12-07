@@ -1,3 +1,4 @@
+import { usePopupState } from '../_util/overlayLayer';
 import React from 'react';
 import RCTour from '@rc-component/tour';
 import type { TourProps as RcTourProps } from '@rc-component/tour';
@@ -6,7 +7,7 @@ import { clsx } from 'clsx';
 import { useZIndex } from '../_util/hooks';
 import { useMergeSemantic } from '../_util/hooks/useMergeSemantic';
 import getPlacements from '../_util/placements';
-import ZIndexContext from '../_util/zindexContext';
+import { OverlayLayerProvider } from '../_util/overlayLayer';
 import { useComponentConfig } from '../config-provider/context';
 import { useToken } from '../theme/internal';
 import type { TourProps, TourStepProps } from './interface';
@@ -116,12 +117,16 @@ const Tour: React.FC<TourProps> & { _InternalPanelDoNotUseOrYouWillBeFired: type
   );
 
   // ============================ zIndex ============================
-  const [zIndex, contextZIndex] = useZIndex('Tour', restProps.zIndex);
+  const [tourOpen, changeTourOpen] = usePopupState(restProps.open, restProps.defaultOpen ?? true);
+  const [zIndex, contextZIndex, layer] = useZIndex('Tour', restProps.zIndex, tourOpen && !!mergedSteps?.length, () => { if (keyboard !== false) { changeTourOpen(false); restProps.onClose?.(restProps.current ?? 0); } });
 
   return (
-    <ZIndexContext.Provider value={contextZIndex}>
+    <OverlayLayerProvider session={contextZIndex}>
       <RCTour
         {...restProps}
+        open={tourOpen && layer.allowed}
+        onClose={current => { changeTourOpen(false); restProps.onClose?.(current); }}
+        onFinish={() => { changeTourOpen(false); restProps.onFinish?.(); }}
         styles={semanticStyles}
         classNames={mergedClassNames}
         closeIcon={closeIcon ?? contextCloseIcon}
@@ -130,11 +135,11 @@ const Tour: React.FC<TourProps> & { _InternalPanelDoNotUseOrYouWillBeFired: type
         rootClassName={mergedRootClassName}
         prefixCls={prefixCls}
         animated
-        renderPanel={mergedRenderPanel}
+        renderPanel={(...args) => layer.wrapPopup(mergedRenderPanel(...args))}
         builtinPlacements={builtinPlacements}
         steps={mergedSteps}
       />
-    </ZIndexContext.Provider>
+    </OverlayLayerProvider>
   );
 };
 

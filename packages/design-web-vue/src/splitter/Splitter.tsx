@@ -1,3 +1,6 @@
+import { getSplitterCollapseLabel, getSplitterPanelRange, getSplitterResizeLabel } from '../../../design-web-shared/src/splitterAccessibility'
+import useLocale from '../locale/useLocale'
+import { useOverlayLayer } from '../_util/overlayLayer'
 import type { SizeInfo } from './resize-observer'
 import type { CSSProperties, SlotsType } from 'vue'
 import type {
@@ -11,7 +14,7 @@ import type {
 import ResizeObserver from './resize-observer'
 import { clsx } from '../_util/core'
 import { omit } from 'es-toolkit'
-import { computed, defineComponent, Fragment, shallowRef } from 'vue'
+import { watch, computed, defineComponent, Fragment, shallowRef, useId } from 'vue'
 import { getAttrStyleAndClass, useMergeSemantic, useOrientation, useToArr, useToProps } from '../_util/hooks'
 import { toPropsRefs } from '../_util/tools.ts'
 import { devUseWarning, isDev } from '../_util/warning.ts'
@@ -54,6 +57,8 @@ const Splitter = defineComponent<
 
     // ======================== Direct ========================
     const [mergedOrientation, isVertical] = useOrientation(orientation, vertical)
+    const splitterId = useId()
+    const [locale] = useLocale('Splitter')
     const isRTL = computed(() => direction.value === 'rtl')
     const reverse = computed(() => !isVertical.value && isRTL.value)
 
@@ -92,13 +97,13 @@ const Splitter = defineComponent<
 
     // ====================== Resizable =======================
     const resizableInfos = useResizable(items, itemPxSizes, reverse)
-    const [onOffsetStart, onOffsetUpdate, onOffsetEnd, onCollapse, movingIndex] = useResize(
+    const [onOffsetStart, onOffsetUpdate, onOffsetEnd, onCollapse, movingIndex, resizeByKeyboard] = useResize(
       items,
       resizableInfos,
       itemPtgSizes,
       containerSize,
       updateSizes,
-      isRTL,
+      reverse,
     )
 
     // ======================== Events ========================
@@ -123,6 +128,13 @@ const Splitter = defineComponent<
       if (!lazyEnd) {
         props?.onResizeEnd?.(itemPxSizes.value)
       }
+    }
+
+    const onKeyboardResize = (index: number, offset: number) => {
+      props.onResizeStart?.(itemPxSizes.value)
+      const sizes = resizeByKeyboard(index, reverse.value ? -offset : offset)
+      props.onResize?.(sizes)
+      props.onResizeEnd?.(sizes)
     }
 
     const onInternalCollapse = (index: number, type: 'start' | 'end') => {
@@ -161,6 +173,8 @@ const Splitter = defineComponent<
       })),
     )
 
+    const dragLayer = useOverlayLayer({ open: computed(() => typeof movingIndex.value === 'number') })
+    watch(movingIndex, value => { if (typeof value !== 'number') dragLayer.release() })
     const stackSizes = computed(() => {
       const mergedSizes: number[] = []
       let stack = 0
@@ -212,6 +226,7 @@ const Splitter = defineComponent<
             {items.value?.map?.((item, idx) => {
               const panelProps = {
                 ...omit(item, ['_$slots']),
+                id: item.id ?? `${splitterId}-panel-${idx}`,
                 class: clsx(mergedClassNames.value.panel, item.class),
                 style: { ...mergedStyles.value.panel, ...item.style },
               }
@@ -226,11 +241,17 @@ const Splitter = defineComponent<
 
               const resizableInfo = resizableInfos.value[idx]
               if (resizableInfo) {
-                const ariaMinStart = (stackSizes.value[idx - 1] || 0) + itemPtgMinSizes.value[idx]!
-                const ariaMinEnd = (stackSizes.value[idx + 1] || 100) - itemPtgMaxSizes.value[idx + 1]!
+                const range = getSplitterPanelRange(idx, itemPtgSizes.value, itemPtgMinSizes.value, itemPtgMaxSizes.value)
+                const accessible = props.draggerAccessibility?.(range)
+                const previous = stackSizes.value[idx - 1]
+                const next = stackSizes.value[idx + 1]
+                const previousSize = Number.isFinite(previous) ? previous! : 0
+                const nextSize = Number.isFinite(next) ? next! : 1
+                const ariaMinStart = previousSize + itemPtgMinSizes.value[idx]!
+                const ariaMinEnd = nextSize - itemPtgMaxSizes.value[idx + 1]!
 
-                const ariaMaxStart = (stackSizes.value[idx - 1] || 0) + itemPtgMaxSizes.value[idx]!
-                const ariaMaxEnd = (stackSizes.value[idx + 1] || 100) - itemPtgMinSizes.value[idx + 1]!
+                const ariaMaxStart = previousSize + itemPtgMaxSizes.value[idx]!
+                const ariaMaxEnd = nextSize - itemPtgMinSizes.value[idx + 1]!
 
                 splitBar = (
                   <SplitBar
@@ -246,6 +267,14 @@ const Splitter = defineComponent<
                     draggerIcon={draggerIcon}
                     collapseIcons={collapseIcons}
                     v-slots={slots}
+                    draggerRange={range}
+                    draggerLabel={accessible?.['aria-label'] ?? getSplitterResizeLabel(idx, locale.value)}
+                    draggerLabelledBy={accessible?.['aria-labelledby']}
+                    draggerValueText={accessible?.['aria-valuetext']}
+                    controls={panelProps.id}
+                    collapseStartLabel={getSplitterCollapseLabel(idx, 'start', reverse.value, itemPxSizes.value, locale.value)}
+                    collapseEndLabel={getSplitterCollapseLabel(idx, 'end', reverse.value, itemPxSizes.value, locale.value)}
+                    onKeyboardResize={onKeyboardResize}
                     ariaNow={stackSizes.value![idx]! * 100}
                     ariaMin={Math.max(ariaMinStart, ariaMinEnd) * 100}
                     ariaMax={Math.min(ariaMaxStart, ariaMaxEnd) * 100}
@@ -278,7 +307,7 @@ const Splitter = defineComponent<
             })}
             {/* Fake mask for cursor */}
             {typeof movingIndex.value === 'number' && (
-              <div aria-hidden class={clsx(maskCls, `${maskCls}-${mergedOrientation.value}`)} />
+              <div aria-hidden style={{ zIndex: dragLayer.zIndex.value }} class={clsx(maskCls, `${maskCls}-${mergedOrientation.value}`)} />
             )}
           </div>
         </ResizeObserver>

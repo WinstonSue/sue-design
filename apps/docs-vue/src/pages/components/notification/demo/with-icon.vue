@@ -7,7 +7,7 @@ A notification box with a icon at the left side.
 </docs>
 
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 

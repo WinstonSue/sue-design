@@ -1,7 +1,7 @@
 import { Minus, Plus } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Button, Flex, Progress, Space } from '@sue/design-web-react';
+import { Button, Flex, Progress, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [percent, setPercent] = useState<number>(0);

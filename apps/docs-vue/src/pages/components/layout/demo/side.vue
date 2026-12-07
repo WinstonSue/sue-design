@@ -14,9 +14,9 @@ The level of the aside navigation is scalable. The first, second, and third leve
 
 <script setup lang="ts">
 import { ChartPie, ChevronLeft, ChevronRight, File, Monitor, User, Users } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()

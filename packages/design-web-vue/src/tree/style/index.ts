@@ -1,7 +1,7 @@
-import type { CSSInterpolation, CSSObject } from '@sue/cssinjs'
+import type { CSSInterpolation, CSSObject } from '@w-sue/cssinjs'
 import type { AliasToken, CSSUtil, FullToken, GetDefaultToken } from '../../theme/internal'
 
-import { Keyframes, unit } from '@sue/cssinjs'
+import { Keyframes, unit } from '@w-sue/cssinjs'
 import { getStyle as getCheckboxStyle } from '../../checkbox/style'
 import { defaultPrefixCls } from '../../config-provider/context'
 import { genFocusOutline, resetComponent } from '../../style'

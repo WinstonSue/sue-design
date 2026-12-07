@@ -1,7 +1,7 @@
 import { Hexagon } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, ConfigProvider, Space } from '@sue/design-web-react';
+import { Button, ConfigProvider, Space } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useStyle = createStyles(({ prefixCls, css }) => ({

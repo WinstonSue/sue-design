@@ -7,7 +7,7 @@ Custom Color.
 </docs>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { useToken } = theme
 const { token } = useToken()

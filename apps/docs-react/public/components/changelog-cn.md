@@ -1,13 +1,13 @@
 # 更新日志
 
-> 本文档对齐 `@sue/design-web-vue` 变更节奏；React 包为 `@sue/design-web-react`。
+> 本文档对齐 `@w-sue/design-web-vue` 变更节奏；React 包为 `@w-sue/design-web-react`。
 
 
 ## Unreleased
 
 ### Breaking Changes
 
-- 移除 `Steps` 标准组件及相关导出、全局组件声明、`ConfigProvider.steps` 和 `theme.components.Steps` 配置；步骤流程生成指引迁移到 `@sue/design-web-scenarios` 的 `step` 场景。
+- 移除 `Steps` 标准组件及相关导出、全局组件声明、`ConfigProvider.steps` 和 `theme.components.Steps` 配置；步骤流程生成指引迁移到 `@w-sue/design-web-scenarios` 的 `step` 场景。
 
 ## V1.3.3
 

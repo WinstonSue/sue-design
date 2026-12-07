@@ -1,8 +1,8 @@
 import { ChartColumn, ChartLine, ChartPie, ChartScatter } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import type { RadioChangeEvent } from '@sue/design-web-react';
-import { Flex, Radio } from '@sue/design-web-react';
+import type { RadioChangeEvent } from '@w-sue/design-web-react';
+import { Flex, Radio } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [value, setValue] = useState(1);

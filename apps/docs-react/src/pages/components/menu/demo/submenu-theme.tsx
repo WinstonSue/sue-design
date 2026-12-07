@@ -1,8 +1,8 @@
 import { Mail } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import type { MenuProps, MenuTheme } from '@sue/design-web-react';
-import { Menu, Switch } from '@sue/design-web-react';
+import type { MenuProps, MenuTheme } from '@w-sue/design-web-react';
+import { Menu, Switch } from '@w-sue/design-web-react';
 
 type MenuItem = Required<MenuProps>['items'][number];
 

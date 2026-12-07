@@ -1,5 +1,5 @@
 import React from 'react';
-import { Image } from '@sue/design-web-react';
+import { Image } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Image.PreviewGroup

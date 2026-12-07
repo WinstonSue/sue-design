@@ -1,6 +1,6 @@
 # Common Props
 
-> Tips: The following generic properties apply to most @sue/design-web-vue components; those not supported are described separately.
+> Tips: The following generic properties apply to most @w-sue/design-web-vue components; those not supported are described separately.
 
 | Property      | Description | Type | Default |
 |---------------| --- | --- | --- |

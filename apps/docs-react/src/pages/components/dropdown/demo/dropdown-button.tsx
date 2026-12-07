@@ -1,8 +1,8 @@
 import { ChevronDown, Ellipsis, User } from 'lucide-react'
 import React from 'react';
 ;
-import type { MenuProps } from '@sue/design-web-react';
-import { Button, Dropdown, message, Space, Tooltip } from '@sue/design-web-react';
+import type { MenuProps } from '@w-sue/design-web-react';
+import { Button, Dropdown, message, Space, Tooltip } from '@w-sue/design-web-react';
 
 const items: MenuProps['items'] = [
   {

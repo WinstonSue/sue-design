@@ -1,8 +1,7 @@
 import React, { useEffect, useState } from 'react';
-import type { DefaultRecordType } from '@rc-component/table';
 import { fireEvent, render, waitFor } from '@testing-library/react';
 
-import type { SelectAllLabel, TransferProps } from '..';
+import type { SelectAllLabel, TransferItem, TransferProps } from '..';
 import Transfer from '..';
 import type { GetProp } from '../../_util/type';
 import mountTest from '../../../tests/shared/mountTest';
@@ -80,7 +79,7 @@ const searchTransferProps = {
 };
 
 const generateData = (n = 20) => {
-  const data: TransferProps<DefaultRecordType>['dataSource'] = [];
+  const data: TransferProps<TransferItem>['dataSource'] = [];
   for (let i = 0; i < n; i++) {
     data.push({
       key: `${i}`,
@@ -821,7 +820,7 @@ describe('Transfer', () => {
       await waitFor(() => getByTitle('2/2'));
 
       rerender(
-        <Transfer<DefaultRecordType>
+        <Transfer<TransferItem>
           {...{ ...listDisabledProps, targetKeys: ['b', 'c'] }}
           pagination={{ pageSize: 1 }}
         />,
@@ -832,7 +831,7 @@ describe('Transfer', () => {
     it('should support change pageSize', () => {
       const dataSource = generateData();
       const { container } = render(
-        <Transfer<DefaultRecordType>
+        <Transfer<TransferItem>
           dataSource={dataSource}
           pagination={{ showSizeChanger: true, simple: false }}
         />,
@@ -1113,12 +1112,12 @@ describe('immutable data', () => {
 
   it('prevent error when reset data in some cases', () => {
     const App: React.FC = () => {
-      const [mockData, setMockData] = useState<DefaultRecordType[]>([]);
+      const [mockData, setMockData] = useState<TransferItem[]>([]);
       const [targetKeys, setTargetKeys] = useState<TransferProps['targetKeys']>([]);
 
       const getMock = () => {
         const tempTargetKeys: React.Key[] = [];
-        const tempMockData: DefaultRecordType[] = [];
+        const tempMockData: TransferItem[] = [];
         for (let i = 0; i < 2; i++) {
           const data = {
             key: i.toString(),

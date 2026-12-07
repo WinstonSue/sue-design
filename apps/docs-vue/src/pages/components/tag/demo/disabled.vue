@@ -9,7 +9,7 @@ Set the `disabled` property to make the tag unusable.
 <script setup lang="ts">
 
 import { CircleCheck, CircleX } from '@lucide/vue'
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const selectedTags = ref<string[]>(['Books'])

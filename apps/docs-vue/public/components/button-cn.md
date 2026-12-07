@@ -46,7 +46,7 @@
 同时设置 `color` 和 `variant` 属性，可以衍生出更多的变体按钮。
 ```vue
 <script setup lang="ts">
-import { useResponsive } from '@sue/design-web-vue'
+import { useResponsive } from '@w-sue/design-web-vue'
 
 const { xl } = useResponsive()
 </script>
@@ -622,7 +622,7 @@ function cancel() {
 ```vue
 <script setup lang="ts">
 import { Download } from '@lucide/vue'
-import type { SizeType } from '@sue/design-web-vue'
+import type { SizeType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -719,7 +719,7 @@ const size = ref<SizeType>('large')
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { MenuEmits } from '@sue/design-web-vue'
+import type { MenuEmits } from '@w-sue/design-web-vue'
 
 const onMenuClick: MenuEmits['click'] = (e) => {
   console.log('click', e)
@@ -858,8 +858,8 @@ import { Hexagon } from '@lucide/vue'
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Button 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { ButtonProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { ButtonProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -948,7 +948,7 @@ const stylesFn: ButtonProps['styles'] = (info) => {
 
 | 事件 | 说明 | 类型 | 版本 |
 | --- | --- | --- | --- |
-| `click` | 点击按钮时的回调 | (event: React.MouseEvent&lt;HTMLElement, MouseEvent&gt;) =&gt; void | - |
+| `click` | 点击按钮时的回调 | (event: MouseEvent) =&gt; void | - |
 
 #### 插槽 {#slots}
 

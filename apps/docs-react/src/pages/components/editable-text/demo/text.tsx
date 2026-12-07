@@ -1,5 +1,5 @@
 import React from 'react';
-import { EditableText, Space } from '@sue/design-web-react';
+import { EditableText, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Space orientation="vertical">

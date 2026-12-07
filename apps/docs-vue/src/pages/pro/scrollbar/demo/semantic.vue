@@ -8,7 +8,7 @@ Customize semantic scrollbar parts with `classes` and `styles`.
 
 <script setup lang="ts">
 import type { ScrollbarProps } from '@/pro/scrollbar'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

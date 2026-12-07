@@ -56,7 +56,7 @@ $ pnpm create umi
 
 ```bash
 $ pnpm i @umijs/plugins -D
-$ pnpm i @sue/design-web-react axios @sue-design/pro-components -S
+$ pnpm i @w-sue/design-web-react axios @sue-design/pro-components -S
 ```
 
 其中 `@umijs/plugins` 是 Umi 的官方插件集，包含了 valtio、react-query、styled-components、locale、access、qiankun 等大量插件，可让用户通过配置的方式一键开启和使用；`Sue Design` 就不用介绍了；`axios` 是请求库；`@sue-design/pro-components` 是用于生成中后台布局的组件。（这里将运行时依赖和编译时依赖分别保存到 dependencies 和 devDependencies，是目前社区推荐的方式）
@@ -132,8 +132,8 @@ export default defineConfig({
 
 ```tsx
 import React from 'react';
-import { Button, Popconfirm, Table } from '@sue/design-web-react';
-import type { TableProps } from '@sue/design-web-react';
+import { Button, Popconfirm, Table } from '@w-sue/design-web-react';
+import type { TableProps } from '@w-sue/design-web-react';
 
 interface DataType {
   id: string;

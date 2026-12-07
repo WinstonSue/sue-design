@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { DatePicker, Space } from '@sue/design-web-react';
+import { DatePicker, Space } from '@w-sue/design-web-react';
 import type { Dayjs } from 'dayjs';
 import dayjs from 'dayjs';
 

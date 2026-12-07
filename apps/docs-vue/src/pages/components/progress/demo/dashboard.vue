@@ -7,7 +7,7 @@ By setting `type="dashboard"`, you can get a dashboard style of progress easily.
 </docs>
 
 <script setup lang="ts">
-import type { ProgressProps } from '@sue/design-web-vue'
+import type { ProgressProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type GapPlacement = NonNullable<ProgressProps['gapPlacement']>

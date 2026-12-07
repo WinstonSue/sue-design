@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Button, Modal, Space } from '@sue/design-web-react';
+import { Button, Modal, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [open, setOpen] = useState(false);

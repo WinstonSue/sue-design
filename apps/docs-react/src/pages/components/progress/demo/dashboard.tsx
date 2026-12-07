@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Flex, Progress, Segmented } from '@sue/design-web-react';
-import type { ProgressProps } from '@sue/design-web-react';
+import { Flex, Progress, Segmented } from '@w-sue/design-web-react';
+import type { ProgressProps } from '@w-sue/design-web-react';
 
 type GapPlacement = NonNullable<ProgressProps['gapPlacement']>;
 

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Slider } from '@sue/design-web-react';
-import type { SliderSingleProps } from '@sue/design-web-react';
+import { Flex, Slider } from '@w-sue/design-web-react';
+import type { SliderSingleProps } from '@w-sue/design-web-react';
 import { createStyles } from 'antd-style';
 
 const useHorizontalStyles = createStyles(({ css }) => ({

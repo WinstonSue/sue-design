@@ -15,7 +15,7 @@
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Smile } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -69,7 +69,7 @@ const href: Record<string, string> = {
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -114,7 +114,7 @@ const items: MenuItemType[] = [
 支持 6 个弹出位置。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -229,7 +229,7 @@ const href: Record<string, string> = {
 可以展示一个箭头。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -345,7 +345,7 @@ const href: Record<string, string> = {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -397,7 +397,7 @@ const href: Record<string, string> = {
 设置 `arrow` 并指定 `pointAtCenter: true` 后，箭头将指向目标元素的中心。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -513,7 +513,7 @@ const href: Record<string, string> = {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -565,9 +565,9 @@ const href: Record<string, string> = {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -608,9 +608,9 @@ const items: MenuItemType[] = [
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Ellipsis, User } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -738,9 +738,9 @@ const menuProps = {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const items: MenuItemType[] = [
@@ -813,7 +813,7 @@ const menuStyle = {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -879,7 +879,7 @@ const items: MenuItemType[] = [
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -932,8 +932,8 @@ function handleOpenChange(nextOpen: boolean, info: { source: 'trigger' | 'menu' 
 默认是移入触发菜单，可以点击鼠标右键触发。弹出菜单位置会跟随右键点击位置变动。
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -974,7 +974,7 @@ const { token } = theme.useToken()
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Ellipsis } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -1057,7 +1057,7 @@ function enterLoading(index: number) {
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -1097,9 +1097,9 @@ const items: MenuItemType[] = [
 ```vue
 <script setup lang="ts">
 import { ChevronDown, LogOut, Settings } from '@lucide/vue'
-import type { DropdownProps, MenuItemType } from '@sue/design-web-vue'
+import type { DropdownProps, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

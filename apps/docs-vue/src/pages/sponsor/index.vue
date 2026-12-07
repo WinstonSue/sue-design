@@ -2,7 +2,7 @@
 
 import { Heart, User, Users } from '@lucide/vue'
 import { Alipay, Wechat } from '@/components/brand-icons'
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import { computed, onMounted, onUnmounted, reactive, ref, shallowRef, watch } from 'vue'
 import { useRouter } from 'vue-router'

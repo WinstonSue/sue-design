@@ -1,6 +1,6 @@
 import React from 'react';
-import { Tooltip, Tree } from '@sue/design-web-react';
-import type { TreeDataNode } from '@sue/design-web-react';
+import { Tooltip, Tree } from '@w-sue/design-web-react';
+import type { TreeDataNode } from '@w-sue/design-web-react';
 
 const dig = (path = '0', level = 3) => {
   const list: TreeDataNode[] = [];

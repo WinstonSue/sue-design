@@ -1,5 +1,12 @@
 # Grid
 
+## When To Use
+
+- Use Grid's `Row` and `Col` for a responsive 24-column layout. See Basic Grid.
+- Use gutter, offset, order, and flex alignment to control spacing and ordering. See Grid Gutter, Column offset, Grid sort, Typesetting, and Alignment.
+- Use responsive Grid props or `useBreakpoint` when the layout changes across breakpoints. See Responsive, More responsive, Flex Responsive, and useBreakpoint Hook.
+- Use Flex for simple one-dimensional alignment without column spans.
+
 ## Design concept
 
 <div class="grid-demo">
@@ -817,7 +824,7 @@ const rowCodeSingle = computed(() => {
 Use the `useBreakpoint` hook to build personalized layouts. `xs` only takes effect when the screen matches the minimum width.
 ```vue
 <script setup lang="ts">
-import { useBreakpoint } from '@sue/design-web-vue'
+import { useBreakpoint } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const screens = useBreakpoint()

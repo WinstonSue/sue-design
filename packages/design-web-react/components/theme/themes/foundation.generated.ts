@@ -1,5 +1,5 @@
 /* eslint-disable */
-/** @generated from @sue/design-spec foundation — DO NOT EDIT. */
+/** @generated from @w-sue/design-spec foundation — DO NOT EDIT. */
 export const neutralPalette = {
   "light": {
     "bgBase": "#fff",

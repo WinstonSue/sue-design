@@ -1,7 +1,7 @@
 import { Eye, EyeOff } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, Input, Space } from '@sue/design-web-react';
+import { Button, Input, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [passwordVisible, setPasswordVisible] = React.useState(false);

@@ -308,8 +308,8 @@ function onChange(time: any, timeString: string) {
 You can customize the [semantic dom](#semantic-dom) style of TimePicker by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TimePickerProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { TimePickerProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { useToken } = theme
 const { token } = useToken()

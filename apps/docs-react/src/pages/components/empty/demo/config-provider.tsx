@@ -1,7 +1,7 @@
 import { Smile } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Cascader, ConfigProvider, Divider, Select, Space, Switch, Table, Transfer, TreeSelect } from '@sue/design-web-react';
+import { Cascader, ConfigProvider, Divider, Select, Space, Switch, Table, Transfer, TreeSelect } from '@w-sue/design-web-react';
 import List from '@/components/docs-list';
 
 const customizeRenderEmpty = () => (

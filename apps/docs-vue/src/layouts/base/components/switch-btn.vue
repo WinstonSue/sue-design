@@ -1,4 +1,6 @@
 <script setup lang="ts">
+defineOptions({ inheritAttrs: false })
+
 defineProps<{
   pure?: boolean
   value: 1 | 2
@@ -12,7 +14,7 @@ const emit = defineEmits<{
 
 <template>
   <sue-tooltip :title="value === 1 ? tooltip1 : tooltip2">
-    <sue-button type="text" class="sue-switch-btn" @click="emit('click', value === 1 ? 2 : 1)">
+    <sue-button v-bind="$attrs" type="text" class="sue-switch-btn" @click="emit('click', value === 1 ? 2 : 1)">
       <div class="btn-inner">
         <template v-if="pure">
           <template v-if="value === 1">

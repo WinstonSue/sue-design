@@ -1,6 +1,6 @@
 import React from 'react';
-import { Flex, Spin } from '@sue/design-web-react';
-import type { GetProp, SpinProps } from '@sue/design-web-react';
+import { Flex, Spin } from '@w-sue/design-web-react';
+import type { GetProp, SpinProps } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 const classNames = createStaticStyles(({ css }) => ({

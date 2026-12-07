@@ -1,8 +1,8 @@
 import { CircleCheck, CircleX } from 'lucide-react'
 import React from 'react';
 ;
-import { Flex, Space, Tag } from '@sue/design-web-react';
-import type { GetProp, GetProps, TagProps } from '@sue/design-web-react';
+import { Flex, Space, Tag } from '@w-sue/design-web-react';
+import type { GetProp, GetProps, TagProps } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
 
 type CheckableTagGroupProps = GetProps<typeof Tag.CheckableTagGroup>;

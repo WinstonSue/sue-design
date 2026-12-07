@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Select } from '@sue/design-web-react';
+import { Select } from '@w-sue/design-web-react';
 
 const OPTIONS = ['Apples', 'Nails', 'Bananas', 'Helicopters'];
 

@@ -605,12 +605,12 @@ URL: https://www.ylib.design/docs/vue/compatible-style.md
 
 Sue Design supports the [last 2 versions of modern browsers](https://browsersl.ist/#q=defaults). By default, we use some modern CSS features to improve style maintainability and extensibility. These features may not be supported in older browsers, but we can solve this through some compatibility solutions.
 
-| Feature | @sue/design-web-vue version | Compatibility | Minimum Chrome Version | Compatibility workaround |
+| Feature | @w-sue/design-web-vue version | Compatibility | Minimum Chrome Version | Compatibility workaround |
 | --- |-------------------| --- | --- | --- |
 | [:where Selector](https://developer.mozilla.org/en-US/docs/Web/CSS/:where) | `>=1.0.0`         | [caniuse](https://caniuse.com/?search=%3Awhere) | Chrome 88 | `<StyleProvider hashPriority="high">` |
 | [CSS Logical Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Logical_Properties) | `>=1.0.0`         | [caniuse](https://caniuse.com/css-logical-props) | Chrome 89 | `<StyleProvider transformers={[legacyLogicalPropertiesTransformer]}>` |
 
-If you need to support older browsers, please use `@sue/cssinjs` [StyleProvider] for degradation handling according to your actual requirements.
+If you need to support older browsers, please use `@w-sue/cssinjs` [StyleProvider] for degradation handling according to your actual requirements.
 
 ## `:where` Selector
 
@@ -620,7 +620,7 @@ If you need to support older browsers, please use `@sue/cssinjs` [StyleProvider]
 - Minimum Chrome Version Supported: 88
 - Default Enabled: Yes
 
-The CSS-in-JS feature of Sue Design uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@sue/cssinjs` to disable the default lowering of specificity (please ensure version consistency with Sue Design).
+The CSS-in-JS feature of Sue Design uses the ":where" selector by default to lower the CSS selector specificity, reducing the additional cost of adjusting custom styles when upgrading for users. However, the compatibility of the ":where" syntax is relatively poor in older browsers ([compatibility](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility)). In certain scenarios, if you need to support older browsers, you can use `@w-sue/cssinjs` to disable the default lowering of specificity (please ensure version consistency with Sue Design).
 
 ```vue
 <template>
@@ -664,11 +664,11 @@ Raise priority through plugin:
 - Minimum Chrome Version Supported: 89
 - Default Enabled: Yes
 
-To unify LTR and RTL styles, Sue Design uses CSS logical properties. For example, the original `margin-left` is replaced by `margin-inline-start`, so that it is the starting position spacing under both LTR and RTL. If you need to be compatible with older browsers (such as 360 Browser, QQ Browser, etc.), you can configure `transformers` through the `StyleProvider` of `@sue/cssinjs`:
+To unify LTR and RTL styles, Sue Design uses CSS logical properties. For example, the original `margin-left` is replaced by `margin-inline-start`, so that it is the starting position spacing under both LTR and RTL. If you need to be compatible with older browsers (such as 360 Browser, QQ Browser, etc.), you can configure `transformers` through the `StyleProvider` of `@w-sue/cssinjs`:
 
 ```vue
 <script lang="ts" setup>
-import { legacyLogicalPropertiesTransformer } from '@sue/cssinjs'
+import { legacyLogicalPropertiesTransformer } from '@w-sue/cssinjs'
 </script>
 
 <template>
@@ -737,7 +737,7 @@ Some styles rely on browser prefixes for compatibility. The `autoPrefixer` trans
 
 ```vue
 <script lang="ts" setup>
-import { autoPrefixTransformer } from '@sue/cssinjs'
+import { autoPrefixTransformer } from '@w-sue/cssinjs'
 </script>
 
 <template>
@@ -765,7 +765,7 @@ In responsive web development, there is a need for a convenient and flexible way
 
 ```vue
 <script lang="ts" setup>
-import { px2remTransformer } from '@sue/cssinjs'
+import { px2remTransformer } from '@w-sue/cssinjs'
 
 const px2rem = px2remTransformer({
   rootValue: 32, // 32px = 1rem; @default 16
@@ -813,10 +813,10 @@ For more details, please refer to: [px2rem.ts#Options]
 
 ## Shadow DOM Usage
 
-Since `<style />` tag insertion is different from normal DOM in Shadow DOM scenario, you need to use `StyleProvider` of `@sue/cssinjs` to configure the `container` property to set the insertion position:
+Since `<style />` tag insertion is different from normal DOM in Shadow DOM scenario, you need to use `StyleProvider` of `@w-sue/cssinjs` to configure the `container` property to set the insertion position:
 
 ```tsx
-import { StyleProvider } from '@sue/cssinjs'
+import { StyleProvider } from '@w-sue/cssinjs'
 import { render } from 'vue'
 
 const shadowRoot = someEle.attachShadow({ mode: 'open' })
@@ -875,8 +875,8 @@ Declare layer order before importing Tailwind. `sue` sits after `base` and befor
 @layer theme, base, reset, sue, components, utilities;
 
 @import "tailwindcss";
-@import "@sue/design-spec/reset.css" layer(reset);
-@import "@sue/design-web-vue/dist/sue.css";
+@import "@w-sue/design-spec/reset.css" layer(reset);
+@import "@w-sue/design-web-vue/dist/sue.css";
 ```
 
 Put `reset.css` in `layer(reset)`. Unlayered reset would beat `@layer sue`. `sue.css` is already inside `@layer sue`; do not add `layer(sue)`. Omit the last import when you are not using the static file.
@@ -944,7 +944,7 @@ Title: Common Props
 URL: https://www.ylib.design/docs/vue/common-props.md
 ---
 
-> Tips: The following generic properties apply to most @sue/design-web-vue components; those not supported are described separately.
+> Tips: The following generic properties apply to most @w-sue/design-web-vue components; those not supported are described separately.
 
 | Property      | Description | Type | Default |
 |---------------| --- | --- | --- |
@@ -972,7 +972,7 @@ We provide a new way to customize themes. With CSS-in-JS, the ability of theming
 We call the smallest element that affects the theme **Design Token**. By modifying the Design Token, we can present various themes or components. You can pass `theme` to `ConfigProvider` to customize theme.
 
 :::warning
-`ConfigProvider` will not take effect on static methods such as `message.xxx`, `Modal.xxx`, `notification.xxx`, because in these methods, @sue/design-web-vue will dynamically create new Vue entities through `render`. Its context is not the same as the context of the current code, so context information cannot be obtained.
+`ConfigProvider` will not take effect on static methods such as `message.xxx`, `Modal.xxx`, `notification.xxx`, because in these methods, @w-sue/design-web-vue will dynamically create new Vue entities through `render`. Its context is not the same as the context of the current code, so context information cannot be obtained.
 
 When you need context information (such as the content configured by ConfigProvider), you can use the `Modal.useModal` method to return the modal entity and the contextHolder node. Just insert it where you need to get the context, or you can use [App Component](/components/app) to simplify the problem of using Modal and other methods that need to manually implant the contextHolder.
 :::
@@ -1037,7 +1037,7 @@ You can switch algorithms by modifying the `algorithm` property of `theme` in Co
 </template>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 </script>
 ```
 
@@ -1099,7 +1099,7 @@ In version `>= 1.0.0`, component tokens support the `algorithm` property, which 
 
 ### Disable Motion
 
-@sue/design-web-vue has built-in interaction animations to make enterprise-level pages more detailed. In some extreme scenarios, it may affect the performance of page interaction. If you need to turn off the animation, try setting `motion` of `token` to `false`:
+@w-sue/design-web-vue has built-in interaction animations to make enterprise-level pages more detailed. In some extreme scenarios, it may affect the performance of page interaction. If you need to turn off the animation, try setting `motion` of `token` to `false`:
 
 ```stackblitz {title="Disable Motion"}
 <template>
@@ -1156,8 +1156,8 @@ This configuration is static and cannot be dynamically configured through `Confi
 Import the style file in `main.ts`:
 
 ```ts
-import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/sue.css'
+import '@w-sue/design-spec/reset.css'
+import '@w-sue/design-web-vue/dist/sue.css'
 ```
 
 Configure the theme in `App.vue`:
@@ -1169,7 +1169,7 @@ Configure the theme in `App.vue`:
 </template>
 ```
 
-`@sue/design-spec/reset.css` provides the global reset; `@sue/design-web-vue/dist/sue.css` contains all component styles, but does not include hashed className. The published file is already wrapped in `@layer sue`. Do not add `layer(sue)` when importing it.
+`@w-sue/design-spec/reset.css` provides the global reset; `@w-sue/design-web-vue/dist/sue.css` contains all component styles, but does not include hashed className. The published file is already wrapped in `@layer sue`. Do not add `layer(sue)` when importing it.
 
 ### Switch Themes Dynamically
 
@@ -1254,7 +1254,7 @@ If you want to consume the Design Token under the current theme, we provide `use
 </template>
 
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue' // or @sue/design-web-vue
+import { theme } from '@w-sue/design-web-vue' // or @w-sue/design-web-vue
 
 const { useToken } = theme
 const { token } = useToken()
@@ -1268,10 +1268,10 @@ Normally we recommend using atomic CSS to consume Design Token. We provide a Uno
 #### Installation
 
 ```shell
-npm install -D @sue/design-web-vue/unocss
+npm install -D @w-sue/design-web-vue/unocss
 
 # or
-pnpm add -D @sue/design-web-vue/unocss
+pnpm add -D @w-sue/design-web-vue/unocss
 
 ```
 
@@ -1279,7 +1279,7 @@ pnpm add -D @sue/design-web-vue/unocss
 
 Import the plugin in `uno.config.ts`:
 ```ts
-import { presetAntd } from '@sue/design-web-vue/unocss'
+import { presetAntd } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -1292,7 +1292,7 @@ export default defineConfig({
 
 Please install the `unocss` extension in `vscode` or `webstorm` for better hints.
 
-By default, we have added some configurations on top of `unocss`. If you want to distinguish between `unocss` and `@sue/design-web-vue` tokens, you can use the `a-` prefix for class names:
+By default, we have added some configurations on top of `unocss`. If you want to distinguish between `unocss` and `@w-sue/design-web-vue` tokens, you can use the `a-` prefix for class names:
 
 ```vue
 <template>
@@ -1356,7 +1356,7 @@ const theme = {
 The basic algorithm is used to expand the Seed Token into a Map Token, such as calculating a gradient color palette from a basic color, or calculating rounded corners of various sizes from a basic rounded corner. Algorithms can be used alone or in any combination, for example, dark and compact algorithms can be combined to get a dark and compact theme.
 
 ```tsx
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { darkAlgorithm, compactAlgorithm } = theme
 
@@ -1487,7 +1487,7 @@ For old dark surfaces use `algorithm: theme.darkAlgorithm` and overrides `colorB
 ### Foundation CSS for custom Frames
 
 ```css
-@import '@sue/design-spec/tokens.css';
+@import '@w-sue/design-spec/tokens.css';
 .custom-frame {
   background: var(--sue-gray-50);
   border-radius: var(--sue-radius-lg);
@@ -1530,7 +1530,7 @@ Please check whether there are two versions of dayjs installed.
 npm ls dayjs
 ```
 
-If you are using a mismatched version of dayjs with @sue/design-web-vue dependent dayjs in your project. That would be a problem cause locale not working.
+If you are using a mismatched version of dayjs with @w-sue/design-web-vue dependent dayjs in your project. That would be a problem cause locale not working.
 
 ---
 Title: Getting Started
@@ -1555,7 +1555,7 @@ Visit [Sue Design Start Template](https://stackblitz.com/edit/vitejs-vite-stk21c
 
 ### 2. Use a Component
 
-Replace the contents of `App.vue` with the following code. As you can see, you can directly use `@sue/design-web-vue` components with the SFC approach.
+Replace the contents of `App.vue` with the following code. As you can see, you can directly use `@w-sue/design-web-vue` components with the SFC approach.
 
 ```vue
 <script setup lang="ts">
@@ -1579,29 +1579,29 @@ Find the first example in the code demo section and click the icon in the bottom
 
 ### Tree Shaking Import
 
-`@sue/design-web-vue` supports tree shaking of ES modules by default, so using `import { Button } from '@sue/design-web-vue';` would drop js code you didn't use.
+`@w-sue/design-web-vue` supports tree shaking of ES modules by default, so using `import { Button } from '@w-sue/design-web-vue';` would drop js code you didn't use.
 
 ### Auto Import with `unplugin-vue-components`
 
 You can use [unplugin-vue-components] to achieve automatic on-demand import.
 
-We provide a library adapter `@sue/design-web-vue/auto-import-resolver`.
+We provide a library adapter `@w-sue/design-web-vue/auto-import-resolver`.
 
 #### Installation
 
 <InstallDependencies
-  npm='$ npm i @sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
-  yarn='$ yarn add @sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
-  pnpm='$ pnpm add @sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
-  bun='$ bun add @sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  npm='$ npm i @w-sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  yarn='$ yarn add @w-sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  pnpm='$ pnpm add @w-sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
+  bun='$ bun add @w-sue/design-web-vue/auto-import-resolver unplugin-vue-components unplugin-auto-import -D'
 />
 
 #### Usage
 
-> This section only introduces usage with Vite. For more details, please refer to [@sue/design-web-vue/auto-import-resolver](https://www.npmjs.com/package/@sue/design-web-vue/auto-import-resolver).
+> This section only introduces usage with Vite. For more details, please refer to [@w-sue/design-web-vue/auto-import-resolver](https://www.npmjs.com/package/@w-sue/design-web-vue/auto-import-resolver).
 
 ```ts
-import { SueDesignResolver } from '@sue/design-web-vue/auto-import-resolver'
+import { SueDesignResolver } from '@w-sue/design-web-vue/auto-import-resolver'
 // vite.config.ts
 import Components from 'unplugin-vue-components/vite'
 
@@ -1619,15 +1619,15 @@ Title: Internationalization
 URL: https://www.ylib.design/docs/vue/i18n.md
 ---
 
-The default language of `@sue/design-web-vue` is currently English. If you wish to use other languages, follow the instructions below.
+The default language of `@w-sue/design-web-vue` is currently English. If you wish to use other languages, follow the instructions below.
 
 ## ConfigProvider
 
-`@sue/design-web-vue` provides a Vue Component [ConfigProvider](/components/config-provider) for configuring Sue Design locale text globally.
+`@w-sue/design-web-vue` provides a Vue Component [ConfigProvider](/components/config-provider) for configuring Sue Design locale text globally.
 
 ```vue
 <script lang="ts" setup>
-import frFR from '@sue/design-web-vue/locale/fr_FR'
+import frFR from '@w-sue/design-web-vue/locale/fr_FR'
 </script>
 
 <template>
@@ -1785,35 +1785,35 @@ Title: Nuxt
 URL: https://www.ylib.design/docs/vue/nuxt.md
 ---
 
-`@sue/design-web-vue/nuxt` is the official Nuxt module for `@sue/design-web-vue`.
+`@w-sue/design-web-vue/nuxt` is the official Nuxt module for `@w-sue/design-web-vue`.
 
 ## Version Requirements
 
 - Nuxt >= 4.0.0
 - Vue >= 3.5.0
-- @sue/design-web-vue >= 1.0.4
-- @sue/design-web-vue >= 1.0.1
+- @w-sue/design-web-vue >= 1.0.4
+- @w-sue/design-web-vue >= 1.0.1
 
 ## Installation
 
 ```shell
-npx nuxi@latest module add @sue/design-web-vue/nuxt
+npx nuxi@latest module add @w-sue/design-web-vue/nuxt
 ```
 
 Or install dependencies manually:
 
 <InstallDependencies
-  npm='$ npm i -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  yarn='$ yarn add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  pnpm='$ pnpm add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  bun='$ bun add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
+  npm='$ npm i -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
+  yarn='$ yarn add -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
+  pnpm='$ pnpm add -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
+  bun='$ bun add -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
 />
 
 ## Configuration
 
 ```ts
 export default defineNuxtConfig({
-  modules: ['@sue/design-web-vue/nuxt'],
+  modules: ['@w-sue/design-web-vue/nuxt'],
 })
 ```
 
@@ -1842,7 +1842,7 @@ Add reset styles:
 
 ```ts
 export default defineNuxtConfig({
-  css: ['@sue/design-spec/reset.css'],
+  css: ['@w-sue/design-spec/reset.css'],
 })
 ```
 
@@ -1851,8 +1851,8 @@ If you use zero-runtime theme mode (recommended), also include:
 ```ts
 export default defineNuxtConfig({
   css: [
-    '@sue/design-spec/reset.css',
-    '@sue/design-web-vue/dist/sue.css',
+    '@w-sue/design-spec/reset.css',
+    '@w-sue/design-web-vue/dist/sue.css',
   ],
 })
 ```
@@ -1875,13 +1875,13 @@ Notes:
 `assets/entry.css`
 
 ```css
-@import "@sue/design-spec/reset.css";
+@import "@w-sue/design-spec/reset.css";
 
 ```
 
 ```ts
 export default defineNuxtConfig({
-  modules: ['@sue/design-web-vue/nuxt'],
+  modules: ['@w-sue/design-web-vue/nuxt'],
   css: ['~/assets/entry.css'],
   Sue Design: {
     prefix: 'A',
@@ -1895,149 +1895,42 @@ Title: Skills
 URL: https://www.ylib.design/docs/vue/skills.md
 ---
 
-Agent Skills are modular capabilities that extend AI functionality. Sue Design Skills provide AI Agents with specialized knowledge of the Sue Design component library, enabling AI to accurately understand and use components.
+Use `sue-design` to query Sue Design Vue component APIs, examples, theme tokens, and semantic mappings. You can query from a terminal and optionally install lightweight Skills for agent workflows.
 
-## What are Agent Skills?
+## Query component references
 
-Agent Skills are reusable, file-system based resources that provide AI Agents with domain-specific expertise: workflows, context, and best practices, transforming a general-purpose agent into an expert. Unlike prompts (which are conversation-level, one-time task instructions), **Skills are loaded on-demand without needing to repeat the same guidance across multiple conversations**.
-
-### Why Use Sue Design Skills?
-
-**Key Benefits**:
-- **Specialize AI**: Customize functionality for Sue Design component development, making AI a component library expert
-- **Reduce Repetition**: Create once, use automatically. No need to tell AI how to use components every time
-- **Compose Capabilities**: Combine Skills to build complex component development workflows
-- **Reduce Hallucinations**: Avoid AI generating non-existent Props or incorrect usage by providing real documentation and examples
-- **Offline Available**: Skills localizes documentation content, ensuring stability and reliability without depending on external links
-
-## How Skills Work
-
-Skills leverage AI Agent's virtual machine environment to provide capabilities beyond what's possible with prompts alone. AI Agents run in a virtual machine with file system access, allowing Skills to exist as directories containing instructions, executable code, and reference materials.
-
-This file-system based architecture supports **progressive disclosure**: AI Agents load information on-demand in stages, rather than consuming context upfront.
-
-### Three-Level Loading Mechanism
-
-Skills can contain three types of content, each loaded at different times:
-
-| Level | Load Time | Token Cost | Content |
-|---|---|---|---|
-| **Level 1: Metadata** | Always (at startup) | ~100 tokens | `name` and `description` in YAML frontmatter |
-| **Level 2: Instructions** | When Skill is triggered | < 5k tokens | SKILL.md body with instructions and guidance |
-| **Level 3: Resources** | On-demand | Virtually unlimited | Bundled files executed via bash, not loaded into context |
-
-**What does this mean?**
-- AI Agent only knows at startup that "there's an Sue Design Skill available to help with components"
-- When you request "create a Button component", the AI loads the complete Button documentation
-- If documentation references example code, AI reads those files on-demand
-- Unused component documentation doesn't consume any context
-
-> 💡 **Analogy**: Like an onboarding guide for a new team member. They know the guide exists (metadata), open relevant chapters when needed (instructions), and consult detailed appendices when necessary (resources).
-
-## Installation
-
-:::success Important Note
-We recommend using Sue Design Skill together with [Antfu's Skills Collection] for better results. If you use `vue`, consider importing the `vue` skill and related skills to reduce AI hallucinations and ensure more standardized output!
-:::
-
-Install the Sue Design skill set via Skills CLI:
+Requires Node ≥22.12. Once `0.3.0` is published, run the pinned version from the public npm registry in your host project. The bundled references are available offline after installation.
 
 ```bash
-npx skills add @sue/design-web-vue/skills
+npx --package @w-sue/design-cli@0.3.0 sue-design component show Button --framework vue --section API --locale en-US
+npx --package @w-sue/design-cli@0.3.0 sue-design example list button --framework vue --locale en-US
+npx --package @w-sue/design-cli@0.3.0 sue-design example show button basic --framework vue --locale en-US
 ```
 
-## Usage
+Use `--locale zh-CN` or `--locale en-US` to select a language. Use `token show` for theme tokens and `mapping show` to find the component or service for a design semantic. Examples are labeled `vue-sfc`. For bulk semantic DOM data, use this site's [`llms-semantic.json`](/llms-semantic.json).
 
-Once installed, AI Agents will **automatically use** Skills when you make requests related to Sue Design components. For the most stable results, it's recommended to explicitly declare:
-
-```
-use @sue/design-web-vue skill, <your requirement>
-```
-
-This explicitly triggers the skill; otherwise, activation may be unstable due to insufficient matching.
-
-### Usage Examples
-
-**Basic Component Development**:
-```
-use @sue/design-web-vue skill, create a login page with form validation
-```
-
-**Complex Interactions**:
-```
-use @sue/design-web-vue skill, implement a data table with search, pagination, and filtering
-```
-
-**Component Customization**:
-```
-use @sue/design-web-vue skill, refactor the Button component according to AGENTS.md specifications, ensuring Props/Emits/Slots are correctly defined
-```
-
-**Problem Diagnosis**:
-```
-use @sue/design-web-vue skill, why isn't my Form component validation working?
-```
-
-## Technical Implementation
-
-### Skill Structure
-
-Sue Design Skills follows the standard Skill structure:
-
-```yaml
----
-name: @sue/design-web-vue
-description: Sue Design component library development expert...
----
-
-# Sue Design Component Development
-
-## Quick Start
-[Component development workflow]
-
-## API Conventions
-[Props/Emits/Slots specifications]
-
-## Examples
-For specific component usage, see [references/components/](references/components/)
-```
-
-### Generation Process
-
-1. **Documentation Extraction**: Extract component documentation markdown files from the playground
-2. **Example Conversion**: Convert Vue SFC examples to markdown format
-3. **Content Aggregation**: Copy documentation and examples to the `references/` directory
-4. **Metadata Generation**: Create YAML frontmatter and main instructions
-5. **Offline Optimization**: Ensure all content is available offline without depending on external links
-
-The generation scripts support single-language output to reduce Skill size:
+Before publication, verify the same entry point with a local tarball.
 
 ```bash
-pnpm run generate:en  # Generate English version
-pnpm run generate:zh  # Generate Chinese version
+npx --package /absolute/path/w-sue-design-cli-0.3.0.tgz sue-design schema cli
 ```
 
-## Supported AI Platforms
+## Install or upgrade Skills
 
-Sue Design Skills, as a **custom Skill**, can be used on multiple AI platforms:
+The CLI can install Web implementation, component lookup, and page scenario workflows. After publication, preview the destination with the command below, then remove `--dry-run` to install. For Cursor or Claude Code, use `--agent cursor` or `--agent claude`.
 
-1. Claude Code
-2. Codex
-3. Github Copilot
-4. Cursor
-5. Antigravity
-6. ...
+```bash
+npx --package @w-sue/design-cli@0.3.0 sue-design skills install --target web --agent codex --dry-run
+```
 
-## Contributing
-
-This project is an **early experiment** aimed at providing specialized skills for AI Agents working with Sue Design. Feedback via [GitHub Issues] is welcome to help us improve coverage and accuracy.
+When upgrading, add `--force` to the preview command. Verify the selected same-name directories and remove `--dry-run` to replace them. Use `design-web-components` for component lookup and `design-web-skill` to generate or review pages for the host framework.
 
 ---
 Title: Sue Design
 URL: https://www.ylib.design/docs/vue/introduce.md
 ---
 
-Following the Sue Design specification, we developed a Vue UI library `@sue/design-web-vue` that contains a set of high quality components for building rich, interactive user interfaces.
+Following the Sue Design specification, we developed a Vue UI library `@w-sue/design-web-vue` that contains a set of high quality components for building rich, interactive user interfaces.
 
 <div class="pic-plus">
   <img width="150" draggable="false" src="../../../assets/vue.svg"/>
@@ -2066,7 +1959,7 @@ Following the Sue Design specification, we developed a Vue UI library `@sue/desi
 | --- | --- | --- | --- | --- | --- |
 | Edge | last 2 versions | last 2 versions | last 2 versions | last 2 versions | last 2 versions |
 
-> Dropped support of IE8 after `vue3`. `@sue/design-web-vue` does not support IE by default. We recommend starting from `vue@3.5.x` version.
+> Dropped support of IE8 after `vue3`. `@w-sue/design-web-vue` does not support IE by default. We recommend starting from `vue@3.5.x` version.
 
 ## Version
 
@@ -2076,7 +1969,9 @@ Following the Sue Design specification, we developed a Vue UI library `@sue/desi
 
 **We recommend using [npm](https://www.npmjs.com/) or [yarn] or [pnpm](https://pnpm.io/) or [bun](https://bun.sh/) to install**, it not only makes development easier, but also allow you to take advantage of the rich ecosystem of Javascript packages and tooling.
 
-<InstallDependencies npm='$ npm install @sue/design-web-vue @sue/design-spec --save' yarn='$ yarn add @sue/design-web-vue @sue/design-spec' pnpm='$ pnpm install @sue/design-web-vue @sue/design-spec --save' bun='$ bun add @sue/design-web-vue @sue/design-spec'></InstallDependencies>
+These commands are available after the first release to the public npm registry.
+
+<InstallDependencies npm='$ npm install @w-sue/design-web-vue @w-sue/design-spec --save' yarn='$ yarn add @w-sue/design-web-vue @w-sue/design-spec' pnpm='$ pnpm install @w-sue/design-web-vue @w-sue/design-spec --save' bun='$ bun add @w-sue/design-web-vue @w-sue/design-spec'></InstallDependencies>
 
 If you are in a bad network environment, you can try other registries and tools like [cnpm].
 
@@ -2084,11 +1979,11 @@ If you are in a bad network environment, you can try other registries and tools 
 
 Add `script` and `link` tags in your browser and use the global variable `SueDesignWebVue`.
 
-Prefer package imports (SSOT: `@sue/design-spec` + this package’s `sue.css`):
+Prefer package imports (SSOT: `@w-sue/design-spec` + this package’s `sue.css`):
 
 ```ts
-import '@sue/design-spec/reset.css'
-import '@sue/design-web-vue/dist/sue.css'
+import '@w-sue/design-spec/reset.css'
+import '@w-sue/design-web-vue/dist/sue.css'
 ```
 
 > **We strongly discourage loading the entire files** this will add bloat to your application and make it more difficult to receive bugfixes and updates.
@@ -2102,8 +1997,8 @@ import '@sue/design-web-vue/dist/sue.css'
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Import in browser demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/@sue/design-spec@latest/spec-assets/reset.css" rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/sue.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@w-sue/design-spec@latest/spec-assets/reset.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@w-sue/design-web-vue@latest/dist/sue.css" rel="stylesheet" />
   </head>
 
   <body>
@@ -2114,7 +2009,7 @@ import '@sue/design-web-vue/dist/sue.css'
 
     <script>window.process = { env: { NODE_ENV: 'production' } }</script>
     <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.global.js"></script>
-    <!-- dayjs + all dependent plugins must be loaded before @sue/design-web-vue -->
+    <!-- dayjs + all dependent plugins must be loaded before @w-sue/design-web-vue -->
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/dayjs.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/advancedFormat.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/customParseFormat.js"></script>
@@ -2122,13 +2017,13 @@ import '@sue/design-web-vue/dist/sue.css'
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekday.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekOfYear.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/weekYear.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@sue/design-web-vue@latest/dist/design-web-vue.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@w-sue/design-web-vue@latest/dist/design-web-vue.js"></script>
     <script>
       const { createApp } = Vue;
       const app = createApp({
         setup {
           return {
-            msg: "hello @sue/design-web-vue",
+            msg: "hello @w-sue/design-web-vue",
           };
         },
       });
@@ -2147,13 +2042,13 @@ import '@sue/design-web-vue/dist/sue.css'
 </template>
 ```
 
-### Use modularized @sue/design-web-vue
+### Use modularized @w-sue/design-web-vue
 
-`@sue/design-web-vue` is a Pure ESM project and supports ES modules tree shaking by default.
+`@w-sue/design-web-vue` is a Pure ESM project and supports ES modules tree shaking by default.
 
 ### TypeScript
 
-`@sue/design-web-vue` is written in TypeScript with complete definitions.
+`@w-sue/design-web-vue` is written in TypeScript with complete definitions.
 
 ## Links
 
@@ -2175,38 +2070,38 @@ Before anything else, wrap the `App.vue` entry with `sue-app` so the runtime has
 </template>
 ```
 
-If you want to keep using Tailwind CSS in an `@sue/design-web-vue` project while aligning utility classes with Sue Design design tokens, use `@sue/design-web-vue/tailwind`.
+If you want to keep using Tailwind CSS in an `@w-sue/design-web-vue` project while aligning utility classes with Sue Design design tokens, use `@w-sue/design-web-vue/tailwind`.
 
-This plugin maps Sue Design CSS variables into Tailwind's theme system, so utilities like `bg-primary`, `shadow-card`, and `text-h1` can still follow `@sue/design-web-vue` runtime theming.
+This plugin maps Sue Design CSS variables into Tailwind's theme system, so utilities like `bg-primary`, `shadow-card`, and `text-h1` can still follow `@w-sue/design-web-vue` runtime theming.
 
 ## Version Compatibility
 
-`@sue/design-web-vue/tailwind` ships in lockstep with `@sue/design-web-vue`. Pick the matching version from the table below:
+`@w-sue/design-web-vue/tailwind` ships in lockstep with `@w-sue/design-web-vue`. Pick the matching version from the table below:
 
-| `@sue/design-web-vue` | `@sue/design-web-vue/tailwind` | Notes |
+| `@w-sue/design-web-vue` | `@w-sue/design-web-vue/tailwind` | Notes |
 | --- | --- | --- |
 | `>=1.3.0` | `^1.1.0` | **Current recommended.** Spacing tokens are aligned with Sue Design 1.3.0 (`p-xxl`, `p-xxxl`, `m-xxxl` are removed) and many new semantic tokens are added (`primary-text`, `success-bg-hover`, `text-placeholder`, `bg-solid`, …). Also introduces the v4 namespace-safe entry `compat.css`. |
-| `<1.3.0` | `<1.1.0` | antdv before 1.3.0 still exposes the old spacing tokens. Pinning `@sue/design-web-vue/tailwind@<1.1.0` avoids referencing variables that no longer exist. |
+| `<1.3.0` | `<1.1.0` | antdv before 1.3.0 still exposes the old spacing tokens. Pinning `@w-sue/design-web-vue/tailwind@<1.1.0` avoids referencing variables that no longer exist. |
 
-> When you bump `@sue/design-web-vue` to 1.3.0, bump `@sue/design-web-vue/tailwind` to `>=1.1.0` together. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/tailwind` to the 1.0.x line.
+> When you bump `@w-sue/design-web-vue` to 1.3.0, bump `@w-sue/design-web-vue/tailwind` to `>=1.1.0` together. If you are still on @w-sue/design-web-vue 1.2.x or earlier, pin `@w-sue/design-web-vue/tailwind` to the 1.0.x line.
 
 ## Package Info
 
-- Package: `@sue/design-web-vue/tailwind`
+- Package: `@w-sue/design-web-vue/tailwind`
 - `peerDependencies`: `tailwindcss >= 3.0.0`
 
 ## Installation
 
-For @sue/design-web-vue 1.3.0+:
+For @w-sue/design-web-vue 1.3.0+:
 
 ```bash
-pnpm add -D tailwindcss @sue/design-web-vue/tailwind@^1.1.0
+pnpm add -D tailwindcss @w-sue/design-web-vue/tailwind@^1.1.0
 ```
 
-For @sue/design-web-vue 1.2.x and earlier:
+For @w-sue/design-web-vue 1.2.x and earlier:
 
 ```bash
-pnpm add -D tailwindcss @sue/design-web-vue/tailwind@~1.0
+pnpm add -D tailwindcss @w-sue/design-web-vue/tailwind@~1.0
 ```
 
 ## When to use it
@@ -2215,14 +2110,14 @@ This package is a good fit when:
 
 - your project already uses Tailwind CSS
 - you want utilities aligned with Sue Design design tokens
-- you want to keep the Tailwind workflow while integrating `@sue/design-web-vue` theme variables
+- you want to keep the Tailwind workflow while integrating `@w-sue/design-web-vue` theme variables
 - you need runtime theme switching instead of fixed build-time colors
 
 If you prefer an UnoCSS-based approach, see the [UnoCSS](/docs/vue/unocss) guide.
 
 ## Tailwind CSS v4 (Recommended)
 
-Tailwind CSS v4 wires the theme through the `@theme` mechanism. Starting from 1.1.0, `@sue/design-web-vue/tailwind` ships **two parallel entries**:
+Tailwind CSS v4 wires the theme through the `@theme` mechanism. Starting from 1.1.0, `@w-sue/design-web-vue/tailwind` ships **two parallel entries**:
 
 | Entry | Utility example | When to use |
 | --- | --- | --- |
@@ -2237,10 +2132,10 @@ Tailwind CSS v4 wires the theme through the `@theme` mechanism. Starting from 1.
 @import "tailwindcss";
 
 /* Pick one — classic entry */
-@import "@sue/design-web-vue/tailwind/theme.css";
+@import "@w-sue/design-web-vue/tailwind/theme.css";
 
 /* Or — namespace-safe entry (recommended) */
-@import "@sue/design-web-vue/tailwind/compat.css";
+@import "@w-sue/design-web-vue/tailwind/compat.css";
 ```
 
 ### Option 2: Generate theme CSS dynamically
@@ -2251,7 +2146,7 @@ If you need a custom CSS variable prefix or namespace, use the generators export
 import {
   generateCompatThemeCSS,
   generateThemeCSS,
-} from '@sue/design-web-vue/tailwind/v4'
+} from '@w-sue/design-web-vue/tailwind/v4'
 
 // Classic entry (default antPrefix='ant')
 const css = generateThemeCSS({
@@ -2269,7 +2164,7 @@ const compatCss = generateCompatThemeCSS({
 
 ### compat.css options
 
-- `antPrefix`: the @sue/design-web-vue CSS variable prefix (must match your `ConfigProvider` `prefixCls`)
+- `antPrefix`: the @w-sue/design-web-vue CSS variable prefix (must match your `ConfigProvider` `prefixCls`)
 - `tokenPrefix`: namespace injected into every Tailwind v4 theme token, e.g. `--color-ant-primary`, `--padding-ant-lg`, `--text-ant-lg`. Also emits `@utility p-ant-lg { padding: var(--padding-ant-lg) }` style safe directional utilities so Tailwind's native `p-*` is not overridden
 - `prefix`: extra prefixed utility shortcuts (e.g. `sue-bg-primary`, `sue-p-lg`) bound directly to antdv variables — they do not depend on `tokenPrefix`
 - `allowPrefixedUtilities`: toggle the prefixed shortcuts. Disable it to keep only the namespaced tokens in `@theme inline`
@@ -2281,7 +2176,7 @@ If you are still on Tailwind CSS v3, use the plugin form.
 ### Basic setup
 
 ```ts
-import antdPlugin from '@sue/design-web-vue/tailwind'
+import antdPlugin from '@w-sue/design-web-vue/tailwind'
 
 export default {
   content: ['./src/**/*.{vue,js,ts,jsx,tsx}'],
@@ -2292,7 +2187,7 @@ export default {
 ### Custom setup
 
 ```ts
-import { createAntdPlugin } from '@sue/design-web-vue/tailwind'
+import { createAntdPlugin } from '@w-sue/design-web-vue/tailwind'
 
 export default {
   content: ['./src/**/*.{vue,js,ts,jsx,tsx}'],
@@ -2382,7 +2277,7 @@ export default {
 - Padding: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`
 - Margin: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`, `xxl`
 
-> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because Sue Design 1.3.0 removed the underlying CSS variables. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/tailwind` to the 1.0.x line.
+> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because Sue Design 1.3.0 removed the underlying CSS variables. If you are still on @w-sue/design-web-vue 1.2.x or earlier, pin `@w-sue/design-web-vue/tailwind` to the 1.0.x line.
 
 ## New Tokens Added in 1.3.0 (available since 1.1.0)
 
@@ -2404,7 +2299,7 @@ This plugin relies on Sue Design CSS variables, so your app should already be wr
 
 ```vue
 <script setup lang="ts">
-import { ConfigProvider } from '@sue/design-web-vue'
+import { ConfigProvider } from '@w-sue/design-web-vue'
 </script>
 
 <template>
@@ -2437,38 +2332,38 @@ Before anything else, wrap the `App.vue` entry with `sue-app` so the runtime has
 </template>
 ```
 
-If you want to use atomic utility classes in an `@sue/design-web-vue` project and have those classes map directly to Sue Design CSS variables, use `@sue/design-web-vue/unocss`.
+If you want to use atomic utility classes in an `@w-sue/design-web-vue` project and have those classes map directly to Sue Design CSS variables, use `@w-sue/design-web-vue/unocss`.
 
 This package provides UnoCSS presets built around Sue Design design tokens. It is a good fit when you want to keep UnoCSS / Wind-style utilities while preserving runtime theming.
 
 ## Version Compatibility
 
-`@sue/design-web-vue/unocss` ships in lockstep with `@sue/design-web-vue`. Pick the matching version from the table below:
+`@w-sue/design-web-vue/unocss` ships in lockstep with `@w-sue/design-web-vue`. Pick the matching version from the table below:
 
-| `@sue/design-web-vue` | `@sue/design-web-vue/unocss` | Notes |
+| `@w-sue/design-web-vue` | `@w-sue/design-web-vue/unocss` | Notes |
 | --- | --- | --- |
 | `>=1.3.0` | `^1.1.0` | **Current recommended.** Spacing tokens are aligned with Sue Design 1.3.0 (`p-xxl`, `p-xxxl`, `m-xxxl` are removed) and many new semantic tokens are added (`primary-text`, `success-bg-hover`, `text-placeholder`, `bg-solid`, …). Also introduces the namespace-safe mode (`bg-ant-primary`). |
-| `<1.3.0` | `<1.1.0` | antdv before 1.3.0 still exposes the old spacing tokens. Pinning `@sue/design-web-vue/unocss@<1.1.0` avoids generating utilities that point at variables which no longer exist. |
+| `<1.3.0` | `<1.1.0` | antdv before 1.3.0 still exposes the old spacing tokens. Pinning `@w-sue/design-web-vue/unocss@<1.1.0` avoids generating utilities that point at variables which no longer exist. |
 
-> When you bump `@sue/design-web-vue` to 1.3.0, bump `@sue/design-web-vue/unocss` to `>=1.1.0` together. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/unocss` to the 1.0.x line.
+> When you bump `@w-sue/design-web-vue` to 1.3.0, bump `@w-sue/design-web-vue/unocss` to `>=1.1.0` together. If you are still on @w-sue/design-web-vue 1.2.x or earlier, pin `@w-sue/design-web-vue/unocss` to the 1.0.x line.
 
 ## Package Info
 
-- Package: `@sue/design-web-vue/unocss`
+- Package: `@w-sue/design-web-vue/unocss`
 - `peerDependencies`: `unocss >= 66.0.0`
 
 ## Installation
 
-For @sue/design-web-vue 1.3.0+:
+For @w-sue/design-web-vue 1.3.0+:
 
 ```bash
-pnpm add -D unocss @sue/design-web-vue/unocss@^1.1.0
+pnpm add -D unocss @w-sue/design-web-vue/unocss@^1.1.0
 ```
 
-For @sue/design-web-vue 1.2.x and earlier:
+For @w-sue/design-web-vue 1.2.x and earlier:
 
 ```bash
-pnpm add -D unocss @sue/design-web-vue/unocss@~1.0
+pnpm add -D unocss @w-sue/design-web-vue/unocss@~1.0
 ```
 
 ## When to use it
@@ -2477,7 +2372,7 @@ This package fits well when:
 
 - you are already using UnoCSS
 - you want to keep UnoCSS / Wind-style utility syntax
-- you want colors, radius, shadows, and typography utilities to follow `@sue/design-web-vue` CSS variables
+- you want colors, radius, shadows, and typography utilities to follow `@w-sue/design-web-vue` CSS variables
 - you need runtime theme switching instead of build-time fixed values
 
 If you are using Tailwind CSS, see the [Tailwind CSS](/docs/vue/tailwindcss) guide.
@@ -2491,7 +2386,7 @@ The default preset. It follows the regular UnoCSS Wind3-style structure and work
 ```ts
 // uno.config.ts
 import { defineConfig } from 'unocss'
-import { presetAntd } from '@sue/design-web-vue/unocss'
+import { presetAntd } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -2520,7 +2415,7 @@ If you want to keep UnoCSS but prefer Tailwind CSS v4-style theme key naming, us
 ```ts
 // uno.config.ts
 import { defineConfig } from 'unocss'
-import { presetAntdTailwind4 } from '@sue/design-web-vue/unocss'
+import { presetAntdTailwind4 } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -2598,7 +2493,7 @@ If you want to allow only `a-*` and `*-ant-*` utilities while disabling the lega
 ```ts
 // uno.config.ts
 import { defineConfig } from 'unocss'
-import { presetAntd } from '@sue/design-web-vue/unocss'
+import { presetAntd } from '@w-sue/design-web-vue/unocss'
 
 export default defineConfig({
   presets: [
@@ -2617,7 +2512,7 @@ export default defineConfig({
 - Padding: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`
 - Margin: `xxs`, `xs`, `sm`, `md`, `lg`, `xl`, `xxl`
 
-> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because Sue Design 1.3.0 removed the underlying CSS variables. If you are still on @sue/design-web-vue 1.2.x or earlier, pin `@sue/design-web-vue/unocss` to the 1.0.x line.
+> Starting from 1.1.0, `p-xxl`, `p-xxxl`, and `m-xxxl` are no longer generated because Sue Design 1.3.0 removed the underlying CSS variables. If you are still on @w-sue/design-web-vue 1.2.x or earlier, pin `@w-sue/design-web-vue/unocss` to the 1.0.x line.
 
 ## Utility Examples
 
@@ -3211,8 +3106,8 @@ const icon = () => h(Smile)
 You can customize the [semantic dom](#semantic-dom) style of Alert by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { AlertProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { AlertProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -3710,7 +3605,7 @@ Replace path in browser history, so back button returns to previous page instead
 You can customize the [semantic dom](#semantic-dom) style of Anchor by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { AnchorProps } from '@sue/design-web-vue'
+import type { AnchorProps } from '@w-sue/design-web-vue'
 
 const classesObject: AnchorProps['classes'] = {
   root: 'demo-anchor-root',
@@ -3891,7 +3786,7 @@ import MyPage2 from './myPage2.vue'
 </template>
 
 <script setup lang="ts">
-  import { App } from '@sue/design-web-vue';
+  import { App } from '@w-sue/design-web-vue';
 
   const { message, modal, notification } = App.useApp();
 
@@ -3919,7 +3814,7 @@ import MyPage2 from './myPage2.vue'
 ```html
 <!-- myPage2.vue -->
 <script setup lang="ts">
-  import { App } from '@sue/design-web-vue'
+  import { App } from '@w-sue/design-web-vue'
 
   const { message, modal, notification } = App.useApp();
 
@@ -5575,7 +5470,7 @@ Basic usage. Wrap any container with `BorderBeam` to add a continuous decorative
 Use the `color` prop to feed BorderBeam a solid color string or an array of gradient stops. `percent` accepts values from `0` to `100`; BorderBeam reserves tail space for the transparent fade automatically.
 ```vue
 <script setup lang="ts">
-import type { BorderBeamGradient } from '@sue/design-web-vue'
+import type { BorderBeamGradient } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface Preset {
@@ -5865,7 +5760,7 @@ The icon should be placed in front of the text.
 ```vue
 <script lang="ts" setup>
 import { House, User } from '@lucide/vue'
-import type { BreadcrumbItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType } from '@w-sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {
@@ -5898,7 +5793,7 @@ const items: BreadcrumbItemType[] = [
 With route params.
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType } from '@w-sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {
@@ -5989,7 +5884,7 @@ const items = [
 Customize separator for each other.
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType } from '@w-sue/design-web-vue'
 
 const items: BreadcrumbItemType[] = [
   {
@@ -6071,7 +5966,7 @@ const menuItems = [
 You can customize the [semantic dom](#semantic-dom) style of Breadcrumb by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbProps } from '@sue/design-web-vue'
+import type { BreadcrumbProps } from '@w-sue/design-web-vue'
 
 const classesObject = {
   root: 'demo-breadcrumb-root',
@@ -6205,7 +6100,7 @@ The link of Breadcrumb item targets `#` by default, you can use `itemRender` slo
 
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbProps } from '@sue/design-web-vue'
+import type { BreadcrumbProps } from '@w-sue/design-web-vue'
 import { RouterLink } from 'vue-router'
 
 const items: BreadcrumbProps['items'] = [
@@ -6297,7 +6192,7 @@ Through the `type` syntactic sugar, use the preset button styles: `primary` butt
 You can set the `color` and `variant` attributes at the same time can derive more variant buttons.
 ```vue
 <script setup lang="ts">
-import { useResponsive } from '@sue/design-web-vue'
+import { useResponsive } from '@w-sue/design-web-vue'
 
 const { xl } = useResponsive()
 </script>
@@ -6853,7 +6748,7 @@ If a large or small button is desired, set the `size` property to either `large`
 ```vue
 <script setup lang="ts">
 import { Download } from '@lucide/vue'
-import type { SizeType } from '@sue/design-web-vue'
+import type { SizeType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -6996,7 +6891,7 @@ If you need several buttons, we recommend that you use 1 primary button + n seco
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { MenuEmits } from '@sue/design-web-vue'
+import type { MenuEmits } from '@w-sue/design-web-vue'
 
 const onMenuClick: MenuEmits['click'] = (e) => {
   console.log('click', e)
@@ -7095,8 +6990,8 @@ import { Hexagon } from '@lucide/vue'
 You can customize the [semantic dom](#semantic-dom) style of Button by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { ButtonProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { ButtonProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -7308,7 +7203,7 @@ const value = shallowRef()
 This component can be rendered by using `cellRender` with the data you need.
 ```vue
 <script setup lang="ts">
-import type { BadgeProps } from '@sue/design-web-vue'
+import type { BadgeProps } from '@w-sue/design-web-vue'
 
 function getListData(value: any) {
   let listData: { type: string, content: string }[] = [] // Specify the type of listData
@@ -7397,9 +7292,9 @@ function getMonthData(value: any) {
 Nested inside a container element for rendering in limited space.
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web-vue'
+import type { CalendarProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -7449,9 +7344,9 @@ function onSelect(value: Dayjs) {
 Display lunar calendar, solar terms and other information.
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web-vue'
+import type { CalendarProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import { HolidayUtil, Lunar } from 'lunar-typescript'
 import { ref } from 'vue'
@@ -7678,7 +7573,7 @@ Customize Calendar header content.
 ```vue
 <script setup lang="ts">
 import type { Dayjs } from 'dayjs'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import dayLocaleData from 'dayjs/plugin/localeData'
 import 'dayjs/locale/zh-cn'
@@ -7758,7 +7653,7 @@ function getMonthOptions(value: Dayjs) {
 You can customize the [semantic dom](#semantic-dom) style of Calendar by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { CalendarProps } from '@sue/design-web-vue'
+import type { CalendarProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const classes = {
@@ -8206,9 +8101,9 @@ You can customize the [semantic dom](#semantic-dom) style of Card by passing obj
 ```vue
 <script setup lang="ts">
 import { Heart, Pencil, Share2 } from '@lucide/vue'
-import type { CardProps } from '@sue/design-web-vue'
+import type { CardProps } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const { token } = theme.useToken()
@@ -8500,7 +8395,7 @@ function onChange(currentSlide: number) {
 There are 4 position options available.
 ```vue
 <script setup lang="ts">
-import type { CarouselProps } from '@sue/design-web-vue'
+import type { CarouselProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type DotPlacement = CarouselProps['dotPlacement']
@@ -8752,7 +8647,7 @@ URL: https://www.ylib.design/components/cascader.md
 Select multiple options. Disable the `checkbox` by adding the `disableCheckbox` property and selecting a specific item. The style of the disable can be modified by the className.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string | number
@@ -8816,8 +8711,8 @@ const onChange: CascaderEmits['change'] = (value) => {
 Shows a selected item in a box using `showCheckedStrategy`.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
-import { Cascader } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
+import { Cascader } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const SHOW_CHILD = Cascader.SHOW_CHILD
@@ -8901,7 +8796,7 @@ const value1 = shallowRef([['bamboo']])
 Cascade selection box of different sizes.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -9073,7 +8968,7 @@ Search and select options directly.
 > Now, `Cascader[showSearch]` doesn't support search on server, more info [#5547]
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -9150,7 +9045,7 @@ Load options lazily with `loadData`.
 > Note: `loadData` cannot work with `showSearch`.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface Option {
@@ -9211,7 +9106,7 @@ function loadData(selectedOptions: Option[]) {
 Custom field names.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   code: string
@@ -9273,7 +9168,7 @@ Use `prefix` to customize the prefix content, use `suffixIcon` to customize the 
 ```vue
 <script setup lang="ts">
 import { Smile } from '@lucide/vue'
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -9528,7 +9423,7 @@ Add status to Cascader with `status`, which could be `error` or `warning`.
 You can customize the [semantic dom](#semantic-dom) style of Cascader by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits, CascaderProps } from '@sue/design-web-vue'
+import type { CascaderEmits, CascaderProps } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -9641,7 +9536,7 @@ const onChange: CascaderEmits['change'] = (value) => {
 Used for inline view case.
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface Option {
@@ -10023,8 +9918,8 @@ function onChange(checkedValues: any[]) {
 You can customize the [semantic dom](#semantic-dom) style of Checkbox by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { CheckboxProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { CheckboxProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const checked = ref(true)
@@ -10303,7 +10198,7 @@ const items = [
 `Collapse` is nested inside the `Collapse`.
 ```vue
 <script setup lang="ts">
-import { Collapse } from '@sue/design-web-vue'
+import { Collapse } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const text = `
@@ -10384,9 +10279,9 @@ Customize the background, border, margin styles and icon for each panel.
 ```vue
 <script setup lang="ts">
 import { ChevronRight } from '@lucide/vue'
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, h } from 'vue'
 
 const text = `
@@ -10512,7 +10407,7 @@ Render extra element in the top-right corner of each panel.
 ```vue
 <script setup lang="ts">
 import { Settings } from '@lucide/vue'
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -10670,7 +10565,7 @@ const disabledItems = [
 You can customize the [semantic dom](#semantic-dom) style of Collapse by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const text
@@ -10865,7 +10760,7 @@ If a large or small trigger is desired, set the `size` property to either `large
 Set the component to controlled mode. Will lock the display color if controlled by `onChangeComplete`.
 ```vue
 <script setup lang="ts">
-import type { Color, ColorValueType } from '@sue/design-web-vue'
+import type { Color, ColorValueType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const color = shallowRef<ColorValueType>('#1677ff')
@@ -10989,7 +10884,7 @@ const color = shallowRef('#1677ff')
 Clear Color.
 ```vue
 <script setup lang="ts">
-import type { ColorValueType } from '@sue/design-web-vue'
+import type { ColorValueType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const color = shallowRef<ColorValueType>('#1677ff')
@@ -11003,7 +10898,7 @@ const color = shallowRef<ColorValueType>('#1677ff')
 Triggers for customizing color panels.
 ```vue
 <script setup lang="ts">
-import type { ColorValueType } from '@sue/design-web-vue'
+import type { ColorValueType } from '@w-sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 type Color = Extract<ColorValueType, string | { cleared: any }>
@@ -11036,7 +10931,7 @@ Triggers event for customizing color panels, provide options `click` and `hover`
 Encoding formats, support `HEX`, `HSB`, `RGB`.
 ```vue
 <script setup lang="ts">
-import type { ColorPickerProps, ColorValueType } from '@sue/design-web-vue'
+import type { ColorPickerProps, ColorValueType } from '@w-sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 type Color = Extract<ColorValueType, string | { cleared: any }>
@@ -11129,7 +11024,7 @@ Set the presets color of the color picker.
 ```vue
 <script setup lang="ts">
 import { generate, green, presetPalettes, red } from '@ant-design/colors'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 const { useToken } = theme
@@ -11161,7 +11056,7 @@ Rendering of the free control panel via `panelRender`.
 ```vue
 <script setup lang="ts">
 import { cyan, generate, green, presetPalettes, red } from '@ant-design/colors'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 const { useToken } = theme
@@ -11397,7 +11292,7 @@ URL: https://www.ylib.design/components/changelog.md
 
 ### Breaking Changes
 
-- Removed the `Steps` standard component, related exports, global component declaration, `ConfigProvider.steps`, and `theme.components.Steps`; step-flow generation guidance now lives in the `step` scenario in `@sue/design-web-scenarios`.
+- Removed the `Steps` standard component, related exports, global component declaration, `ConfigProvider.steps`, and `theme.components.Steps`; step-flow generation guidance now lives in the `step` scenario in `@w-sue/design-web-scenarios`.
 
 ## V1.3.3
 
@@ -11469,11 +11364,11 @@ Components which need localization support are listed here, you can toggle the l
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { ConfigProviderProps, TableProps, TourStepItem, UploadFile } from '@sue/design-web-vue'
+import type { ConfigProviderProps, TableProps, TourStepItem, UploadFile } from '@w-sue/design-web-vue'
 
-import { Modal, theme } from '@sue/design-web-vue'
-import enUS from '@sue/design-web-vue/locale/en_US'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import { Modal, theme } from '@w-sue/design-web-vue'
+import enUS from '@w-sue/design-web-vue/locale/en_US'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 import dayjs from 'dayjs'
 import { reactive, ref, shallowRef, watch } from 'vue'
 import 'dayjs/locale/zh-cn'
@@ -11696,7 +11591,7 @@ Components which support rtl direction are listed here, you can toggle the direc
 ```vue
 <script setup lang="ts">
 import { ChevronLeft, ChevronRight, Download, Minus, Plus, Search as SearchIcon, Smile } from '@lucide/vue'
-import type { ConfigProviderProps, TreeDataNode, TreeSelectEmits } from '@sue/design-web-vue'
+import type { ConfigProviderProps, TreeDataNode, TreeSelectEmits } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 
@@ -12311,7 +12206,7 @@ const handleTreeSelectScroll: TreeSelectEmits['popupScroll'] = (e) => {
 Config component size globally.
 ```vue
 <script setup lang="ts">
-import type { ConfigProviderProps, TableProps } from '@sue/design-web-vue'
+import type { ConfigProviderProps, TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type SizeType = ConfigProviderProps['componentSize']
@@ -12382,7 +12277,7 @@ const tabItems = [
 Modify theme by `theme` prop.
 ```vue
 <script setup lang="ts">
-import type { Color } from '@sue/design-web-vue'
+import type { Color } from '@w-sue/design-web-vue'
 import { computed, reactive } from 'vue'
 
 interface ThemeData {
@@ -12473,7 +12368,7 @@ function handleButtonColorChange(color: Color) {
 Wave effect brings dynamic. Use `component` to determine which component uses it.
 ```vue
 <script setup lang="ts">
-import type { ConfigProviderProps } from '@sue/design-web-vue'
+import type { ConfigProviderProps } from '@w-sue/design-web-vue'
 
 function createHolder(node: HTMLElement) {
   const { borderWidth } = getComputedStyle(node)
@@ -12590,8 +12485,8 @@ Use `holderRender` to set the `Provider` for the static methods `message`,`modal
 ```vue
 <script setup lang="ts">
 import { CircleAlert } from '@lucide/vue'
-import { StyleProvider } from '@sue/cssinjs'
-import { App, ConfigProvider, message, Modal, notification } from '@sue/design-web-vue'
+import { StyleProvider } from '@w-sue/cssinjs'
+import { App, ConfigProvider, message, Modal, notification } from '@w-sue/design-web-vue'
 import { h, onBeforeUnmount, onMounted } from 'vue'
 
 function holderRender(children: any) {
@@ -12655,7 +12550,7 @@ function showModal() {
 Get the value of the parent `Provider`. Such as `DisabledContextProvider`, `SizeContextProvider`.
 ```vue
 <script setup lang="ts">
-import type { ConfigProviderProps } from '@sue/design-web-vue'
+import type { ConfigProviderProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 import ConfigDisplay from './use-config-display.vue'
 
@@ -12695,6 +12590,15 @@ const disabled = ref(true)
 </template>
 ```
 
+<demo src="./demo/overlay-layers.vue">Overlay scopes</demo>
+
+<demo src="./demo/workspace-theme.vue">Workspace theme and settings navigation</demo>
+<demo src="./demo/native-dialog.vue">Dropdowns and feedback in a native dialog</demo>
+
+Set `Button.primaryColor`, `primaryBg`, `primaryHoverBg`, and `primaryActiveBg` together for a brand theme. Scope existing form rules to native controls and use the same control height for native and Sue controls.
+
+With `showModal()`, mount popups and feedback inside the dialog in a sibling of the scrolling body. Escape dismisses the dropdown or frontmost confirmation first and focus returns to the corresponding trigger.
+
 ## API
 
 Common props ref：[Common props](/docs/vue/common-props)
@@ -12730,7 +12634,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 Setting `Modal`, `Message`, `Notification` static config. Not work on hooks.
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 ConfigProvider.config({
@@ -12751,7 +12655,7 @@ ConfigProvider.config({
 Get the value of the parent `Provider`, such as `DisabledContextProvider`, `SizeContextProvider`.
 
 ```ts
-import { useConfig } from '@sue/design-web-vue/config-provider/context'
+import { useConfig } from '@w-sue/design-web-vue/config-provider/context'
 
 const config = useConfig
 const { componentDisabled, componentSize } = config.value
@@ -12874,13 +12778,25 @@ Static methods create independent instances which cannot consume ConfigProvider 
 
 Related issue: [#39045]
 
-In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@sue/design-web-vue/locale/en_US'` to make dev and production have the same behavior.
+In production mode of Vite, default exports from cjs file should be used like this: `enUS.default`. So you can directly import locale from `es/` directory like `import enUS from '@w-sue/design-web-vue/locale/en_US'` to make dev and production have the same behavior.
 
 ### `prefixCls` priority(The former is covered by the latter) {#faq-prefixcls-priority}
 
 1. ConfigProvider.config with prefixCls = prefix-1
 2. ConfigProvider.config with holderRender (wraps ConfigProvider prefix-2)
 3. message.config with prefixCls = prefix-3
+
+## Overlay layers {#overlay-layers}
+
+Layers are allocated by ownership and actual opens, rather than fixed component z-indexes. The global `zIndexPopupBase` defaults to 1000. Within a scope, the first Select, Popover, Tooltip, Dropdown, Picker or menu panel starts at its anchor +100; later panels advance by 1. Nested ordinary panels share that scope. Modal, Drawer, image preview, Tour and fullscreen Spin add 1000 above the current ordinary maximum and establish a new scope.
+
+Example: Select 1100 → Popover 1101 → another panel 1102 → Modal 2102 → its Select 2202 → its next panel 2203 → another Modal 3203. The first Modal in an empty stack starts at 2000.
+
+Page panels remain below Modals. A late page panel continues its page sequence, for example 1103. Existing values remain stable until a lower scope reaches a foreground scope; that scope and its automatically allocated descendants then move upward together.
+
+Message and Notification use an independent top sequence. Panels opened inside their content inherit this priority. Layers register on actual opens and release after exit animations. Closing does not compact other visible layers; an empty stack resets to its baseline. Content updates and alignment neither allocate layers nor remount content.
+
+Explicit `zIndex`, including 0, remains an absolute override and can override automatic priority. Component `zIndexPopup` style tokens are CSS fallbacks, not the final dynamic layer. Custom `getPopupContainer` / `getContainer` targets retain their overflow and CSS stacking-context constraints.
 
 ---
 Title: ContextMenu
@@ -12901,8 +12817,8 @@ Use ContextMenu to show a command menu when the user right-clicks a region or el
 The most basic context menu. The pop-up position follows the right-click coordinates.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -12943,8 +12859,8 @@ The context menu with shortcut.
 ```vue
 <script setup lang="ts">
 import { Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -12996,8 +12912,8 @@ const { token } = theme.useToken()
 The menu has multiple levels.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -13069,8 +12985,8 @@ const { token } = theme.useToken()
 An event will be triggered when you click menu items, in which you can make different operations according to item's key.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { message, theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { message, theme } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -13117,8 +13033,8 @@ const { token } = theme.useToken()
 Customize the context menu via `popupRender`. If you don't need the Menu content, use the Popover component directly.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const items: MenuItemType[] = [
@@ -13182,8 +13098,8 @@ const areaStyle = computed(() => ({
 The default is to close the menu when you click on menu items, this feature can be turned off.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const open = ref(false)
@@ -13243,8 +13159,8 @@ You can customize the [semantic dom](#semantic-dom) style of the ContextMenu by 
 ```vue
 <script setup lang="ts">
 import { LogOut, Settings } from '@lucide/vue'
-import type { ContextMenuProps, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { ContextMenuProps, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const { token } = theme.useToken()
@@ -13478,7 +13394,7 @@ const year = shallowRef()
 Multiple selections. Does not support `showTime` and `picker="time"`.
 ```vue
 <script setup lang="ts">
-import type { DatePickerEmits } from '@sue/design-web-vue/date-picker/generatePicker/generateSinglePicker.tsx'
+import type { DatePickerEmits } from '@w-sue/design-web-vue/date-picker/generatePicker/generateSinglePicker.tsx'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { shallowRef } from 'vue'
@@ -13522,7 +13438,7 @@ const handleChange: DatePickerEmits<Dayjs>['change'] = (date, dateString) => {
 DatePicker will automatically determine whether to show a confirm button according to the `picker` property. You can also set the `needConfirm` property to determine whether to show a confirm button. When `needConfirm` is set, the user must click the confirm button to complete the selection. Otherwise, the selection will be submitted when the picker loses focus or selects a date.
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const handleChange: DatePickerProps<Dayjs, false>['onChange'] = (date, dateString) => {
@@ -13571,7 +13487,7 @@ function handleChange(value: any) {
 We can set the date format by `format`. When `format` is an array, the input box can be entered in any of the valid formats of the array.
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import customParseFormat from 'dayjs/plugin/customParseFormat'
 import { shallowRef } from 'vue'
@@ -13865,7 +13781,7 @@ function handleChange(date: any, dateString: string | string[]) {
 Using `info.from` of `disabledDate` to limit the dynamic date range selection.
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const getYearMonth = (date: Dayjs) => date.year() * 12 + date.month()
@@ -13929,7 +13845,7 @@ const disabled6MonthsDate: DatePickerProps['disabledDate'] = (current, { from, t
 We can set preset ranges to RangePicker to improve user experience. Since `5.8.0`, preset value supports callback function.
 ```vue
 <script setup lang="ts">
-import type { RangePickerProps } from '@sue/design-web-vue'
+import type { RangePickerProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { h } from 'vue'
@@ -14055,7 +13971,7 @@ const size = shallowRef<SizeType>('medium')
 We can customize the rendering of the cells in the calendar by providing a `cellRender` slot to `DatePicker`.
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const highlightStyle = {
@@ -14184,7 +14100,7 @@ Custom menu, external selection panel.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { computed, h, ref, resolveComponent } from 'vue'
@@ -14403,8 +14319,8 @@ function handleRangeOpenChange(nextOpen: boolean) {
 Use `locale` to support special calendar format.
 ```vue
 <script setup lang="ts">
-import en from '@sue/design-web-vue/date-picker/locale/en_US'
-import enUS from '@sue/design-web-vue/locale/en_US'
+import en from '@w-sue/design-web-vue/date-picker/locale/en_US'
+import enUS from '@w-sue/design-web-vue/locale/en_US'
 import dayjs from 'dayjs'
 import buddhistEra from 'dayjs/plugin/buddhistEra'
 import { shallowRef } from 'vue'
@@ -14506,8 +14422,8 @@ Variants of DatePicker, there are four variants: `outlined` `filled` `borderless
 You can customize the [semantic dom](#semantic-dom) style of DatePicker by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { useToken } = theme
 const { token } = useToken()
@@ -14552,7 +14468,7 @@ const stylesFn: DatePickerProps['styles'] = (info) => {
 You can manually specify the position of the popup via `placement`.
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 type PlacementType = DatePickerProps['placement']
@@ -14635,7 +14551,7 @@ If there are special needs (only modifying single component language), Please us
 
 ```vue
 <script setup lang="ts">
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 import dayjs from 'dayjs'
 
 import 'dayjs/locale/zh-cn'
@@ -15390,7 +15306,7 @@ Support SFC mode with full `items` + `contentRender` case.
 You can customize the [semantic dom](#semantic-dom) style of Descriptions by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { DescriptionsProps } from '@sue/design-web-vue'
+import type { DescriptionsProps } from '@w-sue/design-web-vue'
 
 const classes: DescriptionsProps['classes'] = {
   root: 'custom-descriptions-root',
@@ -15458,7 +15374,7 @@ const descriptionsProps: DescriptionsProps = {
 Display of the entire line.
 ```vue
 <script setup lang="ts">
-import type { DescriptionsItemType } from '@sue/design-web-vue'
+import type { DescriptionsItemType } from '@w-sue/design-web-vue'
 
 const items: DescriptionsItemType[] = [
   {
@@ -15725,7 +15641,7 @@ Customize the style of the divider.
 You can customize the [semantic dom](#semantic-dom) style of divider by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { DividerProps } from '@sue/design-web-vue'
+import type { DividerProps } from '@w-sue/design-web-vue'
 
 const classesObject: DividerProps['classes'] = {
   root: 'demo-divider-root',
@@ -15860,7 +15776,7 @@ function showDrawer() {
 Open a regular drawer imperatively with `Drawer.open`, then update and destroy it from the returned instance.
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 function openDrawer() {
   const instance = Drawer.open({
@@ -15892,7 +15808,7 @@ function openDrawer() {
 Use `Drawer.useDrawer` to create a context-aware `contextHolder` and open or update drawers imperatively in a workflow.
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 
@@ -15926,7 +15842,7 @@ function openDrawer() {
 The Drawer can appear from any edge of the screen.
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -15978,7 +15894,7 @@ function onClose() {
 Resizable drawer that allows users to adjust the drawer's width or height by dragging the edge.
 ```vue
 <script setup lang="ts">
-import type { DrawerProps, RadioChangeEvent } from '@sue/design-web-vue'
+import type { DrawerProps, RadioChangeEvent } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -16076,7 +15992,7 @@ function showLoading() {
 Extra actions should be placed at corner of drawer in Sue Design, you can use `extra` prop for that.
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -16143,7 +16059,7 @@ Render in current dom. custom container, check `getContainer`.
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -16680,7 +16596,7 @@ function onChildrenDrawerClose() {
 The default width (or height) of Drawer is `378px`, and there is a preset large size `736px`.
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const open = shallowRef(false)
@@ -16819,8 +16735,8 @@ function onClose() {
 You can customize the [semantic dom](#semantic-dom) style of Drawer by passing objects or functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { DrawerProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { DrawerProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -16927,7 +16843,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | styles | Customize inline style for each semantic structure inside the Drawer component. Supports object or function. | DrawerStylesType | - | - |
 | title | The title for Drawer | VueNode | - | - |
 | open | Whether the Drawer dialog is visible or not, support `v-model:open` | boolean | false | - |
-| zIndex | The `z-index` of the Drawer | number | 1000 | - |
+| zIndex | The `z-index` of the Drawer | number | Dynamic | - |
 
 ### Events
 
@@ -16982,7 +16898,7 @@ Use `Drawer.useDrawer()` when you need to open a Drawer imperatively while still
 
 ```vue
 <script setup lang="ts">
-import { Drawer } from '@sue/design-web-vue'
+import { Drawer } from '@w-sue/design-web-vue'
 
 const [drawer, ContextHolder] = Drawer.useDrawer()
 
@@ -17011,7 +16927,7 @@ function openDrawer() {
 - `destroy`: Close and destroy current drawer.
 - `update`: Update current drawer. Supports object update and functional update.
 
-You can also import `useDrawer` directly from `@sue/design-web-vue`.
+You can also import `useDrawer` directly from `@w-sue/design-web-vue`.
 
 ## Types
 
@@ -17041,6 +16957,8 @@ You can also import `useDrawer` directly from `@sue/design-web-vue`.
 
 ## Semantic DOM {#semantic-dom}
 
+The scrollable Drawer `body` has zero padding by default. Wrap forms, timelines, and detail content in an inner container and apply the host project's spacing token as padding. Full-bleed content can extend to the edges.
+
 <demo src="./demo/_semantic.vue" simplify></demo>
 
 ## Design Token {#design-token}
@@ -17063,7 +16981,7 @@ The most basic dropdown menu.
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Smile } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17117,7 +17035,7 @@ The dropdown menu with shortcut.
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17162,7 +17080,7 @@ const items: MenuItemType[] = [
 Support 6 placements.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17277,7 +17195,7 @@ const href: Record<string, string> = {
 You could display an arrow.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17393,7 +17311,7 @@ Divider and disabled menu item.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17445,7 +17363,7 @@ const href: Record<string, string> = {
 Set `arrow` with `pointAtCenter: true`, the arrow will point to the center of the target element.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17561,7 +17479,7 @@ The default trigger mode is `hover`, you can change it to `click`.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17613,9 +17531,9 @@ An event will be triggered when you click menu items, in which you can make diff
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -17656,9 +17574,9 @@ A button is on the left, and a related functional menu is on the right. You can 
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Ellipsis, User } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -17786,9 +17704,9 @@ Customize the dropdown menu via `popupRender`. If you don't need the Menu conten
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const items: MenuItemType[] = [
@@ -17861,7 +17779,7 @@ The menu has multiple levels.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -17927,7 +17845,7 @@ The default is to close the menu when you click on menu items, this feature can 
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -17980,8 +17898,8 @@ function handleOpenChange(nextOpen: boolean, info: { source: 'trigger' | 'menu' 
 The default trigger mode is `hover`, you can change it to `contextMenu`. The pop-up menu position will follow the right-click position.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -18022,7 +17940,7 @@ A loading indicator can be added to a button by setting the `loading` property.
 ```vue
 <script setup lang="ts">
 import { ChevronDown, Ellipsis } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -18105,7 +18023,7 @@ Configure the `selectable` property in `menu` to enable selectable ability.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -18145,9 +18063,9 @@ You can customize the [semantic dom](#semantic-dom) style of the Dropdown by pas
 ```vue
 <script setup lang="ts">
 import { ChevronDown, LogOut, Settings } from '@lucide/vue'
-import type { DropdownProps, MenuItemType } from '@sue/design-web-vue'
+import type { DropdownProps, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -18930,7 +18848,7 @@ Basic empty state.
 Choose built-in image.
 ```vue
 <script setup lang="ts">
-import { Empty } from '@sue/design-web-vue'
+import { Empty } from '@w-sue/design-web-vue'
 </script>
 
 <template>
@@ -19774,9 +19692,9 @@ You can customize the [semantic dom](#semantic-dom) style of FloatButton by pass
 ```vue
 <script setup lang="ts">
 import { CircleHelp } from '@lucide/vue'
-import type { FloatButtonProps } from '@sue/design-web-vue'
+import type { FloatButtonProps } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -19968,7 +19886,7 @@ URL: https://www.ylib.design/components/form.md
 Basic form usage.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const model = reactive({
@@ -20019,7 +19937,7 @@ const formRef = shallowRef<FormInstance>()
 Interact with form fields through form instance methods.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -20321,7 +20239,7 @@ Display required mark styles.
 ```vue
 <script setup lang="ts">
 import { Info } from '@lucide/vue'
-import type { FormProps } from '@sue/design-web-vue'
+import type { FormProps } from '@w-sue/design-web-vue'
 
 import { h, reactive } from 'vue'
 
@@ -20502,8 +20420,8 @@ const model = reactive({
 Use warningOnly rules without blocking submit.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
-import { message } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -20629,8 +20547,8 @@ const model = reactive({
 Validate only without triggering UI status updates.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
-import { message } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -21126,7 +21044,7 @@ Customized form controls.
 ```vue
 <script setup lang="ts">
 import type { PropType } from 'vue'
-import { InputNumber, Select } from '@sue/design-web-vue'
+import { InputNumber, Select } from '@w-sue/design-web-vue'
 import { defineComponent, h, reactive, ref, watch } from 'vue'
 
 type Currency = 'rmb' | 'dollar'
@@ -21265,7 +21183,7 @@ Coordinate data between multiple forms.
 ```vue
 <script setup lang="ts">
 import { Smile, User } from '@lucide/vue'
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 
 import { reactive, ref, shallowRef } from 'vue'
 
@@ -21469,7 +21387,7 @@ function handleFinish(values: any) {
 Registration form example.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { computed, reactive, ref, shallowRef, watch } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -21702,7 +21620,7 @@ Advanced search form with expand/collapse.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 
 import { computed, reactive, ref, shallowRef } from 'vue'
 
@@ -21790,7 +21708,7 @@ function handleReset() {
 Use form inside modal.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, ref, shallowRef } from 'vue'
 
 interface Values {
@@ -22051,7 +21969,7 @@ import { Smile } from '@lucide/vue'
 Toggle validation rules dynamically.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, ref, shallowRef, watch } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -22113,7 +22031,7 @@ async function handleCheck() {
 Validate fields based on other field values.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef, watch } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -22223,7 +22141,7 @@ function handleFinish(values: any) {
 When validation fails or manually scroll to the error field.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const formRef = shallowRef<FormInstance>()
@@ -22421,7 +22339,7 @@ function handleFinish(values: any) {
 You can customize the [semantic dom](#semantic-dom) style of Form by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { FormProps } from '@sue/design-web-vue'
+import type { FormProps } from '@w-sue/design-web-vue'
 import { reactive } from 'vue'
 
 const classes = {
@@ -22781,7 +22699,7 @@ Vue event names omit the React `on` prefix. For example, React `onValuesChange` 
 ### Methods {#form-methods}
 
 ```ts
-import { FormInstance } from '@sue/design-web-vue'
+import { FormInstance } from '@w-sue/design-web-vue'
 
 const formRef = ref<FormInstance>()
 ```
@@ -22955,6 +22873,13 @@ See [Customize Theme](/docs/vue/customize-theme) to learn how to use Design Toke
 Title: Grid
 URL: https://www.ylib.design/components/grid.md
 ---
+
+## When To Use
+
+- Use Grid's `Row` and `Col` for a responsive 24-column layout. See Basic Grid.
+- Use gutter, offset, order, and flex alignment to control spacing and ordering. See Grid Gutter, Column offset, Grid sort, Typesetting, and Alignment.
+- Use responsive Grid props or `useBreakpoint` when the layout changes across breakpoints. See Responsive, More responsive, Flex Responsive, and useBreakpoint Hook.
+- Use Flex for simple one-dimensional alignment without column spans.
 
 ## Design concept
 
@@ -23773,7 +23698,7 @@ const rowCodeSingle = computed(() => {
 Use the `useBreakpoint` hook to build personalized layouts. `xs` only takes effect when the screen matches the minimum width.
 ```vue
 <script setup lang="ts">
-import { useBreakpoint } from '@sue/design-web-vue'
+import { useBreakpoint } from '@w-sue/design-web-vue'
 import { computed } from 'vue'
 
 const screens = useBreakpoint()
@@ -24993,7 +24918,7 @@ function handleFocus(options: unknown) {
 You can customize the [semantic dom](#semantic-input) style of Input by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { InputOTPProps, InputPasswordProps, InputProps, InputSearchProps, TextAreaProps } from '@sue/design-web-vue'
+import type { InputOTPProps, InputPasswordProps, InputProps, InputSearchProps, TextAreaProps } from '@w-sue/design-web-vue'
 
 const classes: InputProps['classes'] = {
   root: 'effect',
@@ -25370,7 +25295,7 @@ const value = ref(1)
 Display value within it's situation with `formatter`, and we usually use `parser` at the same time.
 ```vue
 <script setup lang="ts">
-import type { InputNumberProps } from '@sue/design-web-vue'
+import type { InputNumberProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 function onChange(value: number | null) {
@@ -25613,7 +25538,7 @@ function handleFocus(options: unknown) {
 You can customize the [semantic dom](#semantic-dom) style of the InputNumber by passing objects/functions through
 ```vue
 <script setup lang="ts">
-import type { InputNumberProps } from '@sue/design-web-vue'
+import type { InputNumberProps } from '@w-sue/design-web-vue'
 
 const shardStyle = {
   root: 'shard',
@@ -25723,6 +25648,13 @@ See [Customize Theme](/docs/vue/customize-theme) to learn how to use Design Toke
 Title: Layout
 URL: https://www.ylib.design/components/layout.md
 ---
+
+## When To Use
+
+- Use `Layout` to compose the page shell with `Header`, `Sider`, `Content`, and `Footer`. See Basic Structure.
+- For common application shells, see Header-Content-Footer, Sider, Header-Sider, and Header Sider 2.
+- For navigation behavior, see Responsive, Fixed Header, Fixed Sider, and Custom trigger.
+- Use Grid or Flex to arrange page content inside the Layout shell.
 
 ## Specification
 
@@ -25891,8 +25823,8 @@ Generally, the mainnav is placed at the top of the page, and includes the logo, 
 Top-bottom structure is conformed with the top-bottom viewing habit, it's a classical navigation pattern of websites. This pattern demonstrates efficiency in the main workarea, while using some vertical space. And because the horizontal space of the navigation is limited, this pattern is not suitable for cases when the first level navigation contains many elements or links.
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -25981,9 +25913,9 @@ Both the top navigation and the sidebar, commonly used in documentation site.
 ```vue
 <script setup lang="ts">
 import { Bell, Laptop, User } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -26107,9 +26039,9 @@ Both the top navigation and the sidebar, commonly used in application site.
 ```vue
 <script setup lang="ts">
 import { Bell, Laptop, User } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -26227,9 +26159,9 @@ The level of the aside navigation is scalable. The first, second, and third leve
 ```vue
 <script setup lang="ts">
 import { ChartPie, ChevronLeft, ChevronRight, File, Monitor, User, Users } from '@lucide/vue'
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -26343,9 +26275,9 @@ If you want to use a customized trigger, you can hide the default one.
 ```vue
 <script setup lang="ts">
 import { PanelLeftClose, PanelLeftOpen, Upload as UploadIcon, User, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -26428,9 +26360,9 @@ a-layout-sider supports responsive layout.
 ```vue
 <script setup lang="ts">
 import { Menu as MenuIcon, Upload as UploadIcon, User, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -26521,8 +26453,8 @@ function handleCollapse(collapsed: boolean, type: string) {
 Sticky Header is generally used to fix the top navigation to facilitate page switching.
 ```vue
 <script setup lang="ts">
-import type { BreadcrumbItemType, MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { BreadcrumbItemType, MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -26615,9 +26547,9 @@ When dealing with long content, a sticky sider can provide a better user experie
 ```vue
 <script setup lang="ts">
 import { ChartColumn, Cloud, LayoutGrid, Store, Upload as UploadIcon, User, Users, Video } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const year = new Date().getFullYear()
@@ -26902,7 +26834,7 @@ Dynamically add and remove items. The `layoutChange` event provides column infor
 <script setup lang="ts">
 
 import { X } from '@lucide/vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -26988,7 +26920,7 @@ function handleLayoutChange(sortedItems: ItemType[]) {
 Customize semantic structure styles and class names. Supports both object and function forms.
 ```vue
 <script setup lang="ts">
-import type { MasonryProps } from '@sue/design-web-vue'
+import type { MasonryProps } from '@w-sue/design-web-vue'
 
 interface MasonryItemType<T = any> {
   key: string
@@ -27102,7 +27034,7 @@ const stylesFn: MasonryProps['styles'] = (info) => {
 When `fresh` is enabled, the masonry will continuously monitor size changes of child items and automatically re-layout. Click on cards to change their height.
 ```vue
 <script setup lang="ts">
-import { Card } from '@sue/design-web-vue'
+import { Card } from '@w-sue/design-web-vue'
 import { defineComponent, h, ref } from 'vue'
 
 const RandomHeightCard = defineComponent({
@@ -27244,7 +27176,7 @@ When you need to mention someone or something.
 Basic usage.
 ```vue
 <script setup lang="ts">
-import type { MentionsOptionProps } from '@sue/design-web-vue'
+import type { MentionsOptionProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const value = ref<string>('@afc163')
@@ -27307,7 +27239,7 @@ Variants of Mentions, there are four variants: `outlined` `filled` `borderless` 
 async.
 ```vue
 <script setup lang="ts">
-import type { MentionsOptionProps } from '@sue/design-web-vue'
+import type { MentionsOptionProps } from '@w-sue/design-web-vue'
 import { debounce } from 'es-toolkit'
 import { computed, shallowRef } from 'vue'
 
@@ -27410,8 +27342,8 @@ function handleSearch(search: string) {
 Controlled mode, for example, to work with `Form`.
 ```vue
 <script setup lang="ts">
-import type { FormInstance } from '@sue/design-web-vue'
-import { Mentions } from '@sue/design-web-vue'
+import type { FormInstance } from '@w-sue/design-web-vue'
+import { Mentions } from '@w-sue/design-web-vue'
 import { reactive, shallowRef } from 'vue'
 
 const model = reactive({
@@ -27493,7 +27425,7 @@ async function checkMention(_rule: any, value: string) {
 Customize Trigger Token by `prefix` props. Default to `@`, `Array<string>` also supported.
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits } from '@sue/design-web-vue'
+import type { MentionsEmits } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const mockData = {
@@ -27533,7 +27465,7 @@ const options = computed(() => {
 Configure `disabled` and `readOnly`.
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = ['afc163', 'zombiej', 'yesmeck'].map(value => ({
   value,
@@ -27563,7 +27495,7 @@ const options: MentionsProps['options'] = ['afc163', 'zombiej', 'yesmeck'].map(v
 Change the suggestions placement.
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -27611,7 +27543,7 @@ const customAllowClear = {
 Height autoSize.
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -27637,7 +27569,7 @@ const options: MentionsProps['options'] = [
 Add status to Mentions with `status`, which could be `error` or `warning`.
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits, MentionsProps } from '@sue/design-web-vue'
+import type { MentionsEmits, MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -27686,7 +27618,7 @@ const handleSelect: MentionsEmits['select'] = (option) => {
 You can customize the [semantic dom](#semantic-dom) style of Mentions by passing objects/functions through `classes` and `styles`. For example, set the textarea to be resizable.
 ```vue
 <script setup lang="ts">
-import type { MentionsProps } from '@sue/design-web-vue'
+import type { MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   { value: 'afc163', label: 'afc163' },
@@ -27753,7 +27685,7 @@ const stylesFn: MentionsProps['styles'] = ({ props }) => {
 autoSize debug
 ```vue
 <script setup lang="ts">
-import type { MentionsEmits, MentionsProps } from '@sue/design-web-vue'
+import type { MentionsEmits, MentionsProps } from '@w-sue/design-web-vue'
 
 const options: MentionsProps['options'] = [
   {
@@ -27869,7 +27801,7 @@ Horizontal top navigation menu.
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -27944,7 +27876,7 @@ Vertical menu with inline submenus.
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -28041,7 +27973,7 @@ Here is [a complete demo](/components/layout/#layout-demo-side) with sider layou
 ```vue
 <script setup lang="ts">
 import { Box, ChartPie, LayoutGrid, Mail, Monitor, PanelLeftClose, PanelLeftOpen } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -28112,7 +28044,7 @@ Click the menu and you will see that all the other menus gets collapsed to keep 
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -28225,7 +28157,7 @@ Submenus open as pop-ups.
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 function onClick(e: any) {
   console.log('click', e)
@@ -28302,7 +28234,7 @@ There are two built-in themes: `light` and `dark`. The default value is `light`.
 ```vue
 <script setup lang="ts">
 import { LayoutGrid, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -28386,7 +28318,7 @@ You can config SubMenu theme with `theme` prop to enable different theme color e
 ```vue
 <script setup lang="ts">
 import { Mail } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 
@@ -28446,7 +28378,7 @@ Show the dynamic switching mode (between `inline` and `vertical`).
 ```vue
 <script setup lang="ts">
 import { Calendar as CalendarIcon, LayoutGrid, Link as LinkIcon, Mail, Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -28692,7 +28624,7 @@ Customize menu item rendering with `labelRender`, `extraRender`, and `iconRender
 ```vue
 <script setup lang="ts">
 import { Clock } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {
@@ -28818,7 +28750,7 @@ const items: MenuItemType[] = [
 You can customize the [semantic dom](#semantic-dom) style of Menu by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType, MenuProps } from '@sue/design-web-vue'
+import type { MenuItemType, MenuProps } from '@w-sue/design-web-vue'
 import { useCssModule } from 'vue'
 
 const moduleStyles = useCssModule()
@@ -28887,8 +28819,8 @@ const stylesFn: MenuProps['styles'] = (info) => {
 Use the `popupRender` prop to customize submenu popup rendering.
 ```vue
 <script setup lang="ts">
-import type { MenuItemType, MenuProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType, MenuProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { computed, h } from 'vue'
 
 const { token } = theme.useToken()
@@ -29205,7 +29137,7 @@ URL: https://www.ylib.design/components/message.md
 Use `message.useMessage` to get `contextHolder` with context accessible issue. Please note that, we recommend to use top level registration instead of `message` static method, because static method cannot consume context, and ConfigProvider data will not work.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -29225,7 +29157,7 @@ function info() {
 Messages of success, error and warning types.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -29270,7 +29202,7 @@ function warning() {
 Customize message display duration from default `3s` to `10s`.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -29294,7 +29226,7 @@ function success() {
 Display a global loading indicator, which is dismissed by itself asynchronously.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 function success() {
@@ -29319,7 +29251,7 @@ function success() {
 `message` provides a promise interface for `onClose`. The above example will display a new message when the old message is about to close.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 function success() {
@@ -29346,7 +29278,7 @@ function success() {
 The `style` and `class` are available to customize Message.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -29374,7 +29306,7 @@ You can customize the [semantic dom](#semantic-dom) style of messages by passing
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -29448,7 +29380,7 @@ function showFunctionStyle() {
 Update message content with unique `key`.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const key = 'updatable'
 
@@ -29481,7 +29413,7 @@ function openMessage() {
 Static methods cannot consume Context provided by `ConfigProvider`. When enable `layer`, they may also cause style errors. Please use hooks version or `App` provided instance first.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 function info() {
   message.info('This is an info message')
@@ -29588,7 +29520,7 @@ Calling `message` methods will render a new instance which does not inherit the 
 
 ```vue
 <script setup>
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = message.useMessage()
 </script>
@@ -29605,9 +29537,9 @@ const [api, ContextHolder] = message.useMessage()
 If you still need to use static methods and want them to read `locale`, `theme`, or other ConfigProvider settings, configure a global `holderRender` once:
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>
@@ -29666,7 +29598,7 @@ const open = shallowRef(false)
 Open a regular modal imperatively with `Modal.open`, then update and destroy it from the returned instance.
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 
 function openModal() {
   const instance = Modal.open({
@@ -29746,7 +29678,7 @@ function handleCancel() {
 mask effect.
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 
 const modalConfig = {
   title: 'Title',
@@ -29824,7 +29756,7 @@ function showLoading() {
 Customize the `Modal.confirm` footer render function to extend the default confirmation buttons.
 ```vue
 <script setup lang="ts">
-import { Button, Modal } from '@sue/design-web-vue'
+import { Button, Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 function handleConfirm() {
@@ -29853,7 +29785,7 @@ Use `Modal.useModal` to get `contextHolder` with context accessible issue. Only 
 ```vue
 <script setup lang="ts">
 import type { InjectionKey, Ref } from 'vue'
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { computed, defineComponent, h, inject, provide, ref } from 'vue'
 
 const [modal, ContextModal] = Modal.useModal()
@@ -29978,7 +29910,7 @@ function hideModal() {
 Manually updating and destroying a modal through instance.
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 
 const [modal, ContextHolder] = Modal.useModal()
 function countDown() {
@@ -30143,7 +30075,7 @@ const openResponsive = ref(false)
 Static methods cannot consume Context provided by ConfigProvider. When enable `layer`, they may also cause style errors. Please use hooks version or `App` provided instance first.
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 function info() {
@@ -30201,7 +30133,7 @@ Use `confirm()` to show a confirmation modal dialog. Let onCancel/onOk function 
 <script setup lang="ts">
 
 import { CircleAlert } from '@lucide/vue'
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const confirm = Modal.confirm
@@ -30294,7 +30226,7 @@ function showPropsConfirm() {
 <script setup lang="ts">
 
 import { CircleAlert } from '@lucide/vue'
-import { Button, Modal } from '@sue/design-web-vue'
+import { Button, Modal } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const confirm = Modal.confirm
@@ -30335,7 +30267,7 @@ function showConfirm() {
 You can customize the [semantic dom](#semantic-dom) style of Modal by passing objects or functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { ModalProps } from '@sue/design-web-vue'
+import type { ModalProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const modalOpen = ref(false)
@@ -30489,7 +30421,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | width | Width of the modal dialog | string \| number \| Partial<Record<Breakpoint, string \| number>> | 520 | - |
 | wrapClassName | The class name of the container of the modal dialog | string | - | - |
 | wrapProps | Wrapper element props | Record<string, any> | - | - |
-| zIndex | The `z-index` of the Modal | number | 1000 | - |
+| zIndex | The `z-index` of the Modal | number | Dynamic | - |
 
 ### Events {#events}
 
@@ -30574,7 +30506,7 @@ The items listed above are all functions, expecting a settings object as paramet
 | type | Dialog type | `info` \| `success` \| `error` \| `warn` \| `warning` \| `confirm` | `confirm` | - |
 | width | Width of the modal dialog | string \| number | 416 | - |
 | wrapClassName | The class name of the container of the modal dialog | string | - | - |
-| zIndex | The `z-index` of the Modal | number | 1000 | - |
+| zIndex | The `z-index` of the Modal | number | Dynamic | - |
 | onCancel | Click to onCancel callback, the parameter is the closing function | (close?: () => void) => void | - | - |
 | onOk | Click to onOk callback, the parameter is the closing function | (close?: () => void) => void | - | - |
 
@@ -30623,7 +30555,7 @@ When you need using Context, you can use `contextHolder` which created by `Modal
 
 ```vue
 <script setup lang="ts">
-import { Modal } from '@sue/design-web-vue'
+import { Modal } from '@w-sue/design-web-vue'
 import { onMounted } from 'vue'
 
 const [modal, ContextHolder] = Modal.useModal()
@@ -30672,9 +30604,9 @@ Modal static methods create an instance without context connection. When you nee
 If you still need to use `Modal.xxx` static methods and want them to read `locale`, `theme`, or other ConfigProvider settings, configure a global `holderRender` once:
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>
@@ -30707,7 +30639,7 @@ Use `notification.useNotification` to get `contextHolder` with context accessibl
 <script setup lang="ts">
 
 import { Radius } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { defineComponent, h, inject, provide, reactive } from 'vue'
 
 const ContextKey = Symbol('notification-context')
@@ -30773,7 +30705,7 @@ function openNotification(placement: NotificationPlacement) {
 `Duration` can be used to specify how long the notification stays open. After the duration time elapses, the notification closes automatically. If not specified, default value is 4.5 seconds. If you set the value to 0, the notification box will never close automatically.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -30798,7 +30730,7 @@ function openNotification() {
 A notification box with a icon at the left side.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -30835,7 +30767,7 @@ function openNotificationWithIcon(type: NotificationType) {
 To customize the style or font of the close button.
 ```vue
 <script setup lang="ts">
-import { Button, notification, Space } from '@sue/design-web-vue'
+import { Button, notification, Space } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const [api, ContextHolder] = notification.useNotification()
@@ -30895,7 +30827,7 @@ The icon can be customized to any VueNode.
 <script setup lang="ts">
 
 import { Smile } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const [api, ContextHolder] = notification.useNotification()
@@ -30923,7 +30855,7 @@ A notification box can appear from the `top` `bottom` `topLeft` `topRight` `bott
 <script lang="ts" setup>
 
 import { PanelBottom, PanelTop, Radius } from '@lucide/vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -30988,7 +30920,7 @@ function openNotification(placement: string) {
 The style and class are available to customize Notification.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -31016,7 +30948,7 @@ function openNotification() {
 Update content with a unique key.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const key = 'updatable'
 
@@ -31050,7 +30982,7 @@ function openNotification() {
 Stack configuration, enabled by default. More than 3 notifications will be automatically stacked, and could be changed by `threshold`.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 const enabled = ref(true)
@@ -31117,7 +31049,7 @@ function updateThreshold(value: number | null) {
 Show progress bar for auto-closing notification.
 ```vue
 <script lang="ts" setup>
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -31148,7 +31080,7 @@ function openNotification(pauseOnHover: boolean) {
 Static methods cannot consume Context provided by `ConfigProvider`. When enable `layer`, they may also cause style errors. Please use hooks version or `App` provided instance first.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 function openNotification() {
   notification.open({
@@ -31171,7 +31103,7 @@ function openNotification() {
 Customize the progress bar color by configuring the component token.
 ```vue
 <script setup lang="ts">
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const COLOR_BG = 'linear-gradient(135deg, #6253e1, #04befe)'
 
@@ -31220,7 +31152,7 @@ You can customize the [semantic dom](#semantic-dom) style of Notification by pas
 ```vue
 <script setup lang="ts">
 import type { CSSProperties } from 'vue'
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 
@@ -31418,7 +31350,7 @@ Calling `notification` methods will render a new instance which does not inherit
 
 ```vue
 <script setup>
-import { notification } from '@sue/design-web-vue'
+import { notification } from '@w-sue/design-web-vue'
 
 const [api, ContextHolder] = notification.useNotification()
 </script>
@@ -31435,9 +31367,9 @@ const [api, ContextHolder] = notification.useNotification()
 If you still need to use static methods and want them to read `locale`, `theme`, or other ConfigProvider settings, configure a global `holderRender` once:
 
 ```ts
-import { App, ConfigProvider } from '@sue/design-web-vue'
+import { App, ConfigProvider } from '@w-sue/design-web-vue'
 import { h } from 'vue'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 
 ConfigProvider.config({
   holderRender: children =>
@@ -31494,7 +31426,7 @@ More pages.
 Change `pageSize`.
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web-vue'
+import type { PaginationEmits } from '@w-sue/design-web-vue'
 
 const handleShowSizeChange: PaginationEmits['showSizeChange'] = (current, pageSize) => {
   console.log(current, pageSize)
@@ -31523,7 +31455,7 @@ const handleShowSizeChange: PaginationEmits['showSizeChange'] = (current, pageSi
 Jump to a page directly.
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web-vue'
+import type { PaginationEmits } from '@w-sue/design-web-vue'
 
 const handleChange: PaginationEmits['change'] = (pageNumber) => {
   console.log('Page: ', pageNumber)
@@ -31552,7 +31484,7 @@ const handleChange: PaginationEmits['change'] = (pageNumber) => {
 Mini size pagination.
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 </script>
@@ -31588,7 +31520,7 @@ Simple mode.
 Controlled page number.
 ```vue
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web-vue'
+import type { PaginationEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const current = ref(3)
@@ -31607,7 +31539,7 @@ const handleChange: PaginationEmits['change'] = (page) => {
 You can show the total number of data by setting `showTotal`.
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 const showRangeTotal: PaginationProps['showTotal'] = (total, range) => `${range[0]}-${range[1]} of ${total} items`
@@ -31634,7 +31566,7 @@ const showRangeTotal: PaginationProps['showTotal'] = (total, range) => `${range[
 Show all configured prop.
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 
 const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 </script>
@@ -31652,7 +31584,7 @@ const showTotal: PaginationProps['showTotal'] = total => `Total ${total} items`
 Use text link for prev and next button.
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const itemRender: PaginationProps['itemRender'] = (_, type, originalElement) => {
@@ -31674,7 +31606,7 @@ const itemRender: PaginationProps['itemRender'] = (_, type, originalElement) => 
 You can customize the [semantic dom](#semantic-dom) style of Pagination by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { PaginationProps } from '@sue/design-web-vue'
+import type { PaginationProps } from '@w-sue/design-web-vue'
 import { useCssModule } from 'vue'
 
 const moduleStyles = useCssModule()
@@ -31805,7 +31737,7 @@ The difference with the `confirm` modal dialog is that it's more lightweight tha
 The basic example supports the title and description props of confirmation.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -32020,7 +31952,7 @@ onMounted(() => {
 Make it pop up under some conditions.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
@@ -32170,7 +32102,7 @@ function handleOpenChange() {
 You can customize the [semantic dom](#semantic-dom) style of Popconfirm by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { PopconfirmProps } from '@sue/design-web-vue'
+import type { PopconfirmProps } from '@w-sue/design-web-vue'
 
 const classes: PopconfirmProps['classes'] = {
   container: 'demo-popconfirm-container',
@@ -32441,7 +32373,7 @@ const buttonWidth = 80
 Hide arrow by `arrow`.
 ```vue
 <script setup lang="ts">
-import type { PopoverProps } from '@sue/design-web-vue'
+import type { PopoverProps } from '@w-sue/design-web-vue'
 import { computed, h, shallowRef } from 'vue'
 
 const buttonWidth = shallowRef(80)
@@ -32636,8 +32568,8 @@ function handleClickChange(value: boolean) {
 You can customize the [semantic dom](#semantic-dom) style of Popover by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { PopoverProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { PopoverProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -32887,7 +32819,7 @@ You can set a custom text by setting the `format` prop.
 By setting `type="dashboard"`, you can get a dashboard style of progress easily.
 ```vue
 <script setup lang="ts">
-import type { ProgressProps } from '@sue/design-web-vue'
+import type { ProgressProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type GapPlacement = NonNullable<ProgressProps['gapPlacement']>
@@ -33109,7 +33041,7 @@ Change the position of the progress value, you can use `percentPosition` to adju
 You can customize the [semantic dom](#semantic-dom) style of Progress by passing objects or functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { ProgressProps } from '@sue/design-web-vue'
+import type { ProgressProps } from '@w-sue/design-web-vue'
 
 const classes: ProgressProps['classes'] = {
   root: 'demo-progress-root',
@@ -33247,7 +33179,7 @@ Used when the text needs to be converted into a QR Code.
 <demo src="./demo/download.vue">Download QRCode</demo>
 <demo src="./demo/errorLevel.vue">Error Level</demo>
 <demo src="./demo/Popover.vue">Advanced Usage</demo>
-<!-- <demo src="./demo/style-class.vue" version="6.0.0">Custom semantic dom styling</demo> -->
+<!-- -->
 
 ## API
 
@@ -33401,7 +33333,7 @@ A group of radio components.
 ```vue
 <script setup lang="ts">
 import { ChartColumn, ChartLine, ChartPie, ChartScatter } from '@lucide/vue'
-import type { RadioOptionType } from '@sue/design-web-vue'
+import type { RadioOptionType } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -33478,7 +33410,7 @@ const val = shallowRef(1)
 The `block` property will make a Radio.Group fit to its parent width.
 ```vue
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web-vue'
+import type { CheckboxOptionType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const options: CheckboxOptionType[] = [
@@ -33512,7 +33444,7 @@ const value = shallowRef('Apple')
 Render radios by configuring `options`. Radio type can also be set through the `optionType` parameter.
 ```vue
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web-vue'
+import type { CheckboxOptionType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const plainOptions = ['Apple', 'Pear', 'Orange']
@@ -33603,7 +33535,7 @@ const value = shallowRef('a')
 Passing the `name` property to all `input[type="radio"]` that are in the same Radio.Group. It is usually used to let the browser see your Radio.Group as a real "group" and keep the default behavior. For example, using left/right keyboard arrow to change your selection that in the same Radio.Group.
 ```vue
 <script setup lang="ts">
-import type { CheckboxOptionType } from '@sue/design-web-vue'
+import type { CheckboxOptionType } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const options: CheckboxOptionType[] = [
@@ -33841,7 +33773,7 @@ const val = ref(2.5)
 Add copywriting in rate components.
 ```vue
 <script setup lang="ts">
-import type { RateProps } from '@sue/design-web-vue'
+import type { RateProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 function getDescTitle(value: number, desc: RateProps['tooltips']) {
@@ -34382,7 +34314,7 @@ You can customize the [semantic dom](#semantic-dom) style of Segmented by passin
 ```vue
 <script setup lang="ts">
 import { Cloud, Rocket, Zap } from '@lucide/vue'
-import type { SegmentedProps } from '@sue/design-web-vue'
+import type { SegmentedProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -34517,6 +34449,8 @@ URL: https://www.ylib.design/components/select.md
 - A dropdown menu for displaying choices - an elegant alternative to the native `<select>` element.
 - Utilizing [Radio](/components/radio) is recommended when there are fewer total options (less than 5).
 - You probably need [AutoComplete](/components/auto-complete) if you're looking for an input box that can be typed or selected.
+
+- Use native `<select>` for simple single selection, especially when the system picker is useful. Use Sue `Select` for search, multiple selection, custom options, or a shared popup experience. Option count helps decide whether to display choices inline.
 
 ## Examples {#examples}
 
@@ -35531,7 +35465,7 @@ const value1 = shallowRef(['a10', 'c12', 'h17', 'j19'])
 Select use [virtual scroll] which get better performance, turn off it by setting `:virtual="false"`.
 ```vue
 <script setup lang="ts">
-import type { SelectProps } from '@sue/design-web-vue'
+import type { SelectProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const options: SelectProps['options'] = []
@@ -36828,7 +36762,7 @@ Vertical spacing between adjacent components.
 Customize space size.
 ```vue
 <script setup lang="ts">
-import type { SizeType } from '@sue/design-web-vue'
+import type { SizeType } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const size = ref<SizeType | 'customize'>('small')
@@ -37426,7 +37360,7 @@ Vertical compact button group.
 Customize semantic structure styles and class names. Supports both object and function forms.
 ```vue
 <script setup lang="ts">
-import type { SpaceProps } from '@sue/design-web-vue'
+import type { SpaceProps } from '@w-sue/design-web-vue'
 
 const classNamesObject: SpaceProps['classes'] = {
   root: 'demo-space-root',
@@ -37752,7 +37686,7 @@ onUnmounted(() => {
 You can customize the [semantic dom](#semantic-dom) style of Spin by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { SpinProps } from '@sue/design-web-vue'
+import type { SpinProps } from '@w-sue/design-web-vue'
 
 const classes: SpinProps['classes'] = {
   root: 'demo-spin-root',
@@ -38395,7 +38329,7 @@ function handleDoubleClick() {
 Customize semantic structure styles and class names. Supports both object and function forms.
 ```vue
 <script setup lang="ts">
-import type { SplitterProps } from '@sue/design-web-vue'
+import type { SplitterProps } from '@w-sue/design-web-vue'
 
 const stylesObject: SplitterProps['styles'] = {
   root: { backgroundColor: '#fffbe6' },
@@ -38471,6 +38405,10 @@ const stylesFn: SplitterProps['styles'] = ({ props }) => {
 </style>
 ```
 
+## Keyboard and screen readers
+
+Tab focuses a resizable separator. Arrow keys move it by 1% of the container. Shift increases the step to 10%. The separator controls the preceding logical panel. Pass `id` to reuse a panel ID or let Splitter generate one. Use `draggerAccessibility({ index, value, min, max })` to return an accessible name, a heading ID, or value text. The index starts at zero and values describe the panel as a percentage of the container.
+
 ## API
 
 Common props ref：[Common props](/docs/vue/common-props)
@@ -38484,6 +38422,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | classes | Customize class for each semantic structure inside the component. Supports object or function | Record&lt;[SemanticDOM](#semantic-dom), string&gt; \| (info: &#123; props &#125;) =&gt; Record&lt;[SemanticDOM](#semantic-dom), string&gt; | - | - |
 | collapsibleIcon | Custom collapsible icon | &#123; start?: VueNode; end?: VueNode &#125; | - | 6.0.0 |
 | draggerIcon | Custom dragger icon | VueNode | - | 6.0.0 |
+| draggerAccessibility | Accessible name and value text for each separator | `SplitterDraggerAccessibility` | - | - |
 | lazy | Lazy rendering mode | boolean | false | 5.23.0 |
 | orientation | Layout direction | `vertical` \| `horizontal` | `horizontal` | - |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function | Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; \| (info: &#123; props &#125;) =&gt; Record&lt;[SemanticDOM](#semantic-dom), CSSProperties&gt; | - | - |
@@ -38515,6 +38454,7 @@ Common props ref：[Common props](/docs/vue/common-props)
 | collapsible | Enable collapsible | boolean \| &#123; start?: boolean; end?: boolean; showCollapsibleIcon?: boolean \| 'auto' &#125; | false | 5.28.0 |
 | defaultSize | Initial panel size, supports px and percentage | number \| string | - | - |
 | max | Maximum threshold, supports px and percentage | number \| string | - | - |
+| id | Panel element ID | `string` | - | - |
 | min | Minimum threshold, supports px and percentage | number \| string | - | - |
 | resizable | Whether to enable resize | boolean | true | - |
 | size | Controlled panel size, supports px and percentage | number \| string | - | - |
@@ -38674,7 +38614,7 @@ You can customize the [semantic dom](#semantic-dom) style of the Statistic by pa
 ```vue
 <script setup lang="ts">
 import { ArrowDown, ArrowUp } from '@lucide/vue'
-import type { StatisticProps } from '@sue/design-web-vue'
+import type { StatisticProps } from '@w-sue/design-web-vue'
 
 const classes = {
   root: 'custom-statistic-root',
@@ -38953,7 +38893,7 @@ const theme = {
 You can customize the [semantic dom](#semantic-dom) style of Switch by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -39125,7 +39065,7 @@ const columns = [
 Simple table with actions.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 interface DataType {
@@ -39222,7 +39162,7 @@ function tagColor(tag: string) {
 Add border, title and footer for table.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -39254,7 +39194,7 @@ This example shows how to fetch and present data from a remote server, and how t
 Setting `rowSelection.preserveSelectedRowKeys` to keep the `key` when enable selection.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { reactive, ref } from 'vue'
 
 interface DataType {
@@ -39328,7 +39268,7 @@ fetchData()
 Table pagination settings.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type TablePagination = NonNullable<Exclude<TableProps['pagination'], boolean>>
@@ -39453,7 +39393,7 @@ There are two compacted table sizes: `medium` and `small`. The `small` size is u
 <style>#table-demo-size h4 { margin-bottom: 16px; }</style>
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -39486,7 +39426,7 @@ const dataSource: DataType[] = [
 For long table，need to scroll to view the header and scroll bar，then you can now set the fixed header and scroll bar to follow the page.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -39577,7 +39517,7 @@ Display large amounts of data in scrollable view.
 > Specify width of columns if header and cell do not align properly. If specified width is not working or have gutter between columns, please try to leave one column at least without width to fit fluid layout, or make sure no [long word to break table layout].
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -39617,7 +39557,7 @@ To fix some columns and scroll inside other columns, and you must set `scroll.x`
 > A fixed value which is greater than table width for `scroll.x` is recommended. The sum of unfixed columns should not greater than `scroll.x`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -39681,7 +39621,7 @@ A Solution for displaying large amounts of data with long columns.
 > A fixed value which is greater than table width for `scroll.x` is recommended. The sum of unfixed columns should not greater than `scroll.x`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -39742,7 +39682,7 @@ const dataSource = Array.from({ length: 100 }).map<DataType>((_, i) => ({
 Fixed column only when scroll some distance, and scroll to stack other columns. Recommend use with `bordered`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -39805,7 +39745,7 @@ const dataSource: DataType[] = [
 There are two compacted table sizes: `medium` and `small`. The `small` size is used in Modals only.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -39843,7 +39783,7 @@ const dataSource: DataType[] = Array.from({ length: 200 }).map((_, key) => ({
 Responsive columns.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -39877,7 +39817,7 @@ const dataSource: DataType[] = [
 Group table head with `columns[n].children`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -39992,7 +39932,7 @@ Table column title supports `colSpan` that set in `column`.
 Table cell supports `colSpan` and `rowSpan` that set in onCell return object. When each of them is set to `0`, the cell will not be rendered.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 interface DataType {
@@ -40112,7 +40052,7 @@ const dataSource: DataType[] = [
 Set summary content by `summary` prop. Sync column fixed status with `Table.Summary.Cell`. You can fixed it by set `Table.Summary` `fixed` prop(since `4.16.0`).
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -40227,7 +40167,7 @@ const fixedDataSource = Array.from({ length: 20 }).map<FixedDataType>((_, i) => 
 Custom empty status.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 const columns: TableProps['columns'] = [
   { title: 'Name', dataIndex: 'name', key: 'name' },
@@ -40252,7 +40192,7 @@ Add the `boolean` type parameter `closeDropdown` to the function `clearFilters`.
 ```vue
 <script setup lang="ts">
 import { Search as SearchIcon } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 import { h, nextTick, ref } from 'vue'
 
@@ -40425,7 +40365,7 @@ function getDataIndex(column: any): DataIndex | null {
 `filterSearch` is used to enable search of filter items, and you can set a custom filter method through `filterSearch:(input, record) => boolean`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -40488,7 +40428,7 @@ You can use `filterMode` to change default filter interface, options: `menu`(def
 > `filterSearch` is used for making filter dropdown items searchable.
 ```vue
 <script setup lang="ts">
-import type { TableEmits, TableProps } from '@sue/design-web-vue'
+import type { TableEmits, TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -40576,7 +40516,7 @@ Use `defaultSortOrder` to make a column sorted by default.
 If a `sortOrder` or `defaultSortOrder` is specified with the value `ascend` or `descend`, you can access this value from within the function passed to the `sorter` as explained above. Such a function can take the form: `function(a, b, sortOrder) { ... }`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -40651,7 +40591,7 @@ const onChange: TableProps['onChange'] = (pagination, filters, sorter, extra) =>
 `column.sorter` support `multiple` to config the priority of sort columns. Though `sorter.compare` to customize compare function. You can also leave it empty to use the interactive only.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -40716,8 +40656,8 @@ const onChange: TableProps['onChange'] = (pagination, filters, sorter, extra) =>
 You can control the order of the expand and select columns by using `Table.EXPAND_COLUMN` and `Table.SELECTION_COLUMN`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -40780,7 +40720,7 @@ const dataSource: DataType[] = [
 Hide columns with `hidden`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -40841,7 +40781,7 @@ const dataSource: DataType[] = [
 With custom elements, we can achieve drag-and-drop sorting using native browser APIs.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -40899,7 +40839,7 @@ const onRow: TableProps['onRow'] = record => ({
 Implement a drag-and-drop operation column using native browser APIs.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -40975,7 +40915,7 @@ const onRow: TableProps['onRow'] = record => ({
 Turn on `resizableColumns` to drag a header edge and resize that column. Other columns keep their widths. Set `resizable: false` to disable one column, and use `minWidth` / `maxWidth` as the bounds. The table keeps the result for the current session and emits `resizeColumnEnd` with the pixel width and column. Write the preference back to `columns[].width` after reload. Give dynamic columns a stable `key`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -41062,7 +41002,7 @@ Table with editable rows.
 > It is recommended to use forms to collect and validate data.
 ```vue
 <script setup lang="ts">
-import type { FormInstance, TableProps } from '@sue/design-web-vue'
+import type { FormInstance, TableProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -41186,7 +41126,7 @@ function cancel() {
 Table with editable cells.
 ```vue
 <script setup lang="ts">
-import type { TableDataIndex, TableProps } from '@sue/design-web-vue'
+import type { TableDataIndex, TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -41313,7 +41253,7 @@ Ellipsis cell content via setting `column.ellipsis`.
 > Cannot ellipsis table header with sorters and filters for now.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -41367,7 +41307,7 @@ const dataSource: DataType[] = [
 Ellipsis cell content via setting `column.ellipsis.showTitle`, use `Tooltip` instead of the html title attribute.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string
@@ -41458,7 +41398,7 @@ const addressColumnKeys = new Set(['address 1', 'address 2', 'address 3', 'addre
 When there's too much information to show and the table can't display all at once.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -41530,8 +41470,8 @@ const dataSource: DataType[] = [
 Use `expandedRowOffset` to customize the offset of the expanded sub-table columns index
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: number
@@ -41616,7 +41556,7 @@ Showing more detailed info of every row.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface ExpandedDataType {
   key: string
@@ -41799,7 +41739,7 @@ Display tree structure data in Table when there is field key `children` in dataS
 You can control the indent width by setting `indentSize`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -41914,7 +41854,7 @@ Rows can be selectable by making first column as a selectable column. You can us
 > selection happens when clicking checkbox by default.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface DataType {
@@ -41999,8 +41939,8 @@ const rowSelection = computed<TableProps['rowSelection']>(() => ({
 Use `rowSelection.selections` custom selections, default no select dropdown, show default selections via setting to `true`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type TableRowSelection = TableProps['rowSelection']
@@ -42066,7 +42006,7 @@ const rowSelection = computed<TableRowSelection>(() => ({
 To perform operations and clear selections after selecting some rows, use `rowSelection.selectedRowKeys` to control selected rows.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type TableRowSelection = TableProps['rowSelection']
@@ -42138,7 +42078,7 @@ Control filters and sorters by `filteredValue` and `sortOrder`.
 > 3. `column.key` is required.
 ```vue
 <script setup lang="ts">
-import type { TableEmits, TableProps } from '@sue/design-web-vue'
+import type { TableEmits, TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 type OnChange = NonNullable<TableEmits['change']>
@@ -42264,7 +42204,7 @@ function setAgeSort() {
 Set `virtual` to enable virtual scroll, and `scroll.x` and `scroll.y` must be set at the same time with `number` type.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 import { computed, ref } from 'vue'
 
 interface RecordType {
@@ -42473,7 +42413,7 @@ function scrollToIndex() {
 You can customize the [semantic dom](#semantic-dom) style of Table by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key?: string
@@ -42643,7 +42583,7 @@ Select different settings to see the result.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 import { computed, ref } from 'vue'
 
@@ -42898,7 +42838,7 @@ function handleAction() {}
 Customize header and body cells via the headerCell and bodyCell slots.
 ```vue
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataItem {
   key: string
@@ -43197,7 +43137,7 @@ Sue Design has 3 types of Tabs for different situations.
 Default activate first tab.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   {
@@ -43226,7 +43166,7 @@ const items: TabsProps['items'] = [
 Disabled a tab.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   {
@@ -43256,7 +43196,7 @@ const items: TabsProps['items'] = [
 Centered tabs.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = Array.from({ length: 3 }).map((_, i) => {
   const id = String(i + 1)
@@ -43277,7 +43217,7 @@ The Tab with Icon.
 ```vue
 <script setup lang="ts">
 import { MonitorSmartphone, Smartphone } from '@lucide/vue'
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -43302,7 +43242,7 @@ const items: TabsProps['items'] = icons.map((Icon, i) => {
 Set `indicator` prop to custom indicator size and align.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const items: TabsProps['items'] = [
@@ -43389,7 +43329,7 @@ const activeKey = ref('0')
 You can add extra actions to the right or left or even both side of Tabs.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 import { computed, h, ref, resolveComponent } from 'vue'
 
 type PositionType = 'left' | 'right'
@@ -43617,7 +43557,7 @@ const items: TabItem[] = Array.from({ length: 3 }).map((_, i) => {
 Another type of Tabs, which doesn't support vertical mode.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 function onChange(key: string) {
   console.log(key)
@@ -43790,7 +43730,7 @@ function onEdit(targetKey: string | MouseEvent | KeyboardEvent, action: 'add' | 
 Use `renderTabBar` with a sticky container to pin the tab bar.
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface TabItem {
@@ -43831,7 +43771,7 @@ const activeKey = ref('1')
 Use `renderTabBar` with drag support to reorder tabs.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type TabItem = NonNullable<TabsProps['items']>[number]
@@ -43917,7 +43857,7 @@ function handleDrop(overKey: string, event: DragEvent) {
 You can customize the [semantic dom](#semantic-dom) style of Tabs by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TabsProps } from '@sue/design-web-vue'
+import type { TabsProps } from '@w-sue/design-web-vue'
 
 const items: TabsProps['items'] = [
   { key: '1', label: 'Tab 1', content: 'Content of Tab Pane 1' },
@@ -44180,7 +44120,7 @@ Generating a set of Tags by array, you can add and remove dynamically.
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
 import type { CSSProperties } from 'vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref, watch } from 'vue'
 
 const tagInputStyle: CSSProperties = {
@@ -44473,7 +44413,7 @@ Set the `disabled` property to make the tag unusable.
 <script setup lang="ts">
 
 import { CircleCheck, CircleX } from '@lucide/vue'
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const selectedTags = ref<string[]>(['Books'])
@@ -44828,7 +44768,7 @@ Set a node as an icon or other custom element.
 <script setup lang="ts">
 
 import { Clock } from '@lucide/vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const { token } = theme.useToken()
@@ -45551,8 +45491,8 @@ function onChange(time: any, timeString: string) {
 You can customize the [semantic dom](#semantic-dom) style of TimePicker by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TimePickerProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { TimePickerProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { useToken } = theme
 const { token } = useToken()
@@ -45812,7 +45752,7 @@ const buttonWidth = 80
 Support show, hide or keep arrow in the center.
 ```vue
 <script setup lang="ts">
-import type { TooltipProps } from '@sue/design-web-vue'
+import type { TooltipProps } from '@w-sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 const buttonWidth = shallowRef(80)
@@ -46038,8 +45978,8 @@ const ComponentWithEvents = defineComponent({
 You can customize the [semantic dom](#semantic-dom) style of Tooltip by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TooltipProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { TooltipProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 
@@ -46220,7 +46160,7 @@ The most basic usage.
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -46284,7 +46224,7 @@ Use `mask={false}` to make Tour non-modal. At the meantime it is recommended to 
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -46346,7 +46286,7 @@ const steps: TourStepItem[] = [
 Change the placement of the guide relative to the target, there are 12 placements available. When `target={null}` the guide will show in the center.
 ```vue
 <script setup lang="ts">
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const ref = shallowRef()
@@ -46387,7 +46327,7 @@ Custom mask style.
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -46465,7 +46405,7 @@ Custom indicator.
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
 import { shallowRef } from 'vue'
 
@@ -46527,9 +46467,9 @@ Custom action.
 ```vue
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 
-import { Button } from '@sue/design-web-vue'
+import { Button } from '@w-sue/design-web-vue'
 import { h, shallowRef } from 'vue'
 
 const ref1 = shallowRef()
@@ -46612,7 +46552,7 @@ function actionsRender(originNode: any, info: { current: number, total: number }
 Using `gap` to control the radius of highlight area and the offset between highlight area and the element.
 ```vue
 <script setup lang="ts">
-import type { TourStepItem } from '@sue/design-web-vue'
+import type { TourStepItem } from '@w-sue/design-web-vue'
 import { computed, ref, shallowRef } from 'vue'
 
 const tourNodeRef = shallowRef()
@@ -46705,7 +46645,7 @@ const gap = computed(() => {
 You can customize the [semantic dom](#semantic-dom) style of Tour by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TourProps, TourStepItem } from '@sue/design-web-vue'
+import type { TourProps, TourStepItem } from '@w-sue/design-web-vue'
 import { computed, h, shallowRef } from 'vue'
 
 const ref1 = shallowRef()
@@ -46865,7 +46805,7 @@ Common props ref：[Comon props](/docs/vue/common-props)
 | scrollIntoViewOptions | support pass custom scrollIntoView options | boolean \| ScrollIntoViewOptions | true | - |
 | indicatorsRender | Custom indicator | (current: number, total: number) =&gt; VueNode | - | - |
 | actionsRender | Custom action | (originNode: VueNode, info: &#123; current: number, total: number &#125;) =&gt; VueNode | - | - |
-| zIndex | Tour zIndex | number | 1001 | - |
+| zIndex | Tour zIndex | number | Dynamic | - |
 | getPopupContainer | Set the rendering node of Tour floating layer | (node: HTMLElement) =&gt; HTMLElement | () =&gt; document.body | - |
 | classes | Customize class for each semantic structure inside the component. Supports object or function. | TourClassNamesType | - | - |
 | styles | Customize inline style for each semantic structure inside the component. Supports object or function. | TourStylesType | - | - |
@@ -46940,7 +46880,7 @@ One or more elements can be selected from either column, one click on the proper
 The most basic usage of `Transfer` involves providing the source data and target keys arrays, plus the rendering and some callback functions.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {
@@ -46996,7 +46936,7 @@ const handleScroll: TransferEmits['scroll'] = (direction, e) => {
 Use `oneWay` to make Transfer the one way style.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {
@@ -47065,7 +47005,7 @@ const handleScroll: TransferEmits['scroll'] = (direction, e) => {
 Transfer with a search box.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -47132,7 +47072,7 @@ Advanced Usage of Transfer.
 You can customize the labels of the transfer buttons, the width and height of the columns, and what should be displayed in the footer.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -47215,7 +47155,7 @@ const panelStyles: TransferProps['styles'] = {
 Customize each Transfer Item, allowing you to render a complex datasource.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { h, onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -47305,9 +47245,9 @@ Note:
 ```vue
 <script setup lang="ts">
 import { ChevronsLeft, ChevronsRight } from '@lucide/vue'
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 
-import { Button, message } from '@sue/design-web-vue'
+import { Button, message } from '@w-sue/design-web-vue'
 import { computed, h, ref } from 'vue'
 
 interface RecordType {
@@ -47410,7 +47350,7 @@ const actions = computed(() => [
 Store a large amount of items with pagination.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface RecordType {
@@ -47472,8 +47412,8 @@ const handleChange: TransferEmits['change'] = (newTargetKeys, direction, moveKey
 Use the Table component as the customize render list.
 ```vue
 <script setup lang="ts">
-import type { TableProps, TransferEmits, TransferProps } from '@sue/design-web-vue'
-import { Table } from '@sue/design-web-vue'
+import type { TableProps, TransferEmits, TransferProps } from '@w-sue/design-web-vue'
+import { Table } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface DataType {
@@ -47617,7 +47557,7 @@ function tableOnRow(slot: ListSlotProps): TableProps['onRow'] {
 Customize the render list with a Tree component.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits } from '@sue/design-web-vue'
+import type { TransferEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface TreeNode {
@@ -47724,7 +47664,7 @@ const emptyData: any[] = []
 You can customize the semantic dom style of Transfers by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TransferProps } from '@sue/design-web-vue'
+import type { TransferProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const mockData = Array.from({ length: 20 }).map<any>((_, i) => ({
@@ -47798,7 +47738,7 @@ const stylesFn: TransferProps['styles'] = (info) => {
 Custom the labels for select all checkboxes.
 ```vue
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface RecordType {
@@ -47941,7 +47881,7 @@ Almost anything can be represented in a tree structure. Examples include directo
 The most basic usage, tell you how to use checkable, selectable, disabled, defaultExpandKeys, and etc.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -48007,7 +47947,7 @@ const onCheck: TreeEmits['check'] = (checkedKeys, info) => {
 Controlled mode lets parent nodes reflect the status of child nodes more intelligently.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -48096,7 +48036,7 @@ const onSelect: TreeEmits['select'] = (selectedKeysValue, info) => {
 Drag treeNode to insert after the other treeNode or insert into the other parent TreeNode.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type Key = string | number
@@ -48212,7 +48152,7 @@ const onDrop: TreeEmits['drop'] = (info) => {
 To load data asynchronously when click to expand a treeNode.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeProps } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type Key = string | number
@@ -48269,7 +48209,7 @@ const loadData: TreeProps['loadData'] = ({ key, children }) =>
 Searchable Tree.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { computed, h, ref, watch } from 'vue'
 
 type Key = string | number
@@ -48413,7 +48353,7 @@ Tree with connected line between nodes, turn on by `showLine`, customize the pre
 ```vue
 <script lang="ts" setup>
 import { Check, ClipboardCheck, NotebookPen } from '@lucide/vue'
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -48544,7 +48484,7 @@ You can customize icons for different nodes.
 ```vue
 <script lang="ts" setup>
 import { ChevronDown, Frown, Meh, Smile } from '@lucide/vue'
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -48582,7 +48522,7 @@ const selectedKeys = ref(['0-0-0'])
 Built-in directory tree. `multiple` support `ctrl(Windows)` / `command(Mac)` selection.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 const treeData: TreeDataNode[] = [
   {
@@ -48628,7 +48568,7 @@ customize collapse/expand icon of tree node
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -48707,7 +48647,7 @@ const onSelect: TreeEmits['select'] = (selectedKeys, info) => {
 Use virtual list through `height` prop.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 function dig(path = '0', level = 3) {
   const list: TreeDataNode[] = []
@@ -48748,7 +48688,7 @@ const treeData = dig()
 Make tree nodes fill the remaining horizontal space.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -48787,7 +48727,7 @@ const selectedKeys = ref(['0-1'])
 Plenty of tree nodes.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode } from '@sue/design-web-vue'
+import type { TreeDataNode } from '@w-sue/design-web-vue'
 
 const treeData: TreeDataNode[] = []
 
@@ -48817,7 +48757,7 @@ for (let i = 0; i < 100; i += 1) {
 Multiple line tree node.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -48886,7 +48826,7 @@ const onCheck: TreeEmits['check'] = (checkedKeys, info) => {
 You can customize the [semantic dom](#semantic-dom) style of Tree by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TreeDataNode, TreeProps } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData: TreeDataNode[] = [
@@ -49125,7 +49065,7 @@ URL: https://www.ylib.design/components/tree-select.md
 The most basic usage.
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const value = ref()
@@ -49214,7 +49154,7 @@ const onPopupScroll: TreeSelectEmits['popupScroll'] = (e) => {
 Multiple selection usage.
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData = [
@@ -49289,7 +49229,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 The tree structure can be populated using `treeData` property. This is a quick and easy way to provide the tree content.
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const treeData = [
@@ -49343,7 +49283,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 Multiple and checkable.
 ```vue
 <script setup lang="ts">
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const SHOW_PARENT = TreeSelect.SHOW_PARENT
@@ -49408,7 +49348,7 @@ function onChange(newValue: string[]) {
 Asynchronous loading tree node.
 ```vue
 <script setup lang="ts">
-import type { TreeSelectEmits, TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectEmits, TreeSelectProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type TreeDataItem = NonNullable<TreeSelectProps['treeData']>[number]
@@ -49552,7 +49492,7 @@ const showIcon = ref(false)
 You can manually specify the position of the popup via `placement`.
 ```vue
 <script setup lang="ts">
-import type { TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectProps } from '@w-sue/design-web-vue'
 import { ref, shallowRef } from 'vue'
 
 type Placement = NonNullable<TreeSelectProps['placement']>
@@ -49667,7 +49607,7 @@ You can set the `maxCount` prop to control the max number of items can be select
 <script setup lang="ts">
 
 import { ChevronDown } from '@lucide/vue'
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const MAX_COUNT = 3
@@ -49731,7 +49671,7 @@ When `showCheckedStrategy=SHOW_PARENT` or `showCheckedStrategy=SHOW_ALL` and `tr
 <script setup lang="ts">
 
 import { ChevronDown } from '@lucide/vue'
-import { TreeSelect } from '@sue/design-web-vue'
+import { TreeSelect } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const MAX_COUNT = 2
@@ -49799,7 +49739,7 @@ Custom `prefix` and `suffixIcon`.
 ```vue
 <script setup lang="ts">
 import { Smile } from '@lucide/vue'
-import type { TreeSelectEmits } from '@sue/design-web-vue'
+import type { TreeSelectEmits } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -49893,7 +49833,7 @@ const onChange: TreeSelectEmits['change'] = (newValue) => {
 You can customize the [semantic dom](#semantic-dom) style of TreeSelect by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TreeSelectProps } from '@sue/design-web-vue'
+import type { TreeSelectProps } from '@w-sue/design-web-vue'
 
 const classes: TreeSelectProps['classes'] = {
   root: 'custom-tree-select',
@@ -50158,9 +50098,9 @@ Classic mode. File selection dialog pops up when upload button is clicked.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const fileList = ref([])
@@ -50203,9 +50143,9 @@ Click to upload user's avatar, and validate size and format of picture with `bef
 ```vue
 <script setup lang="ts">
 import { Loader2, Plus } from '@lucide/vue'
-import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadProps } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -50314,7 +50254,7 @@ Use `defaultFileList` for uploaded files when page init.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -50366,7 +50306,7 @@ After users upload picture, the thumbnail will be shown in list. The upload butt
 ```vue
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -50479,7 +50419,7 @@ Alternative display for picture-card.
 ```vue
 <script setup lang="ts">
 import { Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -50579,7 +50519,7 @@ You can gain full control over filelist by configuring `fileList`. You can accom
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -50631,9 +50571,9 @@ We can upload several files at once in modern browsers by giving the input the `
 ```vue
 <script setup lang="ts">
 import { Inbox } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   const { status } = info.file
@@ -50679,9 +50619,9 @@ Copy the file and paste it anywhere on the page to upload.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   if (info.file?.status !== 'uploading') {
@@ -50739,9 +50679,9 @@ Upload files manually after `beforeUpload` returns `false`.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const fileList = ref<UploadFile[]>([])
@@ -50803,9 +50743,9 @@ const beforeUpload: UploadProps['beforeUpload'] = (file) => {
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadProps } from '@w-sue/design-web-vue'
 
-import { message, Upload } from '@sue/design-web-vue'
+import { message, Upload } from '@w-sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   const isPng = file.type === 'image/png'
@@ -50836,7 +50776,7 @@ If uploaded file is a picture, the thumbnail can be shown. `IE8/9` do not suppor
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadFile } from '@sue/design-web-vue'
+import type { UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -50880,7 +50820,7 @@ Customize local preview. Can handle with non-image format files such as video.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadProps } from '@sue/design-web-vue'
+import type { UploadProps } from '@w-sue/design-web-vue'
 
 const previewFile: UploadProps['previewFile'] = (file) => {
   console.log('Your upload file:', file)
@@ -50946,7 +50886,7 @@ Use `beforeUpload` for transform file before request such as add a watermark.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadProps } from '@sue/design-web-vue'
+import type { UploadProps } from '@w-sue/design-web-vue'
 
 const beforeUpload: UploadProps['beforeUpload'] = (file) => {
   return new Promise((resolve) => {
@@ -51003,9 +50943,9 @@ Use Aliyun OSS upload example.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { onMounted, ref } from 'vue'
 
 interface OSSDataType {
@@ -51108,7 +51048,7 @@ Displays the corresponding by default by type icon
 ```vue
 <script setup lang="ts">
 import { FileSpreadsheet, FileText, Image as ImageIcon, Loader2, Paperclip, Plus } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 
@@ -51241,7 +51181,7 @@ Use `showUploadList` for custom action icons and extra information of files.
 ```vue
 <script setup lang="ts">
 import { Star, Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -51317,7 +51257,7 @@ By using `itemRender`, we can integrate upload with drag to implement drag sorti
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 import { ref } from 'vue'
 
@@ -51427,7 +51367,7 @@ function handleDrop(overUid: string, event: DragEvent) {
 Use [antd-img-crop] to crop image before uploading.
 ```vue
 <script setup lang="ts">
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type FileType = Parameters<NonNullable<UploadProps['beforeUpload']>>[0]
@@ -51527,9 +51467,9 @@ Use `progress` for customize progress bar.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits } from '@sue/design-web-vue'
+import type { UploadEmits } from '@w-sue/design-web-vue'
 
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const handleChange: UploadEmits['change'] = (info) => {
   if (info.file?.status !== 'uploading') {
@@ -51579,7 +51519,7 @@ You can customize the [semantic dom](#semantic-upload) style of Upload component
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile, UploadProps } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile, UploadProps } from '@w-sue/design-web-vue'
 
 const classes: UploadProps['classes'] = {
   root: 'upload-demo-root',
@@ -51683,7 +51623,7 @@ Component Token Debug.
 ```vue
 <script setup lang="ts">
 import { Upload as UploadIcon } from '@lucide/vue'
-import type { UploadEmits, UploadFile } from '@sue/design-web-vue'
+import type { UploadEmits, UploadFile } from '@w-sue/design-web-vue'
 
 const defaultFileList: UploadFile[] = [
   {
@@ -51981,7 +51921,7 @@ Specify the image address via `image`. To ensure that the image is high definiti
 Preview the watermark effect by configuring custom parameters.
 ```vue
 <script setup lang="ts">
-import type { ColorValueType, WatermarkProps } from '@sue/design-web-vue'
+import type { ColorValueType, WatermarkProps } from '@w-sue/design-web-vue'
 import { computed, reactive } from 'vue'
 
 const formState = reactive({

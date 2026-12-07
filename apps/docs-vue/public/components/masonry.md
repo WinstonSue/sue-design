@@ -113,7 +113,7 @@ Dynamically add and remove items. The `layoutChange` event provides column infor
 <script setup lang="ts">
 
 import { X } from '@lucide/vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -199,7 +199,7 @@ function handleLayoutChange(sortedItems: ItemType[]) {
 Customize semantic structure styles and class names. Supports both object and function forms.
 ```vue
 <script setup lang="ts">
-import type { MasonryProps } from '@sue/design-web-vue'
+import type { MasonryProps } from '@w-sue/design-web-vue'
 
 interface MasonryItemType<T = any> {
   key: string
@@ -313,7 +313,7 @@ const stylesFn: MasonryProps['styles'] = (info) => {
 When `fresh` is enabled, the masonry will continuously monitor size changes of child items and automatically re-layout. Click on cards to change their height.
 ```vue
 <script setup lang="ts">
-import { Card } from '@sue/design-web-vue'
+import { Card } from '@w-sue/design-web-vue'
 import { defineComponent, h, ref } from 'vue'
 
 const RandomHeightCard = defineComponent({

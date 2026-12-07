@@ -4,8 +4,9 @@ import { clsx } from './core'
 
 export const SUE_ICON_CLS = 'sue-icon'
 
-export interface SueIconProps extends /* @vue-ignore */ Omit<LucideProps, 'ref'> {
+export interface SueIconProps extends /* @vue-ignore */ Omit<LucideProps, 'ref' | 'size'> {
   icon: FunctionalComponent<LucideProps>
+  size?: number | string
   spin?: boolean
   rotate?: number
   filled?: boolean
@@ -33,10 +34,15 @@ export const SueIcon: FunctionalComponent<SueIconProps> = (props, { attrs }) => 
   )
   const size = props.size
   const numericSize = typeof size === 'number' ? size : undefined
+  const stringSize = typeof size === 'string'
+    ? /^\d+(?:\.\d+)?$/.test(size.trim()) ? `${Number(size)}px` : size
+    : undefined
   const style: CSSProperties = {
+    // Presentation attributes alone lose to the shared Lucide 1em reset.
+    ...(numericSize != null ? { width: `${numericSize}px`, height: `${numericSize}px` } : {}),
     ...(typeof _style === 'object' && _style ? _style as CSSProperties : {}),
     ...(props.style ?? {}),
-    ...(typeof size === 'string' ? { width: size, height: size } : {}),
+    ...(stringSize != null ? { width: stringSize, height: stringSize } : {}),
     ...(props.rotate != null ? { transform: `rotate(${props.rotate}deg)` } : {}),
   }
 

@@ -1,11 +1,11 @@
 import * as React from 'react';
-import RcMentions from '@rc-component/mentions';
+import RcMentions from './core/Mentions';
 import type { MentionsProps as RcMentionsProps } from '@rc-component/mentions';
 import type { MentionsRef as RcMentionsRef } from '@rc-component/mentions/lib/Mentions';
 import { composeRef } from '@rc-component/util';
 import { clsx } from 'clsx';
 
-import { useAllowClear, useZIndex } from '../_util/hooks';
+import { useAllowClear } from '../_util/hooks';
 import { useMergeSemantic, useSemanticRootStyle } from '../_util/hooks/useMergeSemantic';
 import type { GenerateSemantic } from '../_util/hooks/useMergeSemantic/semanticType';
 import genPurePanel from '../_util/PurePanel';
@@ -195,7 +195,7 @@ const InternalMentions = React.forwardRef<MentionsRef, MentionProps>((props, ref
   const [variant, enableVariantCls] = useVariant('mentions', customVariant);
 
   // ====================== zIndex =========================
-  const [zIndex] = useZIndex('SelectLike', mergedStyles.popup?.zIndex as number);
+  const zIndex = mergedStyles.popup?.zIndex;
 
   const suffixNode = hasFeedback && <>{feedbackIcon}</>;
 

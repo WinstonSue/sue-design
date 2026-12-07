@@ -168,7 +168,7 @@ function decline() {
 通过设置 `color` 自定义二维码颜色，通过设置 `bgColor` 自定义背景颜色。
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { useToken } = theme
 const { token } = useToken()
@@ -185,7 +185,7 @@ const { token } = useToken()
 下载二维码的简单实现。
 ```vue
 <script setup lang="ts">
-import type { QRCodeProps } from '@sue/design-web-vue'
+import type { QRCodeProps } from '@w-sue/design-web-vue'
 import { ref, useTemplateRef } from 'vue'
 
 const renderType = ref<QRCodeProps['type']>('canvas')
@@ -232,7 +232,7 @@ function downloadSvgQRCode() {
 通过设置 errorLevel 调整不同的容错等级。
 ```vue
 <script setup lang="ts">
-import type { QRCodeProps } from '@sue/design-web-vue'
+import type { QRCodeProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const level = ref<QRCodeProps['errorLevel']>('M')
@@ -261,11 +261,6 @@ defineOptions({ name: 'Popover' })
   </sue-popover>
 </template>
 ```
-### 自定义语义结构的样式和类
-
-Demo source not found: `demo/style-class.vue`
-
-> ENOENT: no such file or directory, open '/Users/winstonsue/personal/code/project/ui-design/apps/docs-vue/src/pages/components/qr-code/demo/style-class.vue'
 
 ## API
 

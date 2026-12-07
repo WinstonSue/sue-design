@@ -1,3 +1,4 @@
+import { PureOverlayContext } from './overlayLayer';
 import * as React from 'react';
 import { useControlledState } from '@rc-component/util';
 
@@ -6,9 +7,9 @@ import type { AnyObject } from './type';
 
 export function withPureRenderTheme<T extends AnyObject = AnyObject>(Component: React.FC<T>) {
   return (props: T) => (
-    <ConfigProvider theme={{ token: { motion: false, zIndexPopupBase: 0 } }}>
+    <PureOverlayContext.Provider value><ConfigProvider theme={{ token: { motion: false, zIndexPopupBase: 0 } }}>
       <Component {...props} />
-    </ConfigProvider>
+    </ConfigProvider></PureOverlayContext.Provider>
   );
 }
 

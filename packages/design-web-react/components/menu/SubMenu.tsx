@@ -8,8 +8,10 @@ import { cloneElement } from '../_util/reactNode';
 import type { SubMenuType } from './interface';
 import type { MenuContextProps } from './MenuContext';
 import MenuContext from './MenuContext';
+import ZIndexContext from '../_util/zindexContext';
 
 export interface SubMenuProps extends Omit<SubMenuType, 'ref' | 'key' | 'children' | 'label'> {
+  eventKey?: string;
   title?: React.ReactNode;
   children?: React.ReactNode;
 }
@@ -17,6 +19,7 @@ export interface SubMenuProps extends Omit<SubMenuType, 'ref' | 'key' | 'childre
 const SubMenu: React.FC<SubMenuProps> = (props) => {
   const { popupClassName, icon, title, theme: customTheme } = props;
   const context = React.useContext(MenuContext);
+  const triggerOwner = React.useContext(ZIndexContext);
   const { prefixCls, inlineCollapsed, theme: contextTheme, classNames, styles } = context;
 
   const parentPath = useFullPath();
@@ -50,13 +53,14 @@ const SubMenu: React.FC<SubMenuProps> = (props) => {
   );
 
   // ============================ zIndex ============================
-  const [zIndex] = useZIndex('Menu');
+  const popupOpen = context.mode !== 'inline' && !!context.openKeys?.includes(props.eventKey as string);
+  const [zIndex, , layer] = useZIndex('Menu', (props.popupStyle?.zIndex ?? styles?.popup?.root?.zIndex) as number, popupOpen, () => context.closeSubMenu?.(props.eventKey!));
 
-  return (
+  return layer.wrap(
     <MenuContext.Provider value={contextValue}>
       <RcSubMenu
         {...omit(props, ['icon'])}
-        title={titleNode}
+        title={<ZIndexContext.Provider value={triggerOwner}>{titleNode}</ZIndexContext.Provider>}
         classNames={{ list: classNames?.subMenu?.list, listTitle: classNames?.subMenu?.itemTitle }}
         styles={{ list: styles?.subMenu?.list, listTitle: styles?.subMenu?.itemTitle }}
         popupClassName={clsx(
@@ -66,9 +70,9 @@ const SubMenu: React.FC<SubMenuProps> = (props) => {
           `${prefixCls}-${customTheme || contextTheme}`,
         )}
         popupStyle={{
-          zIndex,
           ...props.popupStyle,
           ...styles?.popup?.root,
+          zIndex,
         }}
       />
     </MenuContext.Provider>

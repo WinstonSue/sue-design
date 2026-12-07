@@ -1,3 +1,4 @@
+import { usePopupState } from '../../_util/overlayLayer';
 import { SueIcon } from '../../_util/icon'
 import { ArrowRight } from 'lucide-react'
 import * as React from 'react';
@@ -122,7 +123,8 @@ const generateRangePicker = <DateType extends AnyObject = AnyObject>(
     const locale = merge(contextLocale, props.locale || {}) as PickerLocale;
 
     // ============================ zIndex ============================
-    const [zIndex] = useZIndex('DatePicker', mergedStyles?.popup?.root?.zIndex as number);
+    const [popupOpen, changePopupOpen] = usePopupState(props.open, props.defaultOpen, props.onOpenChange);
+    const [zIndex, , layer] = useZIndex('DatePicker', mergedStyles?.popup?.root?.zIndex as number, popupOpen && mergedDisabled !== true, () => changePopupOpen(false));
 
     return (
       <ContextIsolator space>
@@ -144,6 +146,9 @@ const generateRangePicker = <DateType extends AnyObject = AnyObject>(
           transitionName={`${rootPrefixCls}-slide-up`}
           picker={picker}
           {...restProps}
+            open={popupOpen && layer.allowed}
+            onOpenChange={changePopupOpen}
+            panelRender={node => layer.wrapPopup(props.panelRender ? props.panelRender(node) : node)}
           locale={locale.lang}
           getPopupContainer={customGetPopupContainer || getPopupContainer}
           generateConfig={generateConfig}

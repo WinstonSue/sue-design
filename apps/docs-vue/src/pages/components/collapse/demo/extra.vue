@@ -8,7 +8,7 @@ Render extra element in the top-right corner of each panel.
 
 <script setup lang="ts">
 import { Settings } from '@lucide/vue'
-import type { CollapseProps } from '@sue/design-web-vue'
+import type { CollapseProps } from '@w-sue/design-web-vue'
 
 import { h, ref } from 'vue'
 

@@ -9,7 +9,7 @@ You can use `filterMode` to change default filter interface, options: `menu`(def
 </docs>
 
 <script setup lang="ts">
-import type { TableEmits, TableProps } from '@sue/design-web-vue'
+import type { TableEmits, TableProps } from '@w-sue/design-web-vue'
 
 interface DataType {
   key: string

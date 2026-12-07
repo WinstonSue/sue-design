@@ -1,11 +1,11 @@
 import { gray } from '../../theme/themes/foundation.generated';
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { ComputedRef, CSSProperties } from 'vue'
 import type { CssUtil } from '../../_util/motion.ts'
 import type { FullToken, GenerateStyle, GetDefaultToken } from '../../theme/internal'
 import { FastColor } from '@ant-design/fast-color'
 
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 import { clearFix, resetComponent, resetIcon, resetLucideSvg, textEllipsis } from '../../style'
 import { genCollapseMotion, initSlideMotion, initZoomMotion } from '../../style/motion'
 import { genStyleHooks, mergeToken } from '../../theme/internal'
@@ -600,6 +600,8 @@ const getBaseStyle: GenerateStyle<MenuToken> = (token) => {
             flex: 'none',
             marginInlineStart: 'auto',
             paddingInlineStart: token.padding,
+            // Inline title content clips overflow, including the badge's outline.
+            paddingInlineEnd: lineWidth,
           },
         },
 

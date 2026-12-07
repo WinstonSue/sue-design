@@ -7,7 +7,7 @@ To customize the style or font of the close button.
 </docs>
 
 <script setup lang="ts">
-import { Button, notification, Space } from '@sue/design-web-vue'
+import { Button, notification, Space } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const [api, ContextHolder] = notification.useNotification()

@@ -1,7 +1,7 @@
 import { User } from 'lucide-react'
 import React from 'react';
 ;
-import { Avatar, Badge, Space } from '@sue/design-web-react';
+import { Avatar, Badge, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Space size={24}>

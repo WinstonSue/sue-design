@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Upload } from '@sue/design-web-react';
-import type { GetProp, UploadFile, UploadProps } from '@sue/design-web-react';
+import { Upload } from '@w-sue/design-web-react';
+import type { GetProp, UploadFile, UploadProps } from '@w-sue/design-web-react';
 import ImgCrop from 'antd-img-crop';
 
 type FileType = Parameters<GetProp<UploadProps, 'beforeUpload'>>[0];

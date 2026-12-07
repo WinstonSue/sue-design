@@ -1,6 +1,6 @@
 import React from 'react';
-import { Badge, Card } from '@sue/design-web-react';
-import type { RibbonProps } from '@sue/design-web-react/badge/Ribbon';
+import { Badge, Card } from '@w-sue/design-web-react';
+import type { RibbonProps } from '@w-sue/design-web-react/badge/Ribbon';
 
 import SemanticPreview from '@/components/SemanticPreview';
 import useLocale from '@/hooks/useLocale';

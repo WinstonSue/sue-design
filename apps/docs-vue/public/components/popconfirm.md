@@ -12,7 +12,7 @@ The difference with the `confirm` modal dialog is that it's more lightweight tha
 The basic example supports the title and description props of confirmation.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
 
@@ -227,7 +227,7 @@ onMounted(() => {
 Make it pop up under some conditions.
 ```vue
 <script setup lang="ts">
-import { message } from '@sue/design-web-vue'
+import { message } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const [messageApi, ContextHolder] = message.useMessage()
@@ -377,7 +377,7 @@ function handleOpenChange() {
 You can customize the [semantic dom](#semantic-dom) style of Popconfirm by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { PopconfirmProps } from '@sue/design-web-vue'
+import type { PopconfirmProps } from '@w-sue/design-web-vue'
 
 const classes: PopconfirmProps['classes'] = {
   container: 'demo-popconfirm-container',

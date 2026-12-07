@@ -32,7 +32,7 @@ demo:
 </template>
 
 <script setup lang="ts">
-  import { App } from '@sue/design-web-vue';
+  import { App } from '@w-sue/design-web-vue';
 
   const { message, modal, notification } = App.useApp();
 
@@ -60,7 +60,7 @@ demo:
 ```html
 <!-- myPage2.vue -->
 <script setup lang="ts">
-  import { App } from '@sue/design-web-vue'
+  import { App } from '@w-sue/design-web-vue'
 
   const { message, modal, notification } = App.useApp();
 

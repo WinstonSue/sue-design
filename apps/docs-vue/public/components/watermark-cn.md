@@ -38,7 +38,7 @@
 通过自定义参数配置预览水印效果。
 ```vue
 <script setup lang="ts">
-import type { ColorValueType, WatermarkProps } from '@sue/design-web-vue'
+import type { ColorValueType, WatermarkProps } from '@w-sue/design-web-vue'
 import { computed, reactive } from 'vue'
 
 const formState = reactive({

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import type { RadioChangeEvent } from '@sue/design-web-react';
-import { Cascader, Radio } from '@sue/design-web-react';
+import type { RadioChangeEvent } from '@w-sue/design-web-react';
+import { Cascader, Radio } from '@w-sue/design-web-react';
 
 interface Option {
   value: string;

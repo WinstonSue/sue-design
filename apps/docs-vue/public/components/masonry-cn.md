@@ -115,7 +115,7 @@ const items = imageList.map((img, index) => ({
 <script setup lang="ts">
 
 import { X } from '@lucide/vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const { token } = theme.useToken()
@@ -201,7 +201,7 @@ function handleLayoutChange(sortedItems: ItemType[]) {
 自定义语义化结构的样式和类名。支持对象和函数两种形式。
 ```vue
 <script setup lang="ts">
-import type { MasonryProps } from '@sue/design-web-vue'
+import type { MasonryProps } from '@w-sue/design-web-vue'
 
 interface MasonryItemType<T = any> {
   key: string

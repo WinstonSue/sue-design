@@ -1,8 +1,8 @@
-import type { CSSObject } from '@sue/cssinjs'
+import type { CSSObject } from '@w-sue/cssinjs'
 import type { GenerateStyle } from '../../theme/internal'
 
 import type { TableToken } from './index'
-import { unit } from '@sue/cssinjs'
+import { unit } from '@w-sue/cssinjs'
 
 const genSummaryStyle: GenerateStyle<TableToken, CSSObject> = (token) => {
   const { componentCls, lineWidth, tableBorderColor, calc } = token

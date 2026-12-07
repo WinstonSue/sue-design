@@ -4,9 +4,8 @@ import SplitBar from '../SplitBar';
 import { fireEvent, render } from '../../../tests/utils';
 
 describe('Splitter keyboard resize', () => {
-  it('focuses the bar and resizes with arrow keys inside the existing constraints', () => {
-    const onOffsetUpdate = vi.fn();
-    const onOffsetEnd = vi.fn();
+  it('focuses the bar and sends arrow step sizes to the keyboard resize handler', () => {
+    const onKeyboardResize = vi.fn();
     const { container } = render(
       <SplitBar
         index={0}
@@ -19,8 +18,9 @@ describe('Splitter keyboard resize', () => {
         showStartCollapsibleIcon={false}
         showEndCollapsibleIcon={false}
         onOffsetStart={vi.fn()}
-        onOffsetUpdate={onOffsetUpdate}
-        onOffsetEnd={onOffsetEnd}
+        onOffsetUpdate={vi.fn()}
+        onOffsetEnd={vi.fn()}
+        onKeyboardResize={onKeyboardResize}
         onCollapse={vi.fn()}
         vertical={false}
         ariaNow={40}
@@ -35,15 +35,14 @@ describe('Splitter keyboard resize', () => {
     expect(document.activeElement).toBe(bar);
 
     fireEvent.keyDown(bar, { key: 'ArrowRight' });
-    expect(onOffsetUpdate).toHaveBeenCalledWith(0, 4, 0);
-    expect(onOffsetEnd).toHaveBeenCalled();
+    expect(onKeyboardResize).toHaveBeenCalledWith(0, 4);
 
-    onOffsetUpdate.mockClear();
+    onKeyboardResize.mockClear();
     fireEvent.keyDown(bar, { key: 'ArrowRight', shiftKey: true });
-    expect(onOffsetUpdate).toHaveBeenCalledWith(0, 40, 0);
+    expect(onKeyboardResize).toHaveBeenCalledWith(0, 40);
 
-    onOffsetUpdate.mockClear();
+    onKeyboardResize.mockClear();
     fireEvent.keyDown(bar, { key: 'ArrowLeft' });
-    expect(onOffsetUpdate).toHaveBeenCalledWith(0, -4, 0);
+    expect(onKeyboardResize).toHaveBeenCalledWith(0, -4);
   });
 });

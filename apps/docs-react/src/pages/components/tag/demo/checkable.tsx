@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Form, Tag } from '@sue/design-web-react';
+import { Form, Tag } from '@w-sue/design-web-react';
 
 const tagsData = ['Movies', 'Books', 'Music', 'Sports'];
 

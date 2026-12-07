@@ -77,7 +77,7 @@ const val = ref()
 默认值通过数组的方式指定。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -133,7 +133,7 @@ const onChange: CascaderEmits['change'] = (value) => {
 切换按钮和结果分开。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface Option {
@@ -186,7 +186,7 @@ const onChange: CascaderEmits['change'] = (_value, selectedOptions) => {
 通过移入展开下级菜单，点击完成选择。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -249,7 +249,7 @@ const displayRender = (labels: string[]) => labels[labels.length - 1]
 通过指定 options 里的 `disabled` 字段。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -307,7 +307,7 @@ const onChange: CascaderEmits['change'] = (value) => {
 这种交互允许只选中父级选项。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 interface Option {
@@ -365,7 +365,7 @@ const value = shallowRef()
 一次性选择多个选项。通过添加 `disableCheckbox` 属性,选择具体某一个`checkbox`禁用 。可以通过类名修改禁用的样式。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string | number
@@ -429,8 +429,8 @@ const onChange: CascaderEmits['change'] = (value) => {
 通过设置 `showCheckedStrategy` 选择回填方式。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
-import { Cascader } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
+import { Cascader } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 const SHOW_CHILD = Cascader.SHOW_CHILD
@@ -514,7 +514,7 @@ const value1 = shallowRef([['bamboo']])
 不同大小的级联选择器。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -686,7 +686,7 @@ function getLabelKey(label: string, selectedOptions: Option[] | undefined, index
 > `Cascader[showSearch]` 暂不支持服务端搜索，更多信息见 [#5547]
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -763,7 +763,7 @@ function filter(inputValue: string, path: Option[]) {
 > 注意：`loadData` 与 `showSearch` 无法一起使用。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface Option {
@@ -824,7 +824,7 @@ function loadData(selectedOptions: Option[]) {
 自定义字段名。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 interface Option {
   code: string
@@ -886,7 +886,7 @@ const onChange: CascaderEmits['change'] = (value) => {
 ```vue
 <script setup lang="ts">
 import { Smile } from '@lucide/vue'
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 
 import { h } from 'vue'
 
@@ -1141,7 +1141,7 @@ Cascader 形态变体，可选 `outlined` `filled` `borderless` `underlined` 四
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 Cascader 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits, CascaderProps } from '@sue/design-web-vue'
+import type { CascaderEmits, CascaderProps } from '@w-sue/design-web-vue'
 
 interface Option {
   value: string
@@ -1254,7 +1254,7 @@ const onChange: CascaderEmits['change'] = (value) => {
 适用于一些需要内嵌适用的场景。
 ```vue
 <script setup lang="ts">
-import type { CascaderEmits } from '@sue/design-web-vue'
+import type { CascaderEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 interface Option {

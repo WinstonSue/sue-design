@@ -95,7 +95,7 @@ const value = ref(1)
 通过 `formatter` 格式化数字，以展示具有具体含义的数据，往往需要配合 `parser` 一起使用。
 ```vue
 <script setup lang="ts">
-import type { InputNumberProps } from '@sue/design-web-vue'
+import type { InputNumberProps } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 function onChange(value: number | null) {
@@ -338,7 +338,7 @@ function handleFocus(options: unknown) {
 通过 `classes` 和 `styles` 传入对象/函数可以自定义 InputNumber 的[语义化结构](#semantic-dom)样式。
 ```vue
 <script setup lang="ts">
-import type { InputNumberProps } from '@sue/design-web-vue'
+import type { InputNumberProps } from '@w-sue/design-web-vue'
 
 const shardStyle = {
   root: 'shard',

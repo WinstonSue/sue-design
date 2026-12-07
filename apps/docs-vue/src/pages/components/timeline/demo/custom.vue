@@ -9,7 +9,7 @@ Set a node as an icon or other custom element.
 <script setup lang="ts">
 
 import { Clock } from '@lucide/vue'
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 import { h } from 'vue'
 
 const { token } = theme.useToken()

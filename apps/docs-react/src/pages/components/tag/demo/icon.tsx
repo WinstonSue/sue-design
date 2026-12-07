@@ -1,7 +1,7 @@
 import { Facebook, Linkedin, Twitter, Youtube } from '@/components/brand-icons'
 import React from 'react';
 ;
-import { Divider, Flex, Tag } from '@sue/design-web-react';
+import { Divider, Flex, Tag } from '@w-sue/design-web-react';
 
 // Icons from third-party libraries render as a bare `<svg>` rather than an `.anticon` wrapper.
 // They stay centred whether sized in `em` (StarIcon) or in `px` (HeartIcon, like lucide's default).

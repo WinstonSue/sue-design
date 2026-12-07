@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Flex, Form, Pagination, Table } from "@sue/design-web-react";
+import { Flex, Form, Pagination, Table } from "@w-sue/design-web-react";
 
 type Row = { id: string };
 

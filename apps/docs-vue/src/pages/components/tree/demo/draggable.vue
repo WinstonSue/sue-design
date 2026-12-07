@@ -7,7 +7,7 @@ Drag treeNode to insert after the other treeNode or insert into the other parent
 </docs>
 
 <script setup lang="ts">
-import type { TreeDataNode, TreeEmits } from '@sue/design-web-vue'
+import type { TreeDataNode, TreeEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 type Key = string | number

@@ -191,7 +191,7 @@ Customize the style of the divider.
 You can customize the [semantic dom](#semantic-dom) style of divider by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { DividerProps } from '@sue/design-web-vue'
+import type { DividerProps } from '@w-sue/design-web-vue'
 
 const classesObject: DividerProps['classes'] = {
   root: 'demo-divider-root',

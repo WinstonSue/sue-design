@@ -1,8 +1,8 @@
 import { CircleCheck, CircleX, RotateCw } from 'lucide-react'
 import React from 'react';
 ;
-import type { QRCodeProps } from '@sue/design-web-react';
-import { Button, Flex, QRCode, Space, Spin } from '@sue/design-web-react';
+import type { QRCodeProps } from '@w-sue/design-web-react';
+import { Button, Flex, QRCode, Space, Spin } from '@w-sue/design-web-react';
 
 const value = 'https://design.example';
 

@@ -45,8 +45,8 @@ export default defineConfig({
   external: [
     'vue',
     '@lucide/vue',
-    '@sue/cssinjs/cssinjs-utils',
-    '@sue/cssinjs',
+    '@w-sue/cssinjs/cssinjs-utils',
+    '@w-sue/cssinjs',
     'csstype',
   ],
 })

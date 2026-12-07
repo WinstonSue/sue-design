@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Form, Input, InputNumber } from '@sue/design-web-react';
+import { Button, Form, Input, InputNumber } from '@w-sue/design-web-react';
 
 const layout = {
   labelCol: { span: 8 },

@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, Flex, Radio, Slider } from '@sue/design-web-react';
-import type { FlexProps } from '@sue/design-web-react';
+import { Button, Flex, Radio, Slider } from '@w-sue/design-web-react';
+import type { FlexProps } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [gapSize, setGapSize] = React.useState<FlexProps['gap']>('small');

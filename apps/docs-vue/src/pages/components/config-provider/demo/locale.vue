@@ -8,11 +8,11 @@ Components which need localization support are listed here, you can toggle the l
 
 <script setup lang="ts">
 import { Ellipsis } from '@lucide/vue'
-import type { ConfigProviderProps, TableProps, TourStepItem, UploadFile } from '@sue/design-web-vue'
+import type { ConfigProviderProps, TableProps, TourStepItem, UploadFile } from '@w-sue/design-web-vue'
 
-import { Modal, theme } from '@sue/design-web-vue'
-import enUS from '@sue/design-web-vue/locale/en_US'
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import { Modal, theme } from '@w-sue/design-web-vue'
+import enUS from '@w-sue/design-web-vue/locale/en_US'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 import dayjs from 'dayjs'
 import { reactive, ref, shallowRef, watch } from 'vue'
 import 'dayjs/locale/zh-cn'

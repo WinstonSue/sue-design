@@ -1,4 +1,4 @@
-import { Tabs } from '@sue/design-web-react'
+import { Tabs } from '@w-sue/design-web-react'
 
 export function InstallDependencies(props: {
   npm?: string

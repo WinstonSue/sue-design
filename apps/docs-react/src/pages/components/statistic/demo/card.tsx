@@ -1,7 +1,7 @@
 import { ArrowDown, ArrowUp } from 'lucide-react'
 import React from 'react';
 ;
-import { Card, Col, Row, Statistic } from '@sue/design-web-react';
+import { Card, Col, Row, Statistic } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Row gutter={16}>

@@ -1,34 +1,34 @@
 # Nuxt
 
-`@sue/design-web-vue/nuxt` is the official Nuxt module for `@sue/design-web-vue`.
+`@w-sue/design-web-vue/nuxt` is the official Nuxt module for `@w-sue/design-web-vue`.
 
 ## Version Requirements
 
 - Nuxt >= 4.0.0
 - Vue >= 3.5.0
-- @sue/design-web-vue >= 1.0.4
-- @sue/design-web-vue >= 1.0.1
+- @w-sue/design-web-vue >= 1.0.4
+- @w-sue/design-web-vue >= 1.0.1
 
 ## Installation
 
 ```shell
-npx nuxi@latest module add @sue/design-web-vue/nuxt
+npx nuxi@latest module add @w-sue/design-web-vue/nuxt
 ```
 
 Or install dependencies manually:
 
 <InstallDependencies
-  npm='$ npm i -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  yarn='$ yarn add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  pnpm='$ pnpm add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
-  bun='$ bun add -D @sue/design-web-vue/nuxt @sue/design-web-vue @sue/design-web-vue'
+  npm='$ npm i -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
+  yarn='$ yarn add -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
+  pnpm='$ pnpm add -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
+  bun='$ bun add -D @w-sue/design-web-vue/nuxt @w-sue/design-web-vue @w-sue/design-web-vue'
 />
 
 ## Configuration
 
 ```ts
 export default defineNuxtConfig({
-  modules: ['@sue/design-web-vue/nuxt'],
+  modules: ['@w-sue/design-web-vue/nuxt'],
 })
 ```
 
@@ -57,7 +57,7 @@ Add reset styles:
 
 ```ts
 export default defineNuxtConfig({
-  css: ['@sue/design-spec/reset.css'],
+  css: ['@w-sue/design-spec/reset.css'],
 })
 ```
 
@@ -66,8 +66,8 @@ If you use zero-runtime theme mode (recommended), also include:
 ```ts
 export default defineNuxtConfig({
   css: [
-    '@sue/design-spec/reset.css',
-    '@sue/design-web-vue/dist/sue.css',
+    '@w-sue/design-spec/reset.css',
+    '@w-sue/design-web-vue/dist/sue.css',
   ],
 })
 ```
@@ -90,13 +90,13 @@ Notes:
 `assets/entry.css`
 
 ```css
-@import "@sue/design-spec/reset.css";
+@import "@w-sue/design-spec/reset.css";
 
 ```
 
 ```ts
 export default defineNuxtConfig({
-  modules: ['@sue/design-web-vue/nuxt'],
+  modules: ['@w-sue/design-web-vue/nuxt'],
   css: ['~/assets/entry.css'],
   Sue Design: {
     prefix: 'A',

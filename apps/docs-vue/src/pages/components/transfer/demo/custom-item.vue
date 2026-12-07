@@ -7,7 +7,7 @@ Customize each Transfer Item, allowing you to render a complex datasource.
 </docs>
 
 <script setup lang="ts">
-import type { TransferEmits, TransferProps } from '@sue/design-web-vue'
+import type { TransferEmits, TransferProps } from '@w-sue/design-web-vue'
 import { h, onMounted, ref } from 'vue'
 
 interface RecordType {

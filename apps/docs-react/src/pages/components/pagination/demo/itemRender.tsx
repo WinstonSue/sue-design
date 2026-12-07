@@ -1,6 +1,6 @@
 import React from 'react';
-import type { PaginationProps } from '@sue/design-web-react';
-import { Pagination } from '@sue/design-web-react';
+import type { PaginationProps } from '@w-sue/design-web-react';
+import { Pagination } from '@w-sue/design-web-react';
 
 const itemRender: PaginationProps['itemRender'] = (_, type, originalElement) => {
   if (type === 'prev') {

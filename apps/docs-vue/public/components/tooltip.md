@@ -107,7 +107,7 @@ const buttonWidth = 80
 Support show, hide or keep arrow in the center.
 ```vue
 <script setup lang="ts">
-import type { TooltipProps } from '@sue/design-web-vue'
+import type { TooltipProps } from '@w-sue/design-web-vue'
 import { computed, shallowRef } from 'vue'
 
 const buttonWidth = shallowRef(80)
@@ -333,8 +333,8 @@ const ComponentWithEvents = defineComponent({
 You can customize the [semantic dom](#semantic-dom) style of Tooltip by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { TooltipProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { TooltipProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 

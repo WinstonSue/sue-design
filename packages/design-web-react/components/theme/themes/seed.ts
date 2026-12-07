@@ -20,7 +20,7 @@ export const defaultPresetColors: PresetColorType = {
 const seedToken: SeedToken = {
   // preset color palettes (package-local; React keeps `pink` allowlisted)
   ...defaultPresetColors,
-  // SSOT: @sue/design-spec seedTokens (@generated seedTokens.generated.ts)
+  // SSOT: @w-sue/design-spec seedTokens (@generated seedTokens.generated.ts)
   ...specSeedTokens,
 };
 

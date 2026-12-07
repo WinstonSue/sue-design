@@ -17,7 +17,7 @@ title: 服务端渲染
 ```tsx
 import React from 'react';
 import { createCache, extractStyle, StyleProvider } from '@sue-design/cssinjs';
-import type Entity from '@sue/cssinjs';
+import type Entity from '@w-sue/cssinjs';
 import { renderToString } from 'react-dom/server';
 
 const App = () => {
@@ -93,7 +93,7 @@ fs.writeFileSync(outputPath, css);
 import fs from 'fs';
 import React from 'react';
 import { extractStyle } from '@sue-design/static-style-extract';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const outputPath = './public/sue.css';
 
@@ -176,7 +176,7 @@ export default function App({ Component, pageProps }: AppProps) {
 
 ```tsx
 import { extractStyle } from '@sue-design/static-style-extract';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const cssText = extractStyle((node) => (
   <ConfigProvider
@@ -197,7 +197,7 @@ const cssText = extractStyle((node) => (
 
 ```tsx
 import { extractStyle } from '@sue-design/static-style-extract';
-import { ConfigProvider } from '@sue/design-web-react';
+import { ConfigProvider } from '@w-sue/design-web-react';
 
 const cssText = extractStyle((node) => (
   <>

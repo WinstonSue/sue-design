@@ -1,6 +1,6 @@
 /* eslint-disable react/no-array-index-key */
 import React from 'react';
-import { Flex, Radio } from '@sue/design-web-react';
+import { Flex, Radio } from '@w-sue/design-web-react';
 
 const baseStyle: React.CSSProperties = {
   width: '25%',

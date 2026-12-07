@@ -1,7 +1,7 @@
 import { PanelLeftClose, PanelLeftOpen, Upload as UploadIcon, User, Video } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Button, Layout, Menu, theme } from '@sue/design-web-react';
+import { Button, Layout, Menu, theme } from '@w-sue/design-web-react';
 
 const { Header, Sider, Content } = Layout;
 

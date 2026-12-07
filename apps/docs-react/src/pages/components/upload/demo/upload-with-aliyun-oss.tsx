@@ -1,8 +1,8 @@
 import { Upload as UploadIcon } from 'lucide-react'
 import React, { useEffect, useState } from 'react';
 ;
-import type { UploadFile, UploadProps } from '@sue/design-web-react';
-import { App, Button, Form, Upload } from '@sue/design-web-react';
+import type { UploadFile, UploadProps } from '@w-sue/design-web-react';
+import { App, Button, Form, Upload } from '@w-sue/design-web-react';
 
 interface OSSDataType {
   dir: string;

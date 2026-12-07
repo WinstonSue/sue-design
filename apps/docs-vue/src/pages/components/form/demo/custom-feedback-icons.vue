@@ -8,9 +8,9 @@ Custom validation feedback icons.
 
 <script setup lang="ts">
 import { Bell, SquareX } from '@lucide/vue'
-import type { FormProps } from '@sue/design-web-vue'
+import type { FormProps } from '@w-sue/design-web-vue'
 
-import { Tooltip } from '@sue/design-web-vue'
+import { Tooltip } from '@w-sue/design-web-vue'
 import { h, reactive } from 'vue'
 
 const model = reactive({

@@ -46,7 +46,7 @@ Help; Core Data; Shortcuts; To-Do List; Focus; Operational Modules.
 
 **Design Suggestions**
 
-- Display modules related to daily work, keeping the total number of modules between 5-9;
+- Display modules related to daily work. Let the task and available data determine the number of modules.
 - Present the most frequently used content on the first screen whenever possible;
 - Provide role-based differentiated views.
 

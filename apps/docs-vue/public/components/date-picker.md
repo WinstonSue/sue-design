@@ -66,7 +66,7 @@ const year = shallowRef()
 Multiple selections. Does not support `showTime` and `picker="time"`.
 ```vue
 <script setup lang="ts">
-import type { DatePickerEmits } from '@sue/design-web-vue/date-picker/generatePicker/generateSinglePicker.tsx'
+import type { DatePickerEmits } from '@w-sue/design-web-vue/date-picker/generatePicker/generateSinglePicker.tsx'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { shallowRef } from 'vue'
@@ -110,7 +110,7 @@ const handleChange: DatePickerEmits<Dayjs>['change'] = (date, dateString) => {
 DatePicker will automatically determine whether to show a confirm button according to the `picker` property. You can also set the `needConfirm` property to determine whether to show a confirm button. When `needConfirm` is set, the user must click the confirm button to complete the selection. Otherwise, the selection will be submitted when the picker loses focus or selects a date.
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const handleChange: DatePickerProps<Dayjs, false>['onChange'] = (date, dateString) => {
@@ -159,7 +159,7 @@ function handleChange(value: any) {
 We can set the date format by `format`. When `format` is an array, the input box can be entered in any of the valid formats of the array.
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import dayjs from 'dayjs'
 import customParseFormat from 'dayjs/plugin/customParseFormat'
 import { shallowRef } from 'vue'
@@ -453,7 +453,7 @@ function handleChange(date: any, dateString: string | string[]) {
 Using `info.from` of `disabledDate` to limit the dynamic date range selection.
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 
 const getYearMonth = (date: Dayjs) => date.year() * 12 + date.month()
@@ -517,7 +517,7 @@ const disabled6MonthsDate: DatePickerProps['disabledDate'] = (current, { from, t
 We can set preset ranges to RangePicker to improve user experience. Since `5.8.0`, preset value supports callback function.
 ```vue
 <script setup lang="ts">
-import type { RangePickerProps } from '@sue/design-web-vue'
+import type { RangePickerProps } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { h } from 'vue'
@@ -643,7 +643,7 @@ const size = shallowRef<SizeType>('medium')
 We can customize the rendering of the cells in the calendar by providing a `cellRender` slot to `DatePicker`.
 ```vue
 <script setup lang="ts">
-import { theme } from '@sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { token } = theme.useToken()
 const highlightStyle = {
@@ -772,7 +772,7 @@ Custom menu, external selection panel.
 ```vue
 <script setup lang="ts">
 import { ChevronDown } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
 import type { Dayjs } from 'dayjs'
 import dayjs from 'dayjs'
 import { computed, h, ref, resolveComponent } from 'vue'
@@ -991,8 +991,8 @@ function handleRangeOpenChange(nextOpen: boolean) {
 Use `locale` to support special calendar format.
 ```vue
 <script setup lang="ts">
-import en from '@sue/design-web-vue/date-picker/locale/en_US'
-import enUS from '@sue/design-web-vue/locale/en_US'
+import en from '@w-sue/design-web-vue/date-picker/locale/en_US'
+import enUS from '@w-sue/design-web-vue/locale/en_US'
 import dayjs from 'dayjs'
 import buddhistEra from 'dayjs/plugin/buddhistEra'
 import { shallowRef } from 'vue'
@@ -1094,8 +1094,8 @@ Variants of DatePicker, there are four variants: `outlined` `filled` `borderless
 You can customize the [semantic dom](#semantic-dom) style of DatePicker by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const { useToken } = theme
 const { token } = useToken()
@@ -1140,7 +1140,7 @@ const stylesFn: DatePickerProps['styles'] = (info) => {
 You can manually specify the position of the popup via `placement`.
 ```vue
 <script setup lang="ts">
-import type { DatePickerProps } from '@sue/design-web-vue'
+import type { DatePickerProps } from '@w-sue/design-web-vue'
 import { shallowRef } from 'vue'
 
 type PlacementType = DatePickerProps['placement']
@@ -1223,7 +1223,7 @@ If there are special needs (only modifying single component language), Please us
 
 ```vue
 <script setup lang="ts">
-import zhCN from '@sue/design-web-vue/locale/zh_CN'
+import zhCN from '@w-sue/design-web-vue/locale/zh_CN'
 import dayjs from 'dayjs'
 
 import 'dayjs/locale/zh-cn'

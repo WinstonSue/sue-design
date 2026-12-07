@@ -1,7 +1,7 @@
 import { CircleX, Trash2 } from 'lucide-react'
 import React from 'react';
 ;
-import { Flex, Tag } from '@sue/design-web-react';
+import { Flex, Tag } from '@w-sue/design-web-react';
 
 const preventDefault = (e: React.MouseEvent<HTMLElement>) => {
   e.preventDefault();

@@ -7,7 +7,7 @@ Controlled page number.
 </docs>
 
 <script setup lang="ts">
-import type { PaginationEmits } from '@sue/design-web-vue'
+import type { PaginationEmits } from '@w-sue/design-web-vue'
 import { ref } from 'vue'
 
 const current = ref(3)

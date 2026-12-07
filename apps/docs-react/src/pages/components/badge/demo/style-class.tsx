@@ -1,8 +1,8 @@
 import React from 'react';
-import { Avatar, Badge, Card, Flex, Space } from '@sue/design-web-react';
-import type { BadgeProps, GetProp } from '@sue/design-web-react';
+import { Avatar, Badge, Card, Flex, Space } from '@w-sue/design-web-react';
+import type { BadgeProps, GetProp } from '@w-sue/design-web-react';
 import { createStaticStyles } from 'antd-style';
-import type { RibbonProps } from '@sue/design-web-react/badge/Ribbon';
+import type { RibbonProps } from '@w-sue/design-web-react/badge/Ribbon';
 
 const badgeClassNames = createStaticStyles(({ css }) => ({
   indicator: css`

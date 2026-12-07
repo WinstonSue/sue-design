@@ -1,5 +1,5 @@
 import React from 'react';
-import { Input, QRCode, Space } from '@sue/design-web-react';
+import { Input, QRCode, Space } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [text, setText] = React.useState('https://design.example');

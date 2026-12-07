@@ -1,8 +1,8 @@
 import { Moon, Sun } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import { Flex, Segmented } from '@sue/design-web-react';
-import type { SegmentedProps } from '@sue/design-web-react';
+import { Flex, Segmented } from '@w-sue/design-web-react';
+import type { SegmentedProps } from '@w-sue/design-web-react';
 
 type SizeType = NonNullable<SegmentedProps['size']>;
 

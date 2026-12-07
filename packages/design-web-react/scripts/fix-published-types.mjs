@@ -212,3 +212,10 @@ walkDeclarations(distRoot, (file) => {
 })
 if (leftovers.length) throw new Error(`Published declarations still have unresolved specifiers:\n${leftovers.join('\n')}`)
 console.log('patched vendored picker, image, tree, and upload declarations')
+
+const jsxCompat = path.join(distRoot, 'react-jsx-compat.d.ts')
+fs.copyFileSync(path.join(packageRoot, 'scripts/types/react-jsx-compat.d.ts'), jsxCompat)
+const rootDeclaration = path.join(distRoot, 'index.d.ts')
+const jsxImport = "import './react-jsx-compat.js';\n"
+const declarationSource = fs.readFileSync(rootDeclaration, 'utf8')
+if (!declarationSource.includes(jsxImport.trim())) fs.writeFileSync(rootDeclaration, jsxImport + declarationSource)

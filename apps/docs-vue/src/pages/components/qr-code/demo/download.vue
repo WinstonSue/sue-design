@@ -7,7 +7,7 @@ A way to download QRCode.
 </docs>
 
 <script setup lang="ts">
-import type { QRCodeProps } from '@sue/design-web-vue'
+import type { QRCodeProps } from '@w-sue/design-web-vue'
 import { ref, useTemplateRef } from 'vue'
 
 const renderType = ref<QRCodeProps['type']>('canvas')

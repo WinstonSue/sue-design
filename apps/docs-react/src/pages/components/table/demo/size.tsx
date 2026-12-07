@@ -1,6 +1,6 @@
 import React from 'react';
-import { Divider, Table } from '@sue/design-web-react';
-import type { TableColumnsType } from '@sue/design-web-react';
+import { Divider, Table } from '@w-sue/design-web-react';
+import type { TableColumnsType } from '@w-sue/design-web-react';
 
 interface DataType {
   key: React.Key;

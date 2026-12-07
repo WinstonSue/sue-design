@@ -8,8 +8,8 @@ The context menu with shortcut.
 
 <script setup lang="ts">
 import { Settings } from '@lucide/vue'
-import type { MenuItemType } from '@sue/design-web-vue'
-import { theme } from '@sue/design-web-vue'
+import type { MenuItemType } from '@w-sue/design-web-vue'
+import { theme } from '@w-sue/design-web-vue'
 
 const items: MenuItemType[] = [
   {

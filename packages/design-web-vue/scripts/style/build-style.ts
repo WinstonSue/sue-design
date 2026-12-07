@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { createCache, extractStyle, StyleProvider } from '@sue/cssinjs'
+import { createCache, extractStyle, StyleProvider } from '@w-sue/cssinjs'
 import { createSSRApp, Fragment, h } from 'vue'
 import { renderToString } from 'vue/server-renderer'
 // eslint-disable-next-line antfu/no-import-dist

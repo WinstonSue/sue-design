@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Flex, message, Tag } from '@sue/design-web-react';
+import { Flex, message, Tag } from '@w-sue/design-web-react';
 import { CircleCheck, CircleX } from 'lucide-react';
 
 const { CheckableTag } = Tag;

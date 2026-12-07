@@ -540,7 +540,7 @@ function handleFocus(options: unknown) {
 You can customize the [semantic dom](#semantic-input) style of Input by passing objects/functions through `classes` and `styles`.
 ```vue
 <script setup lang="ts">
-import type { InputOTPProps, InputPasswordProps, InputProps, InputSearchProps, TextAreaProps } from '@sue/design-web-vue'
+import type { InputOTPProps, InputPasswordProps, InputProps, InputSearchProps, TextAreaProps } from '@w-sue/design-web-vue'
 
 const classes: InputProps['classes'] = {
   root: 'effect',

@@ -8,8 +8,8 @@ Use `holderRender` to set the `Provider` for the static methods `message`,`modal
 
 <script setup lang="ts">
 import { CircleAlert } from '@lucide/vue'
-import { StyleProvider } from '@sue/cssinjs'
-import { App, ConfigProvider, message, Modal, notification } from '@sue/design-web-vue'
+import { StyleProvider } from '@w-sue/cssinjs'
+import { App, ConfigProvider, message, Modal, notification } from '@w-sue/design-web-vue'
 import { h, onBeforeUnmount, onMounted } from 'vue'
 
 function holderRender(children: any) {

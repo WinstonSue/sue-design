@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { Check, ChevronDown, X } from '@lucide/vue'
-import type { ConfigProviderProps } from '@sue/design-web-vue'
+import type { ConfigProviderProps } from '@w-sue/design-web-vue'
 
-import { Modal } from '@sue/design-web-vue'
-import { createStyles } from '@sue/design-web-style'
+import { Modal } from '@w-sue/design-web-vue'
+import { createStyles } from '@w-sue/design-web-style'
 import { computed } from 'vue'
 import { useLocale } from '@/composables/use-locale'
 

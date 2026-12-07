@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button, Modal } from '@sue/design-web-react';
+import { Button, Modal } from '@w-sue/design-web-react';
 
 /**
  * Vue has static `Modal.open` for a regular modal.

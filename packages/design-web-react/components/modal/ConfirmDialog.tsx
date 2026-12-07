@@ -1,3 +1,4 @@
+import { normalizeMaskConfig } from '../_util/hooks'
 import { SueIcon } from '../_util/icon'
 import { CircleAlert, CircleCheck, CircleX, Info } from 'lucide-react'
 import * as React from 'react';
@@ -5,7 +6,6 @@ import * as React from 'react';
 import { clsx } from 'clsx';
 
 import fallbackProp from '../_util/fallbackProp';
-import { CONTAINER_MAX_OFFSET, normalizeMaskConfig } from '../_util/hooks';
 import { isFunction, isPlainObject, isReactRenderable } from '../_util/is';
 import { getTransitionName } from '../_util/motion';
 import { devUseWarning } from '../_util/warning';
@@ -13,7 +13,6 @@ import type { ThemeConfig } from '../config-provider';
 import ConfigProvider from '../config-provider';
 import { useComponentConfig } from '../config-provider/context';
 import { useLocale } from '../locale';
-import useToken from '../theme/useToken';
 import CancelBtn from './components/ConfirmCancelBtn';
 import OkBtn from './components/ConfirmOkBtn';
 import type { ModalContextProps } from './context';
@@ -233,17 +232,7 @@ const ConfirmDialog: React.FC<ConfirmDialogProps> = (props) => {
     return nextMaskConfig;
   }, [mask]);
 
-  // ========================= zIndex =========================
-  const [, token] = useToken();
-
-  const mergedZIndex = React.useMemo(() => {
-    if (zIndex !== undefined) {
-      return zIndex;
-    }
-
-    // Static always use max zIndex
-    return token.zIndexPopupBase + CONTAINER_MAX_OFFSET;
-  }, [zIndex, token]);
+  const mergedZIndex = zIndex;
 
   // ========================= Render =========================
   return (

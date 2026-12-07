@@ -1,5 +1,5 @@
 import React from 'react';
-import { Carousel } from '@sue/design-web-react';
+import { Carousel } from '@w-sue/design-web-react';
 
 const contentStyle: React.CSSProperties = {
   margin: 0,

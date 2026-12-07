@@ -1,6 +1,6 @@
 import React from 'react';
-import { Button, Tour } from '@sue/design-web-react';
-import type { TourProps } from '@sue/design-web-react';
+import { Button, Tour } from '@w-sue/design-web-react';
+import type { TourProps } from '@w-sue/design-web-react';
 
 import SemanticPreview from '@/components/SemanticPreview';
 import useLocale from '@/hooks/useLocale';

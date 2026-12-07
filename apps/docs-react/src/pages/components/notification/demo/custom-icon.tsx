@@ -1,7 +1,7 @@
 import { Smile } from 'lucide-react'
 import React from 'react';
 ;
-import { Button, notification } from '@sue/design-web-react';
+import { Button, notification } from '@w-sue/design-web-react';
 
 const App: React.FC = () => {
   const [api, contextHolder] = notification.useNotification();

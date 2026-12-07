@@ -252,7 +252,7 @@ export type { SpinProps } from './spin';
 import Splitter from './splitter';
 export { Splitter };
 export const SplitterPanel = Splitter.Panel;
-export type { SplitterProps } from './splitter';
+export type { SplitterProps, SplitterDraggerAccessibility, SplitterDraggerInfo } from './splitter';
 
 import Statistic from './statistic';
 export { Statistic };
@@ -344,7 +344,7 @@ export const unstableSetRender: any = () => {
   warning(
     false,
     'compatible',
-    `@sue/design-web-react supports React 18+ already; unstableSetRender is a no-op compatibility stub.`,
+    `@w-sue/design-web-react supports React 18+ already; unstableSetRender is a no-op compatibility stub.`,
   );
 };
 
@@ -353,6 +353,6 @@ if (process.env.NODE_ENV !== 'production') {
   warning(
     majorVersion >= 18,
     'version',
-    `@sue/design-web-react no longer supports React versions below 18. Please upgrade to React 18 or higher.`,
+    `@w-sue/design-web-react no longer supports React versions below 18. Please upgrade to React 18 or higher.`,
   );
 }

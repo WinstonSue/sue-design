@@ -1,5 +1,5 @@
 import React, { createContext } from 'react';
-import { Button, Modal, Space } from '@sue/design-web-react';
+import { Button, Modal, Space } from '@w-sue/design-web-react';
 
 const ReachableContext = createContext<string | null>(null);
 const UnreachableContext = createContext<string | null>(null);

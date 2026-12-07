@@ -1,5 +1,5 @@
 import React from 'react';
-import { Anchor, Col, Row } from '@sue/design-web-react';
+import { Anchor, Col, Row } from '@w-sue/design-web-react';
 
 const App: React.FC = () => (
   <Row>

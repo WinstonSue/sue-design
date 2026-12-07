@@ -7,7 +7,7 @@ Customize header and body cells via the headerCell and bodyCell slots.
 </docs>
 
 <script setup lang="ts">
-import type { TableProps } from '@sue/design-web-vue'
+import type { TableProps } from '@w-sue/design-web-vue'
 
 interface DataItem {
   key: string

@@ -1,8 +1,8 @@
 import { Box, ChartPie, LayoutGrid, Mail, Monitor, PanelLeftClose, PanelLeftOpen } from 'lucide-react'
 import React, { useState } from 'react';
 ;
-import type { MenuProps } from '@sue/design-web-react';
-import { Button, Menu } from '@sue/design-web-react';
+import type { MenuProps } from '@w-sue/design-web-react';
+import { Button, Menu } from '@w-sue/design-web-react';
 
 type MenuItem = Required<MenuProps>['items'][number];
 

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Tree } from '@sue/design-web-react';
+import { Tree } from '@w-sue/design-web-react';
 
 interface DataNode {
   title: string;
