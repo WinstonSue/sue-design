@@ -37,6 +37,7 @@ jobs:
         working-directory: packages/design-web-react
       - run: pnpm run build
         id: build
+        timeout-minutes: 10
       # Report all independent checks after a successful build, even when another check fails.
       - run: pnpm run typecheck
         if: ${{ !cancelled() && steps.build.outcome == 'success' }}
@@ -91,6 +92,7 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm run build
+        timeout-minutes: 10
       - uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node }}
