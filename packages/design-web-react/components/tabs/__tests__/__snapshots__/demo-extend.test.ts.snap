@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/tabs/demo/animated.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
@@ -139,25 +139,35 @@ Array [
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -281,25 +291,35 @@ exports[`renders components/tabs/demo/basic.tsx extend context correctly 1`] = `
         style="visibility: hidden; order: 1;"
         type="button"
       >
-        <span
-          aria-label="ellipsis"
-          class="sue-icon sue-icon-ellipsis"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="ellipsis"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="19"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="5"
+            cy="12"
+            r="1"
+          />
+        </svg>
       </button>
       <div
         class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -421,25 +441,35 @@ exports[`renders components/tabs/demo/card.tsx extend context correctly 1`] = `
         style="visibility: hidden; order: 1;"
         type="button"
       >
-        <span
-          aria-label="ellipsis"
-          class="sue-icon sue-icon-ellipsis"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="ellipsis"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="19"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="5"
+            cy="12"
+            r="1"
+          />
+        </svg>
       </button>
       <div
         class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -485,7 +515,7 @@ exports[`renders components/tabs/demo/card.tsx extend context correctly 2`] = `[
 
 exports[`renders components/tabs/demo/card-top.tsx extend context correctly 1`] = `
 <div
-  class="acss-1pyw6lr"
+  class="acss-txmtrp"
 >
   <div
     class="sue-tabs sue-tabs-top sue-tabs-card css-var-test-id sue-tabs-css-var"
@@ -564,25 +594,35 @@ exports[`renders components/tabs/demo/card-top.tsx extend context correctly 1`] 
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -618,13 +658,16 @@ exports[`renders components/tabs/demo/card-top.tsx extend context correctly 1`] 
           tabindex="0"
         >
           <p>
-            Content of Tab Pane 1
+            Content of Tab Pane 
+            1
           </p>
           <p>
-            Content of Tab Pane 1
+            Content of Tab Pane 
+            1
           </p>
           <p>
-            Content of Tab Pane 1
+            Content of Tab Pane 
+            1
           </p>
         </div>
       </div>
@@ -713,25 +756,35 @@ exports[`renders components/tabs/demo/centered.tsx extend context correctly 1`] 
         style="visibility: hidden; order: 1;"
         type="button"
       >
-        <span
-          aria-label="ellipsis"
-          class="sue-icon sue-icon-ellipsis"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="ellipsis"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="19"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="5"
+            cy="12"
+            r="1"
+          />
+        </svg>
       </button>
       <div
         class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -774,1867 +827,6 @@ exports[`renders components/tabs/demo/centered.tsx extend context correctly 1`] 
 `;
 
 exports[`renders components/tabs/demo/centered.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/tabs/demo/component-token.tsx extend context correctly 1`] = `
-Array [
-  <div>
-    <div
-      class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
-      style="margin-bottom: 32px;"
-    >
-      <div
-        aria-orientation="horizontal"
-        class="sue-tabs-nav"
-        role="tablist"
-      >
-        <div
-          class="sue-tabs-nav-wrap"
-        >
-          <div
-            class="sue-tabs-nav-list"
-            style="transform: translate(0px, 0px);"
-          >
-            <div
-              class="sue-tabs-tab sue-tabs-tab-active"
-              data-node-key="1"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-1"
-                aria-disabled="false"
-                aria-selected="true"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-1"
-                role="tab"
-                tabindex="0"
-              >
-                Tab 1
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab"
-              data-node-key="2"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-2"
-                aria-disabled="false"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-2"
-                role="tab"
-                tabindex="-1"
-              >
-                Tab 2
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab sue-tabs-tab-disabled"
-              data-node-key="3"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-3"
-                aria-disabled="true"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-3"
-                role="tab"
-              >
-                Tab 3
-              </div>
-            </div>
-            <div
-              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-        >
-          <button
-            aria-controls="rc-tabs-test-more-popup"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            class="sue-tabs-nav-more"
-            id="rc-tabs-test-more"
-            style="visibility: hidden; order: 1;"
-            type="button"
-          >
-            <span
-              aria-label="ellipsis"
-              class="sue-icon sue-icon-ellipsis"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="ellipsis"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-          >
-            <ul
-              aria-label="expanded dropdown"
-              class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-              data-menu-list="true"
-              id="rc-tabs-test-more-popup"
-              role="listbox"
-              tabindex="-1"
-            />
-            <div
-              aria-hidden="true"
-              style="display: none;"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-extra-content"
-        >
-          <button
-            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-            type="button"
-          >
-            <span>
-              Extra Action
-            </span>
-          </button>
-        </div>
-      </div>
-      <div
-        class="sue-tabs-body-holder"
-      >
-        <div
-          class="sue-tabs-body sue-tabs-body-top"
-        >
-          <div
-            aria-hidden="false"
-            aria-labelledby="rc-tabs-test-tab-1"
-            class="sue-tabs-content sue-tabs-content-active"
-            id="rc-tabs-test-panel-1"
-            role="tabpanel"
-            tabindex="0"
-          >
-            Content of Tab Pane 1
-          </div>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-tabs sue-tabs-left css-var-test-id sue-tabs-css-var"
-      style="margin-bottom: 32px;"
-    >
-      <div
-        aria-orientation="vertical"
-        class="sue-tabs-nav"
-        role="tablist"
-      >
-        <div
-          class="sue-tabs-nav-wrap"
-        >
-          <div
-            class="sue-tabs-nav-list"
-            style="transform: translate(0px, 0px);"
-          >
-            <div
-              class="sue-tabs-tab sue-tabs-tab-active"
-              data-node-key="1"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-1"
-                aria-disabled="false"
-                aria-selected="true"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-1"
-                role="tab"
-                tabindex="0"
-              >
-                Tab 1
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab"
-              data-node-key="2"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-2"
-                aria-disabled="false"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-2"
-                role="tab"
-                tabindex="-1"
-              >
-                Tab 2
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab sue-tabs-tab-disabled"
-              data-node-key="3"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-3"
-                aria-disabled="true"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-3"
-                role="tab"
-              >
-                Tab 3
-              </div>
-            </div>
-            <div
-              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-        >
-          <button
-            aria-controls="rc-tabs-test-more-popup"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            class="sue-tabs-nav-more"
-            id="rc-tabs-test-more"
-            style="visibility: hidden; order: 1;"
-            type="button"
-          >
-            <span
-              aria-label="ellipsis"
-              class="sue-icon sue-icon-ellipsis"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="ellipsis"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-          >
-            <ul
-              aria-label="expanded dropdown"
-              class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-              data-menu-list="true"
-              id="rc-tabs-test-more-popup"
-              role="listbox"
-              tabindex="-1"
-            />
-            <div
-              aria-hidden="true"
-              style="display: none;"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-extra-content"
-        >
-          <button
-            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-            type="button"
-          >
-            <span>
-              Extra Action
-            </span>
-          </button>
-        </div>
-      </div>
-      <div
-        class="sue-tabs-body-holder"
-      >
-        <div
-          class="sue-tabs-body sue-tabs-body-left"
-        >
-          <div
-            aria-hidden="false"
-            aria-labelledby="rc-tabs-test-tab-1"
-            class="sue-tabs-content sue-tabs-content-active"
-            id="rc-tabs-test-panel-1"
-            role="tabpanel"
-            tabindex="0"
-          >
-            Content of Tab Pane 1
-          </div>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-tabs sue-tabs-top sue-tabs-small css-var-test-id sue-tabs-css-var"
-      style="margin-bottom: 32px;"
-    >
-      <div
-        aria-orientation="horizontal"
-        class="sue-tabs-nav"
-        role="tablist"
-      >
-        <div
-          class="sue-tabs-nav-wrap"
-        >
-          <div
-            class="sue-tabs-nav-list"
-            style="transform: translate(0px, 0px);"
-          >
-            <div
-              class="sue-tabs-tab sue-tabs-tab-active"
-              data-node-key="1"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-1"
-                aria-disabled="false"
-                aria-selected="true"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-1"
-                role="tab"
-                tabindex="0"
-              >
-                Tab 1
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab"
-              data-node-key="2"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-2"
-                aria-disabled="false"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-2"
-                role="tab"
-                tabindex="-1"
-              >
-                Tab 2
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab sue-tabs-tab-disabled"
-              data-node-key="3"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-3"
-                aria-disabled="true"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-3"
-                role="tab"
-              >
-                Tab 3
-              </div>
-            </div>
-            <div
-              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-        >
-          <button
-            aria-controls="rc-tabs-test-more-popup"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            class="sue-tabs-nav-more"
-            id="rc-tabs-test-more"
-            style="visibility: hidden; order: 1;"
-            type="button"
-          >
-            <span
-              aria-label="ellipsis"
-              class="sue-icon sue-icon-ellipsis"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="ellipsis"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-          >
-            <ul
-              aria-label="expanded dropdown"
-              class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-              data-menu-list="true"
-              id="rc-tabs-test-more-popup"
-              role="listbox"
-              tabindex="-1"
-            />
-            <div
-              aria-hidden="true"
-              style="display: none;"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-extra-content"
-        >
-          <button
-            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-            type="button"
-          >
-            <span>
-              Extra Action
-            </span>
-          </button>
-        </div>
-      </div>
-      <div
-        class="sue-tabs-body-holder"
-      >
-        <div
-          class="sue-tabs-body sue-tabs-body-top"
-        >
-          <div
-            aria-hidden="false"
-            aria-labelledby="rc-tabs-test-tab-1"
-            class="sue-tabs-content sue-tabs-content-active"
-            id="rc-tabs-test-panel-1"
-            role="tabpanel"
-            tabindex="0"
-          >
-            Content of Tab Pane 1
-          </div>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-tabs sue-tabs-top sue-tabs-large css-var-test-id sue-tabs-css-var"
-      style="margin-bottom: 32px;"
-    >
-      <div
-        aria-orientation="horizontal"
-        class="sue-tabs-nav"
-        role="tablist"
-      >
-        <div
-          class="sue-tabs-nav-wrap"
-        >
-          <div
-            class="sue-tabs-nav-list"
-            style="transform: translate(0px, 0px);"
-          >
-            <div
-              class="sue-tabs-tab sue-tabs-tab-active"
-              data-node-key="1"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-1"
-                aria-disabled="false"
-                aria-selected="true"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-1"
-                role="tab"
-                tabindex="0"
-              >
-                Tab 1
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab"
-              data-node-key="2"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-2"
-                aria-disabled="false"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-2"
-                role="tab"
-                tabindex="-1"
-              >
-                Tab 2
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab sue-tabs-tab-disabled"
-              data-node-key="3"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-3"
-                aria-disabled="true"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-3"
-                role="tab"
-              >
-                Tab 3
-              </div>
-            </div>
-            <div
-              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-        >
-          <button
-            aria-controls="rc-tabs-test-more-popup"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            class="sue-tabs-nav-more"
-            id="rc-tabs-test-more"
-            style="visibility: hidden; order: 1;"
-            type="button"
-          >
-            <span
-              aria-label="ellipsis"
-              class="sue-icon sue-icon-ellipsis"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="ellipsis"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-          >
-            <ul
-              aria-label="expanded dropdown"
-              class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-              data-menu-list="true"
-              id="rc-tabs-test-more-popup"
-              role="listbox"
-              tabindex="-1"
-            />
-            <div
-              aria-hidden="true"
-              style="display: none;"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-extra-content"
-        >
-          <button
-            class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-            type="button"
-          >
-            <span>
-              Extra Action
-            </span>
-          </button>
-        </div>
-      </div>
-      <div
-        class="sue-tabs-body-holder"
-      >
-        <div
-          class="sue-tabs-body sue-tabs-body-top"
-        >
-          <div
-            aria-hidden="false"
-            aria-labelledby="rc-tabs-test-tab-1"
-            class="sue-tabs-content sue-tabs-content-active"
-            id="rc-tabs-test-panel-1"
-            role="tabpanel"
-            tabindex="0"
-          >
-            Content of Tab Pane 1
-          </div>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-tabs sue-tabs-top sue-tabs-card sue-tabs-centered css-var-test-id sue-tabs-css-var"
-    >
-      <div
-        aria-orientation="horizontal"
-        class="sue-tabs-nav"
-        role="tablist"
-      >
-        <div
-          class="sue-tabs-nav-wrap"
-        >
-          <div
-            class="sue-tabs-nav-list"
-            style="transform: translate(0px, 0px);"
-          >
-            <div
-              class="sue-tabs-tab sue-tabs-tab-active"
-              data-node-key="1"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-1"
-                aria-disabled="false"
-                aria-selected="true"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-1"
-                role="tab"
-                tabindex="0"
-              >
-                Tab 1
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab"
-              data-node-key="2"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-2"
-                aria-disabled="false"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-2"
-                role="tab"
-                tabindex="-1"
-              >
-                Tab 2
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab sue-tabs-tab-disabled"
-              data-node-key="3"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-3"
-                aria-disabled="true"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-3"
-                role="tab"
-              >
-                Tab 3
-              </div>
-            </div>
-            <div
-              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-        >
-          <button
-            aria-controls="rc-tabs-test-more-popup"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            class="sue-tabs-nav-more"
-            id="rc-tabs-test-more"
-            style="visibility: hidden; order: 1;"
-            type="button"
-          >
-            <span
-              aria-label="ellipsis"
-              class="sue-icon sue-icon-ellipsis"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="ellipsis"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-          >
-            <ul
-              aria-label="expanded dropdown"
-              class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-              data-menu-list="true"
-              id="rc-tabs-test-more-popup"
-              role="listbox"
-              tabindex="-1"
-            />
-            <div
-              aria-hidden="true"
-              style="display: none;"
-            />
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-tabs-body-holder"
-      >
-        <div
-          class="sue-tabs-body sue-tabs-body-top"
-        >
-          <div
-            aria-hidden="false"
-            aria-labelledby="rc-tabs-test-tab-1"
-            class="sue-tabs-content sue-tabs-content-active"
-            id="rc-tabs-test-panel-1"
-            role="tabpanel"
-            tabindex="0"
-          >
-            Content of Tab Pane 1
-          </div>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-tabs sue-tabs-top sue-tabs-small sue-tabs-card sue-tabs-centered css-var-test-id sue-tabs-css-var"
-    >
-      <div
-        aria-orientation="horizontal"
-        class="sue-tabs-nav"
-        role="tablist"
-      >
-        <div
-          class="sue-tabs-nav-wrap"
-        >
-          <div
-            class="sue-tabs-nav-list"
-            style="transform: translate(0px, 0px);"
-          >
-            <div
-              class="sue-tabs-tab sue-tabs-tab-active"
-              data-node-key="1"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-1"
-                aria-disabled="false"
-                aria-selected="true"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-1"
-                role="tab"
-                tabindex="0"
-              >
-                Tab 1
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab"
-              data-node-key="2"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-2"
-                aria-disabled="false"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-2"
-                role="tab"
-                tabindex="-1"
-              >
-                Tab 2
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab sue-tabs-tab-disabled"
-              data-node-key="3"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-3"
-                aria-disabled="true"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-3"
-                role="tab"
-              >
-                Tab 3
-              </div>
-            </div>
-            <div
-              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-        >
-          <button
-            aria-controls="rc-tabs-test-more-popup"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            class="sue-tabs-nav-more"
-            id="rc-tabs-test-more"
-            style="visibility: hidden; order: 1;"
-            type="button"
-          >
-            <span
-              aria-label="ellipsis"
-              class="sue-icon sue-icon-ellipsis"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="ellipsis"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-          >
-            <ul
-              aria-label="expanded dropdown"
-              class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-              data-menu-list="true"
-              id="rc-tabs-test-more-popup"
-              role="listbox"
-              tabindex="-1"
-            />
-            <div
-              aria-hidden="true"
-              style="display: none;"
-            />
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-tabs-body-holder"
-      >
-        <div
-          class="sue-tabs-body sue-tabs-body-top"
-        >
-          <div
-            aria-hidden="false"
-            aria-labelledby="rc-tabs-test-tab-1"
-            class="sue-tabs-content sue-tabs-content-active"
-            id="rc-tabs-test-panel-1"
-            role="tabpanel"
-            tabindex="0"
-          >
-            Content of Tab Pane 1
-          </div>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-tabs sue-tabs-top sue-tabs-large sue-tabs-card sue-tabs-centered css-var-test-id sue-tabs-css-var"
-    >
-      <div
-        aria-orientation="horizontal"
-        class="sue-tabs-nav"
-        role="tablist"
-      >
-        <div
-          class="sue-tabs-nav-wrap"
-        >
-          <div
-            class="sue-tabs-nav-list"
-            style="transform: translate(0px, 0px);"
-          >
-            <div
-              class="sue-tabs-tab sue-tabs-tab-active"
-              data-node-key="1"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-1"
-                aria-disabled="false"
-                aria-selected="true"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-1"
-                role="tab"
-                tabindex="0"
-              >
-                Tab 1
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab"
-              data-node-key="2"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-2"
-                aria-disabled="false"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-2"
-                role="tab"
-                tabindex="-1"
-              >
-                Tab 2
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab sue-tabs-tab-disabled"
-              data-node-key="3"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-3"
-                aria-disabled="true"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-3"
-                role="tab"
-              >
-                Tab 3
-              </div>
-            </div>
-            <div
-              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-        >
-          <button
-            aria-controls="rc-tabs-test-more-popup"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            class="sue-tabs-nav-more"
-            id="rc-tabs-test-more"
-            style="visibility: hidden; order: 1;"
-            type="button"
-          >
-            <span
-              aria-label="ellipsis"
-              class="sue-icon sue-icon-ellipsis"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="ellipsis"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-          >
-            <ul
-              aria-label="expanded dropdown"
-              class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-              data-menu-list="true"
-              id="rc-tabs-test-more-popup"
-              role="listbox"
-              tabindex="-1"
-            />
-            <div
-              aria-hidden="true"
-              style="display: none;"
-            />
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-tabs-body-holder"
-      >
-        <div
-          class="sue-tabs-body sue-tabs-body-top"
-        >
-          <div
-            aria-hidden="false"
-            aria-labelledby="rc-tabs-test-tab-1"
-            class="sue-tabs-content sue-tabs-content-active"
-            id="rc-tabs-test-panel-1"
-            role="tabpanel"
-            tabindex="0"
-          >
-            Content of Tab Pane 1
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>,
-  <div
-    class="sue-tabs sue-tabs-top sue-tabs-editable sue-tabs-small sue-tabs-card sue-tabs-editable-card css-var-test-id sue-tabs-css-var"
-  >
-    <div
-      aria-orientation="horizontal"
-      class="sue-tabs-nav"
-      role="tablist"
-    >
-      <div
-        class="sue-tabs-nav-wrap"
-      >
-        <div
-          class="sue-tabs-nav-list"
-          style="transform: translate(0px, 0px);"
-        >
-          <div
-            class="sue-tabs-tab sue-tabs-tab-with-remove sue-tabs-tab-active"
-            data-node-key="1"
-          >
-            <div
-              aria-controls="rc-tabs-test-panel-1"
-              aria-disabled="false"
-              aria-selected="true"
-              class="sue-tabs-tab-btn"
-              id="rc-tabs-test-tab-1"
-              role="tab"
-              tabindex="0"
-            >
-              Tab 1
-            </div>
-            <button
-              aria-label="remove"
-              class="sue-tabs-tab-remove"
-              tabindex="0"
-              type="button"
-            >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
-              >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
-            </button>
-          </div>
-          <div
-            class="sue-tabs-tab sue-tabs-tab-with-remove"
-            data-node-key="2"
-          >
-            <div
-              aria-controls="rc-tabs-test-panel-2"
-              aria-disabled="false"
-              aria-selected="false"
-              class="sue-tabs-tab-btn"
-              id="rc-tabs-test-tab-2"
-              role="tab"
-              tabindex="-1"
-            >
-              Tab 2
-            </div>
-            <button
-              aria-label="remove"
-              class="sue-tabs-tab-remove"
-              tabindex="-1"
-              type="button"
-            >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
-              >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
-            </button>
-          </div>
-          <div
-            class="sue-tabs-tab sue-tabs-tab-disabled"
-            data-node-key="3"
-          >
-            <div
-              aria-controls="rc-tabs-test-panel-3"
-              aria-disabled="true"
-              aria-selected="false"
-              class="sue-tabs-tab-btn"
-              id="rc-tabs-test-tab-3"
-              role="tab"
-            >
-              Tab 3
-            </div>
-          </div>
-          <button
-            aria-label="Add tab"
-            class="sue-tabs-nav-add"
-            type="button"
-          >
-            <span
-              aria-label="plus"
-              class="sue-icon sue-icon-plus"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="plus"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-                />
-                <path
-                  d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-          />
-        </div>
-      </div>
-      <div
-        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-      >
-        <button
-          aria-controls="rc-tabs-test-more-popup"
-          aria-expanded="false"
-          aria-haspopup="listbox"
-          class="sue-tabs-nav-more"
-          id="rc-tabs-test-more"
-          style="visibility: hidden; order: 1;"
-          type="button"
-        >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
-        </button>
-        <div
-          class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-        >
-          <ul
-            aria-label="expanded dropdown"
-            class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-            data-menu-list="true"
-            id="rc-tabs-test-more-popup"
-            role="listbox"
-            tabindex="-1"
-          />
-          <div
-            aria-hidden="true"
-            style="display: none;"
-          />
-        </div>
-        <button
-          aria-label="Add tab"
-          class="sue-tabs-nav-add"
-          type="button"
-        >
-          <span
-            aria-label="plus"
-            class="sue-icon sue-icon-plus"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="plus"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-              />
-              <path
-                d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-              />
-            </svg>
-          </span>
-        </button>
-      </div>
-    </div>
-    <div
-      class="sue-tabs-body-holder"
-    >
-      <div
-        class="sue-tabs-body sue-tabs-body-top"
-      >
-        <div
-          aria-hidden="false"
-          aria-labelledby="rc-tabs-test-tab-1"
-          class="sue-tabs-content sue-tabs-content-active"
-          id="rc-tabs-test-panel-1"
-          role="tabpanel"
-          tabindex="0"
-        >
-          Content of Tab Pane 1
-        </div>
-      </div>
-    </div>
-  </div>,
-  <div
-    class="sue-flex css-var-test-id sue-flex-align-flex-end"
-  >
-    <div
-      class="sue-tabs sue-tabs-top sue-tabs-large sue-tabs-card css-var-test-id sue-tabs-css-var"
-    >
-      <div
-        aria-orientation="horizontal"
-        class="sue-tabs-nav"
-        role="tablist"
-        style="background: red;"
-      >
-        <div
-          class="sue-tabs-nav-wrap"
-        >
-          <div
-            class="sue-tabs-nav-list"
-            style="transform: translate(0px, 0px);"
-          >
-            <div
-              class="sue-tabs-tab sue-tabs-tab-active"
-              data-node-key="1"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-1"
-                aria-selected="true"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-1"
-                role="tab"
-                tabindex="0"
-              >
-                Tab 1
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab"
-              data-node-key="2"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-2"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-2"
-                role="tab"
-                tabindex="-1"
-              >
-                Tab 2
-              </div>
-            </div>
-            <div
-              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-          style="background: red;"
-        >
-          <button
-            aria-controls="rc-tabs-test-more-popup"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            class="sue-tabs-nav-more"
-            id="rc-tabs-test-more"
-            style="visibility: hidden; order: 1;"
-            type="button"
-          >
-            <span
-              aria-label="ellipsis"
-              class="sue-icon sue-icon-ellipsis"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="ellipsis"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-          >
-            <ul
-              aria-label="expanded dropdown"
-              class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-              data-menu-list="true"
-              id="rc-tabs-test-more-popup"
-              role="listbox"
-              tabindex="-1"
-            />
-            <div
-              aria-hidden="true"
-              style="display: none;"
-            />
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-tabs-body-holder"
-      >
-        <div
-          class="sue-tabs-body sue-tabs-body-top"
-        >
-          <div
-            aria-hidden="false"
-            aria-labelledby="rc-tabs-test-tab-1"
-            class="sue-tabs-content sue-tabs-content-active"
-            id="rc-tabs-test-panel-1"
-            role="tabpanel"
-            tabindex="-1"
-          />
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-tabs sue-tabs-top sue-tabs-card css-var-test-id sue-tabs-css-var"
-    >
-      <div
-        aria-orientation="horizontal"
-        class="sue-tabs-nav"
-        role="tablist"
-        style="background: red;"
-      >
-        <div
-          class="sue-tabs-nav-wrap"
-        >
-          <div
-            class="sue-tabs-nav-list"
-            style="transform: translate(0px, 0px);"
-          >
-            <div
-              class="sue-tabs-tab sue-tabs-tab-active"
-              data-node-key="1"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-1"
-                aria-selected="true"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-1"
-                role="tab"
-                tabindex="0"
-              >
-                Tab 1
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab"
-              data-node-key="2"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-2"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-2"
-                role="tab"
-                tabindex="-1"
-              >
-                Tab 2
-              </div>
-            </div>
-            <div
-              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-          style="background: red;"
-        >
-          <button
-            aria-controls="rc-tabs-test-more-popup"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            class="sue-tabs-nav-more"
-            id="rc-tabs-test-more"
-            style="visibility: hidden; order: 1;"
-            type="button"
-          >
-            <span
-              aria-label="ellipsis"
-              class="sue-icon sue-icon-ellipsis"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="ellipsis"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-          >
-            <ul
-              aria-label="expanded dropdown"
-              class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-              data-menu-list="true"
-              id="rc-tabs-test-more-popup"
-              role="listbox"
-              tabindex="-1"
-            />
-            <div
-              aria-hidden="true"
-              style="display: none;"
-            />
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-tabs-body-holder"
-      >
-        <div
-          class="sue-tabs-body sue-tabs-body-top"
-        >
-          <div
-            aria-hidden="false"
-            aria-labelledby="rc-tabs-test-tab-1"
-            class="sue-tabs-content sue-tabs-content-active"
-            id="rc-tabs-test-panel-1"
-            role="tabpanel"
-            tabindex="-1"
-          />
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-tabs sue-tabs-top sue-tabs-editable sue-tabs-small sue-tabs-card sue-tabs-editable-card css-var-test-id sue-tabs-css-var"
-    >
-      <div
-        aria-orientation="horizontal"
-        class="sue-tabs-nav"
-        role="tablist"
-        style="background: red;"
-      >
-        <div
-          class="sue-tabs-nav-wrap"
-        >
-          <div
-            class="sue-tabs-nav-list"
-            style="transform: translate(0px, 0px);"
-          >
-            <div
-              class="sue-tabs-tab sue-tabs-tab-with-remove sue-tabs-tab-active"
-              data-node-key="1"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-1"
-                aria-selected="true"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-1"
-                role="tab"
-                tabindex="0"
-              >
-                Tab 1
-              </div>
-              <button
-                aria-label="remove"
-                class="sue-tabs-tab-remove"
-                tabindex="0"
-                type="button"
-              >
-                <span
-                  aria-label="close"
-                  class="sue-icon sue-icon-close"
-                  role="img"
-                >
-                  <svg
-                    aria-hidden="true"
-                    data-icon="close"
-                    fill="currentColor"
-                    fill-rule="evenodd"
-                    focusable="false"
-                    height="1em"
-                    viewBox="64 64 896 896"
-                    width="1em"
-                  >
-                    <path
-                      d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                    />
-                  </svg>
-                </span>
-              </button>
-            </div>
-            <div
-              class="sue-tabs-tab sue-tabs-tab-with-remove"
-              data-node-key="2"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-2"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-2"
-                role="tab"
-                tabindex="-1"
-              >
-                Tab 2
-              </div>
-              <button
-                aria-label="remove"
-                class="sue-tabs-tab-remove"
-                tabindex="-1"
-                type="button"
-              >
-                <span
-                  aria-label="close"
-                  class="sue-icon sue-icon-close"
-                  role="img"
-                >
-                  <svg
-                    aria-hidden="true"
-                    data-icon="close"
-                    fill="currentColor"
-                    fill-rule="evenodd"
-                    focusable="false"
-                    height="1em"
-                    viewBox="64 64 896 896"
-                    width="1em"
-                  >
-                    <path
-                      d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                    />
-                  </svg>
-                </span>
-              </button>
-            </div>
-            <button
-              aria-label="Add tab"
-              class="sue-tabs-nav-add"
-              type="button"
-            >
-              <span
-                aria-label="plus"
-                class="sue-icon sue-icon-plus"
-                role="img"
-              >
-                <svg
-                  aria-hidden="true"
-                  data-icon="plus"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-                  />
-                  <path
-                    d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-                  />
-                </svg>
-              </span>
-            </button>
-            <div
-              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-          style="background: red;"
-        >
-          <button
-            aria-controls="rc-tabs-test-more-popup"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            class="sue-tabs-nav-more"
-            id="rc-tabs-test-more"
-            style="visibility: hidden; order: 1;"
-            type="button"
-          >
-            <span
-              aria-label="ellipsis"
-              class="sue-icon sue-icon-ellipsis"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="ellipsis"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-          >
-            <ul
-              aria-label="expanded dropdown"
-              class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-              data-menu-list="true"
-              id="rc-tabs-test-more-popup"
-              role="listbox"
-              tabindex="-1"
-            />
-            <div
-              aria-hidden="true"
-              style="display: none;"
-            />
-          </div>
-          <button
-            aria-label="Add tab"
-            class="sue-tabs-nav-add"
-            type="button"
-          >
-            <span
-              aria-label="plus"
-              class="sue-icon sue-icon-plus"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="plus"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-                />
-                <path
-                  d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-                />
-              </svg>
-            </span>
-          </button>
-        </div>
-      </div>
-      <div
-        class="sue-tabs-body-holder"
-      >
-        <div
-          class="sue-tabs-body sue-tabs-body-top"
-        >
-          <div
-            aria-hidden="false"
-            aria-labelledby="rc-tabs-test-tab-1"
-            class="sue-tabs-content sue-tabs-content-active"
-            id="rc-tabs-test-panel-1"
-            role="tabpanel"
-            tabindex="-1"
-          />
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-tabs sue-tabs-top sue-tabs-small sue-tabs-card css-var-test-id sue-tabs-css-var"
-    >
-      <div
-        aria-orientation="horizontal"
-        class="sue-tabs-nav"
-        role="tablist"
-        style="background: red;"
-      >
-        <div
-          class="sue-tabs-nav-wrap"
-        >
-          <div
-            class="sue-tabs-nav-list"
-            style="transform: translate(0px, 0px);"
-          >
-            <div
-              class="sue-tabs-tab sue-tabs-tab-active"
-              data-node-key="1"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-1"
-                aria-selected="true"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-1"
-                role="tab"
-                tabindex="0"
-              >
-                Tab 1
-              </div>
-            </div>
-            <div
-              class="sue-tabs-tab"
-              data-node-key="2"
-            >
-              <div
-                aria-controls="rc-tabs-test-panel-2"
-                aria-selected="false"
-                class="sue-tabs-tab-btn"
-                id="rc-tabs-test-tab-2"
-                role="tab"
-                tabindex="-1"
-              >
-                Tab 2
-              </div>
-            </div>
-            <div
-              class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-            />
-          </div>
-        </div>
-        <div
-          class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-          style="background: red;"
-        >
-          <button
-            aria-controls="rc-tabs-test-more-popup"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            class="sue-tabs-nav-more"
-            id="rc-tabs-test-more"
-            style="visibility: hidden; order: 1;"
-            type="button"
-          >
-            <span
-              aria-label="ellipsis"
-              class="sue-icon sue-icon-ellipsis"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="ellipsis"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-          >
-            <ul
-              aria-label="expanded dropdown"
-              class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-              data-menu-list="true"
-              id="rc-tabs-test-more-popup"
-              role="listbox"
-              tabindex="-1"
-            />
-            <div
-              aria-hidden="true"
-              style="display: none;"
-            />
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-tabs-body-holder"
-      >
-        <div
-          class="sue-tabs-body sue-tabs-body-top"
-        >
-          <div
-            aria-hidden="false"
-            aria-labelledby="rc-tabs-test-tab-1"
-            class="sue-tabs-content sue-tabs-content-active"
-            id="rc-tabs-test-panel-1"
-            role="tabpanel"
-            tabindex="-1"
-          />
-        </div>
-      </div>
-    </div>
-  </div>,
-]
-`;
-
-exports[`renders components/tabs/demo/component-token.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tabs/demo/custom-add-trigger.tsx extend context correctly 1`] = `
 <div>
@@ -2685,26 +877,26 @@ exports[`renders components/tabs/demo/custom-add-trigger.tsx extend context corr
               tabindex="0"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
           </div>
           <div
@@ -2727,26 +919,26 @@ exports[`renders components/tabs/demo/custom-add-trigger.tsx extend context corr
               tabindex="-1"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
           </div>
           <div
@@ -2766,25 +958,35 @@ exports[`renders components/tabs/demo/custom-add-trigger.tsx extend context corr
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -2830,7 +1032,7 @@ exports[`renders components/tabs/demo/custom-add-trigger.tsx extend context corr
 exports[`renders components/tabs/demo/custom-add-trigger.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tabs/demo/custom-indicator.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
@@ -2967,25 +1169,35 @@ Array [
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -3113,25 +1325,35 @@ exports[`renders components/tabs/demo/custom-tab-bar.tsx extend context correctl
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -3430,25 +1652,35 @@ exports[`renders components/tabs/demo/disabled.tsx extend context correctly 1`] 
         style="visibility: hidden; order: 1;"
         type="button"
       >
-        <span
-          aria-label="ellipsis"
-          class="sue-icon sue-icon-ellipsis"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="ellipsis"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="19"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="5"
+            cy="12"
+            r="1"
+          />
+        </svg>
       </button>
       <div
         class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -3528,26 +1760,26 @@ exports[`renders components/tabs/demo/editable-card.tsx extend context correctly
             tabindex="0"
             type="button"
           >
-            <span
-              aria-label="close"
-              class="sue-icon sue-icon-close"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-x sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="close"
-                fill="currentColor"
-                fill-rule="evenodd"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M18 6 6 18"
+              />
+              <path
+                d="m6 6 12 12"
+              />
+            </svg>
           </button>
         </div>
         <div
@@ -3570,26 +1802,26 @@ exports[`renders components/tabs/demo/editable-card.tsx extend context correctly
             tabindex="-1"
             type="button"
           >
-            <span
-              aria-label="close"
-              class="sue-icon sue-icon-close"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-x sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="close"
-                fill="currentColor"
-                fill-rule="evenodd"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M18 6 6 18"
+              />
+              <path
+                d="m6 6 12 12"
+              />
+            </svg>
           </button>
         </div>
         <div
@@ -3612,28 +1844,26 @@ exports[`renders components/tabs/demo/editable-card.tsx extend context correctly
           class="sue-tabs-nav-add"
           type="button"
         >
-          <span
-            aria-label="plus"
-            class="sue-icon sue-icon-plus"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-plus sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="plus"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-              />
-              <path
-                d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M5 12h14"
+            />
+            <path
+              d="M12 5v14"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
@@ -3652,25 +1882,35 @@ exports[`renders components/tabs/demo/editable-card.tsx extend context correctly
         style="visibility: hidden; order: 1;"
         type="button"
       >
-        <span
-          aria-label="ellipsis"
-          class="sue-icon sue-icon-ellipsis"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="ellipsis"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="19"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="5"
+            cy="12"
+            r="1"
+          />
+        </svg>
       </button>
       <div
         class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -3694,28 +1934,26 @@ exports[`renders components/tabs/demo/editable-card.tsx extend context correctly
         class="sue-tabs-nav-add"
         type="button"
       >
-        <span
-          aria-label="plus"
-          class="sue-icon sue-icon-plus"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-plus sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="plus"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-            />
-            <path
-              d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-            />
-          </svg>
-        </span>
+          <path
+            d="M5 12h14"
+          />
+          <path
+            d="M12 5v14"
+          />
+        </svg>
       </button>
     </div>
   </div>
@@ -3743,7 +1981,7 @@ exports[`renders components/tabs/demo/editable-card.tsx extend context correctly
 exports[`renders components/tabs/demo/editable-card.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tabs/demo/extra.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
   >
@@ -3821,25 +2059,35 @@ Array [
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -4036,25 +2284,35 @@ Array [
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -4143,25 +2401,36 @@ exports[`renders components/tabs/demo/icon.tsx extend context correctly 1`] = `
             <span
               class="sue-tabs-tab-icon"
             >
-              <span
-                aria-label="apple"
-                class="sue-icon sue-icon-apple"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-monitor-smartphone"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="apple"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M747.4 535.7c-.4-68.2 30.5-119.6 92.9-157.5-34.9-50-87.7-77.5-157.3-82.8-65.9-5.2-138 38.4-164.4 38.4-27.9 0-91.7-36.6-141.9-36.6C273.1 298.8 163 379.8 163 544.6c0 48.7 8.9 99 26.7 150.8 23.8 68.2 109.6 235.3 199.1 232.6 46.8-1.1 79.9-33.2 140.8-33.2 59.1 0 89.7 33.2 141.9 33.2 90.3-1.3 167.9-153.2 190.5-221.6-121.1-57.1-114.6-167.2-114.6-170.7zm-10.6 267c-14.3 19.9-28.7 35.6-41.9 45.7-10.5 8-18.6 11.4-24 11.6-9-.1-17.7-2.3-34.7-8.8-1.2-.5-2.5-1-4.2-1.6l-4.4-1.7c-17.4-6.7-27.8-10.3-41.1-13.8-18.6-4.8-37.1-7.4-56.9-7.4-20.2 0-39.2 2.5-58.1 7.2-13.9 3.5-25.6 7.4-42.7 13.8-.7.3-8.1 3.1-10.2 3.9-3.5 1.3-6.2 2.3-8.7 3.2-10.4 3.6-17 5.1-22.9 5.2-.7 0-1.3-.1-1.8-.2-1.1-.2-2.5-.6-4.1-1.3-4.5-1.8-9.9-5.1-16-9.8-14-10.9-29.4-28-45.1-49.9-27.5-38.6-53.5-89.8-66-125.7-15.4-44.8-23-87.7-23-128.6 0-60.2 17.8-106 48.4-137.1 26.3-26.6 61.7-41.5 97.8-42.3 5.9.1 14.5 1.5 25.4 4.5 8.6 2.3 18 5.4 30.7 9.9 3.8 1.4 16.9 6.1 18.5 6.7 7.7 2.8 13.5 4.8 19.2 6.6 18.2 5.8 32.3 9 47.6 9 15.5 0 28.8-3.3 47.7-9.8 7.1-2.4 32.9-12 37.5-13.6 25.6-9.1 44.5-14 60.8-15.2 4.8-.4 9.1-.4 13.2-.1 22.7 1.8 42.1 6.3 58.6 13.8-37.6 43.4-57 96.5-56.9 158.4-.3 14.7.9 31.7 5.1 51.8 6.4 30.5 18.6 60.7 37.9 89 14.7 21.5 32.9 40.9 54.7 57.8-11.5 23.7-25.6 48.2-40.4 68.8zm-94.5-572c50.7-60.2 46.1-115 44.6-134.7-44.8 2.6-96.6 30.5-126.1 64.8-32.5 36.8-51.6 82.3-47.5 133.6 48.4 3.7 92.6-21.2 129-63.7z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8"
+                />
+                <path
+                  d="M10 19v-3.96 3.15"
+                />
+                <path
+                  d="M7 19h5"
+                />
+                <rect
+                  height="10"
+                  rx="2"
+                  width="6"
+                  x="16"
+                  y="12"
+                />
+              </svg>
             </span>
             <span>
               Tab 1
@@ -4183,25 +2452,31 @@ exports[`renders components/tabs/demo/icon.tsx extend context correctly 1`] = `
             <span
               class="sue-tabs-tab-icon"
             >
-              <span
-                aria-label="android"
-                class="sue-icon sue-icon-android"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-smartphone"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="android"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M448.3 225.2c-18.6 0-32 13.4-32 31.9s13.5 31.9 32 31.9c18.6 0 32-13.4 32-31.9.1-18.4-13.4-31.9-32-31.9zm393.9 96.4c-13.8-13.8-32.7-21.5-53.2-21.5-3.9 0-7.4.4-10.7 1v-1h-3.6c-5.5-30.6-18.6-60.5-38.1-87.4-18.7-25.7-43-47.9-70.8-64.9l25.1-35.8v-3.3c0-.8.4-2.3.7-3.8.6-2.4 1.4-5.5 1.4-8.9 0-18.5-13.5-31.9-32-31.9-9.8 0-19.5 5.7-25.9 15.4l-29.3 42.1c-30-9.8-62.4-15-93.8-15-31.3 0-63.7 5.2-93.8 15L389 79.4c-6.6-9.6-16.1-15.4-26-15.4-18.6 0-32 13.4-32 31.9 0 6.2 2.5 12.8 6.7 17.4l22.6 32.3c-28.7 17-53.5 39.4-72.2 65.1-19.4 26.9-32 56.8-36.7 87.4h-5.5v1c-3.2-.6-6.7-1-10.7-1-20.3 0-39.2 7.5-53.1 21.3-13.8 13.8-21.5 32.6-21.5 53v235c0 20.3 7.5 39.1 21.4 52.9 13.8 13.8 32.8 21.5 53.2 21.5 3.9 0 7.4-.4 10.7-1v93.5c0 29.2 23.9 53.1 53.2 53.1H331v58.3c0 20.3 7.5 39.1 21.4 52.9 13.8 13.8 32.8 21.5 53.2 21.5 20.3 0 39.2-7.5 53.1-21.3 13.8-13.8 21.5-32.6 21.5-53v-58.2H544v58.1c0 20.3 7.5 39.1 21.4 52.9 13.8 13.8 32.8 21.5 53.2 21.5 20.4 0 39.2-7.5 53.1-21.6 13.8-13.8 21.5-32.6 21.5-53v-58.2h31.9c29.3 0 53.2-23.8 53.2-53.1v-91.4c3.2.6 6.7 1 10.7 1 20.3 0 39.2-7.5 53.1-21.3 13.8-13.8 21.5-32.6 21.5-53v-235c-.1-20.3-7.6-39-21.4-52.9zM246 609.6c0 6.8-3.9 10.6-10.7 10.6-6.8 0-10.7-3.8-10.7-10.6V374.5c0-6.8 3.9-10.6 10.7-10.6 6.8 0 10.7 3.8 10.7 10.6v235.1zm131.1-396.8c37.5-27.3 85.3-42.3 135-42.3s97.5 15.1 135 42.5c32.4 23.7 54.2 54.2 62.7 87.5H314.4c8.5-33.4 30.5-64 62.7-87.7zm39.3 674.7c-.6 5.6-4.4 8.7-10.5 8.7-6.8 0-10.7-3.8-10.7-10.6v-58.2h21.2v60.1zm202.3 8.7c-6.8 0-10.7-3.8-10.7-10.6v-58.2h21.2v60.1c-.6 5.6-4.3 8.7-10.5 8.7zm95.8-132.6H309.9V364h404.6v399.6zm85.2-154c0 6.8-3.9 10.6-10.7 10.6-6.8 0-10.7-3.8-10.7-10.6V374.5c0-6.8 3.9-10.6 10.7-10.6 6.8 0 10.7 3.8 10.7 10.6v235.1zM576.1 225.2c-18.6 0-32 13.4-32 31.9s13.5 31.9 32 31.9c18.6 0 32.1-13.4 32.1-32-.1-18.6-13.4-31.8-32.1-31.8z"
-                  />
-                </svg>
-              </span>
+                <rect
+                  height="20"
+                  rx="2"
+                  ry="2"
+                  width="14"
+                  x="5"
+                  y="2"
+                />
+                <path
+                  d="M12 18h.01"
+                />
+              </svg>
             </span>
             <span>
               Tab 2
@@ -4225,25 +2500,35 @@ exports[`renders components/tabs/demo/icon.tsx extend context correctly 1`] = `
         style="visibility: hidden; order: 1;"
         type="button"
       >
-        <span
-          aria-label="ellipsis"
-          class="sue-icon sue-icon-ellipsis"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="ellipsis"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="19"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="5"
+            cy="12"
+            r="1"
+          />
+        </svg>
       </button>
       <div
         class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -4287,1139 +2572,8 @@ exports[`renders components/tabs/demo/icon.tsx extend context correctly 1`] = `
 
 exports[`renders components/tabs/demo/icon.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/tabs/demo/nest.tsx extend context correctly 1`] = `
-<div>
-  <div
-    class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-    style="width: 200px;"
-  >
-    <div
-      class="sue-select-content"
-    >
-      <div
-        class="sue-select-placeholder"
-        style="visibility: visible;"
-      />
-      <input
-        aria-autocomplete="list"
-        aria-expanded="false"
-        aria-haspopup="listbox"
-        autocomplete="new-password"
-        class="sue-select-input"
-        id="test-id"
-        readonly=""
-        role="combobox"
-        type="text"
-        value=""
-      />
-    </div>
-    <div
-      class="sue-select-suffix"
-    >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
-      >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
-    </div>
-  </div>
-  <div
-    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
-    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-  >
-    <div>
-      <div
-        id="test-id_list"
-        role="listbox"
-        style="height: 0px; width: 0px; overflow: hidden;"
-      >
-        <div
-          aria-label="Parent - start"
-          aria-selected="false"
-          id="test-id_list_0"
-          role="option"
-        >
-          start
-        </div>
-        <div
-          aria-label="Parent - end"
-          aria-selected="false"
-          id="test-id_list_1"
-          role="option"
-        >
-          end
-        </div>
-      </div>
-      <div
-        class="rc-virtual-list"
-        style="position: relative;"
-      >
-        <div
-          class="rc-virtual-list-holder"
-          style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
-        >
-          <div>
-            <div
-              class="rc-virtual-list-holder-inner"
-              style="display: flex; flex-direction: column;"
-            >
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option sue-select-item-option-active"
-                title="Parent - start"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Parent - start
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option"
-                title="Parent - end"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Parent - end
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option"
-                title="Parent - top"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Parent - top
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option"
-                title="Parent - bottom"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Parent - bottom
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-    style="width: 200px;"
-  >
-    <div
-      class="sue-select-content"
-    >
-      <div
-        class="sue-select-placeholder"
-        style="visibility: visible;"
-      />
-      <input
-        aria-autocomplete="list"
-        aria-expanded="false"
-        aria-haspopup="listbox"
-        autocomplete="new-password"
-        class="sue-select-input"
-        id="test-id"
-        readonly=""
-        role="combobox"
-        type="text"
-        value=""
-      />
-    </div>
-    <div
-      class="sue-select-suffix"
-    >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
-      >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
-    </div>
-  </div>
-  <div
-    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
-    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-  >
-    <div>
-      <div
-        id="test-id_list"
-        role="listbox"
-        style="height: 0px; width: 0px; overflow: hidden;"
-      >
-        <div
-          aria-label="Child - start"
-          aria-selected="false"
-          id="test-id_list_0"
-          role="option"
-        >
-          start
-        </div>
-        <div
-          aria-label="Child - end"
-          aria-selected="false"
-          id="test-id_list_1"
-          role="option"
-        >
-          end
-        </div>
-      </div>
-      <div
-        class="rc-virtual-list"
-        style="position: relative;"
-      >
-        <div
-          class="rc-virtual-list-holder"
-          style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
-        >
-          <div>
-            <div
-              class="rc-virtual-list-holder-inner"
-              style="display: flex; flex-direction: column;"
-            >
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option sue-select-item-option-active"
-                title="Child - start"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Child - start
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option"
-                title="Child - end"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Child - end
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option"
-                title="Child - top"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Child - top
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option"
-                title="Child - bottom"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Child - bottom
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-    style="width: 200px;"
-  >
-    <div
-      class="sue-select-content"
-    >
-      <div
-        class="sue-select-placeholder"
-        style="visibility: visible;"
-      />
-      <input
-        aria-autocomplete="list"
-        aria-expanded="false"
-        aria-haspopup="listbox"
-        autocomplete="new-password"
-        class="sue-select-input"
-        id="test-id"
-        readonly=""
-        role="combobox"
-        type="text"
-        value=""
-      />
-    </div>
-    <div
-      class="sue-select-suffix"
-    >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
-      >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
-    </div>
-  </div>
-  <div
-    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
-    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-  >
-    <div>
-      <div
-        id="test-id_list"
-        role="listbox"
-        style="height: 0px; width: 0px; overflow: hidden;"
-      >
-        <div
-          aria-label="Parent - line"
-          aria-selected="false"
-          id="test-id_list_0"
-          role="option"
-        >
-          line
-        </div>
-        <div
-          aria-label="Parent - card"
-          aria-selected="false"
-          id="test-id_list_1"
-          role="option"
-        >
-          card
-        </div>
-      </div>
-      <div
-        class="rc-virtual-list"
-        style="position: relative;"
-      >
-        <div
-          class="rc-virtual-list-holder"
-          style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
-        >
-          <div>
-            <div
-              class="rc-virtual-list-holder-inner"
-              style="display: flex; flex-direction: column;"
-            >
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option sue-select-item-option-active"
-                title="Parent - line"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Parent - line
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option"
-                title="Parent - card"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Parent - card
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option"
-                title="Parent - card edit"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Parent - card edit
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-select sue-select-outlined css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-    style="width: 200px;"
-  >
-    <div
-      class="sue-select-content"
-    >
-      <div
-        class="sue-select-placeholder"
-        style="visibility: visible;"
-      />
-      <input
-        aria-autocomplete="list"
-        aria-expanded="false"
-        aria-haspopup="listbox"
-        autocomplete="new-password"
-        class="sue-select-input"
-        id="test-id"
-        readonly=""
-        role="combobox"
-        type="text"
-        value=""
-      />
-    </div>
-    <div
-      class="sue-select-suffix"
-    >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
-      >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
-    </div>
-  </div>
-  <div
-    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
-    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-  >
-    <div>
-      <div
-        id="test-id_list"
-        role="listbox"
-        style="height: 0px; width: 0px; overflow: hidden;"
-      >
-        <div
-          aria-label="Child - line"
-          aria-selected="false"
-          id="test-id_list_0"
-          role="option"
-        >
-          line
-        </div>
-        <div
-          aria-label="Child - card"
-          aria-selected="false"
-          id="test-id_list_1"
-          role="option"
-        >
-          card
-        </div>
-      </div>
-      <div
-        class="rc-virtual-list"
-        style="position: relative;"
-      >
-        <div
-          class="rc-virtual-list-holder"
-          style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
-        >
-          <div>
-            <div
-              class="rc-virtual-list-holder-inner"
-              style="display: flex; flex-direction: column;"
-            >
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option sue-select-item-option-active"
-                title="Child - line"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Child - line
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option"
-                title="Child - card"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Child - card
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-              <div
-                aria-disabled="false"
-                class="sue-select-item sue-select-item-option"
-                title="Child - card edit"
-              >
-                <div
-                  class="sue-select-item-option-content"
-                >
-                  Child - card edit
-                </div>
-                <span
-                  aria-hidden="true"
-                  class="sue-select-item-option-state"
-                  style="user-select: none;"
-                  unselectable="on"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
-  >
-    <div
-      aria-orientation="horizontal"
-      class="sue-tabs-nav"
-      role="tablist"
-    >
-      <div
-        class="sue-tabs-nav-wrap"
-      >
-        <div
-          class="sue-tabs-nav-list"
-          style="transform: translate(0px, 0px);"
-        >
-          <div
-            class="sue-tabs-tab sue-tabs-tab-active"
-            data-node-key="1"
-          >
-            <div
-              aria-controls="rc-tabs-test-panel-1"
-              aria-selected="true"
-              class="sue-tabs-tab-btn"
-              id="rc-tabs-test-tab-1"
-              role="tab"
-              tabindex="0"
-            >
-              Tab 1
-            </div>
-          </div>
-          <div
-            class="sue-tabs-tab"
-            data-node-key="2"
-          >
-            <div
-              aria-controls="rc-tabs-test-panel-2"
-              aria-selected="false"
-              class="sue-tabs-tab-btn"
-              id="rc-tabs-test-tab-2"
-              role="tab"
-              tabindex="-1"
-            >
-              Tab 2
-            </div>
-          </div>
-          <div
-            class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-          />
-        </div>
-      </div>
-      <div
-        class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-      >
-        <button
-          aria-controls="rc-tabs-test-more-popup"
-          aria-expanded="false"
-          aria-haspopup="listbox"
-          class="sue-tabs-nav-more"
-          id="rc-tabs-test-more"
-          style="visibility: hidden; order: 1;"
-          type="button"
-        >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
-        </button>
-        <div
-          class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-        >
-          <ul
-            aria-label="expanded dropdown"
-            class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-            data-menu-list="true"
-            id="rc-tabs-test-more-popup"
-            role="listbox"
-            tabindex="-1"
-          />
-          <div
-            aria-hidden="true"
-            style="display: none;"
-          />
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-tabs-body-holder"
-    >
-      <div
-        class="sue-tabs-body sue-tabs-body-top"
-      >
-        <div
-          aria-hidden="false"
-          aria-labelledby="rc-tabs-test-tab-1"
-          class="sue-tabs-content sue-tabs-content-active"
-          id="rc-tabs-test-panel-1"
-          role="tabpanel"
-          tabindex="0"
-        >
-          <div
-            class="sue-tabs sue-tabs-top css-var-test-id sue-tabs-css-var"
-            style="height: 300px;"
-          >
-            <div
-              aria-orientation="horizontal"
-              class="sue-tabs-nav"
-              role="tablist"
-            >
-              <div
-                class="sue-tabs-nav-wrap"
-              >
-                <div
-                  class="sue-tabs-nav-list"
-                  style="transform: translate(0px, 0px);"
-                >
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="0"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-0"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-0"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 0
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab sue-tabs-tab-active"
-                    data-node-key="1"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-1"
-                      aria-selected="true"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-1"
-                      role="tab"
-                      tabindex="0"
-                    >
-                      Tab 1
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="2"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-2"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-2"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 2
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="3"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-3"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-3"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 3
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="4"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-4"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-4"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 4
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="5"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-5"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-5"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 5
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="6"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-6"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-6"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 6
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="7"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-7"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-7"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 7
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="8"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-8"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-8"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 8
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="9"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-9"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-9"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 9
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="10"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-10"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-10"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 10
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="11"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-11"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-11"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 11
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="12"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-12"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-12"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 12
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="13"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-13"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-13"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 13
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="14"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-14"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-14"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 14
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="15"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-15"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-15"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 15
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="16"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-16"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-16"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 16
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="17"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-17"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-17"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 17
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="18"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-18"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-18"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 18
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-tab"
-                    data-node-key="19"
-                  >
-                    <div
-                      aria-controls="rc-tabs-test-panel-19"
-                      aria-selected="false"
-                      class="sue-tabs-tab-btn"
-                      id="rc-tabs-test-tab-19"
-                      role="tab"
-                      tabindex="-1"
-                    >
-                      Tab 19
-                    </div>
-                  </div>
-                  <div
-                    class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
-                  />
-                </div>
-              </div>
-              <div
-                class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
-              >
-                <button
-                  aria-controls="rc-tabs-test-more-popup"
-                  aria-expanded="false"
-                  aria-haspopup="listbox"
-                  class="sue-tabs-nav-more"
-                  id="rc-tabs-test-more"
-                  style="visibility: hidden; order: 1;"
-                  type="button"
-                >
-                  <span
-                    aria-label="ellipsis"
-                    class="sue-icon sue-icon-ellipsis"
-                    role="img"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      data-icon="ellipsis"
-                      fill="currentColor"
-                      focusable="false"
-                      height="1em"
-                      viewBox="64 64 896 896"
-                      width="1em"
-                    >
-                      <path
-                        d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-                      />
-                    </svg>
-                  </span>
-                </button>
-                <div
-                  class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
-                  style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-                >
-                  <ul
-                    aria-label="expanded dropdown"
-                    class="sue-tabs-dropdown-menu sue-tabs-dropdown-menu-root sue-tabs-dropdown-menu-vertical"
-                    data-menu-list="true"
-                    id="rc-tabs-test-more-popup"
-                    role="listbox"
-                    tabindex="-1"
-                  />
-                  <div
-                    aria-hidden="true"
-                    style="display: none;"
-                  />
-                </div>
-              </div>
-            </div>
-            <div
-              class="sue-tabs-body-holder"
-            >
-              <div
-                class="sue-tabs-body sue-tabs-body-top"
-              >
-                <div
-                  aria-hidden="false"
-                  aria-labelledby="rc-tabs-test-tab-1"
-                  class="sue-tabs-content sue-tabs-content-active"
-                  id="rc-tabs-test-panel-1"
-                  role="tabpanel"
-                  tabindex="0"
-                >
-                  TTTT 1
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/tabs/demo/nest.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/tabs/demo/placement.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="margin-bottom: 24px;"
@@ -5593,25 +2747,35 @@ Array [
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -5800,25 +2964,35 @@ exports[`renders components/tabs/demo/size.tsx extend context correctly 1`] = `
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -5936,25 +3110,35 @@ exports[`renders components/tabs/demo/size.tsx extend context correctly 1`] = `
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -6029,26 +3213,26 @@ exports[`renders components/tabs/demo/size.tsx extend context correctly 1`] = `
               tabindex="0"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
           </div>
           <div
@@ -6071,26 +3255,26 @@ exports[`renders components/tabs/demo/size.tsx extend context correctly 1`] = `
               tabindex="-1"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
           </div>
           <div
@@ -6113,26 +3297,26 @@ exports[`renders components/tabs/demo/size.tsx extend context correctly 1`] = `
               tabindex="-1"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
           </div>
           <button
@@ -6140,28 +3324,26 @@ exports[`renders components/tabs/demo/size.tsx extend context correctly 1`] = `
             class="sue-tabs-nav-add"
             type="button"
           >
-            <span
-              aria-label="plus"
-              class="sue-icon sue-icon-plus"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-plus sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="plus"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-                />
-                <path
-                  d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M5 12h14"
+              />
+              <path
+                d="M12 5v14"
+              />
+            </svg>
           </button>
           <div
             class="sue-tabs-ink-bar sue-tabs-ink-bar-animated"
@@ -6180,25 +3362,35 @@ exports[`renders components/tabs/demo/size.tsx extend context correctly 1`] = `
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -6222,28 +3414,26 @@ exports[`renders components/tabs/demo/size.tsx extend context correctly 1`] = `
           class="sue-tabs-nav-add"
           type="button"
         >
-          <span
-            aria-label="plus"
-            class="sue-icon sue-icon-plus"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-plus sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="plus"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-              />
-              <path
-                d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M5 12h14"
+            />
+            <path
+              d="M12 5v14"
+            />
+          </svg>
         </button>
       </div>
     </div>
@@ -6830,25 +4020,35 @@ exports[`renders components/tabs/demo/slide.tsx extend context correctly 1`] = `
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -6980,25 +4180,35 @@ exports[`renders components/tabs/demo/style-class.tsx extend context correctly 1
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"
@@ -7119,25 +4329,35 @@ exports[`renders components/tabs/demo/style-class.tsx extend context correctly 1
           style="visibility: hidden; order: 1;"
           type="button"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </button>
         <div
           class="sue-tabs-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-tabs-css-var sue-tabs-dropdown-placement-bottomLeft"

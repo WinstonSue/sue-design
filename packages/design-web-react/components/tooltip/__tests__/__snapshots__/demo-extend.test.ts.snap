@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/tooltip/demo/arrow.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
@@ -477,87 +477,12 @@ Array [
 
 exports[`renders components/tooltip/demo/arrow.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/tooltip/demo/arrow-point-at-center.tsx extend context correctly 1`] = `
-<div
-  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
->
-  <div
-    class="sue-space-item"
-  >
-    <button
-      aria-describedby="test-id"
-      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-      type="button"
-    >
-      <span>
-        Align edge
-      </span>
-    </button>
-    <div
-      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-topLeft"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-    >
-      <div
-        class="sue-tooltip-arrow"
-        style="position: absolute;"
-      >
-        <span
-          class="sue-tooltip-arrow-content"
-        />
-      </div>
-      <div
-        class="sue-tooltip-container"
-        id="test-id"
-        role="tooltip"
-      >
-        Prompt Text
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-space-item"
-  >
-    <button
-      aria-describedby="test-id"
-      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-      type="button"
-    >
-      <span>
-        Arrow points to center
-      </span>
-    </button>
-    <div
-      class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-topLeft"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-    >
-      <div
-        class="sue-tooltip-arrow"
-        style="position: absolute;"
-      >
-        <span
-          class="sue-tooltip-arrow-content"
-        />
-      </div>
-      <div
-        class="sue-tooltip-container"
-        id="test-id"
-        role="tooltip"
-      >
-        Prompt Text
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/tooltip/demo/arrow-point-at-center.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context correctly 1`] = `
 <div
   style="display: flex; flex-direction: column; row-gap: 16px;"
 >
   <h5
-    class="sue-typography css-var-test-id"
+    style="margin: 0px;"
   >
     With \`getPopupContainer\`
   </h5>
@@ -628,7 +553,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context
     </div>
   </div>
   <h5
-    class="sue-typography css-var-test-id"
+    style="margin: 0px;"
   >
     Without \`getPopupContainer\`
   </h5>
@@ -704,7 +629,7 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context
 exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tooltip/demo/basic.tsx extend context correctly 1`] = `
-Array [
+[
   <span
     aria-describedby="test-id"
   >
@@ -736,7 +661,7 @@ Array [
 exports[`renders components/tooltip/demo/basic.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tooltip/demo/colorful.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
@@ -1350,7 +1275,7 @@ Array [
 exports[`renders components/tooltip/demo/colorful.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tooltip/demo/destroy-on-close.tsx extend context correctly 1`] = `
-Array [
+[
   <span
     aria-describedby="test-id"
   >
@@ -1382,7 +1307,7 @@ Array [
 exports[`renders components/tooltip/demo/destroy-on-close.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tooltip/demo/disabled.tsx extend context correctly 1`] = `
-Array [
+[
   <button
     aria-describedby="test-id"
     class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
@@ -1449,7 +1374,7 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
         id="test-id"
         role="tooltip"
       >
-        Thanks for using antd. Have a nice day !
+        Thanks for using Sue Design. Have a nice day !
       </div>
     </div>
   </div>
@@ -1481,7 +1406,7 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
         id="test-id"
         role="tooltip"
       >
-        Thanks for using antd. Have a nice day !
+        Thanks for using Sue Design. Have a nice day !
       </div>
     </div>
   </div>
@@ -1518,7 +1443,7 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
         id="test-id"
         role="tooltip"
       >
-        Thanks for using antd. Have a nice day !
+        Thanks for using Sue Design. Have a nice day !
       </div>
     </div>
   </div>
@@ -1536,6 +1461,7 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
           class="sue-checkbox-input"
           disabled=""
           type="checkbox"
+          value=""
         />
       </span>
     </label>
@@ -1556,7 +1482,7 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
         id="test-id"
         role="tooltip"
       >
-        Thanks for using antd. Have a nice day !
+        Thanks for using Sue Design. Have a nice day !
       </div>
     </div>
   </div>
@@ -1591,30 +1517,28 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
     <div
       class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1150;"
+      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
     >
       <div>
         <div
@@ -1629,39 +1553,27 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
               class="sue-empty-image"
             >
               <svg
-                height="41"
-                viewBox="0 0 64 41"
-                width="64"
+                aria-hidden="false"
+                aria-label="No data"
+                class="lucide lucide-inbox sue-icon"
+                fill="none"
+                height="40"
+                role="img"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                style="width: 40px; height: 40px;"
+                viewBox="0 0 24 24"
+                width="40"
                 xmlns="http://www.w3.org/2000/svg"
               >
-                <title>
-                  No data
-                </title>
-                <g
-                  fill="none"
-                  fill-rule="evenodd"
-                  transform="translate(0 1)"
-                >
-                  <ellipse
-                    cx="32"
-                    cy="33"
-                    fill="#f5f5f5"
-                    rx="32"
-                    ry="7"
-                  />
-                  <g
-                    fill-rule="nonzero"
-                    stroke="#d9d9d9"
-                  >
-                    <path
-                      d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                    />
-                    <path
-                      d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                      fill="#fafafa"
-                    />
-                  </g>
-                </g>
+                <polyline
+                  points="22 12 16 12 14 15 10 15 8 12 2 12"
+                />
+                <path
+                  d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+                />
               </svg>
             </div>
             <div
@@ -1690,7 +1602,7 @@ exports[`renders components/tooltip/demo/disabled-children.tsx extend context co
         id="test-id"
         role="tooltip"
       >
-        Thanks for using antd. Have a nice day !
+        Thanks for using Sue Design. Have a nice day !
       </div>
     </div>
   </div>
@@ -2116,7 +2028,7 @@ exports[`renders components/tooltip/demo/placement.tsx extend context correctly 
 exports[`renders components/tooltip/demo/placement.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tooltip/demo/render-panel.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-tooltip-css-var css-var-test-id sue-tooltip sue-tooltip-pure sue-tooltip-placement-top sue-tooltip-pink"
   >
@@ -2271,7 +2183,7 @@ exports[`renders components/tooltip/demo/style-class.tsx extend context correctl
 exports[`renders components/tooltip/demo/style-class.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tooltip/demo/wrap-custom-component.tsx extend context correctly 1`] = `
-Array [
+[
   <span
     aria-describedby="test-id"
   >

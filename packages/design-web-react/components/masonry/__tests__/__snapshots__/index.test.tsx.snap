@@ -1,6 +1,6 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Masonry rtl render component should be rendered correctly in RTL direction 1`] = `
+exports[`Masonry > rtl render > component should be rendered correctly in RTL direction 1`] = `
 <div
   class="sue-masonry css-var-root sue-masonry-rtl"
   style="height: 0px;"

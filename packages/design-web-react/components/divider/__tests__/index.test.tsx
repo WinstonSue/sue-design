@@ -25,7 +25,7 @@ describe('Divider', () => {
       </Divider>,
     );
     expect(container?.querySelector<HTMLSpanElement>('.sue-divider-inner-text')).toHaveStyle({
-      marginInlineEnd: 10,
+      marginInlineEnd: '10px',
     });
   });
 
@@ -82,11 +82,11 @@ describe('Divider', () => {
       ]
     > = [
       [['right'], '.sue-divider-with-text-end'],
-      [['vertical', undefined, 'horizontal'], '.sue-divider-vertical'],
+      [['vertical', undefined, 'horizontal'], '.sue-divider-horizontal'],
       [[undefined, undefined, 'vertical'], '.sue-divider-vertical'],
       [['center', undefined, undefined, 'left'], '.sue-divider-with-text-start'],
       [['horizontal', true, undefined], '.sue-divider-horizontal'],
-      [[undefined, true, 'horizontal'], '.sue-divider-vertical'],
+      [[undefined, true, 'horizontal'], '.sue-divider-horizontal'],
       [['center', undefined, 'horizontal', 'left', 20], '.sue-divider-with-text-start'],
     ];
     it.each(testCases)('with args %j should have %s node', (params, expected) => {

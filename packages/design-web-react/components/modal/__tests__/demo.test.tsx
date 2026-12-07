@@ -5,7 +5,7 @@ demoTest('modal', {
   testRootProps: false,
 });
 
-rootPropsTest('modal', (Modal, props) => <Modal {...props} />, {
-  findRootElements: () => document.querySelectorAll('.sue-modal-root'),
+rootPropsTest('modal', (Modal, props) => <Modal {...props} open />, {
+  findRootElements: () => document.querySelectorAll('.sue-modal'),
   expectCount: 1,
 });

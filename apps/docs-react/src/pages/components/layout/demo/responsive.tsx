@@ -5,7 +5,7 @@ import { Layout, Menu, theme } from '@w-sue/design-web-react';
 
 const { Header, Content, Footer, Sider } = Layout;
 
-const items = [User, Video, Upload, User].map(
+const items = [User, Video, UploadIcon, User].map(
   (icon, index) => ({
     key: String(index + 1),
     icon: React.createElement(icon),

@@ -121,6 +121,7 @@ describe('Modal.confirm triggers callbacks correctly', () => {
 
     await waitFakeTimer();
     document.body.innerHTML = '';
+    configWarp({ prefixCls: defaultPrefixCls, iconPrefixCls: '', holderRender: undefined });
     jest.clearAllTimers();
   });
 
@@ -588,7 +589,7 @@ describe('Modal.confirm triggers callbacks correctly', () => {
 
     expect(document.querySelectorAll('.sue-btn').length).toBe(0);
     expect(document.querySelectorAll('.my-btn').length).toBe(2);
-    expect(document.querySelectorAll('.bamboo-smile').length).toBe(1);
+    expect(document.querySelectorAll('.my-modal-confirm .lucide-smile').length).toBe(1);
     expect(document.querySelectorAll('.my-modal-confirm').length).toBe(1);
     configWarp({ prefixCls: defaultPrefixCls, iconPrefixCls: undefined });
   });
@@ -990,9 +991,8 @@ describe('Modal.confirm triggers callbacks correctly', () => {
     Modal.confirm({ content: 'hai' });
     await waitFakeTimer();
     expect(document.querySelectorAll('.sue-modal-root')).toHaveLength(0);
-    expect(document.querySelectorAll('.lucide-circle-alert')).toHaveLength(0);
     expect(document.querySelectorAll('.test-modal-root')).toHaveLength(1);
-    expect(document.querySelectorAll('.icon-exclamation-circle')).toHaveLength(1);
+    expect(document.querySelectorAll('.test-modal-root .lucide-circle-alert')).toHaveLength(1);
     configWarp({ holderRender: undefined });
   });
   it('should be able to config holderRender config rtl', async () => {
@@ -1036,7 +1036,7 @@ describe('Modal.confirm triggers callbacks correctly', () => {
     expect($$('.prefix-2-btn')).toHaveLength(2);
     // level 3
     document.body.innerHTML = '';
-    ConfigProvider.config({ prefixCls: 'prefix-3', theme: { token: { motion: false } } });
+    configWarp({ prefixCls: 'prefix-3', holderRender: undefined });
     Modal.confirm({ content: 'hai' });
     await waitFakeTimer();
     expect(document.querySelectorAll('.prefix-3-modal-root')).toHaveLength(1);

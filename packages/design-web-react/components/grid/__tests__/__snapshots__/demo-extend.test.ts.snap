@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/grid/demo/basic.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-row css-var-test-id"
   >
@@ -74,7 +74,7 @@ Array [
 exports[`renders components/grid/demo/basic.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/grid/demo/flex.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
@@ -321,7 +321,7 @@ Array [
 exports[`renders components/grid/demo/flex.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/grid/demo/flex-align.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
@@ -496,7 +496,7 @@ Array [
 exports[`renders components/grid/demo/flex-align.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/grid/demo/flex-order.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
@@ -583,7 +583,7 @@ Array [
 exports[`renders components/grid/demo/flex-order.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/grid/demo/flex-stretch.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
@@ -706,7 +706,7 @@ Array [
 exports[`renders components/grid/demo/flex-stretch.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/grid/demo/gutter.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
@@ -786,11 +786,11 @@ Array [
   </div>,
   <div
     class="sue-row css-var-test-id"
-    style="margin-inline: -4px;"
+    style="margin-inline: -16px;"
   >
     <div
       class="sue-col sue-col-6 gutter-row css-var-test-id"
-      style="padding-inline: 4px;"
+      style="padding-inline: 16px;"
     >
       <div
         style="padding: 8px 0px; background-color: rgb(0, 146, 255);"
@@ -800,7 +800,7 @@ Array [
     </div>
     <div
       class="sue-col sue-col-6 gutter-row css-var-test-id"
-      style="padding-inline: 4px;"
+      style="padding-inline: 16px;"
     >
       <div
         style="padding: 8px 0px; background-color: rgb(0, 146, 255);"
@@ -810,7 +810,7 @@ Array [
     </div>
     <div
       class="sue-col sue-col-6 gutter-row css-var-test-id"
-      style="padding-inline: 4px;"
+      style="padding-inline: 16px;"
     >
       <div
         style="padding: 8px 0px; background-color: rgb(0, 146, 255);"
@@ -820,7 +820,7 @@ Array [
     </div>
     <div
       class="sue-col sue-col-6 gutter-row css-var-test-id"
-      style="padding-inline: 4px;"
+      style="padding-inline: 16px;"
     >
       <div
         style="padding: 8px 0px; background-color: rgb(0, 146, 255);"
@@ -997,7 +997,7 @@ Array [
 exports[`renders components/grid/demo/gutter.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/grid/demo/offset.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-row css-var-test-id"
   >
@@ -1041,7 +1041,7 @@ Array [
 exports[`renders components/grid/demo/offset.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/grid/demo/playground.tsx extend context correctly 1`] = `
-Array [
+[
   <span>
     Horizontal Gutter (px): 
   </span>,
@@ -1405,7 +1405,7 @@ Array [
       style="padding-inline: 8px;"
     >
       <div
-        class="acss-z934bs"
+        class="acss-1x43y64"
       >
         Column
       </div>
@@ -1415,7 +1415,7 @@ Array [
       style="padding-inline: 8px;"
     >
       <div
-        class="acss-z934bs"
+        class="acss-1x43y64"
       >
         Column
       </div>
@@ -1425,7 +1425,7 @@ Array [
       style="padding-inline: 8px;"
     >
       <div
-        class="acss-z934bs"
+        class="acss-1x43y64"
       >
         Column
       </div>
@@ -1435,7 +1435,7 @@ Array [
       style="padding-inline: 8px;"
     >
       <div
-        class="acss-z934bs"
+        class="acss-1x43y64"
       >
         Column
       </div>
@@ -1445,7 +1445,7 @@ Array [
       style="padding-inline: 8px;"
     >
       <div
-        class="acss-z934bs"
+        class="acss-1x43y64"
       >
         Column
       </div>
@@ -1455,7 +1455,7 @@ Array [
       style="padding-inline: 8px;"
     >
       <div
-        class="acss-z934bs"
+        class="acss-1x43y64"
       >
         Column
       </div>
@@ -1465,7 +1465,7 @@ Array [
       style="padding-inline: 8px;"
     >
       <div
-        class="acss-z934bs"
+        class="acss-1x43y64"
       >
         Column
       </div>
@@ -1475,7 +1475,7 @@ Array [
       style="padding-inline: 8px;"
     >
       <div
-        class="acss-z934bs"
+        class="acss-1x43y64"
       >
         Column
       </div>
@@ -1491,7 +1491,7 @@ Array [
       style="padding-inline: 8px;"
     >
       <div
-        class="acss-z934bs"
+        class="acss-1x43y64"
       >
         Column
       </div>
@@ -1501,7 +1501,7 @@ Array [
       style="padding-inline: 8px;"
     >
       <div
-        class="acss-z934bs"
+        class="acss-1x43y64"
       >
         Column
       </div>
@@ -1511,7 +1511,7 @@ Array [
       style="padding-inline: 8px;"
     >
       <div
-        class="acss-z934bs"
+        class="acss-1x43y64"
       >
         Column
       </div>
@@ -1521,20 +1521,21 @@ Array [
       style="padding-inline: 8px;"
     >
       <div
-        class="acss-z934bs"
+        class="acss-1x43y64"
       >
         Column
       </div>
     </div>
   </div>,
   <pre
-    class="acss-6vvz38"
+    class="acss-1bidqhy"
   >
     &lt;Row gutter={[16, 16]}&gt;
   &lt;Col span={6} /&gt;
   &lt;Col span={6} /&gt;
   &lt;Col span={6} /&gt;
   &lt;Col span={6} /&gt;
+
   &lt;Col span={6} /&gt;
   &lt;Col span={6} /&gt;
   &lt;Col span={6} /&gt;
@@ -1542,7 +1543,7 @@ Array [
 &lt;/Row&gt;
   </pre>,
   <pre
-    class="acss-6vvz38"
+    class="acss-1bidqhy"
   >
     &lt;Row gutter={[16, 16]}&gt;
   &lt;Col span={6} /&gt;
@@ -1693,12 +1694,23 @@ exports[`renders components/grid/demo/sort.tsx extend context correctly 1`] = `
 exports[`renders components/grid/demo/sort.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/grid/demo/useBreakpoint.tsx extend context correctly 1`] = `
-Array [
-  Current break point: ,
+[
+  Current break point:,
+   ,
   <span
     class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
   >
-    xs
+    sm
+  </span>,
+  <span
+    class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
+  >
+    md
+  </span>,
+  <span
+    class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
+  >
+    lg
   </span>,
 ]
 `;

@@ -47,7 +47,7 @@ describe('Masonry', () => {
 
   let minWidth = '';
 
-  beforeAll(() => {
+  beforeEach(() => {
     jest.spyOn(window, 'matchMedia').mockImplementation(
       (query) =>
         ({

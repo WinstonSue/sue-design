@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/tour/demo/actions-render.tsx correctly 1`] = `
-Array [
+[
   <button
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
@@ -51,25 +51,35 @@ Array [
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
     </div>
@@ -78,7 +88,7 @@ Array [
 `;
 
 exports[`renders components/tour/demo/basic.tsx correctly 1`] = `
-Array [
+[
   <button
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
@@ -128,25 +138,35 @@ Array [
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
     </div>
@@ -166,7 +186,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
   </button>
   <div
     class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-    style="display:flex;margin-top:12px"
+    style="display: flex; margin-top: 12px;"
   >
     <div
       class="sue-space-item"
@@ -177,9 +197,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
         <div
           class="sue-col sue-col-6 css-var-test-id"
         >
-          <span
-            class="sue-typography css-var-test-id"
-          >
+          <span>
             Radius:
           </span>
         </div>
@@ -194,7 +212,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
             />
             <div
               class="sue-slider-track"
-              style="left:0%;width:8%"
+              style="left: 0%; width: 8%;"
             />
             <div
               class="sue-slider-step"
@@ -207,7 +225,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
               aria-valuenow="8"
               class="sue-slider-handle"
               role="slider"
-              style="left:8%;transform:translateX(-50%)"
+              style="left: 8%; transform: translateX(-50%);"
               tabindex="0"
             />
           </div>
@@ -223,9 +241,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
         <div
           class="sue-col sue-col-6 css-var-test-id"
         >
-          <span
-            class="sue-typography css-var-test-id"
-          >
+          <span>
              offset:
           </span>
         </div>
@@ -240,7 +256,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
             />
             <div
               class="sue-slider-track"
-              style="left:0%;width:4%"
+              style="left: 0%; width: 4%;"
             />
             <div
               class="sue-slider-step"
@@ -253,7 +269,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
               aria-valuenow="2"
               class="sue-slider-handle"
               role="slider"
-              style="left:4%;transform:translateX(-50%)"
+              style="left: 4%; transform: translateX(-50%);"
               tabindex="0"
             />
           </div>
@@ -269,9 +285,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
         <div
           class="sue-col sue-col-6 css-var-test-id"
         >
-          <span
-            class="sue-typography css-var-test-id"
-          >
+          <span>
             Horizontal offset:
           </span>
         </div>
@@ -286,7 +300,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
             />
             <div
               class="sue-slider-track"
-              style="left:0%;width:4%"
+              style="left: 0%; width: 4%;"
             />
             <div
               class="sue-slider-step"
@@ -299,7 +313,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
               aria-valuenow="2"
               class="sue-slider-handle"
               role="slider"
-              style="left:4%;transform:translateX(-50%)"
+              style="left: 4%; transform: translateX(-50%);"
               tabindex="0"
             />
           </div>
@@ -315,9 +329,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
         <div
           class="sue-col sue-col-6 css-var-test-id"
         >
-          <span
-            class="sue-typography css-var-test-id"
-          >
+          <span>
             Vertical offset:
           </span>
         </div>
@@ -332,7 +344,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
             />
             <div
               class="sue-slider-track"
-              style="left:0%;width:4%"
+              style="left: 0%; width: 4%;"
             />
             <div
               class="sue-slider-step"
@@ -345,7 +357,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
               aria-valuenow="2"
               class="sue-slider-handle"
               role="slider"
-              style="left:4%;transform:translateX(-50%)"
+              style="left: 4%; transform: translateX(-50%);"
               tabindex="0"
             />
           </div>
@@ -357,7 +369,7 @@ exports[`renders components/tour/demo/gap.tsx correctly 1`] = `
 `;
 
 exports[`renders components/tour/demo/indicator.tsx correctly 1`] = `
-Array [
+[
   <button
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
@@ -407,25 +419,35 @@ Array [
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
     </div>
@@ -434,7 +456,7 @@ Array [
 `;
 
 exports[`renders components/tour/demo/mask.tsx correctly 1`] = `
-Array [
+[
   <button
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
@@ -484,25 +506,35 @@ Array [
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
     </div>
@@ -511,7 +543,7 @@ Array [
 `;
 
 exports[`renders components/tour/demo/non-modal.tsx correctly 1`] = `
-Array [
+[
   <button
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
@@ -561,25 +593,35 @@ Array [
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
     </div>
@@ -596,332 +638,6 @@ exports[`renders components/tour/demo/placement.tsx correctly 1`] = `
     Begin Tour
   </span>
 </button>
-`;
-
-exports[`renders components/tour/demo/render-panel.tsx correctly 1`] = `
-<div
-  style="display:flex;flex-direction:column;row-gap:16px;background:rgba(50,0,0,0.65);padding:8px"
->
-  <div
-    class="sue-tour sue-tour-pure sue-tour-placement-top sue-tour-pure css-var-test-id"
-  >
-    <div
-      class="sue-tour-arrow"
-    />
-    <div
-      class="sue-tour-container"
-      role="tooltip"
-    >
-      <div
-        class="sue-tour-panel"
-      >
-        <div
-          class="sue-tour-section"
-        >
-          <button
-            aria-label="Close"
-            class="sue-tour-close"
-            type="button"
-          >
-            <span
-              aria-label="Close"
-              class="sue-icon sue-icon-close sue-tour-close-icon"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="close"
-                fill="currentColor"
-                fill-rule="evenodd"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tour-header"
-          >
-            <div
-              class="sue-tour-title"
-            >
-              Hello World!
-            </div>
-          </div>
-          <div
-            class="sue-tour-description"
-          >
-            Hello World?!
-          </div>
-          <div
-            class="sue-tour-footer"
-          >
-            <div
-              class="sue-tour-indicators"
-            >
-              <span
-                class="sue-tour-indicator-active sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator"
-              />
-            </div>
-            <div
-              class="sue-tour-actions"
-            >
-              <button
-                class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm sue-tour-next-btn"
-                type="button"
-              >
-                <span>
-                  Next
-                </span>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-tour sue-tour-pure sue-tour-placement-top sue-tour-pure css-var-test-id"
-  >
-    <div
-      class="sue-tour-arrow"
-    />
-    <div
-      class="sue-tour-container"
-      role="tooltip"
-    >
-      <div
-        class="sue-tour-panel"
-      >
-        <div
-          class="sue-tour-section"
-        >
-          <button
-            aria-label="Close"
-            class="sue-tour-close"
-            type="button"
-          >
-            <span
-              aria-label="Close"
-              class="sue-icon sue-icon-close sue-tour-close-icon"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="close"
-                fill="currentColor"
-                fill-rule="evenodd"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tour-cover"
-          >
-            <img
-              alt="tour.png"
-              draggable="false"
-              src="https://user-images.githubusercontent.com/5378891/197385811-55df8480-7ff4-44bd-9d43-a7dade598d70.png"
-            />
-          </div>
-          <div
-            class="sue-tour-header"
-          >
-            <div
-              class="sue-tour-title"
-            >
-              Hello World!
-            </div>
-          </div>
-          <div
-            class="sue-tour-description"
-          >
-            Hello World?!
-          </div>
-          <div
-            class="sue-tour-footer"
-          >
-            <div
-              class="sue-tour-indicators"
-            >
-              <span
-                class="sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator-active sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator"
-              />
-            </div>
-            <div
-              class="sue-tour-actions"
-            >
-              <button
-                class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-sm sue-tour-prev-btn"
-                type="button"
-              >
-                <span>
-                  Previous
-                </span>
-              </button>
-              <button
-                class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm sue-tour-next-btn"
-                type="button"
-              >
-                <span>
-                  Next
-                </span>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-tour sue-tour-pure sue-tour-placement-top sue-tour-pure sue-tour-primary css-var-test-id"
-  >
-    <div
-      class="sue-tour-arrow"
-    />
-    <div
-      class="sue-tour-container"
-      role="tooltip"
-    >
-      <div
-        class="sue-tour-panel"
-      >
-        <div
-          class="sue-tour-section"
-        >
-          <button
-            aria-label="Close"
-            class="sue-tour-close"
-            type="button"
-          >
-            <span
-              aria-label="Close"
-              class="sue-icon sue-icon-close sue-tour-close-icon"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="close"
-                fill="currentColor"
-                fill-rule="evenodd"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                />
-              </svg>
-            </span>
-          </button>
-          <div
-            class="sue-tour-header"
-          >
-            <div
-              class="sue-tour-title"
-            >
-              Hello World!
-            </div>
-          </div>
-          <div
-            class="sue-tour-description"
-          >
-            Hello World?!
-          </div>
-          <div
-            class="sue-tour-footer"
-          >
-            <div
-              class="sue-tour-indicators"
-            >
-              <span
-                class="sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator"
-              />
-              <span
-                class="sue-tour-indicator-active sue-tour-indicator"
-              />
-            </div>
-            <div
-              class="sue-tour-actions"
-            >
-              <button
-                class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-sm sue-btn-background-ghost sue-tour-prev-btn"
-                type="button"
-              >
-                <span>
-                  Previous
-                </span>
-              </button>
-              <button
-                class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-sm sue-tour-next-btn"
-                type="button"
-              >
-                <span>
-                  Finish
-                </span>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
 `;
 
 exports[`renders components/tour/demo/style-class.tsx correctly 1`] = `

@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/watermark/demo/basic.tsx extend context correctly 1`] = `
 <div
@@ -9,7 +9,7 @@ exports[`renders components/watermark/demo/basic.tsx extend context correctly 1`
     style="height: 500px;"
   />
   <div
-    style="z-index: 999; position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; background-repeat: repeat; background-position: 0px 0px; background-image: url('data:image/png;base64,00'); background-size: 218px; visibility: visible !important;"
+    style="z-index: 999; position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; background-repeat: repeat; background-position: 0px 0px; background-image: url('data:image/png;base64,mock'); background-size: NaNpx; visibility: visible !important;"
   />
 </div>
 `;
@@ -24,33 +24,25 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
     class=""
     style="position: relative; overflow: hidden;"
   >
-    <article
-      class="sue-typography css-var-test-id"
-    >
-      <div
-        class="sue-typography css-var-test-id"
-      >
-        The light-speed iteration of the digital world makes products more complex. However, human consciousness and attention resources are limited. Facing this design contradiction, the pursuit of natural interaction will be the consistent direction of Ant Design.
-      </div>
-      <div
-        class="sue-typography css-var-test-id"
-      >
+    <div>
+      <p>
+        The light-speed iteration of the digital world makes products more complex. However, human consciousness and attention resources are limited. Facing this design contradiction, the pursuit of natural interaction will be the consistent direction of Sue Design.
+      </p>
+      <p>
         Natural user cognition: According to cognitive psychology, about 80% of external information is obtained through visual channels. The most important visual elements in the interface design, including layout, colors, illustrations, icons, etc., should fully absorb the laws of nature, thereby reducing the user's cognitive cost and bringing authentic and smooth feelings. In some scenarios, opportunely adding other sensory channels such as hearing, touch can create a richer and more natural product experience.
-      </div>
-      <div
-        class="sue-typography css-var-test-id"
-      >
+      </p>
+      <p>
         Natural user behavior: In the interaction with the system, the designer should fully understand the relationship between users, system roles, and task objectives, and also contextually organize system functions and services. At the same time, a series of methods such as behavior analysis, artificial intelligence and sensors could be applied to assist users to make effective decisions and reduce extra operations of users, to save users' mental and physical resources and make human-computer interaction more natural.
-      </div>
-    </article>
+      </p>
+    </div>
     <img
       alt="img"
       draggable="false"
-      src="https://gw.alipayobjects.com/mdn/rms_08e378/afts/img/A*zx7LTI_ECSAAAAAAAAAAAABkARQnAQ"
+      src="/demo/cover.svg"
       style="z-index: 10; width: 100%; max-width: 800px; position: relative;"
     />
     <div
-      style="z-index: 11; position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; background-repeat: repeat; background-position: 0px 0px; background-image: url('data:image/png;base64,00'); background-size: 218px; visibility: visible !important;"
+      style="z-index: 11; position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; background-repeat: repeat; background-position: 0px 0px; background-image: url('data:image/png;base64,mock'); background-size: NaNpx; visibility: visible !important;"
     />
   </div>
   <form
@@ -88,7 +80,7 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
                 id="content"
                 placeholder="Please enter"
                 type="text"
-                value="Ant Design"
+                value="Sue Design"
               />
             </div>
           </div>
@@ -273,30 +265,28 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
                             <div
                               class="sue-select-suffix"
                             >
-                              <span
-                                aria-label="down"
-                                class="sue-icon sue-icon-down"
-                                role="img"
+                              <svg
+                                aria-hidden="true"
+                                class="lucide lucide-chevron-down sue-icon"
+                                fill="none"
+                                height="1em"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                viewBox="0 0 24 24"
+                                width="1em"
+                                xmlns="http://www.w3.org/2000/svg"
                               >
-                                <svg
-                                  aria-hidden="true"
-                                  data-icon="down"
-                                  fill="currentColor"
-                                  focusable="false"
-                                  height="1em"
-                                  viewBox="64 64 896 896"
-                                  width="1em"
-                                >
-                                  <path
-                                    d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                                  />
-                                </svg>
-                              </span>
+                                <path
+                                  d="m6 9 6 6 6-6"
+                                />
+                              </svg>
                             </div>
                           </div>
                           <div
                             class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomRight"
-                            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1150; width: 68px;"
+                            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; width: 68px;"
                           >
                             <div>
                               <div
@@ -327,7 +317,7 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
                               >
                                 <div
                                   class="rc-virtual-list-holder"
-                                  style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+                                  style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
                                 >
                                   <div>
                                     <div
@@ -432,25 +422,23 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
                                 role="button"
                                 unselectable="on"
                               >
-                                <span
-                                  aria-label="up"
-                                  class="sue-icon sue-icon-up"
-                                  role="img"
+                                <svg
+                                  aria-hidden="true"
+                                  class="lucide lucide-chevron-up sue-icon"
+                                  fill="none"
+                                  height="1em"
+                                  stroke="currentColor"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  viewBox="0 0 24 24"
+                                  width="1em"
+                                  xmlns="http://www.w3.org/2000/svg"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="up"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
-                                  >
-                                    <path
-                                      d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                                    />
-                                  </svg>
-                                </span>
+                                  <path
+                                    d="m18 15-6-6-6 6"
+                                  />
+                                </svg>
                               </span>
                               <span
                                 aria-disabled="false"
@@ -459,25 +447,23 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
                                 role="button"
                                 unselectable="on"
                               >
-                                <span
-                                  aria-label="down"
-                                  class="sue-icon sue-icon-down"
-                                  role="img"
+                                <svg
+                                  aria-hidden="true"
+                                  class="lucide lucide-chevron-down sue-icon"
+                                  fill="none"
+                                  height="1em"
+                                  stroke="currentColor"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  viewBox="0 0 24 24"
+                                  width="1em"
+                                  xmlns="http://www.w3.org/2000/svg"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="down"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
-                                  >
-                                    <path
-                                      d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                                    />
-                                  </svg>
-                                </span>
+                                  <path
+                                    d="m6 9 6 6 6-6"
+                                  />
+                                </svg>
                               </span>
                             </div>
                           </div>
@@ -794,25 +780,23 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
                                 role="button"
                                 unselectable="on"
                               >
-                                <span
-                                  aria-label="up"
-                                  class="sue-icon sue-icon-up"
-                                  role="img"
+                                <svg
+                                  aria-hidden="true"
+                                  class="lucide lucide-chevron-up sue-icon"
+                                  fill="none"
+                                  height="1em"
+                                  stroke="currentColor"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  viewBox="0 0 24 24"
+                                  width="1em"
+                                  xmlns="http://www.w3.org/2000/svg"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="up"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
-                                  >
-                                    <path
-                                      d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                                    />
-                                  </svg>
-                                </span>
+                                  <path
+                                    d="m18 15-6-6-6 6"
+                                  />
+                                </svg>
                               </span>
                               <span
                                 aria-disabled="false"
@@ -821,25 +805,23 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
                                 role="button"
                                 unselectable="on"
                               >
-                                <span
-                                  aria-label="down"
-                                  class="sue-icon sue-icon-down"
-                                  role="img"
+                                <svg
+                                  aria-hidden="true"
+                                  class="lucide lucide-chevron-down sue-icon"
+                                  fill="none"
+                                  height="1em"
+                                  stroke="currentColor"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  viewBox="0 0 24 24"
+                                  width="1em"
+                                  xmlns="http://www.w3.org/2000/svg"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="down"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
-                                  >
-                                    <path
-                                      d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                                    />
-                                  </svg>
-                                </span>
+                                  <path
+                                    d="m6 9 6 6 6-6"
+                                  />
+                                </svg>
                               </span>
                             </div>
                           </div>
@@ -887,25 +869,23 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
                                 role="button"
                                 unselectable="on"
                               >
-                                <span
-                                  aria-label="up"
-                                  class="sue-icon sue-icon-up"
-                                  role="img"
+                                <svg
+                                  aria-hidden="true"
+                                  class="lucide lucide-chevron-up sue-icon"
+                                  fill="none"
+                                  height="1em"
+                                  stroke="currentColor"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  viewBox="0 0 24 24"
+                                  width="1em"
+                                  xmlns="http://www.w3.org/2000/svg"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="up"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
-                                  >
-                                    <path
-                                      d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                                    />
-                                  </svg>
-                                </span>
+                                  <path
+                                    d="m18 15-6-6-6 6"
+                                  />
+                                </svg>
                               </span>
                               <span
                                 aria-disabled="false"
@@ -914,25 +894,23 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
                                 role="button"
                                 unselectable="on"
                               >
-                                <span
-                                  aria-label="down"
-                                  class="sue-icon sue-icon-down"
-                                  role="img"
+                                <svg
+                                  aria-hidden="true"
+                                  class="lucide lucide-chevron-down sue-icon"
+                                  fill="none"
+                                  height="1em"
+                                  stroke="currentColor"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  viewBox="0 0 24 24"
+                                  width="1em"
+                                  xmlns="http://www.w3.org/2000/svg"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="down"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
-                                  >
-                                    <path
-                                      d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                                    />
-                                  </svg>
-                                </span>
+                                  <path
+                                    d="m6 9 6 6 6-6"
+                                  />
+                                </svg>
                               </span>
                             </div>
                           </div>
@@ -1014,25 +992,23 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
                                 role="button"
                                 unselectable="on"
                               >
-                                <span
-                                  aria-label="up"
-                                  class="sue-icon sue-icon-up"
-                                  role="img"
+                                <svg
+                                  aria-hidden="true"
+                                  class="lucide lucide-chevron-up sue-icon"
+                                  fill="none"
+                                  height="1em"
+                                  stroke="currentColor"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  viewBox="0 0 24 24"
+                                  width="1em"
+                                  xmlns="http://www.w3.org/2000/svg"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="up"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
-                                  >
-                                    <path
-                                      d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                                    />
-                                  </svg>
-                                </span>
+                                  <path
+                                    d="m18 15-6-6-6 6"
+                                  />
+                                </svg>
                               </span>
                               <span
                                 aria-disabled="false"
@@ -1041,25 +1017,23 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
                                 role="button"
                                 unselectable="on"
                               >
-                                <span
-                                  aria-label="down"
-                                  class="sue-icon sue-icon-down"
-                                  role="img"
+                                <svg
+                                  aria-hidden="true"
+                                  class="lucide lucide-chevron-down sue-icon"
+                                  fill="none"
+                                  height="1em"
+                                  stroke="currentColor"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  viewBox="0 0 24 24"
+                                  width="1em"
+                                  xmlns="http://www.w3.org/2000/svg"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="down"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
-                                  >
-                                    <path
-                                      d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                                    />
-                                  </svg>
-                                </span>
+                                  <path
+                                    d="m6 9 6 6 6-6"
+                                  />
+                                </svg>
                               </span>
                             </div>
                           </div>
@@ -1106,25 +1080,23 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
                                 role="button"
                                 unselectable="on"
                               >
-                                <span
-                                  aria-label="up"
-                                  class="sue-icon sue-icon-up"
-                                  role="img"
+                                <svg
+                                  aria-hidden="true"
+                                  class="lucide lucide-chevron-up sue-icon"
+                                  fill="none"
+                                  height="1em"
+                                  stroke="currentColor"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  viewBox="0 0 24 24"
+                                  width="1em"
+                                  xmlns="http://www.w3.org/2000/svg"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="up"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
-                                  >
-                                    <path
-                                      d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                                    />
-                                  </svg>
-                                </span>
+                                  <path
+                                    d="m18 15-6-6-6 6"
+                                  />
+                                </svg>
                               </span>
                               <span
                                 aria-disabled="false"
@@ -1133,25 +1105,23 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
                                 role="button"
                                 unselectable="on"
                               >
-                                <span
-                                  aria-label="down"
-                                  class="sue-icon sue-icon-down"
-                                  role="img"
+                                <svg
+                                  aria-hidden="true"
+                                  class="lucide lucide-chevron-down sue-icon"
+                                  fill="none"
+                                  height="1em"
+                                  stroke="currentColor"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  viewBox="0 0 24 24"
+                                  width="1em"
+                                  xmlns="http://www.w3.org/2000/svg"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="down"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="64 64 896 896"
-                                    width="1em"
-                                  >
-                                    <path
-                                      d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                                    />
-                                  </svg>
-                                </span>
+                                  <path
+                                    d="m6 9 6 6 6-6"
+                                  />
+                                </svg>
                               </span>
                             </div>
                           </div>
@@ -1171,399 +1141,6 @@ exports[`renders components/watermark/demo/custom.tsx extend context correctly 1
 `;
 
 exports[`renders components/watermark/demo/custom.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/watermark/demo/debug.tsx extend context correctly 1`] = `
-<div
-  class=""
-  style="position: relative; overflow: hidden;"
->
-  <div
-    class="css-var-test-id sue-table-css-var sue-table-wrapper"
-  >
-    <div
-      aria-busy="false"
-      aria-live="polite"
-      class="sue-spin css-var-test-id"
-    >
-      <div
-        class="sue-spin-container"
-      >
-        <div
-          class="sue-table css-var-test-id sue-table-css-var sue-table-fix-start-shadow sue-table-fix-end-shadow sue-table-fixed-column sue-table-scroll-horizontal sue-table-has-fix-start sue-table-has-fix-end"
-        >
-          <div
-            class="sue-table-container"
-          >
-            <div
-              class="sue-table-content"
-              style="overflow-x: auto; overflow-y: hidden;"
-            >
-              <table
-                style="width: max-content; min-width: 100%; table-layout: auto;"
-              >
-                <colgroup>
-                  <col
-                    style="width: 120px;"
-                  />
-                  <col
-                    style="width: 100px;"
-                  />
-                  <col
-                    style="width: 120px;"
-                  />
-                  <col
-                    style="width: 120px;"
-                  />
-                  <col
-                    style="width: 120px;"
-                  />
-                  <col
-                    style="width: 120px;"
-                  />
-                  <col
-                    style="width: 120px;"
-                  />
-                  <col
-                    style="width: 120px;"
-                  />
-                  <col
-                    style="width: 120px;"
-                  />
-                  <col
-                    style="width: 120px;"
-                  />
-                  <col
-                    style="width: 100px;"
-                  />
-                </colgroup>
-                <thead
-                  class="sue-table-thead"
-                >
-                  <tr>
-                    <th
-                      class="sue-table-cell sue-table-cell-fix sue-table-cell-fix-start"
-                      scope="col"
-                      style="inset-inline-start: 0; --z-offset: 22; --z-offset-reverse: 11;"
-                    >
-                      Full Name
-                    </th>
-                    <th
-                      class="sue-table-cell sue-table-cell-fix sue-table-cell-fix-start sue-table-cell-fix-start-shadow"
-                      scope="col"
-                      style="inset-inline-start: 0; --z-offset: 21; --z-offset-reverse: 12;"
-                    >
-                      Age
-                    </th>
-                    <th
-                      class="sue-table-cell"
-                      scope="col"
-                    >
-                      Column 1
-                    </th>
-                    <th
-                      class="sue-table-cell"
-                      scope="col"
-                    >
-                      Column 2
-                    </th>
-                    <th
-                      class="sue-table-cell"
-                      scope="col"
-                    >
-                      Column 3
-                    </th>
-                    <th
-                      class="sue-table-cell"
-                      scope="col"
-                    >
-                      Column 4
-                    </th>
-                    <th
-                      class="sue-table-cell"
-                      scope="col"
-                    >
-                      Column 5
-                    </th>
-                    <th
-                      class="sue-table-cell"
-                      scope="col"
-                    >
-                      Column 6
-                    </th>
-                    <th
-                      class="sue-table-cell"
-                      scope="col"
-                    >
-                      Column 7
-                    </th>
-                    <th
-                      class="sue-table-cell"
-                      scope="col"
-                    >
-                      Column 8
-                    </th>
-                    <th
-                      class="sue-table-cell sue-table-cell-fix sue-table-cell-fix-end sue-table-cell-fix-end-shadow"
-                      scope="col"
-                      style="inset-inline-end: 0; --z-offset: 10; --z-offset-reverse: 1;"
-                    >
-                      Action
-                    </th>
-                  </tr>
-                </thead>
-                <tbody
-                  class="sue-table-tbody"
-                >
-                  <tr
-                    aria-hidden="true"
-                    class="sue-table-measure-row"
-                    style="height: 0px;"
-                  >
-                    <td
-                      style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
-                    >
-                      <div
-                        style="height: 0px; overflow: hidden; font-weight: bold;"
-                      >
-                        Full Name
-                      </div>
-                    </td>
-                    <td
-                      style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
-                    >
-                      <div
-                        style="height: 0px; overflow: hidden; font-weight: bold;"
-                      >
-                        Age
-                      </div>
-                    </td>
-                    <td
-                      style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
-                    >
-                      <div
-                        style="height: 0px; overflow: hidden; font-weight: bold;"
-                      >
-                        Column 1
-                      </div>
-                    </td>
-                    <td
-                      style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
-                    >
-                      <div
-                        style="height: 0px; overflow: hidden; font-weight: bold;"
-                      >
-                        Column 2
-                      </div>
-                    </td>
-                    <td
-                      style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
-                    >
-                      <div
-                        style="height: 0px; overflow: hidden; font-weight: bold;"
-                      >
-                        Column 3
-                      </div>
-                    </td>
-                    <td
-                      style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
-                    >
-                      <div
-                        style="height: 0px; overflow: hidden; font-weight: bold;"
-                      >
-                        Column 4
-                      </div>
-                    </td>
-                    <td
-                      style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
-                    >
-                      <div
-                        style="height: 0px; overflow: hidden; font-weight: bold;"
-                      >
-                        Column 5
-                      </div>
-                    </td>
-                    <td
-                      style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
-                    >
-                      <div
-                        style="height: 0px; overflow: hidden; font-weight: bold;"
-                      >
-                        Column 6
-                      </div>
-                    </td>
-                    <td
-                      style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
-                    >
-                      <div
-                        style="height: 0px; overflow: hidden; font-weight: bold;"
-                      >
-                        Column 7
-                      </div>
-                    </td>
-                    <td
-                      style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
-                    >
-                      <div
-                        style="height: 0px; overflow: hidden; font-weight: bold;"
-                      >
-                        Column 8
-                      </div>
-                    </td>
-                    <td
-                      style="padding-top: 0px; padding-bottom: 0px; border-top: 0px; border-bottom: 0px; height: 0px;"
-                    >
-                      <div
-                        style="height: 0px; overflow: hidden; font-weight: bold;"
-                      >
-                        Action
-                      </div>
-                    </td>
-                  </tr>
-                  <tr
-                    class="sue-table-row sue-table-row-level-0"
-                    data-row-key="1"
-                  >
-                    <td
-                      class="sue-table-cell sue-table-cell-fix sue-table-cell-fix-start"
-                      style="inset-inline-start: 0; --z-offset: 22; --z-offset-reverse: 11;"
-                    >
-                      Olivia
-                    </td>
-                    <td
-                      class="sue-table-cell sue-table-cell-fix sue-table-cell-fix-start sue-table-cell-fix-start-shadow"
-                      style="inset-inline-start: 0; --z-offset: 21; --z-offset-reverse: 12;"
-                    >
-                      32
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      New York Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      New York Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      New York Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      New York Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      New York Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      New York Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      New York Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      New York Park
-                    </td>
-                    <td
-                      class="sue-table-cell sue-table-cell-fix sue-table-cell-fix-end sue-table-cell-fix-end-shadow"
-                      style="inset-inline-end: 0; --z-offset: 10; --z-offset-reverse: 1;"
-                    >
-                      <a>
-                        action
-                      </a>
-                    </td>
-                  </tr>
-                  <tr
-                    class="sue-table-row sue-table-row-level-0"
-                    data-row-key="2"
-                  >
-                    <td
-                      class="sue-table-cell sue-table-cell-fix sue-table-cell-fix-start"
-                      style="inset-inline-start: 0; --z-offset: 22; --z-offset-reverse: 11;"
-                    >
-                      Ethan
-                    </td>
-                    <td
-                      class="sue-table-cell sue-table-cell-fix sue-table-cell-fix-start sue-table-cell-fix-start-shadow"
-                      style="inset-inline-start: 0; --z-offset: 21; --z-offset-reverse: 12;"
-                    >
-                      40
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      London Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      London Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      London Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      London Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      London Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      London Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      London Park
-                    </td>
-                    <td
-                      class="sue-table-cell"
-                    >
-                      London Park
-                    </td>
-                    <td
-                      class="sue-table-cell sue-table-cell-fix sue-table-cell-fix-end sue-table-cell-fix-end-shadow"
-                      style="inset-inline-end: 0; --z-offset: 10; --z-offset-reverse: 1;"
-                    >
-                      <a>
-                        action
-                      </a>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    style="z-index: 999; position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; background-repeat: repeat; background-position: 0px 0px; background-image: url('data:image/png;base64,00'); background-size: 218px; visibility: visible !important;"
-  />
-</div>
-`;
-
-exports[`renders components/watermark/demo/debug.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/watermark/demo/image.tsx extend context correctly 1`] = `
 <div
@@ -1587,7 +1164,7 @@ exports[`renders components/watermark/demo/multi-line.tsx extend context correct
     style="height: 500px;"
   />
   <div
-    style="z-index: 999; position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; background-repeat: repeat; background-position: 0px 0px; background-image: url('data:image/png;base64,00'); background-size: 226px; visibility: visible !important;"
+    style="z-index: 999; position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; background-repeat: repeat; background-position: 0px 0px; background-image: url('data:image/png;base64,mock'); background-size: NaNpx; visibility: visible !important;"
   />
 </div>
 `;
@@ -1595,7 +1172,7 @@ exports[`renders components/watermark/demo/multi-line.tsx extend context correct
 exports[`renders components/watermark/demo/multi-line.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/watermark/demo/portal.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-flex css-var-test-id sue-flex-gap-medium"
   >
@@ -1629,7 +1206,7 @@ Array [
     style="position: relative; overflow: hidden;"
   >
     <div
-      style="z-index: 999; position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; background-repeat: repeat; background-position: 0px 0px; background-image: url('data:image/png;base64,00'); background-size: 218px; visibility: visible !important;"
+      style="z-index: 999; position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; background-repeat: repeat; background-position: 0px 0px; background-image: url('data:image/png;base64,mock'); background-size: NaNpx; visibility: visible !important;"
     />
   </div>,
   <div
@@ -1637,7 +1214,7 @@ Array [
     style="position: relative; overflow: hidden;"
   >
     <div
-      style="z-index: 999; position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; background-repeat: repeat; background-position: 0px 0px; background-image: url('data:image/png;base64,00'); background-size: 218px; visibility: visible !important;"
+      style="z-index: 999; position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; background-repeat: repeat; background-position: 0px 0px; background-image: url('data:image/png;base64,mock'); background-size: NaNpx; visibility: visible !important;"
     />
   </div>,
 ]

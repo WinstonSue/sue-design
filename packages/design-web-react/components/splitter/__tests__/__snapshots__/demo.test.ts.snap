@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/splitter/demo/collapsible.tsx correctly 1`] = `
 <div
@@ -34,19 +34,19 @@ exports[`renders components/splitter/demo/collapsible.tsx correctly 1`] = `
   </div>
   <div
     class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-    style="box-shadow:0 0 10px rgba(0, 0, 0, 0.1);height:200px"
+    style="box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); height: 200px;"
   >
     <div
       class="sue-splitter-panel sue-splitter-panel-transition"
-      style="flex-basis:auto;flex-grow:1"
+      id=":r0:-panel-0"
+      style="flex-basis: auto; flex-grow: 1;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
         >
           First
         </h5>
@@ -56,26 +56,29 @@ exports[`renders components/splitter/demo/collapsible.tsx correctly 1`] = `
       class="sue-splitter-bar"
     >
       <div
+        aria-controls=":r0:-panel-0"
         aria-disabled="true"
+        aria-label="Resize panel 1"
         aria-orientation="vertical"
-        aria-valuemax="0"
-        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuemin="20"
         aria-valuenow="50"
         class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled"
         role="separator"
+        tabindex="-1"
       />
     </div>
     <div
       class="sue-splitter-panel sue-splitter-panel-transition"
-      style="flex-basis:auto;flex-grow:1"
+      id=":r0:-panel-1"
+      style="flex-basis: auto; flex-grow: 1;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
         >
           Second
         </h5>
@@ -84,19 +87,19 @@ exports[`renders components/splitter/demo/collapsible.tsx correctly 1`] = `
   </div>
   <div
     class="sue-splitter sue-splitter-vertical css-var-test-id sue-splitter-css-var"
-    style="box-shadow:0 0 10px rgba(0, 0, 0, 0.1);height:300px"
+    style="box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); height: 300px;"
   >
     <div
       class="sue-splitter-panel sue-splitter-panel-transition"
-      style="flex-basis:auto;flex-grow:1"
+      id=":r1:-panel-0"
+      style="flex-basis: auto; flex-grow: 1;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
         >
           First
         </h5>
@@ -106,26 +109,29 @@ exports[`renders components/splitter/demo/collapsible.tsx correctly 1`] = `
       class="sue-splitter-bar"
     >
       <div
+        aria-controls=":r1:-panel-0"
         aria-disabled="true"
+        aria-label="Resize panel 1"
         aria-orientation="horizontal"
-        aria-valuemax="0"
-        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuemin="20"
         aria-valuenow="50"
         class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled"
         role="separator"
+        tabindex="-1"
       />
     </div>
     <div
       class="sue-splitter-panel sue-splitter-panel-transition"
-      style="flex-basis:auto;flex-grow:1"
+      id=":r1:-panel-1"
+      style="flex-basis: auto; flex-grow: 1;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
         >
           Second
         </h5>
@@ -138,11 +144,11 @@ exports[`renders components/splitter/demo/collapsible.tsx correctly 1`] = `
 exports[`renders components/splitter/demo/collapsibleIcon.tsx correctly 1`] = `
 <div
   class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
-  style="gap:20px"
+  style="gap: 20px;"
 >
   <div
     class="sue-flex css-var-test-id"
-    style="gap:5px"
+    style="gap: 5px;"
   >
     <p>
       ShowCollapsibleIcon: 
@@ -213,19 +219,19 @@ exports[`renders components/splitter/demo/collapsibleIcon.tsx correctly 1`] = `
   </div>
   <div
     class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-    style="height:200px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
+    style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);"
   >
     <div
       class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
+      id=":r2:-panel-0"
+      style="flex-basis: auto; flex-grow: 1;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
         >
           First
         </h5>
@@ -235,26 +241,29 @@ exports[`renders components/splitter/demo/collapsibleIcon.tsx correctly 1`] = `
       class="sue-splitter-bar"
     >
       <div
+        aria-controls=":r2:-panel-0"
         aria-disabled="true"
+        aria-label="Resize panel 1"
         aria-orientation="vertical"
-        aria-valuemax="0"
-        aria-valuemin="0"
+        aria-valuemax="67"
+        aria-valuemin="20"
         aria-valuenow="33"
         class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled"
         role="separator"
+        tabindex="-1"
       />
     </div>
     <div
       class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
+      id=":r2:-panel-1"
+      style="flex-basis: auto; flex-grow: 1;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
         >
           Second
         </h5>
@@ -264,26 +273,29 @@ exports[`renders components/splitter/demo/collapsibleIcon.tsx correctly 1`] = `
       class="sue-splitter-bar"
     >
       <div
+        aria-controls=":r2:-panel-1"
         aria-disabled="false"
+        aria-label="Resize panel 2"
         aria-orientation="vertical"
-        aria-valuemax="0"
+        aria-valuemax="67"
         aria-valuemin="0"
-        aria-valuenow="67"
+        aria-valuenow="33"
         class="sue-splitter-bar-dragger"
         role="separator"
+        tabindex="0"
       />
     </div>
     <div
       class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
+      id=":r2:-panel-2"
+      style="flex-basis: auto; flex-grow: 1;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
         >
           Third
         </h5>
@@ -299,19 +311,19 @@ exports[`renders components/splitter/demo/control.tsx correctly 1`] = `
 >
   <div
     class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-    style="height:200px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
+    style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);"
   >
     <div
       class="sue-splitter-panel"
-      style="flex-basis:50%;flex-grow:0"
+      id=":r3:-panel-0"
+      style="flex-basis: 50%; flex-grow: 0;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
         >
           First
         </h5>
@@ -321,26 +333,29 @@ exports[`renders components/splitter/demo/control.tsx correctly 1`] = `
       class="sue-splitter-bar"
     >
       <div
+        aria-controls=":r3:-panel-0"
         aria-disabled="false"
+        aria-label="Resize panel 1"
         aria-orientation="vertical"
-        aria-valuemax="0"
+        aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
         class="sue-splitter-bar-dragger"
         role="separator"
+        tabindex="0"
       />
     </div>
     <div
       class="sue-splitter-panel"
-      style="flex-basis:50%;flex-grow:0"
+      id=":r3:-panel-1"
+      style="flex-basis: 50%; flex-grow: 0;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
         >
           Second
         </h5>
@@ -386,517 +401,22 @@ exports[`renders components/splitter/demo/control.tsx correctly 1`] = `
 </div>
 `;
 
-exports[`renders components/splitter/demo/customize.tsx correctly 1`] = `
-Array [
-  <div
-    class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-    style="height:200px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
-  >
-    <div
-      class="sue-splitter-panel"
-      style="flex-basis:40%;flex-grow:0"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Panel 1
-        </h5>
-      </div>
-    </div>
-    <div
-      class="sue-splitter-bar"
-    >
-      <div
-        aria-disabled="true"
-        aria-orientation="vertical"
-        aria-valuemax="0"
-        aria-valuemin="0"
-        aria-valuenow="40"
-        class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled sue-splitter-bar-dragger-customize"
-        role="separator"
-      >
-        <div
-          class="sue-splitter-bar-dragger-icon"
-        >
-          <span
-            aria-label="column-width"
-            class="sue-icon sue-icon-column-width acss-jp9u09"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="column-width"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M180 176h-60c-4.4 0-8 3.6-8 8v656c0 4.4 3.6 8 8 8h60c4.4 0 8-3.6 8-8V184c0-4.4-3.6-8-8-8zm724 0h-60c-4.4 0-8 3.6-8 8v656c0 4.4 3.6 8 8 8h60c4.4 0 8-3.6 8-8V184c0-4.4-3.6-8-8-8zM785.3 504.3L657.7 403.6a7.23 7.23 0 00-11.7 5.7V476H378v-62.8c0-6-7-9.4-11.7-5.7L238.7 508.3a7.14 7.14 0 000 11.3l127.5 100.8c4.7 3.7 11.7.4 11.7-5.7V548h268v62.8c0 6 7 9.4 11.7 5.7l127.5-100.8c3.8-2.9 3.8-8.5.2-11.4z"
-              />
-            </svg>
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Panel 2
-        </h5>
-      </div>
-    </div>
-    <div
-      class="sue-splitter-bar"
-    >
-      <div
-        aria-disabled="true"
-        aria-orientation="vertical"
-        aria-valuemax="0"
-        aria-valuemin="0"
-        aria-valuenow="70"
-        class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled sue-splitter-bar-dragger-customize"
-        role="separator"
-      >
-        <div
-          class="sue-splitter-bar-dragger-icon"
-        >
-          <span
-            aria-label="column-width"
-            class="sue-icon sue-icon-column-width acss-jp9u09"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="column-width"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M180 176h-60c-4.4 0-8 3.6-8 8v656c0 4.4 3.6 8 8 8h60c4.4 0 8-3.6 8-8V184c0-4.4-3.6-8-8-8zm724 0h-60c-4.4 0-8 3.6-8 8v656c0 4.4 3.6 8 8 8h60c4.4 0 8-3.6 8-8V184c0-4.4-3.6-8-8-8zM785.3 504.3L657.7 403.6a7.23 7.23 0 00-11.7 5.7V476H378v-62.8c0-6-7-9.4-11.7-5.7L238.7 508.3a7.14 7.14 0 000 11.3l127.5 100.8c4.7 3.7 11.7.4 11.7-5.7V548h268v62.8c0 6 7 9.4 11.7 5.7l127.5-100.8c3.8-2.9 3.8-8.5.2-11.4z"
-              />
-            </svg>
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Panel 3
-        </h5>
-      </div>
-    </div>
-  </div>,
-  <div
-    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
-    role="separator"
-  />,
-  <div
-    class="sue-splitter sue-splitter-vertical css-var-test-id sue-splitter-css-var"
-    style="height:200px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
-  >
-    <div
-      class="sue-splitter-panel"
-      style="flex-basis:40%;flex-grow:0"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          First
-        </h5>
-      </div>
-    </div>
-    <div
-      class="sue-splitter-bar"
-    >
-      <div
-        aria-disabled="true"
-        aria-orientation="horizontal"
-        aria-valuemax="0"
-        aria-valuemin="0"
-        aria-valuenow="40"
-        class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled sue-splitter-bar-dragger-customize acss-13lz4mh"
-        role="separator"
-      >
-        <div
-          class="sue-splitter-bar-dragger-icon"
-        />
-      </div>
-    </div>
-    <div
-      class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Second
-        </h5>
-      </div>
-    </div>
-  </div>,
-]
-`;
-
-exports[`renders components/splitter/demo/debug.tsx correctly 1`] = `
-<div
-  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
->
-  <h3
-    class="sue-typography css-var-test-id"
-  >
-    [true, 0, false]
-  </h3>
-  <div
-    class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-    style="height:200px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
-  >
-    <div
-      class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Panel 
-          <!-- -->
-          1
-        </h5>
-      </div>
-    </div>
-    <div
-      class="sue-splitter-bar"
-    >
-      <div
-        aria-disabled="false"
-        aria-orientation="vertical"
-        aria-valuemax="0"
-        aria-valuemin="0"
-        aria-valuenow="0"
-        class="sue-splitter-bar-dragger"
-        role="separator"
-      />
-    </div>
-    <div
-      class="sue-splitter-panel sue-splitter-panel-hidden"
-      style="flex-basis:0;flex-grow:0"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Panel 
-          <!-- -->
-          2
-        </h5>
-      </div>
-    </div>
-    <div
-      class="sue-splitter-bar"
-    >
-      <div
-        aria-disabled="true"
-        aria-orientation="vertical"
-        aria-valuemax="0"
-        aria-valuemin="0"
-        aria-valuenow="0"
-        class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled"
-        role="separator"
-      />
-    </div>
-    <div
-      class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Panel 
-          <!-- -->
-          3
-        </h5>
-      </div>
-    </div>
-  </div>
-  <h3
-    class="sue-typography css-var-test-id"
-  >
-    [false, 0, true]
-  </h3>
-  <div
-    class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-    style="height:200px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
-  >
-    <div
-      class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Panel 
-          <!-- -->
-          1
-        </h5>
-      </div>
-    </div>
-    <div
-      class="sue-splitter-bar"
-    >
-      <div
-        aria-disabled="true"
-        aria-orientation="vertical"
-        aria-valuemax="0"
-        aria-valuemin="0"
-        aria-valuenow="0"
-        class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled"
-        role="separator"
-      />
-    </div>
-    <div
-      class="sue-splitter-panel sue-splitter-panel-hidden"
-      style="flex-basis:0;flex-grow:0"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Panel 
-          <!-- -->
-          2
-        </h5>
-      </div>
-    </div>
-    <div
-      class="sue-splitter-bar"
-    >
-      <div
-        aria-disabled="false"
-        aria-orientation="vertical"
-        aria-valuemax="0"
-        aria-valuemin="0"
-        aria-valuenow="0"
-        class="sue-splitter-bar-dragger"
-        role="separator"
-      />
-    </div>
-    <div
-      class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Panel 
-          <!-- -->
-          3
-        </h5>
-      </div>
-    </div>
-  </div>
-  <h3
-    class="sue-typography css-var-test-id"
-  >
-    Start have min & max
-  </h3>
-  <div
-    class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-    style="height:200px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
-  >
-    <div
-      class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Panel 
-          <!-- -->
-          1
-        </h5>
-      </div>
-    </div>
-    <div
-      class="sue-splitter-bar"
-    >
-      <div
-        aria-disabled="false"
-        aria-orientation="vertical"
-        aria-valuemax="0"
-        aria-valuemin="0"
-        aria-valuenow="0"
-        class="sue-splitter-bar-dragger"
-        role="separator"
-      />
-    </div>
-    <div
-      class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Panel 
-          <!-- -->
-          2
-        </h5>
-      </div>
-    </div>
-  </div>
-  <h3
-    class="sue-typography css-var-test-id"
-  >
-    End have min & max
-  </h3>
-  <div
-    class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-    style="height:200px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
-  >
-    <div
-      class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Panel 
-          <!-- -->
-          1
-        </h5>
-      </div>
-    </div>
-    <div
-      class="sue-splitter-bar"
-    >
-      <div
-        aria-disabled="true"
-        aria-orientation="vertical"
-        aria-valuemax="0"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled"
-        role="separator"
-      />
-    </div>
-    <div
-      class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
-    >
-      <div
-        class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
-      >
-        <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
-        >
-          Panel 
-          <!-- -->
-          2
-        </h5>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
 exports[`renders components/splitter/demo/group.tsx correctly 1`] = `
 <div
   class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-  style="height:300px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
+  style="height: 300px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);"
 >
   <div
     class="sue-splitter-panel"
-    style="flex-basis:auto;flex-grow:1"
+    id=":r4:-panel-0"
+    style="flex-basis: auto; flex-grow: 1;"
   >
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-      style="height:100%"
+      style="height: 100%;"
     >
       <h5
-        class="sue-typography sue-typography-secondary css-var-test-id"
-        style="white-space:nowrap"
+        style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
       >
         Left
       </h5>
@@ -906,33 +426,37 @@ exports[`renders components/splitter/demo/group.tsx correctly 1`] = `
     class="sue-splitter-bar"
   >
     <div
+      aria-controls=":r4:-panel-0"
       aria-disabled="false"
+      aria-label="Resize panel 1"
       aria-orientation="vertical"
-      aria-valuemax="0"
+      aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
       class="sue-splitter-bar-dragger"
       role="separator"
+      tabindex="0"
     />
   </div>
   <div
     class="sue-splitter-panel"
-    style="flex-basis:auto;flex-grow:1"
+    id=":r4:-panel-1"
+    style="flex-basis: auto; flex-grow: 1;"
   >
     <div
       class="sue-splitter sue-splitter-vertical css-var-test-id sue-splitter-css-var"
     >
       <div
         class="sue-splitter-panel"
-        style="flex-basis:auto;flex-grow:1"
+        id=":r5:-panel-0"
+        style="flex-basis: auto; flex-grow: 1;"
       >
         <div
           class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-          style="height:100%"
+          style="height: 100%;"
         >
           <h5
-            class="sue-typography sue-typography-secondary css-var-test-id"
-            style="white-space:nowrap"
+            style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
           >
             Top
           </h5>
@@ -942,26 +466,29 @@ exports[`renders components/splitter/demo/group.tsx correctly 1`] = `
         class="sue-splitter-bar"
       >
         <div
+          aria-controls=":r5:-panel-0"
           aria-disabled="false"
+          aria-label="Resize panel 1"
           aria-orientation="horizontal"
-          aria-valuemax="0"
+          aria-valuemax="100"
           aria-valuemin="0"
           aria-valuenow="50"
           class="sue-splitter-bar-dragger"
           role="separator"
+          tabindex="0"
         />
       </div>
       <div
         class="sue-splitter-panel"
-        style="flex-basis:auto;flex-grow:1"
+        id=":r5:-panel-1"
+        style="flex-basis: auto; flex-grow: 1;"
       >
         <div
           class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-          style="height:100%"
+          style="height: 100%;"
         >
           <h5
-            class="sue-typography sue-typography-secondary css-var-test-id"
-            style="white-space:nowrap"
+            style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
           >
             Bottom
           </h5>
@@ -975,26 +502,26 @@ exports[`renders components/splitter/demo/group.tsx correctly 1`] = `
 exports[`renders components/splitter/demo/lazy.tsx correctly 1`] = `
 <div
   class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-  style="width:100%"
+  style="width: 100%;"
 >
   <div
     class="sue-space-item"
   >
     <div
       class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-      style="height:200px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
+      style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);"
     >
       <div
         class="sue-splitter-panel"
-        style="flex-basis:40%;flex-grow:0"
+        id=":r6:-panel-0"
+        style="flex-basis: 40%; flex-grow: 0;"
       >
         <div
           class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-          style="height:100%"
+          style="height: 100%;"
         >
           <h5
-            class="sue-typography sue-typography-secondary css-var-test-id"
-            style="white-space:nowrap"
+            style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
           >
             First
           </h5>
@@ -1005,29 +532,32 @@ exports[`renders components/splitter/demo/lazy.tsx correctly 1`] = `
       >
         <div
           class="sue-splitter-bar-preview"
-          style="--sue-splitter-bar-preview-offset:0px"
+          style="--sue-splitter-bar-preview-offset: 0px;"
         />
         <div
+          aria-controls=":r6:-panel-0"
           aria-disabled="true"
+          aria-label="Resize panel 1"
           aria-orientation="vertical"
-          aria-valuemax="0"
-          aria-valuemin="0"
+          aria-valuemax="70"
+          aria-valuemin="20"
           aria-valuenow="40"
           class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled"
           role="separator"
+          tabindex="-1"
         />
       </div>
       <div
         class="sue-splitter-panel"
-        style="flex-basis:auto;flex-grow:1"
+        id=":r6:-panel-1"
+        style="flex-basis: auto; flex-grow: 1;"
       >
         <div
           class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-          style="height:100%"
+          style="height: 100%;"
         >
           <h5
-            class="sue-typography sue-typography-secondary css-var-test-id"
-            style="white-space:nowrap"
+            style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
           >
             Second
           </h5>
@@ -1040,19 +570,19 @@ exports[`renders components/splitter/demo/lazy.tsx correctly 1`] = `
   >
     <div
       class="sue-splitter sue-splitter-vertical css-var-test-id sue-splitter-css-var"
-      style="height:200px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
+      style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);"
     >
       <div
         class="sue-splitter-panel"
-        style="flex-basis:40%;flex-grow:0"
+        id=":r7:-panel-0"
+        style="flex-basis: 40%; flex-grow: 0;"
       >
         <div
           class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-          style="height:100%"
+          style="height: 100%;"
         >
           <h5
-            class="sue-typography sue-typography-secondary css-var-test-id"
-            style="white-space:nowrap"
+            style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
           >
             First
           </h5>
@@ -1063,29 +593,32 @@ exports[`renders components/splitter/demo/lazy.tsx correctly 1`] = `
       >
         <div
           class="sue-splitter-bar-preview"
-          style="--sue-splitter-bar-preview-offset:0px"
+          style="--sue-splitter-bar-preview-offset: 0px;"
         />
         <div
+          aria-controls=":r7:-panel-0"
           aria-disabled="true"
+          aria-label="Resize panel 1"
           aria-orientation="horizontal"
-          aria-valuemax="0"
-          aria-valuemin="0"
+          aria-valuemax="70"
+          aria-valuemin="30"
           aria-valuenow="40"
           class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled"
           role="separator"
+          tabindex="-1"
         />
       </div>
       <div
         class="sue-splitter-panel"
-        style="flex-basis:auto;flex-grow:1"
+        id=":r7:-panel-1"
+        style="flex-basis: auto; flex-grow: 1;"
       >
         <div
           class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-          style="height:100%"
+          style="height: 100%;"
         >
           <h5
-            class="sue-typography sue-typography-secondary css-var-test-id"
-            style="white-space:nowrap"
+            style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
           >
             Second
           </h5>
@@ -1099,22 +632,21 @@ exports[`renders components/splitter/demo/lazy.tsx correctly 1`] = `
 exports[`renders components/splitter/demo/multiple.tsx correctly 1`] = `
 <div
   class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-  style="height:200px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
+  style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);"
 >
   <div
     class="sue-splitter-panel"
-    style="flex-basis:auto;flex-grow:1"
+    id=":r8:-panel-0"
+    style="flex-basis: auto; flex-grow: 1;"
   >
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-      style="height:100%"
+      style="height: 100%;"
     >
       <h5
-        class="sue-typography sue-typography-secondary css-var-test-id"
-        style="white-space:nowrap"
+        style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
       >
         Panel 
-        <!-- -->
         1
       </h5>
     </div>
@@ -1123,29 +655,31 @@ exports[`renders components/splitter/demo/multiple.tsx correctly 1`] = `
     class="sue-splitter-bar"
   >
     <div
+      aria-controls=":r8:-panel-0"
       aria-disabled="false"
+      aria-label="Resize panel 1"
       aria-orientation="vertical"
-      aria-valuemax="0"
+      aria-valuemax="67"
       aria-valuemin="0"
       aria-valuenow="33"
       class="sue-splitter-bar-dragger"
       role="separator"
+      tabindex="0"
     />
   </div>
   <div
     class="sue-splitter-panel"
-    style="flex-basis:auto;flex-grow:1"
+    id=":r8:-panel-1"
+    style="flex-basis: auto; flex-grow: 1;"
   >
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-      style="height:100%"
+      style="height: 100%;"
     >
       <h5
-        class="sue-typography sue-typography-secondary css-var-test-id"
-        style="white-space:nowrap"
+        style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
       >
         Panel 
-        <!-- -->
         2
       </h5>
     </div>
@@ -1154,29 +688,31 @@ exports[`renders components/splitter/demo/multiple.tsx correctly 1`] = `
     class="sue-splitter-bar"
   >
     <div
+      aria-controls=":r8:-panel-1"
       aria-disabled="false"
+      aria-label="Resize panel 2"
       aria-orientation="vertical"
-      aria-valuemax="0"
+      aria-valuemax="67"
       aria-valuemin="0"
-      aria-valuenow="67"
+      aria-valuenow="33"
       class="sue-splitter-bar-dragger"
       role="separator"
+      tabindex="0"
     />
   </div>
   <div
     class="sue-splitter-panel"
-    style="flex-basis:auto;flex-grow:1"
+    id=":r8:-panel-2"
+    style="flex-basis: auto; flex-grow: 1;"
   >
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-      style="height:100%"
+      style="height: 100%;"
     >
       <h5
-        class="sue-typography sue-typography-secondary css-var-test-id"
-        style="white-space:nowrap"
+        style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
       >
         Panel 
-        <!-- -->
         3
       </h5>
     </div>
@@ -1198,15 +734,17 @@ exports[`renders components/splitter/demo/nested-in-tabs.tsx correctly 1`] = `
     >
       <div
         class="sue-tabs-nav-list"
-        style="transform:translate(0px, 0px)"
+        style="transform: translate(0px, 0px);"
       >
         <div
           class="sue-tabs-tab sue-tabs-tab-active"
           data-node-key="1"
         >
           <div
+            aria-controls="rc-tabs-test-panel-1"
             aria-selected="true"
             class="sue-tabs-tab-btn"
+            id="rc-tabs-test-tab-1"
             role="tab"
             tabindex="0"
           >
@@ -1218,8 +756,10 @@ exports[`renders components/splitter/demo/nested-in-tabs.tsx correctly 1`] = `
           data-node-key="2"
         >
           <div
+            aria-controls="rc-tabs-test-panel-2"
             aria-selected="false"
             class="sue-tabs-tab-btn"
+            id="rc-tabs-test-tab-2"
             role="tab"
             tabindex="-1"
           >
@@ -1235,33 +775,43 @@ exports[`renders components/splitter/demo/nested-in-tabs.tsx correctly 1`] = `
       class="sue-tabs-nav-operations sue-tabs-nav-operations-hidden"
     >
       <button
-        aria-controls="null-more-popup"
+        aria-controls="rc-tabs-test-more-popup"
         aria-expanded="false"
         aria-haspopup="listbox"
         class="sue-tabs-nav-more"
-        id="null-more"
-        style="visibility:hidden;order:1"
+        id="rc-tabs-test-more"
+        style="visibility: hidden; order: 1;"
         type="button"
       >
-        <span
-          aria-label="ellipsis"
-          class="sue-icon sue-icon-ellipsis"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-ellipsis lucide-more-horizontal sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="ellipsis"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="19"
+            cy="12"
+            r="1"
+          />
+          <circle
+            cx="5"
+            cy="12"
+            r="1"
+          />
+        </svg>
       </button>
     </div>
   </div>
@@ -1273,7 +823,9 @@ exports[`renders components/splitter/demo/nested-in-tabs.tsx correctly 1`] = `
     >
       <div
         aria-hidden="false"
+        aria-labelledby="rc-tabs-test-tab-1"
         class="sue-tabs-content sue-tabs-content-active"
+        id="rc-tabs-test-panel-1"
         role="tabpanel"
         tabindex="0"
       >
@@ -1287,22 +839,21 @@ exports[`renders components/splitter/demo/nested-in-tabs.tsx correctly 1`] = `
 exports[`renders components/splitter/demo/reset.tsx correctly 1`] = `
 <div
   class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-  style="height:200px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
+  style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);"
 >
   <div
     class="sue-splitter-panel"
-    style="flex-basis:30%;flex-grow:0"
+    id=":r9:-panel-0"
+    style="flex-basis: 30%; flex-grow: 0;"
   >
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-      style="height:100%"
+      style="height: 100%;"
     >
       <h5
-        class="sue-typography sue-typography-secondary css-var-test-id"
-        style="white-space:nowrap"
+        style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
       >
         Panel 
-        <!-- -->
         1
       </h5>
     </div>
@@ -1311,29 +862,31 @@ exports[`renders components/splitter/demo/reset.tsx correctly 1`] = `
     class="sue-splitter-bar"
   >
     <div
+      aria-controls=":r9:-panel-0"
       aria-disabled="false"
+      aria-label="Resize panel 1"
       aria-orientation="vertical"
-      aria-valuemax="0"
+      aria-valuemax="70"
       aria-valuemin="0"
       aria-valuenow="30"
       class="sue-splitter-bar-dragger"
       role="separator"
+      tabindex="0"
     />
   </div>
   <div
     class="sue-splitter-panel"
-    style="flex-basis:40%;flex-grow:0"
+    id=":r9:-panel-1"
+    style="flex-basis: 40%; flex-grow: 0;"
   >
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-      style="height:100%"
+      style="height: 100%;"
     >
       <h5
-        class="sue-typography sue-typography-secondary css-var-test-id"
-        style="white-space:nowrap"
+        style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
       >
         Panel 
-        <!-- -->
         2
       </h5>
     </div>
@@ -1342,29 +895,31 @@ exports[`renders components/splitter/demo/reset.tsx correctly 1`] = `
     class="sue-splitter-bar"
   >
     <div
+      aria-controls=":r9:-panel-1"
       aria-disabled="false"
+      aria-label="Resize panel 2"
       aria-orientation="vertical"
-      aria-valuemax="0"
+      aria-valuemax="70"
       aria-valuemin="0"
-      aria-valuenow="70"
+      aria-valuenow="40"
       class="sue-splitter-bar-dragger"
       role="separator"
+      tabindex="0"
     />
   </div>
   <div
     class="sue-splitter-panel"
-    style="flex-basis:30%;flex-grow:0"
+    id=":r9:-panel-2"
+    style="flex-basis: 30%; flex-grow: 0;"
   >
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-      style="height:100%"
+      style="height: 100%;"
     >
       <h5
-        class="sue-typography sue-typography-secondary css-var-test-id"
-        style="white-space:nowrap"
+        style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
       >
         Panel 
-        <!-- -->
         3
       </h5>
     </div>
@@ -1375,19 +930,19 @@ exports[`renders components/splitter/demo/reset.tsx correctly 1`] = `
 exports[`renders components/splitter/demo/size.tsx correctly 1`] = `
 <div
   class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-  style="height:200px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
+  style="height: 200px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);"
 >
   <div
     class="sue-splitter-panel"
-    style="flex-basis:40%;flex-grow:0"
+    id=":rb:-panel-0"
+    style="flex-basis: 40%; flex-grow: 0;"
   >
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-      style="height:100%"
+      style="height: 100%;"
     >
       <h5
-        class="sue-typography sue-typography-secondary css-var-test-id"
-        style="white-space:nowrap"
+        style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
       >
         First
       </h5>
@@ -1397,26 +952,29 @@ exports[`renders components/splitter/demo/size.tsx correctly 1`] = `
     class="sue-splitter-bar"
   >
     <div
+      aria-controls=":rb:-panel-0"
       aria-disabled="true"
+      aria-label="Resize panel 1"
       aria-orientation="vertical"
-      aria-valuemax="0"
-      aria-valuemin="0"
+      aria-valuemax="70"
+      aria-valuemin="20"
       aria-valuenow="40"
       class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled"
       role="separator"
+      tabindex="-1"
     />
   </div>
   <div
     class="sue-splitter-panel"
-    style="flex-basis:auto;flex-grow:1"
+    id=":rb:-panel-1"
+    style="flex-basis: auto; flex-grow: 1;"
   >
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-      style="height:100%"
+      style="height: 100%;"
     >
       <h5
-        class="sue-typography sue-typography-secondary css-var-test-id"
-        style="white-space:nowrap"
+        style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
       >
         Second
       </h5>
@@ -1426,11 +984,11 @@ exports[`renders components/splitter/demo/size.tsx correctly 1`] = `
 `;
 
 exports[`renders components/splitter/demo/size-mix.tsx correctly 1`] = `
-Array [
+[
   <div
     class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
     role="radiogroup"
-    style="margin-bottom:16px"
+    style="margin-bottom: 16px;"
   >
     <label
       class="sue-radio-button-wrapper sue-radio-button-wrapper-checked css-var-test-id sue-radio-css-var"
@@ -1474,19 +1032,19 @@ Array [
   </div>,
   <div
     class="sue-splitter sue-splitter-horizontal css-var-test-id sue-splitter-css-var"
-    style="height:300px;width:1000px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
+    style="height: 300px; width: 1000px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);"
   >
     <div
       class="sue-splitter-panel"
-      style="flex-basis:100px;flex-grow:0"
+      id=":ra:-panel-0"
+      style="flex-basis: 100px; flex-grow: 0;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
         >
           First
         </h5>
@@ -1496,26 +1054,29 @@ Array [
       class="sue-splitter-bar"
     >
       <div
+        aria-controls=":ra:-panel-0"
         aria-disabled="true"
+        aria-label="Resize panel 1"
         aria-orientation="vertical"
-        aria-valuemax="0"
+        aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="0"
         class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled"
         role="separator"
+        tabindex="-1"
       />
     </div>
     <div
       class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
+      id=":ra:-panel-1"
+      style="flex-basis: auto; flex-grow: 1;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
         >
           Second
         </h5>
@@ -1525,26 +1086,29 @@ Array [
       class="sue-splitter-bar"
     >
       <div
+        aria-controls=":ra:-panel-1"
         aria-disabled="true"
+        aria-label="Resize panel 2"
         aria-orientation="vertical"
         aria-valuemax="80"
         aria-valuemin="0"
         aria-valuenow="0"
         class="sue-splitter-bar-dragger sue-splitter-bar-dragger-disabled"
         role="separator"
+        tabindex="-1"
       />
     </div>
     <div
       class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
+      id=":ra:-panel-2"
+      style="flex-basis: auto; flex-grow: 1;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="white-space:nowrap"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
         >
           Third
         </h5>
@@ -1560,19 +1124,19 @@ exports[`renders components/splitter/demo/style-class.tsx correctly 1`] = `
 >
   <div
     class="sue-splitter sue-splitter-horizontal acss-3vbbjp css-var-test-id sue-splitter-css-var"
-    style="background-color:#fffbe6;height:200px"
+    style="background-color: rgb(255, 251, 230); height: 200px;"
   >
     <div
       class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
+      id=":rc:-panel-0"
+      style="flex-basis: auto; flex-grow: 1;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="color:#000"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgb(0, 0, 0);"
         >
           First
         </h5>
@@ -1582,27 +1146,30 @@ exports[`renders components/splitter/demo/style-class.tsx correctly 1`] = `
       class="sue-splitter-bar"
     >
       <div
+        aria-controls=":rc:-panel-0"
         aria-disabled="false"
+        aria-label="Resize panel 1"
         aria-orientation="vertical"
-        aria-valuemax="0"
+        aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
         class="sue-splitter-bar-dragger"
         role="separator"
-        style="background-color:rgba(194,223,252,0.4)"
+        style="background-color: rgba(194, 223, 252, 0.4);"
+        tabindex="0"
       />
     </div>
     <div
       class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
+      id=":rc:-panel-1"
+      style="flex-basis: auto; flex-grow: 1;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
-          style="color:#000"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgb(0, 0, 0);"
         >
           Second
         </h5>
@@ -1611,18 +1178,19 @@ exports[`renders components/splitter/demo/style-class.tsx correctly 1`] = `
   </div>
   <div
     class="sue-splitter sue-splitter-horizontal acss-3vbbjp css-var-test-id sue-splitter-css-var"
-    style="border-width:2px;border-style:dashed;margin-bottom:10px;height:200px"
+    style="border-width: 2px; border-style: dashed; margin-bottom: 10px; height: 200px;"
   >
     <div
       class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
+      id=":rd:-panel-0"
+      style="flex-basis: auto; flex-grow: 1;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45);"
         >
           First
         </h5>
@@ -1632,25 +1200,29 @@ exports[`renders components/splitter/demo/style-class.tsx correctly 1`] = `
       class="sue-splitter-bar"
     >
       <div
+        aria-controls=":rd:-panel-0"
         aria-disabled="false"
+        aria-label="Resize panel 1"
         aria-orientation="vertical"
-        aria-valuemax="0"
+        aria-valuemax="100"
         aria-valuemin="0"
         aria-valuenow="50"
         class="sue-splitter-bar-dragger"
         role="separator"
+        tabindex="0"
       />
     </div>
     <div
       class="sue-splitter-panel"
-      style="flex-basis:auto;flex-grow:1"
+      id=":rd:-panel-1"
+      style="flex-basis: auto; flex-grow: 1;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-        style="height:100%"
+        style="height: 100%;"
       >
         <h5
-          class="sue-typography sue-typography-secondary css-var-test-id"
+          style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45);"
         >
           Second
         </h5>
@@ -1663,19 +1235,19 @@ exports[`renders components/splitter/demo/style-class.tsx correctly 1`] = `
 exports[`renders components/splitter/demo/vertical.tsx correctly 1`] = `
 <div
   class="sue-splitter sue-splitter-vertical css-var-test-id sue-splitter-css-var"
-  style="height:300px;box-shadow:0 0 10px rgba(0, 0, 0, 0.1)"
+  style="height: 300px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);"
 >
   <div
     class="sue-splitter-panel"
-    style="flex-basis:auto;flex-grow:1"
+    id=":re:-panel-0"
+    style="flex-basis: auto; flex-grow: 1;"
   >
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-      style="height:100%"
+      style="height: 100%;"
     >
       <h5
-        class="sue-typography sue-typography-secondary css-var-test-id"
-        style="white-space:nowrap"
+        style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
       >
         First
       </h5>
@@ -1685,26 +1257,29 @@ exports[`renders components/splitter/demo/vertical.tsx correctly 1`] = `
     class="sue-splitter-bar"
   >
     <div
+      aria-controls=":re:-panel-0"
       aria-disabled="false"
+      aria-label="Resize panel 1"
       aria-orientation="horizontal"
-      aria-valuemax="0"
+      aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="50"
       class="sue-splitter-bar-dragger"
       role="separator"
+      tabindex="0"
     />
   </div>
   <div
     class="sue-splitter-panel"
-    style="flex-basis:auto;flex-grow:1"
+    id=":re:-panel-1"
+    style="flex-basis: auto; flex-grow: 1;"
   >
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-      style="height:100%"
+      style="height: 100%;"
     >
       <h5
-        class="sue-typography sue-typography-secondary css-var-test-id"
-        style="white-space:nowrap"
+        style="margin: 0px; font-weight: 600; font-size: 16px; color: rgba(0, 0, 0, 0.45); white-space: nowrap;"
       >
         Second
       </h5>

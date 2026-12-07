@@ -1,72 +1,26 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/image/demo/basic.tsx extend context correctly 1`] = `
 <div
-  aria-label="basic"
   class="sue-image css-var-test-id sue-image-css-var"
-  role="button"
   style="width: 200px;"
-  tabindex="0"
 >
   <img
     alt="basic"
     class="sue-image-img"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
     width="200"
-  />
-  <div
-    class="sue-image-cover sue-image-cover-center"
   />
 </div>
 `;
 
 exports[`renders components/image/demo/basic.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/image/demo/component-token.tsx extend context correctly 1`] = `
-Array [
-  <div
-    aria-label="svg image"
-    class="sue-image css-var-test-id sue-image-css-var"
-    role="button"
-    style="width: 150px;"
-    tabindex="0"
-  >
-    <img
-      alt="svg image"
-      class="sue-image-img"
-      src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
-      width="150"
-    />
-    <div
-      class="sue-image-cover sue-image-cover-center"
-    />
-  </div>,
-  <div
-    aria-label="basic image"
-    class="sue-image css-var-test-id sue-image-css-var"
-    role="button"
-    style="width: 150px;"
-    tabindex="0"
-  >
-    <img
-      alt="basic image"
-      class="sue-image-img"
-      src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
-      width="150"
-    />
-    <div
-      class="sue-image-cover sue-image-cover-center"
-    />
-  </div>,
-]
-`;
-
-exports[`renders components/image/demo/component-token.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/image/demo/controlled-preview.tsx extend context correctly 1`] = `
-Array [
+[
   <div>
-    scaleStep: 
+    scaleStep:
+     
     <div
       class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     >
@@ -90,25 +44,23 @@ Array [
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -117,25 +69,23 @@ Array [
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -159,7 +109,7 @@ Array [
     <img
       alt="basic image"
       class="sue-image-img"
-      src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+      src="/demo/placeholder.svg"
       style="display: none;"
       width="200"
     />
@@ -173,185 +123,10 @@ Array [
 
 exports[`renders components/image/demo/controlled-preview.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/image/demo/coverPlacement.tsx extend context correctly 1`] = `
-<div
-  class="sue-space sue-space-horizontal sue-space-align-center css-var-test-id"
-  style="column-gap: 16px; row-gap: 16px;"
->
-  <div
-    class="sue-space-item"
-  >
-    <div
-      aria-label="basic image"
-      class="sue-image css-var-test-id sue-image-css-var"
-      role="button"
-      style="width: 96px;"
-      tabindex="0"
-    >
-      <img
-        alt="basic image"
-        class="sue-image-img"
-        src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
-        width="96"
-      />
-      <div
-        class="sue-image-cover sue-image-cover-center"
-      >
-        <div
-          class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-        >
-          <div
-            class="sue-space-item"
-          >
-            <span
-              aria-label="zoom-in"
-              class="sue-icon sue-icon-zoom-in"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="zoom-in"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M637 443H519V309c0-4.4-3.6-8-8-8h-60c-4.4 0-8 3.6-8 8v134H325c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h118v134c0 4.4 3.6 8 8 8h60c4.4 0 8-3.6 8-8V519h118c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8zm284 424L775 721c122.1-148.9 113.6-369.5-26-509-148-148.1-388.4-148.1-537 0-148.1 148.6-148.1 389 0 537 139.5 139.6 360.1 148.1 509 26l146 146c3.2 2.8 8.3 2.8 11 0l43-43c2.8-2.7 2.8-7.8 0-11zM696 696c-118.8 118.7-311.2 118.7-430 0-118.7-118.8-118.7-311.2 0-430 118.8-118.7 311.2-118.7 430 0 118.7 118.8 118.7 311.2 0 430z"
-                />
-              </svg>
-            </span>
-          </div>
-          <div
-            class="sue-space-item"
-          >
-            center
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-space-item"
-  >
-    <div
-      aria-label="image"
-      class="sue-image css-var-test-id sue-image-css-var"
-      role="button"
-      style="width: 96px;"
-      tabindex="0"
-    >
-      <img
-        alt="image"
-        class="sue-image-img"
-        src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
-        width="96"
-      />
-      <div
-        class="sue-image-cover sue-image-cover-top"
-      >
-        <div
-          class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-        >
-          <div
-            class="sue-space-item"
-          >
-            <span
-              aria-label="zoom-in"
-              class="sue-icon sue-icon-zoom-in"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="zoom-in"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M637 443H519V309c0-4.4-3.6-8-8-8h-60c-4.4 0-8 3.6-8 8v134H325c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h118v134c0 4.4 3.6 8 8 8h60c4.4 0 8-3.6 8-8V519h118c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8zm284 424L775 721c122.1-148.9 113.6-369.5-26-509-148-148.1-388.4-148.1-537 0-148.1 148.6-148.1 389 0 537 139.5 139.6 360.1 148.1 509 26l146 146c3.2 2.8 8.3 2.8 11 0l43-43c2.8-2.7 2.8-7.8 0-11zM696 696c-118.8 118.7-311.2 118.7-430 0-118.7-118.8-118.7-311.2 0-430 118.8-118.7 311.2-118.7 430 0 118.7 118.8 118.7 311.2 0 430z"
-                />
-              </svg>
-            </span>
-          </div>
-          <div
-            class="sue-space-item"
-          >
-            top
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-space-item"
-  >
-    <div
-      aria-label="image"
-      class="sue-image css-var-test-id sue-image-css-var"
-      role="button"
-      style="width: 96px;"
-      tabindex="0"
-    >
-      <img
-        alt="image"
-        class="sue-image-img"
-        src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
-        width="96"
-      />
-      <div
-        class="sue-image-cover sue-image-cover-bottom"
-      >
-        <div
-          class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-        >
-          <div
-            class="sue-space-item"
-          >
-            <span
-              aria-label="zoom-in"
-              class="sue-icon sue-icon-zoom-in"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="zoom-in"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M637 443H519V309c0-4.4-3.6-8-8-8h-60c-4.4 0-8 3.6-8 8v134H325c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h118v134c0 4.4 3.6 8 8 8h60c4.4 0 8-3.6 8-8V519h118c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8zm284 424L775 721c122.1-148.9 113.6-369.5-26-509-148-148.1-388.4-148.1-537 0-148.1 148.6-148.1 389 0 537 139.5 139.6 360.1 148.1 509 26l146 146c3.2 2.8 8.3 2.8 11 0l43-43c2.8-2.7 2.8-7.8 0-11zM696 696c-118.8 118.7-311.2 118.7-430 0-118.7-118.8-118.7-311.2 0-430 118.8-118.7 311.2-118.7 430 0 118.7 118.8 118.7 311.2 0 430z"
-                />
-              </svg>
-            </span>
-          </div>
-          <div
-            class="sue-space-item"
-          >
-            bottom
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/image/demo/coverPlacement.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/image/demo/fallback.tsx extend context correctly 1`] = `
 <div
-  aria-label="basic image"
   class="sue-image css-var-test-id sue-image-css-var"
-  role="button"
   style="width: 200px; height: 200px;"
-  tabindex="0"
 >
   <img
     alt="basic image"
@@ -360,9 +135,6 @@ exports[`renders components/image/demo/fallback.tsx extend context correctly 1`]
     src="error"
     style="height: 200px;"
     width="200"
-  />
-  <div
-    class="sue-image-cover sue-image-cover-center"
   />
 </div>
 `;
@@ -380,7 +152,7 @@ exports[`renders components/image/demo/imageRender.tsx extend context correctly 
   <img
     alt="basic image"
     class="sue-image-img"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+    src="/demo/placeholder.svg"
     width="200"
   />
   <div
@@ -408,7 +180,7 @@ exports[`renders components/image/demo/mask.tsx extend context correctly 1`] = `
       <img
         alt="blur preview"
         class="sue-image-img"
-        src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+        src="/demo/placeholder.svg"
         width="100"
       />
       <div
@@ -439,7 +211,7 @@ exports[`renders components/image/demo/mask.tsx extend context correctly 1`] = `
       <img
         alt="Dimmed mask preview"
         class="sue-image-img"
-        src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+        src="/demo/logo.svg"
         width="100"
       />
       <div
@@ -470,7 +242,7 @@ exports[`renders components/image/demo/mask.tsx extend context correctly 1`] = `
       <img
         alt="No mask preview"
         class="sue-image-img"
-        src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
+        src="/demo/logo-alt.svg"
         width="100"
       />
       <div
@@ -507,7 +279,7 @@ exports[`renders components/image/demo/nested.tsx extend context correctly 1`] =
 exports[`renders components/image/demo/nested.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/image/demo/placeholder.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-flex css-var-test-id sue-flex-wrap-wrap"
     style="gap: 16px;"
@@ -515,7 +287,7 @@ Array [
     <div
       aria-busy="true"
       class="sue-image sue-image-progress-wrapper css-var-test-id sue-image-css-var"
-      style="width: 200px; height: 200px; border-radius: 8px;"
+      style="width: 200px; height: 200px; border-radius: 10px;"
     >
       <span
         aria-live="polite"
@@ -537,7 +309,7 @@ Array [
     <div
       aria-busy="true"
       class="sue-image sue-image-progress-wrapper css-var-test-id sue-image-css-var"
-      style="width: 200px; height: 200px; border-radius: 8px;"
+      style="width: 200px; height: 200px; border-radius: 10px;"
     >
       <span
         aria-live="polite"
@@ -565,7 +337,7 @@ Array [
       aria-valuenow="50"
       class="sue-image sue-image-progress-wrapper css-var-test-id sue-image-css-var"
       role="progressbar"
-      style="width: 200px; height: 200px; border-radius: 8px;"
+      style="width: 200px; height: 200px; border-radius: 10px;"
     >
       <div
         class="sue-image-progress-ink-1"
@@ -594,7 +366,7 @@ Array [
       aria-valuenow="75"
       class="sue-image sue-image-progress-wrapper css-var-test-id sue-image-css-var"
       role="progressbar"
-      style="width: 200px; height: 200px; border-radius: 8px;"
+      style="width: 200px; height: 200px; border-radius: 10px;"
     >
       <div
         class="sue-image-progress-ink-1"
@@ -612,7 +384,9 @@ Array [
         <div
           style="margin-top: 8px;"
         >
-          Generating 75%
+          Generating 
+          75
+          %
         </div>
       </div>
     </div>
@@ -634,18 +408,15 @@ Array [
         </span>
       </button>
       <div
-        aria-label="basic image"
         class="sue-image css-var-test-id sue-image-css-var"
-        role="button"
-        style="width: 200px; height: 200px; border-radius: 8px;"
-        tabindex="0"
+        style="width: 200px; height: 200px; border-radius: 10px;"
       >
         <img
           alt="basic image"
           class="sue-image-img"
           height="200"
-          src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?1479772800000"
-          style="height: 200px; border-radius: 8px;"
+          src="/demo/placeholder.svg"
+          style="height: 200px; border-radius: 10px;"
           width="200"
         />
         <div
@@ -653,13 +424,9 @@ Array [
           class="sue-image-placeholder"
         >
           <div
-            style="width: 100%; height: 100%; background: rgba(255, 255, 255, 0.3); border-radius: 8px;"
+            style="width: 100%; height: 100%; background: rgba(255, 255, 255, 0.3); border-radius: 10px;"
           />
         </div>
-        <div
-          class="sue-image-cover sue-image-cover-center"
-          style="border-radius: 8px;"
-        />
       </div>
     </div>
     <div
@@ -681,7 +448,7 @@ Array [
         aria-valuenow="0"
         class="sue-image sue-image-progress-wrapper css-var-test-id sue-image-css-var"
         role="progressbar"
-        style="width: 200px; height: 200px; border-radius: 8px;"
+        style="width: 200px; height: 200px; border-radius: 10px;"
       >
         <div
           class="sue-image-progress-ink-1"
@@ -699,7 +466,9 @@ Array [
           <div
             style="margin-top: 8px;"
           >
-            Generating 0%
+            Generating 
+            0
+            %
           </div>
         </div>
       </div>
@@ -711,39 +480,27 @@ Array [
 exports[`renders components/image/demo/placeholder.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/image/demo/preview-group.tsx extend context correctly 1`] = `
-Array [
+[
   <div
-    aria-label="svg image"
     class="sue-image css-var-test-id sue-image-css-var"
-    role="button"
     style="width: 200px;"
-    tabindex="0"
   >
     <img
       alt="svg image"
       class="sue-image-img"
-      src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+      src="/demo/logo.svg"
       width="200"
-    />
-    <div
-      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
   <div
-    aria-label="svg image"
     class="sue-image css-var-test-id sue-image-css-var"
-    role="button"
     style="width: 200px;"
-    tabindex="0"
   >
     <img
       alt="svg image"
       class="sue-image-img"
-      src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
+      src="/demo/logo-alt.svg"
       width="200"
-    />
-    <div
-      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
 ]
@@ -751,164 +508,21 @@ Array [
 
 exports[`renders components/image/demo/preview-group.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/image/demo/preview-group-top-progress.tsx extend context correctly 1`] = `
-Array [
-  <div
-    aria-label="svg image"
-    class="sue-image css-var-test-id sue-image-css-var"
-    role="button"
-    style="width: 150px;"
-    tabindex="0"
-  >
-    <img
-      alt="svg image"
-      class="sue-image-img"
-      src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
-      width="150"
-    />
-    <div
-      class="sue-image-cover sue-image-cover-center"
-    />
-  </div>,
-  <div
-    aria-label="svg image"
-    class="sue-image css-var-test-id sue-image-css-var"
-    role="button"
-    style="width: 150px;"
-    tabindex="0"
-  >
-    <img
-      alt="svg image"
-      class="sue-image-img"
-      src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
-      width="150"
-    />
-    <div
-      class="sue-image-cover sue-image-cover-center"
-    />
-  </div>,
-  <div
-    aria-label="svg image"
-    class="sue-image css-var-test-id sue-image-css-var"
-    role="button"
-    style="width: 150px;"
-    tabindex="0"
-  >
-    <img
-      alt="svg image"
-      class="sue-image-img"
-      src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
-      width="150"
-    />
-    <div
-      class="sue-image-cover sue-image-cover-center"
-    />
-  </div>,
-]
-`;
-
-exports[`renders components/image/demo/preview-group-top-progress.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/image/demo/preview-group-visible.tsx extend context correctly 1`] = `
 <div
-  aria-label="webp image"
   class="sue-image css-var-test-id sue-image-css-var"
-  role="button"
   style="width: 200px;"
-  tabindex="0"
 >
   <img
     alt="webp image"
     class="sue-image-img"
-    src="https://gw.alipayobjects.com/zos/antfincdn/LlvErxo8H9/photo-1503185912284-5271ff81b9a8.webp"
+    src="/demo/photo-1.svg"
     width="200"
-  />
-  <div
-    class="sue-image-cover sue-image-cover-center"
   />
 </div>
 `;
 
 exports[`renders components/image/demo/preview-group-visible.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/image/demo/preview-imgInfo.tsx extend context correctly 1`] = `
-<div
-  aria-label="test"
-  class="sue-image css-var-test-id sue-image-css-var"
-  role="button"
-  style="width: 200px; height: 200px;"
-  tabindex="0"
->
-  <img
-    alt="test"
-    class="sue-image-img"
-    height="200px"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
-    style="height: 200px;"
-    width="200px"
-  />
-  <div
-    class="sue-image-cover sue-image-cover-center"
-  />
-</div>
-`;
-
-exports[`renders components/image/demo/preview-imgInfo.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/image/demo/preview-mask.tsx extend context correctly 1`] = `
-<div
-  aria-label="basic image"
-  class="sue-image css-var-test-id sue-image-css-var"
-  role="button"
-  style="width: 96px;"
-  tabindex="0"
->
-  <img
-    alt="basic image"
-    class="sue-image-img"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
-    width="96"
-  />
-  <div
-    class="sue-image-cover sue-image-cover-center"
-  >
-    <div
-      class="sue-space sue-space-vertical sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-    >
-      <div
-        class="sue-space-item"
-      >
-        <span
-          aria-label="zoom-in"
-          class="sue-icon sue-icon-zoom-in"
-          role="img"
-        >
-          <svg
-            aria-hidden="true"
-            data-icon="zoom-in"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M637 443H519V309c0-4.4-3.6-8-8-8h-60c-4.4 0-8 3.6-8 8v134H325c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h118v134c0 4.4 3.6 8 8 8h60c4.4 0 8-3.6 8-8V519h118c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8zm284 424L775 721c122.1-148.9 113.6-369.5-26-509-148-148.1-388.4-148.1-537 0-148.1 148.6-148.1 389 0 537 139.5 139.6 360.1 148.1 509 26l146 146c3.2 2.8 8.3 2.8 11 0l43-43c2.8-2.7 2.8-7.8 0-11zM696 696c-118.8 118.7-311.2 118.7-430 0-118.7-118.8-118.7-311.2 0-430 118.8-118.7 311.2-118.7 430 0 118.7 118.8 118.7 311.2 0 430z"
-            />
-          </svg>
-        </span>
-      </div>
-      <div
-        class="sue-space-item"
-      >
-        Preview
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/image/demo/preview-mask.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/image/demo/previewSrc.tsx extend context correctly 1`] = `
 <div
@@ -921,7 +535,7 @@ exports[`renders components/image/demo/previewSrc.tsx extend context correctly 1
   <img
     alt="basic image"
     class="sue-image-img"
-    src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png?x-oss-process=image/blur,r_50,s_50/quality,q_1/resize,m_mfit,h_200,w_200"
+    src="/demo/placeholder.svg"
     width="200"
   />
   <div
@@ -937,21 +551,15 @@ exports[`renders components/image/demo/style-class.tsx extend context correctly 
   class="sue-flex css-var-test-id sue-flex-gap-medium"
 >
   <div
-    aria-label="Example image"
     class="sue-image css-var-test-id sue-image-css-var acss-1tjmp0k"
-    role="button"
     style="width: 160px;"
-    tabindex="0"
   >
     <img
       alt="Example image"
       class="sue-image-img"
-      src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+      src="/demo/placeholder.svg"
       style="border-radius: 4px;"
       width="160"
-    />
-    <div
-      class="sue-image-cover sue-image-cover-center"
     />
   </div>
   <div
@@ -964,7 +572,7 @@ exports[`renders components/image/demo/style-class.tsx extend context correctly 
     <img
       alt="Example image"
       class="sue-image-img"
-      src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
+      src="/demo/placeholder.svg"
       style="border-radius: 4px; filter: grayscale(50%);"
       width="160"
     />
@@ -978,39 +586,27 @@ exports[`renders components/image/demo/style-class.tsx extend context correctly 
 exports[`renders components/image/demo/style-class.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/image/demo/toolbarRender.tsx extend context correctly 1`] = `
-Array [
+[
   <div
-    aria-label="image-0"
     class="sue-image css-var-test-id sue-image-css-var"
-    role="button"
     style="width: 200px;"
-    tabindex="0"
   >
     <img
       alt="image-0"
       class="sue-image-img"
-      src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg"
+      src="/demo/logo.svg"
       width="200"
-    />
-    <div
-      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
   <div
-    aria-label="image-1"
     class="sue-image css-var-test-id sue-image-css-var"
-    role="button"
     style="width: 200px;"
-    tabindex="0"
   >
     <img
       alt="image-1"
       class="sue-image-img"
-      src="https://gw.alipayobjects.com/zos/antfincdn/aPkFc8Sj7n/method-draw-image.svg"
+      src="/demo/logo-alt.svg"
       width="200"
-    />
-    <div
-      class="sue-image-cover sue-image-cover-center"
     />
   </div>,
 ]

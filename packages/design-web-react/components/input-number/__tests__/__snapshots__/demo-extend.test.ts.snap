@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/input-number/demo/addon.tsx extend context correctly 1`] = `
 <div
@@ -8,557 +8,68 @@ exports[`renders components/input-number/demo/addon.tsx extend context correctly
     class="sue-space-item"
   >
     <div
-      class="sue-space-compact"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     >
+      <input
+        addonafter="$"
+        addonbefore="+"
+        aria-valuenow="100"
+        autocomplete="off"
+        class="sue-input-number-input"
+        role="spinbutton"
+        step="1"
+        value="100"
+      />
       <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined sue-input-number-addon css-var-test-id"
-      >
-        +
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-outlined"
-      >
-        <input
-          aria-valuenow="100"
-          autocomplete="off"
-          class="sue-input-number-input"
-          role="spinbutton"
-          step="1"
-          value="100"
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="false"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="false"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-outlined sue-input-number-addon css-var-test-id"
-      >
-        $
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-space-item"
-  >
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined sue-input-number-addon css-var-test-id"
-      >
-        <div
-          class="sue-select sue-select-outlined sue-select-compact-item sue-select-compact-first-item css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-          style="width: 60px;"
-        >
-          <div
-            class="sue-select-content sue-select-content-has-value"
-            title="+"
-          >
-            +
-            <input
-              aria-autocomplete="list"
-              aria-expanded="false"
-              aria-haspopup="listbox"
-              autocomplete="new-password"
-              class="sue-select-input"
-              id="test-id"
-              readonly=""
-              role="combobox"
-              type="text"
-              value=""
-            />
-          </div>
-          <div
-            class="sue-select-suffix"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </div>
-        </div>
-        <div
-          class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
-          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-        >
-          <div>
-            <div
-              id="test-id_list"
-              role="listbox"
-              style="height: 0px; width: 0px; overflow: hidden;"
-            >
-              <div
-                aria-label="+"
-                aria-selected="true"
-                id="test-id_list_0"
-                role="option"
-              >
-                add
-              </div>
-              <div
-                aria-label="-"
-                aria-selected="false"
-                id="test-id_list_1"
-                role="option"
-              >
-                minus
-              </div>
-            </div>
-            <div
-              class="rc-virtual-list"
-              style="position: relative;"
-            >
-              <div
-                class="rc-virtual-list-holder"
-                style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
-              >
-                <div>
-                  <div
-                    class="rc-virtual-list-holder-inner"
-                    style="display: flex; flex-direction: column;"
-                  >
-                    <div
-                      aria-disabled="false"
-                      class="sue-select-item sue-select-item-option sue-select-item-option-active sue-select-item-option-selected"
-                      title="+"
-                    >
-                      <div
-                        class="sue-select-item-option-content"
-                      >
-                        +
-                      </div>
-                      <span
-                        aria-hidden="true"
-                        class="sue-select-item-option-state"
-                        style="user-select: none;"
-                        unselectable="on"
-                      />
-                    </div>
-                    <div
-                      aria-disabled="false"
-                      class="sue-select-item sue-select-item-option"
-                      title="-"
-                    >
-                      <div
-                        class="sue-select-item-option-content"
-                      >
-                        -
-                      </div>
-                      <span
-                        aria-hidden="true"
-                        class="sue-select-item-option-state"
-                        style="user-select: none;"
-                        unselectable="on"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-outlined"
-      >
-        <input
-          aria-valuenow="100"
-          autocomplete="off"
-          class="sue-input-number-input"
-          role="spinbutton"
-          step="1"
-          value="100"
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="false"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="false"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-outlined sue-input-number-addon css-var-test-id"
-      >
-        <div
-          class="sue-select sue-select-outlined sue-select-compact-item sue-select-compact-last-item css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-          style="width: 60px;"
-        >
-          <div
-            class="sue-select-content sue-select-content-has-value"
-            title="$"
-          >
-            $
-            <input
-              aria-autocomplete="list"
-              aria-expanded="false"
-              aria-haspopup="listbox"
-              autocomplete="new-password"
-              class="sue-select-input"
-              id="test-id"
-              readonly=""
-              role="combobox"
-              type="text"
-              value=""
-            />
-          </div>
-          <div
-            class="sue-select-suffix"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </div>
-        </div>
-        <div
-          class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
-          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-        >
-          <div>
-            <div
-              id="test-id_list"
-              role="listbox"
-              style="height: 0px; width: 0px; overflow: hidden;"
-            >
-              <div
-                aria-label="$"
-                aria-selected="true"
-                id="test-id_list_0"
-                role="option"
-              >
-                USD
-              </div>
-              <div
-                aria-label="€"
-                aria-selected="false"
-                id="test-id_list_1"
-                role="option"
-              >
-                EUR
-              </div>
-            </div>
-            <div
-              class="rc-virtual-list"
-              style="position: relative;"
-            >
-              <div
-                class="rc-virtual-list-holder"
-                style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
-              >
-                <div>
-                  <div
-                    class="rc-virtual-list-holder-inner"
-                    style="display: flex; flex-direction: column;"
-                  >
-                    <div
-                      aria-disabled="false"
-                      class="sue-select-item sue-select-item-option sue-select-item-option-active sue-select-item-option-selected"
-                      title="$"
-                    >
-                      <div
-                        class="sue-select-item-option-content"
-                      >
-                        $
-                      </div>
-                      <span
-                        aria-hidden="true"
-                        class="sue-select-item-option-state"
-                        style="user-select: none;"
-                        unselectable="on"
-                      />
-                    </div>
-                    <div
-                      aria-disabled="false"
-                      class="sue-select-item sue-select-item-option"
-                      title="€"
-                    >
-                      <div
-                        class="sue-select-item-option-content"
-                      >
-                        €
-                      </div>
-                      <span
-                        aria-hidden="true"
-                        class="sue-select-item-option-state"
-                        style="user-select: none;"
-                        unselectable="on"
-                      />
-                    </div>
-                    <div
-                      aria-disabled="false"
-                      class="sue-select-item sue-select-item-option"
-                      title="£"
-                    >
-                      <div
-                        class="sue-select-item-option-content"
-                      >
-                        £
-                      </div>
-                      <span
-                        aria-hidden="true"
-                        class="sue-select-item-option-state"
-                        style="user-select: none;"
-                        unselectable="on"
-                      />
-                    </div>
-                    <div
-                      aria-disabled="false"
-                      class="sue-select-item sue-select-item-option"
-                      title="¥"
-                    >
-                      <div
-                        class="sue-select-item-option-content"
-                      >
-                        ¥
-                      </div>
-                      <span
-                        aria-hidden="true"
-                        class="sue-select-item-option-state"
-                        style="user-select: none;"
-                        unselectable="on"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-space-item"
-  >
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-first-item sue-input-number-outlined"
-      >
-        <input
-          aria-valuenow="100"
-          autocomplete="off"
-          class="sue-input-number-input"
-          role="spinbutton"
-          step="1"
-          value="100"
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="false"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="false"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-outlined sue-input-number-addon css-var-test-id"
+        class="sue-input-number-actions"
       >
         <span
-          aria-label="setting"
-          class="sue-icon sue-icon-setting"
-          role="img"
+          aria-disabled="false"
+          aria-label="Increase Value"
+          class="sue-input-number-action sue-input-number-action-up"
+          role="button"
+          unselectable="on"
         >
           <svg
             aria-hidden="true"
-            data-icon="setting"
-            fill="currentColor"
-            focusable="false"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
             height="1em"
-            viewBox="64 64 896 896"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
             width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
             <path
-              d="M924.8 625.7l-65.5-56c3.1-19 4.7-38.4 4.7-57.8s-1.6-38.8-4.7-57.8l65.5-56a32.03 32.03 0 009.3-35.2l-.9-2.6a443.74 443.74 0 00-79.7-137.9l-1.8-2.1a32.12 32.12 0 00-35.1-9.5l-81.3 28.9c-30-24.6-63.5-44-99.7-57.6l-15.7-85a32.05 32.05 0 00-25.8-25.7l-2.7-.5c-52.1-9.4-106.9-9.4-159 0l-2.7.5a32.05 32.05 0 00-25.8 25.7l-15.8 85.4a351.86 351.86 0 00-99 57.4l-81.9-29.1a32 32 0 00-35.1 9.5l-1.8 2.1a446.02 446.02 0 00-79.7 137.9l-.9 2.6c-4.5 12.5-.8 26.5 9.3 35.2l66.3 56.6c-3.1 18.8-4.6 38-4.6 57.1 0 19.2 1.5 38.4 4.6 57.1L99 625.5a32.03 32.03 0 00-9.3 35.2l.9 2.6c18.1 50.4 44.9 96.9 79.7 137.9l1.8 2.1a32.12 32.12 0 0035.1 9.5l81.9-29.1c29.8 24.5 63.1 43.9 99 57.4l15.8 85.4a32.05 32.05 0 0025.8 25.7l2.7.5a449.4 449.4 0 00159 0l2.7-.5a32.05 32.05 0 0025.8-25.7l15.7-85a350 350 0 0099.7-57.6l81.3 28.9a32 32 0 0035.1-9.5l1.8-2.1c34.8-41.1 61.6-87.5 79.7-137.9l.9-2.6c4.5-12.3.8-26.3-9.3-35zM788.3 465.9c2.5 15.1 3.8 30.6 3.8 46.1s-1.3 31-3.8 46.1l-6.6 40.1 74.7 63.9a370.03 370.03 0 01-42.6 73.6L721 702.8l-31.4 25.8c-23.9 19.6-50.5 35-79.3 45.8l-38.1 14.3-17.9 97a377.5 377.5 0 01-85 0l-17.9-97.2-37.8-14.5c-28.5-10.8-55-26.2-78.7-45.7l-31.4-25.9-93.4 33.2c-17-22.9-31.2-47.6-42.6-73.6l75.5-64.5-6.5-40c-2.4-14.9-3.7-30.3-3.7-45.5 0-15.3 1.2-30.6 3.7-45.5l6.5-40-75.5-64.5c11.3-26.1 25.6-50.7 42.6-73.6l93.4 33.2 31.4-25.9c23.7-19.5 50.2-34.9 78.7-45.7l37.9-14.3 17.9-97.2c28.1-3.2 56.8-3.2 85 0l17.9 97 38.1 14.3c28.7 10.8 55.4 26.2 79.3 45.8l31.4 25.8 92.8-32.9c17 22.9 31.2 47.6 42.6 73.6L781.8 426l6.5 39.9zM512 326c-97.2 0-176 78.8-176 176s78.8 176 176 176 176-78.8 176-176-78.8-176-176-176zm79.2 255.2A111.6 111.6 0 01512 614c-29.9 0-58-11.7-79.2-32.8A111.6 111.6 0 01400 502c0-29.9 11.7-58 32.8-79.2C454 401.6 482.1 390 512 390c29.9 0 58 11.6 79.2 32.8A111.6 111.6 0 01624 502c0 29.9-11.7 58-32.8 79.2z"
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
+        </span>
+        <span
+          aria-disabled="false"
+          aria-label="Decrease Value"
+          class="sue-input-number-action sue-input-number-action-down"
+          role="button"
+          unselectable="on"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m6 9 6 6 6-6"
             />
           </svg>
         </span>
@@ -569,252 +80,68 @@ exports[`renders components/input-number/demo/addon.tsx extend context correctly
     class="sue-space-item"
   >
     <div
-      class="sue-space-compact"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     >
+      <input
+        addonafter="[object Object]"
+        addonbefore="[object Object]"
+        aria-valuenow="100"
+        autocomplete="off"
+        class="sue-input-number-input"
+        role="spinbutton"
+        step="1"
+        value="100"
+      />
       <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined sue-input-number-addon css-var-test-id"
-      >
-        <div
-          class="sue-select sue-cascader sue-select-outlined sue-select-compact-item sue-select-compact-first-item sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
-          style="width: 150px;"
-        >
-          <div
-            class="sue-select-content"
-          >
-            <div
-              class="sue-select-placeholder"
-              style="visibility: visible;"
-            >
-              cascader
-            </div>
-            <input
-              aria-autocomplete="list"
-              aria-expanded="false"
-              aria-haspopup="listbox"
-              autocomplete="new-password"
-              class="sue-select-input"
-              id="test-id"
-              readonly=""
-              role="combobox"
-              type="text"
-              value=""
-            />
-          </div>
-          <div
-            class="sue-select-suffix"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </div>
-        </div>
-        <div
-          class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up sue-cascader-dropdown sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
-          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-        >
-          <div>
-            <div
-              class="sue-cascader-menus sue-cascader-menu-empty"
-            >
-              <ul
-                class="sue-cascader-menu"
-                role="menu"
-              >
-                <li
-                  aria-checked="false"
-                  class="sue-cascader-menu-item sue-cascader-menu-item-disabled"
-                  data-path-key="__EMPTY__"
-                  role="menuitemcheckbox"
-                >
-                  <div
-                    class="sue-cascader-menu-item-content"
-                  >
-                    <div
-                      class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
-                    >
-                      <div
-                        class="sue-empty-image"
-                      >
-                        <svg
-                          height="41"
-                          viewBox="0 0 64 41"
-                          width="64"
-                          xmlns="http://www.w3.org/2000/svg"
-                        >
-                          <title>
-                            No data
-                          </title>
-                          <g
-                            fill="none"
-                            fill-rule="evenodd"
-                            transform="translate(0 1)"
-                          >
-                            <ellipse
-                              cx="32"
-                              cy="33"
-                              fill="#f5f5f5"
-                              rx="32"
-                              ry="7"
-                            />
-                            <g
-                              fill-rule="nonzero"
-                              stroke="#d9d9d9"
-                            >
-                              <path
-                                d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                              />
-                              <path
-                                d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                                fill="#fafafa"
-                              />
-                            </g>
-                          </g>
-                        </svg>
-                      </div>
-                      <div
-                        class="sue-empty-description"
-                      >
-                        No data
-                      </div>
-                    </div>
-                  </div>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-outlined"
-      >
-        <input
-          aria-valuenow="100"
-          autocomplete="off"
-          class="sue-input-number-input"
-          role="spinbutton"
-          step="1"
-          value="100"
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="false"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="false"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-space-item"
-  >
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined sue-space-addon-disabled sue-input-number-addon css-var-test-id"
-      >
-        +
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-outlined sue-input-number-without-controls sue-input-number-disabled"
-      >
-        <input
-          aria-valuenow="100"
-          autocomplete="off"
-          class="sue-input-number-input"
-          disabled=""
-          role="spinbutton"
-          step="1"
-          value="100"
-        />
-      </div>
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-outlined sue-space-addon-disabled sue-input-number-addon css-var-test-id"
+        class="sue-input-number-actions"
       >
         <span
-          aria-label="setting"
-          class="sue-icon sue-icon-setting"
-          role="img"
+          aria-disabled="false"
+          aria-label="Increase Value"
+          class="sue-input-number-action sue-input-number-action-up"
+          role="button"
+          unselectable="on"
         >
           <svg
             aria-hidden="true"
-            data-icon="setting"
-            fill="currentColor"
-            focusable="false"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
             height="1em"
-            viewBox="64 64 896 896"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
             width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
             <path
-              d="M924.8 625.7l-65.5-56c3.1-19 4.7-38.4 4.7-57.8s-1.6-38.8-4.7-57.8l65.5-56a32.03 32.03 0 009.3-35.2l-.9-2.6a443.74 443.74 0 00-79.7-137.9l-1.8-2.1a32.12 32.12 0 00-35.1-9.5l-81.3 28.9c-30-24.6-63.5-44-99.7-57.6l-15.7-85a32.05 32.05 0 00-25.8-25.7l-2.7-.5c-52.1-9.4-106.9-9.4-159 0l-2.7.5a32.05 32.05 0 00-25.8 25.7l-15.8 85.4a351.86 351.86 0 00-99 57.4l-81.9-29.1a32 32 0 00-35.1 9.5l-1.8 2.1a446.02 446.02 0 00-79.7 137.9l-.9 2.6c-4.5 12.5-.8 26.5 9.3 35.2l66.3 56.6c-3.1 18.8-4.6 38-4.6 57.1 0 19.2 1.5 38.4 4.6 57.1L99 625.5a32.03 32.03 0 00-9.3 35.2l.9 2.6c18.1 50.4 44.9 96.9 79.7 137.9l1.8 2.1a32.12 32.12 0 0035.1 9.5l81.9-29.1c29.8 24.5 63.1 43.9 99 57.4l15.8 85.4a32.05 32.05 0 0025.8 25.7l2.7.5a449.4 449.4 0 00159 0l2.7-.5a32.05 32.05 0 0025.8-25.7l15.7-85a350 350 0 0099.7-57.6l81.3 28.9a32 32 0 0035.1-9.5l1.8-2.1c34.8-41.1 61.6-87.5 79.7-137.9l.9-2.6c4.5-12.3.8-26.3-9.3-35zM788.3 465.9c2.5 15.1 3.8 30.6 3.8 46.1s-1.3 31-3.8 46.1l-6.6 40.1 74.7 63.9a370.03 370.03 0 01-42.6 73.6L721 702.8l-31.4 25.8c-23.9 19.6-50.5 35-79.3 45.8l-38.1 14.3-17.9 97a377.5 377.5 0 01-85 0l-17.9-97.2-37.8-14.5c-28.5-10.8-55-26.2-78.7-45.7l-31.4-25.9-93.4 33.2c-17-22.9-31.2-47.6-42.6-73.6l75.5-64.5-6.5-40c-2.4-14.9-3.7-30.3-3.7-45.5 0-15.3 1.2-30.6 3.7-45.5l6.5-40-75.5-64.5c11.3-26.1 25.6-50.7 42.6-73.6l93.4 33.2 31.4-25.9c23.7-19.5 50.2-34.9 78.7-45.7l37.9-14.3 17.9-97.2c28.1-3.2 56.8-3.2 85 0l17.9 97 38.1 14.3c28.7 10.8 55.4 26.2 79.3 45.8l31.4 25.8 92.8-32.9c17 22.9 31.2 47.6 42.6 73.6L781.8 426l6.5 39.9zM512 326c-97.2 0-176 78.8-176 176s78.8 176 176 176 176-78.8 176-176-78.8-176-176-176zm79.2 255.2A111.6 111.6 0 01512 614c-29.9 0-58-11.7-79.2-32.8A111.6 111.6 0 01400 502c0-29.9 11.7-58 32.8-79.2C454 401.6 482.1 390 512 390c29.9 0 58 11.6 79.2 32.8A111.6 111.6 0 01624 502c0 29.9-11.7 58-32.8 79.2z"
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
+        </span>
+        <span
+          aria-disabled="false"
+          aria-label="Decrease Value"
+          class="sue-input-number-action sue-input-number-action-down"
+          role="button"
+          unselectable="on"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m6 9 6 6 6-6"
             />
           </svg>
         </span>
@@ -825,65 +152,191 @@ exports[`renders components/input-number/demo/addon.tsx extend context correctly
     class="sue-space-item"
   >
     <div
-      class="sue-space-compact"
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
     >
+      <input
+        addonafter="[object Object]"
+        aria-valuenow="100"
+        autocomplete="off"
+        class="sue-input-number-input"
+        role="spinbutton"
+        step="1"
+        value="100"
+      />
       <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined sue-space-addon-disabled sue-input-number-addon css-var-test-id"
-      >
-        +
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-outlined sue-input-number-without-controls sue-input-number-disabled"
-      >
-        <div
-          class="sue-input-number-prefix"
-        >
-          ¥
-        </div>
-        <input
-          aria-valuenow="100"
-          autocomplete="off"
-          class="sue-input-number-input"
-          disabled=""
-          role="spinbutton"
-          step="1"
-          value="100"
-        />
-      </div>
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-outlined sue-space-addon-disabled sue-input-number-addon css-var-test-id"
+        class="sue-input-number-actions"
       >
         <span
-          aria-label="setting"
-          class="sue-icon sue-icon-setting"
-          role="img"
+          aria-disabled="false"
+          aria-label="Increase Value"
+          class="sue-input-number-action sue-input-number-action-up"
+          role="button"
+          unselectable="on"
         >
           <svg
             aria-hidden="true"
-            data-icon="setting"
-            fill="currentColor"
-            focusable="false"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
             height="1em"
-            viewBox="64 64 896 896"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
             width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
             <path
-              d="M924.8 625.7l-65.5-56c3.1-19 4.7-38.4 4.7-57.8s-1.6-38.8-4.7-57.8l65.5-56a32.03 32.03 0 009.3-35.2l-.9-2.6a443.74 443.74 0 00-79.7-137.9l-1.8-2.1a32.12 32.12 0 00-35.1-9.5l-81.3 28.9c-30-24.6-63.5-44-99.7-57.6l-15.7-85a32.05 32.05 0 00-25.8-25.7l-2.7-.5c-52.1-9.4-106.9-9.4-159 0l-2.7.5a32.05 32.05 0 00-25.8 25.7l-15.8 85.4a351.86 351.86 0 00-99 57.4l-81.9-29.1a32 32 0 00-35.1 9.5l-1.8 2.1a446.02 446.02 0 00-79.7 137.9l-.9 2.6c-4.5 12.5-.8 26.5 9.3 35.2l66.3 56.6c-3.1 18.8-4.6 38-4.6 57.1 0 19.2 1.5 38.4 4.6 57.1L99 625.5a32.03 32.03 0 00-9.3 35.2l.9 2.6c18.1 50.4 44.9 96.9 79.7 137.9l1.8 2.1a32.12 32.12 0 0035.1 9.5l81.9-29.1c29.8 24.5 63.1 43.9 99 57.4l15.8 85.4a32.05 32.05 0 0025.8 25.7l2.7.5a449.4 449.4 0 00159 0l2.7-.5a32.05 32.05 0 0025.8-25.7l15.7-85a350 350 0 0099.7-57.6l81.3 28.9a32 32 0 0035.1-9.5l1.8-2.1c34.8-41.1 61.6-87.5 79.7-137.9l.9-2.6c4.5-12.3.8-26.3-9.3-35zM788.3 465.9c2.5 15.1 3.8 30.6 3.8 46.1s-1.3 31-3.8 46.1l-6.6 40.1 74.7 63.9a370.03 370.03 0 01-42.6 73.6L721 702.8l-31.4 25.8c-23.9 19.6-50.5 35-79.3 45.8l-38.1 14.3-17.9 97a377.5 377.5 0 01-85 0l-17.9-97.2-37.8-14.5c-28.5-10.8-55-26.2-78.7-45.7l-31.4-25.9-93.4 33.2c-17-22.9-31.2-47.6-42.6-73.6l75.5-64.5-6.5-40c-2.4-14.9-3.7-30.3-3.7-45.5 0-15.3 1.2-30.6 3.7-45.5l6.5-40-75.5-64.5c11.3-26.1 25.6-50.7 42.6-73.6l93.4 33.2 31.4-25.9c23.7-19.5 50.2-34.9 78.7-45.7l37.9-14.3 17.9-97.2c28.1-3.2 56.8-3.2 85 0l17.9 97 38.1 14.3c28.7 10.8 55.4 26.2 79.3 45.8l31.4 25.8 92.8-32.9c17 22.9 31.2 47.6 42.6 73.6L781.8 426l6.5 39.9zM512 326c-97.2 0-176 78.8-176 176s78.8 176 176 176 176-78.8 176-176-78.8-176-176-176zm79.2 255.2A111.6 111.6 0 01512 614c-29.9 0-58-11.7-79.2-32.8A111.6 111.6 0 01400 502c0-29.9 11.7-58 32.8-79.2C454 401.6 482.1 390 512 390c29.9 0 58 11.6 79.2 32.8A111.6 111.6 0 01624 502c0 29.9-11.7 58-32.8 79.2z"
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
+        </span>
+        <span
+          aria-disabled="false"
+          aria-label="Decrease Value"
+          class="sue-input-number-action sue-input-number-action-down"
+          role="button"
+          unselectable="on"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m6 9 6 6 6-6"
             />
           </svg>
         </span>
       </div>
+    </div>
+  </div>
+  <div
+    class="sue-space-item"
+  >
+    <div
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
+    >
+      <input
+        addonbefore="[object Object]"
+        aria-valuenow="100"
+        autocomplete="off"
+        class="sue-input-number-input"
+        role="spinbutton"
+        step="1"
+        value="100"
+      />
+      <div
+        class="sue-input-number-actions"
+      >
+        <span
+          aria-disabled="false"
+          aria-label="Increase Value"
+          class="sue-input-number-action sue-input-number-action-up"
+          role="button"
+          unselectable="on"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
+        </span>
+        <span
+          aria-disabled="false"
+          aria-label="Decrease Value"
+          class="sue-input-number-action sue-input-number-action-down"
+          role="button"
+          unselectable="on"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
+        </span>
+      </div>
+    </div>
+  </div>
+  <div
+    class="sue-space-item"
+  >
+    <div
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined sue-input-number-without-controls sue-input-number-disabled"
+    >
+      <input
+        addonafter="[object Object]"
+        addonbefore="+"
+        aria-valuenow="100"
+        autocomplete="off"
+        class="sue-input-number-input"
+        disabled=""
+        role="spinbutton"
+        step="1"
+        value="100"
+      />
+    </div>
+  </div>
+  <div
+    class="sue-space-item"
+  >
+    <div
+      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined sue-input-number-without-controls sue-input-number-disabled"
+    >
+      <div
+        class="sue-input-number-prefix"
+      >
+        ¥
+      </div>
+      <input
+        addonafter="[object Object]"
+        addonbefore="+"
+        aria-valuenow="100"
+        autocomplete="off"
+        class="sue-input-number-input"
+        disabled=""
+        role="spinbutton"
+        step="1"
+        value="100"
+      />
     </div>
   </div>
 </div>
 `;
 
-exports[`renders components/input-number/demo/addon.tsx extend context correctly 2`] = `
-[
-  "Warning: [antd: InputNumber] \`addonAfter\` is deprecated. Please use \`Space.Compact\` instead.",
-  "Warning: [antd: InputNumber] \`addonBefore\` is deprecated. Please use \`Space.Compact\` instead.",
-]
-`;
+exports[`renders components/input-number/demo/addon.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/input-number/demo/basic.tsx extend context correctly 1`] = `
 <div
@@ -909,25 +362,23 @@ exports[`renders components/input-number/demo/basic.tsx extend context correctly
       role="button"
       unselectable="on"
     >
-      <span
-        aria-label="up"
-        class="sue-icon sue-icon-up"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-up sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="up"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m18 15-6-6-6 6"
+        />
+      </svg>
     </span>
     <span
       aria-disabled="false"
@@ -936,611 +387,29 @@ exports[`renders components/input-number/demo/basic.tsx extend context correctly
       role="button"
       unselectable="on"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </span>
   </div>
 </div>
 `;
 
 exports[`renders components/input-number/demo/basic.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/input-number/demo/borderless-height-debug.tsx extend context correctly 1`] = `
-<div
-  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
-  style="gap: 16px;"
->
-  <div
-    class="sue-flex css-var-test-id sue-flex-align-center"
-    style="gap: 8px;"
-  >
-    <div
-      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-borderless sue-input-number-lg"
-      style="width: 100px; background: lightpink;"
-    >
-      <input
-        autocomplete="off"
-        class="sue-input-number-input"
-        role="spinbutton"
-        step="1"
-        value=""
-      />
-      <div
-        class="sue-input-number-actions"
-      >
-        <span
-          aria-disabled="false"
-          aria-label="Increase Value"
-          class="sue-input-number-action sue-input-number-action-up"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-        <span
-          aria-disabled="false"
-          aria-label="Decrease Value"
-          class="sue-input-number-action sue-input-number-action-down"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </div>
-    </div>
-    <input
-      class="sue-input sue-input-lg sue-input-borderless css-var-test-id sue-input-css-var"
-      style="width: 100px; background: lightpink;"
-      type="text"
-      value=""
-    />
-    <div
-      class="sue-select sue-select-lg sue-select-borderless css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-      style="width: 100px; background: lightpink;"
-    >
-      <div
-        class="sue-select-content"
-      >
-        <div
-          class="sue-select-placeholder"
-          style="visibility: visible;"
-        />
-        <input
-          aria-autocomplete="list"
-          aria-expanded="false"
-          aria-haspopup="listbox"
-          autocomplete="new-password"
-          class="sue-select-input"
-          id="test-id"
-          readonly=""
-          role="combobox"
-          type="text"
-          value=""
-        />
-      </div>
-      <div
-        class="sue-select-suffix"
-      >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
-        >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
-      </div>
-    </div>
-    <div
-      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-    >
-      <div>
-        <div
-          class="sue-select-item-empty"
-          id="test-id_list"
-          role="listbox"
-        >
-          <div
-            class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
-          >
-            <div
-              class="sue-empty-image"
-            >
-              <svg
-                height="41"
-                viewBox="0 0 64 41"
-                width="64"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <title>
-                  No data
-                </title>
-                <g
-                  fill="none"
-                  fill-rule="evenodd"
-                  transform="translate(0 1)"
-                >
-                  <ellipse
-                    cx="32"
-                    cy="33"
-                    fill="#f5f5f5"
-                    rx="32"
-                    ry="7"
-                  />
-                  <g
-                    fill-rule="nonzero"
-                    stroke="#d9d9d9"
-                  >
-                    <path
-                      d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                    />
-                    <path
-                      d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                      fill="#fafafa"
-                    />
-                  </g>
-                </g>
-              </svg>
-            </div>
-            <div
-              class="sue-empty-description"
-            >
-              No data
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-flex css-var-test-id sue-flex-align-center"
-    style="gap: 8px;"
-  >
-    <div
-      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-borderless"
-      style="width: 100px; background: lightpink;"
-    >
-      <input
-        autocomplete="off"
-        class="sue-input-number-input"
-        role="spinbutton"
-        step="1"
-        value=""
-      />
-      <div
-        class="sue-input-number-actions"
-      >
-        <span
-          aria-disabled="false"
-          aria-label="Increase Value"
-          class="sue-input-number-action sue-input-number-action-up"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-        <span
-          aria-disabled="false"
-          aria-label="Decrease Value"
-          class="sue-input-number-action sue-input-number-action-down"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </div>
-    </div>
-    <input
-      class="sue-input sue-input-borderless css-var-test-id sue-input-css-var"
-      style="width: 100px; background: lightpink;"
-      type="text"
-      value=""
-    />
-    <div
-      class="sue-select sue-select-borderless css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-      style="width: 100px; background: lightpink;"
-    >
-      <div
-        class="sue-select-content"
-      >
-        <div
-          class="sue-select-placeholder"
-          style="visibility: visible;"
-        />
-        <input
-          aria-autocomplete="list"
-          aria-expanded="false"
-          aria-haspopup="listbox"
-          autocomplete="new-password"
-          class="sue-select-input"
-          id="test-id"
-          readonly=""
-          role="combobox"
-          type="text"
-          value=""
-        />
-      </div>
-      <div
-        class="sue-select-suffix"
-      >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
-        >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
-      </div>
-    </div>
-    <div
-      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-    >
-      <div>
-        <div
-          class="sue-select-item-empty"
-          id="test-id_list"
-          role="listbox"
-        >
-          <div
-            class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
-          >
-            <div
-              class="sue-empty-image"
-            >
-              <svg
-                height="41"
-                viewBox="0 0 64 41"
-                width="64"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <title>
-                  No data
-                </title>
-                <g
-                  fill="none"
-                  fill-rule="evenodd"
-                  transform="translate(0 1)"
-                >
-                  <ellipse
-                    cx="32"
-                    cy="33"
-                    fill="#f5f5f5"
-                    rx="32"
-                    ry="7"
-                  />
-                  <g
-                    fill-rule="nonzero"
-                    stroke="#d9d9d9"
-                  >
-                    <path
-                      d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                    />
-                    <path
-                      d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                      fill="#fafafa"
-                    />
-                  </g>
-                </g>
-              </svg>
-            </div>
-            <div
-              class="sue-empty-description"
-            >
-              No data
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-flex css-var-test-id sue-flex-align-center"
-    style="gap: 8px;"
-  >
-    <div
-      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-borderless sue-input-number-sm"
-      style="width: 100px; background: lightpink;"
-    >
-      <input
-        autocomplete="off"
-        class="sue-input-number-input"
-        role="spinbutton"
-        step="1"
-        value=""
-      />
-      <div
-        class="sue-input-number-actions"
-      >
-        <span
-          aria-disabled="false"
-          aria-label="Increase Value"
-          class="sue-input-number-action sue-input-number-action-up"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-        <span
-          aria-disabled="false"
-          aria-label="Decrease Value"
-          class="sue-input-number-action sue-input-number-action-down"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </div>
-    </div>
-    <input
-      class="sue-input sue-input-sm sue-input-borderless css-var-test-id sue-input-css-var"
-      style="width: 100px; background: lightpink;"
-      type="text"
-      value=""
-    />
-    <div
-      class="sue-select sue-select-sm sue-select-borderless css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-      style="width: 100px; background: lightpink;"
-    >
-      <div
-        class="sue-select-content"
-      >
-        <div
-          class="sue-select-placeholder"
-          style="visibility: visible;"
-        />
-        <input
-          aria-autocomplete="list"
-          aria-expanded="false"
-          aria-haspopup="listbox"
-          autocomplete="new-password"
-          class="sue-select-input"
-          id="test-id"
-          readonly=""
-          role="combobox"
-          type="text"
-          value=""
-        />
-      </div>
-      <div
-        class="sue-select-suffix"
-      >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
-        >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
-      </div>
-    </div>
-    <div
-      class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-empty sue-select-dropdown-placement-bottomLeft"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-    >
-      <div>
-        <div
-          class="sue-select-item-empty"
-          id="test-id_list"
-          role="listbox"
-        >
-          <div
-            class="css-var-test-id sue-empty sue-empty-normal sue-empty-small"
-          >
-            <div
-              class="sue-empty-image"
-            >
-              <svg
-                height="41"
-                viewBox="0 0 64 41"
-                width="64"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <title>
-                  No data
-                </title>
-                <g
-                  fill="none"
-                  fill-rule="evenodd"
-                  transform="translate(0 1)"
-                >
-                  <ellipse
-                    cx="32"
-                    cy="33"
-                    fill="#f5f5f5"
-                    rx="32"
-                    ry="7"
-                  />
-                  <g
-                    fill-rule="nonzero"
-                    stroke="#d9d9d9"
-                  >
-                    <path
-                      d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                    />
-                    <path
-                      d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                      fill="#fafafa"
-                    />
-                  </g>
-                </g>
-              </svg>
-            </div>
-            <div
-              class="sue-empty-description"
-            >
-              No data
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/input-number/demo/borderless-height-debug.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/input-number/demo/change-on-wheel.tsx extend context correctly 1`] = `
 <div
@@ -1566,25 +435,23 @@ exports[`renders components/input-number/demo/change-on-wheel.tsx extend context
       role="button"
       unselectable="on"
     >
-      <span
-        aria-label="up"
-        class="sue-icon sue-icon-up"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-up sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="up"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m18 15-6-6-6 6"
+        />
+      </svg>
     </span>
     <span
       aria-disabled="false"
@@ -1593,25 +460,23 @@ exports[`renders components/input-number/demo/change-on-wheel.tsx extend context
       role="button"
       unselectable="on"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </span>
   </div>
 </div>
@@ -1640,25 +505,26 @@ exports[`renders components/input-number/demo/controls.tsx extend context correc
       role="button"
       unselectable="on"
     >
-      <span
-        aria-label="arrow-up"
-        class="sue-icon sue-icon-arrow-up"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-arrow-up"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="arrow-up"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M868 545.5L536.1 163a31.96 31.96 0 00-48.3 0L156 545.5a7.97 7.97 0 006 13.2h81c4.6 0 9-2 12.1-5.5L474 300.9V864c0 4.4 3.6 8 8 8h60c4.4 0 8-3.6 8-8V300.9l218.9 252.3c3 3.5 7.4 5.5 12.1 5.5h81c6.8 0 10.5-8 6-13.2z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m5 12 7-7 7 7"
+        />
+        <path
+          d="M12 19V5"
+        />
+      </svg>
     </span>
     <span
       aria-disabled="false"
@@ -1667,25 +533,26 @@ exports[`renders components/input-number/demo/controls.tsx extend context correc
       role="button"
       unselectable="on"
     >
-      <span
-        aria-label="arrow-down"
-        class="sue-icon sue-icon-arrow-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-arrow-down"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="arrow-down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M862 465.3h-81c-4.6 0-9 2-12.1 5.5L550 723.1V160c0-4.4-3.6-8-8-8h-60c-4.4 0-8 3.6-8 8v563.1L255.1 470.8c-3-3.5-7.4-5.5-12.1-5.5h-81c-6.8 0-10.5 8.1-6 13.2L487.9 861a31.96 31.96 0 0048.3 0L868 478.5c4.5-5.2.8-13.2-6-13.2z"
-          />
-        </svg>
-      </span>
+        <path
+          d="M12 5v14"
+        />
+        <path
+          d="m19 12-7 7-7-7"
+        />
+      </svg>
     </span>
   </div>
 </div>
@@ -1718,25 +585,23 @@ exports[`renders components/input-number/demo/digit.tsx extend context correctly
       role="button"
       unselectable="on"
     >
-      <span
-        aria-label="up"
-        class="sue-icon sue-icon-up"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-up sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="up"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m18 15-6-6-6 6"
+        />
+      </svg>
     </span>
     <span
       aria-disabled="false"
@@ -1745,25 +610,23 @@ exports[`renders components/input-number/demo/digit.tsx extend context correctly
       role="button"
       unselectable="on"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </span>
   </div>
 </div>
@@ -1772,7 +635,7 @@ exports[`renders components/input-number/demo/digit.tsx extend context correctly
 exports[`renders components/input-number/demo/digit.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/input-number/demo/disabled.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined sue-input-number-without-controls sue-input-number-disabled"
   >
@@ -1804,1596 +667,6 @@ Array [
 `;
 
 exports[`renders components/input-number/demo/disabled.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/input-number/demo/disabled-hover-debug.tsx extend context correctly 1`] = `
-<div
-  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
-  style="gap: 16px;"
->
-  <span
-    class="sue-typography sue-typography-secondary css-var-test-id"
-  >
-    Hover the disabled step controls when the value reaches min or max.
-  </span>
-  <div
-    class="sue-flex css-var-test-id sue-flex-wrap-wrap"
-    style="gap: 16px;"
-  >
-    <div
-      class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
-      style="gap: 8px;"
-    >
-      <span
-        class="sue-typography css-var-test-id"
-      >
-        Input mode at max
-      </span>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
-        style="width: 180px;"
-      >
-        <input
-          aria-valuemax="3"
-          aria-valuemin="0"
-          aria-valuenow="3"
-          autocomplete="off"
-          class="sue-input-number-input"
-          role="spinbutton"
-          step="1"
-          value="3"
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="true"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up sue-input-number-action-up-disabled"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="false"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
-      style="gap: 8px;"
-    >
-      <span
-        class="sue-typography css-var-test-id"
-      >
-        Input mode at min
-      </span>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
-        style="width: 180px;"
-      >
-        <input
-          aria-valuemax="3"
-          aria-valuemin="0"
-          aria-valuenow="0"
-          autocomplete="off"
-          class="sue-input-number-input"
-          role="spinbutton"
-          step="1"
-          value="0"
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="false"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="true"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down sue-input-number-action-down-disabled"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
-      style="gap: 8px;"
-    >
-      <span
-        class="sue-typography css-var-test-id"
-      >
-        Spinner mode at max
-      </span>
-      <div
-        class="sue-input-number sue-input-number-mode-spinner css-var-test-id sue-input-number-css-var sue-input-number-outlined"
-        style="width: 180px;"
-      >
-        <span
-          aria-disabled="false"
-          aria-label="Decrease Value"
-          class="sue-input-number-action sue-input-number-action-down"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="minus"
-            class="sue-icon sue-icon-minus"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="minus"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M872 474H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h720c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8z"
-              />
-            </svg>
-          </span>
-        </span>
-        <input
-          aria-valuemax="3"
-          aria-valuemin="0"
-          aria-valuenow="3"
-          autocomplete="off"
-          class="sue-input-number-input"
-          role="spinbutton"
-          step="1"
-          value="3"
-        />
-        <span
-          aria-disabled="true"
-          aria-label="Increase Value"
-          class="sue-input-number-action sue-input-number-action-up sue-input-number-action-up-disabled"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="plus"
-            class="sue-icon sue-icon-plus"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="plus"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-              />
-              <path
-                d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-              />
-            </svg>
-          </span>
-        </span>
-      </div>
-    </div>
-    <div
-      class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
-      style="gap: 8px;"
-    >
-      <span
-        class="sue-typography css-var-test-id"
-      >
-        Spinner mode at min
-      </span>
-      <div
-        class="sue-input-number sue-input-number-mode-spinner css-var-test-id sue-input-number-css-var sue-input-number-outlined"
-        style="width: 180px;"
-      >
-        <span
-          aria-disabled="true"
-          aria-label="Decrease Value"
-          class="sue-input-number-action sue-input-number-action-down sue-input-number-action-down-disabled"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="minus"
-            class="sue-icon sue-icon-minus"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="minus"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M872 474H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h720c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8z"
-              />
-            </svg>
-          </span>
-        </span>
-        <input
-          aria-valuemax="3"
-          aria-valuemin="0"
-          aria-valuenow="0"
-          autocomplete="off"
-          class="sue-input-number-input"
-          role="spinbutton"
-          step="1"
-          value="0"
-        />
-        <span
-          aria-disabled="false"
-          aria-label="Increase Value"
-          class="sue-input-number-action sue-input-number-action-up"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="plus"
-            class="sue-icon sue-icon-plus"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="plus"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-              />
-              <path
-                d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-              />
-            </svg>
-          </span>
-        </span>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/input-number/demo/disabled-hover-debug.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/input-number/demo/feedback-suffix-debug.tsx extend context correctly 1`] = `
-<form
-  class="sue-form sue-form-vertical css-var-test-id sue-form-css-var"
-  style="max-width: 320px;"
->
-  <div
-    class="sue-form-item css-var-test-id sue-form-css-var sue-form-item-has-feedback sue-form-item-has-success sue-form-item-vertical"
-  >
-    <div
-      class="sue-row sue-form-item-row css-var-test-id"
-    >
-      <div
-        class="sue-col sue-form-item-label css-var-test-id"
-      >
-        <label
-          class=""
-          title="Suffix with feedback"
-        >
-          Suffix with feedback
-        </label>
-      </div>
-      <div
-        class="sue-col sue-form-item-control css-var-test-id"
-      >
-        <div
-          class="sue-form-item-control-input"
-        >
-          <div
-            class="sue-form-item-control-input-content"
-          >
-            <div
-              class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-status-success sue-input-number-has-feedback sue-input-number-outlined sue-input-number-in-form-item"
-              style="width: 100%;"
-            >
-              <input
-                aria-valuenow="100"
-                autocomplete="off"
-                class="sue-input-number-input"
-                role="spinbutton"
-                step="1"
-                value="100"
-              />
-              <div
-                class="sue-input-number-suffix"
-              >
-                RMB
-                <span
-                  class="sue-form-item-feedback-icon sue-form-item-feedback-icon-success"
-                >
-                  <span
-                    aria-label="check-circle"
-                    class="sue-icon sue-icon-check-circle"
-                    role="img"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      data-icon="check-circle"
-                      fill="currentColor"
-                      focusable="false"
-                      height="1em"
-                      viewBox="64 64 896 896"
-                      width="1em"
-                    >
-                      <path
-                        d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm193.5 301.7l-210.6 292a31.8 31.8 0 01-51.7 0L318.5 484.9c-3.8-5.3 0-12.7 6.5-12.7h46.9c10.2 0 19.9 4.9 25.9 13.3l71.2 98.8 157.2-218c6-8.3 15.6-13.3 25.9-13.3H699c6.5 0 10.3 7.4 6.5 12.7z"
-                      />
-                    </svg>
-                  </span>
-                </span>
-              </div>
-              <div
-                class="sue-input-number-actions"
-              >
-                <span
-                  aria-disabled="false"
-                  aria-label="Increase Value"
-                  class="sue-input-number-action sue-input-number-action-up"
-                  role="button"
-                  unselectable="on"
-                >
-                  <span
-                    aria-label="up"
-                    class="sue-icon sue-icon-up"
-                    role="img"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      data-icon="up"
-                      fill="currentColor"
-                      focusable="false"
-                      height="1em"
-                      viewBox="64 64 896 896"
-                      width="1em"
-                    >
-                      <path
-                        d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                      />
-                    </svg>
-                  </span>
-                </span>
-                <span
-                  aria-disabled="false"
-                  aria-label="Decrease Value"
-                  class="sue-input-number-action sue-input-number-action-down"
-                  role="button"
-                  unselectable="on"
-                >
-                  <span
-                    aria-label="down"
-                    class="sue-icon sue-icon-down"
-                    role="img"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      data-icon="down"
-                      fill="currentColor"
-                      focusable="false"
-                      height="1em"
-                      viewBox="64 64 896 896"
-                      width="1em"
-                    >
-                      <path
-                        d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                      />
-                    </svg>
-                  </span>
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</form>
-`;
-
-exports[`renders components/input-number/demo/feedback-suffix-debug.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/input-number/demo/filled-debug.tsx extend context correctly 1`] = `
-<div
-  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
-  style="gap: 12px;"
->
-  <div
-    class="sue-flex css-var-test-id"
-    style="gap: 12px;"
-  >
-    <div
-      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-filled"
-    >
-      <input
-        autocomplete="off"
-        class="sue-input-number-input"
-        placeholder="Filled"
-        role="spinbutton"
-        step="1"
-        value=""
-      />
-      <div
-        class="sue-input-number-actions"
-      >
-        <span
-          aria-disabled="false"
-          aria-label="Increase Value"
-          class="sue-input-number-action sue-input-number-action-up"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-        <span
-          aria-disabled="false"
-          aria-label="Decrease Value"
-          class="sue-input-number-action sue-input-number-action-down"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </div>
-    </div>
-    <div
-      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-filled sue-input-number-without-controls sue-input-number-disabled"
-    >
-      <input
-        autocomplete="off"
-        class="sue-input-number-input"
-        disabled=""
-        placeholder="Filled"
-        role="spinbutton"
-        step="1"
-        value=""
-      />
-    </div>
-    <div
-      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-status-error sue-input-number-filled"
-    >
-      <input
-        autocomplete="off"
-        class="sue-input-number-input"
-        placeholder="Filled"
-        role="spinbutton"
-        step="1"
-        value=""
-      />
-      <div
-        class="sue-input-number-actions"
-      >
-        <span
-          aria-disabled="false"
-          aria-label="Increase Value"
-          class="sue-input-number-action sue-input-number-action-up"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-        <span
-          aria-disabled="false"
-          aria-label="Decrease Value"
-          class="sue-input-number-action sue-input-number-action-down"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-flex css-var-test-id"
-    style="gap: 12px;"
-  >
-    <div
-      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-filled"
-    >
-      <div
-        class="sue-input-number-prefix"
-      >
-        $
-      </div>
-      <input
-        autocomplete="off"
-        class="sue-input-number-input"
-        placeholder="Filled"
-        role="spinbutton"
-        step="1"
-        value=""
-      />
-      <div
-        class="sue-input-number-actions"
-      >
-        <span
-          aria-disabled="false"
-          aria-label="Increase Value"
-          class="sue-input-number-action sue-input-number-action-up"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-        <span
-          aria-disabled="false"
-          aria-label="Decrease Value"
-          class="sue-input-number-action sue-input-number-action-down"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </div>
-    </div>
-    <div
-      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-filled sue-input-number-without-controls sue-input-number-disabled"
-    >
-      <div
-        class="sue-input-number-prefix"
-      >
-        $
-      </div>
-      <input
-        autocomplete="off"
-        class="sue-input-number-input"
-        disabled=""
-        placeholder="Filled"
-        role="spinbutton"
-        step="1"
-        value=""
-      />
-    </div>
-    <div
-      class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-status-error sue-input-number-filled"
-    >
-      <div
-        class="sue-input-number-prefix"
-      >
-        $
-      </div>
-      <input
-        autocomplete="off"
-        class="sue-input-number-input"
-        placeholder="Filled"
-        role="spinbutton"
-        step="1"
-        value=""
-      />
-      <div
-        class="sue-input-number-actions"
-      >
-        <span
-          aria-disabled="false"
-          aria-label="Increase Value"
-          class="sue-input-number-action sue-input-number-action-up"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-        <span
-          aria-disabled="false"
-          aria-label="Decrease Value"
-          class="sue-input-number-action sue-input-number-action-down"
-          role="button"
-          unselectable="on"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-flex css-var-test-id"
-    style="gap: 12px;"
-  >
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-input-number-addon css-var-test-id"
-      >
-        http://
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-filled"
-      >
-        <input
-          autocomplete="off"
-          class="sue-input-number-input"
-          placeholder="Filled"
-          role="spinbutton"
-          step="1"
-          value=""
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="false"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="false"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-filled sue-input-number-addon css-var-test-id"
-      >
-        .com
-      </div>
-    </div>
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-disabled sue-input-number-addon css-var-test-id"
-      >
-        http://
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-filled sue-input-number-without-controls sue-input-number-disabled"
-      >
-        <input
-          autocomplete="off"
-          class="sue-input-number-input"
-          disabled=""
-          placeholder="Filled"
-          role="spinbutton"
-          step="1"
-          value=""
-        />
-      </div>
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-disabled sue-input-number-addon css-var-test-id"
-      >
-        .com
-      </div>
-    </div>
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-status-error sue-input-number-addon css-var-test-id"
-      >
-        http://
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-status-error sue-input-number-filled"
-      >
-        <input
-          autocomplete="off"
-          class="sue-input-number-input"
-          placeholder="Filled"
-          role="spinbutton"
-          step="1"
-          value=""
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="false"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="false"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-status-error sue-input-number-addon css-var-test-id"
-      >
-        .com
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-flex css-var-test-id"
-    style="gap: 12px;"
-  >
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-first-item sue-input-number-filled"
-      >
-        <input
-          autocomplete="off"
-          class="sue-input-number-input"
-          placeholder="Filled"
-          role="spinbutton"
-          step="1"
-          value=""
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="false"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="false"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-filled sue-input-number-addon css-var-test-id"
-      >
-        .com
-      </div>
-    </div>
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-first-item sue-input-number-filled sue-input-number-without-controls sue-input-number-disabled"
-      >
-        <input
-          autocomplete="off"
-          class="sue-input-number-input"
-          disabled=""
-          placeholder="Filled"
-          role="spinbutton"
-          step="1"
-          value=""
-        />
-      </div>
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-disabled sue-input-number-addon css-var-test-id"
-      >
-        .com
-      </div>
-    </div>
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-first-item sue-input-number-status-error sue-input-number-filled"
-      >
-        <input
-          autocomplete="off"
-          class="sue-input-number-input"
-          placeholder="Filled"
-          role="spinbutton"
-          step="1"
-          value=""
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="false"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="false"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-last-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-status-error sue-input-number-addon css-var-test-id"
-      >
-        .com
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-flex css-var-test-id"
-    style="gap: 12px;"
-  >
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-input-number-addon css-var-test-id"
-      >
-        http://
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-filled"
-      >
-        <input
-          autocomplete="off"
-          class="sue-input-number-input"
-          placeholder="Filled"
-          role="spinbutton"
-          step="1"
-          value=""
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="false"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="false"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-disabled sue-input-number-addon css-var-test-id"
-      >
-        http://
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-filled sue-input-number-without-controls sue-input-number-disabled"
-      >
-        <input
-          autocomplete="off"
-          class="sue-input-number-input"
-          disabled=""
-          placeholder="Filled"
-          role="spinbutton"
-          step="1"
-          value=""
-        />
-      </div>
-    </div>
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-status-error sue-input-number-addon css-var-test-id"
-      >
-        http://
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-status-error sue-input-number-filled"
-      >
-        <input
-          autocomplete="off"
-          class="sue-input-number-input"
-          placeholder="Filled"
-          role="spinbutton"
-          step="1"
-          value=""
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="false"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="false"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-flex css-var-test-id"
-    style="gap: 12px;"
-  >
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined sue-space-addon-status-warning sue-input-number-addon css-var-test-id"
-      >
-        http://
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-status-warning sue-input-number-outlined"
-      >
-        <input
-          autocomplete="off"
-          class="sue-input-number-input"
-          placeholder="Outlined"
-          role="spinbutton"
-          step="1"
-          value=""
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="false"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="false"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-status-warning sue-space-addon-disabled sue-input-number-addon css-var-test-id"
-      >
-        http://
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-status-warning sue-input-number-filled sue-input-number-without-controls sue-input-number-disabled"
-      >
-        <input
-          autocomplete="off"
-          class="sue-input-number-input"
-          disabled=""
-          placeholder="Filled"
-          role="spinbutton"
-          step="1"
-          value=""
-        />
-      </div>
-    </div>
-    <div
-      class="sue-space-compact"
-    >
-      <div
-        class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-filled sue-space-addon-status-warning sue-input-number-addon css-var-test-id"
-      >
-        http://
-      </div>
-      <div
-        class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-status-warning sue-input-number-filled"
-      >
-        <input
-          autocomplete="off"
-          class="sue-input-number-input"
-          placeholder="Filled"
-          role="spinbutton"
-          step="1"
-          value=""
-        />
-        <div
-          class="sue-input-number-actions"
-        >
-          <span
-            aria-disabled="false"
-            aria-label="Increase Value"
-            class="sue-input-number-action sue-input-number-action-up"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="up"
-              class="sue-icon sue-icon-up"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="up"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-          <span
-            aria-disabled="false"
-            aria-label="Decrease Value"
-            class="sue-input-number-action sue-input-number-action-down"
-            role="button"
-            unselectable="on"
-          >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/input-number/demo/filled-debug.tsx extend context correctly 2`] = `
-[
-  "Warning: [antd: InputNumber] \`addonAfter\` is deprecated. Please use \`Space.Compact\` instead.",
-  "Warning: [antd: InputNumber] \`addonBefore\` is deprecated. Please use \`Space.Compact\` instead.",
-]
-`;
 
 exports[`renders components/input-number/demo/focus.tsx extend context correctly 1`] = `
 <div
@@ -3482,25 +755,23 @@ exports[`renders components/input-number/demo/focus.tsx extend context correctly
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -3509,25 +780,23 @@ exports[`renders components/input-number/demo/focus.tsx extend context correctly
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -3565,25 +834,23 @@ exports[`renders components/input-number/demo/formatter.tsx extend context corre
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -3592,25 +859,23 @@ exports[`renders components/input-number/demo/formatter.tsx extend context corre
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -3641,25 +906,23 @@ exports[`renders components/input-number/demo/formatter.tsx extend context corre
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -3668,25 +931,23 @@ exports[`renders components/input-number/demo/formatter.tsx extend context corre
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -3726,25 +987,23 @@ exports[`renders components/input-number/demo/keyboard.tsx extend context correc
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -3753,25 +1012,23 @@ exports[`renders components/input-number/demo/keyboard.tsx extend context correc
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -3789,6 +1046,7 @@ exports[`renders components/input-number/demo/keyboard.tsx extend context correc
           checked=""
           class="sue-checkbox-input"
           type="checkbox"
+          value=""
         />
       </span>
       <span
@@ -3833,25 +1091,23 @@ exports[`renders components/input-number/demo/out-of-range.tsx extend context co
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -3860,25 +1116,23 @@ exports[`renders components/input-number/demo/out-of-range.tsx extend context co
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -3930,25 +1184,23 @@ exports[`renders components/input-number/demo/presuffix.tsx extend context corre
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="up"
-          class="sue-icon sue-icon-up"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-up sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="up"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m18 15-6-6-6 6"
+          />
+        </svg>
       </span>
       <span
         aria-disabled="false"
@@ -3957,25 +1209,23 @@ exports[`renders components/input-number/demo/presuffix.tsx extend context corre
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -3985,25 +1235,28 @@ exports[`renders components/input-number/demo/presuffix.tsx extend context corre
     <div
       class="sue-space-addon sue-space-addon-compact-item sue-space-addon-compact-first-item css-var-test-id sue-space-addon-variant-outlined"
     >
-      <span
-        aria-label="user"
-        class="sue-icon sue-icon-user"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-user"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="user"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-          />
-        </svg>
-      </span>
+        <path
+          d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+        />
+        <circle
+          cx="12"
+          cy="7"
+          r="4"
+        />
+      </svg>
     </div>
     <div
       class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-compact-item sue-input-number-compact-last-item sue-input-number-outlined"
@@ -4031,25 +1284,23 @@ exports[`renders components/input-number/demo/presuffix.tsx extend context corre
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -4058,25 +1309,23 @@ exports[`renders components/input-number/demo/presuffix.tsx extend context corre
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -4125,25 +1374,23 @@ exports[`renders components/input-number/demo/presuffix.tsx extend context corre
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="up"
-          class="sue-icon sue-icon-up"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-up sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="up"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m18 15-6-6-6 6"
+          />
+        </svg>
       </span>
       <span
         aria-disabled="false"
@@ -4152,25 +1399,23 @@ exports[`renders components/input-number/demo/presuffix.tsx extend context corre
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -4178,85 +1423,6 @@ exports[`renders components/input-number/demo/presuffix.tsx extend context corre
 `;
 
 exports[`renders components/input-number/demo/presuffix.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/input-number/demo/render-panel.tsx extend context correctly 1`] = `
-<div
-  style="display: flex; flex-direction: column; row-gap: 16px;"
->
-  <div
-    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
-    style="width: 100%;"
-  >
-    <input
-      autocomplete="off"
-      class="sue-input-number-input"
-      role="spinbutton"
-      step="1"
-      value=""
-    />
-    <div
-      class="sue-input-number-actions"
-    >
-      <span
-        aria-disabled="false"
-        aria-label="Increase Value"
-        class="sue-input-number-action sue-input-number-action-up"
-        role="button"
-        unselectable="on"
-      >
-        <span
-          aria-label="up"
-          class="sue-icon sue-icon-up"
-          role="img"
-        >
-          <svg
-            aria-hidden="true"
-            data-icon="up"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-            />
-          </svg>
-        </span>
-      </span>
-      <span
-        aria-disabled="false"
-        aria-label="Decrease Value"
-        class="sue-input-number-action sue-input-number-action-down"
-        role="button"
-        unselectable="on"
-      >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
-        >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
-      </span>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/input-number/demo/render-panel.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/input-number/demo/size.tsx extend context correctly 1`] = `
 <div
@@ -4289,25 +1455,23 @@ exports[`renders components/input-number/demo/size.tsx extend context correctly 
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -4316,25 +1480,23 @@ exports[`renders components/input-number/demo/size.tsx extend context correctly 
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -4365,25 +1527,23 @@ exports[`renders components/input-number/demo/size.tsx extend context correctly 
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -4392,25 +1552,23 @@ exports[`renders components/input-number/demo/size.tsx extend context correctly 
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -4441,25 +1599,23 @@ exports[`renders components/input-number/demo/size.tsx extend context correctly 
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -4468,25 +1624,23 @@ exports[`renders components/input-number/demo/size.tsx extend context correctly 
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -4511,25 +1665,23 @@ exports[`renders components/input-number/demo/spinner.tsx extend context correct
       role="button"
       unselectable="on"
     >
-      <span
-        aria-label="minus"
-        class="sue-icon sue-icon-minus"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-minus sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="minus"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M872 474H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h720c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8z"
-          />
-        </svg>
-      </span>
+        <path
+          d="M5 12h14"
+        />
+      </svg>
     </span>
     <input
       aria-valuemax="10"
@@ -4549,28 +1701,26 @@ exports[`renders components/input-number/demo/spinner.tsx extend context correct
       role="button"
       unselectable="on"
     >
-      <span
-        aria-label="plus"
-        class="sue-icon sue-icon-plus"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-plus sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="plus"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-          />
-          <path
-            d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-          />
-        </svg>
-      </span>
+        <path
+          d="M5 12h14"
+        />
+        <path
+          d="M12 5v14"
+        />
+      </svg>
     </span>
   </div>
   <div
@@ -4584,25 +1734,23 @@ exports[`renders components/input-number/demo/spinner.tsx extend context correct
       role="button"
       unselectable="on"
     >
-      <span
-        aria-label="minus"
-        class="sue-icon sue-icon-minus"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-minus sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="minus"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M872 474H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h720c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8z"
-          />
-        </svg>
-      </span>
+        <path
+          d="M5 12h14"
+        />
+      </svg>
     </span>
     <input
       aria-valuemax="10"
@@ -4622,28 +1770,26 @@ exports[`renders components/input-number/demo/spinner.tsx extend context correct
       role="button"
       unselectable="on"
     >
-      <span
-        aria-label="plus"
-        class="sue-icon sue-icon-plus"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-plus sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="plus"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-          />
-          <path
-            d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-          />
-        </svg>
-      </span>
+        <path
+          d="M5 12h14"
+        />
+        <path
+          d="M12 5v14"
+        />
+      </svg>
     </span>
   </div>
 </div>
@@ -4680,25 +1826,23 @@ exports[`renders components/input-number/demo/status.tsx extend context correctl
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -4707,25 +1851,23 @@ exports[`renders components/input-number/demo/status.tsx extend context correctl
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -4754,25 +1896,23 @@ exports[`renders components/input-number/demo/status.tsx extend context correctl
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -4781,25 +1921,23 @@ exports[`renders components/input-number/demo/status.tsx extend context correctl
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -4814,28 +1952,28 @@ exports[`renders components/input-number/demo/status.tsx extend context correctl
       <div
         class="sue-input-number-prefix"
       >
-        <span
-          aria-label="clock-circle"
-          class="sue-icon sue-icon-clock-circle"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-clock"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="clock-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-            />
-            <path
-              d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
       </div>
       <input
         autocomplete="off"
@@ -4854,25 +1992,23 @@ exports[`renders components/input-number/demo/status.tsx extend context correctl
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -4881,25 +2017,23 @@ exports[`renders components/input-number/demo/status.tsx extend context correctl
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -4914,28 +2048,28 @@ exports[`renders components/input-number/demo/status.tsx extend context correctl
       <div
         class="sue-input-number-prefix"
       >
-        <span
-          aria-label="clock-circle"
-          class="sue-icon sue-icon-clock-circle"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-clock"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="clock-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-            />
-            <path
-              d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
       </div>
       <input
         autocomplete="off"
@@ -4954,25 +2088,23 @@ exports[`renders components/input-number/demo/status.tsx extend context correctl
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="up"
-            class="sue-icon sue-icon-up"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-up sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="up"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m18 15-6-6-6 6"
+            />
+          </svg>
         </span>
         <span
           aria-disabled="false"
@@ -4981,25 +2113,23 @@ exports[`renders components/input-number/demo/status.tsx extend context correctl
           role="button"
           unselectable="on"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -5014,7 +2144,7 @@ exports[`renders components/input-number/demo/style-class.tsx extend context cor
   class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var acss-1tkizl6 sue-input-number-outlined acss-1tkizl6"
+    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var acss-14d0txo sue-input-number-outlined acss-14d0txo"
   >
     <input
       autocomplete="off"
@@ -5035,25 +2165,23 @@ exports[`renders components/input-number/demo/style-class.tsx extend context cor
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="up"
-          class="sue-icon sue-icon-up"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-up sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="up"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m18 15-6-6-6 6"
+          />
+        </svg>
       </span>
       <span
         aria-disabled="false"
@@ -5062,30 +2190,28 @@ exports[`renders components/input-number/demo/style-class.tsx extend context cor
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </span>
     </div>
   </div>
   <div
-    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var acss-1tkizl6 sue-input-number-outlined sue-input-number-lg acss-1tkizl6"
+    class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var acss-14d0txo sue-input-number-outlined sue-input-number-lg acss-14d0txo"
     style="background-color: rgba(250, 250, 250, 0.5); border-color: rgb(114, 46, 209);"
   >
     <input
@@ -5106,25 +2232,23 @@ exports[`renders components/input-number/demo/style-class.tsx extend context cor
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="up"
-          class="sue-icon sue-icon-up"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-up sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="up"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m18 15-6-6-6 6"
+          />
+        </svg>
       </span>
       <span
         aria-disabled="false"
@@ -5133,25 +2257,23 @@ exports[`renders components/input-number/demo/style-class.tsx extend context cor
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -5187,25 +2309,23 @@ exports[`renders components/input-number/demo/variant.tsx extend context correct
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="up"
-          class="sue-icon sue-icon-up"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-up sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="up"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m18 15-6-6-6 6"
+          />
+        </svg>
       </span>
       <span
         aria-disabled="false"
@@ -5214,25 +2334,23 @@ exports[`renders components/input-number/demo/variant.tsx extend context correct
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -5258,25 +2376,23 @@ exports[`renders components/input-number/demo/variant.tsx extend context correct
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="up"
-          class="sue-icon sue-icon-up"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-up sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="up"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m18 15-6-6-6 6"
+          />
+        </svg>
       </span>
       <span
         aria-disabled="false"
@@ -5285,25 +2401,23 @@ exports[`renders components/input-number/demo/variant.tsx extend context correct
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -5329,25 +2443,23 @@ exports[`renders components/input-number/demo/variant.tsx extend context correct
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="up"
-          class="sue-icon sue-icon-up"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-up sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="up"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m18 15-6-6-6 6"
+          />
+        </svg>
       </span>
       <span
         aria-disabled="false"
@@ -5356,25 +2468,23 @@ exports[`renders components/input-number/demo/variant.tsx extend context correct
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -5400,25 +2510,23 @@ exports[`renders components/input-number/demo/variant.tsx extend context correct
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="up"
-          class="sue-icon sue-icon-up"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-up sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="up"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m18 15-6-6-6 6"
+          />
+        </svg>
       </span>
       <span
         aria-disabled="false"
@@ -5427,25 +2535,23 @@ exports[`renders components/input-number/demo/variant.tsx extend context correct
         role="button"
         unselectable="on"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </span>
     </div>
   </div>

@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/border-beam/demo/basic.tsx extend context correctly 1`] = `
 <div
@@ -64,7 +64,7 @@ exports[`renders components/border-beam/demo/component-token.tsx extend context 
         class="sue-card-body"
       >
         <span
-          class="sue-typography sue-typography-secondary css-var-test-id"
+          style="color: var(--sue-color-text-secondary, rgba(0,0,0,0.65));"
         >
           Uses the default global lineWidth token from the current theme.
         </span>
@@ -99,7 +99,7 @@ exports[`renders components/border-beam/demo/component-token.tsx extend context 
         class="sue-card-body"
       >
         <span
-          class="sue-typography sue-typography-secondary css-var-test-id"
+          style="color: var(--sue-color-text-secondary, rgba(0,0,0,0.65));"
         >
           Override lineWidth from theme.token.
         </span>
@@ -115,25 +115,6 @@ exports[`renders components/border-beam/demo/component-token.tsx extend context 
 `;
 
 exports[`renders components/border-beam/demo/component-token.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/border-beam/demo/custom-container.tsx extend context correctly 1`] = `
-<div
-  style="position: relative; width: 420px; background: rgb(255, 255, 255); border: 1px solid rgb(240, 240, 240); border-radius: 8px;"
->
-  <div
-    style="min-height: 160px; padding: 24px; color: rgba(0, 0, 0, 0.88); line-height: 1.5715;"
-  >
-    Review task status, deployment health, and recent automation activity in one custom container.
-  </div>
-  <div
-    aria-hidden="true"
-    class="sue-border-beam css-var-test-id"
-    style="--sue-border-beam-inset-offset: -1px -1px -1px -1px; --sue-border-beam-border-radius: 8px;"
-  />
-</div>
-`;
-
-exports[`renders components/border-beam/demo/custom-container.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/border-beam/demo/customized-color.tsx extend context correctly 1`] = `
 <div
@@ -273,7 +254,7 @@ exports[`renders components/border-beam/demo/customized-color.tsx extend context
       style="display: flex; flex-direction: column; gap: 16px;"
     >
       <span
-        class="sue-typography sue-typography-secondary css-var-test-id"
+        style="color: var(--sue-color-text-secondary, rgba(0,0,0,0.65));"
       >
         A calm blue-green accent that works well for data views and cloud tooling.
       </span>
@@ -285,23 +266,32 @@ exports[`renders components/border-beam/demo/customized-color.tsx extend context
           class="sue-tag sue-tag-filled css-var-test-id"
           style="background-color: rgb(229, 240, 255); color: rgb(22, 119, 255);"
         >
-          #1677ff · 0%
+          #1677ff
+           · 
+          0
+          %
         </span>
         <span
           class="sue-tag sue-tag-filled css-var-test-id"
           style="background-color: rgb(234, 250, 250); color: rgb(54, 207, 201);"
         >
-          #36cfc9 · 52%
+          #36cfc9
+           · 
+          52
+          %
         </span>
         <span
           class="sue-tag sue-tag-filled css-var-test-id"
           style="background-color: rgb(241, 251, 234); color: rgb(149, 222, 100);"
         >
-          #95de64 · 100%
+          #95de64
+           · 
+          100
+          %
         </span>
       </div>
       <span
-        class="sue-typography sue-typography-secondary css-var-test-id"
+        style="color: var(--sue-color-text-secondary, rgba(0,0,0,0.65));"
       >
         Stop positions use the public 0-100 input range.
       </span>
@@ -316,217 +306,6 @@ exports[`renders components/border-beam/demo/customized-color.tsx extend context
 `;
 
 exports[`renders components/border-beam/demo/customized-color.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/border-beam/demo/duration.tsx extend context correctly 1`] = `
-<div
-  class="sue-flex css-var-test-id sue-flex-wrap-wrap"
-  style="gap: 16px;"
->
-  <div
-    style="width: 220px;"
-  >
-    <div
-      class="sue-card sue-card-bordered css-var-test-id"
-    >
-      <div
-        class="sue-card-head"
-      >
-        <div
-          class="sue-card-head-wrapper"
-        >
-          <div
-            class="sue-card-head-title"
-          >
-            Fast
-          </div>
-          <div
-            class="sue-card-extra"
-          >
-            <span
-              class="sue-tag sue-tag-filled css-var-test-id"
-            >
-              3s
-            </span>
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-card-body"
-      >
-        <span
-          class="sue-typography sue-typography-secondary css-var-test-id"
-        >
-          A quick loop for temporary highlights and active modules.
-        </span>
-      </div>
-      <div
-        aria-hidden="true"
-        class="sue-border-beam css-var-test-id"
-        style="--sue-border-beam-duration: 3s; --sue-border-beam-inset-offset: -0px -0px -0px -0px; --sue-border-beam-border-radius: var(--sue-border-radius-lg);"
-      />
-    </div>
-  </div>
-  <div
-    style="width: 220px;"
-  >
-    <div
-      class="sue-card sue-card-bordered css-var-test-id"
-    >
-      <div
-        class="sue-card-head"
-      >
-        <div
-          class="sue-card-head-wrapper"
-        >
-          <div
-            class="sue-card-head-title"
-          >
-            Default
-          </div>
-          <div
-            class="sue-card-extra"
-          >
-            <span
-              class="sue-tag sue-tag-filled css-var-test-id"
-            >
-              6s
-            </span>
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-card-body"
-      >
-        <span
-          class="sue-typography sue-typography-secondary css-var-test-id"
-        >
-          The original pacing for most emphasized containers.
-        </span>
-      </div>
-      <div
-        aria-hidden="true"
-        class="sue-border-beam css-var-test-id"
-        style="--sue-border-beam-duration: 6s; --sue-border-beam-inset-offset: -0px -0px -0px -0px; --sue-border-beam-border-radius: var(--sue-border-radius-lg);"
-      />
-    </div>
-  </div>
-  <div
-    style="width: 220px;"
-  >
-    <div
-      class="sue-card sue-card-bordered css-var-test-id"
-    >
-      <div
-        class="sue-card-head"
-      >
-        <div
-          class="sue-card-head-wrapper"
-        >
-          <div
-            class="sue-card-head-title"
-          >
-            Slow
-          </div>
-          <div
-            class="sue-card-extra"
-          >
-            <span
-              class="sue-tag sue-tag-filled css-var-test-id"
-            >
-              12s
-            </span>
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-card-body"
-      >
-        <span
-          class="sue-typography sue-typography-secondary css-var-test-id"
-        >
-          A calmer loop for persistent panels and ambient surfaces.
-        </span>
-      </div>
-      <div
-        aria-hidden="true"
-        class="sue-border-beam css-var-test-id"
-        style="--sue-border-beam-duration: 12s; --sue-border-beam-inset-offset: -0px -0px -0px -0px; --sue-border-beam-border-radius: var(--sue-border-radius-lg);"
-      />
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/border-beam/demo/duration.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/border-beam/demo/hover.tsx extend context correctly 1`] = `
-<div
-  class="sue-card sue-card-bordered acss-511ys3 css-var-test-id"
->
-  <div
-    class="sue-card-head"
-  >
-    <div
-      class="sue-card-head-wrapper"
-    >
-      <div
-        class="sue-card-head-title"
-      >
-        Hover over the card
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-card-body"
-  >
-    The border beam appears when the pointer moves over this card.
-  </div>
-  <div
-    aria-hidden="true"
-    class="sue-border-beam css-var-test-id"
-    style="--sue-border-beam-inset-offset: -0px -0px -0px -0px; --sue-border-beam-border-radius: var(--sue-border-radius-lg);"
-  />
-</div>
-`;
-
-exports[`renders components/border-beam/demo/hover.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/border-beam/demo/line-width.tsx extend context correctly 1`] = `
-<div
-  style="width: 360px;"
->
-  <div
-    class="sue-card sue-card-bordered css-var-test-id"
-    style="border-width: 2px;"
-  >
-    <div
-      class="sue-card-head"
-    >
-      <div
-        class="sue-card-head-wrapper"
-      >
-        <div
-          class="sue-card-head-title"
-        >
-          Custom line width
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-card-body"
-    >
-      Set lineWidth to match the border width of this container.
-    </div>
-    <div
-      aria-hidden="true"
-      class="sue-border-beam css-var-test-id"
-      style="--sue-border-beam-line-width: 2px; --sue-border-beam-inset-offset: -2px -2px -2px -2px; --sue-border-beam-border-radius: var(--sue-border-radius-lg);"
-    />
-  </div>
-</div>
-`;
-
-exports[`renders components/border-beam/demo/line-width.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/border-beam/demo/non-uniform-radius.tsx extend context correctly 1`] = `
 <div
@@ -554,7 +333,7 @@ exports[`renders components/border-beam/demo/non-uniform-radius.tsx extend conte
       style="display: flex; flex-direction: column; gap: 16px;"
     >
       <span
-        class="sue-typography sue-typography-secondary css-var-test-id"
+        style="color: var(--sue-color-text-secondary, rgba(0,0,0,0.65));"
       >
         Use a multi-value \`borderRadius\` like \`20px 20px 0 0\` to keep the beam aligned with non-uniform corners.
       </span>
@@ -562,11 +341,9 @@ exports[`renders components/border-beam/demo/non-uniform-radius.tsx extend conte
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
       >
         <span
-          class="sue-typography css-var-test-id"
+          style="font-weight: 600;"
         >
-          <strong>
-            12 running jobs
-          </strong>
+          12 running jobs
         </span>
         <button
           class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
@@ -588,143 +365,3 @@ exports[`renders components/border-beam/demo/non-uniform-radius.tsx extend conte
 `;
 
 exports[`renders components/border-beam/demo/non-uniform-radius.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/border-beam/demo/size.tsx extend context correctly 1`] = `
-<div
-  style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; max-width: 960px;"
->
-  <div>
-    <div
-      class="sue-card sue-card-bordered css-var-test-id"
-    >
-      <div
-        class="sue-card-head"
-      >
-        <div
-          class="sue-card-head-wrapper"
-        >
-          <div
-            class="sue-card-head-title"
-          >
-            Default
-          </div>
-          <div
-            class="sue-card-extra"
-          >
-            <span
-              class="sue-tag sue-tag-filled css-var-test-id"
-            >
-              100px
-            </span>
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-card-body"
-        style="min-height: 112px; display: flex; align-items: center;"
-      >
-        <span
-          class="sue-typography sue-typography-secondary css-var-test-id"
-        >
-          Uses the default 100px visible beam segment.
-        </span>
-      </div>
-      <div
-        aria-hidden="true"
-        class="sue-border-beam css-var-test-id"
-        style="--sue-border-beam-inset-offset: -0px -0px -0px -0px; --sue-border-beam-border-radius: var(--sue-border-radius-lg);"
-      />
-    </div>
-  </div>
-  <div>
-    <div
-      class="sue-card sue-card-bordered css-var-test-id"
-    >
-      <div
-        class="sue-card-head"
-      >
-        <div
-          class="sue-card-head-wrapper"
-        >
-          <div
-            class="sue-card-head-title"
-          >
-            Compact
-          </div>
-          <div
-            class="sue-card-extra"
-          >
-            <span
-              class="sue-tag sue-tag-filled css-var-test-id"
-            >
-              56px
-            </span>
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-card-body"
-        style="min-height: 112px; display: flex; align-items: center;"
-      >
-        <span
-          class="sue-typography sue-typography-secondary css-var-test-id"
-        >
-          Keeps the highlight shorter for dense card groups.
-        </span>
-      </div>
-      <div
-        aria-hidden="true"
-        class="sue-border-beam css-var-test-id"
-        style="--sue-border-beam-size: 56px; --sue-border-beam-inset-offset: -0px -0px -0px -0px; --sue-border-beam-border-radius: var(--sue-border-radius-lg);"
-      />
-    </div>
-  </div>
-  <div
-    style="grid-column: 1 / -1;"
-  >
-    <div
-      class="sue-card sue-card-bordered css-var-test-id"
-    >
-      <div
-        class="sue-card-head"
-      >
-        <div
-          class="sue-card-head-wrapper"
-        >
-          <div
-            class="sue-card-head-title"
-          >
-            Extended
-          </div>
-          <div
-            class="sue-card-extra"
-          >
-            <span
-              class="sue-tag sue-tag-filled css-var-test-id"
-            >
-              160px
-            </span>
-          </div>
-        </div>
-      </div>
-      <div
-        class="sue-card-body"
-        style="min-height: 192px; display: flex; align-items: center;"
-      >
-        <span
-          class="sue-typography sue-typography-secondary css-var-test-id"
-        >
-          Creates a longer highlight for wider feature panels.
-        </span>
-      </div>
-      <div
-        aria-hidden="true"
-        class="sue-border-beam css-var-test-id"
-        style="--sue-border-beam-size: 160px; --sue-border-beam-inset-offset: -0px -0px -0px -0px; --sue-border-beam-border-radius: var(--sue-border-radius-lg);"
-      />
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/border-beam/demo/size.tsx extend context correctly 2`] = `[]`;

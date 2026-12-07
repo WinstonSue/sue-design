@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/popover/demo/arrow.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
@@ -669,426 +669,8 @@ Array [
 
 exports[`renders components/popover/demo/arrow.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/popover/demo/arrow-point-at-center.tsx extend context correctly 1`] = `
-<div
-  class="sue-flex sue-flex-wrap-wrap"
-  style="gap: 16px;"
->
-  <div
-    class="acss-6kvo78"
-  >
-    <div
-      class="acss-1nif5xu sue-popover-open"
-    />
-    <div
-      class="sue-popover sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-popover-placement-topLeft"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; box-sizing: border-box;"
-    >
-      <div
-        class="sue-popover-arrow"
-        style="position: absolute;"
-      />
-      <div
-        class="sue-popover-content"
-      >
-        <div
-          class="sue-popover-inner"
-          role="tooltip"
-        >
-          <div
-            class="sue-popover-inner-content"
-          >
-            <div
-              class="sue-flex sue-flex-align-center sue-flex-justify-center"
-            >
-              topLeft
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="acss-6kvo78"
-  >
-    <div
-      class="acss-1nif5xu sue-popover-open"
-    />
-    <div
-      class="sue-popover sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-popover-placement-top"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; box-sizing: border-box;"
-    >
-      <div
-        class="sue-popover-arrow"
-        style="position: absolute; bottom: 0px; left: 0px;"
-      />
-      <div
-        class="sue-popover-content"
-      >
-        <div
-          class="sue-popover-inner"
-          role="tooltip"
-        >
-          <div
-            class="sue-popover-inner-content"
-          >
-            <div
-              class="sue-flex sue-flex-align-center sue-flex-justify-center"
-            >
-              top
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="acss-6kvo78"
-  >
-    <div
-      class="acss-1nif5xu sue-popover-open"
-    />
-    <div
-      class="sue-popover sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-popover-placement-topRight"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; box-sizing: border-box;"
-    >
-      <div
-        class="sue-popover-arrow"
-        style="position: absolute;"
-      />
-      <div
-        class="sue-popover-content"
-      >
-        <div
-          class="sue-popover-inner"
-          role="tooltip"
-        >
-          <div
-            class="sue-popover-inner-content"
-          >
-            <div
-              class="sue-flex sue-flex-align-center sue-flex-justify-center"
-            >
-              topRight
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="acss-6kvo78"
-  >
-    <div
-      class="acss-1nif5xu sue-popover-open"
-    />
-    <div
-      class="sue-popover sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-popover-placement-leftTop"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; box-sizing: border-box;"
-    >
-      <div
-        class="sue-popover-arrow"
-        style="position: absolute;"
-      />
-      <div
-        class="sue-popover-content"
-      >
-        <div
-          class="sue-popover-inner"
-          role="tooltip"
-        >
-          <div
-            class="sue-popover-inner-content"
-          >
-            <div
-              class="sue-flex sue-flex-align-center sue-flex-justify-center"
-            >
-              leftTop
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="acss-6kvo78"
-  >
-    <div
-      class="acss-1nif5xu sue-popover-open"
-    />
-    <div
-      class="sue-popover sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-popover-placement-left"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; box-sizing: border-box;"
-    >
-      <div
-        class="sue-popover-arrow"
-        style="position: absolute; top: 0px; right: 0px;"
-      />
-      <div
-        class="sue-popover-content"
-      >
-        <div
-          class="sue-popover-inner"
-          role="tooltip"
-        >
-          <div
-            class="sue-popover-inner-content"
-          >
-            <div
-              class="sue-flex sue-flex-align-center sue-flex-justify-center"
-            >
-              left
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="acss-6kvo78"
-  >
-    <div
-      class="acss-1nif5xu sue-popover-open"
-    />
-    <div
-      class="sue-popover sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-popover-placement-leftBottom"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; box-sizing: border-box;"
-    >
-      <div
-        class="sue-popover-arrow"
-        style="position: absolute;"
-      />
-      <div
-        class="sue-popover-content"
-      >
-        <div
-          class="sue-popover-inner"
-          role="tooltip"
-        >
-          <div
-            class="sue-popover-inner-content"
-          >
-            <div
-              class="sue-flex sue-flex-align-center sue-flex-justify-center"
-            >
-              leftBottom
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="acss-6kvo78"
-  >
-    <div
-      class="acss-1nif5xu sue-popover-open"
-    />
-    <div
-      class="sue-popover sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-popover-placement-rightTop"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; box-sizing: border-box;"
-    >
-      <div
-        class="sue-popover-arrow"
-        style="position: absolute;"
-      />
-      <div
-        class="sue-popover-content"
-      >
-        <div
-          class="sue-popover-inner"
-          role="tooltip"
-        >
-          <div
-            class="sue-popover-inner-content"
-          >
-            <div
-              class="sue-flex sue-flex-align-center sue-flex-justify-center"
-            >
-              rightTop
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="acss-6kvo78"
-  >
-    <div
-      class="acss-1nif5xu sue-popover-open"
-    />
-    <div
-      class="sue-popover sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-popover-placement-right"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; box-sizing: border-box;"
-    >
-      <div
-        class="sue-popover-arrow"
-        style="position: absolute; top: 0px; left: 0px;"
-      />
-      <div
-        class="sue-popover-content"
-      >
-        <div
-          class="sue-popover-inner"
-          role="tooltip"
-        >
-          <div
-            class="sue-popover-inner-content"
-          >
-            <div
-              class="sue-flex sue-flex-align-center sue-flex-justify-center"
-            >
-              right
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="acss-6kvo78"
-  >
-    <div
-      class="acss-1nif5xu sue-popover-open"
-    />
-    <div
-      class="sue-popover sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-popover-placement-rightBottom"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; box-sizing: border-box;"
-    >
-      <div
-        class="sue-popover-arrow"
-        style="position: absolute;"
-      />
-      <div
-        class="sue-popover-content"
-      >
-        <div
-          class="sue-popover-inner"
-          role="tooltip"
-        >
-          <div
-            class="sue-popover-inner-content"
-          >
-            <div
-              class="sue-flex sue-flex-align-center sue-flex-justify-center"
-            >
-              rightBottom
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="acss-6kvo78"
-  >
-    <div
-      class="acss-1nif5xu sue-popover-open"
-    />
-    <div
-      class="sue-popover sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-popover-placement-bottomLeft"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; box-sizing: border-box;"
-    >
-      <div
-        class="sue-popover-arrow"
-        style="position: absolute;"
-      />
-      <div
-        class="sue-popover-content"
-      >
-        <div
-          class="sue-popover-inner"
-          role="tooltip"
-        >
-          <div
-            class="sue-popover-inner-content"
-          >
-            <div
-              class="sue-flex sue-flex-align-center sue-flex-justify-center"
-            >
-              bottomLeft
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="acss-6kvo78"
-  >
-    <div
-      class="acss-1nif5xu sue-popover-open"
-    />
-    <div
-      class="sue-popover sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-popover-placement-bottom"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; box-sizing: border-box;"
-    >
-      <div
-        class="sue-popover-arrow"
-        style="position: absolute; top: 0px; left: 0px;"
-      />
-      <div
-        class="sue-popover-content"
-      >
-        <div
-          class="sue-popover-inner"
-          role="tooltip"
-        >
-          <div
-            class="sue-popover-inner-content"
-          >
-            <div
-              class="sue-flex sue-flex-align-center sue-flex-justify-center"
-            >
-              bottom
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="acss-6kvo78"
-  >
-    <div
-      class="acss-1nif5xu sue-popover-open"
-    />
-    <div
-      class="sue-popover sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-popover-placement-bottomRight"
-      style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; box-sizing: border-box;"
-    >
-      <div
-        class="sue-popover-arrow"
-        style="position: absolute;"
-      />
-      <div
-        class="sue-popover-content"
-      >
-        <div
-          class="sue-popover-inner"
-          role="tooltip"
-        >
-          <div
-            class="sue-popover-inner-content"
-          >
-            <div
-              class="sue-flex sue-flex-align-center sue-flex-justify-center"
-            >
-              bottomRight
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/popover/demo/arrow-point-at-center.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/popover/demo/basic.tsx extend context correctly 1`] = `
-Array [
+[
   <button
     aria-describedby="test-id"
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
@@ -1143,75 +725,8 @@ Array [
 
 exports[`renders components/popover/demo/basic.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/popover/demo/component-token.tsx extend context correctly 1`] = `
-Array [
-  <div
-    class="sue-popover sue-popover-pure sue-popover-placement-top css-var-test-id"
-  >
-    <div
-      class="sue-popover-arrow"
-    />
-    <div
-      class="sue-popover-container"
-      role="tooltip"
-    >
-      <div
-        class="sue-popover-title"
-      >
-        Title
-      </div>
-      <div
-        class="sue-popover-content"
-      >
-        <div>
-          <p>
-            Content
-          </p>
-          <p>
-            Content
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>,
-  <div
-    class="sue-popover sue-popover-pure sue-popover-placement-bottomLeft css-var-test-id"
-    style="width: 250px;"
-  >
-    <div
-      class="sue-popover-arrow"
-    />
-    <div
-      class="sue-popover-container"
-      role="tooltip"
-      style="width: 250px;"
-    >
-      <div
-        class="sue-popover-title"
-      >
-        Title
-      </div>
-      <div
-        class="sue-popover-content"
-      >
-        <div>
-          <p>
-            Content
-          </p>
-          <p>
-            Content
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>,
-]
-`;
-
-exports[`renders components/popover/demo/component-token.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/popover/demo/control.tsx extend context correctly 1`] = `
-Array [
+[
   <button
     aria-describedby="test-id"
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
@@ -1258,7 +773,7 @@ Array [
 exports[`renders components/popover/demo/control.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/popover/demo/hover-with-click.tsx extend context correctly 1`] = `
-Array [
+[
   <button
     aria-describedby="test-id"
     class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
@@ -1270,7 +785,7 @@ Array [
   </button>,
   <div
     class="sue-popover sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-popover-css-var css-var-test-id css-var-test-id sue-popover-placement-top"
-    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1200;"
+    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div
       class="sue-popover-arrow"
@@ -1949,7 +1464,7 @@ exports[`renders components/popover/demo/placement.tsx extend context correctly 
 exports[`renders components/popover/demo/placement.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/popover/demo/render-panel.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-popover sue-popover-pure sue-popover-placement-top css-var-test-id"
   >
@@ -2118,7 +1633,7 @@ exports[`renders components/popover/demo/style-class.tsx extend context correctl
 
 exports[`renders components/popover/demo/style-class.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/popover/demo/triggerType.tsx extend context correctly 1`] = `
+exports[`renders components/popover/demo/trigger-type.tsx extend context correctly 1`] = `
 <div
   class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   style="flex-wrap: wrap;"
@@ -2273,71 +1788,4 @@ exports[`renders components/popover/demo/triggerType.tsx extend context correctl
 </div>
 `;
 
-exports[`renders components/popover/demo/triggerType.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/popover/demo/wireframe.tsx extend context correctly 1`] = `
-Array [
-  <div
-    class="sue-popover sue-popover-pure sue-popover-placement-top css-var-test-id"
-  >
-    <div
-      class="sue-popover-arrow"
-    />
-    <div
-      class="sue-popover-container"
-      role="tooltip"
-    >
-      <div
-        class="sue-popover-title"
-      >
-        Title
-      </div>
-      <div
-        class="sue-popover-content"
-      >
-        <div>
-          <p>
-            Content
-          </p>
-          <p>
-            Content
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>,
-  <div
-    class="sue-popover sue-popover-pure sue-popover-placement-bottomLeft css-var-test-id"
-    style="width: 250px;"
-  >
-    <div
-      class="sue-popover-arrow"
-    />
-    <div
-      class="sue-popover-container"
-      role="tooltip"
-      style="width: 250px;"
-    >
-      <div
-        class="sue-popover-title"
-      >
-        Title
-      </div>
-      <div
-        class="sue-popover-content"
-      >
-        <div>
-          <p>
-            Content
-          </p>
-          <p>
-            Content
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>,
-]
-`;
-
-exports[`renders components/popover/demo/wireframe.tsx extend context correctly 2`] = `[]`;
+exports[`renders components/popover/demo/trigger-type.tsx extend context correctly 2`] = `[]`;

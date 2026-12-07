@@ -902,7 +902,13 @@ describe('dropdown', () => {
   it('should match snapshot', async () => {
     mount(Dropdown, {
       attachTo: document.body,
-      props: { menu, open: true, mouseEnterDelay: 0, mouseLeaveDelay: 0 },
+      props: {
+        menu,
+        open: true,
+        mouseEnterDelay: 0,
+        mouseLeaveDelay: 0,
+        styles: { root: { zIndex: 1200 } },
+      },
       slots: { default: () => <span>trigger</span> },
     })
     await flushDropdownTimer()

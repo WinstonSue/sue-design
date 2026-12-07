@@ -9,7 +9,14 @@ demoTest('popover', {
 rootPropsTest(
   'popover',
   (Popover, props) => (
-    <Popover {...props} title="Bamboo" content="Little">
+    <Popover
+      {...props}
+      open
+      title="Bamboo"
+      content="Little"
+      classNames={{ root: props.className }}
+      styles={{ root: props.style }}
+    >
       <span />
     </Popover>
   ),

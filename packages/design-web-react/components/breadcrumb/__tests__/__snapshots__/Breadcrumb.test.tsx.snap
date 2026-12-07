@@ -1,46 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Breadcrumb filter React.Fragment 1`] = `
-<nav
-  class="sue-breadcrumb css-var-root"
->
-  <ol>
-    <li
-      class="sue-breadcrumb-item"
-    >
-      <span
-        class="sue-breadcrumb-link"
-      >
-        Location
-      </span>
-    </li>
-    <li
-      aria-hidden="true"
-      class="sue-breadcrumb-separator"
-    >
-      :
-    </li>
-    <li
-      class="sue-breadcrumb-item"
-    >
-      <a
-        class="sue-breadcrumb-link"
-        href=""
-      >
-        Application Center
-      </a>
-    </li>
-    <li
-      aria-hidden="true"
-      class="sue-breadcrumb-separator"
-    >
-      /
-    </li>
-  </ol>
-</nav>
-`;
-
-exports[`Breadcrumb rtl render component should be rendered correctly in RTL direction 1`] = `
+exports[`Breadcrumb > rtl render > component should be rendered correctly in RTL direction 1`] = `
 <nav
   class="sue-breadcrumb sue-breadcrumb-rtl css-var-root"
 >
@@ -48,7 +8,7 @@ exports[`Breadcrumb rtl render component should be rendered correctly in RTL dir
 </nav>
 `;
 
-exports[`Breadcrumb should accept undefined items 1`] = `
+exports[`Breadcrumb > should accept undefined items 1`] = `
 <nav
   class="sue-breadcrumb css-var-root"
 >
@@ -56,25 +16,7 @@ exports[`Breadcrumb should accept undefined items 1`] = `
 </nav>
 `;
 
-exports[`Breadcrumb should allow Breadcrumb.Item is null or undefined 1`] = `
-<nav
-  class="sue-breadcrumb css-var-root"
->
-  <ol>
-    <li
-      class="sue-breadcrumb-item"
-    >
-      <span
-        class="sue-breadcrumb-link"
-      >
-        Home
-      </span>
-    </li>
-  </ol>
-</nav>
-`;
-
-exports[`Breadcrumb should not display Breadcrumb Item when its children is falsy 1`] = `
+exports[`Breadcrumb > should not display Breadcrumb Item when its children is falsy 1`] = `
 <nav
   class="sue-breadcrumb css-var-root"
 >
@@ -107,7 +49,7 @@ exports[`Breadcrumb should not display Breadcrumb Item when its children is fals
 </nav>
 `;
 
-exports[`Breadcrumb should render a menu 1`] = `
+exports[`Breadcrumb > should render a menu 1`] = `
 <nav
   class="sue-breadcrumb css-var-root"
 >
@@ -140,25 +82,23 @@ exports[`Breadcrumb should render a menu 1`] = `
         >
           first
         </a>
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </span>
     </li>
     <li
@@ -187,7 +127,7 @@ exports[`Breadcrumb should render a menu 1`] = `
 </nav>
 `;
 
-exports[`Breadcrumb should render correct 1`] = `
+exports[`Breadcrumb > should render correct 1`] = `
 <nav
   class="sue-breadcrumb css-var-root"
 >
@@ -223,112 +163,7 @@ exports[`Breadcrumb should render correct 1`] = `
 </nav>
 `;
 
-exports[`Breadcrumb should support Breadcrumb.Item default separator 1`] = `
-<nav
-  class="sue-breadcrumb css-var-root"
->
-  <ol>
-    <li
-      class="sue-breadcrumb-item"
-    >
-      <span
-        class="sue-breadcrumb-link"
-      >
-        Location
-      </span>
-    </li>
-    <li
-      aria-hidden="true"
-      class="sue-breadcrumb-separator"
-    >
-      /
-    </li>
-    <span>
-      <li
-        class="sue-breadcrumb-item"
-      >
-        <span
-          class="sue-breadcrumb-link"
-        >
-          Mock Node
-        </span>
-      </li>
-      <li
-        aria-hidden="true"
-        class="sue-breadcrumb-separator"
-      >
-        /
-      </li>
-    </span>
-    <li
-      class="sue-breadcrumb-item"
-    >
-      <span
-        class="sue-breadcrumb-link"
-      >
-        Application Center
-      </span>
-    </li>
-  </ol>
-</nav>
-`;
-
-exports[`Breadcrumb should support React.Fragment and falsy children 1`] = `
-<nav
-  class="sue-breadcrumb css-var-root"
->
-  <ol>
-    <li
-      class="sue-breadcrumb-item"
-    >
-      <span
-        class="sue-breadcrumb-link"
-      >
-        yyy
-      </span>
-    </li>
-    <li
-      aria-hidden="true"
-      class="sue-breadcrumb-separator"
-    >
-      /
-    </li>
-    <li
-      class="sue-breadcrumb-item"
-    >
-      <span
-        class="sue-breadcrumb-link"
-      >
-        yyy
-      </span>
-    </li>
-    <li
-      aria-hidden="true"
-      class="sue-breadcrumb-separator"
-    >
-      /
-    </li>
-    <li
-      class="sue-breadcrumb-item"
-    >
-      <span
-        class="sue-breadcrumb-link"
-      >
-        yyy
-      </span>
-    </li>
-    <li
-      aria-hidden="true"
-      class="sue-breadcrumb-separator"
-    >
-      /
-    </li>
-    0
-  </ol>
-</nav>
-`;
-
-exports[`Breadcrumb should support custom attribute 1`] = `
+exports[`Breadcrumb > should support custom attribute 1`] = `
 <nav
   class="sue-breadcrumb css-var-root"
   data-custom="custom"
@@ -363,7 +198,7 @@ exports[`Breadcrumb should support custom attribute 1`] = `
 </nav>
 `;
 
-exports[`Breadcrumb should support string \`0\` and number \`0\` 1`] = `
+exports[`Breadcrumb > should support string \`0\` and number \`0\` 1`] = `
 <nav
   class="sue-breadcrumb css-var-root"
 >

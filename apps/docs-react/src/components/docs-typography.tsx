@@ -96,11 +96,13 @@ export function DocsLink(props: DocsLinkProps) {
 }
 
 /** Docs-only stand-in for non-exported Typography barrel symbol. */
-const DocsTypography = {
+function DocsTypography(props: HTMLAttributes<HTMLDivElement>) {
+  return <div {...props} />
+}
+
+export default Object.assign(DocsTypography, {
   Text: DocsText,
   Title: DocsTitle,
   Paragraph: DocsParagraph,
   Link: DocsLink,
-}
-
-export default DocsTypography
+})

@@ -1,13 +1,13 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/tooltip/demo/arrow.tsx correctly 1`] = `
-Array [
+[
   <div
     aria-label="segmented control"
     aria-orientation="horizontal"
     class="sue-segmented css-var-test-id"
     role="radiogroup"
-    style="margin-bottom:24px"
+    style="margin-bottom: 24px;"
     tabindex="0"
   >
     <div
@@ -66,11 +66,11 @@ Array [
   >
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-      style="white-space:nowrap"
+      style="white-space: nowrap;"
     >
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-        style="width:80px;margin:4px"
+        style="width: 80px; margin: 4px;"
         type="button"
       >
         <span>
@@ -79,7 +79,7 @@ Array [
       </button>
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-        style="width:80px;margin:4px"
+        style="width: 80px; margin: 4px;"
         type="button"
       >
         <span>
@@ -88,7 +88,7 @@ Array [
       </button>
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-        style="width:80px;margin:4px"
+        style="width: 80px; margin: 4px;"
         type="button"
       >
         <span>
@@ -98,14 +98,14 @@ Array [
     </div>
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
-      style="width:432px"
+      style="width: 432px;"
     >
       <div
         class="sue-flex css-var-test-id sue-flex-align-center sue-flex-vertical"
       >
         <button
           class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-          style="width:80px;margin:4px"
+          style="width: 80px; margin: 4px;"
           type="button"
         >
           <span>
@@ -114,7 +114,7 @@ Array [
         </button>
         <button
           class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-          style="width:80px;margin:4px"
+          style="width: 80px; margin: 4px;"
           type="button"
         >
           <span>
@@ -123,7 +123,7 @@ Array [
         </button>
         <button
           class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-          style="width:80px;margin:4px"
+          style="width: 80px; margin: 4px;"
           type="button"
         >
           <span>
@@ -136,7 +136,7 @@ Array [
       >
         <button
           class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-          style="width:80px;margin:4px"
+          style="width: 80px; margin: 4px;"
           type="button"
         >
           <span>
@@ -145,7 +145,7 @@ Array [
         </button>
         <button
           class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-          style="width:80px;margin:4px"
+          style="width: 80px; margin: 4px;"
           type="button"
         >
           <span>
@@ -154,7 +154,7 @@ Array [
         </button>
         <button
           class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-          style="width:80px;margin:4px"
+          style="width: 80px; margin: 4px;"
           type="button"
         >
           <span>
@@ -165,11 +165,11 @@ Array [
     </div>
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-      style="white-space:nowrap"
+      style="white-space: nowrap;"
     >
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-        style="width:80px;margin:4px"
+        style="width: 80px; margin: 4px;"
         type="button"
       >
         <span>
@@ -178,7 +178,7 @@ Array [
       </button>
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-        style="width:80px;margin:4px"
+        style="width: 80px; margin: 4px;"
         type="button"
       >
         <span>
@@ -187,7 +187,7 @@ Array [
       </button>
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-        style="width:80px;margin:4px"
+        style="width: 80px; margin: 4px;"
         type="button"
       >
         <span>
@@ -199,51 +199,20 @@ Array [
 ]
 `;
 
-exports[`renders components/tooltip/demo/arrow-point-at-center.tsx correctly 1`] = `
-<div
-  class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
->
-  <div
-    class="sue-space-item"
-  >
-    <button
-      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-      type="button"
-    >
-      <span>
-        Align edge
-      </span>
-    </button>
-  </div>
-  <div
-    class="sue-space-item"
-  >
-    <button
-      class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-      type="button"
-    >
-      <span>
-        Arrow points to center
-      </span>
-    </button>
-  </div>
-</div>
-`;
-
 exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx correctly 1`] = `
 <div
-  style="display:flex;flex-direction:column;row-gap:16px"
+  style="display: flex; flex-direction: column; row-gap: 16px;"
 >
   <h5
-    class="sue-typography css-var-test-id"
+    style="margin: 0px;"
   >
     With \`getPopupContainer\`
   </h5>
   <div
-    style="overflow:auto;position:relative;padding:24px;border:1px solid #e9e9e9"
+    style="overflow: auto; position: relative; padding: 24px; border: 1px solid rgb(233, 233, 233);"
   >
     <div
-      style="width:200%;display:flex;flex-direction:column;align-items:center;row-gap:16px"
+      style="width: 200%; display: flex; flex-direction: column; align-items: center; row-gap: 16px;"
     >
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
@@ -264,15 +233,15 @@ exports[`renders components/tooltip/demo/auto-adjust-overflow.tsx correctly 1`] 
     </div>
   </div>
   <h5
-    class="sue-typography css-var-test-id"
+    style="margin: 0px;"
   >
     Without \`getPopupContainer\`
   </h5>
   <div
-    style="overflow:auto;position:relative;padding:24px;border:1px solid #e9e9e9"
+    style="overflow: auto; position: relative; padding: 24px; border: 1px solid rgb(233, 233, 233);"
   >
     <div
-      style="width:200%;display:flex;flex-direction:column;align-items:center;row-gap:16px"
+      style="width: 200%; display: flex; flex-direction: column; align-items: center; row-gap: 16px;"
     >
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
@@ -302,7 +271,7 @@ exports[`renders components/tooltip/demo/basic.tsx correctly 1`] = `
 `;
 
 exports[`renders components/tooltip/demo/colorful.tsx correctly 1`] = `
-Array [
+[
   <div
     class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-start"
     role="separator"
@@ -321,7 +290,7 @@ Array [
   </div>,
   <div
     class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-    style="flex-wrap:wrap"
+    style="flex-wrap: wrap;"
   >
     <div
       class="sue-space-item"
@@ -498,7 +467,7 @@ Array [
   </div>,
   <div
     class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-    style="flex-wrap:wrap"
+    style="flex-wrap: wrap;"
   >
     <div
       class="sue-space-item"
@@ -626,6 +595,7 @@ exports[`renders components/tooltip/demo/disabled-children.tsx correctly 1`] = `
           class="sue-checkbox-input"
           disabled=""
           type="checkbox"
+          value=""
         />
       </span>
     </label>
@@ -641,7 +611,7 @@ exports[`renders components/tooltip/demo/disabled-children.tsx correctly 1`] = `
       >
         <div
           class="sue-select-placeholder"
-          style="visibility:visible"
+          style="visibility: visible;"
         />
         <input
           aria-autocomplete="list"
@@ -660,25 +630,23 @@ exports[`renders components/tooltip/demo/disabled-children.tsx correctly 1`] = `
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
   </div>
@@ -691,11 +659,11 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
 >
   <div
     class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-    style="white-space:nowrap"
+    style="white-space: nowrap;"
   >
     <button
       class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-      style="width:80px;margin:4px"
+      style="width: 80px; margin: 4px;"
       type="button"
     >
       <span>
@@ -704,7 +672,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
     </button>
     <button
       class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-      style="width:80px;margin:4px"
+      style="width: 80px; margin: 4px;"
       type="button"
     >
       <span>
@@ -713,7 +681,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
     </button>
     <button
       class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-      style="width:80px;margin:4px"
+      style="width: 80px; margin: 4px;"
       type="button"
     >
       <span>
@@ -723,14 +691,14 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
   </div>
   <div
     class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between"
-    style="width:432px"
+    style="width: 432px;"
   >
     <div
       class="sue-flex css-var-test-id sue-flex-align-center sue-flex-vertical"
     >
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-        style="width:80px;margin:4px"
+        style="width: 80px; margin: 4px;"
         type="button"
       >
         <span>
@@ -739,7 +707,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
       </button>
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-        style="width:80px;margin:4px"
+        style="width: 80px; margin: 4px;"
         type="button"
       >
         <span>
@@ -748,7 +716,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
       </button>
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-        style="width:80px;margin:4px"
+        style="width: 80px; margin: 4px;"
         type="button"
       >
         <span>
@@ -761,7 +729,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
     >
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-        style="width:80px;margin:4px"
+        style="width: 80px; margin: 4px;"
         type="button"
       >
         <span>
@@ -770,7 +738,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
       </button>
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-        style="width:80px;margin:4px"
+        style="width: 80px; margin: 4px;"
         type="button"
       >
         <span>
@@ -779,7 +747,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
       </button>
       <button
         class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-        style="width:80px;margin:4px"
+        style="width: 80px; margin: 4px;"
         type="button"
       >
         <span>
@@ -790,11 +758,11 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
   </div>
   <div
     class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center"
-    style="white-space:nowrap"
+    style="white-space: nowrap;"
   >
     <button
       class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-      style="width:80px;margin:4px"
+      style="width: 80px; margin: 4px;"
       type="button"
     >
       <span>
@@ -803,7 +771,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
     </button>
     <button
       class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-      style="width:80px;margin:4px"
+      style="width: 80px; margin: 4px;"
       type="button"
     >
       <span>
@@ -812,7 +780,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
     </button>
     <button
       class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-      style="width:80px;margin:4px"
+      style="width: 80px; margin: 4px;"
       type="button"
     >
       <span>
@@ -824,7 +792,7 @@ exports[`renders components/tooltip/demo/placement.tsx correctly 1`] = `
 `;
 
 exports[`renders components/tooltip/demo/render-panel.tsx correctly 1`] = `
-Array [
+[
   <div
     class="sue-tooltip-css-var css-var-test-id sue-tooltip sue-tooltip-pure sue-tooltip-placement-top sue-tooltip-pink"
   >
@@ -840,7 +808,7 @@ Array [
   </div>,
   <div
     class="sue-tooltip-css-var css-var-test-id sue-tooltip sue-tooltip-pure sue-tooltip-placement-top"
-    style="--sue-tooltip-arrow-background-color:#f50"
+    style="--sue-tooltip-arrow-background-color: #f50;"
   >
     <div
       class="sue-tooltip-arrow"
@@ -848,7 +816,7 @@ Array [
     <div
       class="sue-tooltip-container"
       role="tooltip"
-      style="background:#f50;--sue-tooltip-overlay-color:#FFF"
+      style="background: rgb(255, 85, 0); --sue-tooltip-overlay-color: #FFF;"
     >
       Hello, Customize Color Pure Panel!
     </div>
@@ -862,7 +830,7 @@ Array [
     <div
       class="sue-tooltip-container"
       role="tooltip"
-      style="width:200px"
+      style="width: 200px;"
     >
       Hello, Pure Panel!
     </div>

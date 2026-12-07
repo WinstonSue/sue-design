@@ -1,3 +1,8 @@
-import demoTest from '../../../tests/shared/demoTest';
+import demoTest, { rootPropsTest } from '../../../tests/shared/demoTest';
 
-demoTest('upload', { skip: ['crop-image.tsx'] });
+demoTest('upload', { skip: ['crop-image.tsx'], testRootProps: false });
+
+rootPropsTest('upload', undefined, {
+  props: { children: 'Choose file' },
+  findStyleElement: (root) => root.querySelector<HTMLElement>('.sue-upload-select'),
+});

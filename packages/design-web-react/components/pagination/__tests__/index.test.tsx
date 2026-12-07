@@ -29,8 +29,14 @@ describe('Pagination', () => {
   });
 
   it('should automatically be small when size is not specified', async () => {
-    const { container } = render(<Pagination responsive />);
-    expect(container.querySelector('ul')?.className.includes('sue-pagination-mini')).toBe(true);
+    const { innerWidth, innerHeight } = window;
+    window.resizeTo(575, innerHeight);
+    try {
+      const { container } = render(<Pagination responsive />);
+      expect(container.querySelector('ul')).toHaveClass('sue-pagination-mini');
+    } finally {
+      window.resizeTo(innerWidth, innerHeight);
+    }
   });
 
   it('should onChange called when pageSize change', () => {

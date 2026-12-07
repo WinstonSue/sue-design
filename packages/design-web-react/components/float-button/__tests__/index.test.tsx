@@ -21,7 +21,7 @@ describe('FloatButton', () => {
     const target = '_blank';
     const { container } = render(<FloatButton href={url} target={target} />);
     expect(container.querySelector('a')).toBeTruthy();
-    expect(container.querySelector('a')?.href).toBe(url);
+    expect(container.querySelector('a')).toHaveAttribute('href', url);
     expect(container.querySelector('a')?.target).toBe(target);
   });
   it('support type', () => {

@@ -13,10 +13,14 @@ describe('Descriptions', () => {
   mountTest(Descriptions);
 
   const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
+  const defaultWidth = window.innerWidth;
 
   afterEach(() => {
     MockDate.reset();
     errorSpy.mockReset();
+    if (window.innerWidth !== defaultWidth) {
+      window.resizeTo(defaultWidth, window.innerHeight);
+    }
   });
 
   afterAll(() => {
@@ -24,6 +28,7 @@ describe('Descriptions', () => {
   });
 
   it('when max-width: 575px, column=1', () => {
+    window.resizeTo(575, window.innerHeight);
     const wrapper = render(
       <Descriptions>
         <Descriptions.Item label="Product">Cloud Database</Descriptions.Item>
@@ -39,6 +44,7 @@ describe('Descriptions', () => {
   });
 
   it('when max-width: 575px, column=2', () => {
+    window.resizeTo(575, window.innerHeight);
     const wrapper = render(
       <Descriptions column={{ xs: 2 }}>
         <Descriptions.Item label="Product">Cloud Database</Descriptions.Item>
@@ -52,6 +58,7 @@ describe('Descriptions', () => {
   });
 
   it('when max-width: 575px, column=2, span=2', () => {
+    window.resizeTo(575, window.innerHeight);
     const { container } = render(
       <Descriptions
         column={{ xs: 2 }}
@@ -132,6 +139,7 @@ describe('Descriptions', () => {
   });
 
   it('when typeof column is object', () => {
+    window.resizeTo(575, window.innerHeight);
     const wrapper = render(
       <Descriptions column={{ xs: 8, sm: 16, md: 24 }}>
         <Descriptions.Item label="Product">Cloud Database</Descriptions.Item>

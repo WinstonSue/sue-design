@@ -1,5 +1,5 @@
 import type { ChangeEventHandler } from 'react';
-import React, { version as ReactVersion, useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Bell } from 'lucide-react';
 import { createCache, extractStyle, StyleProvider } from '@ant-design/cssinjs';
 import { clsx } from 'clsx';
@@ -1952,14 +1952,14 @@ describe('Form', () => {
     render(
       <Modal open>
         <Form>
-          <Form.Item help="This is a help message">
+          <Form.Item help="This is a help message" style={{ marginBottom: 24 }}>
             <Input />
           </Form.Item>
         </Form>
       </Modal>,
     );
 
-    expect(document.querySelector('.sue-form-item-margin-offset')).toBeTruthy();
+    expect(document.querySelector('.sue-form-item-margin-offset')).toHaveStyle({ marginBottom: '-24px' });
   });
 
   it('Form.Item.useStatus should work', async () => {
@@ -2367,28 +2367,12 @@ describe('Form', () => {
     render(<App />);
     await waitFakeTimer();
 
-    // initial validate
-    const initTriggerTime = ReactVersion.startsWith('18') || ReactVersion.startsWith('19') ? 2 : 1;
-    expect(onChange).toHaveBeenCalledTimes(initTriggerTime);
-    let idx = 1;
-    expect(onChange).toHaveBeenNthCalledWith(idx++, '');
-    if (initTriggerTime === 2) {
-      expect(onChange).toHaveBeenNthCalledWith(idx++, '');
+    expect(onChange).toHaveBeenLastCalledWith('');
+    for (const [value, status] of [['1', 'error'], ['11', 'error'], ['111', 'success']]) {
+      onChange.mockClear();
+      await changeValue(0, value);
+      expect(onChange.mock.calls).toEqual([['validating'], [status]]);
     }
-
-    // change trigger
-    await changeValue(0, '1');
-    expect(onChange).toHaveBeenCalledTimes(initTriggerTime + 2);
-    expect(onChange).toHaveBeenNthCalledWith(idx++, 'validating');
-    expect(onChange).toHaveBeenNthCalledWith(idx++, 'error');
-    await changeValue(0, '11');
-    expect(onChange).toHaveBeenCalledTimes(initTriggerTime + 4);
-    expect(onChange).toHaveBeenNthCalledWith(idx++, 'validating');
-    expect(onChange).toHaveBeenNthCalledWith(idx++, 'error');
-    await changeValue(0, '111');
-    expect(onChange).toHaveBeenCalledTimes(initTriggerTime + 6);
-    expect(onChange).toHaveBeenNthCalledWith(idx++, 'validating');
-    expect(onChange).toHaveBeenNthCalledWith(idx++, 'success');
   });
 
   describe('requiredMark', () => {

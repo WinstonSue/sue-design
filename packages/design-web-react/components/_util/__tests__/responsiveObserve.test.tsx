@@ -5,6 +5,8 @@ import useResponsiveObserver from '../responsiveObserver';
 
 describe('Test ResponsiveObserve', () => {
   it('test ResponsiveObserve subscribe and unsubscribe', () => {
+    const { innerWidth, innerHeight } = window;
+    window.resizeTo(500, innerHeight);
     const responsiveRef = React.createRef<ReturnType<typeof useResponsiveObserver>>();
     const Demo: React.FC = () => {
       const responsiveObserver = useResponsiveObserver();
@@ -14,16 +16,18 @@ describe('Test ResponsiveObserve', () => {
     };
     render(<Demo />);
     const subscribeFunc = jest.fn();
-    const instance = responsiveRef.current;
-    const token = instance?.subscribe(subscribeFunc);
-    expect(instance?.matchHandlers[instance?.responsiveMap.xs].mql.matches).toBeTruthy();
-    expect(subscribeFunc).toHaveBeenCalledTimes(1);
-    if (token !== undefined) {
-      instance?.unsubscribe(token);
+    const instance = responsiveRef.current!;
+    const token = instance.subscribe(subscribeFunc);
+    const { mql, listener } = instance.matchHandlers[instance.responsiveMap.xs];
+    try {
+      expect(mql.matches).toBe(true);
+      expect(subscribeFunc).toHaveBeenCalledTimes(1);
+      expect(subscribeFunc).toHaveBeenCalledWith(expect.objectContaining({ xs: true }));
+    } finally {
+      instance.unsubscribe(token);
+      window.resizeTo(innerWidth, innerHeight);
     }
-    expect(
-      instance?.matchHandlers[instance?.responsiveMap.xs].mql?.removeEventListener,
-    ).toHaveBeenCalled();
+    expect(mql.removeEventListener).toHaveBeenCalledWith('change', listener);
   });
 
   it('should notify subscribers when dispatch is called', () => {

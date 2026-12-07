@@ -42,65 +42,9 @@ exports[`Tooltip > support arrow props by default 1`] = `
   >
     target
   </div>
-</div>
-`;
-
-exports[`Tooltip > support arrow props pass false to hide arrow 1`] = `
-<div>
-  <div
-    aria-describedby="test-id"
-    class="target sue-tooltip-open"
-  >
-    target
-  </div>
-</div>
-`;
-
-exports[`Tooltip rtl render component should be rendered correctly in RTL direction 1`] = `<span />`;
-
-exports[`Tooltip should hide when mouse leave antd disabled component Button 1`] = `
-<button
-  class="sue-btn css-var-root sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-  disabled=""
-  type="button"
-/>
-`;
-
-exports[`Tooltip should hide when mouse leave antd disabled component Switch 1`] = `
-<button
-  aria-checked="false"
-  class="sue-switch css-var-root sue-switch-disabled"
-  disabled=""
-  role="switch"
-  type="button"
->
-  <div
-    class="sue-switch-handle"
-  />
-  <span
-    class="sue-switch-inner"
-  >
-    <span
-      class="sue-switch-inner-checked"
-    />
-    <span
-      class="sue-switch-inner-unchecked"
-    />
-  </span>
-</button>
-`;
-
-exports[`Tooltip support arrow props by default 1`] = `
-<div>
-  <div
-    aria-describedby="test-id"
-    class="target sue-tooltip-open"
-  >
-    target
-  </div>
   <div
     class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-root sue-tooltip-placement-top"
-    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
+    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1100;"
   >
     <div
       class="sue-tooltip-arrow"
@@ -119,7 +63,7 @@ exports[`Tooltip support arrow props by default 1`] = `
 </div>
 `;
 
-exports[`Tooltip support arrow props pass false to hide arrow 1`] = `
+exports[`Tooltip > support arrow props pass false to hide arrow 1`] = `
 <div>
   <div
     aria-describedby="test-id"
@@ -129,7 +73,7 @@ exports[`Tooltip support arrow props pass false to hide arrow 1`] = `
   </div>
   <div
     class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-root sue-tooltip-placement-top"
-    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
+    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1100;"
   >
     <div
       class="sue-tooltip-container"

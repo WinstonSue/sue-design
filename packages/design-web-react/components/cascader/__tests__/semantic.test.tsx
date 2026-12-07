@@ -67,7 +67,7 @@ describe('Cascader.Semantic', () => {
       },
     };
 
-    const { container } = render(
+    const { baseElement, container } = render(
       <Cascader
         open
         options={options}
@@ -83,11 +83,11 @@ describe('Cascader.Semantic', () => {
     expect(container.querySelector(`.${classNames.prefix}`)).toHaveStyle(styles.prefix);
     expect(container.querySelector(`.${classNames.suffix}`)).toHaveStyle(styles.suffix);
     expect(container.querySelector(`.${classNames.input}`)).toHaveStyle(styles.input);
-    expect(container.querySelector(`.${classNames.popup.list}`)).toHaveStyle(styles.popup.list);
-    expect(container.querySelector(`.${classNames.popup.listItem}`)).toHaveStyle(
+    expect(baseElement.querySelector(`.${classNames.popup.list}`)).toHaveStyle(styles.popup.list);
+    expect(baseElement.querySelector(`.${classNames.popup.listItem}`)).toHaveStyle(
       styles.popup.listItem,
     );
-    expect(container.querySelector(`.${classNames.popup.root}`)).toHaveStyle(styles.popup.root);
+    expect(baseElement.querySelector(`.${classNames.popup.root}`)).toHaveStyle(styles.popup.root);
   });
 
   it('support placeholder classNames and styles', () => {
@@ -143,7 +143,7 @@ describe('Cascader.Semantic', () => {
       },
     };
 
-    const { container } = render(
+    const { baseElement, container } = render(
       <Cascader
         multiple
         open
@@ -167,11 +167,11 @@ describe('Cascader.Semantic', () => {
     expect(container.querySelector(`.${classNames.item}`)).toHaveStyle(styles.item);
     expect(container.querySelector(`.${classNames.itemContent}`)).toHaveStyle(styles.itemContent);
     expect(container.querySelector(`.${classNames.itemRemove}`)).toHaveStyle(styles.itemRemove);
-    expect(container.querySelector(`.${classNames.popup.list}`)).toHaveStyle(styles.popup.list);
-    expect(container.querySelector(`.${classNames.popup.listItem}`)).toHaveStyle(
+    expect(baseElement.querySelector(`.${classNames.popup.list}`)).toHaveStyle(styles.popup.list);
+    expect(baseElement.querySelector(`.${classNames.popup.listItem}`)).toHaveStyle(
       styles.popup.listItem,
     );
-    expect(container.querySelector(`.${classNames.popup.root}`)).toHaveStyle(styles.popup.root);
+    expect(baseElement.querySelector(`.${classNames.popup.root}`)).toHaveStyle(styles.popup.root);
   });
 
   it('should support function-based classNames and styles', () => {

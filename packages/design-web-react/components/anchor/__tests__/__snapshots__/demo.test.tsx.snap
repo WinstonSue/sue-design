@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/anchor/demo/basic.tsx correctly 1`] = `
 <div
@@ -9,15 +9,15 @@ exports[`renders components/anchor/demo/basic.tsx correctly 1`] = `
   >
     <div
       id="part-1"
-      style="height:100vh;background:rgba(255,0,0,0.02)"
+      style="height: 100vh; background: rgba(255, 0, 0, 0.02);"
     />
     <div
       id="part-2"
-      style="height:100vh;background:rgba(0,255,0,0.02)"
+      style="height: 100vh; background: rgba(0, 255, 0, 0.02);"
     />
     <div
       id="part-3"
-      style="height:100vh;background:rgba(0,0,255,0.02)"
+      style="height: 100vh; background: rgba(0, 0, 255, 0.02);"
     />
   </div>
   <div
@@ -31,99 +31,20 @@ exports[`renders components/anchor/demo/basic.tsx correctly 1`] = `
       >
         <div
           class="css-var-test-id sue-anchor-css-var sue-anchor-wrapper"
-          style="max-height:100vh"
+          style="max-height: 100vh;"
         >
           <div
             class="sue-anchor"
           >
             <span
-              class="sue-anchor-ink"
+              class="sue-anchor-ink sue-anchor-ink-visible"
+              style="top: 0px; height: 0px;"
             />
             <div
-              class="sue-anchor-link"
+              class="sue-anchor-link sue-anchor-link-active"
             >
               <a
-                class="sue-anchor-link-title"
-                href="#part-1"
-                title="Part 1"
-              >
-                Part 1
-              </a>
-            </div>
-            <div
-              class="sue-anchor-link"
-            >
-              <a
-                class="sue-anchor-link-title"
-                href="#part-2"
-                title="Part 2"
-              >
-                Part 2
-              </a>
-            </div>
-            <div
-              class="sue-anchor-link"
-            >
-              <a
-                class="sue-anchor-link-title"
-                href="#part-3"
-                title="Part 3"
-              >
-                Part 3
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/anchor/demo/component-token.tsx correctly 1`] = `
-<div
-  class="sue-row css-var-test-id"
->
-  <div
-    class="sue-col sue-col-16 css-var-test-id"
-  >
-    <div
-      id="part-1"
-      style="height:100vh;background:rgba(255,0,0,0.02)"
-    />
-    <div
-      id="part-2"
-      style="height:100vh;background:rgba(0,255,0,0.02)"
-    />
-    <div
-      id="part-3"
-      style="height:100vh;background:rgba(0,0,255,0.02)"
-    />
-  </div>
-  <div
-    class="sue-col sue-col-8 css-var-test-id"
-  >
-    <div
-      class=""
-    >
-      <div
-        class=""
-      >
-        <div
-          class="css-var-test-id sue-anchor-css-var sue-anchor-wrapper"
-          style="max-height:100vh"
-        >
-          <div
-            class="sue-anchor"
-          >
-            <span
-              class="sue-anchor-ink"
-            />
-            <div
-              class="sue-anchor-link"
-            >
-              <a
-                class="sue-anchor-link-title"
+                class="sue-anchor-link-title sue-anchor-link-title-active"
                 href="#part-1"
                 title="Part 1"
               >
@@ -163,13 +84,14 @@ exports[`renders components/anchor/demo/component-token.tsx correctly 1`] = `
 exports[`renders components/anchor/demo/customizeHighlight.tsx correctly 1`] = `
 <div
   class="css-var-test-id sue-anchor-css-var sue-anchor-wrapper"
-  style="max-height:100vh"
+  style="max-height: 100vh;"
 >
   <div
     class="sue-anchor sue-anchor-fixed"
   >
     <span
-      class="sue-anchor-ink"
+      class="sue-anchor-ink sue-anchor-ink-visible"
+      style="top: 0px; height: 0px;"
     />
     <div
       class="sue-anchor-link"
@@ -183,10 +105,10 @@ exports[`renders components/anchor/demo/customizeHighlight.tsx correctly 1`] = `
       </a>
     </div>
     <div
-      class="sue-anchor-link"
+      class="sue-anchor-link sue-anchor-link-active"
     >
       <a
-        class="sue-anchor-link-title"
+        class="sue-anchor-link-title sue-anchor-link-title-active"
         href="#anchor-demo-static"
         title="Static demo"
       >
@@ -231,9 +153,9 @@ exports[`renders components/anchor/demo/customizeHighlight.tsx correctly 1`] = `
 `;
 
 exports[`renders components/anchor/demo/horizontal.tsx correctly 1`] = `
-Array [
+[
   <div
-    style="padding:20px"
+    style="padding: 20px;"
   >
     <div
       class=""
@@ -243,19 +165,20 @@ Array [
       >
         <div
           class="css-var-test-id sue-anchor-css-var sue-anchor-wrapper sue-anchor-wrapper-horizontal"
-          style="max-height:100vh"
+          style="max-height: 100vh;"
         >
           <div
             class="sue-anchor"
           >
             <span
-              class="sue-anchor-ink"
+              class="sue-anchor-ink sue-anchor-ink-visible"
+              style="left: 0px; width: 0px;"
             />
             <div
-              class="sue-anchor-link"
+              class="sue-anchor-link sue-anchor-link-active"
             >
               <a
-                class="sue-anchor-link-title"
+                class="sue-anchor-link-title sue-anchor-link-title-active"
                 href="#part-1"
                 title="Part 1"
               >
@@ -292,94 +215,24 @@ Array [
   <div>
     <div
       id="part-1"
-      style="width:100vw;height:100vh;text-align:center;background:rgba(0,255,0,0.02)"
+      style="width: 100vw; height: 100vh; text-align: center; background: rgba(0, 255, 0, 0.02);"
     />
     <div
       id="part-2"
-      style="width:100vw;height:100vh;text-align:center;background:rgba(0,0,255,0.02)"
+      style="width: 100vw; height: 100vh; text-align: center; background: rgba(0, 0, 255, 0.02);"
     />
     <div
       id="part-3"
-      style="width:100vw;height:100vh;text-align:center;background:#FFFBE9"
+      style="width: 100vw; height: 100vh; text-align: center; background: rgb(255, 251, 233);"
     />
   </div>,
 ]
 `;
 
-exports[`renders components/anchor/demo/legacy-anchor.tsx correctly 1`] = `
-<div
-  class="css-var-test-id sue-anchor-css-var sue-anchor-wrapper"
-  style="max-height:100vh"
->
-  <div
-    class="sue-anchor sue-anchor-fixed"
-  >
-    <span
-      class="sue-anchor-ink"
-    />
-    <div
-      class="sue-anchor-link"
-    >
-      <a
-        class="sue-anchor-link-title"
-        href="#anchor-demo-basic"
-        title="Basic demo"
-      >
-        Basic demo
-      </a>
-    </div>
-    <div
-      class="sue-anchor-link"
-    >
-      <a
-        class="sue-anchor-link-title"
-        href="#anchor-demo-static"
-        title="Static demo"
-      >
-        Static demo
-      </a>
-    </div>
-    <div
-      class="sue-anchor-link"
-    >
-      <a
-        class="sue-anchor-link-title"
-        href="#api"
-        title="API"
-      >
-        API
-      </a>
-      <div
-        class="sue-anchor-link"
-      >
-        <a
-          class="sue-anchor-link-title"
-          href="#anchor-props"
-          title="Anchor Props"
-        >
-          Anchor Props
-        </a>
-      </div>
-      <div
-        class="sue-anchor-link"
-      >
-        <a
-          class="sue-anchor-link-title"
-          href="#link-props"
-          title="Link Props"
-        >
-          Link Props
-        </a>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
 exports[`renders components/anchor/demo/onChange.tsx correctly 1`] = `
 <div
   class="css-var-test-id sue-anchor-css-var sue-anchor-wrapper"
-  style="max-height:100vh"
+  style="max-height: 100vh;"
 >
   <div
     class="sue-anchor sue-anchor-fixed"
@@ -449,7 +302,7 @@ exports[`renders components/anchor/demo/onChange.tsx correctly 1`] = `
 exports[`renders components/anchor/demo/onClick.tsx correctly 1`] = `
 <div
   class="css-var-test-id sue-anchor-css-var sue-anchor-wrapper"
-  style="max-height:100vh"
+  style="max-height: 100vh;"
 >
   <div
     class="sue-anchor sue-anchor-fixed"
@@ -525,15 +378,15 @@ exports[`renders components/anchor/demo/replace.tsx correctly 1`] = `
   >
     <div
       id="part-1"
-      style="height:100vh;background:rgba(255,0,0,0.02)"
+      style="height: 100vh; background: rgba(255, 0, 0, 0.02);"
     />
     <div
       id="part-2"
-      style="height:100vh;background:rgba(0,255,0,0.02)"
+      style="height: 100vh; background: rgba(0, 255, 0, 0.02);"
     />
     <div
       id="part-3"
-      style="height:100vh;background:rgba(0,0,255,0.02)"
+      style="height: 100vh; background: rgba(0, 0, 255, 0.02);"
     />
   </div>
   <div
@@ -547,19 +400,20 @@ exports[`renders components/anchor/demo/replace.tsx correctly 1`] = `
       >
         <div
           class="css-var-test-id sue-anchor-css-var sue-anchor-wrapper"
-          style="max-height:100vh"
+          style="max-height: 100vh;"
         >
           <div
             class="sue-anchor"
           >
             <span
-              class="sue-anchor-ink"
+              class="sue-anchor-ink sue-anchor-ink-visible"
+              style="top: 0px; height: 0px;"
             />
             <div
-              class="sue-anchor-link"
+              class="sue-anchor-link sue-anchor-link-active"
             >
               <a
-                class="sue-anchor-link-title"
+                class="sue-anchor-link-title sue-anchor-link-title-active"
                 href="#part-1"
                 title="Part 1"
               >
@@ -599,7 +453,7 @@ exports[`renders components/anchor/demo/replace.tsx correctly 1`] = `
 exports[`renders components/anchor/demo/static.tsx correctly 1`] = `
 <div
   class="css-var-test-id sue-anchor-css-var sue-anchor-wrapper"
-  style="max-height:100vh"
+  style="max-height: 100vh;"
 >
   <div
     class="sue-anchor sue-anchor-fixed"
@@ -675,15 +529,15 @@ exports[`renders components/anchor/demo/style-class.tsx correctly 1`] = `
   >
     <div
       id="part-1"
-      style="height:100vh;background:rgba(255,0,0,0.08)"
+      style="height: 100vh; background: rgba(255, 0, 0, 0.08);"
     />
     <div
       id="part-2"
-      style="height:100vh;background:rgba(0,255,0,0.08)"
+      style="height: 100vh; background: rgba(0, 255, 0, 0.08);"
     />
     <div
       id="part-3"
-      style="height:100vh;background:rgba(0,0,255,0.08)"
+      style="height: 100vh; background: rgba(0, 0, 255, 0.08);"
     />
   </div>
   <div
@@ -697,19 +551,20 @@ exports[`renders components/anchor/demo/style-class.tsx correctly 1`] = `
       >
         <div
           class="css-var-test-id sue-anchor-css-var sue-anchor-wrapper demo-anchor-root"
-          style="max-height:100vh;background-color:rgba(255,251,230,0.5);height:100vh"
+          style="max-height: 100vh; background-color: rgba(255, 251, 230, 0.5); height: 100vh;"
         >
           <div
             class="sue-anchor"
           >
             <span
-              class="sue-anchor-ink demo-anchor-indicator"
+              class="sue-anchor-ink demo-anchor-indicator sue-anchor-ink-visible"
+              style="top: 0px; height: 0px;"
             />
             <div
-              class="sue-anchor-link demo-anchor-item"
+              class="sue-anchor-link demo-anchor-item sue-anchor-link-active"
             >
               <a
-                class="sue-anchor-link-title demo-anchor-title"
+                class="sue-anchor-link-title demo-anchor-title sue-anchor-link-title-active"
                 href="#part-1"
                 title="Part 1"
               >
@@ -756,19 +611,19 @@ exports[`renders components/anchor/demo/targetOffset.tsx correctly 1`] = `
     >
       <div
         id="part-1"
-        style="height:100vh;background:rgba(255,0,0,0.02);margin-top:30vh"
+        style="height: 100vh; background: rgba(255, 0, 0, 0.02); margin-top: 30vh;"
       >
         Part 1
       </div>
       <div
         id="part-2"
-        style="height:100vh;background:rgba(0,255,0,0.02)"
+        style="height: 100vh; background: rgba(0, 255, 0, 0.02);"
       >
         Part 2
       </div>
       <div
         id="part-3"
-        style="height:100vh;background:rgba(0,0,255,0.02)"
+        style="height: 100vh; background: rgba(0, 0, 255, 0.02);"
       >
         Part 3
       </div>
@@ -784,19 +639,20 @@ exports[`renders components/anchor/demo/targetOffset.tsx correctly 1`] = `
         >
           <div
             class="css-var-test-id sue-anchor-css-var sue-anchor-wrapper"
-            style="max-height:100vh"
+            style="max-height: 100vh;"
           >
             <div
               class="sue-anchor"
             >
               <span
-                class="sue-anchor-ink"
+                class="sue-anchor-ink sue-anchor-ink-visible"
+                style="top: 0px; height: 0px;"
               />
               <div
-                class="sue-anchor-link"
+                class="sue-anchor-link sue-anchor-link-active"
               >
                 <a
-                  class="sue-anchor-link-title"
+                  class="sue-anchor-link-title sue-anchor-link-title-active"
                   href="#part-1"
                   title="Part 1"
                 >
@@ -832,109 +688,7 @@ exports[`renders components/anchor/demo/targetOffset.tsx correctly 1`] = `
     </div>
   </div>
   <div
-    style="height:30vh;background-color:rgba(0, 0, 0, 0.85);position:fixed;top:0;inset-inline-start:0;width:75%;color:#fff"
-  >
-    <div>
-      Fixed Top Block
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/anchor/demo/targetOffset-per-link.tsx correctly 1`] = `
-<div
-  class="sue-row css-var-test-id"
->
-  <div
-    class="sue-col sue-col-18 css-var-test-id"
-  >
-    <div
-      id="part-1"
-      style="height:100vh;background:rgba(255,0,0,0.2)"
-    />
-    <div
-      id="part-2"
-      style="height:100vh;background:rgba(0,255,0,0.2)"
-    />
-    <div
-      id="part-3"
-      style="height:100vh;background:rgba(0, 0, 255, 0.2)"
-    />
-    <div
-      id="part-4"
-      style="height:100vh;background:rgba(0, 255, 229, 0.2)"
-    />
-  </div>
-  <div
-    class="sue-col sue-col-6 css-var-test-id"
-  >
-    <div
-      class=""
-    >
-      <div
-        class=""
-      >
-        <div
-          class="css-var-test-id sue-anchor-css-var sue-anchor-wrapper"
-          style="max-height:100vh"
-        >
-          <div
-            class="sue-anchor"
-          >
-            <span
-              class="sue-anchor-ink"
-            />
-            <div
-              class="sue-anchor-link"
-            >
-              <a
-                class="sue-anchor-link-title"
-                href="#part-1"
-                title="Part 1"
-              >
-                Part 1
-              </a>
-            </div>
-            <div
-              class="sue-anchor-link"
-            >
-              <a
-                class="sue-anchor-link-title"
-                href="#part-2"
-                title="Part 2 (uses link targetOffset: 50)"
-              >
-                Part 2 (uses link targetOffset: 50)
-              </a>
-            </div>
-            <div
-              class="sue-anchor-link"
-            >
-              <a
-                class="sue-anchor-link-title"
-                href="#part-3"
-                title="Part 3 (uses link targetOffset: 50)"
-              >
-                Part 3 (uses link targetOffset: 50)
-              </a>
-            </div>
-            <div
-              class="sue-anchor-link"
-            >
-              <a
-                class="sue-anchor-link-title"
-                href="#part-4"
-                title="Part 4 (uses global targetOffset: 20)"
-              >
-                Part 4 (uses global targetOffset: 20)
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    style="height:20px;background-color:rgba(0, 0, 0, 0.85);position:fixed;top:0;inset-inline-start:0;width:75%;color:#fff"
+    style="height: 30vh; background-color: rgba(0, 0, 0, 0.85); position: fixed; top: 0px; inset-inline-start: 0; width: 75%; color: rgb(255, 255, 255);"
   >
     <div>
       Fixed Top Block

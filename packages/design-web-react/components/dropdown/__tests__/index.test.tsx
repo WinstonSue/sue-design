@@ -109,19 +109,13 @@ describe('Dropdown', () => {
     jest.useRealTimers();
   });
 
-  it('should support top and bottom placement', () => {
+  it.each(['top', 'bottom'] as const)('should support %s placement', (placement) => {
     render(
-      <div>
-        <Dropdown menu={{ items }} placement="bottom">
-          <button type="button">bottom</button>
-        </Dropdown>
-        <Dropdown menu={{ items }} placement="top">
-          <button type="button">top</button>
-        </Dropdown>
-      </div>,
+      <Dropdown menu={{ items }} open placement={placement}>
+        <button type="button">dropdown</button>
+      </Dropdown>,
     );
-    expect(document.querySelector('.sue-dropdown-placement-bottom')).toBeTruthy();
-    expect(document.querySelector('.sue-dropdown-placement-top')).toBeTruthy();
+    expect(document.querySelector(`.sue-dropdown-placement-${placement}`)).toBeInTheDocument();
   });
 
   it.each([

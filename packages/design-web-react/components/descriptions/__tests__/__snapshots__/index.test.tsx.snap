@@ -8,204 +8,13 @@ exports[`Descriptions > Descriptions support colon 1`] = `
     class="sue-descriptions-view"
   >
     <table>
-      <tbody />
-    </table>
-  </div>
-</div>
-`;
-
-exports[`Descriptions > Descriptions support style 1`] = `
-<div
-  class="sue-descriptions css-var-root"
-  style="background-color: rgb(232, 232, 232);"
->
-  <div
-    class="sue-descriptions-view"
-  >
-    <table>
-      <tbody />
-    </table>
-  </div>
-</div>
-`;
-
-exports[`Descriptions > Descriptions.Item support className 1`] = `
-<div
-  class="sue-descriptions css-var-root"
->
-  <div
-    class="sue-descriptions-view"
-  >
-    <table>
-      <tbody />
-    </table>
-  </div>
-</div>
-`;
-
-exports[`Descriptions > column is number 1`] = `
-<div
-  class="sue-descriptions css-var-root"
->
-  <div
-    class="sue-descriptions-view"
-  >
-    <table>
-      <tbody />
-    </table>
-  </div>
-</div>
-`;
-
-exports[`Descriptions > number 0 should render correct 1`] = `
-<div
-  class="sue-descriptions css-var-root"
->
-  <div
-    class="sue-descriptions-view"
-  >
-    <table>
-      <tbody />
-    </table>
-  </div>
-</div>
-`;
-
-exports[`Descriptions > should items work 1`] = `
-<div>
-  <div
-    class="sue-descriptions css-var-root"
-  >
-    <div
-      class="sue-descriptions-view"
-    >
-      <table>
-        <tbody>
-          <tr
-            class="sue-descriptions-row"
-          >
-            <td
-              class="sue-descriptions-item"
-              colspan="1"
-            >
-              <div
-                class="sue-descriptions-item-container"
-              >
-                <span
-                  class="sue-descriptions-item-label"
-                >
-                  UserName
-                </span>
-                <span
-                  class="sue-descriptions-item-content"
-                >
-                  Zhou Maomao
-                </span>
-              </div>
-            </td>
-            <td
-              class="sue-descriptions-item"
-              colspan="1"
-            >
-              <div
-                class="sue-descriptions-item-container"
-              >
-                <span
-                  class="sue-descriptions-item-label"
-                >
-                  Telephone
-                </span>
-                <span
-                  class="sue-descriptions-item-content"
-                >
-                  1810000000
-                </span>
-              </div>
-            </td>
-            <td
-              class="sue-descriptions-item"
-              colspan="1"
-            >
-              <div
-                class="sue-descriptions-item-container"
-              >
-                <span
-                  class="sue-descriptions-item-label"
-                >
-                  Live
-                </span>
-                <span
-                  class="sue-descriptions-item-content"
-                >
-                  Hangzhou, Zhejiang
-                </span>
-              </div>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`Descriptions > should work with React Fragment 1`] = `
-<div
-  class="sue-descriptions css-var-root"
->
-  <div
-    class="sue-descriptions-view"
-  >
-    <table>
-      <tbody />
-    </table>
-  </div>
-</div>
-`;
-
-exports[`Descriptions > vertical layout 1`] = `
-<div
-  class="sue-descriptions css-var-root"
->
-  <div
-    class="sue-descriptions-view"
-  >
-    <table>
-      <tbody />
-    </table>
-  </div>
-</div>
-`;
-
-exports[`Descriptions > when item is rendered conditionally 1`] = `
-<div
-  class="sue-descriptions css-var-root"
->
-  <div
-    class="sue-descriptions-view"
-  >
-    <table>
-      <tbody />
-    </table>
-  </div>
-</div>
-`;
-
-exports[`Descriptions Descriptions support colon 1`] = `
-<div
-  class="sue-descriptions css-var-root"
->
-  <div
-    class="sue-descriptions-view"
-  >
-    <table>
       <tbody>
         <tr
           class="sue-descriptions-row"
         >
           <td
             class="sue-descriptions-item"
-            colspan="1"
+            colspan="3"
           >
             <div
               class="sue-descriptions-item-container"
@@ -229,7 +38,7 @@ exports[`Descriptions Descriptions support colon 1`] = `
 </div>
 `;
 
-exports[`Descriptions Descriptions support style 1`] = `
+exports[`Descriptions > Descriptions support style 1`] = `
 <div
   class="sue-descriptions css-var-root"
   style="background-color: rgb(232, 232, 232);"
@@ -244,7 +53,7 @@ exports[`Descriptions Descriptions support style 1`] = `
         >
           <td
             class="sue-descriptions-item"
-            colspan="1"
+            colspan="3"
           >
             <div
               class="sue-descriptions-item-container"
@@ -263,7 +72,7 @@ exports[`Descriptions Descriptions support style 1`] = `
 </div>
 `;
 
-exports[`Descriptions Descriptions.Item support className 1`] = `
+exports[`Descriptions > Descriptions.Item support className 1`] = `
 <div
   class="sue-descriptions css-var-root"
 >
@@ -277,7 +86,7 @@ exports[`Descriptions Descriptions.Item support className 1`] = `
         >
           <td
             class="sue-descriptions-item my-class"
-            colspan="1"
+            colspan="3"
           >
             <div
               class="sue-descriptions-item-container"
@@ -301,7 +110,7 @@ exports[`Descriptions Descriptions.Item support className 1`] = `
 </div>
 `;
 
-exports[`Descriptions column is number 1`] = `
+exports[`Descriptions > column is number 1`] = `
 <div
   class="sue-descriptions css-var-root"
 >
@@ -400,7 +209,7 @@ exports[`Descriptions column is number 1`] = `
 </div>
 `;
 
-exports[`Descriptions number 0 should render correct 1`] = `
+exports[`Descriptions > number 0 should render correct 1`] = `
 <div
   class="sue-descriptions css-var-root"
 >
@@ -414,7 +223,7 @@ exports[`Descriptions number 0 should render correct 1`] = `
         >
           <td
             class="sue-descriptions-item"
-            colspan="1"
+            colspan="3"
           >
             <div
               class="sue-descriptions-item-container"
@@ -440,7 +249,7 @@ exports[`Descriptions number 0 should render correct 1`] = `
 </div>
 `;
 
-exports[`Descriptions should items work 1`] = `
+exports[`Descriptions > should items work 1`] = `
 <div>
   <div
     class="sue-descriptions css-var-root"
@@ -472,10 +281,6 @@ exports[`Descriptions should items work 1`] = `
                 </span>
               </div>
             </td>
-          </tr>
-          <tr
-            class="sue-descriptions-row"
-          >
             <td
               class="sue-descriptions-item"
               colspan="1"
@@ -495,10 +300,6 @@ exports[`Descriptions should items work 1`] = `
                 </span>
               </div>
             </td>
-          </tr>
-          <tr
-            class="sue-descriptions-row"
-          >
             <td
               class="sue-descriptions-item"
               colspan="1"
@@ -526,7 +327,7 @@ exports[`Descriptions should items work 1`] = `
 </div>
 `;
 
-exports[`Descriptions should work with React Fragment 1`] = `
+exports[`Descriptions > should work with React Fragment 1`] = `
 <div
   class="sue-descriptions css-var-root"
 >
@@ -557,10 +358,6 @@ exports[`Descriptions should work with React Fragment 1`] = `
               </span>
             </div>
           </td>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
           <td
             class="sue-descriptions-item"
             colspan="1"
@@ -580,10 +377,6 @@ exports[`Descriptions should work with React Fragment 1`] = `
               </span>
             </div>
           </td>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
           <td
             class="sue-descriptions-item"
             colspan="1"
@@ -610,7 +403,7 @@ exports[`Descriptions should work with React Fragment 1`] = `
 </div>
 `;
 
-exports[`Descriptions vertical layout 1`] = `
+exports[`Descriptions > vertical layout 1`] = `
 <div
   class="sue-descriptions css-var-root"
 >
@@ -636,28 +429,6 @@ exports[`Descriptions vertical layout 1`] = `
               </span>
             </div>
           </th>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-content"
-              >
-                Cloud Database
-              </span>
-            </div>
-          </td>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
           <th
             class="sue-descriptions-item"
             colspan="1"
@@ -672,28 +443,6 @@ exports[`Descriptions vertical layout 1`] = `
               </span>
             </div>
           </th>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-content"
-              >
-                Prepaid
-              </span>
-            </div>
-          </td>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
           <th
             class="sue-descriptions-item"
             colspan="1"
@@ -722,6 +471,34 @@ exports[`Descriptions vertical layout 1`] = `
               <span
                 class="sue-descriptions-item-content"
               >
+                Cloud Database
+              </span>
+            </div>
+          </td>
+          <td
+            class="sue-descriptions-item"
+            colspan="1"
+          >
+            <div
+              class="sue-descriptions-item-container"
+            >
+              <span
+                class="sue-descriptions-item-content"
+              >
+                Prepaid
+              </span>
+            </div>
+          </td>
+          <td
+            class="sue-descriptions-item"
+            colspan="1"
+          >
+            <div
+              class="sue-descriptions-item-container"
+            >
+              <span
+                class="sue-descriptions-item-content"
+              >
                 18:00:00
               </span>
             </div>
@@ -732,7 +509,7 @@ exports[`Descriptions vertical layout 1`] = `
         >
           <th
             class="sue-descriptions-item"
-            colspan="1"
+            colspan="3"
           >
             <div
               class="sue-descriptions-item-container"
@@ -750,7 +527,7 @@ exports[`Descriptions vertical layout 1`] = `
         >
           <td
             class="sue-descriptions-item"
-            colspan="1"
+            colspan="3"
           >
             <div
               class="sue-descriptions-item-container"
@@ -769,7 +546,7 @@ exports[`Descriptions vertical layout 1`] = `
 </div>
 `;
 
-exports[`Descriptions when item is rendered conditionally 1`] = `
+exports[`Descriptions > when item is rendered conditionally 1`] = `
 <div
   class="sue-descriptions css-var-root"
 >
@@ -800,10 +577,6 @@ exports[`Descriptions when item is rendered conditionally 1`] = `
               </span>
             </div>
           </td>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
           <td
             class="sue-descriptions-item"
             colspan="1"
@@ -823,10 +596,6 @@ exports[`Descriptions when item is rendered conditionally 1`] = `
               </span>
             </div>
           </td>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
           <td
             class="sue-descriptions-item"
             colspan="1"
@@ -852,7 +621,7 @@ exports[`Descriptions when item is rendered conditionally 1`] = `
         >
           <td
             class="sue-descriptions-item"
-            colspan="1"
+            colspan="3"
           >
             <div
               class="sue-descriptions-item-container"

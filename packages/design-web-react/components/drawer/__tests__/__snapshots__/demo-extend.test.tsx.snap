@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/drawer/demo/basic-right.tsx extend context correctly 1`] = `
-Array [
+[
   <button
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
@@ -38,26 +38,26 @@ Array [
               class="sue-drawer-close"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
             <div
               class="sue-drawer-title"
@@ -70,15 +70,19 @@ Array [
         <div
           class="sue-drawer-body"
         >
-          <p>
-            Some contents...
-          </p>
-          <p>
-            Some contents...
-          </p>
-          <p>
-            Some contents...
-          </p>
+          <div
+            style="padding: 24px;"
+          >
+            <p>
+              Some contents...
+            </p>
+            <p>
+              Some contents...
+            </p>
+            <p>
+              Some contents...
+            </p>
+          </div>
         </div>
       </div>
     </div>
@@ -89,7 +93,7 @@ Array [
 exports[`renders components/drawer/demo/basic-right.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/drawer/demo/closable-placement.tsx extend context correctly 1`] = `
-Array [
+[
   <button
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
@@ -133,26 +137,26 @@ Array [
             class="sue-drawer-close sue-drawer-close-end"
             type="button"
           >
-            <span
-              aria-label="close"
-              class="sue-icon sue-icon-close"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-x sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="close"
-                fill="currentColor"
-                fill-rule="evenodd"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M18 6 6 18"
+              />
+              <path
+                d="m6 6 12 12"
+              />
+            </svg>
           </button>
         </div>
         <div
@@ -176,72 +180,9 @@ Array [
 
 exports[`renders components/drawer/demo/closable-placement.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/drawer/demo/component-token.tsx extend context correctly 1`] = `
-<div
-  style="padding: 32px; background: rgb(230, 230, 230);"
->
-  <div
-    class="sue-drawer sue-drawer-pure sue-drawer-right css-var-test-id"
-    style="height: 300px;"
-  >
-    <div
-      class="sue-drawer-header"
-    >
-      <div
-        class="sue-drawer-header-title"
-      >
-        <button
-          aria-label="Close"
-          class="sue-drawer-close"
-          type="button"
-        >
-          <span
-            aria-label="close"
-            class="sue-icon sue-icon-close"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="close"
-              fill="currentColor"
-              fill-rule="evenodd"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-              />
-            </svg>
-          </span>
-        </button>
-        <div
-          class="sue-drawer-title"
-        >
-          Hello Title
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-drawer-body"
-    >
-      Hello Content
-    </div>
-    <div
-      class="sue-drawer-footer"
-    >
-      Footer!
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/drawer/demo/component-token.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/drawer/demo/config-provider.tsx extend context correctly 1`] = `
 <div
-  class="site-drawer-render-in-current-wrapper"
+  style="position: relative; height: 200px; padding: 48px; overflow: hidden; text-align: center; background: rgba(13, 13, 13, 0.02); border: 1px solid rgb(240, 240, 240); border-radius: 10px;"
 >
   <button
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
@@ -280,26 +221,26 @@ exports[`renders components/drawer/demo/config-provider.tsx extend context corre
               class="sue-drawer-close"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
             <div
               class="sue-drawer-title"
@@ -330,8 +271,211 @@ exports[`renders components/drawer/demo/config-provider.tsx extend context corre
 
 exports[`renders components/drawer/demo/config-provider.tsx extend context correctly 2`] = `[]`;
 
+exports[`renders components/drawer/demo/drawer-bottom-actions.tsx extend context correctly 1`] = `
+[
+  <button
+    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+    type="button"
+  >
+    <span>
+      Open
+    </span>
+  </button>,
+  <div
+    class="sue-drawer sue-drawer-right css-var-test-id sue-drawer-open sue-drawer-inline"
+    tabindex="-1"
+  >
+    <div
+      class="sue-drawer-mask"
+    />
+    <div
+      class="sue-drawer-content-wrapper"
+      style="width: 480px;"
+    >
+      <div
+        aria-labelledby="test-id"
+        aria-modal="true"
+        class="sue-drawer-section"
+        role="dialog"
+      >
+        <div
+          class="sue-drawer-header"
+        >
+          <div
+            class="sue-drawer-header-title"
+          >
+            <button
+              aria-label="Close"
+              class="sue-drawer-close"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
+            </button>
+            <div
+              class="sue-drawer-title"
+              id="test-id"
+            >
+              Drawer with bottom actions
+            </div>
+          </div>
+        </div>
+        <div
+          class="sue-drawer-body"
+          style="padding: 0px; display: flex; flex-direction: column; height: 100%; overflow: hidden;"
+        >
+          <div
+            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
+            style="height: 100%;"
+          >
+            <div
+              class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
+              style="flex: 1 1 0%; overflow: auto; padding: 24px;"
+            >
+              <p>
+                Scrollable content line 
+                1
+              </p>
+              <p>
+                Scrollable content line 
+                2
+              </p>
+              <p>
+                Scrollable content line 
+                3
+              </p>
+              <p>
+                Scrollable content line 
+                4
+              </p>
+              <p>
+                Scrollable content line 
+                5
+              </p>
+              <p>
+                Scrollable content line 
+                6
+              </p>
+              <p>
+                Scrollable content line 
+                7
+              </p>
+              <p>
+                Scrollable content line 
+                8
+              </p>
+              <p>
+                Scrollable content line 
+                9
+              </p>
+              <p>
+                Scrollable content line 
+                10
+              </p>
+              <p>
+                Scrollable content line 
+                11
+              </p>
+              <p>
+                Scrollable content line 
+                12
+              </p>
+              <p>
+                Scrollable content line 
+                13
+              </p>
+              <p>
+                Scrollable content line 
+                14
+              </p>
+              <p>
+                Scrollable content line 
+                15
+              </p>
+              <p>
+                Scrollable content line 
+                16
+              </p>
+              <p>
+                Scrollable content line 
+                17
+              </p>
+              <p>
+                Scrollable content line 
+                18
+              </p>
+              <p>
+                Scrollable content line 
+                19
+              </p>
+              <p>
+                Scrollable content line 
+                20
+              </p>
+            </div>
+            <div
+              class="sue-flex css-var-test-id sue-flex-justify-flex-end"
+              style="flex: 0 0 auto; padding: 8px 24px; border-top: 1px solid var(--ant-color-split, #f0f0f0);"
+            >
+              <div
+                class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
+              >
+                <div
+                  class="sue-space-item"
+                >
+                  <button
+                    class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
+                    type="button"
+                  >
+                    <span>
+                      Cancel
+                    </span>
+                  </button>
+                </div>
+                <div
+                  class="sue-space-item"
+                >
+                  <button
+                    class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+                    type="button"
+                  >
+                    <span>
+                      Submit
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>,
+]
+`;
+
+exports[`renders components/drawer/demo/drawer-bottom-actions.tsx extend context correctly 2`] = `[]`;
+
 exports[`renders components/drawer/demo/extra.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
@@ -462,26 +606,26 @@ Array [
               class="sue-drawer-close"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
             <div
               class="sue-drawer-title"
@@ -545,7 +689,7 @@ Array [
 exports[`renders components/drawer/demo/extra.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/drawer/demo/form-in-drawer.tsx extend context correctly 1`] = `
-Array [
+[
   <button
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
@@ -553,28 +697,26 @@ Array [
     <span
       class="sue-btn-icon"
     >
-      <span
-        aria-label="plus"
-        class="sue-icon sue-icon-plus"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-plus"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="plus"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-          />
-          <path
-            d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-          />
-        </svg>
-      </span>
+        <path
+          d="M5 12h14"
+        />
+        <path
+          d="M12 5v14"
+        />
+      </svg>
     </span>
     <span>
       New account
@@ -608,26 +750,26 @@ Array [
               class="sue-drawer-close"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
             <div
               class="sue-drawer-title"
@@ -847,30 +989,28 @@ Array [
                             <div
                               class="sue-select-suffix"
                             >
-                              <span
-                                aria-label="down"
-                                class="sue-icon sue-icon-down"
-                                role="img"
+                              <svg
+                                aria-hidden="true"
+                                class="lucide lucide-chevron-down sue-icon"
+                                fill="none"
+                                height="1em"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                viewBox="0 0 24 24"
+                                width="1em"
+                                xmlns="http://www.w3.org/2000/svg"
                               >
-                                <svg
-                                  aria-hidden="true"
-                                  data-icon="down"
-                                  fill="currentColor"
-                                  focusable="false"
-                                  height="1em"
-                                  viewBox="64 64 896 896"
-                                  width="1em"
-                                >
-                                  <path
-                                    d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                                  />
-                                </svg>
-                              </span>
+                                <path
+                                  d="m6 9 6 6 6-6"
+                                />
+                              </svg>
                             </div>
                           </div>
                           <div
                             class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
-                            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1150;"
+                            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
                           >
                             <div>
                               <div
@@ -901,7 +1041,7 @@ Array [
                               >
                                 <div
                                   class="rc-virtual-list-holder"
-                                  style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+                                  style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
                                 >
                                   <div>
                                     <div
@@ -1013,30 +1153,28 @@ Array [
                             <div
                               class="sue-select-suffix"
                             >
-                              <span
-                                aria-label="down"
-                                class="sue-icon sue-icon-down"
-                                role="img"
+                              <svg
+                                aria-hidden="true"
+                                class="lucide lucide-chevron-down sue-icon"
+                                fill="none"
+                                height="1em"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                viewBox="0 0 24 24"
+                                width="1em"
+                                xmlns="http://www.w3.org/2000/svg"
                               >
-                                <svg
-                                  aria-hidden="true"
-                                  data-icon="down"
-                                  fill="currentColor"
-                                  focusable="false"
-                                  height="1em"
-                                  viewBox="64 64 896 896"
-                                  width="1em"
-                                >
-                                  <path
-                                    d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                                  />
-                                </svg>
-                              </span>
+                                <path
+                                  d="m6 9 6 6 6-6"
+                                />
+                              </svg>
                             </div>
                           </div>
                           <div
                             class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
-                            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1150;"
+                            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
                           >
                             <div>
                               <div
@@ -1067,7 +1205,7 @@ Array [
                               >
                                 <div
                                   class="rc-virtual-list-holder"
-                                  style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+                                  style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
                                 >
                                   <div>
                                     <div
@@ -1184,30 +1322,28 @@ Array [
                             <div
                               class="sue-select-suffix"
                             >
-                              <span
-                                aria-label="down"
-                                class="sue-icon sue-icon-down"
-                                role="img"
+                              <svg
+                                aria-hidden="true"
+                                class="lucide lucide-chevron-down sue-icon"
+                                fill="none"
+                                height="1em"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                viewBox="0 0 24 24"
+                                width="1em"
+                                xmlns="http://www.w3.org/2000/svg"
                               >
-                                <svg
-                                  aria-hidden="true"
-                                  data-icon="down"
-                                  fill="currentColor"
-                                  focusable="false"
-                                  height="1em"
-                                  viewBox="64 64 896 896"
-                                  width="1em"
-                                >
-                                  <path
-                                    d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                                  />
-                                </svg>
-                              </span>
+                                <path
+                                  d="m6 9 6 6 6-6"
+                                />
+                              </svg>
                             </div>
                           </div>
                           <div
                             class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-select-css-var sue-select-dropdown-placement-bottomLeft"
-                            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1150;"
+                            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
                           >
                             <div>
                               <div
@@ -1238,7 +1374,7 @@ Array [
                               >
                                 <div
                                   class="rc-virtual-list-holder"
-                                  style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+                                  style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
                                 >
                                   <div>
                                     <div
@@ -1346,25 +1482,26 @@ Array [
                                 aria-label="to"
                                 class="sue-picker-separator"
                               >
-                                <span
-                                  aria-label="swap-right"
-                                  class="sue-icon sue-icon-swap-right"
-                                  role="img"
+                                <svg
+                                  aria-hidden="true"
+                                  class="lucide lucide-arrow-right sue-icon"
+                                  fill="none"
+                                  height="1em"
+                                  stroke="currentColor"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  viewBox="0 0 24 24"
+                                  width="1em"
+                                  xmlns="http://www.w3.org/2000/svg"
                                 >
-                                  <svg
-                                    aria-hidden="true"
-                                    data-icon="swap-right"
-                                    fill="currentColor"
-                                    focusable="false"
-                                    height="1em"
-                                    viewBox="0 0 1024 1024"
-                                    width="1em"
-                                  >
-                                    <path
-                                      d="M873.1 596.2l-164-208A32 32 0 00684 376h-64.8c-6.7 0-10.4 7.7-6.3 13l144.3 183H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h695.9c26.8 0 41.7-30.8 25.2-51.8z"
-                                    />
-                                  </svg>
-                                </span>
+                                  <path
+                                    d="M5 12h14"
+                                  />
+                                  <path
+                                    d="m12 5 7 7-7 7"
+                                  />
+                                </svg>
                               </span>
                             </div>
                             <div
@@ -1387,31 +1524,41 @@ Array [
                             <span
                               class="sue-picker-suffix"
                             >
-                              <span
+                              <svg
                                 aria-hidden="true"
-                                aria-label="calendar"
-                                class="sue-icon sue-icon-calendar"
-                                role="img"
+                                class="lucide lucide-calendar sue-icon"
+                                fill="none"
+                                height="1em"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                viewBox="0 0 24 24"
+                                width="1em"
+                                xmlns="http://www.w3.org/2000/svg"
                               >
-                                <svg
-                                  aria-hidden="true"
-                                  data-icon="calendar"
-                                  fill="currentColor"
-                                  focusable="false"
-                                  height="1em"
-                                  viewBox="64 64 896 896"
-                                  width="1em"
-                                >
-                                  <path
-                                    d="M880 184H712v-64c0-4.4-3.6-8-8-8h-56c-4.4 0-8 3.6-8 8v64H384v-64c0-4.4-3.6-8-8-8h-56c-4.4 0-8 3.6-8 8v64H144c-17.7 0-32 14.3-32 32v664c0 17.7 14.3 32 32 32h736c17.7 0 32-14.3 32-32V216c0-17.7-14.3-32-32-32zm-40 656H184V460h656v380zM184 392V256h128v48c0 4.4 3.6 8 8 8h56c4.4 0 8-3.6 8-8v-48h256v48c0 4.4 3.6 8 8 8h56c4.4 0 8-3.6 8-8v-48h128v136H184z"
-                                  />
-                                </svg>
-                              </span>
+                                <path
+                                  d="M8 2v3"
+                                />
+                                <path
+                                  d="M16 2v3"
+                                />
+                                <rect
+                                  height="18"
+                                  rx="2"
+                                  width="18"
+                                  x="3"
+                                  y="3"
+                                />
+                                <path
+                                  d="M3 9h18"
+                                />
+                              </svg>
                             </span>
                           </div>
                           <div
                             class="sue-picker-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-picker-css-var sue-picker-dropdown-range sue-picker-dropdown-placement-bottomLeft"
-                            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1150;"
+                            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
                           >
                             <div
                               class="sue-picker-range-wrapper sue-picker-date-range-wrapper"
@@ -2587,8 +2734,21 @@ Array [
 
 exports[`renders components/drawer/demo/form-in-drawer.tsx extend context correctly 2`] = `[]`;
 
+exports[`renders components/drawer/demo/hooks.tsx extend context correctly 1`] = `
+<button
+  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+  type="button"
+>
+  <span>
+    Open with hooks
+  </span>
+</button>
+`;
+
+exports[`renders components/drawer/demo/hooks.tsx extend context correctly 2`] = `[]`;
+
 exports[`renders components/drawer/demo/loading.tsx extend context correctly 1`] = `
-Array [
+[
   <button
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
@@ -2625,26 +2785,26 @@ Array [
               class="sue-drawer-close"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
             <div
               class="sue-drawer-title"
@@ -2735,26 +2895,26 @@ exports[`renders components/drawer/demo/mask.tsx extend context correctly 1`] = 
                 class="sue-drawer-close"
                 type="button"
               >
-                <span
-                  aria-label="close"
-                  class="sue-icon sue-icon-close"
-                  role="img"
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-x sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
                 >
-                  <svg
-                    aria-hidden="true"
-                    data-icon="close"
-                    fill="currentColor"
-                    fill-rule="evenodd"
-                    focusable="false"
-                    height="1em"
-                    viewBox="64 64 896 896"
-                    width="1em"
-                  >
-                    <path
-                      d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                    />
-                  </svg>
-                </span>
+                  <path
+                    d="M18 6 6 18"
+                  />
+                  <path
+                    d="m6 6 12 12"
+                  />
+                </svg>
               </button>
               <div
                 class="sue-drawer-title"
@@ -2824,26 +2984,26 @@ exports[`renders components/drawer/demo/mask.tsx extend context correctly 1`] = 
                 class="sue-drawer-close"
                 type="button"
               >
-                <span
-                  aria-label="close"
-                  class="sue-icon sue-icon-close"
-                  role="img"
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-x sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
                 >
-                  <svg
-                    aria-hidden="true"
-                    data-icon="close"
-                    fill="currentColor"
-                    fill-rule="evenodd"
-                    focusable="false"
-                    height="1em"
-                    viewBox="64 64 896 896"
-                    width="1em"
-                  >
-                    <path
-                      d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                    />
-                  </svg>
-                </span>
+                  <path
+                    d="M18 6 6 18"
+                  />
+                  <path
+                    d="m6 6 12 12"
+                  />
+                </svg>
               </button>
               <div
                 class="sue-drawer-title"
@@ -2910,26 +3070,26 @@ exports[`renders components/drawer/demo/mask.tsx extend context correctly 1`] = 
                 class="sue-drawer-close"
                 type="button"
               >
-                <span
-                  aria-label="close"
-                  class="sue-icon sue-icon-close"
-                  role="img"
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-x sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
                 >
-                  <svg
-                    aria-hidden="true"
-                    data-icon="close"
-                    fill="currentColor"
-                    fill-rule="evenodd"
-                    focusable="false"
-                    height="1em"
-                    viewBox="64 64 896 896"
-                    width="1em"
-                  >
-                    <path
-                      d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                    />
-                  </svg>
-                </span>
+                  <path
+                    d="M18 6 6 18"
+                  />
+                  <path
+                    d="m6 6 12 12"
+                  />
+                </svg>
               </button>
               <div
                 class="sue-drawer-title"
@@ -2962,7 +3122,7 @@ exports[`renders components/drawer/demo/mask.tsx extend context correctly 1`] = 
 exports[`renders components/drawer/demo/mask.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/drawer/demo/multi-level-drawer.tsx extend context correctly 1`] = `
-Array [
+[
   <button
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
@@ -3015,7 +3175,6 @@ Array [
           </button>
           <div
             class="sue-drawer sue-drawer-right css-var-test-id sue-drawer-open sue-drawer-inline"
-            style="z-index: 1200;"
             tabindex="-1"
           >
             <div
@@ -3063,7 +3222,7 @@ Array [
 exports[`renders components/drawer/demo/multi-level-drawer.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/drawer/demo/no-mask.tsx extend context correctly 1`] = `
-Array [
+[
   <button
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
@@ -3097,26 +3256,26 @@ Array [
               class="sue-drawer-close"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
             <div
               class="sue-drawer-title"
@@ -3147,8 +3306,21 @@ Array [
 
 exports[`renders components/drawer/demo/no-mask.tsx extend context correctly 2`] = `[]`;
 
+exports[`renders components/drawer/demo/open.tsx extend context correctly 1`] = `
+<button
+  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+  type="button"
+>
+  <span>
+    Open with Drawer.open
+  </span>
+</button>
+`;
+
+exports[`renders components/drawer/demo/open.tsx extend context correctly 2`] = `[]`;
+
 exports[`renders components/drawer/demo/placement.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
   >
@@ -3305,7 +3477,7 @@ exports[`renders components/drawer/demo/placement.tsx extend context correctly 2
 
 exports[`renders components/drawer/demo/render-in-current.tsx extend context correctly 1`] = `
 <div
-  style="position: relative; height: 200px; padding: 48px; overflow: hidden; background: rgba(0, 0, 0, 0.02); border: 1px solid rgb(240, 240, 240); border-radius: 8px;"
+  style="position: relative; height: 200px; padding: 48px; overflow: hidden; background: rgba(13, 13, 13, 0.02); border: 1px solid rgb(240, 240, 240); border-radius: 10px;"
 >
   Render in this
   <div
@@ -3385,26 +3557,26 @@ exports[`renders components/drawer/demo/render-panel.tsx extend context correctl
           class="sue-drawer-close"
           type="button"
         >
-          <span
-            aria-label="close"
-            class="sue-icon sue-icon-close"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-x sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="close"
-              fill="currentColor"
-              fill-rule="evenodd"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M18 6 6 18"
+            />
+            <path
+              d="m6 6 12 12"
+            />
+          </svg>
         </button>
         <div
           class="sue-drawer-title"
@@ -3418,11 +3590,6 @@ exports[`renders components/drawer/demo/render-panel.tsx extend context correctl
     >
       Hello Content
     </div>
-    <div
-      class="sue-drawer-footer"
-    >
-      Footer!
-    </div>
   </div>
 </div>
 `;
@@ -3430,7 +3597,7 @@ exports[`renders components/drawer/demo/render-panel.tsx extend context correctl
 exports[`renders components/drawer/demo/render-panel.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/drawer/demo/resizable.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="margin-bottom: 16px;"
@@ -3535,7 +3702,9 @@ Array [
     </div>
   </div>,
   <div>
-    Current size: 256px
+    Current size: 
+    256
+    px
   </div>,
   <div
     class="sue-drawer sue-drawer-right css-var-test-id sue-drawer-open sue-drawer-inline"
@@ -3568,26 +3737,26 @@ Array [
               class="sue-drawer-close"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
             <div
               class="sue-drawer-title"
@@ -3604,7 +3773,9 @@ Array [
             Drag the edge to resize the drawer
           </p>
           <p>
-            Current size: 256px
+            Current size: 
+            256
+            px
           </p>
         </div>
       </div>
@@ -3615,329 +3786,8 @@ Array [
 
 exports[`renders components/drawer/demo/resizable.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/drawer/demo/scroll-debug.tsx extend context correctly 1`] = `
-<div
-  style="position: relative; z-index: 999999;"
->
-  <div
-    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-  >
-    <div
-      class="sue-space-item"
-    >
-      <button
-        aria-checked="false"
-        class="sue-switch css-var-test-id"
-        role="switch"
-        type="button"
-      >
-        <div
-          class="sue-switch-handle"
-        />
-        <span
-          class="sue-switch-inner"
-        >
-          <span
-            class="sue-switch-inner-checked"
-          >
-            Drawer
-          </span>
-          <span
-            class="sue-switch-inner-unchecked"
-          >
-            Drawer
-          </span>
-        </span>
-      </button>
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <button
-        aria-checked="false"
-        class="sue-switch css-var-test-id"
-        role="switch"
-        type="button"
-      >
-        <div
-          class="sue-switch-handle"
-        />
-        <span
-          class="sue-switch-inner"
-        >
-          <span
-            class="sue-switch-inner-checked"
-          >
-            Drawer2
-          </span>
-          <span
-            class="sue-switch-inner-unchecked"
-          >
-            Drawer2
-          </span>
-        </span>
-      </button>
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <button
-        aria-checked="false"
-        class="sue-switch css-var-test-id"
-        role="switch"
-        type="button"
-      >
-        <div
-          class="sue-switch-handle"
-        />
-        <span
-          class="sue-switch-inner"
-        >
-          <span
-            class="sue-switch-inner-checked"
-          >
-            Modal
-          </span>
-          <span
-            class="sue-switch-inner-unchecked"
-          >
-            Modal
-          </span>
-        </span>
-      </button>
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <button
-        aria-checked="false"
-        class="sue-switch css-var-test-id"
-        role="switch"
-        type="button"
-      >
-        <div
-          class="sue-switch-handle"
-        />
-        <span
-          class="sue-switch-inner"
-        >
-          <span
-            class="sue-switch-inner-checked"
-          >
-            Modal2
-          </span>
-          <span
-            class="sue-switch-inner-unchecked"
-          >
-            Modal2
-          </span>
-        </span>
-      </button>
-    </div>
-  </div>
-  <div
-    class="sue-drawer sue-drawer-right css-var-test-id sue-drawer-open sue-drawer-inline"
-    tabindex="-1"
-  >
-    <div
-      class="sue-drawer-mask"
-    />
-    <div
-      class="sue-drawer-content-wrapper"
-      style="width: 378px; transform: translateX(-180px);"
-    >
-      <div
-        aria-labelledby="test-id"
-        aria-modal="true"
-        class="sue-drawer-section"
-        role="dialog"
-      >
-        <div
-          class="sue-drawer-header"
-        >
-          <div
-            class="sue-drawer-header-title"
-          >
-            <button
-              aria-label="Close"
-              class="sue-drawer-close"
-              type="button"
-            >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
-              >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
-            </button>
-            <div
-              class="sue-drawer-title"
-              id="test-id"
-            >
-              Drawer
-            </div>
-          </div>
-        </div>
-        <div
-          class="sue-drawer-body"
-        >
-          Some contents...
-          <div
-            class="sue-drawer sue-drawer-right css-var-test-id sue-drawer-open sue-drawer-inline"
-            style="z-index: 1200;"
-            tabindex="-1"
-          >
-            <div
-              class="sue-drawer-mask"
-            />
-            <div
-              class="sue-drawer-content-wrapper"
-              style="width: 378px;"
-            >
-              <div
-                aria-labelledby="test-id"
-                aria-modal="true"
-                class="sue-drawer-section"
-                role="dialog"
-              >
-                <div
-                  class="sue-drawer-header"
-                >
-                  <div
-                    class="sue-drawer-header-title"
-                  >
-                    <button
-                      aria-label="Close"
-                      class="sue-drawer-close"
-                      type="button"
-                    >
-                      <span
-                        aria-label="close"
-                        class="sue-icon sue-icon-close"
-                        role="img"
-                      >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="close"
-                          fill="currentColor"
-                          fill-rule="evenodd"
-                          focusable="false"
-                          height="1em"
-                          viewBox="64 64 896 896"
-                          width="1em"
-                        >
-                          <path
-                            d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                          />
-                        </svg>
-                      </span>
-                    </button>
-                    <div
-                      class="sue-drawer-title"
-                      id="test-id"
-                    >
-                      Drawer Sub
-                    </div>
-                  </div>
-                </div>
-                <div
-                  class="sue-drawer-body"
-                >
-                  Sub contents...
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-drawer sue-drawer-right css-var-test-id sue-drawer-open sue-drawer-inline"
-    tabindex="-1"
-  >
-    <div
-      class="sue-drawer-mask"
-    />
-    <div
-      class="sue-drawer-content-wrapper"
-      style="width: 378px;"
-    >
-      <div
-        aria-labelledby="test-id"
-        aria-modal="true"
-        class="sue-drawer-section"
-        role="dialog"
-      >
-        <div
-          class="sue-drawer-header"
-        >
-          <div
-            class="sue-drawer-header-title"
-          >
-            <button
-              aria-label="Close"
-              class="sue-drawer-close"
-              type="button"
-            >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
-              >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
-            </button>
-            <div
-              class="sue-drawer-title"
-              id="test-id"
-            >
-              Drawer2
-            </div>
-          </div>
-        </div>
-        <div
-          class="sue-drawer-body"
-        >
-          Some contents...
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/drawer/demo/scroll-debug.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/drawer/demo/size.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     style="margin-bottom: 16px;"
@@ -4102,26 +3952,26 @@ Array [
               class="sue-drawer-close"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
             <div
               class="sue-drawer-title"
@@ -4233,26 +4083,26 @@ exports[`renders components/drawer/demo/style-class.tsx extend context correctly
               class="sue-drawer-close"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
             <div
               class="sue-drawer-title"
@@ -4268,7 +4118,7 @@ exports[`renders components/drawer/demo/style-class.tsx extend context correctly
           <div
             style="line-height: 28px;"
           >
-            Following the Ant Design specification, we developed a React UI library antd that contains a set of high quality components and demos for building rich, interactive user interfaces.
+            Following the Sue Design specification, we developed a React UI library Sue Design that contains a set of high quality components and demos for building rich, interactive user interfaces.
           </div>
           <div
             style="line-height: 28px;"
@@ -4333,26 +4183,26 @@ exports[`renders components/drawer/demo/style-class.tsx extend context correctly
               class="sue-drawer-close"
               type="button"
             >
-              <span
-                aria-label="close"
-                class="sue-icon sue-icon-close"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-x sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="close"
-                  fill="currentColor"
-                  fill-rule="evenodd"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M18 6 6 18"
+                />
+                <path
+                  d="m6 6 12 12"
+                />
+              </svg>
             </button>
             <div
               class="sue-drawer-title"
@@ -4367,66 +4217,68 @@ exports[`renders components/drawer/demo/style-class.tsx extend context correctly
           style="padding: 16px;"
         >
           <div
-            style="line-height: 28px;"
+            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
+            style="height: 100%;"
           >
-            Following the Ant Design specification, we developed a React UI library antd that contains a set of high quality components and demos for building rich, interactive user interfaces.
-          </div>
-          <div
-            style="line-height: 28px;"
-          >
-            🌈 Enterprise-class UI designed for web applications.
-          </div>
-          <div
-            style="line-height: 28px;"
-          >
-            📦 A set of high-quality React components out of the box.
-          </div>
-          <div
-            style="line-height: 28px;"
-          >
-            🛡 Written in TypeScript with predictable static types.
-          </div>
-          <div
-            style="line-height: 28px;"
-          >
-            ⚙️ Whole package of design resources and development tools.
-          </div>
-          <div
-            style="line-height: 28px;"
-          >
-            🌍 Internationalization support for dozens of languages.
-          </div>
-          <div
-            style="line-height: 28px;"
-          >
-            🎨 Powerful theme customization in every detail.
-          </div>
-        </div>
-        <div
-          class="sue-drawer-footer"
-          style="padding: 16px 10px; background-color: rgb(250, 250, 250);"
-        >
-          <div
-            class="sue-flex css-var-test-id sue-flex-justify-flex-end sue-flex-gap-medium"
-          >
-            <button
-              class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-              style="border-color: rgb(204, 204, 204); color: rgb(23, 23, 23); background-color: rgb(255, 255, 255);"
-              type="button"
+            <div
+              style="flex: 1 1 0%; overflow: auto;"
             >
-              <span>
-                Cancel
-              </span>
-            </button>
-            <button
-              class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-              style="background-color: rgb(23, 23, 23);"
-              type="button"
+              <div
+                style="line-height: 28px;"
+              >
+                Following the Sue Design specification, we developed a React UI library Sue Design that contains a set of high quality components and demos for building rich, interactive user interfaces.
+              </div>
+              <div
+                style="line-height: 28px;"
+              >
+                🌈 Enterprise-class UI designed for web applications.
+              </div>
+              <div
+                style="line-height: 28px;"
+              >
+                📦 A set of high-quality React components out of the box.
+              </div>
+              <div
+                style="line-height: 28px;"
+              >
+                🛡 Written in TypeScript with predictable static types.
+              </div>
+              <div
+                style="line-height: 28px;"
+              >
+                ⚙️ Whole package of design resources and development tools.
+              </div>
+              <div
+                style="line-height: 28px;"
+              >
+                🌍 Internationalization support for dozens of languages.
+              </div>
+              <div
+                style="line-height: 28px;"
+              >
+                🎨 Powerful theme customization in every detail.
+              </div>
+            </div>
+            <div
+              class="sue-flex css-var-test-id sue-flex-justify-flex-end sue-flex-gap-medium"
             >
-              <span>
-                Submit
-              </span>
-            </button>
+              <button
+                class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
+                type="button"
+              >
+                <span>
+                  Cancel
+                </span>
+              </button>
+              <button
+                class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+                type="button"
+              >
+                <span>
+                  Submit
+                </span>
+              </button>
+            </div>
           </div>
         </div>
       </div>
@@ -4438,114 +4290,96 @@ exports[`renders components/drawer/demo/style-class.tsx extend context correctly
 exports[`renders components/drawer/demo/style-class.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/drawer/demo/user-profile.tsx extend context correctly 1`] = `
-Array [
+[
   <div
-    class="sue-list sue-list-split sue-list-bordered css-var-test-id"
+    style="border: 1px solid var(--sue-color-border, #d9d9d9); border-radius: 8px; padding: 0px 16px;"
   >
     <div
-      aria-busy="false"
-      aria-live="polite"
-      class="sue-spin css-var-test-id"
+      style="display: flex; gap: 16px; align-items: flex-start; padding: 12px 0px; border-bottom: 1px solid var(--sue-color-border-secondary, #f0f0f0);"
     >
       <div
-        class="sue-spin-container"
+        style="flex: 1 1 0%; min-width: 0;"
       >
-        <ul
-          class="sue-list-items sue-list-container css-var-test-id"
+        <div
+          style="display: flex; gap: 12px; align-items: flex-start; flex: 1 1 0%;"
         >
-          <li
-            class="sue-list-item"
+          <span
+            class="sue-avatar sue-avatar-circle sue-avatar-image css-var-test-id sue-avatar-css-var"
+          >
+            <img
+              src="/demo/avatar.svg"
+            />
+          </span>
+          <div
+            style="flex: 1 1 0%; min-width: 0;"
           >
             <div
-              class="sue-list-item-meta"
+              style="font-weight: 600; margin-bottom: 4px;"
             >
-              <div
-                class="sue-list-item-meta-avatar"
+              <a
+                href="#"
               >
-                <span
-                  class="sue-avatar sue-avatar-circle sue-avatar-image css-var-test-id sue-avatar-css-var"
-                >
-                  <img
-                    src="https://gw.alipayobjects.com/zos/rmsportal/BiazfanxmamNRoxxVxka.png"
-                  />
-                </span>
-              </div>
-              <div
-                class="sue-list-item-meta-content"
-              >
-                <h4
-                  class="sue-list-item-meta-title"
-                >
-                  <a
-                    href="https://ant.design/index-cn"
-                  >
-                    Lily
-                  </a>
-                </h4>
-                <div
-                  class="sue-list-item-meta-description"
-                >
-                  Progresser XTech
-                </div>
-              </div>
+                Lily
+              </a>
             </div>
-            <ul
-              class="sue-list-item-action"
+            <div
+              style="color: var(--sue-color-text-secondary, rgba(0,0,0,0.65));"
             >
-              <li>
-                <a>
-                  View Profile
-                </a>
-              </li>
-            </ul>
-          </li>
-          <li
-            class="sue-list-item"
+              Progresser XTech
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        style="display: flex; gap: 12px; flex-shrink: 0;"
+      >
+        <a>
+          View Profile
+        </a>
+      </div>
+    </div>
+    <div
+      style="display: flex; gap: 16px; align-items: flex-start; padding: 12px 0px; border-bottom: 1px solid var(--sue-color-border-secondary, #f0f0f0);"
+    >
+      <div
+        style="flex: 1 1 0%; min-width: 0;"
+      >
+        <div
+          style="display: flex; gap: 12px; align-items: flex-start; flex: 1 1 0%;"
+        >
+          <span
+            class="sue-avatar sue-avatar-circle sue-avatar-image css-var-test-id sue-avatar-css-var"
+          >
+            <img
+              src="/demo/avatar.svg"
+            />
+          </span>
+          <div
+            style="flex: 1 1 0%; min-width: 0;"
           >
             <div
-              class="sue-list-item-meta"
+              style="font-weight: 600; margin-bottom: 4px;"
             >
-              <div
-                class="sue-list-item-meta-avatar"
+              <a
+                href="#"
               >
-                <span
-                  class="sue-avatar sue-avatar-circle sue-avatar-image css-var-test-id sue-avatar-css-var"
-                >
-                  <img
-                    src="https://gw.alipayobjects.com/zos/rmsportal/BiazfanxmamNRoxxVxka.png"
-                  />
-                </span>
-              </div>
-              <div
-                class="sue-list-item-meta-content"
-              >
-                <h4
-                  class="sue-list-item-meta-title"
-                >
-                  <a
-                    href="https://ant.design/index-cn"
-                  >
-                    Lily
-                  </a>
-                </h4>
-                <div
-                  class="sue-list-item-meta-description"
-                >
-                  Progresser XTech
-                </div>
-              </div>
+                Lily
+              </a>
             </div>
-            <ul
-              class="sue-list-item-action"
+            <div
+              style="color: var(--sue-color-text-secondary, rgba(0,0,0,0.65));"
             >
-              <li>
-                <a>
-                  View Profile
-                </a>
-              </li>
-            </ul>
-          </li>
-        </ul>
+              Progresser XTech
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        style="display: flex; gap: 12px; flex-shrink: 0;"
+      >
+        <a>
+          View Profile
+        </a>
       </div>
     </div>
   </div>,
@@ -4569,13 +4403,13 @@ Array [
           class="sue-drawer-body"
         >
           <p
-            class="acss-7rm6pl"
+            class="acss-aplxgn"
             style="margin-bottom: 24px;"
           >
             User Profile
           </p>
           <p
-            class="acss-7rm6pl"
+            class="acss-aplxgn"
           >
             Personal
           </p>
@@ -4586,12 +4420,13 @@ Array [
               class="sue-col sue-col-12 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  Full Name:
+                  Full Name
+                  :
                 </p>
                 Lily
               </div>
@@ -4600,12 +4435,13 @@ Array [
               class="sue-col sue-col-12 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  Account:
+                  Account
+                  :
                 </p>
                 AntDesign@example.com
               </div>
@@ -4618,12 +4454,13 @@ Array [
               class="sue-col sue-col-12 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  City:
+                  City
+                  :
                 </p>
                 HangZhou
               </div>
@@ -4632,12 +4469,13 @@ Array [
               class="sue-col sue-col-12 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  Country:
+                  Country
+                  :
                 </p>
                 China🇨🇳
               </div>
@@ -4650,12 +4488,13 @@ Array [
               class="sue-col sue-col-12 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  Birthday:
+                  Birthday
+                  :
                 </p>
                 February 2,1900
               </div>
@@ -4664,12 +4503,13 @@ Array [
               class="sue-col sue-col-12 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  Website:
+                  Website
+                  :
                 </p>
                 -
               </div>
@@ -4682,12 +4522,13 @@ Array [
               class="sue-col sue-col-24 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  Message:
+                  Message
+                  :
                 </p>
                 Make things as simple as possible but no simpler.
               </div>
@@ -4698,7 +4539,7 @@ Array [
             role="separator"
           />
           <p
-            class="acss-7rm6pl"
+            class="acss-aplxgn"
           >
             Company
           </p>
@@ -4709,12 +4550,13 @@ Array [
               class="sue-col sue-col-12 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  Position:
+                  Position
+                  :
                 </p>
                 Programmer
               </div>
@@ -4723,12 +4565,13 @@ Array [
               class="sue-col sue-col-12 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  Responsibilities:
+                  Responsibilities
+                  :
                 </p>
                 Coding
               </div>
@@ -4741,12 +4584,13 @@ Array [
               class="sue-col sue-col-12 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  Department:
+                  Department
+                  :
                 </p>
                 XTech
               </div>
@@ -4755,12 +4599,13 @@ Array [
               class="sue-col sue-col-12 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  Supervisor:
+                  Supervisor
+                  :
                 </p>
                 <a>
                   Lin
@@ -4775,12 +4620,13 @@ Array [
               class="sue-col sue-col-24 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  Skills:
+                  Skills
+                  :
                 </p>
                 C / C + +, data structures, software engineering, operating systems, computer networks, databases, compiler theory, computer architecture, Microcomputer Principle and Interface Technology, Computer English, Java, ASP, etc.
               </div>
@@ -4791,7 +4637,7 @@ Array [
             role="separator"
           />
           <p
-            class="acss-7rm6pl"
+            class="acss-aplxgn"
           >
             Contacts
           </p>
@@ -4802,12 +4648,13 @@ Array [
               class="sue-col sue-col-12 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  Email:
+                  Email
+                  :
                 </p>
                 AntDesign@example.com
               </div>
@@ -4816,12 +4663,13 @@ Array [
               class="sue-col sue-col-12 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  Phone Number:
+                  Phone Number
+                  :
                 </p>
                 +86 181 0000 0000
               </div>
@@ -4834,19 +4682,20 @@ Array [
               class="sue-col sue-col-24 css-var-test-id"
             >
               <div
-                class="acss-1jzc83s"
+                class="acss-1e3ptva"
               >
                 <p
-                  class="acss-1xur4ze"
+                  class="acss-owgwhk"
                 >
-                  GitHub:
+                  GitHub
+                  :
                 </p>
                 <a
-                  href="https://github.com/ant-design/ant-design"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  github.com/ant-design/ant-design
+                  git.internal.example/design-web
                 </a>
               </div>
             </div>
@@ -4858,8 +4707,4 @@ Array [
 ]
 `;
 
-exports[`renders components/drawer/demo/user-profile.tsx extend context correctly 2`] = `
-[
-  "Warning: [antd: List] The \`List\` component is deprecated. And will be removed in next major version.",
-]
-`;
+exports[`renders components/drawer/demo/user-profile.tsx extend context correctly 2`] = `[]`;

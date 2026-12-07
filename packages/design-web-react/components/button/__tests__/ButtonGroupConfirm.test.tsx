@@ -8,8 +8,8 @@ describe('ButtonGroup.Confirm', () => {
     const { container } = render(<ButtonGroup.Confirm />);
     const buttons = container.querySelectorAll('button');
     expect(buttons).toHaveLength(2);
-    expect(buttons[0]).toHaveTextContent('取消');
-    expect(buttons[1]).toHaveTextContent('确定');
+    expect(buttons[0]).toHaveTextContent(/^取\s*消$/);
+    expect(buttons[1]).toHaveTextContent(/^确\s*定$/);
   });
 
   it('applies size to both buttons', () => {

@@ -142,9 +142,13 @@ describe('DropdownButton', () => {
         key: '1',
       },
     ];
-    const { container } = render(<DropdownButton open autoFocus menu={{ items }} />);
-    await waitFakeTimer();
-    expect(container.querySelector('.sue-dropdown-menu-item-active')).toBeTruthy();
+    try {
+      const { getByRole } = render(<DropdownButton open autoFocus menu={{ items }} />);
+      await waitFakeTimer();
+      expect(getByRole('menuitem', { name: 'foo' })).toHaveFocus();
+    } finally {
+      jest.useRealTimers();
+    }
   });
 
   it('should support destroyOnHidden', () => {

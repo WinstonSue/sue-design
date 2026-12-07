@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/app/demo/basic.tsx extend context correctly 1`] = `
 <div
@@ -87,3 +87,91 @@ exports[`renders components/app/demo/config.tsx extend context correctly 1`] = `
 `;
 
 exports[`renders components/app/demo/config.tsx extend context correctly 2`] = `[]`;
+
+exports[`renders components/app/demo/myPage.tsx extend context correctly 1`] = `
+<div
+  class="sue-app css-var-test-id"
+>
+  <div
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
+    style="flex-wrap: wrap;"
+  >
+    <div
+      class="sue-space-item"
+    >
+      <button
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+        type="button"
+      >
+        <span>
+          Open message
+        </span>
+      </button>
+    </div>
+    <div
+      class="sue-space-item"
+    >
+      <button
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+        type="button"
+      >
+        <span>
+          Open modal
+        </span>
+      </button>
+    </div>
+    <div
+      class="sue-space-item"
+    >
+      <button
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+        type="button"
+      >
+        <span>
+          Open notification
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`renders components/app/demo/myPage.tsx extend context correctly 2`] = `[]`;
+
+exports[`renders components/app/demo/myPage2.tsx extend context correctly 1`] = `
+<div
+  class="sue-app css-var-test-id"
+>
+  <div
+    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
+    style="flex-wrap: wrap;"
+  >
+    <div
+      class="sue-space-item"
+    >
+      <button
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+        type="button"
+      >
+        <span>
+          Message for only one
+        </span>
+      </button>
+    </div>
+    <div
+      class="sue-space-item"
+    >
+      <button
+        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+        type="button"
+      >
+        <span>
+          Notification for bottomLeft
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`renders components/app/demo/myPage2.tsx extend context correctly 2`] = `[]`;

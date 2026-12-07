@@ -19,7 +19,7 @@ describe('Popconfirm.semantic', () => {
     jest.useRealTimers();
   });
   it('should support static classNames and styles', () => {
-    const { container } = render(
+    const { baseElement } = render(
       <Popconfirm
         title="Test"
         description="Content"
@@ -35,9 +35,9 @@ describe('Popconfirm.semantic', () => {
       </Popconfirm>,
     );
 
-    const popconfirmElement = container.querySelector('.sue-popover');
-    const contentElement = container.querySelector('.sue-popover-container');
-    const iconElement = container.querySelector('.sue-popconfirm-message-icon');
+    const popconfirmElement = baseElement.querySelector('.sue-popover');
+    const contentElement = baseElement.querySelector('.sue-popover-container');
+    const iconElement = baseElement.querySelector('.sue-popconfirm-message-icon');
 
     expect(popconfirmElement).toHaveClass('custom-root');
     expect(contentElement).toHaveClass('custom-container');
@@ -48,7 +48,7 @@ describe('Popconfirm.semantic', () => {
   });
 
   it('should support function-based classNames and styles', () => {
-    const { container } = render(
+    const { baseElement } = render(
       <Popconfirm
         title="Test"
         description="Content"
@@ -69,9 +69,9 @@ describe('Popconfirm.semantic', () => {
       </Popconfirm>,
     );
 
-    const popconfirmElement = container.querySelector('.sue-popover');
-    const contentElement = container.querySelector('.sue-popover-container');
-    const iconElement = container.querySelector('.sue-popconfirm-message-icon');
+    const popconfirmElement = baseElement.querySelector('.sue-popover');
+    const contentElement = baseElement.querySelector('.sue-popover-container');
+    const iconElement = baseElement.querySelector('.sue-popconfirm-message-icon');
 
     expect(popconfirmElement).toHaveClass('top-root');
     expect(contentElement).toHaveClass('custom-container');

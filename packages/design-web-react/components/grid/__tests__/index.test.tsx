@@ -55,8 +55,15 @@ describe('Grid', () => {
   rtlTest(Row);
   rtlTest(Col);
 
+  const { innerWidth, innerHeight } = window;
+
   beforeEach(() => {
     (global as any).unsubscribeCnt = 0;
+    window.resizeTo(500, innerHeight);
+  });
+
+  afterEach(() => {
+    window.resizeTo(innerWidth, innerHeight);
   });
 
   it('should render Col', () => {

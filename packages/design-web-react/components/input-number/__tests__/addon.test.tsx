@@ -12,12 +12,12 @@ describe('addon', () => {
   it('disabled status when addon is active', () => {
     const { container } = render(
       <Space.Compact>
-        <Space.Addon>Before</Space.Addon>
+        <Space.Addon disabled>Before</Space.Addon>
         <InputNumber prefix="¥" defaultValue={100} disabled controls />
-        <Space.Addon>After</Space.Addon>
+        <Space.Addon disabled>After</Space.Addon>
       </Space.Compact>,
     );
-    expect(container.querySelector('.sue-space-addon-disabled')).toBeTruthy();
+    expect(container.querySelectorAll('.sue-space-addon-disabled')).toHaveLength(2);
     expect(container.querySelector('.sue-input-number-disabled')).toBeTruthy();
   });
 });

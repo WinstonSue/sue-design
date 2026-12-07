@@ -76,6 +76,7 @@ const genBaseStyle: GenerateStyle<DropdownToken> = (token) => {
     fontSizeIcon,
     controlPaddingHorizontal,
     colorBgElevated,
+    controlHeightLG,
   } = token;
 
   return [
@@ -100,9 +101,9 @@ const genBaseStyle: GenerateStyle<DropdownToken> = (token) => {
           content: '""',
         },
 
-        // Makes vertical dropdowns have a scrollbar once they become taller than the viewport.
+        // Leave space for a trigger near the middle of the viewport.
         '&-menu-vertical': {
-          maxHeight: '100vh',
+          maxHeight: `calc(100vh - ${unit(token.calc(controlHeightLG).mul(2.5).equal())})`,
           overflowY: 'auto',
         },
 

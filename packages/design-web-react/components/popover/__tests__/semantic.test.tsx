@@ -4,7 +4,7 @@ import { render } from '../../../tests/utils';
 
 describe('Popover.Semantic', () => {
   it('should support static classNames and styles', () => {
-    const { container } = render(
+    const { baseElement } = render(
       <Popover
         open
         title="Test"
@@ -16,8 +16,8 @@ describe('Popover.Semantic', () => {
       </Popover>,
     );
 
-    const popoverElement = container.querySelector('.sue-popover');
-    const contentElement = container.querySelector('.sue-popover-container');
+    const popoverElement = baseElement.querySelector('.sue-popover');
+    const contentElement = baseElement.querySelector('.sue-popover-container');
 
     expect(popoverElement).toHaveClass('custom-root');
     expect(contentElement).toHaveClass('custom-container');
@@ -26,7 +26,7 @@ describe('Popover.Semantic', () => {
   });
 
   it('should support function-based classNames and styles', () => {
-    const { container } = render(
+    const { baseElement } = render(
       <Popover
         open
         title="Test"
@@ -45,8 +45,8 @@ describe('Popover.Semantic', () => {
       </Popover>,
     );
 
-    const popoverElement = container.querySelector('.sue-popover');
-    const contentElement = container.querySelector('.sue-popover-container');
+    const popoverElement = baseElement.querySelector('.sue-popover');
+    const contentElement = baseElement.querySelector('.sue-popover-container');
 
     expect(popoverElement).toHaveClass('top-root');
     expect(contentElement).toHaveClass('custom-container');

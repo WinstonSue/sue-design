@@ -4,7 +4,7 @@ import { extendTest } from '../../../tests/shared/demoTest';
 vi.mock('@rc-component/drawer', async () => {
   const Drawer = await vi.importActual<any>('@rc-component/drawer');
   const MockDrawer = Drawer.default;
-  return (props: any) => {
+  const OpenDrawer = (props: any) => {
     const newProps = {
       ...props,
       open: true,
@@ -14,6 +14,7 @@ vi.mock('@rc-component/drawer', async () => {
     };
     return <MockDrawer {...newProps} />;
   };
+  return { ...Drawer, default: OpenDrawer };
 });
 
 extendTest('drawer', {

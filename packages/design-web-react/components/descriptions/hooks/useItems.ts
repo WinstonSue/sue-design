@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { toArray } from '@rc-component/util';
 
 import type { DescriptionsItemType, InternalDescriptionsItemType } from '..';
 import { isNumber } from '../../_util/is';
@@ -14,7 +15,7 @@ export default function useItems(
     if (items) {
       return items;
     }
-    return React.Children.toArray(children).map((child) => {
+    return toArray(children).map((child) => {
       if (!React.isValidElement(child)) {
         return { children: child } as DescriptionsItemType;
       }

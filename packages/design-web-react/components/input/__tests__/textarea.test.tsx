@@ -23,6 +23,7 @@ describe('TextArea', () => {
   beforeAll(() => {
     Object.defineProperty(window, 'getComputedStyle', {
       value: (node: Element) => ({
+        resize: originalGetComputedStyle(node).resize,
         getPropertyValue: (prop: PropertyKey) => {
           if (prop === 'box-sizing') {
             return originalGetComputedStyle(node)[prop as unknown as number] || 'border-box';
@@ -594,20 +595,30 @@ describe('TextArea allowClear', () => {
   });
 
   it('resize: both', async () => {
-    const { container } = render(<TextArea showCount style={{ resize: 'both' }} />);
+    vi.useFakeTimers();
+    const onResize = vi.fn();
+    try {
+      const { container } = render(
+        <TextArea showCount styles={{ textarea: { resize: 'both' } }} onResize={onResize} />,
+      );
+      const textarea = container.querySelector('textarea')!;
+      expect(getComputedStyle(textarea).resize).toBe('both');
 
-    fireEvent.mouseDown(container.querySelector('textarea')!);
+      fireEvent.mouseDown(textarea);
+      triggerResize(textarea);
+      await waitFakeTimer();
 
-    triggerResize(container.querySelector('textarea')!);
-    await waitFakeTimer();
+      expect(onResize).toHaveBeenCalled();
+      expect(container.querySelector('.sue-input-textarea-affix-wrapper')).toHaveClass(
+        'sue-input-textarea-affix-wrapper-resize-dirty',
+      );
+      expect(textarea).toHaveClass('sue-input-mouse-active');
 
-    expect(container.querySelector('.sue-input-textarea-affix-wrapper')).toHaveClass(
-      'sue-input-textarea-affix-wrapper-resize-dirty',
-    );
-    expect(container.querySelector('.sue-input-mouse-active')).toBeTruthy();
-
-    fireEvent.mouseUp(container.querySelector('textarea')!);
-    expect(container.querySelector('.sue-input-mouse-active')).toBeFalsy();
+      fireEvent.mouseUp(textarea);
+      expect(textarea).not.toHaveClass('sue-input-mouse-active');
+    } finally {
+      vi.useRealTimers();
+    }
   });
 
   describe('ref.nativeElement should be the root div', () => {

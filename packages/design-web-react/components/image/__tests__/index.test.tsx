@@ -134,13 +134,15 @@ describe('Image', () => {
     );
     render(<App />);
 
-    expect(document.querySelector<HTMLElement>('.test-image-preview-class')).toHaveStyle({
-      zIndex: '1301',
-    });
+    const dialogs = Array.from(document.querySelectorAll<HTMLElement>('.sue-modal-wrap'));
+    expect(dialogs).toHaveLength(3);
+    const topModalZIndex = Math.max(...dialogs.map((dialog) => Number(dialog.style.zIndex)));
 
-    expect(document.querySelector<HTMLElement>('.test-image-preview-group-class')).toHaveStyle({
-      zIndex: '1301',
-    });
+    const imageZIndex = Number(document.querySelector<HTMLElement>('.test-image-preview-class')?.style.zIndex);
+    const groupZIndex = Number(document.querySelector<HTMLElement>('.test-image-preview-group-class')?.style.zIndex);
+    expect(imageZIndex).toBeGreaterThan(topModalZIndex);
+    expect(groupZIndex).toBeGreaterThan(topModalZIndex);
+    expect(imageZIndex).not.toBe(groupZIndex);
   });
 
   it('should support cover placement', () => {
@@ -252,7 +254,7 @@ describe('Image', () => {
     demos.forEach((demo, index) => {
       it.each(
         testCases,
-      )(`${index === 0 ? 'Image:' : 'Image.PreviewGroup'} imageMask = %s configMask = %s ,mask blur = %s`, (imageMask, configMask, expectedBlurClass, openMask) => {
+      )(`${index === 0 ? 'Image' : 'Image.PreviewGroup'} mask case %#`, (imageMask, configMask, expectedBlurClass, openMask) => {
         render(demo(imageMask as MaskType, configMask));
         fireEvent.click(document.querySelector('.sue-image')!);
 

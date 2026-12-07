@@ -28,11 +28,11 @@ describe('ColorPicker.Semantic', () => {
         root: { color: 'rgb(0, 255, 0)' },
       },
     };
-    const { container } = render(
+    const { baseElement, container } = render(
       <ColorPicker defaultValue="red" open classNames={testClassNames} styles={testStyles} />,
     );
     const root = container.querySelector('.sue-color-picker-trigger');
-    const popup = container.querySelector('.sue-color-picker');
+    const popup = baseElement.querySelector('.sue-color-picker');
     expect(root).toHaveClass(testClassNames.root);
     expect(popup).toHaveClass(testClassNames.popup.root);
     expect(root).toHaveStyle(testStyles.root);

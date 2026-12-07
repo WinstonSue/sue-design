@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`] = `
 <div
@@ -46,7 +46,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -83,7 +83,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -120,7 +120,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -188,7 +188,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -225,7 +225,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -262,7 +262,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -330,7 +330,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -367,7 +367,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -404,7 +404,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -481,7 +481,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -518,7 +518,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -555,7 +555,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -623,7 +623,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -660,7 +660,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -697,7 +697,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -765,7 +765,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -802,7 +802,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -839,7 +839,7 @@ exports[`renders components/dropdown/demo/arrow.tsx extend context correctly 1`]
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -925,7 +925,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -962,7 +962,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -999,7 +999,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1067,7 +1067,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1104,7 +1104,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1141,7 +1141,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1209,7 +1209,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1246,7 +1246,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1283,7 +1283,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1360,7 +1360,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1397,7 +1397,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1434,7 +1434,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1502,7 +1502,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1539,7 +1539,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1576,7 +1576,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1644,7 +1644,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1681,7 +1681,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1718,7 +1718,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -1759,7 +1759,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx extend context correc
 exports[`renders components/dropdown/demo/arrow-center.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/dropdown/demo/basic.tsx extend context correctly 1`] = `
-Array [
+[
   <a
     class="sue-dropdown-trigger"
   >
@@ -1774,25 +1774,23 @@ Array [
       <div
         class="sue-space-item"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
   </a>,
@@ -1817,7 +1815,7 @@ Array [
           class="sue-dropdown-menu-title-content"
         >
           <a
-            href="https://www.antgroup.com"
+            href="#"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -1850,30 +1848,39 @@ Array [
         data-menu-id="rc-menu-uuid-2"
         role="menuitem"
       >
-        <span
-          aria-label="smile"
-          class="sue-icon sue-icon-smile sue-dropdown-menu-item-icon"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-face-slightly-smiling lucide-smile sue-dropdown-menu-item-icon"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="smile"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM664 533h-48.1c-4.2 0-7.8 3.2-8.1 7.4C604 589.9 562.5 629 512 629s-92.1-39.1-95.8-88.6c-.3-4.2-3.9-7.4-8.1-7.4H360a8 8 0 00-8 8.4c4.4 84.3 74.5 151.6 160 151.6s155.6-67.3 160-151.6a8 8 0 00-8-8.4z"
-            />
-          </svg>
-        </span>
+          <path
+            d="M15 10V9"
+          />
+          <path
+            d="M16.472 15a6 6 0 01-8.943 0"
+          />
+          <path
+            d="M9 10V9"
+          />
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+        </svg>
         <span
           class="sue-dropdown-menu-title-content"
         >
           <a
-            href="https://www.aliyun.com"
+            href="#"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -1910,7 +1917,7 @@ Array [
           class="sue-dropdown-menu-title-content"
         >
           <a
-            href="https://www.luohanacademy.com"
+            href="#"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -1979,10 +1986,10 @@ Array [
 exports[`renders components/dropdown/demo/basic.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/dropdown/demo/context-menu.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-dropdown-trigger"
-    style="color: rgba(0, 0, 0, 0.45); background: rgb(245, 245, 245); height: 200px; text-align: center; line-height: 200px;"
+    style="color: rgba(13, 13, 13, 0.45); background: rgb(249, 249, 249); height: 200px; text-align: center; line-height: 200px;"
   >
     Right Click on here
   </div>,
@@ -2101,7 +2108,7 @@ Array [
 exports[`renders components/dropdown/demo/context-menu.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/dropdown/demo/custom-dropdown.tsx extend context correctly 1`] = `
-Array [
+[
   <a
     class="sue-dropdown-trigger"
   >
@@ -2116,25 +2123,23 @@ Array [
       <div
         class="sue-space-item"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
   </a>,
@@ -2143,9 +2148,9 @@ Array [
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div
-      style="background-color: rgb(255, 255, 255); border-radius: 8px; box-shadow: 0 6px 16px 0 rgba(0,0,0,0.08),
-      0 3px 6px -4px rgba(0,0,0,0.12),
-      0 9px 28px 8px rgba(0,0,0,0.05);"
+      style="background-color: rgb(255, 255, 255); border-radius: 10px; box-shadow: 0 0 0 1px rgba(0,0,0,0.08),
+0 10px 15px -3px rgba(0,0,0,0.1),
+0 4px 6px -4px rgba(0,0,0,0.1);"
     >
       <ul
         class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-test-id sue-dropdown-css-var css-var-test-id sue-dropdown-menu-css-var"
@@ -2165,7 +2170,7 @@ Array [
             class="sue-dropdown-menu-title-content"
           >
             <a
-              href="https://www.antgroup.com"
+              href="#"
               rel="noopener noreferrer"
               target="_blank"
             >
@@ -2202,7 +2207,7 @@ Array [
             class="sue-dropdown-menu-title-content"
           >
             <a
-              href="https://www.aliyun.com"
+              href="#"
               rel="noopener noreferrer"
               target="_blank"
             >
@@ -2239,7 +2244,7 @@ Array [
             class="sue-dropdown-menu-title-content"
           >
             <a
-              href="https://www.luohanacademy.com"
+              href="#"
               rel="noopener noreferrer"
               target="_blank"
             >
@@ -2325,25 +2330,35 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
       <div
@@ -2363,25 +2378,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -2413,25 +2431,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -2463,25 +2484,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -2513,25 +2537,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             data-menu-id="rc-menu-uuid-4"
             role="menuitem"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -2585,25 +2612,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="user"
-            class="sue-icon sue-icon-user"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-user"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="user"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+            />
+            <circle
+              cx="12"
+              cy="7"
+              r="4"
+            />
+          </svg>
         </span>
       </button>
       <div
@@ -2623,25 +2653,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -2673,25 +2706,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -2723,25 +2759,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -2773,25 +2812,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             data-menu-id="rc-menu-uuid-4"
             role="menuitem"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -2847,25 +2889,35 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
       <div
@@ -2885,25 +2937,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -2935,25 +2990,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -2985,25 +3043,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -3035,25 +3096,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             data-menu-id="rc-menu-uuid-4"
             role="menuitem"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -3128,25 +3192,23 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
         <span
           class="sue-btn-icon sue-btn-loading-icon"
         >
-          <span
-            aria-label="loading"
-            class="sue-icon sue-icon-loading sue-icon-spin"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-loader-circle lucide-loader-2 sue-icon sue-icon-spin"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="loading"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="0 0 1024 1024"
-              width="1em"
-            >
-              <path
-                d="M988 548c-19.9 0-36-16.1-36-36 0-59.4-11.6-117-34.6-171.3a440.45 440.45 0 00-94.3-139.9 437.71 437.71 0 00-139.9-94.3C629 83.6 571.4 72 512 72c-19.9 0-36-16.1-36-36s16.1-36 36-36c69.1 0 136.2 13.5 199.3 40.3C772.3 66 827 103 874 150c47 47 83.9 101.8 109.7 162.7 26.7 63.1 40.2 130.2 40.2 199.3.1 19.9-16 36-35.9 36z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M21 12a9 9 0 1 1-6.219-8.56"
+            />
+          </svg>
         </span>
       </button>
       <div
@@ -3166,25 +3228,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -3216,25 +3281,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -3266,25 +3334,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -3316,25 +3387,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             data-menu-id="rc-menu-uuid-4"
             role="menuitem"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -3377,25 +3451,23 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
       <span
         class="sue-btn-icon"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </span>
       <span>
         Button
@@ -3418,25 +3490,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
           role="menuitem"
           tabindex="-1"
         >
-          <span
-            aria-label="user"
-            class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-user sue-dropdown-menu-item-icon"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="user"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+            />
+            <circle
+              cx="12"
+              cy="7"
+              r="4"
+            />
+          </svg>
           <span
             class="sue-dropdown-menu-title-content"
           >
@@ -3468,25 +3543,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
           role="menuitem"
           tabindex="-1"
         >
-          <span
-            aria-label="user"
-            class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-user sue-dropdown-menu-item-icon"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="user"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+            />
+            <circle
+              cx="12"
+              cy="7"
+              r="4"
+            />
+          </svg>
           <span
             class="sue-dropdown-menu-title-content"
           >
@@ -3518,25 +3596,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
           role="menuitem"
           tabindex="-1"
         >
-          <span
-            aria-label="user"
-            class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-user sue-dropdown-menu-item-icon"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="user"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+            />
+            <circle
+              cx="12"
+              cy="7"
+              r="4"
+            />
+          </svg>
           <span
             class="sue-dropdown-menu-title-content"
           >
@@ -3568,25 +3649,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
           data-menu-id="rc-menu-uuid-4"
           role="menuitem"
         >
-          <span
-            aria-label="user"
-            class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-user sue-dropdown-menu-item-icon"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="user"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+            />
+            <circle
+              cx="12"
+              cy="7"
+              r="4"
+            />
+          </svg>
           <span
             class="sue-dropdown-menu-title-content"
           >
@@ -3639,25 +3723,35 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
       <div
@@ -3677,25 +3771,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -3727,25 +3824,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -3777,25 +3877,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -3827,25 +3930,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
             data-menu-id="rc-menu-uuid-4"
             role="menuitem"
           >
-            <span
-              aria-label="user"
-              class="sue-icon sue-icon-user sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-user sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="user"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+              />
+              <circle
+                cx="12"
+                cy="7"
+                r="4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -3884,7 +3990,7 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx extend context cor
 exports[`renders components/dropdown/demo/dropdown-button.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/dropdown/demo/event.tsx extend context correctly 1`] = `
-Array [
+[
   <a
     class="sue-dropdown-trigger"
   >
@@ -3899,25 +4005,23 @@ Array [
       <div
         class="sue-space-item"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
   </a>,
@@ -4036,7 +4140,7 @@ Array [
 exports[`renders components/dropdown/demo/event.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/dropdown/demo/extra.tsx extend context correctly 1`] = `
-Array [
+[
   <a
     class="sue-dropdown-trigger"
   >
@@ -4051,25 +4155,23 @@ Array [
       <div
         class="sue-space-item"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
   </a>,
@@ -4205,25 +4307,28 @@ Array [
         role="menuitem"
         tabindex="-1"
       >
-        <span
-          aria-label="setting"
-          class="sue-icon sue-icon-setting sue-dropdown-menu-item-icon"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-settings sue-dropdown-menu-item-icon"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="setting"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M924.8 625.7l-65.5-56c3.1-19 4.7-38.4 4.7-57.8s-1.6-38.8-4.7-57.8l65.5-56a32.03 32.03 0 009.3-35.2l-.9-2.6a443.74 443.74 0 00-79.7-137.9l-1.8-2.1a32.12 32.12 0 00-35.1-9.5l-81.3 28.9c-30-24.6-63.5-44-99.7-57.6l-15.7-85a32.05 32.05 0 00-25.8-25.7l-2.7-.5c-52.1-9.4-106.9-9.4-159 0l-2.7.5a32.05 32.05 0 00-25.8 25.7l-15.8 85.4a351.86 351.86 0 00-99 57.4l-81.9-29.1a32 32 0 00-35.1 9.5l-1.8 2.1a446.02 446.02 0 00-79.7 137.9l-.9 2.6c-4.5 12.5-.8 26.5 9.3 35.2l66.3 56.6c-3.1 18.8-4.6 38-4.6 57.1 0 19.2 1.5 38.4 4.6 57.1L99 625.5a32.03 32.03 0 00-9.3 35.2l.9 2.6c18.1 50.4 44.9 96.9 79.7 137.9l1.8 2.1a32.12 32.12 0 0035.1 9.5l81.9-29.1c29.8 24.5 63.1 43.9 99 57.4l15.8 85.4a32.05 32.05 0 0025.8 25.7l2.7.5a449.4 449.4 0 00159 0l2.7-.5a32.05 32.05 0 0025.8-25.7l15.7-85a350 350 0 0099.7-57.6l81.3 28.9a32 32 0 0035.1-9.5l1.8-2.1c34.8-41.1 61.6-87.5 79.7-137.9l.9-2.6c4.5-12.3.8-26.3-9.3-35zM788.3 465.9c2.5 15.1 3.8 30.6 3.8 46.1s-1.3 31-3.8 46.1l-6.6 40.1 74.7 63.9a370.03 370.03 0 01-42.6 73.6L721 702.8l-31.4 25.8c-23.9 19.6-50.5 35-79.3 45.8l-38.1 14.3-17.9 97a377.5 377.5 0 01-85 0l-17.9-97.2-37.8-14.5c-28.5-10.8-55-26.2-78.7-45.7l-31.4-25.9-93.4 33.2c-17-22.9-31.2-47.6-42.6-73.6l75.5-64.5-6.5-40c-2.4-14.9-3.7-30.3-3.7-45.5 0-15.3 1.2-30.6 3.7-45.5l6.5-40-75.5-64.5c11.3-26.1 25.6-50.7 42.6-73.6l93.4 33.2 31.4-25.9c23.7-19.5 50.2-34.9 78.7-45.7l37.9-14.3 17.9-97.2c28.1-3.2 56.8-3.2 85 0l17.9 97 38.1 14.3c28.7 10.8 55.4 26.2 79.3 45.8l31.4 25.8 92.8-32.9c17 22.9 31.2 47.6 42.6 73.6L781.8 426l6.5 39.9zM512 326c-97.2 0-176 78.8-176 176s78.8 176 176 176 176-78.8 176-176-78.8-176-176-176zm79.2 255.2A111.6 111.6 0 01512 614c-29.9 0-58-11.7-79.2-32.8A111.6 111.6 0 01400 502c0-29.9 11.7-58 32.8-79.2C454 401.6 482.1 390 512 390c29.9 0 58 11.6 79.2 32.8A111.6 111.6 0 01624 502c0 29.9-11.7 58-32.8 79.2z"
-            />
-          </svg>
-        </span>
+          <path
+            d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+          />
+          <circle
+            cx="12"
+            cy="12"
+            r="3"
+          />
+        </svg>
         <span
           class="sue-dropdown-menu-title-content sue-dropdown-menu-title-content-with-extra"
         >
@@ -4268,257 +4373,8 @@ Array [
 
 exports[`renders components/dropdown/demo/extra.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/dropdown/demo/icon-debug.tsx extend context correctly 1`] = `
-<div
-  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
->
-  <div
-    class="sue-space-item"
-  >
-    <div
-      class="sue-space-compact sue-space-compact-block sue-dropdown-button"
-    >
-      <button
-        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-compact-item sue-btn-compact-first-item"
-        type="button"
-      >
-        <span>
-          Submit
-        </span>
-      </button>
-      <button
-        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item sue-dropdown-trigger"
-        type="button"
-      >
-        <span
-          class="sue-btn-icon"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </button>
-      <div
-        class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-dropdown-css-var sue-dropdown-placement-bottomRight"
-        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-      >
-        <ul
-          class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-test-id sue-dropdown-css-var css-var-test-id sue-dropdown-menu-css-var"
-          data-menu-list="true"
-          role="menu"
-          tabindex="0"
-        />
-        <div
-          aria-hidden="true"
-          style="display: none;"
-        />
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-space-item"
-  >
-    <div
-      class="sue-space-compact sue-space-compact-block sue-dropdown-button"
-    >
-      <button
-        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-compact-item sue-btn-compact-first-item"
-        type="button"
-      >
-        <span>
-          Submit
-        </span>
-      </button>
-      <button
-        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item sue-dropdown-trigger"
-        type="button"
-      >
-        <span
-          class="sue-btn-icon"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </button>
-      <div
-        class="sue-dropdown sue-slide-down-appear sue-slide-down-appear-prepare sue-slide-down css-var-test-id sue-dropdown-css-var sue-dropdown-placement-top"
-        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-      >
-        <ul
-          class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-test-id sue-dropdown-css-var css-var-test-id sue-dropdown-menu-css-var"
-          data-menu-list="true"
-          role="menu"
-          tabindex="0"
-        />
-        <div
-          aria-hidden="true"
-          style="display: none;"
-        />
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-space-item"
-  >
-    <div
-      class="sue-space-compact"
-    >
-      <button
-        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-compact-item sue-btn-compact-first-item"
-        type="button"
-      >
-        <span>
-          Submit
-        </span>
-      </button>
-      <button
-        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item sue-dropdown-trigger"
-        type="button"
-      >
-        <span
-          class="sue-btn-icon"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </button>
-      <div
-        class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-dropdown-css-var sue-dropdown-placement-bottomLeft"
-        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-      >
-        <ul
-          class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-test-id sue-dropdown-css-var css-var-test-id sue-dropdown-menu-css-var"
-          data-menu-list="true"
-          role="menu"
-          tabindex="0"
-        />
-        <div
-          aria-hidden="true"
-          style="display: none;"
-        />
-      </div>
-    </div>
-  </div>
-  <div
-    class="sue-space-item"
-  >
-    <div
-      class="sue-space-compact"
-    >
-      <button
-        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-compact-item sue-btn-compact-first-item"
-        type="button"
-      >
-        <span>
-          Submit
-        </span>
-      </button>
-      <button
-        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item sue-dropdown-trigger"
-        type="button"
-      >
-        <span
-          class="sue-btn-icon"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </button>
-      <div
-        class="sue-dropdown sue-slide-down-appear sue-slide-down-appear-prepare sue-slide-down css-var-test-id sue-dropdown-css-var sue-dropdown-placement-top"
-        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-      >
-        <ul
-          class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-test-id sue-dropdown-css-var css-var-test-id sue-dropdown-menu-css-var"
-          data-menu-list="true"
-          role="menu"
-          tabindex="0"
-        />
-        <div
-          aria-hidden="true"
-          style="display: none;"
-        />
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/dropdown/demo/icon-debug.tsx extend context correctly 2`] = `
-[
-  "Warning: [antd: Dropdown.Button] \`Dropdown.Button\` is deprecated. Please use \`Space.Compact + Dropdown + Button\` instead.",
-]
-`;
-
 exports[`renders components/dropdown/demo/item.tsx extend context correctly 1`] = `
-Array [
+[
   <a
     class="sue-dropdown-trigger"
   >
@@ -4533,25 +4389,23 @@ Array [
       <div
         class="sue-space-item"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
   </a>,
@@ -4576,7 +4430,7 @@ Array [
           class="sue-dropdown-menu-title-content"
         >
           <a
-            href="https://www.antgroup.com"
+            href="#"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -4613,7 +4467,7 @@ Array [
           class="sue-dropdown-menu-title-content"
         >
           <a
-            href="https://www.aliyun.com"
+            href="#"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -4702,25 +4556,23 @@ exports[`renders components/dropdown/demo/loading.tsx extend context correctly 1
         <span
           class="sue-btn-icon sue-btn-loading-icon"
         >
-          <span
-            aria-label="loading"
-            class="sue-icon sue-icon-loading sue-icon-spin"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-loader-circle lucide-loader-2 sue-icon sue-icon-spin"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="loading"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="0 0 1024 1024"
-              width="1em"
-            >
-              <path
-                d="M988 548c-19.9 0-36-16.1-36-36 0-59.4-11.6-117-34.6-171.3a440.45 440.45 0 00-94.3-139.9 437.71 437.71 0 00-139.9-94.3C629 83.6 571.4 72 512 72c-19.9 0-36-16.1-36-36s16.1-36 36-36c69.1 0 136.2 13.5 199.3 40.3C772.3 66 827 103 874 150c47 47 83.9 101.8 109.7 162.7 26.7 63.1 40.2 130.2 40.2 199.3.1 19.9-16 36-35.9 36z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M21 12a9 9 0 1 1-6.219-8.56"
+            />
+          </svg>
         </span>
         <span>
           Submit
@@ -4733,25 +4585,35 @@ exports[`renders components/dropdown/demo/loading.tsx extend context correctly 1
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
       <div
@@ -4816,25 +4678,23 @@ exports[`renders components/dropdown/demo/loading.tsx extend context correctly 1
         <span
           class="sue-btn-icon sue-btn-loading-icon"
         >
-          <span
-            aria-label="loading"
-            class="sue-icon sue-icon-loading sue-icon-spin"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-loader-circle lucide-loader-2 sue-icon sue-icon-spin"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="loading"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="0 0 1024 1024"
-              width="1em"
-            >
-              <path
-                d="M988 548c-19.9 0-36-16.1-36-36 0-59.4-11.6-117-34.6-171.3a440.45 440.45 0 00-94.3-139.9 437.71 437.71 0 00-139.9-94.3C629 83.6 571.4 72 512 72c-19.9 0-36-16.1-36-36s16.1-36 36-36c69.1 0 136.2 13.5 199.3 40.3C772.3 66 827 103 874 150c47 47 83.9 101.8 109.7 162.7 26.7 63.1 40.2 130.2 40.2 199.3.1 19.9-16 36-35.9 36z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M21 12a9 9 0 1 1-6.219-8.56"
+            />
+          </svg>
         </span>
         <span>
           Submit
@@ -4847,25 +4707,35 @@ exports[`renders components/dropdown/demo/loading.tsx extend context correctly 1
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
       <div
@@ -4938,25 +4808,35 @@ exports[`renders components/dropdown/demo/loading.tsx extend context correctly 1
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
       <div
@@ -5029,25 +4909,23 @@ exports[`renders components/dropdown/demo/loading.tsx extend context correctly 1
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </button>
       <div
@@ -5104,829 +4982,8 @@ exports[`renders components/dropdown/demo/loading.tsx extend context correctly 1
 
 exports[`renders components/dropdown/demo/loading.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/dropdown/demo/menu-full.tsx extend context correctly 1`] = `
-Array [
-  <a
-    class="sue-dropdown-trigger"
-  >
-    <div
-      class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-    >
-      <div
-        class="sue-space-item"
-      >
-        Hover to check menu style
-      </div>
-      <div
-        class="sue-space-item"
-      >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
-        >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
-      </div>
-    </div>
-  </a>,
-  <div
-    class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-dropdown-css-var sue-dropdown-placement-bottomLeft"
-    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-  >
-    <ul
-      class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-test-id sue-dropdown-css-var css-var-test-id sue-dropdown-menu-css-var"
-      data-menu-list="true"
-      role="menu"
-      tabindex="0"
-    >
-      <li
-        class="sue-dropdown-menu-item-group"
-        role="presentation"
-      >
-        <div
-          class="sue-dropdown-menu-item-group-title"
-          role="presentation"
-          title="Item Group"
-        >
-          Item Group
-        </div>
-        <ul
-          class="sue-dropdown-menu-item-group-list"
-          role="group"
-        >
-          <li
-            aria-describedby="test-id"
-            class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-            data-menu-id="rc-menu-uuid-01"
-            role="menuitem"
-            tabindex="-1"
-          >
-            <span
-              class="sue-dropdown-menu-title-content"
-            >
-              Option 0
-            </span>
-          </li>
-          <div
-            class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-          >
-            <div
-              class="sue-tooltip-arrow"
-              style="position: absolute; top: 0px; left: 0px;"
-            >
-              <span
-                class="sue-tooltip-arrow-content"
-              />
-            </div>
-            <div
-              class="sue-tooltip-container"
-              id="test-id"
-              role="tooltip"
-            />
-          </div>
-          <li
-            aria-describedby="test-id"
-            class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-            data-menu-id="rc-menu-uuid-02"
-            role="menuitem"
-            tabindex="-1"
-          >
-            <span
-              class="sue-dropdown-menu-title-content"
-            >
-              Option 0
-            </span>
-          </li>
-          <div
-            class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-          >
-            <div
-              class="sue-tooltip-arrow"
-              style="position: absolute; top: 0px; left: 0px;"
-            >
-              <span
-                class="sue-tooltip-arrow-content"
-              />
-            </div>
-            <div
-              class="sue-tooltip-container"
-              id="test-id"
-              role="tooltip"
-            />
-          </div>
-        </ul>
-      </li>
-      <li
-        class="sue-dropdown-menu-submenu sue-dropdown-menu-submenu-vertical sue-dropdown-menu-submenu-open sue-dropdown-menu-submenu-selected"
-        role="none"
-      >
-        <div
-          aria-controls="rc-menu-uuid-sub1-popup"
-          aria-expanded="true"
-          aria-haspopup="true"
-          class="sue-dropdown-menu-submenu-title"
-          data-menu-id="rc-menu-uuid-sub1"
-          role="menuitem"
-          tabindex="-1"
-        >
-          <span
-            aria-label="mail"
-            class="sue-icon sue-icon-mail sue-dropdown-menu-item-icon"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="mail"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M928 160H96c-17.7 0-32 14.3-32 32v640c0 17.7 14.3 32 32 32h832c17.7 0 32-14.3 32-32V192c0-17.7-14.3-32-32-32zm-40 110.8V792H136V270.8l-27.6-21.5 39.3-50.5 42.8 33.3h643.1l42.8-33.3 39.3 50.5-27.7 21.5zM833.6 232L512 482 190.4 232l-42.8-33.3-39.3 50.5 27.6 21.5 341.6 265.6a55.99 55.99 0 0068.7 0L888 270.8l27.6-21.5-39.3-50.5-42.7 33.2z"
-              />
-            </svg>
-          </span>
-          <span
-            class="sue-dropdown-menu-title-content"
-          >
-            Navigation One
-          </span>
-          <span
-            class="sue-dropdown-menu-submenu-expand-icon sue-dropdown-menu-submenu-arrow"
-          >
-            <span
-              aria-label="right"
-              class="sue-icon sue-icon-right sue-dropdown-menu-submenu-arrow-icon"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="right"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-        <div
-          class="sue-dropdown-menu-submenu sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-dropdown-menu-submenu-popup sue-dropdown-menu sue-dropdown-menu-light css-var-test-id sue-dropdown-css-var css-var-test-id sue-dropdown-menu-css-var sue-dropdown-menu-submenu-placement-rightTop"
-          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-        >
-          <ul
-            class="sue-dropdown-menu sue-dropdown-menu-sub sue-dropdown-menu-vertical"
-            data-menu-list="true"
-            id="rc-menu-uuid-sub1-popup"
-            role="menu"
-          >
-            <li
-              class="sue-dropdown-menu-item-group"
-              role="presentation"
-            >
-              <div
-                class="sue-dropdown-menu-item-group-title"
-                role="presentation"
-                title="Item 1"
-              >
-                Item 1
-              </div>
-              <ul
-                class="sue-dropdown-menu-item-group-list"
-                role="group"
-              >
-                <li
-                  aria-describedby="test-id"
-                  class="sue-dropdown-menu-item sue-dropdown-menu-item-selected sue-dropdown-menu-item-only-child"
-                  data-menu-id="rc-menu-uuid-1"
-                  role="menuitem"
-                  tabindex="-1"
-                >
-                  <span
-                    class="sue-dropdown-menu-title-content"
-                  >
-                    Option 1
-                  </span>
-                </li>
-                <div
-                  class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-                  style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-                >
-                  <div
-                    class="sue-tooltip-arrow"
-                    style="position: absolute; top: 0px; left: 0px;"
-                  >
-                    <span
-                      class="sue-tooltip-arrow-content"
-                    />
-                  </div>
-                  <div
-                    class="sue-tooltip-container"
-                    id="test-id"
-                    role="tooltip"
-                  />
-                </div>
-                <li
-                  aria-describedby="test-id"
-                  class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                  data-menu-id="rc-menu-uuid-2"
-                  role="menuitem"
-                  tabindex="-1"
-                >
-                  <span
-                    class="sue-dropdown-menu-title-content"
-                  >
-                    Option 2
-                  </span>
-                </li>
-                <div
-                  class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-                  style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-                >
-                  <div
-                    class="sue-tooltip-arrow"
-                    style="position: absolute; top: 0px; left: 0px;"
-                  >
-                    <span
-                      class="sue-tooltip-arrow-content"
-                    />
-                  </div>
-                  <div
-                    class="sue-tooltip-container"
-                    id="test-id"
-                    role="tooltip"
-                  />
-                </div>
-              </ul>
-            </li>
-            <li
-              class="sue-dropdown-menu-item-group"
-              role="presentation"
-            >
-              <div
-                class="sue-dropdown-menu-item-group-title"
-                role="presentation"
-                title="Item 2"
-              >
-                Item 2
-              </div>
-              <ul
-                class="sue-dropdown-menu-item-group-list"
-                role="group"
-              >
-                <li
-                  aria-describedby="test-id"
-                  class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                  data-menu-id="rc-menu-uuid-3"
-                  role="menuitem"
-                  tabindex="-1"
-                >
-                  <span
-                    class="sue-dropdown-menu-title-content"
-                  >
-                    Option 3
-                  </span>
-                </li>
-                <div
-                  class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-                  style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-                >
-                  <div
-                    class="sue-tooltip-arrow"
-                    style="position: absolute; top: 0px; left: 0px;"
-                  >
-                    <span
-                      class="sue-tooltip-arrow-content"
-                    />
-                  </div>
-                  <div
-                    class="sue-tooltip-container"
-                    id="test-id"
-                    role="tooltip"
-                  />
-                </div>
-                <li
-                  aria-describedby="test-id"
-                  class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                  data-menu-id="rc-menu-uuid-4"
-                  role="menuitem"
-                  tabindex="-1"
-                >
-                  <span
-                    class="sue-dropdown-menu-title-content"
-                  >
-                    Option 4
-                  </span>
-                </li>
-                <div
-                  class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-                  style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-                >
-                  <div
-                    class="sue-tooltip-arrow"
-                    style="position: absolute; top: 0px; left: 0px;"
-                  >
-                    <span
-                      class="sue-tooltip-arrow-content"
-                    />
-                  </div>
-                  <div
-                    class="sue-tooltip-container"
-                    id="test-id"
-                    role="tooltip"
-                  />
-                </div>
-              </ul>
-            </li>
-          </ul>
-        </div>
-      </li>
-      <li
-        class="sue-dropdown-menu-submenu sue-dropdown-menu-submenu-vertical"
-        role="none"
-      >
-        <div
-          aria-controls="rc-menu-uuid-sub2-popup"
-          aria-expanded="false"
-          aria-haspopup="true"
-          class="sue-dropdown-menu-submenu-title"
-          data-menu-id="rc-menu-uuid-sub2"
-          role="menuitem"
-          tabindex="-1"
-        >
-          <span
-            aria-label="appstore"
-            class="sue-icon sue-icon-appstore sue-dropdown-menu-item-icon"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="appstore"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M464 144H160c-8.8 0-16 7.2-16 16v304c0 8.8 7.2 16 16 16h304c8.8 0 16-7.2 16-16V160c0-8.8-7.2-16-16-16zm-52 268H212V212h200v200zm452-268H560c-8.8 0-16 7.2-16 16v304c0 8.8 7.2 16 16 16h304c8.8 0 16-7.2 16-16V160c0-8.8-7.2-16-16-16zm-52 268H612V212h200v200zM464 544H160c-8.8 0-16 7.2-16 16v304c0 8.8 7.2 16 16 16h304c8.8 0 16-7.2 16-16V560c0-8.8-7.2-16-16-16zm-52 268H212V612h200v200zm452-268H560c-8.8 0-16 7.2-16 16v304c0 8.8 7.2 16 16 16h304c8.8 0 16-7.2 16-16V560c0-8.8-7.2-16-16-16zm-52 268H612V612h200v200z"
-              />
-            </svg>
-          </span>
-          <span
-            class="sue-dropdown-menu-title-content"
-          >
-            Navigation Two
-          </span>
-          <span
-            class="sue-dropdown-menu-submenu-expand-icon sue-dropdown-menu-submenu-arrow"
-          >
-            <span
-              aria-label="right"
-              class="sue-icon sue-icon-right sue-dropdown-menu-submenu-arrow-icon"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="right"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-        <div
-          class="sue-dropdown-menu-submenu sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-dropdown-menu-submenu-popup sue-dropdown-menu sue-dropdown-menu-light css-var-test-id sue-dropdown-css-var css-var-test-id sue-dropdown-menu-css-var sue-dropdown-menu-submenu-placement-rightTop"
-          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-        >
-          <ul
-            class="sue-dropdown-menu sue-dropdown-menu-sub sue-dropdown-menu-vertical"
-            data-menu-list="true"
-            id="rc-menu-uuid-sub2-popup"
-            role="menu"
-          >
-            <li
-              aria-describedby="test-id"
-              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-              data-menu-id="rc-menu-uuid-5"
-              role="menuitem"
-              tabindex="-1"
-            >
-              <span
-                class="sue-dropdown-menu-title-content"
-              >
-                Option 5
-              </span>
-            </li>
-            <div
-              class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-              style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-            >
-              <div
-                class="sue-tooltip-arrow"
-                style="position: absolute; top: 0px; left: 0px;"
-              >
-                <span
-                  class="sue-tooltip-arrow-content"
-                />
-              </div>
-              <div
-                class="sue-tooltip-container"
-                id="test-id"
-                role="tooltip"
-              />
-            </div>
-            <li
-              aria-describedby="test-id"
-              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-              data-menu-id="rc-menu-uuid-6"
-              role="menuitem"
-              tabindex="-1"
-            >
-              <span
-                class="sue-dropdown-menu-title-content"
-              >
-                Option 6
-              </span>
-            </li>
-            <div
-              class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-              style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-            >
-              <div
-                class="sue-tooltip-arrow"
-                style="position: absolute; top: 0px; left: 0px;"
-              >
-                <span
-                  class="sue-tooltip-arrow-content"
-                />
-              </div>
-              <div
-                class="sue-tooltip-container"
-                id="test-id"
-                role="tooltip"
-              />
-            </div>
-            <li
-              class="sue-dropdown-menu-submenu sue-dropdown-menu-submenu-vertical"
-              role="none"
-            >
-              <div
-                aria-controls="rc-menu-uuid-sub3-popup"
-                aria-expanded="false"
-                aria-haspopup="true"
-                class="sue-dropdown-menu-submenu-title"
-                data-menu-id="rc-menu-uuid-sub3"
-                role="menuitem"
-                tabindex="-1"
-              >
-                <span
-                  class="sue-dropdown-menu-title-content"
-                >
-                  Submenu
-                </span>
-                <span
-                  class="sue-dropdown-menu-submenu-expand-icon sue-dropdown-menu-submenu-arrow"
-                >
-                  <span
-                    aria-label="right"
-                    class="sue-icon sue-icon-right sue-dropdown-menu-submenu-arrow-icon"
-                    role="img"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      data-icon="right"
-                      fill="currentColor"
-                      focusable="false"
-                      height="1em"
-                      viewBox="64 64 896 896"
-                      width="1em"
-                    >
-                      <path
-                        d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                      />
-                    </svg>
-                  </span>
-                </span>
-              </div>
-              <div
-                class="sue-dropdown-menu-submenu sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-dropdown-menu-submenu-popup sue-dropdown-menu sue-dropdown-menu-light css-var-test-id sue-dropdown-css-var css-var-test-id sue-dropdown-menu-css-var sue-dropdown-menu-submenu-placement-rightTop"
-                style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-              >
-                <ul
-                  class="sue-dropdown-menu sue-dropdown-menu-sub sue-dropdown-menu-vertical"
-                  data-menu-list="true"
-                  id="rc-menu-uuid-sub3-popup"
-                  role="menu"
-                >
-                  <li
-                    aria-describedby="test-id"
-                    class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                    data-menu-id="rc-menu-uuid-7"
-                    role="menuitem"
-                    tabindex="-1"
-                  >
-                    <span
-                      class="sue-dropdown-menu-title-content"
-                    >
-                      Option 7
-                    </span>
-                  </li>
-                  <div
-                    class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-                    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-                  >
-                    <div
-                      class="sue-tooltip-arrow"
-                      style="position: absolute; top: 0px; left: 0px;"
-                    >
-                      <span
-                        class="sue-tooltip-arrow-content"
-                      />
-                    </div>
-                    <div
-                      class="sue-tooltip-container"
-                      id="test-id"
-                      role="tooltip"
-                    />
-                  </div>
-                  <li
-                    aria-describedby="test-id"
-                    class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                    data-menu-id="rc-menu-uuid-8"
-                    role="menuitem"
-                    tabindex="-1"
-                  >
-                    <span
-                      class="sue-dropdown-menu-title-content"
-                    >
-                      Option 8
-                    </span>
-                  </li>
-                  <div
-                    class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-                    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-                  >
-                    <div
-                      class="sue-tooltip-arrow"
-                      style="position: absolute; top: 0px; left: 0px;"
-                    >
-                      <span
-                        class="sue-tooltip-arrow-content"
-                      />
-                    </div>
-                    <div
-                      class="sue-tooltip-container"
-                      id="test-id"
-                      role="tooltip"
-                    />
-                  </div>
-                </ul>
-              </div>
-            </li>
-          </ul>
-        </div>
-      </li>
-      <li
-        class="sue-dropdown-menu-submenu sue-dropdown-menu-submenu-vertical"
-        role="none"
-      >
-        <div
-          aria-controls="rc-menu-uuid-sub4-popup"
-          aria-expanded="false"
-          aria-haspopup="true"
-          class="sue-dropdown-menu-submenu-title"
-          data-menu-id="rc-menu-uuid-sub4"
-          role="menuitem"
-          tabindex="-1"
-        >
-          <span
-            aria-label="setting"
-            class="sue-icon sue-icon-setting sue-dropdown-menu-item-icon"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="setting"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M924.8 625.7l-65.5-56c3.1-19 4.7-38.4 4.7-57.8s-1.6-38.8-4.7-57.8l65.5-56a32.03 32.03 0 009.3-35.2l-.9-2.6a443.74 443.74 0 00-79.7-137.9l-1.8-2.1a32.12 32.12 0 00-35.1-9.5l-81.3 28.9c-30-24.6-63.5-44-99.7-57.6l-15.7-85a32.05 32.05 0 00-25.8-25.7l-2.7-.5c-52.1-9.4-106.9-9.4-159 0l-2.7.5a32.05 32.05 0 00-25.8 25.7l-15.8 85.4a351.86 351.86 0 00-99 57.4l-81.9-29.1a32 32 0 00-35.1 9.5l-1.8 2.1a446.02 446.02 0 00-79.7 137.9l-.9 2.6c-4.5 12.5-.8 26.5 9.3 35.2l66.3 56.6c-3.1 18.8-4.6 38-4.6 57.1 0 19.2 1.5 38.4 4.6 57.1L99 625.5a32.03 32.03 0 00-9.3 35.2l.9 2.6c18.1 50.4 44.9 96.9 79.7 137.9l1.8 2.1a32.12 32.12 0 0035.1 9.5l81.9-29.1c29.8 24.5 63.1 43.9 99 57.4l15.8 85.4a32.05 32.05 0 0025.8 25.7l2.7.5a449.4 449.4 0 00159 0l2.7-.5a32.05 32.05 0 0025.8-25.7l15.7-85a350 350 0 0099.7-57.6l81.3 28.9a32 32 0 0035.1-9.5l1.8-2.1c34.8-41.1 61.6-87.5 79.7-137.9l.9-2.6c4.5-12.3.8-26.3-9.3-35zM788.3 465.9c2.5 15.1 3.8 30.6 3.8 46.1s-1.3 31-3.8 46.1l-6.6 40.1 74.7 63.9a370.03 370.03 0 01-42.6 73.6L721 702.8l-31.4 25.8c-23.9 19.6-50.5 35-79.3 45.8l-38.1 14.3-17.9 97a377.5 377.5 0 01-85 0l-17.9-97.2-37.8-14.5c-28.5-10.8-55-26.2-78.7-45.7l-31.4-25.9-93.4 33.2c-17-22.9-31.2-47.6-42.6-73.6l75.5-64.5-6.5-40c-2.4-14.9-3.7-30.3-3.7-45.5 0-15.3 1.2-30.6 3.7-45.5l6.5-40-75.5-64.5c11.3-26.1 25.6-50.7 42.6-73.6l93.4 33.2 31.4-25.9c23.7-19.5 50.2-34.9 78.7-45.7l37.9-14.3 17.9-97.2c28.1-3.2 56.8-3.2 85 0l17.9 97 38.1 14.3c28.7 10.8 55.4 26.2 79.3 45.8l31.4 25.8 92.8-32.9c17 22.9 31.2 47.6 42.6 73.6L781.8 426l6.5 39.9zM512 326c-97.2 0-176 78.8-176 176s78.8 176 176 176 176-78.8 176-176-78.8-176-176-176zm79.2 255.2A111.6 111.6 0 01512 614c-29.9 0-58-11.7-79.2-32.8A111.6 111.6 0 01400 502c0-29.9 11.7-58 32.8-79.2C454 401.6 482.1 390 512 390c29.9 0 58 11.6 79.2 32.8A111.6 111.6 0 01624 502c0 29.9-11.7 58-32.8 79.2z"
-              />
-            </svg>
-          </span>
-          <span
-            class="sue-dropdown-menu-title-content"
-          >
-            Navigation Three
-          </span>
-          <span
-            class="sue-dropdown-menu-submenu-expand-icon sue-dropdown-menu-submenu-arrow"
-          >
-            <span
-              aria-label="right"
-              class="sue-icon sue-icon-right sue-dropdown-menu-submenu-arrow-icon"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="right"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                />
-              </svg>
-            </span>
-          </span>
-        </div>
-        <div
-          class="sue-dropdown-menu-submenu sue-zoom-big-appear sue-zoom-big-appear-prepare sue-zoom-big sue-dropdown-menu-submenu-popup sue-dropdown-menu sue-dropdown-menu-light css-var-test-id sue-dropdown-css-var css-var-test-id sue-dropdown-menu-css-var sue-dropdown-menu-submenu-placement-rightTop"
-          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-        >
-          <ul
-            class="sue-dropdown-menu sue-dropdown-menu-sub sue-dropdown-menu-vertical"
-            data-menu-list="true"
-            id="rc-menu-uuid-sub4-popup"
-            role="menu"
-          >
-            <li
-              aria-describedby="test-id"
-              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-              data-menu-id="rc-menu-uuid-9"
-              role="menuitem"
-              tabindex="-1"
-            >
-              <span
-                class="sue-dropdown-menu-title-content"
-              >
-                Option 9
-              </span>
-            </li>
-            <div
-              class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-              style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-            >
-              <div
-                class="sue-tooltip-arrow"
-                style="position: absolute; top: 0px; left: 0px;"
-              >
-                <span
-                  class="sue-tooltip-arrow-content"
-                />
-              </div>
-              <div
-                class="sue-tooltip-container"
-                id="test-id"
-                role="tooltip"
-              />
-            </div>
-            <li
-              aria-describedby="test-id"
-              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-              data-menu-id="rc-menu-uuid-10"
-              role="menuitem"
-              tabindex="-1"
-            >
-              <span
-                class="sue-dropdown-menu-title-content"
-              >
-                Option 10
-              </span>
-            </li>
-            <div
-              class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-              style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-            >
-              <div
-                class="sue-tooltip-arrow"
-                style="position: absolute; top: 0px; left: 0px;"
-              >
-                <span
-                  class="sue-tooltip-arrow-content"
-                />
-              </div>
-              <div
-                class="sue-tooltip-container"
-                id="test-id"
-                role="tooltip"
-              />
-            </div>
-            <li
-              aria-describedby="test-id"
-              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-              data-menu-id="rc-menu-uuid-11"
-              role="menuitem"
-              tabindex="-1"
-            >
-              <span
-                class="sue-dropdown-menu-title-content"
-              >
-                Option 11
-              </span>
-            </li>
-            <div
-              class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-              style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-            >
-              <div
-                class="sue-tooltip-arrow"
-                style="position: absolute; top: 0px; left: 0px;"
-              >
-                <span
-                  class="sue-tooltip-arrow-content"
-                />
-              </div>
-              <div
-                class="sue-tooltip-container"
-                id="test-id"
-                role="tooltip"
-              />
-            </div>
-            <li
-              aria-describedby="test-id"
-              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-              data-menu-id="rc-menu-uuid-12"
-              role="menuitem"
-              tabindex="-1"
-            >
-              <span
-                class="sue-dropdown-menu-title-content"
-              >
-                Option 12
-              </span>
-            </li>
-            <div
-              class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-              style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-            >
-              <div
-                class="sue-tooltip-arrow"
-                style="position: absolute; top: 0px; left: 0px;"
-              >
-                <span
-                  class="sue-tooltip-arrow-content"
-                />
-              </div>
-              <div
-                class="sue-tooltip-container"
-                id="test-id"
-                role="tooltip"
-              />
-            </div>
-          </ul>
-        </div>
-      </li>
-    </ul>
-    <div
-      aria-hidden="true"
-      style="display: none;"
-    />
-  </div>,
-]
-`;
-
-exports[`renders components/dropdown/demo/menu-full.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/dropdown/demo/overlay-open.tsx extend context correctly 1`] = `
-Array [
+[
   <a
     class="sue-dropdown-trigger"
   >
@@ -5941,25 +4998,23 @@ Array [
       <div
         class="sue-space-item"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
   </a>,
@@ -6120,7 +5175,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6157,7 +5212,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6194,7 +5249,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6259,7 +5314,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6296,7 +5351,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6333,7 +5388,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6398,7 +5453,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6435,7 +5490,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6472,7 +5527,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6546,7 +5601,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6583,7 +5638,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6620,7 +5675,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6685,7 +5740,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6722,7 +5777,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6759,7 +5814,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6824,7 +5879,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6861,7 +5916,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6898,7 +5953,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -6972,7 +6027,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7009,7 +6064,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7046,7 +6101,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7111,7 +6166,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7148,7 +6203,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7185,7 +6240,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7250,7 +6305,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7287,7 +6342,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7324,7 +6379,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7398,7 +6453,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7435,7 +6490,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7472,7 +6527,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7537,7 +6592,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7574,7 +6629,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7611,7 +6666,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7676,7 +6731,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.antgroup.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7713,7 +6768,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.aliyun.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7750,7 +6805,7 @@ exports[`renders components/dropdown/demo/placement.tsx extend context correctly
                 class="sue-dropdown-menu-title-content"
               >
                 <a
-                  href="https://www.luohanacademy.com"
+                  href="#"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -7818,7 +6873,7 @@ exports[`renders components/dropdown/demo/render-panel.tsx extend context correc
           class="sue-dropdown-menu-title-content"
         >
           <a
-            href="https://www.antgroup.com"
+            href="#"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -7851,30 +6906,39 @@ exports[`renders components/dropdown/demo/render-panel.tsx extend context correc
         data-menu-id="rc-menu-uuid-2"
         role="menuitem"
       >
-        <span
-          aria-label="smile"
-          class="sue-icon sue-icon-smile sue-dropdown-menu-item-icon"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-face-slightly-smiling lucide-smile sue-dropdown-menu-item-icon"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="smile"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM664 533h-48.1c-4.2 0-7.8 3.2-8.1 7.4C604 589.9 562.5 629 512 629s-92.1-39.1-95.8-88.6c-.3-4.2-3.9-7.4-8.1-7.4H360a8 8 0 00-8 8.4c4.4 84.3 74.5 151.6 160 151.6s155.6-67.3 160-151.6a8 8 0 00-8-8.4z"
-            />
-          </svg>
-        </span>
+          <path
+            d="M15 10V9"
+          />
+          <path
+            d="M16.472 15a6 6 0 01-8.943 0"
+          />
+          <path
+            d="M9 10V9"
+          />
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+        </svg>
         <span
           class="sue-dropdown-menu-title-content"
         >
           <a
-            href="https://www.aliyun.com"
+            href="#"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -7911,7 +6975,7 @@ exports[`renders components/dropdown/demo/render-panel.tsx extend context correc
           class="sue-dropdown-menu-title-content"
         >
           <a
-            href="https://www.luohanacademy.com"
+            href="#"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -7980,43 +7044,46 @@ exports[`renders components/dropdown/demo/render-panel.tsx extend context correc
 exports[`renders components/dropdown/demo/render-panel.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/dropdown/demo/selectable.tsx extend context correctly 1`] = `
-Array [
-  <a
-    class="sue-typography sue-typography-link sue-dropdown-trigger css-var-test-id"
+[
+  <span
+    class="sue-dropdown-trigger"
   >
-    <div
-      class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
+    <a
+      class="sue-dropdown-trigger"
+      style="color: var(--sue-color-link, #1677ff);"
     >
       <div
-        class="sue-space-item"
+        class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
       >
-        Selectable
-      </div>
-      <div
-        class="sue-space-item"
-      >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <div
+          class="sue-space-item"
+        >
+          Selectable
+        </div>
+        <div
+          class="sue-space-item"
         >
           <svg
             aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
+            class="lucide lucide-chevron-down"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
             <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
+              d="m6 9 6 6 6-6"
             />
           </svg>
-        </span>
+        </div>
       </div>
-    </div>
-  </a>,
+    </a>
+  </span>,
   <div
     class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-dropdown-css-var sue-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
@@ -8131,132 +7198,6 @@ Array [
 
 exports[`renders components/dropdown/demo/selectable.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/dropdown/demo/selection.tsx extend context correctly 1`] = `
-Array [
-  <span
-    aria-hidden="true"
-    class="sue-dropdown-trigger acss-1iewsaa"
-    style="left: -9999px; top: -9999px;"
-  />,
-  <div
-    class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-dropdown-css-var sue-dropdown-placement-bottom"
-    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-  >
-    <ul
-      class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-test-id sue-dropdown-css-var css-var-test-id sue-dropdown-menu-css-var"
-      data-menu-list="true"
-      role="menu"
-      tabindex="0"
-    >
-      <li
-        aria-describedby="test-id"
-        class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-        data-menu-id="rc-menu-uuid-mask"
-        role="menuitem"
-        tabindex="-1"
-      >
-        <span
-          class="sue-dropdown-menu-title-content"
-        >
-          Mask keyword
-        </span>
-      </li>
-      <div
-        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-      >
-        <div
-          class="sue-tooltip-arrow"
-          style="position: absolute; top: 0px; left: 0px;"
-        >
-          <span
-            class="sue-tooltip-arrow-content"
-          />
-        </div>
-        <div
-          class="sue-tooltip-container"
-          id="test-id"
-          role="tooltip"
-        />
-      </div>
-      <li
-        aria-describedby="test-id"
-        class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-        data-menu-id="rc-menu-uuid-mark"
-        role="menuitem"
-        tabindex="-1"
-      >
-        <span
-          class="sue-dropdown-menu-title-content"
-        >
-          Mark keyword
-        </span>
-      </li>
-      <div
-        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-      >
-        <div
-          class="sue-tooltip-arrow"
-          style="position: absolute; top: 0px; left: 0px;"
-        >
-          <span
-            class="sue-tooltip-arrow-content"
-          />
-        </div>
-        <div
-          class="sue-tooltip-container"
-          id="test-id"
-          role="tooltip"
-        />
-      </div>
-      <li
-        aria-describedby="test-id"
-        class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-        data-menu-id="rc-menu-uuid-search"
-        role="menuitem"
-        tabindex="-1"
-      >
-        <span
-          class="sue-dropdown-menu-title-content"
-        >
-          Search keyword
-        </span>
-      </li>
-      <div
-        class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-dropdown-menu-inline-collapsed-tooltip sue-tooltip-placement-right"
-        style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-      >
-        <div
-          class="sue-tooltip-arrow"
-          style="position: absolute; top: 0px; left: 0px;"
-        >
-          <span
-            class="sue-tooltip-arrow-content"
-          />
-        </div>
-        <div
-          class="sue-tooltip-container"
-          id="test-id"
-          role="tooltip"
-        />
-      </div>
-    </ul>
-    <div
-      aria-hidden="true"
-      style="display: none;"
-    />
-  </div>,
-  <div
-    class="acss-18r2uqq"
-  >
-    Select any text in this paragraph to open a Dropdown menu near the selection. This is useful for actions such as masking sensitive words, marking entities, or searching the selected keyword. Example data: Alice, phone 13800138000, ID 110101199001011234.
-  </div>,
-]
-`;
-
-exports[`renders components/dropdown/demo/selection.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/dropdown/demo/style-class.tsx extend context correctly 1`] = `
 <div
   class="sue-flex css-var-test-id sue-flex-wrap-wrap sue-flex-gap-medium"
@@ -8282,30 +7223,28 @@ exports[`renders components/dropdown/demo/style-class.tsx extend context correct
           <div
             class="sue-space-item"
           >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-down"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m6 9 6 6 6-6"
+              />
+            </svg>
           </div>
         </div>
       </button>
       <div
-        class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-dropdown-css-var acss-13vo22o sue-dropdown-placement-bottomLeft"
+        class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-dropdown-css-var acss-1kkmpmy sue-dropdown-placement-bottomLeft"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; background-color: rgb(255, 255, 255); border: 1px solid rgb(217, 217, 217); border-radius: 4px;"
       >
         <ul
@@ -8355,26 +7294,29 @@ exports[`renders components/dropdown/demo/style-class.tsx extend context correct
             style="padding: 8px 12px; font-size: 14px;"
             tabindex="-1"
           >
-            <span
-              aria-label="setting"
-              class="sue-icon sue-icon-setting sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-settings sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
               style="color: rgb(24, 144, 255); margin-inline-end: 8px;"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="setting"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M924.8 625.7l-65.5-56c3.1-19 4.7-38.4 4.7-57.8s-1.6-38.8-4.7-57.8l65.5-56a32.03 32.03 0 009.3-35.2l-.9-2.6a443.74 443.74 0 00-79.7-137.9l-1.8-2.1a32.12 32.12 0 00-35.1-9.5l-81.3 28.9c-30-24.6-63.5-44-99.7-57.6l-15.7-85a32.05 32.05 0 00-25.8-25.7l-2.7-.5c-52.1-9.4-106.9-9.4-159 0l-2.7.5a32.05 32.05 0 00-25.8 25.7l-15.8 85.4a351.86 351.86 0 00-99 57.4l-81.9-29.1a32 32 0 00-35.1 9.5l-1.8 2.1a446.02 446.02 0 00-79.7 137.9l-.9 2.6c-4.5 12.5-.8 26.5 9.3 35.2l66.3 56.6c-3.1 18.8-4.6 38-4.6 57.1 0 19.2 1.5 38.4 4.6 57.1L99 625.5a32.03 32.03 0 00-9.3 35.2l.9 2.6c18.1 50.4 44.9 96.9 79.7 137.9l1.8 2.1a32.12 32.12 0 0035.1 9.5l81.9-29.1c29.8 24.5 63.1 43.9 99 57.4l15.8 85.4a32.05 32.05 0 0025.8 25.7l2.7.5a449.4 449.4 0 00159 0l2.7-.5a32.05 32.05 0 0025.8-25.7l15.7-85a350 350 0 0099.7-57.6l81.3 28.9a32 32 0 0035.1-9.5l1.8-2.1c34.8-41.1 61.6-87.5 79.7-137.9l.9-2.6c4.5-12.3.8-26.3-9.3-35zM788.3 465.9c2.5 15.1 3.8 30.6 3.8 46.1s-1.3 31-3.8 46.1l-6.6 40.1 74.7 63.9a370.03 370.03 0 01-42.6 73.6L721 702.8l-31.4 25.8c-23.9 19.6-50.5 35-79.3 45.8l-38.1 14.3-17.9 97a377.5 377.5 0 01-85 0l-17.9-97.2-37.8-14.5c-28.5-10.8-55-26.2-78.7-45.7l-31.4-25.9-93.4 33.2c-17-22.9-31.2-47.6-42.6-73.6l75.5-64.5-6.5-40c-2.4-14.9-3.7-30.3-3.7-45.5 0-15.3 1.2-30.6 3.7-45.5l6.5-40-75.5-64.5c11.3-26.1 25.6-50.7 42.6-73.6l93.4 33.2 31.4-25.9c23.7-19.5 50.2-34.9 78.7-45.7l37.9-14.3 17.9-97.2c28.1-3.2 56.8-3.2 85 0l17.9 97 38.1 14.3c28.7 10.8 55.4 26.2 79.3 45.8l31.4 25.8 92.8-32.9c17 22.9 31.2 47.6 42.6 73.6L781.8 426l6.5 39.9zM512 326c-97.2 0-176 78.8-176 176s78.8 176 176 176 176-78.8 176-176-78.8-176-176-176zm79.2 255.2A111.6 111.6 0 01512 614c-29.9 0-58-11.7-79.2-32.8A111.6 111.6 0 01400 502c0-29.9 11.7-58 32.8-79.2C454 401.6 482.1 390 512 390c29.9 0 58 11.6 79.2 32.8A111.6 111.6 0 01624 502c0 29.9-11.7 58-32.8 79.2z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+              />
+              <circle
+                cx="12"
+                cy="12"
+                r="3"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
               style="background-color: transparent;"
@@ -8412,26 +7354,30 @@ exports[`renders components/dropdown/demo/style-class.tsx extend context correct
             style="padding: 8px 12px; font-size: 14px;"
             tabindex="-1"
           >
-            <span
-              aria-label="logout"
-              class="sue-icon sue-icon-logout sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-log-out sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
               style="color: rgb(24, 144, 255); margin-inline-end: 8px;"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="logout"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M868 732h-70.3c-4.8 0-9.3 2.1-12.3 5.8-7 8.5-14.5 16.7-22.4 24.5a353.84 353.84 0 01-112.7 75.9A352.8 352.8 0 01512.4 866c-47.9 0-94.3-9.4-137.9-27.8a353.84 353.84 0 01-112.7-75.9 353.28 353.28 0 01-76-112.5C167.3 606.2 158 559.9 158 512s9.4-94.2 27.8-137.8c17.8-42.1 43.4-80 76-112.5s70.5-58.1 112.7-75.9c43.6-18.4 90-27.8 137.9-27.8 47.9 0 94.3 9.3 137.9 27.8 42.2 17.8 80.1 43.4 112.7 75.9 7.9 7.9 15.3 16.1 22.4 24.5 3 3.7 7.6 5.8 12.3 5.8H868c6.3 0 10.2-7 6.7-12.3C798 160.5 663.8 81.6 511.3 82 271.7 82.6 79.6 277.1 82 516.4 84.4 751.9 276.2 942 512.4 942c152.1 0 285.7-78.8 362.3-197.7 3.4-5.3-.4-12.3-6.7-12.3zm88.9-226.3L815 393.7c-5.3-4.2-13-.4-13 6.3v76H488c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h314v76c0 6.7 7.8 10.5 13 6.3l141.9-112a8 8 0 000-12.6z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m16 17 5-5-5-5"
+              />
+              <path
+                d="M21 12H9"
+              />
+              <path
+                d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
               style="background-color: transparent;"
@@ -8482,30 +7428,28 @@ exports[`renders components/dropdown/demo/style-class.tsx extend context correct
           <div
             class="sue-space-item"
           >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-down"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m6 9 6 6 6-6"
+              />
+            </svg>
           </div>
         </div>
       </button>
       <div
-        class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-dropdown-css-var acss-13vo22o sue-dropdown-placement-bottomLeft"
+        class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-dropdown-css-var acss-1kkmpmy sue-dropdown-placement-bottomLeft"
         style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; border-color: rgb(24, 144, 255); border-radius: 8px;"
       >
         <ul
@@ -8552,25 +7496,28 @@ exports[`renders components/dropdown/demo/style-class.tsx extend context correct
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="setting"
-              class="sue-icon sue-icon-setting sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-settings sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="setting"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M924.8 625.7l-65.5-56c3.1-19 4.7-38.4 4.7-57.8s-1.6-38.8-4.7-57.8l65.5-56a32.03 32.03 0 009.3-35.2l-.9-2.6a443.74 443.74 0 00-79.7-137.9l-1.8-2.1a32.12 32.12 0 00-35.1-9.5l-81.3 28.9c-30-24.6-63.5-44-99.7-57.6l-15.7-85a32.05 32.05 0 00-25.8-25.7l-2.7-.5c-52.1-9.4-106.9-9.4-159 0l-2.7.5a32.05 32.05 0 00-25.8 25.7l-15.8 85.4a351.86 351.86 0 00-99 57.4l-81.9-29.1a32 32 0 00-35.1 9.5l-1.8 2.1a446.02 446.02 0 00-79.7 137.9l-.9 2.6c-4.5 12.5-.8 26.5 9.3 35.2l66.3 56.6c-3.1 18.8-4.6 38-4.6 57.1 0 19.2 1.5 38.4 4.6 57.1L99 625.5a32.03 32.03 0 00-9.3 35.2l.9 2.6c18.1 50.4 44.9 96.9 79.7 137.9l1.8 2.1a32.12 32.12 0 0035.1 9.5l81.9-29.1c29.8 24.5 63.1 43.9 99 57.4l15.8 85.4a32.05 32.05 0 0025.8 25.7l2.7.5a449.4 449.4 0 00159 0l2.7-.5a32.05 32.05 0 0025.8-25.7l15.7-85a350 350 0 0099.7-57.6l81.3 28.9a32 32 0 0035.1-9.5l1.8-2.1c34.8-41.1 61.6-87.5 79.7-137.9l.9-2.6c4.5-12.3.8-26.3-9.3-35zM788.3 465.9c2.5 15.1 3.8 30.6 3.8 46.1s-1.3 31-3.8 46.1l-6.6 40.1 74.7 63.9a370.03 370.03 0 01-42.6 73.6L721 702.8l-31.4 25.8c-23.9 19.6-50.5 35-79.3 45.8l-38.1 14.3-17.9 97a377.5 377.5 0 01-85 0l-17.9-97.2-37.8-14.5c-28.5-10.8-55-26.2-78.7-45.7l-31.4-25.9-93.4 33.2c-17-22.9-31.2-47.6-42.6-73.6l75.5-64.5-6.5-40c-2.4-14.9-3.7-30.3-3.7-45.5 0-15.3 1.2-30.6 3.7-45.5l6.5-40-75.5-64.5c11.3-26.1 25.6-50.7 42.6-73.6l93.4 33.2 31.4-25.9c23.7-19.5 50.2-34.9 78.7-45.7l37.9-14.3 17.9-97.2c28.1-3.2 56.8-3.2 85 0l17.9 97 38.1 14.3c28.7 10.8 55.4 26.2 79.3 45.8l31.4 25.8 92.8-32.9c17 22.9 31.2 47.6 42.6 73.6L781.8 426l6.5 39.9zM512 326c-97.2 0-176 78.8-176 176s78.8 176 176 176 176-78.8 176-176-78.8-176-176-176zm79.2 255.2A111.6 111.6 0 01512 614c-29.9 0-58-11.7-79.2-32.8A111.6 111.6 0 01400 502c0-29.9 11.7-58 32.8-79.2C454 401.6 482.1 390 512 390c29.9 0 58 11.6 79.2 32.8A111.6 111.6 0 01624 502c0 29.9-11.7 58-32.8 79.2z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+              />
+              <circle
+                cx="12"
+                cy="12"
+                r="3"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -8606,25 +7553,29 @@ exports[`renders components/dropdown/demo/style-class.tsx extend context correct
             role="menuitem"
             tabindex="-1"
           >
-            <span
-              aria-label="logout"
-              class="sue-icon sue-icon-logout sue-dropdown-menu-item-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-log-out sue-dropdown-menu-item-icon"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="logout"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M868 732h-70.3c-4.8 0-9.3 2.1-12.3 5.8-7 8.5-14.5 16.7-22.4 24.5a353.84 353.84 0 01-112.7 75.9A352.8 352.8 0 01512.4 866c-47.9 0-94.3-9.4-137.9-27.8a353.84 353.84 0 01-112.7-75.9 353.28 353.28 0 01-76-112.5C167.3 606.2 158 559.9 158 512s9.4-94.2 27.8-137.8c17.8-42.1 43.4-80 76-112.5s70.5-58.1 112.7-75.9c43.6-18.4 90-27.8 137.9-27.8 47.9 0 94.3 9.3 137.9 27.8 42.2 17.8 80.1 43.4 112.7 75.9 7.9 7.9 15.3 16.1 22.4 24.5 3 3.7 7.6 5.8 12.3 5.8H868c6.3 0 10.2-7 6.7-12.3C798 160.5 663.8 81.6 511.3 82 271.7 82.6 79.6 277.1 82 516.4 84.4 751.9 276.2 942 512.4 942c152.1 0 285.7-78.8 362.3-197.7 3.4-5.3-.4-12.3-6.7-12.3zm88.9-226.3L815 393.7c-5.3-4.2-13-.4-13 6.3v76H488c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h314v76c0 6.7 7.8 10.5 13 6.3l141.9-112a8 8 0 000-12.6z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m16 17 5-5-5-5"
+              />
+              <path
+                d="M21 12H9"
+              />
+              <path
+                d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"
+              />
+            </svg>
             <span
               class="sue-dropdown-menu-title-content"
             >
@@ -8663,7 +7614,7 @@ exports[`renders components/dropdown/demo/style-class.tsx extend context correct
 exports[`renders components/dropdown/demo/style-class.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/dropdown/demo/sub-menu.tsx extend context correctly 1`] = `
-Array [
+[
   <a
     class="sue-dropdown-trigger"
   >
@@ -8678,25 +7629,23 @@ Array [
       <div
         class="sue-space-item"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
   </a>,
@@ -8810,25 +7759,23 @@ Array [
           <span
             class="sue-dropdown-menu-submenu-expand-icon sue-dropdown-menu-submenu-arrow"
           >
-            <span
-              aria-label="right"
-              class="sue-icon sue-icon-right sue-dropdown-menu-submenu-arrow-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-right sue-icon sue-dropdown-menu-submenu-arrow-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="right"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m9 18 6-6-6-6"
+              />
+            </svg>
           </span>
         </div>
         <div
@@ -8927,25 +7874,23 @@ Array [
           <span
             class="sue-dropdown-menu-submenu-expand-icon sue-dropdown-menu-submenu-arrow"
           >
-            <span
-              aria-label="right"
-              class="sue-icon sue-icon-right sue-dropdown-menu-submenu-arrow-icon"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-right sue-icon sue-dropdown-menu-submenu-arrow-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="right"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m9 18 6-6-6-6"
+              />
+            </svg>
           </span>
         </div>
         <div
@@ -9035,7 +7980,7 @@ Array [
 exports[`renders components/dropdown/demo/sub-menu.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/dropdown/demo/trigger.tsx extend context correctly 1`] = `
-Array [
+[
   <a
     class="sue-dropdown-trigger"
   >
@@ -9050,25 +7995,23 @@ Array [
       <div
         class="sue-space-item"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
   </a>,
@@ -9093,7 +8036,7 @@ Array [
           class="sue-dropdown-menu-title-content"
         >
           <a
-            href="https://www.antgroup.com"
+            href="#"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -9130,7 +8073,7 @@ Array [
           class="sue-dropdown-menu-title-content"
         >
           <a
-            href="https://www.aliyun.com"
+            href="#"
             rel="noopener noreferrer"
             target="_blank"
           >

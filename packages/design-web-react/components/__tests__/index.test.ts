@@ -23,7 +23,7 @@ describe('antd', () => {
     antd.unstableSetRender();
 
     expect(errorSpy).toHaveBeenCalledWith(
-      "Warning: [sue: compatible] antd v6 support React 19 already, it's no need to call the compatible function or just remove `@ant-design/v5-patch-for-react-19`",
+      'Warning: [sue: compatible] @w-sue/design-web-react supports React 18+ already; unstableSetRender is a no-op compatibility stub.',
     );
 
     errorSpy.mockRestore();

@@ -28,7 +28,7 @@ describe('AutoComplete.Semantic', () => {
         listItem: { color: 'rgb(255, 255, 0)' },
       },
     };
-    const { container } = render(
+    const { baseElement, container } = render(
       <AutoComplete
         options={[{ label: '123', value: '123' }]}
         classNames={classNames}
@@ -44,9 +44,9 @@ describe('AutoComplete.Semantic', () => {
     expect(container.querySelector(`.${classNames.placeholder}`)).toHaveStyle(styles.placeholder);
     expect(container.querySelector(`.${classNames.content}`)).toHaveStyle(styles.content);
     expect(container.querySelector(`.${classNames.input}`)).toHaveStyle(styles.input);
-    expect(container.querySelector(`.${classNames.popup.root}`)).toHaveStyle(styles.popup.root);
-    expect(container.querySelector(`.${classNames.popup.list}`)).toHaveStyle(styles.popup.list);
-    expect(container.querySelector(`.${classNames.popup.listItem}`)).toHaveStyle(
+    expect(baseElement.querySelector(`.${classNames.popup.root}`)).toHaveStyle(styles.popup.root);
+    expect(baseElement.querySelector(`.${classNames.popup.list}`)).toHaveStyle(styles.popup.list);
+    expect(baseElement.querySelector(`.${classNames.popup.listItem}`)).toHaveStyle(
       styles.popup.listItem,
     );
   });

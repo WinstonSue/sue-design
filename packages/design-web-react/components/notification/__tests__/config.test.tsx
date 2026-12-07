@@ -2,7 +2,7 @@
 import notification, { actDestroy, actWrapper } from '..';
 import { act } from '../../../tests/utils';
 import App from '../../app';
-import ConfigProvider from '../../config-provider';
+import ConfigProvider, { defaultPrefixCls } from '../../config-provider';
 import { awaitPromise, triggerMotionEnd } from './util';
 
 // TODO: Remove this. Mock for React 19
@@ -35,6 +35,7 @@ describe('notification.config', () => {
       prefixCls: undefined,
       getContainer: undefined,
     });
+    ConfigProvider.config({ prefixCls: defaultPrefixCls, iconPrefixCls: '', holderRender: undefined });
 
     jest.useRealTimers();
 
@@ -101,10 +102,9 @@ describe('notification.config', () => {
 
     notification.open({ title: 'Notification message' });
     await awaitPromise();
-    expect(document.querySelectorAll('.sue-message')).toHaveLength(0);
-    expect(document.querySelectorAll('.lucide-x')).toHaveLength(0);
+    expect(document.querySelectorAll('.sue-notification')).toHaveLength(0);
     expect(document.querySelectorAll('.test-notification')).toHaveLength(1);
-    expect(document.querySelectorAll('.icon-close')).toHaveLength(1);
+    expect(document.querySelectorAll('.test-notification .lucide-x')).toHaveLength(1);
     ConfigProvider.config({ holderRender: undefined });
   });
   it('should be able to config holderRender config rtl', async () => {

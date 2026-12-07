@@ -78,12 +78,8 @@ describe('InputNumber', () => {
         }}
       />,
     );
-    expect(container.querySelector('.sue-icon-arrow-up')?.className.includes('my-class-name')).toBe(
-      true,
-    );
-    expect(
-      container.querySelector('.sue-icon-arrow-down')?.className.includes('my-class-name'),
-    ).toBe(true);
+    expect(container.querySelector('.sue-input-number-action-up .lucide-arrow-up')).toHaveClass('my-class-name');
+    expect(container.querySelector('.sue-input-number-action-down .lucide-arrow-down')).toHaveClass('my-class-name');
   });
 
   it('renders correctly when the controlled mode number is out of range', () => {

@@ -107,8 +107,8 @@ describe('ConfigProvider', () => {
 
     const styleText = extractStyle(cache, { plain: true });
 
-    expect(styleText).toContain('.sue-icon-spin{animation-name:loadingCircle;');
-    expect(styleText).toContain('.customicon-spin{animation-name:loadingCircle;');
+    expect(styleText).toMatch(/\.sue-icon-spin\{[^}]*animation-name:[^;}]*loadingCircle/);
+    expect(styleText).toMatch(/\.customicon-spin\{[^}]*animation-name:[^;}]*loadingCircle/);
   });
 
   it('input autoComplete', () => {

@@ -11,6 +11,9 @@ rootPropsTest(
   (Dropdown, props) => (
     <Dropdown
       {...props}
+      open
+      classNames={{ root: props.className }}
+      styles={{ root: props.style }}
       menu={{
         openKeys: ['1'],
         items: [

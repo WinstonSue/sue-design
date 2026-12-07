@@ -955,22 +955,20 @@ describe('Upload List', () => {
     unmount();
   });
 
-  it('extname should work correctly when url exists', (done: any) => {
+  it('extname should work correctly when url exists', () => {
     const items = [{ status: 'done', uid: 'upload-list-item', url: '/example' }];
-    const { container: wrapper, unmount } = render(
+    const onDownload = jest.fn();
+    const { container: wrapper } = render(
       <UploadList
         listType="picture"
-        onDownload={(file) => {
-          expect(file.url).toBe('/example');
-          unmount();
-          done();
-        }}
+        onDownload={onDownload}
         items={items as UploadListProps['items']}
         locale={{ downloadFile: '' }}
         showDownloadIcon
       />,
     );
     fireEvent.click(wrapper.querySelector('div.sue-upload-list-item .lucide-download')!);
+    expect(onDownload).toHaveBeenCalledWith(expect.objectContaining({ url: '/example' }));
   });
 
   it('when picture-card is loading, icon should render correctly', () => {
@@ -998,10 +996,9 @@ describe('Upload List', () => {
       />,
     );
 
-    expect(wrapper.querySelector('.sue-upload-list-item-thumbnail .lucide-file')).toBeTruthy();
     expect(
-      wrapper.querySelector('.sue-upload-list-item-thumbnail .lucide-file svg.lucide-file'),
-    ).toBeTruthy();
+      wrapper.querySelector('.sue-upload-list-item-thumbnail svg.lucide-file'),
+    ).toBeInTheDocument();
     expect(wrapper.querySelector('.sue-upload-list-item-thumbnail .lucide-image')).toBeFalsy();
 
     unmount();
@@ -1017,12 +1014,9 @@ describe('Upload List', () => {
       />,
     );
 
-    expect(wrapper.querySelector('.sue-upload-list-item-thumbnail .lucide-image')).toBeTruthy();
     expect(
-      wrapper.querySelector(
-        '.sue-upload-list-item-thumbnail .lucide-image svg.lucide-image',
-      ),
-    ).toBeTruthy();
+      wrapper.querySelector('.sue-upload-list-item-thumbnail svg.lucide-image'),
+    ).toBeInTheDocument();
     expect(wrapper.querySelector('.sue-upload-list-item-thumbnail .lucide-file')).toBeFalsy();
 
     unmount();
@@ -1093,6 +1087,7 @@ describe('Upload List', () => {
   });
 
   it('upload svg file with <foreignObject> should not have CORS error', async () => {
+    jest.useRealTimers();
     const mockFile = new File(
       [
         '<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><foreignObject x="20" y="20" width="160" height="160"><div xmlns="http://www.w3.org/1999/xhtml">Test</div></foreignObject></svg>',
@@ -1122,6 +1117,7 @@ describe('Upload List', () => {
   });
 
   it('upload gif file should be converted to the image/gif base64', async () => {
+    jest.useRealTimers();
     const mockFile = new File([''], 'foo.gif', {
       type: 'image/gif',
     });

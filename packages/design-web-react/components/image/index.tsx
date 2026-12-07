@@ -91,7 +91,7 @@ export type { ProgressClassNames, ProgressStyles };
 const Image: CompositionImage<ImageProps> = (props) => {
   const {
     prefixCls: customizePrefixCls,
-    preview,
+    preview = true,
     className,
     rootClassName,
     style,

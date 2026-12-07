@@ -89,26 +89,28 @@ describe('Radio', () => {
       </div>,
     );
 
-    // Click on label
-    fireEvent.click(container.querySelector('label')!);
-    expect(onClick).toHaveBeenCalledTimes(1);
-    expect(onRootClick).toHaveBeenCalledTimes(1);
-    act(() => {
-      jest.runAllTimers();
-    });
-
-    // Click on input
-    fireEvent.click(container.querySelector('input')!);
-    expect(onClick).toHaveBeenCalledTimes(2);
-    expect(onRootClick).toHaveBeenCalledTimes(2);
-    act(() => {
-      jest.runAllTimers();
-    });
-
-    // Click on input again
-    fireEvent.click(container.querySelector('input')!);
-    expect(onClick).toHaveBeenCalledTimes(3);
-    expect(onRootClick).toHaveBeenCalledTimes(3);
+    const frame = vi.spyOn(window, 'requestAnimationFrame').mockImplementation((callback) =>
+      window.setTimeout(() => callback(performance.now()), 16),
+    );
+    const cancel = vi.spyOn(window, 'cancelAnimationFrame').mockImplementation((id) =>
+      window.clearTimeout(id),
+    );
+    try {
+      // Test the label's forwarded click, then two separate input clicks.
+      const input = container.querySelector('input')!;
+      const targets = [container.querySelector('label')!, input, input];
+      targets.forEach((target, index) => {
+        fireEvent.click(target);
+        expect(onClick).toHaveBeenCalledTimes(index + 1);
+        expect(onRootClick).toHaveBeenCalledTimes(index + 1);
+        act(() => {
+          vi.advanceTimersByTime(16);
+        });
+      });
+    } finally {
+      frame.mockRestore();
+      cancel.mockRestore();
+    }
   });
   it('should support custom classNames', () => {
     const customClassNames = {

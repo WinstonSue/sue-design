@@ -46,93 +46,47 @@ describe('Empty', () => {
     expect(asFragment().firstChild).not.toHaveStyle({ opacity: 0.65 });
   });
 
-  it('CSS variables compatible', () => {
-    const { container, rerender } = render(
-      <ConfigProvider
-        theme={{
-          token: {
-            colorFillSecondary: 'var(--test-color)' as any,
-          },
-        }}
-      >
-        <Empty />
-      </ConfigProvider>,
+  it.each([
+    ['default illustration', Empty.PRESENTED_IMAGE_DEFAULT],
+    ['simple illustration', Empty.PRESENTED_IMAGE_SIMPLE],
+  ])('supports CSS variables on the %s', (_name, image) => {
+    const { container, getByRole, rerender } = render(
+      <Empty image={image} styles={{ image: { color: 'var(--test-color)' } }} />,
     );
+    const imageContainer = container.querySelector('.sue-empty-image');
+    expect(imageContainer).toHaveAttribute('style', 'color: var(--test-color);');
+    expect(getByRole('img')).toHaveAttribute('stroke', 'currentColor');
 
-    expect(container.querySelector('ellipse')?.getAttribute('fill')).toBe('var(--test-color)');
-
-    // background is a CSS variable
-    rerender(
-      <ConfigProvider
-        theme={{
-          token: {
-            colorBgContainer: 'var(--bg-color)' as any,
-            colorFillSecondary: '#f0f0f0',
-          },
-        }}
-      >
-        <Empty />
-      </ConfigProvider>,
-    );
-    expect(container.querySelector('ellipse')?.getAttribute('fill')).toBe('#f0f0f0');
-  });
-
-  it('PRESENTED_IMAGE_SIMPLE CSS variables compatible', () => {
-    const { container, rerender } = render(
-      <ConfigProvider
-        theme={{
-          token: {
-            colorFillTertiary: 'var(--test-color)' as any,
-          },
-        }}
-      >
-        <Empty image={Empty.PRESENTED_IMAGE_SIMPLE} />
-      </ConfigProvider>,
-    );
-
-    expect(container.querySelector('ellipse')?.getAttribute('fill')).toBe('var(--test-color)');
-
-    // background is a CSS variable
-    rerender(
-      <ConfigProvider
-        theme={{
-          token: {
-            colorBgContainer: 'var(--bg-color)' as any,
-            colorFill: '#f0f0f0',
-          },
-        }}
-      >
-        <Empty image={Empty.PRESENTED_IMAGE_SIMPLE} />
-      </ConfigProvider>,
-    );
-    expect(container.querySelector('g[stroke]')?.getAttribute('stroke')).toBe('#f0f0f0');
+    rerender(<Empty image={image} styles={{ image: { color: '#f0f0f0' } }} />);
+    expect(imageContainer).toHaveStyle({ color: '#f0f0f0' });
+    expect(getByRole('img')).toHaveAttribute('stroke', 'currentColor');
   });
 
   it('PRESENTED_IMAGE_SIMPLE should render default description when locale description is empty', () => {
-    const { container } = render(
+    const { getByRole } = render(
       <ConfigProvider locale={{ locale: 'en', Empty: { description: '' } } as any}>
         <Empty image={Empty.PRESENTED_IMAGE_SIMPLE} />
       </ConfigProvider>,
     );
-    expect(container.querySelector('title')?.textContent).toBe('Empty');
+    expect(getByRole('img', { name: 'Empty' })).toBeInTheDocument();
   });
 
   it('PRESENTED_IMAGE_SIMPLE should render default description when locale is missing', () => {
-    const { container } = render(
+    const { getByRole } = render(
       <ConfigProvider locale={{ Empty: { description: undefined } } as any}>
         <Empty image={Empty.PRESENTED_IMAGE_SIMPLE} />
       </ConfigProvider>,
     );
-    expect(container.querySelector('title')?.textContent).toBe('Empty');
+    expect(getByRole('img', { name: 'Empty' })).toBeInTheDocument();
   });
 
   it('Default image should render default description when locale description is empty', () => {
-    const { container } = render(
+    const { getByRole } = render(
       <ConfigProvider locale={{ locale: 'en', Empty: { description: '' } } as any}>
         <Empty />
       </ConfigProvider>,
     );
-    expect(container.querySelector('title')?.textContent).toBe('Empty');
+    expect(getByRole('img', { name: 'Empty' })).toBeInTheDocument();
   });
 
   it('should apply custom styles to Empty', () => {

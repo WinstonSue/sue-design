@@ -24,5 +24,6 @@ rootPropsTest(
       Array.from(
         document.body.querySelectorAll('.sue-tour, .sue-tour-target-placeholder, .sue-tour-mask'),
       ),
+    findStyleElement: (root) => root.ownerDocument.querySelector<HTMLElement>('.sue-tour-mask'),
   },
 );

@@ -14,37 +14,9 @@ exports[`Dropdown > should render custom dropdown correctly 1`] = `
   >
     button
   </button>,
-]
-`;
-
-exports[`Dropdown > support custom transitionName 1`] = `
-[
-  <button
-    class="sue-dropdown-trigger sue-dropdown-open"
-    type="button"
-  >
-    button
-  </button>,
-]
-`;
-
-exports[`Dropdown rtl render component should be rendered correctly in RTL direction 1`] = `
-<span
-  class="sue-dropdown-trigger sue-dropdown-rtl"
-/>
-`;
-
-exports[`Dropdown should render custom dropdown correctly 1`] = `
-Array [
-  <button
-    class="sue-dropdown-trigger sue-dropdown-open"
-    type="button"
-  >
-    button
-  </button>,
   <div
     class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-root sue-dropdown-css-var sue-dropdown-placement-bottomLeft"
-    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
+    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1100;"
   >
     <div>
       <ul
@@ -80,8 +52,8 @@ Array [
 ]
 `;
 
-exports[`Dropdown support custom transitionName 1`] = `
-Array [
+exports[`Dropdown > support custom transitionName 1`] = `
+[
   <button
     class="sue-dropdown-trigger sue-dropdown-open"
     type="button"
@@ -90,7 +62,7 @@ Array [
   </button>,
   <div
     class="sue-dropdown move-up-appear move-up-appear-prepare move-up css-var-root sue-dropdown-css-var sue-dropdown-placement-bottomLeft"
-    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
+    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1100;"
   >
     <ul
       class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-root sue-dropdown-css-var css-var-root sue-dropdown-menu-css-var"

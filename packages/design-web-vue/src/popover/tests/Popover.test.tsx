@@ -613,6 +613,7 @@ describe('popover', () => {
       props: {
         title: 'Snapshot Title',
         content: 'Snapshot Content',
+        zIndex: 1200,
         open: true,
         mouseEnterDelay: 0,
         mouseLeaveDelay: 0,

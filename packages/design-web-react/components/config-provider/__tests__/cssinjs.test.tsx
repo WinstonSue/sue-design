@@ -133,9 +133,10 @@ describe('ConfigProvider.DynamicTheme', () => {
     );
 
     const styles = Array.from(document.querySelectorAll('style'));
-    expect(styles.length).toBeTruthy();
-    styles.forEach((style) => {
-      expect(style.innerHTML).toContain('@layer sue');
+    const iconStyles = styles.filter((style) => style.textContent?.includes('.sue-icon'));
+    expect(iconStyles.length).toBeGreaterThan(0);
+    iconStyles.forEach((style) => {
+      expect(style.textContent).toContain('@layer sue');
     });
   });
 });

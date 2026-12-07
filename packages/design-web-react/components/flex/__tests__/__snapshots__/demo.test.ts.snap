@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/flex/demo/align.tsx correctly 1`] = `
 <div
@@ -173,7 +173,7 @@ exports[`renders components/flex/demo/align.tsx correctly 1`] = `
   </div>
   <div
     class="sue-flex css-var-test-id sue-flex-align-flex-start sue-flex-justify-flex-start"
-    style="width:100%;height:120px;border-radius:6px;border:1px solid #40a9ff"
+    style="width: 100%; height: 120px; border-radius: 6px; border: 1px solid rgb(64, 169, 255);"
   >
     <button
       class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
@@ -263,16 +263,16 @@ exports[`renders components/flex/demo/basic.tsx correctly 1`] = `
     class="sue-flex css-var-test-id"
   >
     <div
-      style="width:25%;height:54px;background-color:#1677ffbf"
+      style="width: 25%; height: 54px; background-color: rgba(22, 119, 255, 0.75);"
     />
     <div
-      style="width:25%;height:54px;background-color:#1677ff"
+      style="width: 25%; height: 54px; background-color: rgb(22, 119, 255);"
     />
     <div
-      style="width:25%;height:54px;background-color:#1677ffbf"
+      style="width: 25%; height: 54px; background-color: rgba(22, 119, 255, 0.75);"
     />
     <div
-      style="width:25%;height:54px;background-color:#1677ff"
+      style="width: 25%; height: 54px; background-color: rgb(22, 119, 255);"
     />
   </div>
 </div>
@@ -281,11 +281,11 @@ exports[`renders components/flex/demo/basic.tsx correctly 1`] = `
 exports[`renders components/flex/demo/combination.tsx correctly 1`] = `
 <div
   class="sue-card sue-card-bordered sue-card-hoverable css-var-test-id"
-  style="width:620px"
+  style="width: 620px;"
 >
   <div
     class="sue-card-body"
-    style="padding:0;overflow:hidden"
+    style="padding: 0px; overflow: hidden;"
   >
     <div
       class="sue-flex css-var-test-id sue-flex-justify-space-between"
@@ -293,22 +293,20 @@ exports[`renders components/flex/demo/combination.tsx correctly 1`] = `
       <img
         alt="avatar"
         draggable="false"
-        src="https://zos.alipayobjects.com/rmsportal/jkjgkEfvpUPVyRjUImniVslZfWPnJuuZ.png"
-        style="display:block;width:273px"
+        src="/demo/placeholder.svg"
+        style="display: block; width: 273px;"
       />
       <div
         class="sue-flex css-var-test-id sue-flex-align-flex-end sue-flex-justify-space-between sue-flex-vertical"
-        style="padding:32px"
+        style="padding: 32px;"
       >
-        <h3
-          class="sue-typography css-var-test-id"
-        >
-          “antd is an enterprise-class UI design language and React UI library.”
+        <h3>
+          “Sue Design is an enterprise-class UI design language and React UI library.”
         </h3>
         <a
           aria-disabled="false"
           class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-          href="https://ant.design"
+          href="#"
           tabindex="0"
           target="_blank"
         >
@@ -322,42 +320,34 @@ exports[`renders components/flex/demo/combination.tsx correctly 1`] = `
 </div>
 `;
 
-exports[`renders components/flex/demo/debug.tsx correctly 1`] = `
-Array [
+exports[`renders components/flex/demo/container.tsx correctly 1`] = `
+<div
+  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
+>
   <div
-    class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
+    class="acss-hhlmaz sue-flex css-var-test-id sue-flex-gap-medium"
   >
     <div
-      style="height:60px;background-color:#1677ffbf"
-    />
+      class="acss-6a0oy4 acss-azte9u sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center sue-flex-container-fixed"
+    >
+      fixed
+    </div>
     <div
-      style="height:60px;background-color:#1677ff"
-    />
-    <div
-      style="height:60px;background-color:#1677ffbf"
-    />
-    <div
-      style="height:60px;background-color:#1677ff"
-    />
-  </div>,
+      class="acss-6a0oy4 acss-pgpe64 sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center sue-flex-container-fill"
+    >
+      fill
+    </div>
+  </div>
   <div
-    class="sue-flex css-var-test-id"
-    style="margin-top:20px"
+    class="acss-117vz34"
   >
     <div
-      style="width:25%;height:40px;background-color:#1677ffbf"
-    />
-    <div
-      style="width:25%;height:60px;background-color:#1677ff"
-    />
-    <div
-      style="width:25%;height:40px;background-color:#1677ffbf"
-    />
-    <div
-      style="width:25%;height:60px;background-color:#1677ff"
-    />
-  </div>,
-]
+      class="acss-6a0oy4 acss-1mi8awy sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-center sue-flex-container-full"
+    >
+      full
+    </div>
+  </div>
+</div>
 `;
 
 exports[`renders components/flex/demo/gap.tsx correctly 1`] = `

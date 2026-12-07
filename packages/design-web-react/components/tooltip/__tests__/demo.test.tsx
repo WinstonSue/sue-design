@@ -9,7 +9,13 @@ demoTest('tooltip', {
 rootPropsTest(
   'tooltip',
   (Tooltip, props) => (
-    <Tooltip {...props} title="Bamboo">
+    <Tooltip
+      {...props}
+      open
+      title="Bamboo"
+      classNames={{ root: props.className }}
+      styles={{ root: props.style }}
+    >
       <span />
     </Tooltip>
   ),

@@ -174,7 +174,12 @@ const InternalTag = React.forwardRef<HTMLSpanElement | HTMLAnchorElement, TagPro
     const handleCloseKeyDown: React.KeyboardEventHandler<HTMLElement> = (e) => {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        e.currentTarget.click();
+        const { currentTarget } = e;
+        if (typeof currentTarget.click === 'function') {
+          currentTarget.click();
+        } else {
+          currentTarget.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
+        }
       }
     };
 

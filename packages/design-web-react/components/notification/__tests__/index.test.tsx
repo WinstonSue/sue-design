@@ -37,6 +37,7 @@ describe('notification', () => {
       prefixCls: undefined,
       getContainer: undefined,
     });
+    ConfigProvider.config({ prefixCls: defaultPrefixCls, iconPrefixCls: '' });
 
     jest.useRealTimers();
 
@@ -147,7 +148,7 @@ describe('notification', () => {
 
     expect(document.querySelectorAll('.sue-notification-notice')).toHaveLength(0);
     expect(document.querySelectorAll('.prefix-test-notification-notice')).toHaveLength(1);
-    expect(document.querySelectorAll('.bamboo-check-circle')).toHaveLength(1);
+    expect(document.querySelectorAll('.prefix-test-notification-notice .lucide-circle-check')).toHaveLength(1);
 
     ConfigProvider.config({ prefixCls: defaultPrefixCls, iconPrefixCls: null! });
   });

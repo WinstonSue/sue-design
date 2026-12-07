@@ -162,7 +162,6 @@ describe('Layout', () => {
               <Sider
                 collapsed={collapsed}
                 collapsible
-                breakpoint="lg"
                 collapsedWidth="0"
                 onCollapse={setCollapsed}
               >
@@ -331,13 +330,18 @@ describe('Sider', () => {
 
   it('should trigger onBreakpoint', async () => {
     const onBreakpoint = jest.fn();
-
-    render(
-      <Sider breakpoint="md" onBreakpoint={onBreakpoint}>
-        Sider
-      </Sider>,
-    );
-    expect(onBreakpoint).toHaveBeenCalledWith(true);
+    const { innerWidth, innerHeight } = window;
+    window.resizeTo(575, innerHeight);
+    try {
+      render(
+        <Sider breakpoint="md" onBreakpoint={onBreakpoint}>
+          Sider
+        </Sider>,
+      );
+      expect(onBreakpoint).toHaveBeenCalledWith(true);
+    } finally {
+      window.resizeTo(innerWidth, innerHeight);
+    }
   });
 
   it('should controlled collapse work when using with Layout.Sider', () => {
@@ -378,10 +382,6 @@ describe('Sider', () => {
 
     const button = getByRole('button');
     fireEvent.click(button);
-
-    act(() => {
-      jest.runAllTimers();
-    });
 
     expect(menu).toHaveClass('sue-menu-inline-collapsed');
 

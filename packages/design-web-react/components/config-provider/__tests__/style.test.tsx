@@ -564,7 +564,7 @@ describe('ConfigProvider support style and className props', () => {
     expect(element).toHaveStyle({ backgroundColor: 'rgb(255, 0, 0)' });
     fireEvent.click(container.querySelector<HTMLDivElement>('.sue-image')!);
     expect(
-      baseElement.querySelector<HTMLSpanElement>('.sue-image-preview-close .cp-test-closeIcon'),
+      baseElement.querySelector<HTMLSpanElement>('.cp-test-closeIcon'),
     ).toBeTruthy();
   });
 

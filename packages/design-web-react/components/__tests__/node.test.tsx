@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import * as React from 'react';
 import { renderToString } from 'react-dom/server';
+import '@w-sue/design-web-react';
 
 import type { DemoTestOptions } from '../../tests/shared/demoTest';
 

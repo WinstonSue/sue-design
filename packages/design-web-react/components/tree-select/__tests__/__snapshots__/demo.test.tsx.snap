@@ -1,16 +1,16 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/tree-select/demo/async.tsx correctly 1`] = `
 <div
   class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
-  style="width:100%"
+  style="width: 100%;"
 >
   <div
     class="sue-select-content"
   >
     <div
       class="sue-select-placeholder"
-      style="visibility:visible"
+      style="visibility: visible;"
     >
       Please select
     </div>
@@ -30,25 +30,23 @@ exports[`renders components/tree-select/demo/async.tsx correctly 1`] = `
   <div
     class="sue-select-suffix"
   >
-    <span
-      aria-label="down"
-      class="sue-icon sue-icon-down"
-      role="img"
+    <svg
+      aria-hidden="true"
+      class="lucide lucide-chevron-down sue-icon"
+      fill="none"
+      height="1em"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
     >
-      <svg
-        aria-hidden="true"
-        data-icon="down"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        viewBox="64 64 896 896"
-        width="1em"
-      >
-        <path
-          d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-        />
-      </svg>
-    </span>
+      <path
+        d="m6 9 6 6 6-6"
+      />
+    </svg>
   </div>
 </div>
 `;
@@ -56,14 +54,14 @@ exports[`renders components/tree-select/demo/async.tsx correctly 1`] = `
 exports[`renders components/tree-select/demo/basic.tsx correctly 1`] = `
 <div
   class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
-  style="width:100%"
+  style="width: 100%;"
 >
   <div
     class="sue-select-content"
   >
     <div
       class="sue-select-placeholder"
-      style="visibility:visible"
+      style="visibility: visible;"
     >
       Please select
     </div>
@@ -82,25 +80,23 @@ exports[`renders components/tree-select/demo/basic.tsx correctly 1`] = `
   <div
     class="sue-select-suffix"
   >
-    <span
-      aria-label="down"
-      class="sue-icon sue-icon-down"
-      role="img"
+    <svg
+      aria-hidden="true"
+      class="lucide lucide-chevron-down sue-icon"
+      fill="none"
+      height="1em"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
     >
-      <svg
-        aria-hidden="true"
-        data-icon="down"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        viewBox="64 64 896 896"
-        width="1em"
-      >
-        <path
-          d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-        />
-      </svg>
-    </span>
+      <path
+        d="m6 9 6 6 6-6"
+      />
+    </svg>
   </div>
 </div>
 `;
@@ -108,14 +104,14 @@ exports[`renders components/tree-select/demo/basic.tsx correctly 1`] = `
 exports[`renders components/tree-select/demo/checkable.tsx correctly 1`] = `
 <div
   class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-multiple sue-select-show-arrow"
-  style="width:100%"
+  style="width: 100%;"
 >
   <div
     class="sue-select-content"
   >
     <div
       class="sue-select-content-item"
-      style="opacity:1"
+      style="opacity: 1;"
     >
       <span
         class="sue-select-selection-item"
@@ -129,35 +125,35 @@ exports[`renders components/tree-select/demo/checkable.tsx correctly 1`] = `
         <span
           aria-hidden="true"
           class="sue-select-selection-item-remove"
-          style="user-select:none;-webkit-user-select:none"
+          style="user-select: none;"
           unselectable="on"
         >
-          <span
-            aria-label="close"
-            class="sue-icon sue-icon-close"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-x sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="close"
-              fill="currentColor"
-              fill-rule="evenodd"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M18 6 6 18"
+            />
+            <path
+              d="m6 6 12 12"
+            />
+          </svg>
         </span>
       </span>
     </div>
     <div
       class="sue-select-content-item sue-select-content-item-suffix"
-      style="opacity:1"
+      style="opacity: 1;"
     >
       <input
         aria-autocomplete="list"
@@ -168,6 +164,7 @@ exports[`renders components/tree-select/demo/checkable.tsx correctly 1`] = `
         id="test-id"
         readonly=""
         role="combobox"
+        style="--select-input-width: 0;"
         type="text"
         value=""
       />
@@ -176,25 +173,23 @@ exports[`renders components/tree-select/demo/checkable.tsx correctly 1`] = `
   <div
     class="sue-select-suffix"
   >
-    <span
-      aria-label="down"
-      class="sue-icon sue-icon-down"
-      role="img"
+    <svg
+      aria-hidden="true"
+      class="lucide lucide-chevron-down sue-icon"
+      fill="none"
+      height="1em"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
     >
-      <svg
-        aria-hidden="true"
-        data-icon="down"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        viewBox="64 64 896 896"
-        width="1em"
-      >
-        <path
-          d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-        />
-      </svg>
-    </span>
+      <path
+        d="m6 9 6 6 6-6"
+      />
+    </svg>
   </div>
 </div>
 `;
@@ -202,14 +197,14 @@ exports[`renders components/tree-select/demo/checkable.tsx correctly 1`] = `
 exports[`renders components/tree-select/demo/maxCount.tsx correctly 1`] = `
 <div
   class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-multiple sue-select-show-arrow"
-  style="width:100%"
+  style="width: 100%;"
 >
   <div
     class="sue-select-content"
   >
     <div
       class="sue-select-content-item"
-      style="opacity:1"
+      style="opacity: 1;"
     >
       <span
         class="sue-select-selection-item"
@@ -223,35 +218,35 @@ exports[`renders components/tree-select/demo/maxCount.tsx correctly 1`] = `
         <span
           aria-hidden="true"
           class="sue-select-selection-item-remove"
-          style="user-select:none;-webkit-user-select:none"
+          style="user-select: none;"
           unselectable="on"
         >
-          <span
-            aria-label="close"
-            class="sue-icon sue-icon-close"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-x sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="close"
-              fill="currentColor"
-              fill-rule="evenodd"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M18 6 6 18"
+            />
+            <path
+              d="m6 6 12 12"
+            />
+          </svg>
         </span>
       </span>
     </div>
     <div
       class="sue-select-content-item sue-select-content-item-suffix"
-      style="opacity:1"
+      style="opacity: 1;"
     >
       <input
         aria-autocomplete="list"
@@ -262,6 +257,7 @@ exports[`renders components/tree-select/demo/maxCount.tsx correctly 1`] = `
         id="test-id"
         readonly=""
         role="combobox"
+        style="--select-input-width: 0;"
         type="text"
         value=""
       />
@@ -272,30 +268,26 @@ exports[`renders components/tree-select/demo/maxCount.tsx correctly 1`] = `
   >
     <span>
       1
-      <!-- -->
        / 
-      <!-- -->
       3
     </span>
-    <span
-      aria-label="down"
-      class="sue-icon sue-icon-down"
-      role="img"
+    <svg
+      aria-hidden="true"
+      class="lucide lucide-chevron-down"
+      fill="none"
+      height="24"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="24"
+      xmlns="http://www.w3.org/2000/svg"
     >
-      <svg
-        aria-hidden="true"
-        data-icon="down"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        viewBox="64 64 896 896"
-        width="1em"
-      >
-        <path
-          d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-        />
-      </svg>
-    </span>
+      <path
+        d="m6 9 6 6 6-6"
+      />
+    </svg>
   </div>
 </div>
 `;
@@ -303,25 +295,25 @@ exports[`renders components/tree-select/demo/maxCount.tsx correctly 1`] = `
 exports[`renders components/tree-select/demo/maxCountNoEffect.tsx correctly 1`] = `
 <div
   class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-multiple sue-select-show-arrow"
-  style="width:100%"
+  style="width: 100%;"
 >
   <div
     class="sue-select-content"
   >
     <div
       class="sue-select-content-item sue-select-content-item-prefix"
-      style="opacity:1"
+      style="opacity: 1;"
     >
       <div
         class="sue-select-placeholder"
-        style="visibility:visible"
+        style="visibility: visible;"
       >
         please select
       </div>
     </div>
     <div
       class="sue-select-content-item sue-select-content-item-suffix"
-      style="opacity:1"
+      style="opacity: 1;"
     >
       <input
         aria-autocomplete="list"
@@ -332,6 +324,7 @@ exports[`renders components/tree-select/demo/maxCountNoEffect.tsx correctly 1`] 
         id="test-id"
         readonly=""
         role="combobox"
+        style="--select-input-width: 0;"
         type="text"
         value=""
       />
@@ -342,30 +335,26 @@ exports[`renders components/tree-select/demo/maxCountNoEffect.tsx correctly 1`] 
   >
     <span>
       0
-      <!-- -->
        / 
-      <!-- -->
       2
     </span>
-    <span
-      aria-label="down"
-      class="sue-icon sue-icon-down"
-      role="img"
+    <svg
+      aria-hidden="true"
+      class="lucide lucide-chevron-down"
+      fill="none"
+      height="24"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="24"
+      xmlns="http://www.w3.org/2000/svg"
     >
-      <svg
-        aria-hidden="true"
-        data-icon="down"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        viewBox="64 64 896 896"
-        width="1em"
-      >
-        <path
-          d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-        />
-      </svg>
-    </span>
+      <path
+        d="m6 9 6 6 6-6"
+      />
+    </svg>
   </div>
 </div>
 `;
@@ -373,25 +362,25 @@ exports[`renders components/tree-select/demo/maxCountNoEffect.tsx correctly 1`] 
 exports[`renders components/tree-select/demo/multiple.tsx correctly 1`] = `
 <div
   class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
-  style="width:100%"
+  style="width: 100%;"
 >
   <div
     class="sue-select-content"
   >
     <div
       class="sue-select-content-item sue-select-content-item-prefix"
-      style="opacity:1"
+      style="opacity: 1;"
     >
       <div
         class="sue-select-placeholder"
-        style="visibility:visible"
+        style="visibility: visible;"
       >
         Please select
       </div>
     </div>
     <div
       class="sue-select-content-item sue-select-content-item-suffix"
-      style="opacity:1"
+      style="opacity: 1;"
     >
       <input
         aria-autocomplete="list"
@@ -401,6 +390,7 @@ exports[`renders components/tree-select/demo/multiple.tsx correctly 1`] = `
         class="sue-select-input"
         id="test-id"
         role="combobox"
+        style="--select-input-width: 0;"
         type="text"
         value=""
       />
@@ -409,31 +399,29 @@ exports[`renders components/tree-select/demo/multiple.tsx correctly 1`] = `
   <div
     class="sue-select-suffix"
   >
-    <span
-      aria-label="down"
-      class="sue-icon sue-icon-down"
-      role="img"
+    <svg
+      aria-hidden="true"
+      class="lucide lucide-chevron-down sue-icon"
+      fill="none"
+      height="1em"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
     >
-      <svg
-        aria-hidden="true"
-        data-icon="down"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        viewBox="64 64 896 896"
-        width="1em"
-      >
-        <path
-          d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-        />
-      </svg>
-    </span>
+      <path
+        d="m6 9 6 6 6-6"
+      />
+    </svg>
   </div>
 </div>
 `;
 
 exports[`renders components/tree-select/demo/placement.tsx correctly 1`] = `
-Array [
+[
   <div
     class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
     role="radiogroup"
@@ -526,7 +514,7 @@ Array [
     >
       <div
         class="sue-select-placeholder"
-        style="visibility:visible"
+        style="visibility: visible;"
       >
         Please select
       </div>
@@ -545,101 +533,46 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
 ]
 `;
 
-exports[`renders components/tree-select/demo/render-panel.tsx correctly 1`] = `
-<div
-  style="padding-bottom:0;position:relative;min-width:0"
->
-  <div
-    class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
-    style="width:100%;margin:0"
-  >
-    <div
-      class="sue-select-content sue-select-content-has-value"
-      title="lucy"
-    >
-      lucy
-      <input
-        aria-autocomplete="list"
-        aria-expanded="false"
-        aria-haspopup="listbox"
-        autocomplete="new-password"
-        class="sue-select-input"
-        id="test-id"
-        readonly=""
-        role="combobox"
-        type="text"
-        value=""
-      />
-    </div>
-    <div
-      class="sue-select-suffix"
-    >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
-      >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
-    </div>
-  </div>
-</div>
-`;
-
 exports[`renders components/tree-select/demo/status.tsx correctly 1`] = `
 <div
   class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-  style="width:100%"
+  style="width: 100%;"
 >
   <div
     class="sue-space-item"
   >
     <div
       class="sue-select sue-tree-select sue-select-outlined sue-select-status-error css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
-      style="width:100%"
+      style="width: 100%;"
     >
       <div
         class="sue-select-content"
       >
         <div
           class="sue-select-placeholder"
-          style="visibility:visible"
+          style="visibility: visible;"
         >
           Error
         </div>
@@ -659,25 +592,23 @@ exports[`renders components/tree-select/demo/status.tsx correctly 1`] = `
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
   </div>
@@ -686,25 +617,25 @@ exports[`renders components/tree-select/demo/status.tsx correctly 1`] = `
   >
     <div
       class="sue-select sue-tree-select sue-select-outlined sue-select-status-warning css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-multiple sue-select-show-arrow"
-      style="width:100%"
+      style="width: 100%;"
     >
       <div
         class="sue-select-content"
       >
         <div
           class="sue-select-content-item sue-select-content-item-prefix"
-          style="opacity:1"
+          style="opacity: 1;"
         >
           <div
             class="sue-select-placeholder"
-            style="visibility:visible"
+            style="visibility: visible;"
           >
             Warning multiple
           </div>
         </div>
         <div
           class="sue-select-content-item sue-select-content-item-suffix"
-          style="opacity:1"
+          style="opacity: 1;"
         >
           <input
             aria-autocomplete="list"
@@ -715,6 +646,7 @@ exports[`renders components/tree-select/demo/status.tsx correctly 1`] = `
             id="test-id"
             readonly=""
             role="combobox"
+            style="--select-input-width: 0;"
             type="text"
             value=""
           />
@@ -723,25 +655,23 @@ exports[`renders components/tree-select/demo/status.tsx correctly 1`] = `
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
   </div>
@@ -753,14 +683,14 @@ exports[`renders components/tree-select/demo/style-class.tsx correctly 1`] = `
   class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-large sue-flex-vertical"
 >
   <div
-    class="sue-select sue-tree-select sue-select-outlined acss-aylixc css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
+    class="sue-select sue-tree-select sue-select-outlined acss-15xpa4c css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
   >
     <div
       class="sue-select-content"
     >
       <div
         class="sue-select-placeholder"
-        style="visibility:visible"
+        style="visibility: visible;"
       >
         Object
       </div>
@@ -773,45 +703,43 @@ exports[`renders components/tree-select/demo/style-class.tsx correctly 1`] = `
         id="test-id"
         readonly=""
         role="combobox"
-        style="font-size:16px"
+        style="font-size: 16px;"
         type="text"
         value=""
       />
     </div>
     <div
       class="sue-select-suffix"
-      style="color:#1890ff"
+      style="color: rgb(24, 144, 255);"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
-    class="sue-select sue-tree-select sue-select-outlined acss-aylixc css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
+    class="sue-select sue-tree-select sue-select-outlined acss-15xpa4c css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
   >
     <div
       class="sue-select-content"
     >
       <div
         class="sue-select-placeholder"
-        style="visibility:visible"
+        style="visibility: visible;"
       >
         Function
       </div>
@@ -830,44 +758,42 @@ exports[`renders components/tree-select/demo/style-class.tsx correctly 1`] = `
     </div>
     <div
       class="sue-select-suffix"
-      style="color:#722ed1"
+      style="color: rgb(114, 46, 209);"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
 </div>
 `;
 
 exports[`renders components/tree-select/demo/suffix.tsx correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
-    style="width:100%"
+    style="width: 100%;"
   >
     <div
       class="sue-select-content"
     >
       <div
         class="sue-select-placeholder"
-        style="visibility:visible"
+        style="visibility: visible;"
       >
         Please select
       </div>
@@ -886,32 +812,41 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="smile"
-        class="sue-icon sue-icon-smile"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-face-slightly-smiling lucide-smile"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="smile"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM664 533h-48.1c-4.2 0-7.8 3.2-8.1 7.4C604 589.9 562.5 629 512 629s-92.1-39.1-95.8-88.6c-.3-4.2-3.9-7.4-8.1-7.4H360a8 8 0 00-8 8.4c4.4 84.3 74.5 151.6 160 151.6s155.6-67.3 160-151.6a8 8 0 00-8-8.4z"
-          />
-        </svg>
-      </span>
+        <path
+          d="M15 10V9"
+        />
+        <path
+          d="M16.472 15a6 6 0 01-8.943 0"
+        />
+        <path
+          d="M9 10V9"
+        />
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+      </svg>
     </div>
   </div>,
   <br />,
   <br />,
   <div
     class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
-    style="width:100%"
+    style="width: 100%;"
   >
     <div
       class="sue-select-prefix"
@@ -923,7 +858,7 @@ Array [
     >
       <div
         class="sue-select-placeholder"
-        style="visibility:visible"
+        style="visibility: visible;"
       >
         Please select
       </div>
@@ -942,25 +877,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
 ]
@@ -969,14 +902,14 @@ Array [
 exports[`renders components/tree-select/demo/treeData.tsx correctly 1`] = `
 <div
   class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
-  style="width:100%"
+  style="width: 100%;"
 >
   <div
     class="sue-select-content"
   >
     <div
       class="sue-select-placeholder"
-      style="visibility:visible"
+      style="visibility: visible;"
     >
       Please select
     </div>
@@ -996,25 +929,23 @@ exports[`renders components/tree-select/demo/treeData.tsx correctly 1`] = `
   <div
     class="sue-select-suffix"
   >
-    <span
-      aria-label="down"
-      class="sue-icon sue-icon-down"
-      role="img"
+    <svg
+      aria-hidden="true"
+      class="lucide lucide-chevron-down sue-icon"
+      fill="none"
+      height="1em"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
     >
-      <svg
-        aria-hidden="true"
-        data-icon="down"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        viewBox="64 64 896 896"
-        width="1em"
-      >
-        <path
-          d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-        />
-      </svg>
-    </span>
+      <path
+        d="m6 9 6 6 6-6"
+      />
+    </svg>
   </div>
 </div>
 `;
@@ -1112,14 +1043,14 @@ exports[`renders components/tree-select/demo/treeLine.tsx correctly 1`] = `
   >
     <div
       class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
-      style="width:300px"
+      style="width: 300px;"
     >
       <div
         class="sue-select-content"
       >
         <div
           class="sue-select-placeholder"
-          style="visibility:visible"
+          style="visibility: visible;"
         />
         <input
           aria-autocomplete="list"
@@ -1137,25 +1068,23 @@ exports[`renders components/tree-select/demo/treeLine.tsx correctly 1`] = `
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
   </div>
@@ -1168,14 +1097,14 @@ exports[`renders components/tree-select/demo/variant.tsx correctly 1`] = `
 >
   <div
     class="sue-select sue-tree-select sue-select-borderless css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
-    style="width:100%;max-width:100%"
+    style="width: 100%; max-width: 100%;"
   >
     <div
       class="sue-select-content"
     >
       <div
         class="sue-select-placeholder"
-        style="visibility:visible"
+        style="visibility: visible;"
       >
         Please select
       </div>
@@ -1195,37 +1124,35 @@ exports[`renders components/tree-select/demo/variant.tsx correctly 1`] = `
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
     class="sue-select sue-tree-select sue-select-filled css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
-    style="width:100%;max-width:100%"
+    style="width: 100%; max-width: 100%;"
   >
     <div
       class="sue-select-content"
     >
       <div
         class="sue-select-placeholder"
-        style="visibility:visible"
+        style="visibility: visible;"
       >
         Please select
       </div>
@@ -1245,37 +1172,35 @@ exports[`renders components/tree-select/demo/variant.tsx correctly 1`] = `
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
     class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
-    style="width:100%;max-width:100%"
+    style="width: 100%; max-width: 100%;"
   >
     <div
       class="sue-select-content"
     >
       <div
         class="sue-select-placeholder"
-        style="visibility:visible"
+        style="visibility: visible;"
       >
         Please select
       </div>
@@ -1295,37 +1220,35 @@ exports[`renders components/tree-select/demo/variant.tsx correctly 1`] = `
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
     class="sue-select sue-tree-select sue-select-underlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
-    style="width:100%;max-width:100%"
+    style="width: 100%; max-width: 100%;"
   >
     <div
       class="sue-select-content"
     >
       <div
         class="sue-select-placeholder"
-        style="visibility:visible"
+        style="visibility: visible;"
       >
         Please select
       </div>
@@ -1345,25 +1268,23 @@ exports[`renders components/tree-select/demo/variant.tsx correctly 1`] = `
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
 </div>

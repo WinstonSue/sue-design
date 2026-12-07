@@ -45,7 +45,7 @@ describe('TimePicker', () => {
   it('clearIcon should render correctly', () => {
     const clearIcon = <div className="test-clear-icon">test</div>;
     const { container } = render(
-      <TimePicker clearIcon={clearIcon} value={dayjs('00:00:00', 'HH:mm:ss')} />,
+      <TimePicker allowClear={{ clearIcon }} value={dayjs('00:00:00', 'HH:mm:ss')} />,
     );
     expect(container.querySelector('.test-clear-icon')).toBeTruthy();
   });

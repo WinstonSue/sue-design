@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-18T06:48:44.979Z",
+  "generatedAt": "2026-12-07T08:18:28.934Z",
   "source": "apps/docs-vue/src/pages/components + config/menu/components.ts",
   "menuKeys": [
     "overview",
@@ -1975,12 +1975,15 @@
       "direction",
       "holder-render",
       "locale",
+      "native-dialog",
+      "overlay-layers",
       "prefix-cls",
       "size",
       "theme",
       "use-config",
       "use-config-display",
-      "wave"
+      "wave",
+      "workspace-theme"
     ]
   }
 }

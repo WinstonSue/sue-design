@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/calendar/demo/basic.tsx correctly 1`] = `
 <div
@@ -31,25 +31,23 @@ exports[`renders components/calendar/demo/basic.tsx correctly 1`] = `
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
     <div
@@ -76,25 +74,23 @@ exports[`renders components/calendar/demo/basic.tsx correctly 1`] = `
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
     <div
@@ -917,7 +913,7 @@ exports[`renders components/calendar/demo/basic.tsx correctly 1`] = `
 
 exports[`renders components/calendar/demo/card.tsx correctly 1`] = `
 <div
-  style="width:300px;border:1px solid #f0f0f0;border-radius:8px"
+  style="width: 300px; border: 1px solid rgb(240, 240, 240); border-radius: 10px;"
 >
   <div
     class="sue-picker-calendar sue-picker-calendar-mini css-var-test-id"
@@ -949,25 +945,23 @@ exports[`renders components/calendar/demo/card.tsx correctly 1`] = `
         <div
           class="sue-select-suffix"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </div>
       </div>
       <div
@@ -994,25 +988,23 @@ exports[`renders components/calendar/demo/card.tsx correctly 1`] = `
         <div
           class="sue-select-suffix"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </div>
       </div>
       <div
@@ -1834,1854 +1826,22 @@ exports[`renders components/calendar/demo/card.tsx correctly 1`] = `
 </div>
 `;
 
-exports[`renders components/calendar/demo/component-token.tsx correctly 1`] = `
-Array [
-  <div
-    class="sue-picker-calendar sue-picker-calendar-full css-var-test-id"
-  >
-    <div
-      class="sue-picker-calendar-header"
-    >
-      <div
-        class="sue-select sue-select-outlined sue-picker-calendar-year-select css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-      >
-        <div
-          class="sue-select-content sue-select-content-has-value"
-          title="2016"
-        >
-          2016
-          <input
-            aria-autocomplete="list"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            autocomplete="new-password"
-            class="sue-select-input"
-            id="test-id"
-            readonly=""
-            role="combobox"
-            type="text"
-            value=""
-          />
-        </div>
-        <div
-          class="sue-select-suffix"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </div>
-      </div>
-      <div
-        class="sue-select sue-select-outlined sue-picker-calendar-month-select css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-      >
-        <div
-          class="sue-select-content sue-select-content-has-value"
-          title="Nov"
-        >
-          Nov
-          <input
-            aria-autocomplete="list"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            autocomplete="new-password"
-            class="sue-select-input"
-            id="test-id"
-            readonly=""
-            role="combobox"
-            type="text"
-            value=""
-          />
-        </div>
-        <div
-          class="sue-select-suffix"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </div>
-      </div>
-      <div
-        class="sue-radio-group sue-radio-group-outline sue-picker-calendar-mode-switch css-var-test-id sue-radio-css-var"
-        role="radiogroup"
-      >
-        <label
-          class="sue-radio-button-wrapper sue-radio-button-wrapper-checked css-var-test-id sue-radio-css-var"
-        >
-          <span
-            class="sue-radio-button sue-radio-button-checked"
-          >
-            <input
-              checked=""
-              class="sue-radio-button-input"
-              name="test-id"
-              type="radio"
-              value="month"
-            />
-          </span>
-          <span
-            class="sue-radio-button-label"
-          >
-            Month
-          </span>
-        </label>
-        <label
-          class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
-        >
-          <span
-            class="sue-radio-button"
-          >
-            <input
-              class="sue-radio-button-input"
-              name="test-id"
-              type="radio"
-              value="year"
-            />
-          </span>
-          <span
-            class="sue-radio-button-label"
-          >
-            Year
-          </span>
-        </label>
-      </div>
-    </div>
-    <div
-      class="sue-picker-panel"
-      tabindex="0"
-    >
-      <div
-        class="sue-picker-date-panel"
-      >
-        <div
-          class="sue-picker-body"
-        >
-          <table
-            class="sue-picker-content"
-          >
-            <thead>
-              <tr>
-                <th>
-                  Su
-                </th>
-                <th>
-                  Mo
-                </th>
-                <th>
-                  Tu
-                </th>
-                <th>
-                  We
-                </th>
-                <th>
-                  Th
-                </th>
-                <th>
-                  Fr
-                </th>
-                <th>
-                  Sa
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-10-30"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      30
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-10-31"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      31
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-01"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      01
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-02"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      02
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-03"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      03
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-04"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      04
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-05"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      05
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-06"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      06
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-07"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      07
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-08"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      08
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-09"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      09
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-10"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      10
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-11"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      11
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-12"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      12
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-13"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      13
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-14"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      14
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-15"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      15
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-16"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      16
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-17"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      17
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-18"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      18
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-19"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      19
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-20"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      20
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-21"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      21
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-selected sue-picker-cell-in-view sue-picker-cell-today"
-                  title="2016-11-22"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date sue-picker-calendar-date-today"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      22
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-23"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      23
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-24"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      24
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-25"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      25
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-26"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      26
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-27"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      27
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-28"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      28
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-29"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      29
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-30"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      30
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-01"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      01
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-02"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      02
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-03"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      03
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-04"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      04
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-05"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      05
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-06"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      06
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-07"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      07
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-08"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      08
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-09"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      09
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-10"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      10
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </div>,
-  <br />,
-  <div
-    class="sue-picker-calendar sue-picker-calendar-mini css-var-test-id"
-  >
-    <div
-      class="sue-picker-calendar-header"
-    >
-      <div
-        class="sue-select sue-select-sm sue-select-outlined sue-picker-calendar-year-select css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-      >
-        <div
-          class="sue-select-content sue-select-content-has-value"
-          title="2016"
-        >
-          2016
-          <input
-            aria-autocomplete="list"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            autocomplete="new-password"
-            class="sue-select-input"
-            id="test-id"
-            readonly=""
-            role="combobox"
-            type="text"
-            value=""
-          />
-        </div>
-        <div
-          class="sue-select-suffix"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </div>
-      </div>
-      <div
-        class="sue-select sue-select-sm sue-select-outlined sue-picker-calendar-month-select css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-      >
-        <div
-          class="sue-select-content sue-select-content-has-value"
-          title="Nov"
-        >
-          Nov
-          <input
-            aria-autocomplete="list"
-            aria-expanded="false"
-            aria-haspopup="listbox"
-            autocomplete="new-password"
-            class="sue-select-input"
-            id="test-id"
-            readonly=""
-            role="combobox"
-            type="text"
-            value=""
-          />
-        </div>
-        <div
-          class="sue-select-suffix"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </div>
-      </div>
-      <div
-        class="sue-radio-group sue-radio-group-outline sue-radio-group-small sue-picker-calendar-mode-switch css-var-test-id sue-radio-css-var"
-        role="radiogroup"
-      >
-        <label
-          class="sue-radio-button-wrapper sue-radio-button-wrapper-checked css-var-test-id sue-radio-css-var"
-        >
-          <span
-            class="sue-radio-button sue-radio-button-checked"
-          >
-            <input
-              checked=""
-              class="sue-radio-button-input"
-              name="test-id"
-              type="radio"
-              value="month"
-            />
-          </span>
-          <span
-            class="sue-radio-button-label"
-          >
-            Month
-          </span>
-        </label>
-        <label
-          class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
-        >
-          <span
-            class="sue-radio-button"
-          >
-            <input
-              class="sue-radio-button-input"
-              name="test-id"
-              type="radio"
-              value="year"
-            />
-          </span>
-          <span
-            class="sue-radio-button-label"
-          >
-            Year
-          </span>
-        </label>
-      </div>
-    </div>
-    <div
-      class="sue-picker-panel"
-      tabindex="0"
-    >
-      <div
-        class="sue-picker-date-panel"
-      >
-        <div
-          class="sue-picker-body"
-        >
-          <table
-            class="sue-picker-content"
-          >
-            <thead>
-              <tr>
-                <th>
-                  Su
-                </th>
-                <th>
-                  Mo
-                </th>
-                <th>
-                  Tu
-                </th>
-                <th>
-                  We
-                </th>
-                <th>
-                  Th
-                </th>
-                <th>
-                  Fr
-                </th>
-                <th>
-                  Sa
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-10-30"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      30
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-10-31"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      31
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-01"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      01
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-02"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      02
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-03"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      03
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-04"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      04
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-05"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      05
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-06"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      06
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-07"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      07
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-08"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      08
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-09"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      09
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-10"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      10
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-11"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      11
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-12"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      12
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-13"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      13
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-14"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      14
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-15"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      15
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-16"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      16
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-17"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      17
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-18"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      18
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-19"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      19
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-20"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      20
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-21"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      21
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-selected sue-picker-cell-in-view sue-picker-cell-today"
-                  title="2016-11-22"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date sue-picker-calendar-date-today"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      22
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-23"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      23
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-24"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      24
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-25"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      25
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-26"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      26
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-27"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      27
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-28"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      28
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-29"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      29
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell sue-picker-cell-in-view"
-                  title="2016-11-30"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      30
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-01"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      01
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-02"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      02
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-03"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      03
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-04"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      04
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-05"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      05
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-06"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      06
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-07"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      07
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-08"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      08
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-09"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      09
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-                <td
-                  class="sue-picker-cell"
-                  title="2016-12-10"
-                >
-                  <div
-                    class="sue-picker-cell-inner sue-picker-calendar-date"
-                  >
-                    <div
-                      class="sue-picker-calendar-date-value"
-                    >
-                      10
-                    </div>
-                    <div
-                      class="sue-picker-calendar-date-content"
-                    />
-                  </div>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </div>,
-]
-`;
-
 exports[`renders components/calendar/demo/customize-header.tsx correctly 1`] = `
 <div
-  style="width:300px;border:1px solid #f0f0f0;border-radius:8px"
+  style="width: 300px; border: 1px solid rgb(240, 240, 240); border-radius: 10px;"
 >
   <div
     class="sue-picker-calendar sue-picker-calendar-mini css-var-test-id"
   >
     <div
-      style="padding:8px"
+      style="padding: 8px;"
     >
-      <h4
-        class="sue-typography css-var-test-id"
-      >
+      <h4>
         Custom header
       </h4>
       <div
         class="sue-flex css-var-test-id"
-        style="gap:8px"
+        style="gap: 8px;"
       >
         <div
           class="sue-radio-group sue-radio-group-outline sue-radio-group-small css-var-test-id sue-radio-css-var"
@@ -3751,25 +1911,23 @@ exports[`renders components/calendar/demo/customize-header.tsx correctly 1`] = `
           <div
             class="sue-select-suffix"
           >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-down sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m6 9 6 6 6-6"
+              />
+            </svg>
           </div>
         </div>
         <div
@@ -3796,25 +1954,23 @@ exports[`renders components/calendar/demo/customize-header.tsx correctly 1`] = `
           <div
             class="sue-select-suffix"
           >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-down sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m6 9 6 6 6-6"
+              />
+            </svg>
           </div>
         </div>
       </div>
@@ -4593,1315 +2749,6 @@ exports[`renders components/calendar/demo/customize-header.tsx correctly 1`] = `
 </div>
 `;
 
-exports[`renders components/calendar/demo/event-range.tsx correctly 1`] = `
-<div
-  class="sue-picker-calendar sue-picker-calendar-full css-var-test-id"
->
-  <div
-    class="sue-picker-calendar-header"
-  >
-    <div
-      class="sue-select sue-select-outlined sue-picker-calendar-year-select css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-    >
-      <div
-        class="sue-select-content sue-select-content-has-value"
-        title="2026"
-      >
-        2026
-        <input
-          aria-autocomplete="list"
-          aria-expanded="false"
-          aria-haspopup="listbox"
-          autocomplete="new-password"
-          class="sue-select-input"
-          id="test-id"
-          readonly=""
-          role="combobox"
-          type="text"
-          value=""
-        />
-      </div>
-      <div
-        class="sue-select-suffix"
-      >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
-        >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
-      </div>
-    </div>
-    <div
-      class="sue-select sue-select-outlined sue-picker-calendar-month-select css-var-test-id sue-select-css-var sue-select-single sue-select-show-arrow"
-    >
-      <div
-        class="sue-select-content sue-select-content-has-value"
-        title="Jan"
-      >
-        Jan
-        <input
-          aria-autocomplete="list"
-          aria-expanded="false"
-          aria-haspopup="listbox"
-          autocomplete="new-password"
-          class="sue-select-input"
-          id="test-id"
-          readonly=""
-          role="combobox"
-          type="text"
-          value=""
-        />
-      </div>
-      <div
-        class="sue-select-suffix"
-      >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
-        >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
-      </div>
-    </div>
-    <div
-      class="sue-radio-group sue-radio-group-outline sue-picker-calendar-mode-switch css-var-test-id sue-radio-css-var"
-      role="radiogroup"
-    >
-      <label
-        class="sue-radio-button-wrapper sue-radio-button-wrapper-checked css-var-test-id sue-radio-css-var"
-      >
-        <span
-          class="sue-radio-button sue-radio-button-checked"
-        >
-          <input
-            checked=""
-            class="sue-radio-button-input"
-            name="test-id"
-            type="radio"
-            value="month"
-          />
-        </span>
-        <span
-          class="sue-radio-button-label"
-        >
-          Month
-        </span>
-      </label>
-      <label
-        class="sue-radio-button-wrapper css-var-test-id sue-radio-css-var"
-      >
-        <span
-          class="sue-radio-button"
-        >
-          <input
-            class="sue-radio-button-input"
-            name="test-id"
-            type="radio"
-            value="year"
-          />
-        </span>
-        <span
-          class="sue-radio-button-label"
-        >
-          Year
-        </span>
-      </label>
-    </div>
-  </div>
-  <div
-    class="sue-picker-panel"
-    tabindex="0"
-  >
-    <div
-      class="sue-picker-date-panel"
-    >
-      <div
-        class="sue-picker-body"
-      >
-        <table
-          class="sue-picker-content"
-        >
-          <thead>
-            <tr>
-              <th>
-                Su
-              </th>
-              <th>
-                Mo
-              </th>
-              <th>
-                Tu
-              </th>
-              <th>
-                We
-              </th>
-              <th>
-                Th
-              </th>
-              <th>
-                Fr
-              </th>
-              <th>
-                Sa
-              </th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td
-                class="sue-picker-cell"
-                title="2025-12-28"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    28
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell"
-                title="2025-12-29"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    29
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell"
-                title="2025-12-30"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    30
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell"
-                title="2025-12-31"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    31
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-selected sue-picker-cell-in-view"
-                title="2026-01-01"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    01
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-02"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    02
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-03"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    03
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-            </tr>
-            <tr>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-04"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    04
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-05"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    05
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-06"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    06
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-07"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    07
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-08"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    08
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      >
-                        <span
-                          class="acss-16x69h6 acss-ykfg5y"
-                          style="background-color:#1677ff"
-                        >
-                          Release window
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-09"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    09
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      >
-                        <span
-                          class="acss-16x69h6 acss-184a497"
-                          style="background-color:#1677ff"
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-10"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    10
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      >
-                        <span
-                          class="acss-16x69h6 acss-1dubx4w"
-                          style="background-color:#1677ff"
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </td>
-            </tr>
-            <tr>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-11"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    11
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-12"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    12
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-13"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    13
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-14"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    14
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      >
-                        <span
-                          class="acss-16x69h6 acss-1fbs1g2"
-                          style="background-color:#52c41a"
-                        >
-                          Design review
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-15"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    15
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-16"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    16
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-17"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    17
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-            </tr>
-            <tr>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-18"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    18
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-19"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    19
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-20"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    20
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-21"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    21
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      >
-                        <span
-                          class="acss-16x69h6 acss-ykfg5y"
-                          style="background-color:#faad14"
-                        >
-                          Maintenance
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-22"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    22
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      >
-                        <span
-                          class="acss-16x69h6 acss-184a497"
-                          style="background-color:#faad14"
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-23"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    23
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      >
-                        <span
-                          class="acss-16x69h6 acss-184a497"
-                          style="background-color:#faad14"
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-24"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    24
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      >
-                        <span
-                          class="acss-16x69h6 acss-1dubx4w"
-                          style="background-color:#faad14"
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </td>
-            </tr>
-            <tr>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-25"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    25
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-26"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    26
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-27"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    27
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-28"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    28
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-29"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    29
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-30"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    30
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      >
-                        <span
-                          class="acss-16x69h6 acss-ykfg5y"
-                          style="background-color:#ff4d4f"
-                        >
-                          Bug fix
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell sue-picker-cell-in-view"
-                title="2026-01-31"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    31
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      >
-                        <span
-                          class="acss-16x69h6 acss-1dubx4w"
-                          style="background-color:#ff4d4f"
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </td>
-            </tr>
-            <tr>
-              <td
-                class="sue-picker-cell"
-                title="2026-02-01"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    01
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell"
-                title="2026-02-02"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    02
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell"
-                title="2026-02-03"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    03
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell"
-                title="2026-02-04"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    04
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell"
-                title="2026-02-05"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    05
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell"
-                title="2026-02-06"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    06
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                class="sue-picker-cell"
-                title="2026-02-07"
-              >
-                <div
-                  class="sue-picker-cell-inner sue-picker-calendar-date"
-                >
-                  <div
-                    class="sue-picker-calendar-date-value"
-                  >
-                    07
-                  </div>
-                  <div
-                    class="sue-picker-calendar-date-content acss-9sezk8"
-                  >
-                    <div
-                      class="acss-1djfasj"
-                    >
-                      <div
-                        class="acss-ovn49p"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
 exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
 <div
   class="sue-picker-calendar sue-picker-calendar-full css-var-test-id"
@@ -5933,25 +2780,23 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
     <div
@@ -5978,25 +2823,23 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
     <div
@@ -6100,7 +2943,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6121,7 +2964,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6142,7 +2985,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6163,7 +3006,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6184,7 +3027,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6205,7 +3048,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6226,7 +3069,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6249,7 +3092,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6270,7 +3113,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6291,7 +3134,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     >
                       <li>
                         <span
@@ -6341,7 +3184,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6362,7 +3205,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     >
                       <li>
                         <span
@@ -6426,7 +3269,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6447,7 +3290,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6470,7 +3313,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6491,7 +3334,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6512,7 +3355,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     >
                       <li>
                         <span
@@ -6618,7 +3461,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6639,7 +3482,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6660,7 +3503,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6681,7 +3524,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6704,7 +3547,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6725,7 +3568,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6746,7 +3589,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6767,7 +3610,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6788,7 +3631,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6809,7 +3652,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6830,7 +3673,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6853,7 +3696,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6874,7 +3717,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6895,7 +3738,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6916,7 +3759,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6937,7 +3780,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6958,7 +3801,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -6979,7 +3822,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -7002,7 +3845,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -7023,7 +3866,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -7044,7 +3887,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -7065,7 +3908,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -7086,7 +3929,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     >
                       <li>
                         <span
@@ -7136,7 +3979,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     />
                   </div>
                 </div>
@@ -7157,7 +4000,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
                     class="sue-picker-calendar-date-content"
                   >
                     <ul
-                      class="acss-kawgk0"
+                      class="acss-153njcn"
                     >
                       <li>
                         <span
@@ -7215,7 +4058,7 @@ exports[`renders components/calendar/demo/notice-calendar.tsx correctly 1`] = `
 `;
 
 exports[`renders components/calendar/demo/select.tsx correctly 1`] = `
-Array [
+[
   <div
     class="sue-alert sue-alert-info sue-alert-outlined sue-alert-no-icon css-var-test-id"
     data-show="true"
@@ -7261,25 +4104,23 @@ Array [
         <div
           class="sue-select-suffix"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </div>
       </div>
       <div
@@ -7306,25 +4147,23 @@ Array [
         <div
           class="sue-select-suffix"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </div>
       </div>
       <div
@@ -8152,7 +4991,7 @@ exports[`renders components/calendar/demo/style-class.tsx correctly 1`] = `
 >
   <div
     class="sue-picker-calendar sue-picker-calendar-mini acss-1f1p24i css-var-test-id"
-    style="border-radius:8px;width:600px"
+    style="border-radius: 8px; width: 600px;"
   >
     <div
       class="sue-picker-calendar-header"
@@ -8181,25 +5020,23 @@ exports[`renders components/calendar/demo/style-class.tsx correctly 1`] = `
         <div
           class="sue-select-suffix"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </div>
       </div>
       <div
@@ -8226,25 +5063,23 @@ exports[`renders components/calendar/demo/style-class.tsx correctly 1`] = `
         <div
           class="sue-select-suffix"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </div>
       </div>
       <div
@@ -9065,7 +5900,7 @@ exports[`renders components/calendar/demo/style-class.tsx correctly 1`] = `
   </div>
   <div
     class="sue-picker-calendar sue-picker-calendar-full acss-1f1p24i css-var-test-id"
-    style="border:2px solid #BDE3C3;border-radius:10px;background-color:rgba(189,227,195, 0.3)"
+    style="border: 2px solid rgb(189, 227, 195); border-radius: 10px; background-color: rgba(189, 227, 195, 0.3);"
   >
     <div
       class="sue-picker-calendar-header"
@@ -9094,25 +5929,23 @@ exports[`renders components/calendar/demo/style-class.tsx correctly 1`] = `
         <div
           class="sue-select-suffix"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </div>
       </div>
       <div
@@ -9139,25 +5972,23 @@ exports[`renders components/calendar/demo/style-class.tsx correctly 1`] = `
         <div
           class="sue-select-suffix"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </div>
       </div>
       <div
@@ -9980,7 +6811,7 @@ exports[`renders components/calendar/demo/style-class.tsx correctly 1`] = `
 `;
 
 exports[`renders components/calendar/demo/week.tsx correctly 1`] = `
-Array [
+[
   <div
     class="sue-picker-calendar sue-picker-calendar-full css-var-test-id"
   >
@@ -10011,25 +6842,23 @@ Array [
         <div
           class="sue-select-suffix"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </div>
       </div>
       <div
@@ -10056,25 +6885,23 @@ Array [
         <div
           class="sue-select-suffix"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </div>
       </div>
       <div
@@ -10139,7 +6966,7 @@ Array [
               <tr>
                 <th>
                   <span
-                    style="width:0;height:0;position:absolute;overflow:hidden;opacity:0"
+                    style="width: 0px; height: 0px; position: absolute; overflow: hidden; opacity: 0;"
                   >
                     Week
                   </span>
@@ -10985,25 +7812,23 @@ Array [
         <div
           class="sue-select-suffix"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </div>
       </div>
       <div
@@ -11030,25 +7855,23 @@ Array [
         <div
           class="sue-select-suffix"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </div>
       </div>
       <div
@@ -11113,7 +7936,7 @@ Array [
               <tr>
                 <th>
                   <span
-                    style="width:0;height:0;position:absolute;overflow:hidden;opacity:0"
+                    style="width: 0px; height: 0px; position: absolute; overflow: hidden; opacity: 0;"
                   >
                     Week
                   </span>

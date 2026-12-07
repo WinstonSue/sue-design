@@ -8,21 +8,28 @@ import { render, waitFakeTimer } from '../../../tests/utils';
 import Drawer from '../../drawer';
 import Modal from '../../modal';
 
+const getCanvasContext = vi.mocked(HTMLCanvasElement.prototype.getContext);
+
+function getCanvasContexts() {
+  return getCanvasContext.mock.results.flatMap(({ type, value }) =>
+    type === 'return' && value && 'fillText' in value ? [value] : [],
+  );
+}
+
 describe('Watermark', () => {
   mountTest(Watermark);
   rtlTest(Watermark);
 
   const mockSrcSet = jest.spyOn(Image.prototype, 'src', 'set');
 
-  beforeAll(() => {
-    mockSrcSet.mockImplementation(function fn() {
-      // @ts-ignore
-      this.onload?.();
-    });
-  });
-
   beforeEach(() => {
-    jest.useFakeTimers();
+    vi.useFakeTimers({
+      toFake: ['Date', 'setTimeout', 'clearTimeout', 'requestAnimationFrame', 'cancelAnimationFrame'],
+    });
+    getCanvasContext.mockClear();
+    mockSrcSet.mockImplementation(function (this: HTMLImageElement) {
+      this.onload?.(new Event('load'));
+    });
   });
 
   afterEach(() => {
@@ -58,16 +65,21 @@ describe('Watermark', () => {
   });
 
   it('supports custom font for each content line', async () => {
-    const fillText = jest.spyOn(CanvasRenderingContext2D.prototype, 'fillText');
     const fonts: string[] = [];
-    const spyCanvas = spyElementPrototypes(CanvasRenderingContext2D, {
-      font: {
-        set(this: CanvasRenderingContext2D, ...args: any[]) {
-          const [originDescriptor, value] = args as [PropertyDescriptor, string];
-          fonts.push(value);
-          return originDescriptor.set?.call(this, value);
-        },
-      },
+    const createContext = getCanvasContext.getMockImplementation()!;
+    getCanvasContext.mockImplementation((...args) => {
+      const context = createContext(...args);
+      if (context && 'measureText' in context) {
+        vi.mocked(context.measureText).mockImplementation(function (this: CanvasRenderingContext2D) {
+          fonts.push(this.font);
+          return {
+            width: 80,
+            fontBoundingBoxAscent: 12,
+            fontBoundingBoxDescent: 4,
+          } as TextMetrics;
+        });
+      }
+      return context;
     });
 
     try {
@@ -95,17 +107,14 @@ describe('Watermark', () => {
           'normal normal normal 16px monospace',
         ]),
       );
-      const textCalls = fillText.mock.calls.filter(([text]) =>
-        ['Sue Design', 'Happy Working', 'Fallback'].includes(text as string),
-      );
+      const textCalls = getCanvasContexts().flatMap(({ fillText }) => vi.mocked(fillText).mock.calls);
       expect(textCalls.map(([text]) => text)).toEqual(['Sue Design', 'Happy Working', 'Fallback']);
       textCalls.forEach(([, x, y]) => {
         expect(Number.isFinite(x)).toBeTruthy();
         expect(Number.isFinite(y)).toBeTruthy();
       });
     } finally {
-      fillText.mockRestore();
-      spyCanvas.mockRestore();
+      getCanvasContext.mockImplementation(createContext);
     }
   });
 
@@ -132,9 +141,8 @@ describe('Watermark', () => {
   });
 
   it('Invalid image watermark', () => {
-    mockSrcSet.mockImplementation(function fn() {
-      // @ts-ignore
-      this.onerror?.();
+    mockSrcSet.mockImplementation(function (this: HTMLImageElement) {
+      this.onerror?.(new Event('error'));
     });
     const { container } = render(
       <Watermark className="watermark" content="Sue Design" image="https://test.svg" />,
@@ -153,11 +161,13 @@ describe('Watermark', () => {
     });
     const { container } = render(<Watermark className="watermark" content="MutationObserver" />);
     const target = container.querySelector<HTMLDivElement>('.watermark div');
-    await waitFakeTimer();
+    expect(target).toBeInTheDocument();
+    await waitFakeTimer(20, 2);
     expect(counter).toBe(1);
 
-    target?.remove();
-    await waitFakeTimer();
+    target!.remove();
+    await waitFakeTimer(20, 2);
+    expect(target).toBeInTheDocument();
     expect(counter).toBe(1);
 
     expect(container).toMatchSnapshot();
@@ -171,9 +181,11 @@ describe('Watermark', () => {
         <Watermark offset={[-200, -200]} className="watermark" content="MutationObserver" />,
       );
       const target = container.querySelector<HTMLDivElement>('.watermark div');
-      await waitFakeTimer();
-      target?.setAttribute('style', '');
-      await waitFakeTimer();
+      expect(target).toHaveStyle({ zIndex: '999' });
+      await waitFakeTimer(20, 2);
+      target!.setAttribute('style', '');
+      await waitFakeTimer(20, 2);
+      expect(target).toHaveStyle({ zIndex: '999' });
       expect(container).toMatchSnapshot();
     });
 
@@ -235,26 +247,24 @@ describe('Watermark', () => {
   });
 
   it('should not crash if content is empty string', async () => {
-    const spy = jest.spyOn(CanvasRenderingContext2D.prototype, 'drawImage');
     render(<Watermark content="" className="watermark" />);
     await waitFakeTimer();
-    expect(spy).not.toHaveBeenCalledWith(expect.anything(), 0, 0);
-    expect(spy).not.toHaveBeenCalledWith(expect.anything(), -0, 0);
-    expect(spy).not.toHaveBeenCalledWith(expect.anything(), -0, -0);
-    expect(spy).not.toHaveBeenCalledWith(expect.anything(), 0, -0);
-    spy.mockRestore();
+    const drawCalls = getCanvasContexts().flatMap(({ drawImage }) => vi.mocked(drawImage).mock.calls);
+    expect(drawCalls).toHaveLength(3);
+    expect(drawCalls.every((args) => args.length === 9)).toBe(true);
   });
 
   it('should call onRemove when watermark is hard removed', async () => {
     const onRemove = jest.fn();
     const { container } = render(<Watermark content="Ant" onRemove={onRemove} />);
-    await waitFakeTimer();
-
     const watermarkEle = container.querySelector<HTMLDivElement>('[style*="background-image"]');
-    watermarkEle?.remove();
-    await waitFakeTimer();
+    expect(watermarkEle).toBeInTheDocument();
+    await waitFakeTimer(20, 2);
+    watermarkEle!.remove();
 
+    await waitFakeTimer(20, 2);
     expect(onRemove).toHaveBeenCalledTimes(1);
+    expect(watermarkEle).toBeInTheDocument();
   });
 
   it('should not call onRemove when unmount', async () => {

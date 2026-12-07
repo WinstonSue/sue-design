@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/skeleton/demo/active.tsx correctly 1`] = `
 <div
@@ -9,7 +9,7 @@ exports[`renders components/skeleton/demo/active.tsx correctly 1`] = `
   >
     <h3
       class="sue-skeleton-title"
-      style="width:38%"
+      style="width: 38%;"
     />
     <ul
       class="sue-skeleton-paragraph"
@@ -17,7 +17,7 @@ exports[`renders components/skeleton/demo/active.tsx correctly 1`] = `
       <li />
       <li />
       <li
-        style="width:61%"
+        style="width: 61%;"
       />
     </ul>
   </div>
@@ -33,7 +33,7 @@ exports[`renders components/skeleton/demo/basic.tsx correctly 1`] = `
   >
     <h3
       class="sue-skeleton-title"
-      style="width:38%"
+      style="width: 38%;"
     />
     <ul
       class="sue-skeleton-paragraph"
@@ -41,7 +41,7 @@ exports[`renders components/skeleton/demo/basic.tsx correctly 1`] = `
       <li />
       <li />
       <li
-        style="width:61%"
+        style="width: 61%;"
       />
     </ul>
   </div>
@@ -51,15 +51,15 @@ exports[`renders components/skeleton/demo/basic.tsx correctly 1`] = `
 exports[`renders components/skeleton/demo/children.tsx correctly 1`] = `
 <div
   class="sue-space sue-space-vertical css-var-test-id"
-  style="column-gap:16px;row-gap:16px;width:100%"
+  style="column-gap: 16px; row-gap: 16px; width: 100%;"
 >
   <div
     class="sue-space-item"
   >
     <h4
-      style="margin-bottom:16px"
+      style="margin-bottom: 16px;"
     >
-      Ant Design, a design language
+      Sue Design, a design language
     </h4>
     <p>
       We supply a series of design principles, practical patterns and high quality design resources (Sketch and Axure), to help people create their product prototypes beautifully and efficiently.
@@ -96,7 +96,7 @@ exports[`renders components/skeleton/demo/complex.tsx correctly 1`] = `
   >
     <h3
       class="sue-skeleton-title"
-      style="width:50%"
+      style="width: 50%;"
     />
     <ul
       class="sue-skeleton-paragraph"
@@ -119,7 +119,7 @@ exports[`renders components/skeleton/demo/componentToken.tsx correctly 1`] = `
   >
     <h3
       class="sue-skeleton-title"
-      style="width:38%"
+      style="width: 38%;"
     />
     <ul
       class="sue-skeleton-paragraph"
@@ -127,7 +127,7 @@ exports[`renders components/skeleton/demo/componentToken.tsx correctly 1`] = `
       <li />
       <li />
       <li
-        style="width:61%"
+        style="width: 61%;"
       />
     </ul>
   </div>
@@ -225,7 +225,7 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
       >
         <div
           class="sue-skeleton-node"
-          style="width:160px"
+          style="width: 160px;"
         />
       </div>
     </div>
@@ -238,26 +238,54 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
         <div
           class="sue-skeleton-node"
         >
-          <span
-            aria-label="dot-chart"
-            class="sue-icon sue-icon-dot-chart"
-            role="img"
-            style="font-size:40px;color:#bfbfbf"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chart-scatter lucide-scatter-chart"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            style="font-size: 40px; color: rgb(191, 191, 191);"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="dot-chart"
+            <circle
+              cx="7.5"
+              cy="7.5"
               fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M888 792H200V168c0-4.4-3.6-8-8-8h-56c-4.4 0-8 3.6-8 8v688c0 4.4 3.6 8 8 8h752c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM288 604a64 64 0 10128 0 64 64 0 10-128 0zm118-224a48 48 0 1096 0 48 48 0 10-96 0zm158 228a96 96 0 10192 0 96 96 0 10-192 0zm148-314a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+              r=".5"
+            />
+            <circle
+              cx="18.5"
+              cy="5.5"
+              fill="currentColor"
+              r=".5"
+            />
+            <circle
+              cx="11.5"
+              cy="11.5"
+              fill="currentColor"
+              r=".5"
+            />
+            <circle
+              cx="7.5"
+              cy="16.5"
+              fill="currentColor"
+              r=".5"
+            />
+            <circle
+              cx="17.5"
+              cy="14.5"
+              fill="currentColor"
+              r=".5"
+            />
+            <path
+              d="M3 3v16a2 2 0 0 0 2 2h16"
+            />
+          </svg>
         </div>
       </div>
     </div>
@@ -268,11 +296,11 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
   />
   <form
     class="sue-form sue-form-inline css-var-test-id sue-form-css-var"
-    style="margin:16px 0"
+    style="margin: 16px 0px;"
   >
     <div
       class="sue-space sue-space-horizontal sue-space-align-center css-var-test-id"
-      style="flex-wrap:wrap;column-gap:16px;row-gap:16px"
+      style="flex-wrap: wrap; column-gap: 16px; row-gap: 16px;"
     >
       <div
         class="sue-space-item"
@@ -678,137 +706,6 @@ exports[`renders components/skeleton/demo/element.tsx correctly 1`] = `
 </div>
 `;
 
-exports[`renders components/skeleton/demo/list.tsx correctly 1`] = `
-Array [
-  <button
-    aria-checked="false"
-    class="sue-switch css-var-test-id"
-    role="switch"
-    style="margin-bottom:16px"
-    type="button"
-  >
-    <div
-      class="sue-switch-handle"
-    />
-    <span
-      class="sue-switch-inner"
-    >
-      <span
-        class="sue-switch-inner-checked"
-      />
-      <span
-        class="sue-switch-inner-unchecked"
-      />
-    </span>
-  </button>,
-  <div
-    class="sue-list sue-list-vertical sue-list-lg sue-list-split css-var-test-id"
-  >
-    <div
-      aria-busy="false"
-      aria-live="polite"
-      class="sue-spin css-var-test-id"
-    >
-      <div
-        class="sue-spin-container"
-      >
-        <ul
-          class="sue-list-items sue-list-container css-var-test-id"
-        >
-          <li
-            class="sue-list-item sue-list-item-no-flex"
-          >
-            <div
-              class="sue-skeleton sue-skeleton-with-avatar sue-skeleton-active css-var-test-id"
-            >
-              <div
-                class="sue-skeleton-header"
-              >
-                <span
-                  class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-circle"
-                />
-              </div>
-              <div
-                class="sue-skeleton-section"
-              >
-                <h3
-                  class="sue-skeleton-title"
-                  style="width:50%"
-                />
-                <ul
-                  class="sue-skeleton-paragraph"
-                >
-                  <li />
-                  <li />
-                </ul>
-              </div>
-            </div>
-          </li>
-          <li
-            class="sue-list-item sue-list-item-no-flex"
-          >
-            <div
-              class="sue-skeleton sue-skeleton-with-avatar sue-skeleton-active css-var-test-id"
-            >
-              <div
-                class="sue-skeleton-header"
-              >
-                <span
-                  class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-circle"
-                />
-              </div>
-              <div
-                class="sue-skeleton-section"
-              >
-                <h3
-                  class="sue-skeleton-title"
-                  style="width:50%"
-                />
-                <ul
-                  class="sue-skeleton-paragraph"
-                >
-                  <li />
-                  <li />
-                </ul>
-              </div>
-            </div>
-          </li>
-          <li
-            class="sue-list-item sue-list-item-no-flex"
-          >
-            <div
-              class="sue-skeleton sue-skeleton-with-avatar sue-skeleton-active css-var-test-id"
-            >
-              <div
-                class="sue-skeleton-header"
-              >
-                <span
-                  class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-circle"
-                />
-              </div>
-              <div
-                class="sue-skeleton-section"
-              >
-                <h3
-                  class="sue-skeleton-title"
-                  style="width:50%"
-                />
-                <ul
-                  class="sue-skeleton-paragraph"
-                >
-                  <li />
-                  <li />
-                </ul>
-              </div>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </div>,
-]
-`;
-
 exports[`renders components/skeleton/demo/style-class.tsx correctly 1`] = `
 <div
   class="sue-flex css-var-test-id sue-flex-gap-medium"
@@ -821,7 +718,7 @@ exports[`renders components/skeleton/demo/style-class.tsx correctly 1`] = `
     >
       <span
         class="sue-skeleton-avatar sue-skeleton-avatar-lg sue-skeleton-avatar-square"
-        style="border:1px solid #aaa"
+        style="border: 1px solid rgb(170, 170, 170);"
       />
     </div>
     <div
@@ -829,20 +726,20 @@ exports[`renders components/skeleton/demo/style-class.tsx correctly 1`] = `
     >
       <h3
         class="sue-skeleton-title"
-        style="border:1px solid #aaa"
+        style="border: 1px solid rgb(170, 170, 170);"
       />
     </div>
   </div>
   <div
     class="sue-skeleton sue-skeleton-active acss-1nr40md css-var-test-id"
-    style="border:1px solid rgba(229, 243, 254, 0.3)"
+    style="border: 1px solid rgba(229, 243, 254, 0.3);"
   >
     <div
       class="sue-skeleton-section"
     >
       <h3
         class="sue-skeleton-title"
-        style="width:38%;background-color:rgba(229, 243, 254, 0.5);height:20px;border-radius:20px"
+        style="width: 38%; background-color: rgba(229, 243, 254, 0.5); height: 20px; border-radius: 20px;"
       />
       <ul
         class="sue-skeleton-paragraph acss-7yt14g"
@@ -850,7 +747,7 @@ exports[`renders components/skeleton/demo/style-class.tsx correctly 1`] = `
         <li />
         <li />
         <li
-          style="width:61%"
+          style="width: 61%;"
         />
       </ul>
     </div>

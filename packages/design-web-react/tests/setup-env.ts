@@ -90,7 +90,7 @@ if (typeof window !== 'undefined') {
     window.dispatchEvent(new Event('resize'));
   };
   window.scrollTo = () => {};
-  window.matchMedia = vi.fn().mockImplementation((query: string) => ({
+  window.matchMedia = vi.fn((query: string) => ({
     matches: matchMediaQuery(query),
     media: query,
     onchange: null,

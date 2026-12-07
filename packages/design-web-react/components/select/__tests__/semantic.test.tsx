@@ -47,7 +47,7 @@ describe('Select.Semantic', () => {
       },
     };
 
-    const { container } = render(
+    const { baseElement, container } = render(
       <Select
         open
         options={options}
@@ -64,9 +64,9 @@ describe('Select.Semantic', () => {
     expect(container.querySelector(`.${classNames.placeholder}`)).toHaveStyle(styles.placeholder);
     expect(container.querySelector(`.${classNames.input}`)).toHaveStyle(styles.input);
     expect(container.querySelector(`.${classNames.content}`)).toHaveStyle(styles.content);
-    expect(container.querySelector(`.${classNames.popup?.root}`)).toHaveStyle(styles.popup.root);
-    expect(container.querySelector(`.${classNames.popup?.list}`)).toHaveStyle(styles.popup.list);
-    expect(container.querySelector(`.${classNames.popup?.listItem}`)).toHaveStyle(
+    expect(baseElement.querySelector(`.${classNames.popup?.root}`)).toHaveStyle(styles.popup.root);
+    expect(baseElement.querySelector(`.${classNames.popup?.list}`)).toHaveStyle(styles.popup.list);
+    expect(baseElement.querySelector(`.${classNames.popup?.listItem}`)).toHaveStyle(
       styles.popup.listItem,
     );
   });
@@ -99,7 +99,7 @@ describe('Select.Semantic', () => {
       },
     };
 
-    const { container } = render(
+    const { baseElement, container } = render(
       <Select
         mode="multiple"
         open
@@ -114,9 +114,9 @@ describe('Select.Semantic', () => {
     const root = container.querySelector('.sue-select');
     const prefix = container.querySelector('.sue-select-prefix');
     const suffix = container.querySelector('.sue-select-suffix');
-    const list = container.querySelector('.rc-virtual-list');
-    const listItem = container.querySelector('.sue-select-item');
-    const popup = container.querySelector('.sue-select-dropdown');
+    const popup = baseElement.querySelector('.sue-select-dropdown');
+    const list = popup?.querySelector('.rc-virtual-list');
+    const listItem = popup?.querySelector('.sue-select-item');
     const item = container.querySelector('.sue-select-selection-item');
     const itemContent = container.querySelector('.sue-select-selection-item-content');
     const itemRemove = container.querySelector('.sue-select-selection-item-remove');
@@ -124,15 +124,9 @@ describe('Select.Semantic', () => {
     expect(root).toHaveClass(customClassNames.root as string);
     expect(prefix).toHaveClass(customClassNames.prefix as string);
     expect(suffix).toHaveClass(customClassNames.suffix as string);
-    if (list) {
-      expect(list).toHaveClass(customClassNames.popup?.list as string);
-    }
-    if (listItem) {
-      expect(listItem).toHaveClass(customClassNames.popup?.listItem as string);
-    }
-    if (popup) {
-      expect(popup).toHaveClass(customClassNames.popup?.root as string);
-    }
+    expect(list).toHaveClass(customClassNames.popup?.list as string);
+    expect(listItem).toHaveClass(customClassNames.popup?.listItem as string);
+    expect(popup).toHaveClass(customClassNames.popup?.root as string);
     if (item) {
       expect(item).toHaveClass(customClassNames.item as string);
     }
@@ -146,15 +140,9 @@ describe('Select.Semantic', () => {
     expect(root).toHaveStyle(customStyles.root);
     expect(prefix).toHaveStyle(customStyles.prefix);
     expect(suffix).toHaveStyle(customStyles.suffix);
-    if (list) {
-      expect(list).toHaveStyle(customStyles.popup.list);
-    }
-    if (listItem) {
-      expect(listItem).toHaveStyle(customStyles.popup.listItem);
-    }
-    if (popup) {
-      expect(popup).toHaveStyle(customStyles.popup.root);
-    }
+    expect(list).toHaveStyle(customStyles.popup.list);
+    expect(listItem).toHaveStyle(customStyles.popup.listItem);
+    expect(popup).toHaveStyle(customStyles.popup.root);
     if (item) {
       expect(item).toHaveStyle(customStyles.item);
     }

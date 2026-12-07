@@ -3,7 +3,7 @@ import Input from '..';
 import focusTest from '../../../tests/shared/focusTest';
 import mountTest from '../../../tests/shared/mountTest';
 import rtlTest from '../../../tests/shared/rtlTest';
-import { createEvent, fireEvent, render, waitFakeTimer } from '../../../tests/utils';
+import { act, createEvent, fireEvent, render } from '../../../tests/utils';
 import type { OTPProps } from '../OTP';
 
 const { OTP } = Input;
@@ -93,18 +93,26 @@ describe('Input.OTP', () => {
     expect(getText(container)).toBe('');
   });
 
-  it('focus to selection', async () => {
+  it('focus to selection', () => {
     const { container } = render(<OTP defaultValue="BAMBOO" />);
-
     const firstInput = container.querySelector('input')!;
-    const selectSpy = jest.spyOn(firstInput, 'select');
-    expect(selectSpy).not.toHaveBeenCalled();
+    firstInput.setSelectionRange(1, 1);
 
-    // Trigger focus
-    firstInput.focus();
-    await waitFakeTimer();
+    const frame = vi.spyOn(window, 'requestAnimationFrame').mockImplementation((callback) =>
+      window.setTimeout(() => callback(performance.now()), 16),
+    );
+    try {
+      act(() => firstInput.focus());
+      act(() => {
+        vi.advanceTimersByTime(16);
+      });
+    } finally {
+      frame.mockRestore();
+    }
 
-    expect(selectSpy).toHaveBeenCalled();
+    expect(firstInput).toHaveFocus();
+    expect(firstInput.selectionStart).toBe(0);
+    expect(firstInput.selectionEnd).toBe(firstInput.value.length);
   });
 
   it('arrow key to switch', () => {

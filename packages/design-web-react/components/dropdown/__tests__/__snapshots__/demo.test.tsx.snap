@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/dropdown/demo/arrow.tsx correctly 1`] = `
 <div
@@ -9,7 +9,7 @@ exports[`renders components/dropdown/demo/arrow.tsx correctly 1`] = `
   >
     <div
       class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-      style="flex-wrap:wrap"
+      style="flex-wrap: wrap;"
     >
       <div
         class="sue-space-item"
@@ -54,7 +54,7 @@ exports[`renders components/dropdown/demo/arrow.tsx correctly 1`] = `
   >
     <div
       class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-      style="flex-wrap:wrap"
+      style="flex-wrap: wrap;"
     >
       <div
         class="sue-space-item"
@@ -106,7 +106,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx correctly 1`] = `
   >
     <div
       class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-      style="flex-wrap:wrap"
+      style="flex-wrap: wrap;"
     >
       <div
         class="sue-space-item"
@@ -151,7 +151,7 @@ exports[`renders components/dropdown/demo/arrow-center.tsx correctly 1`] = `
   >
     <div
       class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-      style="flex-wrap:wrap"
+      style="flex-wrap: wrap;"
     >
       <div
         class="sue-space-item"
@@ -209,25 +209,23 @@ exports[`renders components/dropdown/demo/basic.tsx correctly 1`] = `
     <div
       class="sue-space-item"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
 </a>
@@ -236,7 +234,7 @@ exports[`renders components/dropdown/demo/basic.tsx correctly 1`] = `
 exports[`renders components/dropdown/demo/context-menu.tsx correctly 1`] = `
 <div
   class="sue-dropdown-trigger"
-  style="color:rgba(0,0,0,0.45);background:#f5f5f5;height:200px;text-align:center;line-height:200px"
+  style="color: rgba(13, 13, 13, 0.45); background: rgb(249, 249, 249); height: 200px; text-align: center; line-height: 200px;"
 >
   Right Click on here
 </div>
@@ -257,25 +255,23 @@ exports[`renders components/dropdown/demo/custom-dropdown.tsx correctly 1`] = `
     <div
       class="sue-space-item"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
 </a>
@@ -284,7 +280,7 @@ exports[`renders components/dropdown/demo/custom-dropdown.tsx correctly 1`] = `
 exports[`renders components/dropdown/demo/dropdown-button.tsx correctly 1`] = `
 <div
   class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-  style="flex-wrap:wrap"
+  style="flex-wrap: wrap;"
 >
   <div
     class="sue-space-item"
@@ -307,25 +303,35 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx correctly 1`] = `
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
     </div>
@@ -351,25 +357,28 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx correctly 1`] = `
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="user"
-            class="sue-icon sue-icon-user"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-user"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="user"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M858.5 763.6a374 374 0 00-80.6-119.5 375.63 375.63 0 00-119.5-80.6c-.4-.2-.8-.3-1.2-.5C719.5 518 760 444.7 760 362c0-137-111-248-248-248S264 225 264 362c0 82.7 40.5 156 102.8 201.1-.4.2-.8.3-1.2.5-44.8 18.9-85 46-119.5 80.6a375.63 375.63 0 00-80.6 119.5A371.7 371.7 0 00136 901.8a8 8 0 008 8.2h60c4.4 0 7.9-3.5 8-7.8 2-77.2 33-149.5 87.8-204.3 56.7-56.7 132-87.9 212.2-87.9s155.5 31.2 212.2 87.9C779 752.7 810 825 812 902.2c.1 4.4 3.6 7.8 8 7.8h60a8 8 0 008-8.2c-1-47.8-10.9-94.3-29.5-138.2zM512 534c-45.9 0-89.1-17.9-121.6-50.4S340 407.9 340 362c0-45.9 17.9-89.1 50.4-121.6S466.1 190 512 190s89.1 17.9 121.6 50.4S684 316.1 684 362c0 45.9-17.9 89.1-50.4 121.6S557.9 534 512 534z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"
+            />
+            <circle
+              cx="12"
+              cy="7"
+              r="4"
+            />
+          </svg>
         </span>
       </button>
     </div>
@@ -397,25 +406,35 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx correctly 1`] = `
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
     </div>
@@ -441,25 +460,23 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx correctly 1`] = `
         <span
           class="sue-btn-icon sue-btn-loading-icon"
         >
-          <span
-            aria-label="loading"
-            class="sue-icon sue-icon-loading sue-icon-spin"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-loader-circle lucide-loader-2 sue-icon sue-icon-spin"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="loading"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="0 0 1024 1024"
-              width="1em"
-            >
-              <path
-                d="M988 548c-19.9 0-36-16.1-36-36 0-59.4-11.6-117-34.6-171.3a440.45 440.45 0 00-94.3-139.9 437.71 437.71 0 00-139.9-94.3C629 83.6 571.4 72 512 72c-19.9 0-36-16.1-36-36s16.1-36 36-36c69.1 0 136.2 13.5 199.3 40.3C772.3 66 827 103 874 150c47 47 83.9 101.8 109.7 162.7 26.7 63.1 40.2 130.2 40.2 199.3.1 19.9-16 36-35.9 36z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M21 12a9 9 0 1 1-6.219-8.56"
+            />
+          </svg>
         </span>
       </button>
     </div>
@@ -474,25 +491,23 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx correctly 1`] = `
       <span
         class="sue-btn-icon"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </span>
       <span>
         Button
@@ -520,25 +535,35 @@ exports[`renders components/dropdown/demo/dropdown-button.tsx correctly 1`] = `
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
     </div>
@@ -561,25 +586,23 @@ exports[`renders components/dropdown/demo/event.tsx correctly 1`] = `
     <div
       class="sue-space-item"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
 </a>
@@ -600,211 +623,26 @@ exports[`renders components/dropdown/demo/extra.tsx correctly 1`] = `
     <div
       class="sue-space-item"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
 </a>
-`;
-
-exports[`renders components/dropdown/demo/icon-debug.tsx correctly 1`] = `
-<div
-  class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
->
-  <div
-    class="sue-space-item"
-  >
-    <div
-      class="sue-space-compact sue-space-compact-block sue-dropdown-button"
-    >
-      <button
-        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-compact-item sue-btn-compact-first-item"
-        type="button"
-      >
-        <span>
-          Submit
-        </span>
-      </button>
-      <button
-        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item sue-dropdown-trigger"
-        type="button"
-      >
-        <span
-          class="sue-btn-icon"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </button>
-    </div>
-  </div>
-  <div
-    class="sue-space-item"
-  >
-    <div
-      class="sue-space-compact sue-space-compact-block sue-dropdown-button"
-    >
-      <button
-        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-compact-item sue-btn-compact-first-item"
-        type="button"
-      >
-        <span>
-          Submit
-        </span>
-      </button>
-      <button
-        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item sue-dropdown-trigger"
-        type="button"
-      >
-        <span
-          class="sue-btn-icon"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </button>
-    </div>
-  </div>
-  <div
-    class="sue-space-item"
-  >
-    <div
-      class="sue-space-compact"
-    >
-      <button
-        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-compact-item sue-btn-compact-first-item"
-        type="button"
-      >
-        <span>
-          Submit
-        </span>
-      </button>
-      <button
-        class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item sue-dropdown-trigger"
-        type="button"
-      >
-        <span
-          class="sue-btn-icon"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </button>
-    </div>
-  </div>
-  <div
-    class="sue-space-item"
-  >
-    <div
-      class="sue-space-compact"
-    >
-      <button
-        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-compact-item sue-btn-compact-first-item"
-        type="button"
-      >
-        <span>
-          Submit
-        </span>
-      </button>
-      <button
-        class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined sue-btn-icon-only sue-btn-compact-item sue-btn-compact-last-item sue-dropdown-trigger"
-        type="button"
-      >
-        <span
-          class="sue-btn-icon"
-        >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
-        </span>
-      </button>
-    </div>
-  </div>
-</div>
 `;
 
 exports[`renders components/dropdown/demo/item.tsx correctly 1`] = `
@@ -822,25 +660,23 @@ exports[`renders components/dropdown/demo/item.tsx correctly 1`] = `
     <div
       class="sue-space-item"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
 </a>
@@ -863,25 +699,23 @@ exports[`renders components/dropdown/demo/loading.tsx correctly 1`] = `
         <span
           class="sue-btn-icon sue-btn-loading-icon"
         >
-          <span
-            aria-label="loading"
-            class="sue-icon sue-icon-loading sue-icon-spin"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-loader-circle lucide-loader-2 sue-icon sue-icon-spin"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="loading"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="0 0 1024 1024"
-              width="1em"
-            >
-              <path
-                d="M988 548c-19.9 0-36-16.1-36-36 0-59.4-11.6-117-34.6-171.3a440.45 440.45 0 00-94.3-139.9 437.71 437.71 0 00-139.9-94.3C629 83.6 571.4 72 512 72c-19.9 0-36-16.1-36-36s16.1-36 36-36c69.1 0 136.2 13.5 199.3 40.3C772.3 66 827 103 874 150c47 47 83.9 101.8 109.7 162.7 26.7 63.1 40.2 130.2 40.2 199.3.1 19.9-16 36-35.9 36z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M21 12a9 9 0 1 1-6.219-8.56"
+            />
+          </svg>
         </span>
         <span>
           Submit
@@ -894,25 +728,35 @@ exports[`renders components/dropdown/demo/loading.tsx correctly 1`] = `
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
     </div>
@@ -930,25 +774,23 @@ exports[`renders components/dropdown/demo/loading.tsx correctly 1`] = `
         <span
           class="sue-btn-icon sue-btn-loading-icon"
         >
-          <span
-            aria-label="loading"
-            class="sue-icon sue-icon-loading sue-icon-spin"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-loader-circle lucide-loader-2 sue-icon sue-icon-spin"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="loading"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="0 0 1024 1024"
-              width="1em"
-            >
-              <path
-                d="M988 548c-19.9 0-36-16.1-36-36 0-59.4-11.6-117-34.6-171.3a440.45 440.45 0 00-94.3-139.9 437.71 437.71 0 00-139.9-94.3C629 83.6 571.4 72 512 72c-19.9 0-36-16.1-36-36s16.1-36 36-36c69.1 0 136.2 13.5 199.3 40.3C772.3 66 827 103 874 150c47 47 83.9 101.8 109.7 162.7 26.7 63.1 40.2 130.2 40.2 199.3.1 19.9-16 36-35.9 36z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M21 12a9 9 0 1 1-6.219-8.56"
+            />
+          </svg>
         </span>
         <span>
           Submit
@@ -961,25 +803,35 @@ exports[`renders components/dropdown/demo/loading.tsx correctly 1`] = `
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
     </div>
@@ -1005,25 +857,35 @@ exports[`renders components/dropdown/demo/loading.tsx correctly 1`] = `
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="ellipsis"
-            class="sue-icon sue-icon-ellipsis"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-ellipsis lucide-more-horizontal"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="ellipsis"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M176 511a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0zm280 0a56 56 0 10112 0 56 56 0 10-112 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="19"
+              cy="12"
+              r="1"
+            />
+            <circle
+              cx="5"
+              cy="12"
+              r="1"
+            />
+          </svg>
         </span>
       </button>
     </div>
@@ -1049,69 +911,28 @@ exports[`renders components/dropdown/demo/loading.tsx correctly 1`] = `
         <span
           class="sue-btn-icon"
         >
-          <span
-            aria-label="down"
-            class="sue-icon sue-icon-down"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-down"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="down"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m6 9 6 6 6-6"
+            />
+          </svg>
         </span>
       </button>
     </div>
   </div>
 </div>
-`;
-
-exports[`renders components/dropdown/demo/menu-full.tsx correctly 1`] = `
-<a
-  class="sue-dropdown-trigger"
->
-  <div
-    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-  >
-    <div
-      class="sue-space-item"
-    >
-      Hover to check menu style
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
-      >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
-    </div>
-  </div>
-</a>
 `;
 
 exports[`renders components/dropdown/demo/overlay-open.tsx correctly 1`] = `
@@ -1129,25 +950,23 @@ exports[`renders components/dropdown/demo/overlay-open.tsx correctly 1`] = `
     <div
       class="sue-space-item"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
 </a>
@@ -1162,7 +981,7 @@ exports[`renders components/dropdown/demo/placement.tsx correctly 1`] = `
   >
     <div
       class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-      style="flex-wrap:wrap"
+      style="flex-wrap: wrap;"
     >
       <div
         class="sue-space-item"
@@ -1207,7 +1026,7 @@ exports[`renders components/dropdown/demo/placement.tsx correctly 1`] = `
   >
     <div
       class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-      style="flex-wrap:wrap"
+      style="flex-wrap: wrap;"
     >
       <div
         class="sue-space-item"
@@ -1252,7 +1071,7 @@ exports[`renders components/dropdown/demo/placement.tsx correctly 1`] = `
   >
     <div
       class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-      style="flex-wrap:wrap"
+      style="flex-wrap: wrap;"
     >
       <div
         class="sue-space-item"
@@ -1297,7 +1116,7 @@ exports[`renders components/dropdown/demo/placement.tsx correctly 1`] = `
   >
     <div
       class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-      style="flex-wrap:wrap"
+      style="flex-wrap: wrap;"
     >
       <div
         class="sue-space-item"
@@ -1342,66 +1161,164 @@ exports[`renders components/dropdown/demo/placement.tsx correctly 1`] = `
 
 exports[`renders components/dropdown/demo/render-panel.tsx correctly 1`] = `
 <div
-  style="padding-bottom:0;position:relative;min-width:0"
+  style="padding-bottom: 0px; position: relative; min-width: 0;"
 >
   <span
-    class="sue-dropdown-trigger"
+    class="sue-dropdown-trigger sue-dropdown-open"
   />
+  <div
+    class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-dropdown-css-var sue-dropdown-placement-bottomLeft"
+    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
+  >
+    <ul
+      class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-test-id sue-dropdown-css-var css-var-test-id sue-dropdown-menu-css-var"
+      data-menu-list="true"
+      role="menu"
+      tabindex="0"
+    >
+      <li
+        class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
+        data-menu-id="rc-menu-uuid-1"
+        role="menuitem"
+        tabindex="-1"
+      >
+        <span
+          class="sue-dropdown-menu-title-content"
+        >
+          <a
+            href="#"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            1st menu item
+          </a>
+        </span>
+      </li>
+      <li
+        aria-disabled="true"
+        class="sue-dropdown-menu-item sue-dropdown-menu-item-disabled"
+        data-menu-id="rc-menu-uuid-2"
+        role="menuitem"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-face-slightly-smiling lucide-smile sue-dropdown-menu-item-icon"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M15 10V9"
+          />
+          <path
+            d="M16.472 15a6 6 0 01-8.943 0"
+          />
+          <path
+            d="M9 10V9"
+          />
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+        </svg>
+        <span
+          class="sue-dropdown-menu-title-content"
+        >
+          <a
+            href="#"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            2nd menu item (disabled)
+          </a>
+        </span>
+      </li>
+      <li
+        aria-disabled="true"
+        class="sue-dropdown-menu-item sue-dropdown-menu-item-disabled sue-dropdown-menu-item-only-child"
+        data-menu-id="rc-menu-uuid-3"
+        role="menuitem"
+      >
+        <span
+          class="sue-dropdown-menu-title-content"
+        >
+          <a
+            href="#"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            3rd menu item (disabled)
+          </a>
+        </span>
+      </li>
+      <li
+        class="sue-dropdown-menu-item sue-dropdown-menu-item-danger sue-dropdown-menu-item-only-child"
+        data-menu-id="rc-menu-uuid-4"
+        role="menuitem"
+        tabindex="-1"
+      >
+        <span
+          class="sue-dropdown-menu-title-content"
+        >
+          a danger item
+        </span>
+      </li>
+    </ul>
+    <div
+      aria-hidden="true"
+      style="display: none;"
+    />
+  </div>
 </div>
 `;
 
 exports[`renders components/dropdown/demo/selectable.tsx correctly 1`] = `
-<a
-  class="sue-typography sue-typography-link sue-dropdown-trigger css-var-test-id"
+<span
+  class="sue-dropdown-trigger"
 >
-  <div
-    class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
+  <a
+    class="sue-dropdown-trigger"
+    style="color: var(--sue-color-link, #1677ff);"
   >
     <div
-      class="sue-space-item"
+      class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
     >
-      Selectable
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <div
+        class="sue-space-item"
+      >
+        Selectable
+      </div>
+      <div
+        class="sue-space-item"
       >
         <svg
           aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
+          class="lucide lucide-chevron-down"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
           <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
+            d="m6 9 6 6 6-6"
           />
         </svg>
-      </span>
+      </div>
     </div>
-  </div>
-</a>
-`;
-
-exports[`renders components/dropdown/demo/selection.tsx correctly 1`] = `
-Array [
-  <span
-    aria-hidden="true"
-    class="sue-dropdown-trigger acss-1iewsaa"
-    style="left:-9999px;top:-9999px"
-  />,
-  <div
-    class="acss-18r2uqq"
-  >
-    Select any text in this paragraph to open a Dropdown menu near the selection. This is useful for actions such as masking sensitive words, marking entities, or searching the selected keyword. Example data: Alice, phone 13800138000, ID 110101199001011234.
-  </div>,
-]
+  </a>
+</span>
 `;
 
 exports[`renders components/dropdown/demo/style-class.tsx correctly 1`] = `
@@ -1429,25 +1346,23 @@ exports[`renders components/dropdown/demo/style-class.tsx correctly 1`] = `
           <div
             class="sue-space-item"
           >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-down"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m6 9 6 6 6-6"
+              />
+            </svg>
           </div>
         </div>
       </button>
@@ -1470,25 +1385,23 @@ exports[`renders components/dropdown/demo/style-class.tsx correctly 1`] = `
           <div
             class="sue-space-item"
           >
-            <span
-              aria-label="down"
-              class="sue-icon sue-icon-down"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-down"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="down"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m6 9 6 6 6-6"
+              />
+            </svg>
           </div>
         </div>
       </button>
@@ -1512,25 +1425,23 @@ exports[`renders components/dropdown/demo/sub-menu.tsx correctly 1`] = `
     <div
       class="sue-space-item"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
 </a>
@@ -1551,25 +1462,23 @@ exports[`renders components/dropdown/demo/trigger.tsx correctly 1`] = `
     <div
       class="sue-space-item"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
 </a>

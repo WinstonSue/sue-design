@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/slider/demo/basic.tsx correctly 1`] = `
-Array [
+[
   <div
     class="sue-slider css-var-test-id sue-slider-horizontal"
   >
@@ -10,7 +10,7 @@ Array [
     />
     <div
       class="sue-slider-track"
-      style="left:0%;width:30%"
+      style="left: 0%; width: 30%;"
     />
     <div
       class="sue-slider-step"
@@ -23,7 +23,7 @@ Array [
       aria-valuenow="30"
       class="sue-slider-handle"
       role="slider"
-      style="left:30%;transform:translateX(-50%)"
+      style="left: 30%; transform: translateX(-50%);"
       tabindex="0"
     />
   </div>,
@@ -35,7 +35,7 @@ Array [
     />
     <div
       class="sue-slider-track sue-slider-track-1"
-      style="left:20%;width:30%"
+      style="left: 20%; width: 30%;"
     />
     <div
       class="sue-slider-step"
@@ -48,7 +48,7 @@ Array [
       aria-valuenow="20"
       class="sue-slider-handle sue-slider-handle-1"
       role="slider"
-      style="left:20%;transform:translateX(-50%)"
+      style="left: 20%; transform: translateX(-50%);"
       tabindex="0"
     />
     <div
@@ -59,7 +59,7 @@ Array [
       aria-valuenow="50"
       class="sue-slider-handle sue-slider-handle-2"
       role="slider"
-      style="left:50%;transform:translateX(-50%)"
+      style="left: 50%; transform: translateX(-50%);"
       tabindex="0"
     />
   </div>,
@@ -88,7 +88,7 @@ Array [
 `;
 
 exports[`renders components/slider/demo/component-token.tsx correctly 1`] = `
-Array [
+[
   <div
     class="sue-slider css-var-test-id sue-slider-disabled sue-slider-horizontal"
   >
@@ -97,7 +97,7 @@ Array [
     />
     <div
       class="sue-slider-track"
-      style="left:0%;width:30%"
+      style="left: 0%; width: 30%;"
     />
     <div
       class="sue-slider-step"
@@ -110,7 +110,7 @@ Array [
       aria-valuenow="30"
       class="sue-slider-handle sue-slider-handle-disabled"
       role="slider"
-      style="left:30%;transform:translateX(-50%)"
+      style="left: 30%; transform: translateX(-50%);"
     />
   </div>,
   <div
@@ -121,7 +121,7 @@ Array [
     />
     <div
       class="sue-slider-track sue-slider-track-1 sue-slider-track-draggable"
-      style="left:20%;width:30%"
+      style="left: 20%; width: 30%;"
     />
     <div
       class="sue-slider-step"
@@ -134,7 +134,7 @@ Array [
       aria-valuenow="20"
       class="sue-slider-handle sue-slider-handle-1"
       role="slider"
-      style="left:20%;transform:translateX(-50%)"
+      style="left: 20%; transform: translateX(-50%);"
       tabindex="0"
     />
     <div
@@ -145,12 +145,12 @@ Array [
       aria-valuenow="50"
       class="sue-slider-handle sue-slider-handle-2"
       role="slider"
-      style="left:50%;transform:translateX(-50%)"
+      style="left: 50%; transform: translateX(-50%);"
       tabindex="0"
     />
   </div>,
   <div
-    style="display:inline-block;height:300px;margin-inline-start:70px"
+    style="display: inline-block; height: 300px; margin-inline-start: 70px;"
   >
     <div
       class="sue-slider css-var-test-id sue-slider-vertical"
@@ -160,7 +160,7 @@ Array [
       />
       <div
         class="sue-slider-track"
-        style="bottom:0%;height:30%"
+        style="bottom: 0%; height: 30%;"
       />
       <div
         class="sue-slider-step"
@@ -173,13 +173,13 @@ Array [
         aria-valuenow="30"
         class="sue-slider-handle"
         role="slider"
-        style="bottom:30%;transform:translateY(50%)"
+        style="bottom: 30%; transform: translateY(50%);"
         tabindex="0"
       />
     </div>
   </div>,
   <div
-    style="display:inline-block;height:300px;margin-inline-start:70px"
+    style="display: inline-block; height: 300px; margin-inline-start: 70px;"
   >
     <div
       class="sue-slider css-var-test-id sue-slider-vertical"
@@ -189,7 +189,7 @@ Array [
       />
       <div
         class="sue-slider-track sue-slider-track-1"
-        style="bottom:20%;height:30%"
+        style="bottom: 20%; height: 30%;"
       />
       <div
         class="sue-slider-step"
@@ -202,7 +202,7 @@ Array [
         aria-valuenow="20"
         class="sue-slider-handle sue-slider-handle-1"
         role="slider"
-        style="bottom:20%;transform:translateY(50%)"
+        style="bottom: 20%; transform: translateY(50%);"
         tabindex="0"
       />
       <div
@@ -213,13 +213,13 @@ Array [
         aria-valuenow="50"
         class="sue-slider-handle sue-slider-handle-2"
         role="slider"
-        style="bottom:50%;transform:translateY(50%)"
+        style="bottom: 50%; transform: translateY(50%);"
         tabindex="0"
       />
     </div>
   </div>,
   <div
-    style="display:inline-block;height:300px;margin-inline-start:70px"
+    style="display: inline-block; height: 300px; margin-inline-start: 70px;"
   >
     <div
       class="sue-slider css-var-test-id sue-slider-vertical sue-slider-with-marks"
@@ -229,26 +229,26 @@ Array [
       />
       <div
         class="sue-slider-track sue-slider-track-1"
-        style="bottom:26%;height:11%"
+        style="bottom: 26%; height: 11%;"
       />
       <div
         class="sue-slider-step"
       >
         <span
           class="sue-slider-dot"
-          style="bottom:0%;transform:translateY(50%)"
+          style="bottom: 0%; transform: translateY(50%);"
         />
         <span
           class="sue-slider-dot sue-slider-dot-active"
-          style="bottom:26%;transform:translateY(50%)"
+          style="bottom: 26%; transform: translateY(50%);"
         />
         <span
           class="sue-slider-dot sue-slider-dot-active"
-          style="bottom:37%;transform:translateY(50%)"
+          style="bottom: 37%; transform: translateY(50%);"
         />
         <span
           class="sue-slider-dot"
-          style="bottom:100%;transform:translateY(50%)"
+          style="bottom: 100%; transform: translateY(50%);"
         />
       </div>
       <div
@@ -259,7 +259,7 @@ Array [
         aria-valuenow="26"
         class="sue-slider-handle sue-slider-handle-1"
         role="slider"
-        style="bottom:26%;transform:translateY(50%)"
+        style="bottom: 26%; transform: translateY(50%);"
         tabindex="0"
       />
       <div
@@ -270,7 +270,7 @@ Array [
         aria-valuenow="37"
         class="sue-slider-handle sue-slider-handle-2"
         role="slider"
-        style="bottom:37%;transform:translateY(50%)"
+        style="bottom: 37%; transform: translateY(50%);"
         tabindex="0"
       />
       <div
@@ -278,25 +278,25 @@ Array [
       >
         <span
           class="sue-slider-mark-text"
-          style="bottom:0%;transform:translateY(50%)"
+          style="bottom: 0%; transform: translateY(50%);"
         >
           0°C
         </span>
         <span
           class="sue-slider-mark-text sue-slider-mark-text-active"
-          style="bottom:26%;transform:translateY(50%)"
+          style="bottom: 26%; transform: translateY(50%);"
         >
           26°C
         </span>
         <span
           class="sue-slider-mark-text sue-slider-mark-text-active"
-          style="bottom:37%;transform:translateY(50%)"
+          style="bottom: 37%; transform: translateY(50%);"
         >
           37°C
         </span>
         <span
           class="sue-slider-mark-text"
-          style="bottom:100%;transform:translateY(50%);color:#f50"
+          style="bottom: 100%; transform: translateY(50%); color: rgb(255, 85, 0);"
         >
           <strong>
             100°C
@@ -304,118 +304,6 @@ Array [
         </span>
       </div>
     </div>
-  </div>,
-]
-`;
-
-exports[`renders components/slider/demo/disabled-handle.tsx correctly 1`] = `
-Array [
-  <div
-    class="sue-slider css-var-test-id sue-slider-horizontal"
-  >
-    <div
-      class="sue-slider-rail"
-    />
-    <div
-      class="sue-slider-track sue-slider-track-1 sue-slider-track-draggable"
-      style="left:20%;width:30%"
-    />
-    <div
-      class="sue-slider-track sue-slider-track-2 sue-slider-track-draggable"
-      style="left:50%;width:30%"
-    />
-    <div
-      class="sue-slider-step"
-    />
-    <div
-      aria-disabled="false"
-      aria-orientation="horizontal"
-      aria-valuemax="100"
-      aria-valuemin="0"
-      aria-valuenow="20"
-      class="sue-slider-handle sue-slider-handle-1"
-      role="slider"
-      style="left:20%;transform:translateX(-50%)"
-      tabindex="0"
-    />
-    <div
-      aria-disabled="false"
-      aria-orientation="horizontal"
-      aria-valuemax="100"
-      aria-valuemin="0"
-      aria-valuenow="50"
-      class="sue-slider-handle sue-slider-handle-2"
-      role="slider"
-      style="left:50%;transform:translateX(-50%)"
-      tabindex="0"
-    />
-    <div
-      aria-disabled="false"
-      aria-orientation="horizontal"
-      aria-valuemax="100"
-      aria-valuemin="0"
-      aria-valuenow="80"
-      class="sue-slider-handle sue-slider-handle-3"
-      role="slider"
-      style="left:80%;transform:translateX(-50%)"
-      tabindex="0"
-    />
-  </div>,
-  <div
-    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-flex-start sue-flex-gap-small"
-    style="margin-top:16px"
-  >
-    <label
-      class="sue-checkbox-wrapper css-var-test-id sue-checkbox-css-var"
-    >
-      <span
-        class="sue-checkbox sue-wave-target"
-      >
-        <input
-          class="sue-checkbox-input"
-          type="checkbox"
-        />
-      </span>
-      <span
-        class="sue-checkbox-label"
-      >
-        Disabled Handle 1
-      </span>
-    </label>
-    <label
-      class="sue-checkbox-wrapper css-var-test-id sue-checkbox-css-var"
-    >
-      <span
-        class="sue-checkbox sue-wave-target"
-      >
-        <input
-          class="sue-checkbox-input"
-          type="checkbox"
-        />
-      </span>
-      <span
-        class="sue-checkbox-label"
-      >
-        Disabled Handle 2
-      </span>
-    </label>
-    <label
-      class="sue-checkbox-wrapper css-var-test-id sue-checkbox-css-var"
-    >
-      <span
-        class="sue-checkbox sue-wave-target"
-      >
-        <input
-          class="sue-checkbox-input"
-          type="checkbox"
-        />
-      </span>
-      <span
-        class="sue-checkbox-label"
-      >
-        Disabled Handle 3
-      </span>
-    </label>
   </div>,
 ]
 `;
@@ -429,7 +317,7 @@ exports[`renders components/slider/demo/draggableTrack.tsx correctly 1`] = `
   />
   <div
     class="sue-slider-track sue-slider-track-1 sue-slider-track-draggable"
-    style="left:20%;width:30%"
+    style="left: 20%; width: 30%;"
   />
   <div
     class="sue-slider-step"
@@ -442,7 +330,7 @@ exports[`renders components/slider/demo/draggableTrack.tsx correctly 1`] = `
     aria-valuenow="20"
     class="sue-slider-handle sue-slider-handle-1"
     role="slider"
-    style="left:20%;transform:translateX(-50%)"
+    style="left: 20%; transform: translateX(-50%);"
     tabindex="0"
   />
   <div
@@ -453,7 +341,7 @@ exports[`renders components/slider/demo/draggableTrack.tsx correctly 1`] = `
     aria-valuenow="50"
     class="sue-slider-handle sue-slider-handle-2"
     role="slider"
-    style="left:50%;transform:translateX(-50%)"
+    style="left: 50%; transform: translateX(-50%);"
     tabindex="0"
   />
 </div>
@@ -468,7 +356,7 @@ exports[`renders components/slider/demo/editable.tsx correctly 1`] = `
   />
   <div
     class="sue-slider-track sue-slider-track-1"
-    style="left:20%;width:60%"
+    style="left: 20%; width: 60%;"
   />
   <div
     class="sue-slider-step"
@@ -481,7 +369,7 @@ exports[`renders components/slider/demo/editable.tsx correctly 1`] = `
     aria-valuenow="20"
     class="sue-slider-handle sue-slider-handle-1"
     role="slider"
-    style="left:20%;transform:translateX(-50%)"
+    style="left: 20%; transform: translateX(-50%);"
     tabindex="0"
   />
   <div
@@ -492,14 +380,14 @@ exports[`renders components/slider/demo/editable.tsx correctly 1`] = `
     aria-valuenow="80"
     class="sue-slider-handle sue-slider-handle-2"
     role="slider"
-    style="left:80%;transform:translateX(-50%)"
+    style="left: 80%; transform: translateX(-50%);"
     tabindex="0"
   />
 </div>
 `;
 
 exports[`renders components/slider/demo/event.tsx correctly 1`] = `
-Array [
+[
   <div
     class="sue-slider css-var-test-id sue-slider-horizontal"
   >
@@ -508,7 +396,7 @@ Array [
     />
     <div
       class="sue-slider-track"
-      style="left:0%;width:30%"
+      style="left: 0%; width: 30%;"
     />
     <div
       class="sue-slider-step"
@@ -521,7 +409,7 @@ Array [
       aria-valuenow="30"
       class="sue-slider-handle"
       role="slider"
-      style="left:30%;transform:translateX(-50%)"
+      style="left: 30%; transform: translateX(-50%);"
       tabindex="0"
     />
   </div>,
@@ -533,7 +421,7 @@ Array [
     />
     <div
       class="sue-slider-track sue-slider-track-1"
-      style="left:20%;width:30%"
+      style="left: 20%; width: 30%;"
     />
     <div
       class="sue-slider-step"
@@ -546,7 +434,7 @@ Array [
       aria-valuenow="20"
       class="sue-slider-handle sue-slider-handle-1"
       role="slider"
-      style="left:20%;transform:translateX(-50%)"
+      style="left: 20%; transform: translateX(-50%);"
       tabindex="0"
     />
     <div
@@ -557,7 +445,7 @@ Array [
       aria-valuenow="50"
       class="sue-slider-handle sue-slider-handle-2"
       role="slider"
-      style="left:50%;transform:translateX(-50%)"
+      style="left: 50%; transform: translateX(-50%);"
       tabindex="0"
     />
   </div>,
@@ -566,27 +454,36 @@ Array [
 
 exports[`renders components/slider/demo/icon-slider.tsx correctly 1`] = `
 <div
-  class="acss-10rh5vf sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
+  class="acss-46jbgf sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
 >
-  <span
-    aria-label="frown"
-    class="sue-icon sue-icon-frown isActive"
-    role="img"
+  <svg
+    aria-hidden="true"
+    class="lucide lucide-face-slightly-frowning lucide-frown isActive"
+    fill="none"
+    height="24"
+    stroke="currentColor"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="2"
+    viewBox="0 0 24 24"
+    width="24"
+    xmlns="http://www.w3.org/2000/svg"
   >
-    <svg
-      aria-hidden="true"
-      data-icon="frown"
-      fill="currentColor"
-      focusable="false"
-      height="1em"
-      viewBox="64 64 896 896"
-      width="1em"
-    >
-      <path
-        d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM512 533c-85.5 0-155.6 67.3-160 151.6a8 8 0 008 8.4h48.1c4.2 0 7.8-3.2 8.1-7.4C420 636.1 461.5 597 512 597s92.1 39.1 95.8 88.6c.3 4.2 3.9 7.4 8.1 7.4H664a8 8 0 008-8.4C667.6 600.3 597.5 533 512 533z"
-      />
-    </svg>
-  </span>
+    <path
+      d="M15 10V9"
+    />
+    <path
+      d="M9 10V9"
+    />
+    <path
+      d="M9 16a5 5 0 016 0"
+    />
+    <circle
+      cx="12"
+      cy="12"
+      r="10"
+    />
+  </svg>
   <div
     class="sue-slider acss-hhsnnh css-var-test-id sue-slider-horizontal"
   >
@@ -595,7 +492,7 @@ exports[`renders components/slider/demo/icon-slider.tsx correctly 1`] = `
     />
     <div
       class="sue-slider-track"
-      style="left:0%;width:0%"
+      style="left: 0%; width: 0%;"
     />
     <div
       class="sue-slider-step"
@@ -608,36 +505,45 @@ exports[`renders components/slider/demo/icon-slider.tsx correctly 1`] = `
       aria-valuenow="0"
       class="sue-slider-handle"
       role="slider"
-      style="left:0%;transform:translateX(-50%)"
+      style="left: 0%; transform: translateX(-50%);"
       tabindex="0"
     />
   </div>
-  <span
-    aria-label="smile"
-    class="sue-icon sue-icon-smile"
-    role="img"
+  <svg
+    aria-hidden="true"
+    class="lucide lucide-face-slightly-smiling lucide-smile"
+    fill="none"
+    height="24"
+    stroke="currentColor"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="2"
+    viewBox="0 0 24 24"
+    width="24"
+    xmlns="http://www.w3.org/2000/svg"
   >
-    <svg
-      aria-hidden="true"
-      data-icon="smile"
-      fill="currentColor"
-      focusable="false"
-      height="1em"
-      viewBox="64 64 896 896"
-      width="1em"
-    >
-      <path
-        d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM664 533h-48.1c-4.2 0-7.8 3.2-8.1 7.4C604 589.9 562.5 629 512 629s-92.1-39.1-95.8-88.6c-.3-4.2-3.9-7.4-8.1-7.4H360a8 8 0 00-8 8.4c4.4 84.3 74.5 151.6 160 151.6s155.6-67.3 160-151.6a8 8 0 00-8-8.4z"
-      />
-    </svg>
-  </span>
+    <path
+      d="M15 10V9"
+    />
+    <path
+      d="M16.472 15a6 6 0 01-8.943 0"
+    />
+    <path
+      d="M9 10V9"
+    />
+    <circle
+      cx="12"
+      cy="12"
+      r="10"
+    />
+  </svg>
 </div>
 `;
 
 exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
 <div
   class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-  style="width:100%"
+  style="width: 100%;"
 >
   <div
     class="sue-space-item"
@@ -656,7 +562,7 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
           />
           <div
             class="sue-slider-track"
-            style="left:0%;width:0%"
+            style="left: 0%; width: 0%;"
           />
           <div
             class="sue-slider-step"
@@ -669,7 +575,7 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
             aria-valuenow="1"
             class="sue-slider-handle"
             role="slider"
-            style="left:0%;transform:translateX(-50%)"
+            style="left: 0%; transform: translateX(-50%);"
             tabindex="0"
           />
         </div>
@@ -679,7 +585,7 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
       >
         <div
           class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
-          style="margin:0 16px"
+          style="margin: 0px 16px;"
         >
           <input
             aria-valuemax="20"
@@ -701,25 +607,23 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
               role="button"
               unselectable="on"
             >
-              <span
-                aria-label="up"
-                class="sue-icon sue-icon-up"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-up sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="up"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m18 15-6-6-6 6"
+                />
+              </svg>
             </span>
             <span
               aria-disabled="true"
@@ -728,25 +632,23 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
               role="button"
               unselectable="on"
             >
-              <span
-                aria-label="down"
-                class="sue-icon sue-icon-down"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="down"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
             </span>
           </div>
         </div>
@@ -770,7 +672,7 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
           />
           <div
             class="sue-slider-track"
-            style="left:0%;width:0%"
+            style="left: 0%; width: 0%;"
           />
           <div
             class="sue-slider-step"
@@ -783,7 +685,7 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
             aria-valuenow="0"
             class="sue-slider-handle"
             role="slider"
-            style="left:0%;transform:translateX(-50%)"
+            style="left: 0%; transform: translateX(-50%);"
             tabindex="0"
           />
         </div>
@@ -793,7 +695,7 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
       >
         <div
           class="sue-input-number sue-input-number-mode-input css-var-test-id sue-input-number-css-var sue-input-number-outlined"
-          style="margin:0 16px"
+          style="margin: 0px 16px;"
         >
           <input
             aria-valuemax="1"
@@ -815,25 +717,23 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
               role="button"
               unselectable="on"
             >
-              <span
-                aria-label="up"
-                class="sue-icon sue-icon-up"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-up sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="up"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m18 15-6-6-6 6"
+                />
+              </svg>
             </span>
             <span
               aria-disabled="true"
@@ -842,25 +742,23 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
               role="button"
               unselectable="on"
             >
-              <span
-                aria-label="down"
-                class="sue-icon sue-icon-down"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="down"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
             </span>
           </div>
         </div>
@@ -871,41 +769,41 @@ exports[`renders components/slider/demo/input-number.tsx correctly 1`] = `
 `;
 
 exports[`renders components/slider/demo/mark.tsx correctly 1`] = `
-Array [
+[
   <h4
-    style="margin-bottom:16px"
+    style="margin-bottom: 16px;"
   >
     included=true
   </h4>,
   <div
     class="sue-slider css-var-test-id sue-slider-horizontal sue-slider-with-marks"
-    style="margin-bottom:48px"
+    style="margin-bottom: 48px;"
   >
     <div
       class="sue-slider-rail"
     />
     <div
       class="sue-slider-track"
-      style="left:0%;width:37%"
+      style="left: 0%; width: 37%;"
     />
     <div
       class="sue-slider-step"
     >
       <span
         class="sue-slider-dot sue-slider-dot-active"
-        style="left:0%;transform:translateX(-50%)"
+        style="left: 0%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot sue-slider-dot-active"
-        style="left:26%;transform:translateX(-50%)"
+        style="left: 26%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot sue-slider-dot-active"
-        style="left:37%;transform:translateX(-50%)"
+        style="left: 37%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot"
-        style="left:100%;transform:translateX(-50%)"
+        style="left: 100%; transform: translateX(-50%);"
       />
     </div>
     <div
@@ -916,7 +814,7 @@ Array [
       aria-valuenow="37"
       class="sue-slider-handle"
       role="slider"
-      style="left:37%;transform:translateX(-50%)"
+      style="left: 37%; transform: translateX(-50%);"
       tabindex="0"
     />
     <div
@@ -924,25 +822,25 @@ Array [
     >
       <span
         class="sue-slider-mark-text sue-slider-mark-text-active"
-        style="left:0%;transform:translateX(-50%)"
+        style="left: 0%; transform: translateX(-50%);"
       >
         0°C
       </span>
       <span
         class="sue-slider-mark-text sue-slider-mark-text-active"
-        style="left:26%;transform:translateX(-50%)"
+        style="left: 26%; transform: translateX(-50%);"
       >
         26°C
       </span>
       <span
         class="sue-slider-mark-text sue-slider-mark-text-active"
-        style="left:37%;transform:translateX(-50%)"
+        style="left: 37%; transform: translateX(-50%);"
       >
         37°C
       </span>
       <span
         class="sue-slider-mark-text"
-        style="left:100%;transform:translateX(-50%);color:#f50"
+        style="left: 100%; transform: translateX(-50%); color: rgb(255, 85, 0);"
       >
         <strong>
           100°C
@@ -952,33 +850,33 @@ Array [
   </div>,
   <div
     class="sue-slider css-var-test-id sue-slider-horizontal sue-slider-with-marks"
-    style="margin-bottom:48px"
+    style="margin-bottom: 48px;"
   >
     <div
       class="sue-slider-rail"
     />
     <div
       class="sue-slider-track sue-slider-track-1"
-      style="left:26%;width:11%"
+      style="left: 26%; width: 11%;"
     />
     <div
       class="sue-slider-step"
     >
       <span
         class="sue-slider-dot"
-        style="left:0%;transform:translateX(-50%)"
+        style="left: 0%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot sue-slider-dot-active"
-        style="left:26%;transform:translateX(-50%)"
+        style="left: 26%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot sue-slider-dot-active"
-        style="left:37%;transform:translateX(-50%)"
+        style="left: 37%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot"
-        style="left:100%;transform:translateX(-50%)"
+        style="left: 100%; transform: translateX(-50%);"
       />
     </div>
     <div
@@ -989,7 +887,7 @@ Array [
       aria-valuenow="26"
       class="sue-slider-handle sue-slider-handle-1"
       role="slider"
-      style="left:26%;transform:translateX(-50%)"
+      style="left: 26%; transform: translateX(-50%);"
       tabindex="0"
     />
     <div
@@ -1000,7 +898,7 @@ Array [
       aria-valuenow="37"
       class="sue-slider-handle sue-slider-handle-2"
       role="slider"
-      style="left:37%;transform:translateX(-50%)"
+      style="left: 37%; transform: translateX(-50%);"
       tabindex="0"
     />
     <div
@@ -1008,25 +906,25 @@ Array [
     >
       <span
         class="sue-slider-mark-text"
-        style="left:0%;transform:translateX(-50%)"
+        style="left: 0%; transform: translateX(-50%);"
       >
         0°C
       </span>
       <span
         class="sue-slider-mark-text sue-slider-mark-text-active"
-        style="left:26%;transform:translateX(-50%)"
+        style="left: 26%; transform: translateX(-50%);"
       >
         26°C
       </span>
       <span
         class="sue-slider-mark-text sue-slider-mark-text-active"
-        style="left:37%;transform:translateX(-50%)"
+        style="left: 37%; transform: translateX(-50%);"
       >
         37°C
       </span>
       <span
         class="sue-slider-mark-text"
-        style="left:100%;transform:translateX(-50%);color:#f50"
+        style="left: 100%; transform: translateX(-50%); color: rgb(255, 85, 0);"
       >
         <strong>
           100°C
@@ -1035,13 +933,13 @@ Array [
     </div>
   </div>,
   <h4
-    style="margin-bottom:16px"
+    style="margin-bottom: 16px;"
   >
     included=false
   </h4>,
   <div
     class="sue-slider css-var-test-id sue-slider-horizontal sue-slider-with-marks"
-    style="margin-bottom:48px"
+    style="margin-bottom: 48px;"
   >
     <div
       class="sue-slider-rail"
@@ -1051,19 +949,19 @@ Array [
     >
       <span
         class="sue-slider-dot"
-        style="left:0%;transform:translateX(-50%)"
+        style="left: 0%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot"
-        style="left:26%;transform:translateX(-50%)"
+        style="left: 26%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot"
-        style="left:37%;transform:translateX(-50%)"
+        style="left: 37%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot"
-        style="left:100%;transform:translateX(-50%)"
+        style="left: 100%; transform: translateX(-50%);"
       />
     </div>
     <div
@@ -1074,7 +972,7 @@ Array [
       aria-valuenow="37"
       class="sue-slider-handle"
       role="slider"
-      style="left:37%;transform:translateX(-50%)"
+      style="left: 37%; transform: translateX(-50%);"
       tabindex="0"
     />
     <div
@@ -1082,25 +980,25 @@ Array [
     >
       <span
         class="sue-slider-mark-text"
-        style="left:0%;transform:translateX(-50%)"
+        style="left: 0%; transform: translateX(-50%);"
       >
         0°C
       </span>
       <span
         class="sue-slider-mark-text"
-        style="left:26%;transform:translateX(-50%)"
+        style="left: 26%; transform: translateX(-50%);"
       >
         26°C
       </span>
       <span
         class="sue-slider-mark-text"
-        style="left:37%;transform:translateX(-50%)"
+        style="left: 37%; transform: translateX(-50%);"
       >
         37°C
       </span>
       <span
         class="sue-slider-mark-text"
-        style="left:100%;transform:translateX(-50%);color:#f50"
+        style="left: 100%; transform: translateX(-50%); color: rgb(255, 85, 0);"
       >
         <strong>
           100°C
@@ -1109,39 +1007,39 @@ Array [
     </div>
   </div>,
   <h4
-    style="margin-bottom:16px"
+    style="margin-bottom: 16px;"
   >
     marks & step
   </h4>,
   <div
     class="sue-slider css-var-test-id sue-slider-horizontal sue-slider-with-marks"
-    style="margin-bottom:48px"
+    style="margin-bottom: 48px;"
   >
     <div
       class="sue-slider-rail"
     />
     <div
       class="sue-slider-track"
-      style="left:0%;width:37%"
+      style="left: 0%; width: 37%;"
     />
     <div
       class="sue-slider-step"
     >
       <span
         class="sue-slider-dot sue-slider-dot-active"
-        style="left:0%;transform:translateX(-50%)"
+        style="left: 0%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot sue-slider-dot-active"
-        style="left:26%;transform:translateX(-50%)"
+        style="left: 26%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot sue-slider-dot-active"
-        style="left:37%;transform:translateX(-50%)"
+        style="left: 37%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot"
-        style="left:100%;transform:translateX(-50%)"
+        style="left: 100%; transform: translateX(-50%);"
       />
     </div>
     <div
@@ -1152,7 +1050,7 @@ Array [
       aria-valuenow="37"
       class="sue-slider-handle"
       role="slider"
-      style="left:37%;transform:translateX(-50%)"
+      style="left: 37%; transform: translateX(-50%);"
       tabindex="0"
     />
     <div
@@ -1160,25 +1058,25 @@ Array [
     >
       <span
         class="sue-slider-mark-text sue-slider-mark-text-active"
-        style="left:0%;transform:translateX(-50%)"
+        style="left: 0%; transform: translateX(-50%);"
       >
         0°C
       </span>
       <span
         class="sue-slider-mark-text sue-slider-mark-text-active"
-        style="left:26%;transform:translateX(-50%)"
+        style="left: 26%; transform: translateX(-50%);"
       >
         26°C
       </span>
       <span
         class="sue-slider-mark-text sue-slider-mark-text-active"
-        style="left:37%;transform:translateX(-50%)"
+        style="left: 37%; transform: translateX(-50%);"
       >
         37°C
       </span>
       <span
         class="sue-slider-mark-text"
-        style="left:100%;transform:translateX(-50%);color:#f50"
+        style="left: 100%; transform: translateX(-50%); color: rgb(255, 85, 0);"
       >
         <strong>
           100°C
@@ -1187,39 +1085,39 @@ Array [
     </div>
   </div>,
   <h4
-    style="margin-bottom:16px"
+    style="margin-bottom: 16px;"
   >
     step=null
   </h4>,
   <div
     class="sue-slider css-var-test-id sue-slider-horizontal sue-slider-with-marks"
-    style="margin-bottom:48px"
+    style="margin-bottom: 48px;"
   >
     <div
       class="sue-slider-rail"
     />
     <div
       class="sue-slider-track"
-      style="left:0%;width:37%"
+      style="left: 0%; width: 37%;"
     />
     <div
       class="sue-slider-step"
     >
       <span
         class="sue-slider-dot sue-slider-dot-active"
-        style="left:0%;transform:translateX(-50%)"
+        style="left: 0%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot sue-slider-dot-active"
-        style="left:26%;transform:translateX(-50%)"
+        style="left: 26%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot sue-slider-dot-active"
-        style="left:37%;transform:translateX(-50%)"
+        style="left: 37%; transform: translateX(-50%);"
       />
       <span
         class="sue-slider-dot"
-        style="left:100%;transform:translateX(-50%)"
+        style="left: 100%; transform: translateX(-50%);"
       />
     </div>
     <div
@@ -1230,7 +1128,7 @@ Array [
       aria-valuenow="37"
       class="sue-slider-handle"
       role="slider"
-      style="left:37%;transform:translateX(-50%)"
+      style="left: 37%; transform: translateX(-50%);"
       tabindex="0"
     />
     <div
@@ -1238,25 +1136,25 @@ Array [
     >
       <span
         class="sue-slider-mark-text sue-slider-mark-text-active"
-        style="left:0%;transform:translateX(-50%)"
+        style="left: 0%; transform: translateX(-50%);"
       >
         0°C
       </span>
       <span
         class="sue-slider-mark-text sue-slider-mark-text-active"
-        style="left:26%;transform:translateX(-50%)"
+        style="left: 26%; transform: translateX(-50%);"
       >
         26°C
       </span>
       <span
         class="sue-slider-mark-text sue-slider-mark-text-active"
-        style="left:37%;transform:translateX(-50%)"
+        style="left: 37%; transform: translateX(-50%);"
       >
         37°C
       </span>
       <span
         class="sue-slider-mark-text"
-        style="left:100%;transform:translateX(-50%);color:#f50"
+        style="left: 100%; transform: translateX(-50%); color: rgb(255, 85, 0);"
       >
         <strong>
           100°C
@@ -1276,15 +1174,15 @@ exports[`renders components/slider/demo/multiple.tsx correctly 1`] = `
   />
   <div
     class="sue-slider-tracks"
-    style="left:0%;width:20%;background:linear-gradient(to right, rgb(135,208,104) 0%, rgb(159,207,123) 100%)"
+    style="left: 0%; width: 20%; background: linear-gradient(to right, rgb(135,208,104) 0%, rgb(159,207,123) 100%);"
   />
   <div
     class="sue-slider-track sue-slider-track-1"
-    style="left:0%;width:10%;background:transparent"
+    style="left: 0%; width: 10%; background: transparent;"
   />
   <div
     class="sue-slider-track sue-slider-track-2"
-    style="left:10%;width:10%;background:transparent"
+    style="left: 10%; width: 10%; background: transparent;"
   />
   <div
     class="sue-slider-step"
@@ -1297,7 +1195,7 @@ exports[`renders components/slider/demo/multiple.tsx correctly 1`] = `
     aria-valuenow="0"
     class="sue-slider-handle sue-slider-handle-1"
     role="slider"
-    style="left:0%;transform:translateX(-50%)"
+    style="left: 0%; transform: translateX(-50%);"
     tabindex="0"
   />
   <div
@@ -1308,7 +1206,7 @@ exports[`renders components/slider/demo/multiple.tsx correctly 1`] = `
     aria-valuenow="10"
     class="sue-slider-handle sue-slider-handle-2"
     role="slider"
-    style="left:10%;transform:translateX(-50%)"
+    style="left: 10%; transform: translateX(-50%);"
     tabindex="0"
   />
   <div
@@ -1319,14 +1217,14 @@ exports[`renders components/slider/demo/multiple.tsx correctly 1`] = `
     aria-valuenow="20"
     class="sue-slider-handle sue-slider-handle-3"
     role="slider"
-    style="left:20%;transform:translateX(-50%)"
+    style="left: 20%; transform: translateX(-50%);"
     tabindex="0"
   />
 </div>
 `;
 
 exports[`renders components/slider/demo/reverse.tsx correctly 1`] = `
-Array [
+[
   <div
     class="sue-slider css-var-test-id sue-slider-horizontal"
   >
@@ -1335,7 +1233,7 @@ Array [
     />
     <div
       class="sue-slider-track"
-      style="right:0%;width:30%"
+      style="right: 0%; width: 30%;"
     />
     <div
       class="sue-slider-step"
@@ -1348,7 +1246,7 @@ Array [
       aria-valuenow="30"
       class="sue-slider-handle"
       role="slider"
-      style="right:30%;transform:translateX(50%)"
+      style="right: 30%; transform: translateX(50%);"
       tabindex="0"
     />
   </div>,
@@ -1360,7 +1258,7 @@ Array [
     />
     <div
       class="sue-slider-track sue-slider-track-1"
-      style="right:20%;width:30%"
+      style="right: 20%; width: 30%;"
     />
     <div
       class="sue-slider-step"
@@ -1373,7 +1271,7 @@ Array [
       aria-valuenow="20"
       class="sue-slider-handle sue-slider-handle-1"
       role="slider"
-      style="right:20%;transform:translateX(50%)"
+      style="right: 20%; transform: translateX(50%);"
       tabindex="0"
     />
     <div
@@ -1384,7 +1282,7 @@ Array [
       aria-valuenow="50"
       class="sue-slider-handle sue-slider-handle-2"
       role="slider"
-      style="right:50%;transform:translateX(50%)"
+      style="right: 50%; transform: translateX(50%);"
       tabindex="0"
     />
   </div>,
@@ -1424,7 +1322,7 @@ exports[`renders components/slider/demo/style-class.tsx correctly 1`] = `
     />
     <div
       class="sue-slider-track"
-      style="left:0%;width:30%;background-image:linear-gradient(180deg, #91caff, #1677ff)"
+      style="left: 0%; width: 30%; background-image: linear-gradient(180deg, #91caff, #1677ff);"
     />
     <div
       class="sue-slider-step"
@@ -1437,20 +1335,20 @@ exports[`renders components/slider/demo/style-class.tsx correctly 1`] = `
       aria-valuenow="30"
       class="sue-slider-handle"
       role="slider"
-      style="left:30%;transform:translateX(-50%);border-color:#1677ff;box-shadow:0 2px 8px #1677ff"
+      style="left: 30%; transform: translateX(-50%); border-color: rgb(22, 119, 255); box-shadow: 0 2px 8px #1677ff;"
       tabindex="0"
     />
   </div>
   <div
-    class="sue-slider acss-jrq36w css-var-test-id sue-slider-vertical"
-    style="height:300px"
+    class="sue-slider acss-4sai4 css-var-test-id sue-slider-vertical"
+    style="height: 300px;"
   >
     <div
       class="sue-slider-rail"
     />
     <div
       class="sue-slider-track"
-      style="top:0%;height:30%;background-image:linear-gradient(180deg, #722cc0, #722ed1)"
+      style="top: 0%; height: 30%; background-image: linear-gradient(180deg, #722cc0, #722ed1);"
     />
     <div
       class="sue-slider-step"
@@ -1461,9 +1359,9 @@ exports[`renders components/slider/demo/style-class.tsx correctly 1`] = `
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="30"
-      class="sue-slider-handle acss-4cyuny"
+      class="sue-slider-handle acss-375ypt"
       role="slider"
-      style="top:30%;transform:translateY(-50%);border-color:#722ed1;box-shadow:0 2px 8px #722ed1"
+      style="top: 30%; transform: translateY(-50%); border-color: rgb(114, 46, 209); box-shadow: 0 2px 8px #722ed1;"
       tabindex="0"
     />
   </div>
@@ -1471,7 +1369,7 @@ exports[`renders components/slider/demo/style-class.tsx correctly 1`] = `
 `;
 
 exports[`renders components/slider/demo/tip-formatter.tsx correctly 1`] = `
-Array [
+[
   <div
     class="sue-slider css-var-test-id sue-slider-horizontal"
   >
@@ -1480,7 +1378,7 @@ Array [
     />
     <div
       class="sue-slider-track"
-      style="left:0%;width:0%"
+      style="left: 0%; width: 0%;"
     />
     <div
       class="sue-slider-step"
@@ -1493,7 +1391,7 @@ Array [
       aria-valuenow="0"
       class="sue-slider-handle"
       role="slider"
-      style="left:0%;transform:translateX(-50%)"
+      style="left: 0%; transform: translateX(-50%);"
       tabindex="0"
     />
   </div>,
@@ -1505,7 +1403,7 @@ Array [
     />
     <div
       class="sue-slider-track"
-      style="left:0%;width:0%"
+      style="left: 0%; width: 0%;"
     />
     <div
       class="sue-slider-step"
@@ -1518,7 +1416,7 @@ Array [
       aria-valuenow="0"
       class="sue-slider-handle"
       role="slider"
-      style="left:0%;transform:translateX(-50%)"
+      style="left: 0%; transform: translateX(-50%);"
       tabindex="0"
     />
   </div>,
@@ -1526,9 +1424,9 @@ Array [
 `;
 
 exports[`renders components/slider/demo/vertical.tsx correctly 1`] = `
-Array [
+[
   <div
-    style="display:inline-block;height:300px;margin-inline-start:70px"
+    style="display: inline-block; height: 300px; margin-inline-start: 70px;"
   >
     <div
       class="sue-slider css-var-test-id sue-slider-vertical"
@@ -1538,7 +1436,7 @@ Array [
       />
       <div
         class="sue-slider-track"
-        style="bottom:0%;height:30%"
+        style="bottom: 0%; height: 30%;"
       />
       <div
         class="sue-slider-step"
@@ -1551,13 +1449,13 @@ Array [
         aria-valuenow="30"
         class="sue-slider-handle"
         role="slider"
-        style="bottom:30%;transform:translateY(50%)"
+        style="bottom: 30%; transform: translateY(50%);"
         tabindex="0"
       />
     </div>
   </div>,
   <div
-    style="display:inline-block;height:300px;margin-inline-start:70px"
+    style="display: inline-block; height: 300px; margin-inline-start: 70px;"
   >
     <div
       class="sue-slider css-var-test-id sue-slider-vertical"
@@ -1567,7 +1465,7 @@ Array [
       />
       <div
         class="sue-slider-track sue-slider-track-1"
-        style="bottom:20%;height:30%"
+        style="bottom: 20%; height: 30%;"
       />
       <div
         class="sue-slider-step"
@@ -1580,7 +1478,7 @@ Array [
         aria-valuenow="20"
         class="sue-slider-handle sue-slider-handle-1"
         role="slider"
-        style="bottom:20%;transform:translateY(50%)"
+        style="bottom: 20%; transform: translateY(50%);"
         tabindex="0"
       />
       <div
@@ -1591,13 +1489,13 @@ Array [
         aria-valuenow="50"
         class="sue-slider-handle sue-slider-handle-2"
         role="slider"
-        style="bottom:50%;transform:translateY(50%)"
+        style="bottom: 50%; transform: translateY(50%);"
         tabindex="0"
       />
     </div>
   </div>,
   <div
-    style="display:inline-block;height:300px;margin-inline-start:70px"
+    style="display: inline-block; height: 300px; margin-inline-start: 70px;"
   >
     <div
       class="sue-slider css-var-test-id sue-slider-vertical sue-slider-with-marks"
@@ -1607,26 +1505,26 @@ Array [
       />
       <div
         class="sue-slider-track sue-slider-track-1"
-        style="bottom:26%;height:11%"
+        style="bottom: 26%; height: 11%;"
       />
       <div
         class="sue-slider-step"
       >
         <span
           class="sue-slider-dot"
-          style="bottom:0%;transform:translateY(50%)"
+          style="bottom: 0%; transform: translateY(50%);"
         />
         <span
           class="sue-slider-dot sue-slider-dot-active"
-          style="bottom:26%;transform:translateY(50%)"
+          style="bottom: 26%; transform: translateY(50%);"
         />
         <span
           class="sue-slider-dot sue-slider-dot-active"
-          style="bottom:37%;transform:translateY(50%)"
+          style="bottom: 37%; transform: translateY(50%);"
         />
         <span
           class="sue-slider-dot"
-          style="bottom:100%;transform:translateY(50%)"
+          style="bottom: 100%; transform: translateY(50%);"
         />
       </div>
       <div
@@ -1637,7 +1535,7 @@ Array [
         aria-valuenow="26"
         class="sue-slider-handle sue-slider-handle-1"
         role="slider"
-        style="bottom:26%;transform:translateY(50%)"
+        style="bottom: 26%; transform: translateY(50%);"
         tabindex="0"
       />
       <div
@@ -1648,7 +1546,7 @@ Array [
         aria-valuenow="37"
         class="sue-slider-handle sue-slider-handle-2"
         role="slider"
-        style="bottom:37%;transform:translateY(50%)"
+        style="bottom: 37%; transform: translateY(50%);"
         tabindex="0"
       />
       <div
@@ -1656,25 +1554,25 @@ Array [
       >
         <span
           class="sue-slider-mark-text"
-          style="bottom:0%;transform:translateY(50%)"
+          style="bottom: 0%; transform: translateY(50%);"
         >
           0°C
         </span>
         <span
           class="sue-slider-mark-text sue-slider-mark-text-active"
-          style="bottom:26%;transform:translateY(50%)"
+          style="bottom: 26%; transform: translateY(50%);"
         >
           26°C
         </span>
         <span
           class="sue-slider-mark-text sue-slider-mark-text-active"
-          style="bottom:37%;transform:translateY(50%)"
+          style="bottom: 37%; transform: translateY(50%);"
         >
           37°C
         </span>
         <span
           class="sue-slider-mark-text"
-          style="bottom:100%;transform:translateY(50%);color:#f50"
+          style="bottom: 100%; transform: translateY(50%); color: rgb(255, 85, 0);"
         >
           <strong>
             100°C

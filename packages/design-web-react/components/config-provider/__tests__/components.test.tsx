@@ -64,7 +64,8 @@ vi.mock('@rc-component/util/lib/Portal');
 describe('ConfigProvider', () => {
   describe('components', () => {
     const testPair = (name: string, renderComponent: (props?: any) => React.ReactElement<any>) => {
-      const isArray = ['Menu', 'TimePicker', 'Tooltip'].includes(name);
+      // TimePicker's popup options are covered by its own tests; snapshot the trigger here.
+      const isArray = ['Menu', 'Tooltip'].includes(name);
       describe(`${name}`, () => {
         // normal
         it('normal', () => {

@@ -1,19 +1,7 @@
 import userEvent from '@testing-library/user-event';
 
 import Button from '..';
-import { act, fireEvent, render } from '../../../tests/utils';
-
-// TODO: Remove this. Mock for React 19
-vi.mock('react-dom', async () => {
-  const realReactDOM = await vi.importActual<any>('react-dom');
-
-  if (realReactDOM.version.startsWith('19')) {
-    const realReactDOMClient = await vi.importActual<any>('react-dom/client');
-    realReactDOM.createRoot = realReactDOMClient.createRoot;
-  }
-
-  return realReactDOM;
-});
+import { act, render, waitFor } from '../../../tests/utils';
 
 vi.mock('@rc-component/util', async () => {
   const util = await vi.importActual<any>('@rc-component/util');
@@ -24,55 +12,39 @@ vi.mock('@rc-component/util', async () => {
 });
 
 describe('click wave effect', () => {
-  beforeEach(() => {
-    jest.useFakeTimers();
-  });
-
-  afterEach(() => {
-    jest.clearAllTimers();
-    jest.useRealTimers();
-    document.body.innerHTML = '';
-  });
-
-  async function clickButton(container: HTMLElement) {
-    const element = container.firstChild;
-    // https://github.com/testing-library/user-event/issues/833
-    await userEvent.setup({ advanceTimers: jest.advanceTimersByTime }).click(element as Element);
-
-    act(() => {
-      jest.advanceTimersByTime(100);
-    });
-
-    // Second time will render wave element
-    act(() => {
-      jest.advanceTimersByTime(100);
-    });
-
-    fireEvent(element!, new Event('transitionstart'));
-    fireEvent(element!, new Event('animationend'));
+  async function clickButton(button: HTMLElement) {
+    await userEvent.click(button);
+    // Wave mounts on one frame and measures the target on the next.
+    const nextFrame = () => new Promise<void>((resolve) => requestAnimationFrame(() => resolve()));
+    await act(nextFrame);
+    await act(nextFrame);
   }
 
   it('should have click wave effect for primary button', async () => {
-    const { container } = render(<Button type="primary">button</Button>);
-    await clickButton(container);
-    expect(document.querySelector('.sue-wave')).toBeTruthy();
+    const { getByRole } = render(<Button type="primary">button</Button>);
+    const button = getByRole('button');
+    await clickButton(button);
+    await waitFor(() => expect(button.querySelector('.sue-wave')).toBeInTheDocument());
   });
 
   it('should have click wave effect for default button', async () => {
-    const { container } = render(<Button>button</Button>);
-    await clickButton(container);
-    expect(document.querySelector('.sue-wave')).toBeTruthy();
+    const { getByRole } = render(<Button>button</Button>);
+    const button = getByRole('button');
+    await clickButton(button);
+    await waitFor(() => expect(button.querySelector('.sue-wave')).toBeInTheDocument());
   });
 
   it('should not have click wave effect for link type button', async () => {
-    const { container } = render(<Button type="link">button</Button>);
-    await clickButton(container);
-    expect(document.querySelector('.sue-wave')).toBeFalsy();
+    const { getByRole } = render(<Button type="link">button</Button>);
+    const button = getByRole('button');
+    await clickButton(button);
+    expect(button.querySelector('.sue-wave')).not.toBeInTheDocument();
   });
 
   it('should not have click wave effect for text type button', async () => {
-    const { container } = render(<Button type="text">button</Button>);
-    await clickButton(container);
-    expect(document.querySelector('.sue-wave')).toBeFalsy();
+    const { getByRole } = render(<Button type="text">button</Button>);
+    const button = getByRole('button');
+    await clickButton(button);
+    expect(button.querySelector('.sue-wave')).not.toBeInTheDocument();
   });
 });

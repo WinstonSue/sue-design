@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/progress/demo/circle.tsx extend context correctly 1`] = `
 <div
@@ -37,7 +37,7 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 76.82742735936014; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 76.82742735936014; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
         <circle
           class="sue-progress-circle-path"
@@ -47,7 +47,7 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
       </svg>
       <span
@@ -91,7 +91,7 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 91.59291283123217; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 91.59291283123217; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
         <circle
           class="sue-progress-circle-path"
@@ -101,32 +101,32 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
       </svg>
       <span
         class="sue-progress-indicator"
       >
-        <span
-          aria-label="close"
-          class="sue-icon sue-icon-close"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-x sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="close"
-            fill="currentColor"
-            fill-rule="evenodd"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-            />
-          </svg>
-        </span>
+          <path
+            d="M18 6 6 18"
+          />
+          <path
+            d="m6 6 12 12"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -163,7 +163,7 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
         <circle
           class="sue-progress-circle-path"
@@ -173,31 +173,29 @@ exports[`renders components/progress/demo/circle.tsx extend context correctly 1`
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
       </svg>
       <span
         class="sue-progress-indicator"
       >
-        <span
-          aria-label="check"
-          class="sue-icon sue-icon-check"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-check sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="check"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M912 190h-69.9c-9.8 0-19.1 4.5-25.1 12.2L404.7 724.5 207 474a32 32 0 00-25.1-12.2H112c-6.7 0-10.4 7.7-6.3 12.9l273.9 347c12.8 16.2 37.4 16.2 50.3 0l488.4-618.9c4.1-5.1.4-12.8-6.3-12.8z"
-            />
-          </svg>
-        </span>
+          <path
+            d="M20 6 9 17l-5-5"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -216,6 +214,7 @@ exports[`renders components/progress/demo/circle-micro.tsx extend context correc
     aria-valuenow="60"
     class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-inline-circle sue-progress-show-info css-var-test-id"
     role="progressbar"
+    stroke-width="20"
   >
     <div
       aria-describedby="test-id"
@@ -231,31 +230,31 @@ exports[`renders components/progress/demo/circle-micro.tsx extend context correc
           class="sue-progress-circle-rail"
           cx="50"
           cy="50"
-          r="40"
+          r="39.285714285714285"
           stroke="#e6f4ff"
           stroke-linecap="round"
-          stroke-width="20"
-          style="stroke: #e6f4ff; stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
+          stroke-width="21.428571428571427"
+          style="stroke: #e6f4ff; stroke-dasharray: 246.83942278205518px 246.83942278205518; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
         />
         <circle
           class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="1"
-          r="40"
+          r="39.285714285714285"
           stroke-linecap="round"
-          stroke-width="20"
-          style="stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 110.53096491487338; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          stroke-width="21.428571428571427"
+          style="stroke-dasharray: 246.83942278205518px 246.83942278205518; stroke-dashoffset: 109.45005482710779; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
         <circle
           class="sue-progress-circle-path"
           cx="50"
           cy="50"
           opacity="0"
-          r="40"
+          r="39.285714285714285"
           stroke-linecap="round"
-          stroke-width="20"
-          style="stroke: #52C41A; stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 251.31741228718346; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          stroke-width="21.428571428571427"
+          style="stroke: #52C41A; stroke-dasharray: 246.83942278205518px 246.83942278205518; stroke-dashoffset: 246.8294227820552; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
       </svg>
     </div>
@@ -330,7 +329,7 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 209.7167966062084; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 209.7167966062084; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
         <circle
           class="sue-progress-circle-path"
@@ -340,7 +339,7 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
       </svg>
       <span
@@ -384,7 +383,7 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 91.59291283123217; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 91.59291283123217; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
         <circle
           class="sue-progress-circle-path"
@@ -394,32 +393,32 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
       </svg>
       <span
         class="sue-progress-indicator"
       >
-        <span
-          aria-label="close"
-          class="sue-icon sue-icon-close"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-x sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="close"
-            fill="currentColor"
-            fill-rule="evenodd"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-            />
-          </svg>
-        </span>
+          <path
+            d="M18 6 6 18"
+          />
+          <path
+            d="m6 6 12 12"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -456,7 +455,7 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
         <circle
           class="sue-progress-circle-path"
@@ -466,31 +465,29 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
       </svg>
       <span
         class="sue-progress-indicator"
       >
-        <span
-          aria-label="check"
-          class="sue-icon sue-icon-check"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-check sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="check"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M912 190h-69.9c-9.8 0-19.1 4.5-25.1 12.2L404.7 724.5 207 474a32 32 0 00-25.1-12.2H112c-6.7 0-10.4 7.7-6.3 12.9l273.9 347c12.8 16.2 37.4 16.2 50.3 0l488.4-618.9c4.1-5.1.4-12.8-6.3-12.8z"
-            />
-          </svg>
-        </span>
+          <path
+            d="M20 6 9 17l-5-5"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -500,9 +497,9 @@ exports[`renders components/progress/demo/circle-mini.tsx extend context correct
 exports[`renders components/progress/demo/circle-mini.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/progress/demo/circle-steps.tsx extend context correctly 1`] = `
-Array [
+[
   <h5
-    class="sue-typography css-var-test-id"
+    style="margin: 0px;"
   >
     Custom count:
   </h5>,
@@ -553,7 +550,7 @@ Array [
     </div>
   </div>,
   <h5
-    class="sue-typography css-var-test-id"
+    style="margin: 0px;"
   >
     Custom gap:
   </h5>,
@@ -613,6 +610,7 @@ Array [
       aria-valuenow="50"
       class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-steps sue-progress-show-info css-var-test-id"
       role="progressbar"
+      stroke-width="20"
     >
       <div
         class="sue-progress-body"
@@ -628,72 +626,72 @@ Array [
             cx="50"
             cy="50"
             opacity="1"
-            r="40"
-            stroke-width="20"
-            style="stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            r="47"
+            stroke-width="6"
+            style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 206.5634966415604; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
-            r="40"
-            stroke-width="20"
-            style="stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(163.125deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            r="47"
+            stroke-width="6"
+            style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 206.5634966415604; transform: rotate(163.12499999999997deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
-            r="40"
-            stroke-width="20"
-            style="stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(198.74999999999997deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            r="47"
+            stroke-width="6"
+            style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 206.5634966415604; transform: rotate(198.74999999999994deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
-            r="40"
-            stroke-width="20"
-            style="stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(234.37499999999994deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            r="47"
+            stroke-width="6"
+            style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 206.5634966415604; transform: rotate(234.37499999999994deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
-            r="40"
-            stroke-width="20"
-            style="stroke: rgba(0, 0, 0, 0.06); stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(269.99999999999994deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            r="47"
+            stroke-width="6"
+            style="stroke: rgba(0, 0, 0, 0.06); stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 206.5634966415604; transform: rotate(269.9999999999999deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
-            r="40"
-            stroke-width="20"
-            style="stroke: rgba(0, 0, 0, 0.06); stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(305.625deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            r="47"
+            stroke-width="6"
+            style="stroke: rgba(0, 0, 0, 0.06); stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 206.5634966415604; transform: rotate(305.6249999999999deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
-            r="40"
-            stroke-width="20"
-            style="stroke: rgba(0, 0, 0, 0.06); stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(341.24999999999994deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            r="47"
+            stroke-width="6"
+            style="stroke: rgba(0, 0, 0, 0.06); stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 206.5634966415604; transform: rotate(341.2499999999999deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
-            r="40"
-            stroke-width="20"
-            style="stroke: rgba(0, 0, 0, 0.06); stroke-dasharray: 198.96753472735355px 251.32741228718345; stroke-dashoffset: 176.09659288643437; transform: rotate(376.87499999999994deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            r="47"
+            stroke-width="6"
+            style="stroke: rgba(0, 0, 0, 0.06); stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 206.5634966415604; transform: rotate(376.8749999999999deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
@@ -710,6 +708,7 @@ Array [
       aria-valuenow="100"
       class="sue-progress sue-progress-status-success sue-progress-circle sue-progress-steps sue-progress-show-info css-var-test-id"
       role="progressbar"
+      stroke-width="20"
     >
       <div
         class="sue-progress-body"
@@ -725,69 +724,67 @@ Array [
             cx="50"
             cy="50"
             opacity="1"
-            r="40"
-            stroke-width="20"
-            style="stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 208.06192982974676; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            r="47"
+            stroke-width="6"
+            style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 243.24776754995247; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
-            r="40"
-            stroke-width="20"
-            style="stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 208.06192982974676; transform: rotate(-18deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            r="47"
+            stroke-width="6"
+            style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 243.24776754995247; transform: rotate(-18.000000000000014deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
-            r="40"
-            stroke-width="20"
-            style="stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 208.06192982974676; transform: rotate(54deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            r="47"
+            stroke-width="6"
+            style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 243.24776754995247; transform: rotate(53.99999999999997deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
-            r="40"
-            stroke-width="20"
-            style="stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 208.06192982974676; transform: rotate(126deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            r="47"
+            stroke-width="6"
+            style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 243.24776754995247; transform: rotate(125.99999999999994deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
             cx="50"
             cy="50"
             opacity="1"
-            r="40"
-            stroke-width="20"
-            style="stroke-dasharray: 251.32741228718345px 251.32741228718345; stroke-dashoffset: 208.06192982974676; transform: rotate(198deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            r="47"
+            stroke-width="6"
+            style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 243.24776754995247; transform: rotate(197.99999999999994deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
           class="sue-progress-indicator"
         >
-          <span
-            aria-label="check"
-            class="sue-icon sue-icon-check"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-check sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="check"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M912 190h-69.9c-9.8 0-19.1 4.5-25.1 12.2L404.7 724.5 207 474a32 32 0 00-25.1-12.2H112c-6.7 0-10.4 7.7-6.3 12.9l273.9 347c12.8 16.2 37.4 16.2 50.3 0l488.4-618.9c4.1-5.1.4-12.8-6.3-12.8z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M20 6 9 17l-5-5"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -796,658 +793,6 @@ Array [
 `;
 
 exports[`renders components/progress/demo/circle-steps.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/progress/demo/component-token.tsx extend context correctly 1`] = `
-Array [
-  <div
-    class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-  >
-    <div
-      class="sue-space-item"
-    >
-      <div
-        aria-valuemax="100"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
-        role="progressbar"
-      >
-        <div
-          class="sue-progress-body"
-          style="width: 100%;"
-        >
-          <div
-            class="sue-progress-rail"
-            style="height: 8px;"
-          >
-            <div
-              class="sue-progress-track"
-              style="width: 50%; height: 8px;"
-            />
-          </div>
-          <span
-            class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
-            title="50%"
-          >
-            50%
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <div
-        aria-valuemax="100"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info sue-progress-small css-var-test-id"
-        role="progressbar"
-      >
-        <div
-          class="sue-progress-body"
-          style="width: 100%;"
-        >
-          <div
-            class="sue-progress-rail"
-            style="height: 6px;"
-          >
-            <div
-              class="sue-progress-track"
-              style="width: 50%; height: 6px;"
-            />
-          </div>
-          <span
-            class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
-            title="50%"
-          >
-            50%
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <div
-        aria-valuemax="100"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-progress sue-progress-status-normal sue-progress-line sue-progress-line-align-end sue-progress-line-position-outer sue-progress-show-info css-var-test-id"
-        role="progressbar"
-      >
-        <div
-          class="sue-progress-body"
-          style="width: 300px;"
-        >
-          <div
-            class="sue-progress-rail"
-            style="height: 20px;"
-          >
-            <div
-              class="sue-progress-track"
-              style="width: 50%; height: 20px;"
-            />
-          </div>
-          <span
-            class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
-            title="50%"
-          >
-            50%
-          </span>
-        </div>
-      </div>
-    </div>
-  </div>,
-  <br />,
-  <br />,
-  <div
-    class="sue-space sue-space-horizontal sue-space-align-center css-var-test-id"
-    style="column-gap: 30px; row-gap: 30px;"
-  >
-    <div
-      class="sue-space-item"
-    >
-      <div
-        aria-valuemax="100"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
-        role="progressbar"
-      >
-        <div
-          class="sue-progress-body"
-          style="width: 120px; height: 120px; font-size: 24px;"
-        >
-          <svg
-            class="sue-progress-circle"
-            role="presentation"
-            viewBox="0 0 100 100"
-          >
-            <circle
-              class="sue-progress-circle-rail"
-              cx="50"
-              cy="50"
-              r="47"
-              stroke-linecap="round"
-              stroke-width="6"
-              style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
-            />
-            <circle
-              class="sue-progress-circle-path"
-              cx="50"
-              cy="50"
-              opacity="1"
-              r="47"
-              stroke-linecap="round"
-              stroke-width="6"
-              style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 150.6548547187203; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
-            />
-            <circle
-              class="sue-progress-circle-path"
-              cx="50"
-              cy="50"
-              opacity="0"
-              r="47"
-              stroke-linecap="round"
-              stroke-width="6"
-              style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
-            />
-          </svg>
-          <span
-            class="sue-progress-indicator"
-            title="50%"
-          >
-            50%
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <div
-        aria-valuemax="100"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info sue-progress-small css-var-test-id"
-        role="progressbar"
-      >
-        <div
-          class="sue-progress-body"
-          style="width: 60px; height: 60px; font-size: 15px;"
-        >
-          <svg
-            class="sue-progress-circle"
-            role="presentation"
-            viewBox="0 0 100 100"
-          >
-            <circle
-              class="sue-progress-circle-rail"
-              cx="50"
-              cy="50"
-              r="47"
-              stroke-linecap="round"
-              stroke-width="6"
-              style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
-            />
-            <circle
-              class="sue-progress-circle-path"
-              cx="50"
-              cy="50"
-              opacity="1"
-              r="47"
-              stroke-linecap="round"
-              stroke-width="6"
-              style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 150.6548547187203; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
-            />
-            <circle
-              class="sue-progress-circle-path"
-              cx="50"
-              cy="50"
-              opacity="0"
-              r="47"
-              stroke-linecap="round"
-              stroke-width="6"
-              style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
-            />
-          </svg>
-          <span
-            class="sue-progress-indicator"
-            title="50%"
-          >
-            50%
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <div
-        aria-valuemax="100"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-inline-circle sue-progress-show-info css-var-test-id"
-        role="progressbar"
-      >
-        <div
-          aria-describedby="test-id"
-          class="sue-progress-body"
-          style="width: 20px; height: 20px; font-size: 9px;"
-        >
-          <svg
-            class="sue-progress-circle"
-            role="presentation"
-            viewBox="0 0 100 100"
-          >
-            <circle
-              class="sue-progress-circle-rail"
-              cx="50"
-              cy="50"
-              r="42.5"
-              stroke-linecap="round"
-              stroke-width="15"
-              style="stroke-dasharray: 267.0353755551324px 267.0353755551324; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
-            />
-            <circle
-              class="sue-progress-circle-path"
-              cx="50"
-              cy="50"
-              opacity="1"
-              r="42.5"
-              stroke-linecap="round"
-              stroke-width="15"
-              style="stroke-dasharray: 267.0353755551324px 267.0353755551324; stroke-dashoffset: 141.0176877775662; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
-            />
-            <circle
-              class="sue-progress-circle-path"
-              cx="50"
-              cy="50"
-              opacity="0"
-              r="42.5"
-              stroke-linecap="round"
-              stroke-width="15"
-              style="stroke: #52C41A; stroke-dasharray: 267.0353755551324px 267.0353755551324; stroke-dashoffset: 267.0253755551324; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
-            />
-          </svg>
-        </div>
-        <div
-          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
-          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-        >
-          <div
-            class="sue-tooltip-arrow"
-            style="position: absolute; bottom: 0px; left: 0px;"
-          >
-            <span
-              class="sue-tooltip-arrow-content"
-            />
-          </div>
-          <div
-            class="sue-tooltip-container"
-            id="test-id"
-            role="tooltip"
-          >
-            <span
-              class="sue-progress-indicator"
-              title="50%"
-            >
-              50%
-            </span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>,
-  <br />,
-  <br />,
-  <div
-    class="sue-space sue-space-horizontal sue-space-align-center css-var-test-id"
-    style="column-gap: 30px; row-gap: 30px;"
-  >
-    <div
-      class="sue-space-item"
-    >
-      <div
-        aria-valuemax="100"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
-        role="progressbar"
-      >
-        <div
-          class="sue-progress-body"
-          style="width: 120px; height: 120px; font-size: 24px;"
-        >
-          <svg
-            class="sue-progress-circle"
-            role="presentation"
-            viewBox="0 0 100 100"
-          >
-            <circle
-              class="sue-progress-circle-rail"
-              cx="50"
-              cy="50"
-              r="47"
-              stroke-linecap="round"
-              stroke-width="6"
-              style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
-            />
-            <circle
-              class="sue-progress-circle-path"
-              cx="50"
-              cy="50"
-              opacity="1"
-              r="47"
-              stroke-linecap="round"
-              stroke-width="6"
-              style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 119.89342665232022; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
-            />
-            <circle
-              class="sue-progress-circle-path"
-              cx="50"
-              cy="50"
-              opacity="0"
-              r="47"
-              stroke-linecap="round"
-              stroke-width="6"
-              style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.77685330464044; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
-            />
-          </svg>
-          <span
-            class="sue-progress-indicator"
-            title="50%"
-          >
-            50%
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <div
-        aria-valuemax="100"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info sue-progress-small css-var-test-id"
-        role="progressbar"
-      >
-        <div
-          class="sue-progress-body"
-          style="width: 60px; height: 60px; font-size: 15px;"
-        >
-          <svg
-            class="sue-progress-circle"
-            role="presentation"
-            viewBox="0 0 100 100"
-          >
-            <circle
-              class="sue-progress-circle-rail"
-              cx="50"
-              cy="50"
-              r="47"
-              stroke-linecap="round"
-              stroke-width="6"
-              style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
-            />
-            <circle
-              class="sue-progress-circle-path"
-              cx="50"
-              cy="50"
-              opacity="1"
-              r="47"
-              stroke-linecap="round"
-              stroke-width="6"
-              style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 119.89342665232022; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
-            />
-            <circle
-              class="sue-progress-circle-path"
-              cx="50"
-              cy="50"
-              opacity="0"
-              r="47"
-              stroke-linecap="round"
-              stroke-width="6"
-              style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.77685330464044; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
-            />
-          </svg>
-          <span
-            class="sue-progress-indicator"
-            title="50%"
-          >
-            50%
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <div
-        aria-valuemax="100"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-progress sue-progress-status-normal sue-progress-circle sue-progress-show-info css-var-test-id"
-        role="progressbar"
-      >
-        <div
-          aria-describedby="test-id"
-          class="sue-progress-body"
-          style="width: 20px; height: 20px; font-size: 9px;"
-        >
-          <svg
-            class="sue-progress-circle"
-            role="presentation"
-            viewBox="0 0 100 100"
-          >
-            <circle
-              class="sue-progress-circle-rail"
-              cx="50"
-              cy="50"
-              r="42.5"
-              stroke-linecap="round"
-              stroke-width="15"
-              style="stroke-dasharray: 211.40300564781316px 267.0353755551324; stroke-dashoffset: 0; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0;"
-            />
-            <circle
-              class="sue-progress-circle-path"
-              cx="50"
-              cy="50"
-              opacity="1"
-              r="42.5"
-              stroke-linecap="round"
-              stroke-width="15"
-              style="stroke-dasharray: 211.40300564781316px 267.0353755551324; stroke-dashoffset: 113.20150282390658; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
-            />
-            <circle
-              class="sue-progress-circle-path"
-              cx="50"
-              cy="50"
-              opacity="0"
-              r="42.5"
-              stroke-linecap="round"
-              stroke-width="15"
-              style="stroke: #52C41A; stroke-dasharray: 211.40300564781316px 267.0353755551324; stroke-dashoffset: 211.39300564781317; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
-            />
-          </svg>
-        </div>
-        <div
-          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-tooltip-placement-top"
-          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-        >
-          <div
-            class="sue-tooltip-arrow"
-            style="position: absolute; bottom: 0px; left: 0px;"
-          >
-            <span
-              class="sue-tooltip-arrow-content"
-            />
-          </div>
-          <div
-            class="sue-tooltip-container"
-            id="test-id"
-            role="tooltip"
-          >
-            <span
-              class="sue-progress-indicator"
-              title="50%"
-            >
-              50%
-            </span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>,
-  <br />,
-  <br />,
-  <div
-    class="sue-space sue-space-horizontal sue-space-align-center css-var-test-id"
-    style="flex-wrap: wrap; column-gap: 30px; row-gap: 30px;"
-  >
-    <div
-      class="sue-space-item"
-    >
-      <div
-        aria-valuemax="100"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info css-var-test-id"
-        role="progressbar"
-      >
-        <div
-          class="sue-progress-steps-body"
-        >
-          <div
-            class="sue-progress-steps-item sue-progress-steps-item-active"
-            style="width: 14px; height: 8px;"
-          />
-          <div
-            class="sue-progress-steps-item sue-progress-steps-item-active"
-            style="width: 14px; height: 8px;"
-          />
-          <div
-            class="sue-progress-steps-item"
-            style="width: 14px; height: 8px;"
-          />
-          <span
-            class="sue-progress-indicator"
-            title="50%"
-          >
-            50%
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <div
-        aria-valuemax="100"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info sue-progress-small css-var-test-id"
-        role="progressbar"
-      >
-        <div
-          class="sue-progress-steps-body"
-        >
-          <div
-            class="sue-progress-steps-item sue-progress-steps-item-active"
-            style="width: 2px; height: 8px;"
-          />
-          <div
-            class="sue-progress-steps-item sue-progress-steps-item-active"
-            style="width: 2px; height: 8px;"
-          />
-          <div
-            class="sue-progress-steps-item"
-            style="width: 2px; height: 8px;"
-          />
-          <span
-            class="sue-progress-indicator"
-            title="50%"
-          >
-            50%
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <div
-        aria-valuemax="100"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info css-var-test-id"
-        role="progressbar"
-      >
-        <div
-          class="sue-progress-steps-body"
-        >
-          <div
-            class="sue-progress-steps-item sue-progress-steps-item-active"
-            style="width: 20px; height: 20px;"
-          />
-          <div
-            class="sue-progress-steps-item sue-progress-steps-item-active"
-            style="width: 20px; height: 20px;"
-          />
-          <div
-            class="sue-progress-steps-item"
-            style="width: 20px; height: 20px;"
-          />
-          <span
-            class="sue-progress-indicator"
-            title="50%"
-          >
-            50%
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-space-item"
-    >
-      <div
-        aria-valuemax="100"
-        aria-valuemin="0"
-        aria-valuenow="50"
-        class="sue-progress sue-progress-status-normal sue-progress-steps sue-progress-show-info css-var-test-id"
-        role="progressbar"
-      >
-        <div
-          class="sue-progress-steps-body"
-        >
-          <div
-            class="sue-progress-steps-item sue-progress-steps-item-active"
-            style="width: 20px; height: 30px;"
-          />
-          <div
-            class="sue-progress-steps-item sue-progress-steps-item-active"
-            style="width: 20px; height: 30px;"
-          />
-          <div
-            class="sue-progress-steps-item"
-            style="width: 20px; height: 30px;"
-          />
-          <span
-            class="sue-progress-indicator"
-            title="50%"
-          >
-            50%
-          </span>
-        </div>
-      </div>
-    </div>
-  </div>,
-]
-`;
-
-exports[`renders components/progress/demo/component-token.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/progress/demo/dashboard.tsx extend context correctly 1`] = `
 <div
@@ -1608,7 +953,7 @@ exports[`renders components/progress/demo/dashboard.tsx extend context correctly
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke-dasharray: 254.29447201557383px 295.3097094374406; stroke-dashoffset: 181.00613041090168; transform: rotate(115deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke-dasharray: 254.29447201557383px 295.3097094374406; stroke-dashoffset: 181.00613041090168; transform: rotate(115deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
         <circle
           class="sue-progress-circle-path"
@@ -1618,7 +963,7 @@ exports[`renders components/progress/demo/dashboard.tsx extend context correctly
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke: #52C41A; stroke-dasharray: 254.29447201557383px 295.3097094374406; stroke-dashoffset: 254.28447201557384; transform: rotate(115deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke: #52C41A; stroke-dasharray: 254.29447201557383px 295.3097094374406; stroke-dashoffset: 254.28447201557384; transform: rotate(115deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
       </svg>
       <span
@@ -1702,7 +1047,7 @@ exports[`renders components/progress/demo/dynamic.tsx extend context correctly 1
             r="47"
             stroke-linecap="round"
             stroke-width="6"
-            style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
@@ -1712,7 +1057,7 @@ exports[`renders components/progress/demo/dynamic.tsx extend context correctly 1
             r="47"
             stroke-linecap="round"
             stroke-width="6"
-            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
@@ -1734,25 +1079,23 @@ exports[`renders components/progress/demo/dynamic.tsx extend context correctly 1
       <span
         class="sue-btn-icon"
       >
-        <span
-          aria-label="minus"
-          class="sue-icon sue-icon-minus"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-minus"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="minus"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M872 474H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h720c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8z"
-            />
-          </svg>
-        </span>
+          <path
+            d="M5 12h14"
+          />
+        </svg>
       </span>
     </button>
     <button
@@ -1762,28 +1105,26 @@ exports[`renders components/progress/demo/dynamic.tsx extend context correctly 1
       <span
         class="sue-btn-icon"
       >
-        <span
-          aria-label="plus"
-          class="sue-icon sue-icon-plus"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-plus"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="plus"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M482 152h60q8 0 8 8v704q0 8-8 8h-60q-8 0-8-8V160q0-8 8-8z"
-            />
-            <path
-              d="M192 474h672q8 0 8 8v60q0 8-8 8H160q-8 0-8-8v-60q0-8 8-8z"
-            />
-          </svg>
-        </span>
+          <path
+            d="M5 12h14"
+          />
+          <path
+            d="M12 5v14"
+          />
+        </svg>
       </span>
     </button>
   </div>
@@ -1829,7 +1170,7 @@ exports[`renders components/progress/demo/format.tsx extend context correctly 1`
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 76.82742735936014; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 76.82742735936014; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
         <circle
           class="sue-progress-circle-path"
@@ -1839,7 +1180,7 @@ exports[`renders components/progress/demo/format.tsx extend context correctly 1`
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
       </svg>
       <span
@@ -1883,7 +1224,7 @@ exports[`renders components/progress/demo/format.tsx extend context correctly 1`
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
         <circle
           class="sue-progress-circle-path"
@@ -1893,7 +1234,7 @@ exports[`renders components/progress/demo/format.tsx extend context correctly 1`
           r="47"
           stroke-linecap="round"
           stroke-width="6"
-          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+          style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
         />
       </svg>
       <span
@@ -2009,7 +1350,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
               stroke="#FFF"
               stroke-linecap="butt"
               stroke-width="6"
-              style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 29.53097094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+              style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 29.53097094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
             />
           </mask>
           <foreignobject
@@ -2035,7 +1376,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             r="47"
             stroke-linecap="butt"
             stroke-width="6"
-            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.3097094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.3097094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
@@ -2083,7 +1424,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
               stroke="#FFF"
               stroke-linecap="butt"
               stroke-width="6"
-              style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+              style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
             />
           </mask>
           <foreignobject
@@ -2109,31 +1450,29 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             r="47"
             stroke-linecap="butt"
             stroke-width="6"
-            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.3097094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.3097094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
           class="sue-progress-indicator"
         >
-          <span
-            aria-label="check"
-            class="sue-icon sue-icon-check"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-check sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="check"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M912 190h-69.9c-9.8 0-19.1 4.5-25.1 12.2L404.7 724.5 207 474a32 32 0 00-25.1-12.2H112c-6.7 0-10.4 7.7-6.3 12.9l273.9 347c12.8 16.2 37.4 16.2 50.3 0l488.4-618.9c4.1-5.1.4-12.8-6.3-12.8z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M20 6 9 17l-5-5"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -2174,7 +1513,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
               stroke="#FFF"
               stroke-linecap="butt"
               stroke-width="6"
-              style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 20.671679660620843; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+              style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 20.671679660620843; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
             />
           </mask>
           <foreignobject
@@ -2200,7 +1539,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             r="47"
             stroke-linecap="butt"
             stroke-width="6"
-            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.3097094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.3097094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
@@ -2252,7 +1591,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
               stroke="#FFF"
               stroke-linecap="butt"
               stroke-width="6"
-              style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 23.378685330464045; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+              style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 23.378685330464045; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
             />
           </mask>
           <foreignobject
@@ -2278,7 +1617,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             r="47"
             stroke-linecap="butt"
             stroke-width="6"
-            style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.78685330464043; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.78685330464043; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
@@ -2326,7 +1665,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
               stroke="#FFF"
               stroke-linecap="butt"
               stroke-width="6"
-              style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+              style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 0; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
             />
           </mask>
           <foreignobject
@@ -2352,31 +1691,29 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             r="47"
             stroke-linecap="butt"
             stroke-width="6"
-            style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.78685330464043; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.78685330464043; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
           class="sue-progress-indicator"
         >
-          <span
-            aria-label="check"
-            class="sue-icon sue-icon-check"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-check sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="check"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M912 190h-69.9c-9.8 0-19.1 4.5-25.1 12.2L404.7 724.5 207 474a32 32 0 00-25.1-12.2H112c-6.7 0-10.4 7.7-6.3 12.9l273.9 347c12.8 16.2 37.4 16.2 50.3 0l488.4-618.9c4.1-5.1.4-12.8-6.3-12.8z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M20 6 9 17l-5-5"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -2417,7 +1754,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
               stroke="#FFF"
               stroke-linecap="butt"
               stroke-width="6"
-              style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 16.365079731324833; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+              style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 16.365079731324833; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
             />
           </mask>
           <foreignobject
@@ -2443,7 +1780,7 @@ exports[`renders components/progress/demo/gradient-line.tsx extend context corre
             r="47"
             stroke-linecap="butt"
             stroke-width="6"
-            style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.78685330464043; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.78685330464043; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
@@ -2660,25 +1997,28 @@ exports[`renders components/progress/demo/info-position.tsx extend context corre
       <span
         class="sue-progress-indicator sue-progress-indicator-start sue-progress-indicator-outer"
       >
-        <span
-          aria-label="check-circle"
-          class="sue-icon sue-icon-check-circle"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-circle-check lucide-check-circle-2 sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="check-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm193.5 301.7l-210.6 292a31.8 31.8 0 01-51.7 0L318.5 484.9c-3.8-5.3 0-12.7 6.5-12.7h46.9c10.2 0 19.9 4.9 25.9 13.3l71.2 98.8 157.2-218c6-8.3 15.6-13.3 25.9-13.3H699c6.5 0 10.3 7.4 6.5 12.7z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="m16 9-5.5 5.5L8 12"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -2733,25 +2073,28 @@ exports[`renders components/progress/demo/info-position.tsx extend context corre
       <span
         class="sue-progress-indicator sue-progress-indicator-center sue-progress-indicator-outer"
       >
-        <span
-          aria-label="check-circle"
-          class="sue-icon sue-icon-check-circle"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-circle-check lucide-check-circle-2 sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="check-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm193.5 301.7l-210.6 292a31.8 31.8 0 01-51.7 0L318.5 484.9c-3.8-5.3 0-12.7 6.5-12.7h46.9c10.2 0 19.9 4.9 25.9 13.3l71.2 98.8 157.2-218c6-8.3 15.6-13.3 25.9-13.3H699c6.5 0 10.3 7.4 6.5 12.7z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="m16 9-5.5 5.5L8 12"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -2843,26 +2186,31 @@ exports[`renders components/progress/demo/line.tsx extend context correctly 1`] 
       <span
         class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
       >
-        <span
-          aria-label="close-circle"
-          class="sue-icon sue-icon-close-circle"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-circle-x lucide-x-circle sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="close-circle"
-            fill="currentColor"
-            fill-rule="evenodd"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="m15 9-6 6"
+          />
+          <path
+            d="m9 9 6 6"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -2889,25 +2237,28 @@ exports[`renders components/progress/demo/line.tsx extend context correctly 1`] 
       <span
         class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
       >
-        <span
-          aria-label="check-circle"
-          class="sue-icon sue-icon-check-circle"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-circle-check lucide-check-circle-2 sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="check-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm193.5 301.7l-210.6 292a31.8 31.8 0 01-51.7 0L318.5 484.9c-3.8-5.3 0-12.7 6.5-12.7h46.9c10.2 0 19.9 4.9 25.9 13.3l71.2 98.8 157.2-218c6-8.3 15.6-13.3 25.9-13.3H699c6.5 0 10.3 7.4 6.5 12.7z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="m16 9-5.5 5.5L8 12"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -3022,26 +2373,31 @@ exports[`renders components/progress/demo/line-mini.tsx extend context correctly
       <span
         class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
       >
-        <span
-          aria-label="close-circle"
-          class="sue-icon sue-icon-close-circle"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-circle-x lucide-x-circle sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="close-circle"
-            fill="currentColor"
-            fill-rule="evenodd"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="m15 9-6 6"
+          />
+          <path
+            d="m9 9 6 6"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -3068,25 +2424,28 @@ exports[`renders components/progress/demo/line-mini.tsx extend context correctly
       <span
         class="sue-progress-indicator sue-progress-indicator-end sue-progress-indicator-outer"
       >
-        <span
-          aria-label="check-circle"
-          class="sue-icon sue-icon-check-circle"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-circle-check lucide-check-circle-2 sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="check-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm193.5 301.7l-210.6 292a31.8 31.8 0 01-51.7 0L318.5 484.9c-3.8-5.3 0-12.7 6.5-12.7h46.9c10.2 0 19.9 4.9 25.9 13.3l71.2 98.8 157.2-218c6-8.3 15.6-13.3 25.9-13.3H699c6.5 0 10.3 7.4 6.5 12.7z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="m16 9-5.5 5.5L8 12"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -3163,7 +2522,7 @@ exports[`renders components/progress/demo/linecap.tsx extend context correctly 1
             r="47"
             stroke-linecap="butt"
             stroke-width="6"
-            style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 73.82742735936014; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 73.82742735936014; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
@@ -3173,7 +2532,7 @@ exports[`renders components/progress/demo/linecap.tsx extend context correctly 1
             r="47"
             stroke-linecap="butt"
             stroke-width="6"
-            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.3097094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.3097094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
@@ -3217,7 +2576,7 @@ exports[`renders components/progress/demo/linecap.tsx extend context correctly 1
             r="47"
             stroke-linecap="butt"
             stroke-width="6"
-            style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 58.44671332616011; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 58.44671332616011; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
@@ -3227,7 +2586,7 @@ exports[`renders components/progress/demo/linecap.tsx extend context correctly 1
             r="47"
             stroke-linecap="butt"
             stroke-width="6"
-            style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.78685330464043; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.78685330464043; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
@@ -3590,7 +2949,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             r="47"
             stroke-linecap="round"
             stroke-width="6"
-            style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 150.6548547187203; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 150.6548547187203; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
@@ -3600,7 +2959,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             r="47"
             stroke-linecap="round"
             stroke-width="6"
-            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
@@ -3644,7 +3003,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             r="47"
             stroke-linecap="round"
             stroke-width="6"
-            style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 150.6548547187203; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 150.6548547187203; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
@@ -3654,7 +3013,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             r="47"
             stroke-linecap="round"
             stroke-width="6"
-            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 295.3097094374406px 295.3097094374406; stroke-dashoffset: 295.2997094374406; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
@@ -3699,7 +3058,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             r="42.5"
             stroke-linecap="round"
             stroke-width="15"
-            style="stroke-dasharray: 267.0353755551324px 267.0353755551324; stroke-dashoffset: 141.0176877775662; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke-dasharray: 267.0353755551324px 267.0353755551324; stroke-dashoffset: 141.0176877775662; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
@@ -3709,7 +3068,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             r="42.5"
             stroke-linecap="round"
             stroke-width="15"
-            style="stroke: #52C41A; stroke-dasharray: 267.0353755551324px 267.0353755551324; stroke-dashoffset: 267.0253755551324; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 267.0353755551324px 267.0353755551324; stroke-dashoffset: 267.0253755551324; transform: rotate(-90deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
       </div>
@@ -3777,7 +3136,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             r="47"
             stroke-linecap="round"
             stroke-width="6"
-            style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 119.89342665232022; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 119.89342665232022; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
@@ -3787,7 +3146,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             r="47"
             stroke-linecap="round"
             stroke-width="6"
-            style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.77685330464044; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.77685330464044; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
@@ -3831,7 +3190,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             r="47"
             stroke-linecap="round"
             stroke-width="6"
-            style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 119.89342665232022; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 119.89342665232022; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
@@ -3841,7 +3200,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             r="47"
             stroke-linecap="round"
             stroke-width="6"
-            style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.77685330464044; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 233.78685330464043px 295.3097094374406; stroke-dashoffset: 233.77685330464044; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
         <span
@@ -3886,7 +3245,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             r="42.5"
             stroke-linecap="round"
             stroke-width="15"
-            style="stroke-dasharray: 211.40300564781316px 267.0353755551324; stroke-dashoffset: 113.20150282390658; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke-dasharray: 211.40300564781316px 267.0353755551324; stroke-dashoffset: 113.20150282390658; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
           <circle
             class="sue-progress-circle-path"
@@ -3896,7 +3255,7 @@ exports[`renders components/progress/demo/size.tsx extend context correctly 1`] 
             r="42.5"
             stroke-linecap="round"
             stroke-width="15"
-            style="stroke: #52C41A; stroke-dasharray: 211.40300564781316px 267.0353755551324; stroke-dashoffset: 211.39300564781317; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: 0s, 0s;"
+            style="stroke: #52C41A; stroke-dasharray: 211.40300564781316px 267.0353755551324; stroke-dashoffset: 211.39300564781317; transform: rotate(127.5deg); transform-origin: 50px 50px; transition: stroke-dashoffset .3s ease 0s, stroke-dasharray .3s ease 0s, stroke .3s, stroke-width .06s ease .3s, opacity .3s ease 0s; fill-opacity: 0; transition-duration: .3s, .3s, .3s, .06s;"
           />
         </svg>
       </div>
@@ -4162,25 +3521,28 @@ exports[`renders components/progress/demo/steps.tsx extend context correctly 1`]
       <span
         class="sue-progress-indicator"
       >
-        <span
-          aria-label="check-circle"
-          class="sue-icon sue-icon-check-circle"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-circle-check lucide-check-circle-2 sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="check-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm193.5 301.7l-210.6 292a31.8 31.8 0 01-51.7 0L318.5 484.9c-3.8-5.3 0-12.7 6.5-12.7h46.9c10.2 0 19.9 4.9 25.9 13.3l71.2 98.8 157.2-218c6-8.3 15.6-13.3 25.9-13.3H699c6.5 0 10.3 7.4 6.5 12.7z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="m16 9-5.5 5.5L8 12"
+          />
+        </svg>
       </span>
     </div>
   </div>

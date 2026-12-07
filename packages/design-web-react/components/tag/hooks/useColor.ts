@@ -15,11 +15,15 @@ export default function useColor(
   const { color, variant } = props;
 
   return React.useMemo(() => {
+    const inverseColor = color?.endsWith('-inverse') && isPresetColor(color)
+      ? color.slice(0, -'-inverse'.length)
+      : undefined;
+
     // =================== Variant ===================
-    const nextVariant: TagProps['variant'] = (variant ?? contextVariant) || 'filled';
+    const nextVariant: TagProps['variant'] = variant ?? contextVariant ?? (inverseColor ? 'solid' : 'filled');
 
     // ==================== Color ====================
-    let nextColor = color;
+    let nextColor = inverseColor ?? color;
 
     if (nextColor === undefined && nextVariant === 'solid') {
       nextColor = 'default';

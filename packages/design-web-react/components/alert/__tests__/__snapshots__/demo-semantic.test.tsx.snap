@@ -1,59 +1,71 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/alert/demo/_semantic.tsx correctly 1`] = `
 <div
-  class="acss-1ucck97"
+  class="docs-react-semantic"
 >
   <div
-    class="sue-row css-var-test-id"
+    class="docs-react-semantic-name"
+  >
+    Alert
+     Semantic DOM
+  </div>
+  <div
+    class="docs-react-semantic-body"
   >
     <div
-      class="sue-col sue-col-16 acss-my3sst css-var-test-id"
+      class="docs-react-semantic-preview"
     >
       <div
-        class="sue-alert sue-alert-info sue-alert-outlined sue-alert-with-description semantic-mark-root css-var-test-id"
+        class="sue-alert sue-alert-info sue-alert-outlined sue-alert-with-description docs-react-semantic-active css-var-test-id"
         data-show="true"
         role="alert"
       >
         <span
-          class="sue-alert-icon semantic-mark-icon"
+          class="sue-alert-icon"
         >
-          <span
-            aria-label="info-circle"
-            class="sue-icon sue-icon-info-circle"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-info sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="info-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm32 664c0 4.4-3.6 8-8 8h-48c-4.4 0-8-3.6-8-8V456c0-4.4 3.6-8 8-8h48c4.4 0 8 3.6 8 8v272zm-32-344a48.01 48.01 0 010-96 48.01 48.01 0 010 96z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 16v-4"
+            />
+            <path
+              d="M12 8h.01"
+            />
+          </svg>
         </span>
         <div
-          class="sue-alert-section semantic-mark-section"
+          class="sue-alert-section"
         >
           <div
-            class="sue-alert-title semantic-mark-title"
+            class="sue-alert-title"
           >
             Info Text
           </div>
           <div
-            class="sue-alert-description semantic-mark-description"
+            class="sue-alert-description"
           >
             Info Description Info Description Info Description Info Description
           </div>
         </div>
         <div
-          class="sue-alert-actions semantic-mark-actions"
+          class="sue-alert-actions"
         >
           <div
             class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
@@ -78,727 +90,171 @@ exports[`renders components/alert/demo/_semantic.tsx correctly 1`] = `
           </div>
         </div>
         <button
-          class="sue-alert-close-icon semantic-mark-close"
+          class="sue-alert-close-icon"
           tabindex="0"
           type="button"
         >
-          <span
-            aria-label="close"
-            class="sue-icon sue-icon-close"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-x sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="close"
-              fill="currentColor"
-              fill-rule="evenodd"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M18 6 6 18"
+            />
+            <path
+              d="m6 6 12 12"
+            />
+          </svg>
         </button>
       </div>
     </div>
-    <div
-      class="sue-col sue-col-8 css-var-test-id"
+    <ul
+      class="docs-react-semantic-list"
     >
-      <ul
-        class="acss-11b5qta"
-      >
-        <li
-          class="acss-1ehfz5v"
+      <li>
+        <button
+          class="is-active"
+          type="button"
         >
-          <div
-            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
+          <code>
+            root
+          </code>
+          <span
+            class="docs-react-semantic-ver"
           >
-            <div
-              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
-            >
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <h5
-                  class="sue-typography css-var-test-id"
-                  style="margin: 0px;"
-                >
-                  root
-                </h5>
-                <span
-                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
-                >
-                  6.0.0
-                </span>
-              </div>
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="pushpin"
-                      class="sue-icon sue-icon-pushpin"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="pushpin"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M878.3 392.1L631.9 145.7c-6.5-6.5-15-9.7-23.5-9.7s-17 3.2-23.5 9.7L423.8 306.9c-12.2-1.4-24.5-2-36.8-2-73.2 0-146.4 24.1-206.5 72.3a33.23 33.23 0 00-2.7 49.4l181.7 181.7-215.4 215.2a15.8 15.8 0 00-4.6 9.8l-3.4 37.2c-.9 9.4 6.6 17.4 15.9 17.4.5 0 1 0 1.5-.1l37.2-3.4c3.7-.3 7.2-2 9.8-4.6l215.4-215.4 181.7 181.7c6.5 6.5 15 9.7 23.5 9.7 9.7 0 19.3-4.2 25.9-12.4 56.3-70.3 79.7-158.3 70.2-243.4l161.1-161.1c12.9-12.8 12.9-33.8 0-46.8zM666.2 549.3l-24.5 24.5 3.8 34.4a259.92 259.92 0 01-30.4 153.9L262 408.8c12.9-7.1 26.3-13.1 40.3-17.9 27.2-9.4 55.7-14.1 84.7-14.1 9.6 0 19.3.5 28.9 1.6l34.4 3.8 24.5-24.5L608.5 224 800 415.5 666.2 549.3z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="info-circle"
-                      class="sue-icon sue-icon-info-circle"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="info-circle"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-                        />
-                        <path
-                          d="M464 336a48 48 0 1096 0 48 48 0 10-96 0zm72 112h-48c-4.4 0-8 3.6-8 8v272c0 4.4 3.6 8 8 8h48c4.4 0 8-3.6 8-8V456c0-4.4-3.6-8-8-8z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-              </div>
-            </div>
-            <div
-              class="sue-typography css-var-test-id"
-              style="margin: 0px; font-size: 12px;"
-            >
-              根元素，包含边框、背景色、内边距、圆角、位置布局等警告提示框的基础样式
-            </div>
-          </div>
-        </li>
-        <li
-          class="acss-1ehfz5v"
+            6.0.0
+          </span>
+          <span
+            class="docs-react-semantic-desc"
+          >
+            Root element with border, background, padding, border-radius, and positioning styles for the alert container
+          </span>
+        </button>
+      </li>
+      <li>
+        <button
+          type="button"
         >
-          <div
-            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
+          <code>
+            icon
+          </code>
+          <span
+            class="docs-react-semantic-ver"
           >
-            <div
-              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
-            >
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <h5
-                  class="sue-typography css-var-test-id"
-                  style="margin: 0px;"
-                >
-                  icon
-                </h5>
-                <span
-                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
-                >
-                  6.0.0
-                </span>
-              </div>
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="pushpin"
-                      class="sue-icon sue-icon-pushpin"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="pushpin"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M878.3 392.1L631.9 145.7c-6.5-6.5-15-9.7-23.5-9.7s-17 3.2-23.5 9.7L423.8 306.9c-12.2-1.4-24.5-2-36.8-2-73.2 0-146.4 24.1-206.5 72.3a33.23 33.23 0 00-2.7 49.4l181.7 181.7-215.4 215.2a15.8 15.8 0 00-4.6 9.8l-3.4 37.2c-.9 9.4 6.6 17.4 15.9 17.4.5 0 1 0 1.5-.1l37.2-3.4c3.7-.3 7.2-2 9.8-4.6l215.4-215.4 181.7 181.7c6.5 6.5 15 9.7 23.5 9.7 9.7 0 19.3-4.2 25.9-12.4 56.3-70.3 79.7-158.3 70.2-243.4l161.1-161.1c12.9-12.8 12.9-33.8 0-46.8zM666.2 549.3l-24.5 24.5 3.8 34.4a259.92 259.92 0 01-30.4 153.9L262 408.8c12.9-7.1 26.3-13.1 40.3-17.9 27.2-9.4 55.7-14.1 84.7-14.1 9.6 0 19.3.5 28.9 1.6l34.4 3.8 24.5-24.5L608.5 224 800 415.5 666.2 549.3z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="info-circle"
-                      class="sue-icon sue-icon-info-circle"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="info-circle"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-                        />
-                        <path
-                          d="M464 336a48 48 0 1096 0 48 48 0 10-96 0zm72 112h-48c-4.4 0-8 3.6-8 8v272c0 4.4 3.6 8 8 8h48c4.4 0 8-3.6 8-8V456c0-4.4-3.6-8-8-8z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-              </div>
-            </div>
-            <div
-              class="sue-typography css-var-test-id"
-              style="margin: 0px; font-size: 12px;"
-            >
-              图标元素，包含图标的颜色、行高、外边距等样式，支持不同类型的状态图标
-            </div>
-          </div>
-        </li>
-        <li
-          class="acss-1ehfz5v"
+            6.0.0
+          </span>
+          <span
+            class="docs-react-semantic-desc"
+          >
+            Icon element with color, line-height, and margin styles, supporting different status icon types
+          </span>
+        </button>
+      </li>
+      <li>
+        <button
+          type="button"
         >
-          <div
-            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
+          <code>
+            section
+          </code>
+          <span
+            class="docs-react-semantic-ver"
           >
-            <div
-              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
-            >
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <h5
-                  class="sue-typography css-var-test-id"
-                  style="margin: 0px;"
-                >
-                  section
-                </h5>
-                <span
-                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
-                >
-                  6.0.0
-                </span>
-              </div>
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="pushpin"
-                      class="sue-icon sue-icon-pushpin"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="pushpin"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M878.3 392.1L631.9 145.7c-6.5-6.5-15-9.7-23.5-9.7s-17 3.2-23.5 9.7L423.8 306.9c-12.2-1.4-24.5-2-36.8-2-73.2 0-146.4 24.1-206.5 72.3a33.23 33.23 0 00-2.7 49.4l181.7 181.7-215.4 215.2a15.8 15.8 0 00-4.6 9.8l-3.4 37.2c-.9 9.4 6.6 17.4 15.9 17.4.5 0 1 0 1.5-.1l37.2-3.4c3.7-.3 7.2-2 9.8-4.6l215.4-215.4 181.7 181.7c6.5 6.5 15 9.7 23.5 9.7 9.7 0 19.3-4.2 25.9-12.4 56.3-70.3 79.7-158.3 70.2-243.4l161.1-161.1c12.9-12.8 12.9-33.8 0-46.8zM666.2 549.3l-24.5 24.5 3.8 34.4a259.92 259.92 0 01-30.4 153.9L262 408.8c12.9-7.1 26.3-13.1 40.3-17.9 27.2-9.4 55.7-14.1 84.7-14.1 9.6 0 19.3.5 28.9 1.6l34.4 3.8 24.5-24.5L608.5 224 800 415.5 666.2 549.3z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="info-circle"
-                      class="sue-icon sue-icon-info-circle"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="info-circle"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-                        />
-                        <path
-                          d="M464 336a48 48 0 1096 0 48 48 0 10-96 0zm72 112h-48c-4.4 0-8 3.6-8 8v272c0 4.4 3.6 8 8 8h48c4.4 0 8-3.6 8-8V456c0-4.4-3.6-8-8-8z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-              </div>
-            </div>
-            <div
-              class="sue-typography css-var-test-id"
-              style="margin: 0px; font-size: 12px;"
-            >
-              内容元素，采用 flex 布局控制内容区域的排版和最小宽度
-            </div>
-          </div>
-        </li>
-        <li
-          class="acss-1ehfz5v"
+            6.0.0
+          </span>
+          <span
+            class="docs-react-semantic-desc"
+          >
+            Content element with flex layout controlling content area typography and minimum width
+          </span>
+        </button>
+      </li>
+      <li>
+        <button
+          type="button"
         >
-          <div
-            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
+          <code>
+            title
+          </code>
+          <span
+            class="docs-react-semantic-ver"
           >
-            <div
-              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
-            >
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <h5
-                  class="sue-typography css-var-test-id"
-                  style="margin: 0px;"
-                >
-                  title
-                </h5>
-                <span
-                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
-                >
-                  6.0.0
-                </span>
-              </div>
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="pushpin"
-                      class="sue-icon sue-icon-pushpin"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="pushpin"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M878.3 392.1L631.9 145.7c-6.5-6.5-15-9.7-23.5-9.7s-17 3.2-23.5 9.7L423.8 306.9c-12.2-1.4-24.5-2-36.8-2-73.2 0-146.4 24.1-206.5 72.3a33.23 33.23 0 00-2.7 49.4l181.7 181.7-215.4 215.2a15.8 15.8 0 00-4.6 9.8l-3.4 37.2c-.9 9.4 6.6 17.4 15.9 17.4.5 0 1 0 1.5-.1l37.2-3.4c3.7-.3 7.2-2 9.8-4.6l215.4-215.4 181.7 181.7c6.5 6.5 15 9.7 23.5 9.7 9.7 0 19.3-4.2 25.9-12.4 56.3-70.3 79.7-158.3 70.2-243.4l161.1-161.1c12.9-12.8 12.9-33.8 0-46.8zM666.2 549.3l-24.5 24.5 3.8 34.4a259.92 259.92 0 01-30.4 153.9L262 408.8c12.9-7.1 26.3-13.1 40.3-17.9 27.2-9.4 55.7-14.1 84.7-14.1 9.6 0 19.3.5 28.9 1.6l34.4 3.8 24.5-24.5L608.5 224 800 415.5 666.2 549.3z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="info-circle"
-                      class="sue-icon sue-icon-info-circle"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="info-circle"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-                        />
-                        <path
-                          d="M464 336a48 48 0 1096 0 48 48 0 10-96 0zm72 112h-48c-4.4 0-8 3.6-8 8v272c0 4.4 3.6 8 8 8h48c4.4 0 8-3.6 8-8V456c0-4.4-3.6-8-8-8z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-              </div>
-            </div>
-            <div
-              class="sue-typography css-var-test-id"
-              style="margin: 0px; font-size: 12px;"
-            >
-              标题元素，包含标题文字的颜色、字体等样式
-            </div>
-          </div>
-        </li>
-        <li
-          class="acss-1ehfz5v"
+            6.0.0
+          </span>
+          <span
+            class="docs-react-semantic-desc"
+          >
+            Title element with text color and font styling for the alert title
+          </span>
+        </button>
+      </li>
+      <li>
+        <button
+          type="button"
         >
-          <div
-            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
+          <code>
+            description
+          </code>
+          <span
+            class="docs-react-semantic-ver"
           >
-            <div
-              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
-            >
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <h5
-                  class="sue-typography css-var-test-id"
-                  style="margin: 0px;"
-                >
-                  description
-                </h5>
-                <span
-                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
-                >
-                  6.0.0
-                </span>
-              </div>
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="pushpin"
-                      class="sue-icon sue-icon-pushpin"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="pushpin"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M878.3 392.1L631.9 145.7c-6.5-6.5-15-9.7-23.5-9.7s-17 3.2-23.5 9.7L423.8 306.9c-12.2-1.4-24.5-2-36.8-2-73.2 0-146.4 24.1-206.5 72.3a33.23 33.23 0 00-2.7 49.4l181.7 181.7-215.4 215.2a15.8 15.8 0 00-4.6 9.8l-3.4 37.2c-.9 9.4 6.6 17.4 15.9 17.4.5 0 1 0 1.5-.1l37.2-3.4c3.7-.3 7.2-2 9.8-4.6l215.4-215.4 181.7 181.7c6.5 6.5 15 9.7 23.5 9.7 9.7 0 19.3-4.2 25.9-12.4 56.3-70.3 79.7-158.3 70.2-243.4l161.1-161.1c12.9-12.8 12.9-33.8 0-46.8zM666.2 549.3l-24.5 24.5 3.8 34.4a259.92 259.92 0 01-30.4 153.9L262 408.8c12.9-7.1 26.3-13.1 40.3-17.9 27.2-9.4 55.7-14.1 84.7-14.1 9.6 0 19.3.5 28.9 1.6l34.4 3.8 24.5-24.5L608.5 224 800 415.5 666.2 549.3z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="info-circle"
-                      class="sue-icon sue-icon-info-circle"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="info-circle"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-                        />
-                        <path
-                          d="M464 336a48 48 0 1096 0 48 48 0 10-96 0zm72 112h-48c-4.4 0-8 3.6-8 8v272c0 4.4 3.6 8 8 8h48c4.4 0 8-3.6 8-8V456c0-4.4-3.6-8-8-8z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-              </div>
-            </div>
-            <div
-              class="sue-typography css-var-test-id"
-              style="margin: 0px; font-size: 12px;"
-            >
-              描述元素，包含描述文字的字体大小、行高等排版样式
-            </div>
-          </div>
-        </li>
-        <li
-          class="acss-1ehfz5v"
+            6.0.0
+          </span>
+          <span
+            class="docs-react-semantic-desc"
+          >
+            Description element with font-size and line-height styles for additional content
+          </span>
+        </button>
+      </li>
+      <li>
+        <button
+          type="button"
         >
-          <div
-            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
+          <code>
+            actions
+          </code>
+          <span
+            class="docs-react-semantic-ver"
           >
-            <div
-              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
-            >
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <h5
-                  class="sue-typography css-var-test-id"
-                  style="margin: 0px;"
-                >
-                  actions
-                </h5>
-                <span
-                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
-                >
-                  6.0.0
-                </span>
-              </div>
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="pushpin"
-                      class="sue-icon sue-icon-pushpin"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="pushpin"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M878.3 392.1L631.9 145.7c-6.5-6.5-15-9.7-23.5-9.7s-17 3.2-23.5 9.7L423.8 306.9c-12.2-1.4-24.5-2-36.8-2-73.2 0-146.4 24.1-206.5 72.3a33.23 33.23 0 00-2.7 49.4l181.7 181.7-215.4 215.2a15.8 15.8 0 00-4.6 9.8l-3.4 37.2c-.9 9.4 6.6 17.4 15.9 17.4.5 0 1 0 1.5-.1l37.2-3.4c3.7-.3 7.2-2 9.8-4.6l215.4-215.4 181.7 181.7c6.5 6.5 15 9.7 23.5 9.7 9.7 0 19.3-4.2 25.9-12.4 56.3-70.3 79.7-158.3 70.2-243.4l161.1-161.1c12.9-12.8 12.9-33.8 0-46.8zM666.2 549.3l-24.5 24.5 3.8 34.4a259.92 259.92 0 01-30.4 153.9L262 408.8c12.9-7.1 26.3-13.1 40.3-17.9 27.2-9.4 55.7-14.1 84.7-14.1 9.6 0 19.3.5 28.9 1.6l34.4 3.8 24.5-24.5L608.5 224 800 415.5 666.2 549.3z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="info-circle"
-                      class="sue-icon sue-icon-info-circle"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="info-circle"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-                        />
-                        <path
-                          d="M464 336a48 48 0 1096 0 48 48 0 10-96 0zm72 112h-48c-4.4 0-8 3.6-8 8v272c0 4.4 3.6 8 8 8h48c4.4 0 8-3.6 8-8V456c0-4.4-3.6-8-8-8z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-              </div>
-            </div>
-            <div
-              class="sue-typography css-var-test-id"
-              style="margin: 0px; font-size: 12px;"
-            >
-              操作组元素，包含操作按钮的布局和间距样式
-            </div>
-          </div>
-        </li>
-        <li
-          class="acss-1ehfz5v"
+            6.0.0
+          </span>
+          <span
+            class="docs-react-semantic-desc"
+          >
+            Actions element with layout and spacing styles for action buttons
+          </span>
+        </button>
+      </li>
+      <li>
+        <button
+          type="button"
         >
-          <div
-            class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-small sue-flex-vertical"
+          <code>
+            close
+          </code>
+          <span
+            class="docs-react-semantic-ver"
           >
-            <div
-              class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
-            >
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <h5
-                  class="sue-typography css-var-test-id"
-                  style="margin: 0px;"
-                >
-                  close
-                </h5>
-                <span
-                  class="sue-tag sue-tag-filled sue-tag-blue css-var-test-id"
-                >
-                  6.1.0
-                </span>
-              </div>
-              <div
-                class="sue-flex css-var-test-id sue-flex-align-center sue-flex-gap-small"
-              >
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="pushpin"
-                      class="sue-icon sue-icon-pushpin"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="pushpin"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M878.3 392.1L631.9 145.7c-6.5-6.5-15-9.7-23.5-9.7s-17 3.2-23.5 9.7L423.8 306.9c-12.2-1.4-24.5-2-36.8-2-73.2 0-146.4 24.1-206.5 72.3a33.23 33.23 0 00-2.7 49.4l181.7 181.7-215.4 215.2a15.8 15.8 0 00-4.6 9.8l-3.4 37.2c-.9 9.4 6.6 17.4 15.9 17.4.5 0 1 0 1.5-.1l37.2-3.4c3.7-.3 7.2-2 9.8-4.6l215.4-215.4 181.7 181.7c6.5 6.5 15 9.7 23.5 9.7 9.7 0 19.3-4.2 25.9-12.4 56.3-70.3 79.7-158.3 70.2-243.4l161.1-161.1c12.9-12.8 12.9-33.8 0-46.8zM666.2 549.3l-24.5 24.5 3.8 34.4a259.92 259.92 0 01-30.4 153.9L262 408.8c12.9-7.1 26.3-13.1 40.3-17.9 27.2-9.4 55.7-14.1 84.7-14.1 9.6 0 19.3.5 28.9 1.6l34.4 3.8 24.5-24.5L608.5 224 800 415.5 666.2 549.3z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-                <button
-                  aria-hidden="true"
-                  class="sue-btn css-var-test-id sue-btn-text sue-btn-color-default sue-btn-variant-text sue-btn-sm sue-btn-icon-only"
-                  type="button"
-                >
-                  <span
-                    class="sue-btn-icon"
-                  >
-                    <span
-                      aria-label="info-circle"
-                      class="sue-icon sue-icon-info-circle"
-                      role="img"
-                    >
-                      <svg
-                        aria-hidden="true"
-                        data-icon="info-circle"
-                        fill="currentColor"
-                        focusable="false"
-                        height="1em"
-                        viewBox="64 64 896 896"
-                        width="1em"
-                      >
-                        <path
-                          d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-                        />
-                        <path
-                          d="M464 336a48 48 0 1096 0 48 48 0 10-96 0zm72 112h-48c-4.4 0-8 3.6-8 8v272c0 4.4 3.6 8 8 8h48c4.4 0 8-3.6 8-8V456c0-4.4-3.6-8-8-8z"
-                        />
-                      </svg>
-                    </span>
-                  </span>
-                </button>
-              </div>
-            </div>
-            <div
-              class="sue-typography css-var-test-id"
-              style="margin: 0px; font-size: 12px;"
-            >
-              关闭按钮元素，包含按钮的基础样式
-            </div>
-          </div>
-        </li>
-      </ul>
-    </div>
+            6.1.0
+          </span>
+          <span
+            class="docs-react-semantic-desc"
+          >
+            Close button element with basic button styling
+          </span>
+        </button>
+      </li>
+    </ul>
   </div>
 </div>
 `;

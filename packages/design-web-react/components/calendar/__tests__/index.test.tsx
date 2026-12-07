@@ -50,7 +50,7 @@ vi.mock('@rc-component/picker', async () => {
 
 describe('Calendar', () => {
   mountTest(Calendar);
-  rtlTest(Calendar, true);
+  rtlTest(() => <Calendar defaultValue={Dayjs('2016-11-22')} />, true);
 
   function openSelect(wrapper: HTMLElement, className: string) {
     let target = wrapper.querySelector(className)!;
@@ -144,14 +144,17 @@ describe('Calendar', () => {
     expect(onSelect.mock.calls.length).toBe(1);
   });
 
-  it('months other than in valid range should not be shown in header', () => {
-    const validRange: [Dayjs.Dayjs, Dayjs.Dayjs] = [Dayjs('2017-02-02'), Dayjs('2018-05-18')];
-    const { container } = render(<Calendar validRange={validRange} />);
-    openSelect(container, '.sue-picker-calendar-year-select');
-    clickSelectItem(container);
+  it.each([
+    [0, ['Sep', 'Oct', 'Nov', 'Dec']],
+    [1, ['Jan', 'Feb', 'Mar', 'Apr', 'May']],
+  ] as const)('only shows valid months for range endpoint %i', (endpoint, expectedMonths) => {
+    const validRange: [Dayjs.Dayjs, Dayjs.Dayjs] = [Dayjs('2017-09-02'), Dayjs('2018-05-18')];
+    const { container } = render(
+      <Calendar validRange={validRange} defaultValue={validRange[endpoint]} />,
+    );
     openSelect(container, '.sue-picker-calendar-month-select');
-    // 2 years and 11 months
-    expect(container.querySelectorAll('.sue-select-item-option').length).toBe(13);
+    const labels = Array.from(findSelectItem(container), (option) => option.textContent);
+    expect(labels).toEqual(expectedMonths);
   });
 
   it('getDateRange should returns a disabledDate function', () => {
@@ -305,7 +308,7 @@ describe('Calendar', () => {
 
   it('if change year and month > end month, set value.month to end.month', () => {
     const value = Dayjs('2018-11-03');
-    const start = Dayjs('2000-01-01');
+    const start = Dayjs('2017-01-01');
     const end = Dayjs('2019-03-01');
     const onValueChange = jest.fn();
     const { container } = render(
@@ -320,9 +323,11 @@ describe('Calendar', () => {
       />,
     );
     openSelect(container, '.sue-picker-calendar-year-select');
-    const elements = Array.from(container.querySelectorAll<HTMLElement>('.sue-select-item-option'));
-    const lastIndex = elements.length - 1;
-    fireEvent.click(elements[lastIndex]);
+    const endYearOption = Array.from(findSelectItem(container)).find(
+      (option) => option.textContent === '2019年',
+    );
+    expect(endYearOption).toBeInTheDocument();
+    fireEvent.click(endYearOption!);
     expect(onValueChange).toHaveBeenCalledWith(value.year(2019).month(2), 'year');
   });
 

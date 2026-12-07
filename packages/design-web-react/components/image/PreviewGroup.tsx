@@ -45,7 +45,7 @@ export interface PreviewGroupProps
 
 const InternalPreviewGroup: React.FC<PreviewGroupProps> = ({
   previewPrefixCls: customizePrefixCls,
-  preview,
+  preview = true,
   classNames,
   styles,
   ...otherProps
@@ -102,6 +102,7 @@ const InternalPreviewGroup: React.FC<PreviewGroupProps> = ({
   // =========== Merged Props for Semantic ===========
   const mergedProps: PreviewGroupProps = {
     ...otherProps,
+    preview,
     classNames,
     styles,
   };

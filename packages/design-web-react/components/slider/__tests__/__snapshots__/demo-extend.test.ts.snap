@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/slider/demo/basic.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-slider css-var-test-id sue-slider-horizontal"
   >
@@ -111,7 +111,7 @@ Array [
 exports[`renders components/slider/demo/basic.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/slider/demo/component-token.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-slider css-var-test-id sue-slider-disabled sue-slider-horizontal"
   >
@@ -375,120 +375,6 @@ Array [
 
 exports[`renders components/slider/demo/component-token.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/slider/demo/disabled-handle.tsx extend context correctly 1`] = `
-Array [
-  <div
-    class="sue-slider css-var-test-id sue-slider-horizontal"
-  >
-    <div
-      class="sue-slider-rail"
-    />
-    <div
-      class="sue-slider-track sue-slider-track-1 sue-slider-track-draggable"
-      style="left: 20%; width: 30%;"
-    />
-    <div
-      class="sue-slider-track sue-slider-track-2 sue-slider-track-draggable"
-      style="left: 50%; width: 30%;"
-    />
-    <div
-      class="sue-slider-step"
-    />
-    <div
-      aria-disabled="false"
-      aria-orientation="horizontal"
-      aria-valuemax="100"
-      aria-valuemin="0"
-      aria-valuenow="20"
-      class="sue-slider-handle sue-slider-handle-1"
-      role="slider"
-      style="left: 20%; transform: translateX(-50%);"
-      tabindex="0"
-    />
-    <div
-      aria-disabled="false"
-      aria-orientation="horizontal"
-      aria-valuemax="100"
-      aria-valuemin="0"
-      aria-valuenow="50"
-      class="sue-slider-handle sue-slider-handle-2"
-      role="slider"
-      style="left: 50%; transform: translateX(-50%);"
-      tabindex="0"
-    />
-    <div
-      aria-disabled="false"
-      aria-orientation="horizontal"
-      aria-valuemax="100"
-      aria-valuemin="0"
-      aria-valuenow="80"
-      class="sue-slider-handle sue-slider-handle-3"
-      role="slider"
-      style="left: 80%; transform: translateX(-50%);"
-      tabindex="0"
-    />
-  </div>,
-  <div
-    class="sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-flex-start sue-flex-gap-small"
-    style="margin-top: 16px;"
-  >
-    <label
-      class="sue-checkbox-wrapper css-var-test-id sue-checkbox-css-var"
-    >
-      <span
-        class="sue-checkbox sue-wave-target"
-      >
-        <input
-          class="sue-checkbox-input"
-          type="checkbox"
-        />
-      </span>
-      <span
-        class="sue-checkbox-label"
-      >
-        Disabled Handle 1
-      </span>
-    </label>
-    <label
-      class="sue-checkbox-wrapper css-var-test-id sue-checkbox-css-var"
-    >
-      <span
-        class="sue-checkbox sue-wave-target"
-      >
-        <input
-          class="sue-checkbox-input"
-          type="checkbox"
-        />
-      </span>
-      <span
-        class="sue-checkbox-label"
-      >
-        Disabled Handle 2
-      </span>
-    </label>
-    <label
-      class="sue-checkbox-wrapper css-var-test-id sue-checkbox-css-var"
-    >
-      <span
-        class="sue-checkbox sue-wave-target"
-      >
-        <input
-          class="sue-checkbox-input"
-          type="checkbox"
-        />
-      </span>
-      <span
-        class="sue-checkbox-label"
-      >
-        Disabled Handle 3
-      </span>
-    </label>
-  </div>,
-]
-`;
-
-exports[`renders components/slider/demo/disabled-handle.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/slider/demo/draggableTrack.tsx extend context correctly 1`] = `
 <div
   class="sue-slider css-var-test-id sue-slider-horizontal"
@@ -572,7 +458,7 @@ exports[`renders components/slider/demo/editable.tsx extend context correctly 1`
 exports[`renders components/slider/demo/editable.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/slider/demo/event.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-slider css-var-test-id sue-slider-horizontal"
   >
@@ -662,27 +548,36 @@ exports[`renders components/slider/demo/event.tsx extend context correctly 2`] =
 
 exports[`renders components/slider/demo/icon-slider.tsx extend context correctly 1`] = `
 <div
-  class="acss-10rh5vf sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
+  class="acss-46jbgf sue-flex css-var-test-id sue-flex-align-center sue-flex-justify-space-between sue-flex-gap-small"
 >
-  <span
-    aria-label="frown"
-    class="sue-icon sue-icon-frown isActive"
-    role="img"
+  <svg
+    aria-hidden="true"
+    class="lucide lucide-face-slightly-frowning lucide-frown isActive"
+    fill="none"
+    height="24"
+    stroke="currentColor"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="2"
+    viewBox="0 0 24 24"
+    width="24"
+    xmlns="http://www.w3.org/2000/svg"
   >
-    <svg
-      aria-hidden="true"
-      data-icon="frown"
-      fill="currentColor"
-      focusable="false"
-      height="1em"
-      viewBox="64 64 896 896"
-      width="1em"
-    >
-      <path
-        d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM512 533c-85.5 0-155.6 67.3-160 151.6a8 8 0 008 8.4h48.1c4.2 0 7.8-3.2 8.1-7.4C420 636.1 461.5 597 512 597s92.1 39.1 95.8 88.6c.3 4.2 3.9 7.4 8.1 7.4H664a8 8 0 008-8.4C667.6 600.3 597.5 533 512 533z"
-      />
-    </svg>
-  </span>
+    <path
+      d="M15 10V9"
+    />
+    <path
+      d="M9 10V9"
+    />
+    <path
+      d="M9 16a5 5 0 016 0"
+    />
+    <circle
+      cx="12"
+      cy="12"
+      r="10"
+    />
+  </svg>
   <div
     class="sue-slider acss-hhsnnh css-var-test-id sue-slider-horizontal"
   >
@@ -729,25 +624,34 @@ exports[`renders components/slider/demo/icon-slider.tsx extend context correctly
       </div>
     </div>
   </div>
-  <span
-    aria-label="smile"
-    class="sue-icon sue-icon-smile"
-    role="img"
+  <svg
+    aria-hidden="true"
+    class="lucide lucide-face-slightly-smiling lucide-smile"
+    fill="none"
+    height="24"
+    stroke="currentColor"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="2"
+    viewBox="0 0 24 24"
+    width="24"
+    xmlns="http://www.w3.org/2000/svg"
   >
-    <svg
-      aria-hidden="true"
-      data-icon="smile"
-      fill="currentColor"
-      focusable="false"
-      height="1em"
-      viewBox="64 64 896 896"
-      width="1em"
-    >
-      <path
-        d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM664 533h-48.1c-4.2 0-7.8 3.2-8.1 7.4C604 589.9 562.5 629 512 629s-92.1-39.1-95.8-88.6c-.3-4.2-3.9-7.4-8.1-7.4H360a8 8 0 00-8 8.4c4.4 84.3 74.5 151.6 160 151.6s155.6-67.3 160-151.6a8 8 0 00-8-8.4z"
-      />
-    </svg>
-  </span>
+    <path
+      d="M15 10V9"
+    />
+    <path
+      d="M16.472 15a6 6 0 01-8.943 0"
+    />
+    <path
+      d="M9 10V9"
+    />
+    <circle
+      cx="12"
+      cy="12"
+      r="10"
+    />
+  </svg>
 </div>
 `;
 
@@ -841,25 +745,23 @@ exports[`renders components/slider/demo/input-number.tsx extend context correctl
               role="button"
               unselectable="on"
             >
-              <span
-                aria-label="up"
-                class="sue-icon sue-icon-up"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-up sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="up"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m18 15-6-6-6 6"
+                />
+              </svg>
             </span>
             <span
               aria-disabled="true"
@@ -868,25 +770,23 @@ exports[`renders components/slider/demo/input-number.tsx extend context correctl
               role="button"
               unselectable="on"
             >
-              <span
-                aria-label="down"
-                class="sue-icon sue-icon-down"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="down"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
             </span>
           </div>
         </div>
@@ -976,25 +876,23 @@ exports[`renders components/slider/demo/input-number.tsx extend context correctl
               role="button"
               unselectable="on"
             >
-              <span
-                aria-label="up"
-                class="sue-icon sue-icon-up"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-up sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="up"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M890.5 755.3L537.9 269.2c-12.8-17.6-39-17.6-51.7 0L133.5 755.3A8 8 0 00140 768h75c5.1 0 9.9-2.5 12.9-6.6L512 369.8l284.1 391.6c3 4.1 7.8 6.6 12.9 6.6h75c6.5 0 10.3-7.4 6.5-12.7z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m18 15-6-6-6 6"
+                />
+              </svg>
             </span>
             <span
               aria-disabled="true"
@@ -1003,25 +901,23 @@ exports[`renders components/slider/demo/input-number.tsx extend context correctl
               role="button"
               unselectable="on"
             >
-              <span
-                aria-label="down"
-                class="sue-icon sue-icon-down"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-down sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="down"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m6 9 6 6 6-6"
+                />
+              </svg>
             </span>
           </div>
         </div>
@@ -1034,7 +930,7 @@ exports[`renders components/slider/demo/input-number.tsx extend context correctl
 exports[`renders components/slider/demo/input-number.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/slider/demo/mark.tsx extend context correctly 1`] = `
-Array [
+[
   <h4
     style="margin-bottom: 16px;"
   >
@@ -1577,7 +1473,7 @@ exports[`renders components/slider/demo/multiple.tsx extend context correctly 1`
 exports[`renders components/slider/demo/multiple.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/slider/demo/reverse.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-slider css-var-test-id sue-slider-horizontal"
   >
@@ -1714,7 +1610,7 @@ exports[`renders components/slider/demo/show-tooltip.tsx extend context correctl
   />
   <div
     class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-test-id sue-slider-tooltip sue-tooltip-placement-top"
-    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
+    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1100;"
   >
     <div
       class="sue-tooltip-arrow"
@@ -1788,7 +1684,7 @@ exports[`renders components/slider/demo/style-class.tsx extend context correctly
     </div>
   </div>
   <div
-    class="sue-slider acss-jrq36w css-var-test-id sue-slider-vertical"
+    class="sue-slider acss-4sai4 css-var-test-id sue-slider-vertical"
     style="height: 300px;"
   >
     <div
@@ -1808,7 +1704,7 @@ exports[`renders components/slider/demo/style-class.tsx extend context correctly
       aria-valuemax="100"
       aria-valuemin="0"
       aria-valuenow="30"
-      class="sue-slider-handle acss-4cyuny"
+      class="sue-slider-handle acss-375ypt"
       role="slider"
       style="top: 30%; transform: translateY(-50%); border-color: rgb(114, 46, 209); box-shadow: 0 2px 8px #722ed1;"
       tabindex="0"
@@ -1840,7 +1736,7 @@ exports[`renders components/slider/demo/style-class.tsx extend context correctly
 exports[`renders components/slider/demo/style-class.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/slider/demo/tip-formatter.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-slider css-var-test-id sue-slider-horizontal"
   >
@@ -1937,7 +1833,7 @@ Array [
 exports[`renders components/slider/demo/tip-formatter.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/slider/demo/vertical.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     style="display: inline-block; height: 300px; margin-inline-start: 70px;"
   >

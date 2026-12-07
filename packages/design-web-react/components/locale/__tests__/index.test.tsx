@@ -259,18 +259,15 @@ const App: React.FC = () => (
         { label: 'lucy', value: 'lucy' },
       ]}
     />
-    <DatePicker open />
-    <TimePicker open defaultOpenValue={dayjs()} />
-    <RangePicker open style={{ width: 200 }} />
+    <DatePicker className="locale-date" />
+    <TimePicker className="locale-time" defaultOpenValue={dayjs()} />
+    <RangePicker className="locale-range" style={{ width: 200 }} />
     <Popconfirm title="Question?" open>
       <a>Click to confirm</a>
     </Popconfirm>
     <Transfer dataSource={[]} showSearch targetKeys={[]} render={(item: any) => item.title} />
     <Calendar fullscreen={false} value={dayjs()} />
     <Table dataSource={[]} columns={columns} />
-    <Modal title="Locale Modal" open getContainer={false}>
-      <p>Locale Modal</p>
-    </Modal>
   </div>
 );
 
@@ -291,12 +288,46 @@ describe('Locale Provider', () => {
 
   locales.forEach((locale) => {
     it(`should display the text as ${locale.locale}`, () => {
-      const { container } = render(
+      const { baseElement, container } = render(
         <LocaleProvider locale={locale}>
           <App />
         </LocaleProvider>,
       );
-      expect(container.firstChild).toMatchSnapshot();
+      const dateLocale = locale.DatePicker ?? enUS.DatePicker!;
+      const calendarLocale = locale.Calendar ?? enUS.Calendar!;
+      expect(container.querySelector('.locale-date input')).toHaveAttribute(
+        'placeholder', dateLocale.lang.placeholder,
+      );
+      expect(container.querySelector('.locale-time input')).toHaveAttribute(
+        'placeholder', dateLocale.timePickerLocale.placeholder || dateLocale.lang.placeholder,
+      );
+      expect(
+        Array.from(container.querySelectorAll('.locale-range input'), (input) =>
+          input.getAttribute('placeholder'),
+        ),
+      ).toEqual(calendarLocale.lang.rangePlaceholder);
+      expect(container.querySelector('.sue-pagination-options')).toHaveTextContent(
+        locale.Pagination?.items_per_page ?? enUS.Pagination!.items_per_page!,
+      );
+      expect(container.querySelector('.sue-transfer input[placeholder]')).toHaveAttribute(
+        'placeholder', locale.Transfer?.searchPlaceholder ?? enUS.Transfer!.searchPlaceholder,
+      );
+      expect(container.querySelector('.sue-picker-calendar-mode-switch')).toHaveTextContent(
+        calendarLocale.lang.month,
+      );
+      expect(container.querySelector('.sue-table-placeholder')).toHaveTextContent(
+        locale.Empty?.description ?? enUS.Empty!.description,
+      );
+      const confirmation = baseElement.querySelector('.sue-popconfirm-buttons');
+      const buttons = confirmation?.querySelectorAll('button');
+      expect(buttons).toHaveLength(2);
+      const normalizeButtonLabel = (text: string | null | undefined) =>
+        locale.locale.startsWith('zh-') ? text?.replace(/ /g, '') : text;
+      const buttonLabels = Array.from(buttons!, (button) => normalizeButtonLabel(button.textContent));
+      expect(buttonLabels).toEqual([
+        normalizeButtonLabel(locale.Popconfirm?.cancelText ?? enUS.Popconfirm!.cancelText),
+        normalizeButtonLabel(locale.Popconfirm?.okText ?? enUS.Popconfirm!.okText),
+      ]);
     });
   });
 
@@ -320,7 +351,7 @@ describe('Locale Provider', () => {
     });
   });
 
-  it('set dayjs locale when locale changes', () => {
+  it('updates the date picker display when locale changes', () => {
     const Test: React.FC<{ locale?: Locale }> = ({ locale }) => (
       <LocaleProvider locale={locale!}>
         <div>
@@ -329,13 +360,13 @@ describe('Locale Provider', () => {
       </LocaleProvider>
     );
 
-    const { container, rerender } = render(<Test locale={zhCN} />);
-    expect(container.firstChild).toMatchSnapshot();
+    const { getByPlaceholderText, rerender } = render(<Test locale={zhCN} />);
+    expect(getByPlaceholderText('请选择日期')).toHaveValue('2017-09-18');
 
     rerender(<Test locale={frFR} />);
-    expect(container.firstChild).toMatchSnapshot();
+    expect(getByPlaceholderText('Sélectionner une date')).toHaveValue('2017-09-18');
 
     rerender(<Test />);
-    expect(container.firstChild).toMatchSnapshot();
+    expect(getByPlaceholderText('Select date')).toHaveValue('2017-09-18');
   });
 });

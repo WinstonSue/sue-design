@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/descriptions/demo/basic.tsx correctly 1`] = `
 <div
@@ -453,852 +453,6 @@ exports[`renders components/descriptions/demo/border.tsx correctly 1`] = `
 </div>
 `;
 
-exports[`renders components/descriptions/demo/component-token.tsx correctly 1`] = `
-<div>
-  <div
-    class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
-    role="radiogroup"
-  >
-    <label
-      class="sue-radio-wrapper sue-radio-wrapper-checked css-var-test-id sue-radio-css-var"
-    >
-      <span
-        class="sue-radio sue-wave-target sue-radio-checked"
-      >
-        <input
-          checked=""
-          class="sue-radio-input"
-          name="test-id"
-          type="radio"
-          value="large"
-        />
-      </span>
-      <span
-        class="sue-radio-label"
-      >
-        large
-      </span>
-    </label>
-    <label
-      class="sue-radio-wrapper css-var-test-id sue-radio-css-var"
-    >
-      <span
-        class="sue-radio sue-wave-target"
-      >
-        <input
-          class="sue-radio-input"
-          name="test-id"
-          type="radio"
-          value="medium"
-        />
-      </span>
-      <span
-        class="sue-radio-label"
-      >
-        medium
-      </span>
-    </label>
-    <label
-      class="sue-radio-wrapper css-var-test-id sue-radio-css-var"
-    >
-      <span
-        class="sue-radio sue-wave-target"
-      >
-        <input
-          class="sue-radio-input"
-          name="test-id"
-          type="radio"
-          value="small"
-        />
-      </span>
-      <span
-        class="sue-radio-label"
-      >
-        small
-      </span>
-    </label>
-  </div>
-  <br />
-  <br />
-  <div
-    class="sue-descriptions sue-descriptions-bordered css-var-test-id"
-  >
-    <div
-      class="sue-descriptions-header"
-    >
-      <div
-        class="sue-descriptions-title"
-      >
-        Custom Size
-      </div>
-      <div
-        class="sue-descriptions-extra"
-      >
-        <div>
-          extra color: blue
-        </div>
-      </div>
-    </div>
-    <div
-      class="sue-descriptions-view"
-    >
-      <table>
-        <tbody>
-          <tr
-            class="sue-descriptions-row"
-          >
-            <th
-              class="sue-descriptions-item-label"
-              colspan="1"
-            >
-              <span>
-                Product
-              </span>
-            </th>
-            <td
-              class="sue-descriptions-item-content"
-              colspan="1"
-            >
-              <span>
-                Cloud Database
-              </span>
-            </td>
-            <th
-              class="sue-descriptions-item-label"
-              colspan="1"
-            >
-              <span>
-                Billing
-              </span>
-            </th>
-            <td
-              class="sue-descriptions-item-content"
-              colspan="1"
-            >
-              <span>
-                Prepaid
-              </span>
-            </td>
-            <th
-              class="sue-descriptions-item-label"
-              colspan="1"
-            >
-              <span>
-                Time
-              </span>
-            </th>
-            <td
-              class="sue-descriptions-item-content"
-              colspan="1"
-            >
-              <span>
-                18:00:00
-              </span>
-            </td>
-          </tr>
-          <tr
-            class="sue-descriptions-row"
-          >
-            <th
-              class="sue-descriptions-item-label"
-              colspan="1"
-            >
-              <span>
-                Amount
-              </span>
-            </th>
-            <td
-              class="sue-descriptions-item-content"
-              colspan="1"
-            >
-              <span>
-                $80.00
-              </span>
-            </td>
-            <th
-              class="sue-descriptions-item-label"
-              colspan="1"
-            >
-              <span>
-                Discount
-              </span>
-            </th>
-            <td
-              class="sue-descriptions-item-content"
-              colspan="1"
-            >
-              <span>
-                $20.00
-              </span>
-            </td>
-            <th
-              class="sue-descriptions-item-label"
-              colspan="1"
-            >
-              <span>
-                Official
-              </span>
-            </th>
-            <td
-              class="sue-descriptions-item-content"
-              colspan="1"
-            >
-              <span>
-                $60.00
-              </span>
-            </td>
-          </tr>
-          <tr
-            class="sue-descriptions-row"
-          >
-            <th
-              class="sue-descriptions-item-label"
-              colspan="1"
-            >
-              <span>
-                Config Info
-              </span>
-            </th>
-            <td
-              class="sue-descriptions-item-content"
-              colspan="5"
-            >
-              <span>
-                Data disk type: MongoDB
-                <br />
-                Database version: 3.4
-                <br />
-                Package: dds.mongo.mid
-                <br />
-                Storage space: 10 GB
-                <br />
-                Replication factor: 3
-                <br />
-                Region: East China 1
-                <br />
-              </span>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-  <br />
-  <br />
-  <div
-    class="sue-descriptions css-var-test-id"
-  >
-    <div
-      class="sue-descriptions-header"
-    >
-      <div
-        class="sue-descriptions-title"
-      >
-        Custom Size
-      </div>
-      <div
-        class="sue-descriptions-extra"
-      >
-        <button
-          class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-          type="button"
-        >
-          <span>
-            Edit
-          </span>
-        </button>
-      </div>
-    </div>
-    <div
-      class="sue-descriptions-view"
-    >
-      <table>
-        <tbody>
-          <tr
-            class="sue-descriptions-row"
-          >
-            <td
-              class="sue-descriptions-item"
-              colspan="1"
-            >
-              <div
-                class="sue-descriptions-item-container"
-              >
-                <span
-                  class="sue-descriptions-item-label"
-                >
-                  Product
-                </span>
-                <span
-                  class="sue-descriptions-item-content"
-                >
-                  Cloud Database
-                </span>
-              </div>
-            </td>
-            <td
-              class="sue-descriptions-item"
-              colspan="1"
-            >
-              <div
-                class="sue-descriptions-item-container"
-              >
-                <span
-                  class="sue-descriptions-item-label"
-                >
-                  Billing
-                </span>
-                <span
-                  class="sue-descriptions-item-content"
-                >
-                  Prepaid
-                </span>
-              </div>
-            </td>
-            <td
-              class="sue-descriptions-item"
-              colspan="1"
-            >
-              <div
-                class="sue-descriptions-item-container"
-              >
-                <span
-                  class="sue-descriptions-item-label"
-                >
-                  Time
-                </span>
-                <span
-                  class="sue-descriptions-item-content"
-                >
-                  18:00:00
-                </span>
-              </div>
-            </td>
-          </tr>
-          <tr
-            class="sue-descriptions-row"
-          >
-            <td
-              class="sue-descriptions-item"
-              colspan="1"
-            >
-              <div
-                class="sue-descriptions-item-container"
-              >
-                <span
-                  class="sue-descriptions-item-label"
-                >
-                  Amount
-                </span>
-                <span
-                  class="sue-descriptions-item-content"
-                >
-                  $80.00
-                </span>
-              </div>
-            </td>
-            <td
-              class="sue-descriptions-item"
-              colspan="1"
-            >
-              <div
-                class="sue-descriptions-item-container"
-              >
-                <span
-                  class="sue-descriptions-item-label"
-                >
-                  Discount
-                </span>
-                <span
-                  class="sue-descriptions-item-content"
-                >
-                  $20.00
-                </span>
-              </div>
-            </td>
-            <td
-              class="sue-descriptions-item"
-              colspan="1"
-            >
-              <div
-                class="sue-descriptions-item-container"
-              >
-                <span
-                  class="sue-descriptions-item-label"
-                >
-                  Official
-                </span>
-                <span
-                  class="sue-descriptions-item-content"
-                >
-                  $60.00
-                </span>
-              </div>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/descriptions/demo/jsx.tsx correctly 1`] = `
-<div
-  class="sue-descriptions css-var-test-id"
->
-  <div
-    class="sue-descriptions-header"
-  >
-    <div
-      class="sue-descriptions-title"
-    >
-      User Info
-    </div>
-  </div>
-  <div
-    class="sue-descriptions-view"
-  >
-    <table>
-      <tbody>
-        <tr
-          class="sue-descriptions-row"
-        >
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                UserName
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                Zhou Maomao
-              </span>
-            </div>
-          </td>
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Telephone
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                1810000000
-              </span>
-            </div>
-          </td>
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Live
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                Hangzhou, Zhejiang
-              </span>
-            </div>
-          </td>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Remark
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                empty
-              </span>
-            </div>
-          </td>
-          <td
-            class="sue-descriptions-item"
-            colspan="2"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Address
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                No. 18, Wantang Road, Xihu District, Hangzhou, Zhejiang, China
-              </span>
-            </div>
-          </td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</div>
-`;
-
-exports[`renders components/descriptions/demo/padding.tsx correctly 1`] = `
-<div
-  class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
-  style="gap:8px"
->
-  <div
-    style="width:600px;border:1px solid;padding:20px"
-  >
-    <div
-      class="sue-descriptions css-var-test-id"
-    >
-      <div
-        class="sue-descriptions-header"
-      >
-        <div
-          class="sue-descriptions-title"
-        >
-          User Info
-        </div>
-      </div>
-      <div
-        class="sue-descriptions-view"
-      >
-        <table>
-          <tbody>
-            <tr
-              class="sue-descriptions-row"
-            >
-              <td
-                class="sue-descriptions-item"
-                colspan="1"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-label"
-                  >
-                    long
-                  </span>
-                  <span
-                    class="sue-descriptions-item-content"
-                  >
-                    loooooooooooooooooooooooooooooooooooooooooooooooong
-                  </span>
-                </div>
-              </td>
-              <td
-                class="sue-descriptions-item"
-                colspan="1"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-label"
-                  >
-                    long
-                  </span>
-                  <span
-                    class="sue-descriptions-item-content"
-                  >
-                    loooooooooooooooooooooooooooooooooooooooooooooooong
-                  </span>
-                </div>
-              </td>
-            </tr>
-            <tr
-              class="sue-descriptions-row"
-            >
-              <td
-                class="sue-descriptions-item"
-                colspan="1"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-label"
-                  >
-                    long
-                  </span>
-                  <span
-                    class="sue-descriptions-item-content"
-                  >
-                    loooooooooooooooooooooooooooooooooooooooooooooooong
-                  </span>
-                </div>
-              </td>
-              <td
-                class="sue-descriptions-item"
-                colspan="1"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-label"
-                  >
-                    long
-                  </span>
-                  <span
-                    class="sue-descriptions-item-content"
-                  >
-                    loooooooooooooooooooooooooooooooooooooooooooooooong
-                  </span>
-                </div>
-              </td>
-            </tr>
-            <tr
-              class="sue-descriptions-row"
-            >
-              <td
-                class="sue-descriptions-item"
-                colspan="2"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-label"
-                  >
-                    long
-                  </span>
-                  <span
-                    class="sue-descriptions-item-content"
-                  >
-                    loooooooooooooooooooooooooooooooooooooooooooooooong
-                  </span>
-                </div>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-  <div
-    style="width:600px;border:1px solid;padding:20px"
-  >
-    <div
-      class="sue-descriptions css-var-test-id"
-    >
-      <div
-        class="sue-descriptions-header"
-      >
-        <div
-          class="sue-descriptions-title"
-        >
-          User Info
-        </div>
-      </div>
-      <div
-        class="sue-descriptions-view"
-      >
-        <table>
-          <tbody>
-            <tr
-              class="sue-descriptions-row"
-            >
-              <th
-                class="sue-descriptions-item"
-                colspan="1"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-label"
-                  >
-                    long
-                  </span>
-                </div>
-              </th>
-              <th
-                class="sue-descriptions-item"
-                colspan="1"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-label"
-                  >
-                    long
-                  </span>
-                </div>
-              </th>
-            </tr>
-            <tr
-              class="sue-descriptions-row"
-            >
-              <td
-                class="sue-descriptions-item"
-                colspan="1"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-content"
-                  >
-                    loooooooooooooooooooooooooooooooooooooooooooooooong
-                  </span>
-                </div>
-              </td>
-              <td
-                class="sue-descriptions-item"
-                colspan="1"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-content"
-                  >
-                    loooooooooooooooooooooooooooooooooooooooooooooooong
-                  </span>
-                </div>
-              </td>
-            </tr>
-            <tr
-              class="sue-descriptions-row"
-            >
-              <th
-                class="sue-descriptions-item"
-                colspan="1"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-label"
-                  >
-                    long
-                  </span>
-                </div>
-              </th>
-              <th
-                class="sue-descriptions-item"
-                colspan="1"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-label"
-                  >
-                    long
-                  </span>
-                </div>
-              </th>
-            </tr>
-            <tr
-              class="sue-descriptions-row"
-            >
-              <td
-                class="sue-descriptions-item"
-                colspan="1"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-content"
-                  >
-                    loooooooooooooooooooooooooooooooooooooooooooooooong
-                  </span>
-                </div>
-              </td>
-              <td
-                class="sue-descriptions-item"
-                colspan="1"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-content"
-                  >
-                    loooooooooooooooooooooooooooooooooooooooooooooooong
-                  </span>
-                </div>
-              </td>
-            </tr>
-            <tr
-              class="sue-descriptions-row"
-            >
-              <th
-                class="sue-descriptions-item"
-                colspan="2"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-label"
-                  >
-                    long
-                  </span>
-                </div>
-              </th>
-            </tr>
-            <tr
-              class="sue-descriptions-row"
-            >
-              <td
-                class="sue-descriptions-item"
-                colspan="2"
-              >
-                <div
-                  class="sue-descriptions-item-container"
-                >
-                  <span
-                    class="sue-descriptions-item-content"
-                  >
-                    loooooooooooooooooooooooooooooooooooooooooooooooong
-                  </span>
-                </div>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
 exports[`renders components/descriptions/demo/responsive.tsx correctly 1`] = `
 <div
   class="sue-descriptions sue-descriptions-bordered css-var-test-id"
@@ -1434,7 +588,7 @@ exports[`renders components/descriptions/demo/responsive.tsx correctly 1`] = `
           </th>
           <td
             class="sue-descriptions-item-content"
-            colspan="1"
+            colspan="5"
           >
             <span>
               Data disk type: MongoDB
@@ -1444,6 +598,10 @@ exports[`renders components/descriptions/demo/responsive.tsx correctly 1`] = `
               Package: dds.mongo.mid
             </span>
           </td>
+        </tr>
+        <tr
+          class="sue-descriptions-row"
+        >
           <th
             class="sue-descriptions-item-label"
             colspan="1"
@@ -1454,7 +612,7 @@ exports[`renders components/descriptions/demo/responsive.tsx correctly 1`] = `
           </th>
           <td
             class="sue-descriptions-item-content"
-            colspan="3"
+            colspan="5"
           >
             <span>
               CPU: 6 Core 3.5 GHz
@@ -1464,6 +622,232 @@ exports[`renders components/descriptions/demo/responsive.tsx correctly 1`] = `
               Replication factor: 3
               <br />
               Region: East China 1
+            </span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+`;
+
+exports[`renders components/descriptions/demo/sfc.tsx correctly 1`] = `
+<div
+  class="sue-descriptions sue-descriptions-bordered css-var-test-id"
+>
+  <div
+    class="sue-descriptions-header"
+  >
+    <div
+      class="sue-descriptions-title"
+    >
+      User Info
+    </div>
+  </div>
+  <div
+    class="sue-descriptions-view"
+  >
+    <table>
+      <tbody>
+        <tr
+          class="sue-descriptions-row"
+        >
+          <th
+            class="sue-descriptions-item-label"
+            colspan="1"
+          >
+            <span>
+              Product
+            </span>
+          </th>
+          <td
+            class="sue-descriptions-item-content"
+            colspan="1"
+          >
+            <span>
+              Cloud Database
+            </span>
+          </td>
+          <th
+            class="sue-descriptions-item-label"
+            colspan="1"
+          >
+            <span>
+              Billing Mode
+            </span>
+          </th>
+          <td
+            class="sue-descriptions-item-content"
+            colspan="1"
+          >
+            <span>
+              Prepaid
+            </span>
+          </td>
+          <th
+            class="sue-descriptions-item-label"
+            colspan="1"
+          >
+            <span>
+              Automatic Renewal
+            </span>
+          </th>
+          <td
+            class="sue-descriptions-item-content"
+            colspan="1"
+          >
+            <span>
+              YES
+            </span>
+          </td>
+        </tr>
+        <tr
+          class="sue-descriptions-row"
+        >
+          <th
+            class="sue-descriptions-item-label"
+            colspan="1"
+          >
+            <span>
+              Order time
+            </span>
+          </th>
+          <td
+            class="sue-descriptions-item-content"
+            colspan="1"
+          >
+            <span>
+              2018-04-24 18:00:00
+            </span>
+          </td>
+          <th
+            class="sue-descriptions-item-label"
+            colspan="1"
+          >
+            <span>
+              Usage Time
+            </span>
+          </th>
+          <td
+            class="sue-descriptions-item-content"
+            colspan="3"
+          >
+            <span>
+              2019-04-24 18:00:00
+            </span>
+          </td>
+        </tr>
+        <tr
+          class="sue-descriptions-row"
+        >
+          <th
+            class="sue-descriptions-item-label"
+            colspan="1"
+          >
+            <span>
+              Status
+            </span>
+          </th>
+          <td
+            class="sue-descriptions-item-content"
+            colspan="5"
+          >
+            <span>
+              <span
+                class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
+              >
+                <span
+                  class="sue-badge-status-dot sue-badge-status-processing"
+                />
+                <span
+                  class="sue-badge-status-text"
+                >
+                  running
+                </span>
+              </span>
+            </span>
+          </td>
+        </tr>
+        <tr
+          class="sue-descriptions-row"
+        >
+          <th
+            class="sue-descriptions-item-label"
+            colspan="1"
+          >
+            <span>
+              Negotiated Amount
+            </span>
+          </th>
+          <td
+            class="sue-descriptions-item-content"
+            colspan="1"
+          >
+            <span>
+              $80.00
+            </span>
+          </td>
+          <th
+            class="sue-descriptions-item-label"
+            colspan="1"
+          >
+            <span>
+              Discount
+            </span>
+          </th>
+          <td
+            class="sue-descriptions-item-content"
+            colspan="1"
+          >
+            <span>
+              $20.00
+            </span>
+          </td>
+          <th
+            class="sue-descriptions-item-label"
+            colspan="1"
+          >
+            <span>
+              Official Receipts
+            </span>
+          </th>
+          <td
+            class="sue-descriptions-item-content"
+            colspan="1"
+          >
+            <span>
+              $60.00
+            </span>
+          </td>
+        </tr>
+        <tr
+          class="sue-descriptions-row"
+        >
+          <th
+            class="sue-descriptions-item-label"
+            colspan="1"
+          >
+            <span>
+              Config Info
+            </span>
+          </th>
+          <td
+            class="sue-descriptions-item-content"
+            colspan="5"
+          >
+            <span>
+              Data disk type: MongoDB
+              <br />
+              Database version: 3.4
+              <br />
+              Package: dds.mongo.mid
+              <br />
+              Storage space: 10 GB
+              <br />
+              Replication factor: 3
+              <br />
+              Region: East China 1
+              <br />
             </span>
           </td>
         </tr>
@@ -1868,245 +1252,6 @@ exports[`renders components/descriptions/demo/size.tsx correctly 1`] = `
 </div>
 `;
 
-exports[`renders components/descriptions/demo/style.tsx correctly 1`] = `
-Array [
-  <button
-    aria-checked="true"
-    class="sue-switch css-var-test-id sue-switch-checked"
-    role="switch"
-    type="button"
-  >
-    <div
-      class="sue-switch-handle"
-    />
-    <span
-      class="sue-switch-inner"
-    >
-      <span
-        class="sue-switch-inner-checked"
-      >
-        Border
-      </span>
-      <span
-        class="sue-switch-inner-unchecked"
-      >
-        No Border
-      </span>
-    </span>
-  </button>,
-  <div
-    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
-    role="separator"
-  />,
-  <div
-    class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
-    role="radiogroup"
-  >
-    <label
-      class="sue-radio-wrapper sue-radio-wrapper-checked css-var-test-id sue-radio-css-var"
-    >
-      <span
-        class="sue-radio sue-wave-target sue-radio-checked"
-      >
-        <input
-          checked=""
-          class="sue-radio-input"
-          name="test-id"
-          type="radio"
-          value="horizontal"
-        />
-      </span>
-      <span
-        class="sue-radio-label"
-      >
-        horizontal
-      </span>
-    </label>
-    <label
-      class="sue-radio-wrapper css-var-test-id sue-radio-css-var"
-    >
-      <span
-        class="sue-radio sue-wave-target"
-      >
-        <input
-          class="sue-radio-input"
-          name="test-id"
-          type="radio"
-          value="vertical"
-        />
-      </span>
-      <span
-        class="sue-radio-label"
-      >
-        vertical
-      </span>
-    </label>
-  </div>,
-  <div
-    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
-    role="separator"
-  />,
-  <div
-    class="sue-descriptions sue-descriptions-bordered css-var-test-id"
-  >
-    <div
-      class="sue-descriptions-header"
-    >
-      <div
-        class="sue-descriptions-title"
-      >
-        User Info
-      </div>
-    </div>
-    <div
-      class="sue-descriptions-view"
-    >
-      <table>
-        <tbody>
-          <tr
-            class="sue-descriptions-row"
-          >
-            <th
-              class="sue-descriptions-item-label"
-              colspan="1"
-              style="background:red"
-            >
-              <span>
-                Product
-              </span>
-            </th>
-            <td
-              class="sue-descriptions-item-content"
-              colspan="1"
-              style="background:green"
-            >
-              <span>
-                Cloud Database
-              </span>
-            </td>
-            <th
-              class="sue-descriptions-item-label"
-              colspan="1"
-            >
-              <span>
-                Billing Mode
-              </span>
-            </th>
-            <td
-              class="sue-descriptions-item-content"
-              colspan="1"
-            >
-              <span>
-                Prepaid
-              </span>
-            </td>
-            <th
-              class="sue-descriptions-item-label"
-              colspan="1"
-            >
-              <span>
-                Automatic Renewal
-              </span>
-            </th>
-            <td
-              class="sue-descriptions-item-content"
-              colspan="1"
-            >
-              <span>
-                YES
-              </span>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>,
-  <div
-    class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
-    role="separator"
-  />,
-  <div
-    class="sue-descriptions sue-descriptions-bordered css-var-test-id"
-  >
-    <div
-      class="sue-descriptions-header"
-    >
-      <div
-        class="sue-descriptions-title"
-      >
-        Root style
-      </div>
-    </div>
-    <div
-      class="sue-descriptions-view"
-    >
-      <table>
-        <tbody>
-          <tr
-            class="sue-descriptions-row"
-          >
-            <th
-              class="sue-descriptions-item-label"
-              colspan="1"
-              style="background:red"
-            >
-              <span>
-                Product
-              </span>
-            </th>
-            <td
-              class="sue-descriptions-item-content"
-              colspan="1"
-              style="background:green"
-            >
-              <span>
-                Cloud Database
-              </span>
-            </td>
-            <th
-              class="sue-descriptions-item-label"
-              colspan="1"
-              style="background:red"
-            >
-              <span>
-                Billing Mode
-              </span>
-            </th>
-            <td
-              class="sue-descriptions-item-content"
-              colspan="1"
-              style="background:green"
-            >
-              <span>
-                Prepaid
-              </span>
-            </td>
-            <th
-              class="sue-descriptions-item-label"
-              colspan="1"
-              style="background:red;color:orange"
-            >
-              <span>
-                Automatic Renewal
-              </span>
-            </th>
-            <td
-              class="sue-descriptions-item-content"
-              colspan="1"
-              style="background:green;color:blue"
-            >
-              <span>
-                YES
-              </span>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>,
-]
-`;
-
 exports[`renders components/descriptions/demo/style-class.tsx correctly 1`] = `
 <div
   class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
@@ -2134,7 +1279,7 @@ exports[`renders components/descriptions/demo/style-class.tsx correctly 1`] = `
             <th
               class="sue-descriptions-item-label"
               colspan="1"
-              style="color:#000"
+              style="color: rgb(0, 0, 0);"
             >
               <span>
                 Product
@@ -2151,7 +1296,7 @@ exports[`renders components/descriptions/demo/style-class.tsx correctly 1`] = `
             <th
               class="sue-descriptions-item-label"
               colspan="1"
-              style="color:#000"
+              style="color: rgb(0, 0, 0);"
             >
               <span>
                 Billing Mode
@@ -2168,7 +1313,7 @@ exports[`renders components/descriptions/demo/style-class.tsx correctly 1`] = `
             <th
               class="sue-descriptions-item-label"
               colspan="1"
-              style="color:#000"
+              style="color: rgb(0, 0, 0);"
             >
               <span>
                 Automatic Renewal
@@ -2189,7 +1334,7 @@ exports[`renders components/descriptions/demo/style-class.tsx correctly 1`] = `
   </div>
   <div
     class="sue-descriptions acss-ven0qr sue-descriptions-bordered css-var-test-id"
-    style="border-radius:8px;border:1px solid #CDC1FF"
+    style="border-radius: 8px; border: 1px solid rgb(205, 193, 255);"
   >
     <div
       class="sue-descriptions-header"
@@ -2211,7 +1356,7 @@ exports[`renders components/descriptions/demo/style-class.tsx correctly 1`] = `
             <th
               class="sue-descriptions-item-label"
               colspan="1"
-              style="color:#A294F9"
+              style="color: rgb(162, 148, 249);"
             >
               <span>
                 Product
@@ -2228,7 +1373,7 @@ exports[`renders components/descriptions/demo/style-class.tsx correctly 1`] = `
             <th
               class="sue-descriptions-item-label"
               colspan="1"
-              style="color:#A294F9"
+              style="color: rgb(162, 148, 249);"
             >
               <span>
                 Billing Mode
@@ -2245,7 +1390,7 @@ exports[`renders components/descriptions/demo/style-class.tsx correctly 1`] = `
             <th
               class="sue-descriptions-item-label"
               colspan="1"
-              style="color:#A294F9"
+              style="color: rgb(162, 148, 249);"
             >
               <span>
                 Automatic Renewal
@@ -2263,409 +1408,6 @@ exports[`renders components/descriptions/demo/style-class.tsx correctly 1`] = `
         </tbody>
       </table>
     </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/descriptions/demo/text.tsx correctly 1`] = `
-<div
-  class="sue-descriptions css-var-test-id"
->
-  <div
-    class="sue-descriptions-header"
-  >
-    <div
-      class="sue-descriptions-title"
-    >
-      User Info
-    </div>
-  </div>
-  <div
-    class="sue-descriptions-view"
-  >
-    <table>
-      <tbody>
-        <tr
-          class="sue-descriptions-row"
-        >
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Product
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                Cloud Database
-              </span>
-            </div>
-          </td>
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                <div
-                  style="display:flex"
-                >
-                  Billing Mode
-                </div>
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                Prepaid
-              </span>
-            </div>
-          </td>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Automatic Renewal
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                YES
-              </span>
-            </div>
-          </td>
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Order time
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                2018-04-24 18:00:00
-              </span>
-            </div>
-          </td>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
-          <td
-            class="sue-descriptions-item"
-            colspan="2"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Usage Time
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                2019-04-24 18:00:00
-              </span>
-            </div>
-          </td>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
-          <td
-            class="sue-descriptions-item"
-            colspan="2"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Status
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                <span
-                  class="sue-badge sue-badge-status sue-badge-not-a-wrapper css-var-test-id"
-                >
-                  <span
-                    class="sue-badge-status-dot sue-badge-status-processing"
-                  />
-                  <span
-                    class="sue-badge-status-text"
-                  >
-                    Running
-                  </span>
-                </span>
-              </span>
-            </div>
-          </td>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Negotiated Amount
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                $80.00
-              </span>
-            </div>
-          </td>
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Discount
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                $20.00
-              </span>
-            </div>
-          </td>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Official Receipts
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                $60.00
-              </span>
-            </div>
-          </td>
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Config Info
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                Data disk type: MongoDB
-                <br />
-                Database version: 3.4
-                <br />
-                Package: dds.mongo.mid
-                <br />
-                Storage space: 10 GB
-                <br />
-                Replication factor: 3
-                <br />
-                Region: East China 1
-                <br />
-              </span>
-            </div>
-          </td>
-        </tr>
-        <tr
-          class="sue-descriptions-row"
-        >
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Official Receipts
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                $60.00
-              </span>
-            </div>
-          </td>
-          <td
-            class="sue-descriptions-item"
-            colspan="1"
-          >
-            <div
-              class="sue-descriptions-item-container"
-            >
-              <span
-                class="sue-descriptions-item-label"
-              >
-                Config Info
-              </span>
-              <span
-                class="sue-descriptions-item-content"
-              >
-                <div
-                  class="css-var-test-id sue-table-css-var sue-table-wrapper"
-                >
-                  <div
-                    aria-busy="false"
-                    aria-live="polite"
-                    class="sue-spin css-var-test-id"
-                  >
-                    <div
-                      class="sue-spin-container"
-                    >
-                      <div
-                        class="sue-table sue-table-small css-var-test-id sue-table-css-var"
-                      >
-                        <div
-                          class="sue-table-container"
-                        >
-                          <div
-                            class="sue-table-content"
-                          >
-                            <table
-                              style="table-layout:auto"
-                            >
-                              <thead
-                                class="sue-table-thead"
-                              >
-                                <tr>
-                                  <th
-                                    class="sue-table-cell"
-                                    scope="col"
-                                  >
-                                    Name
-                                  </th>
-                                  <th
-                                    class="sue-table-cell"
-                                    scope="col"
-                                  >
-                                    Age
-                                  </th>
-                                  <th
-                                    class="sue-table-cell"
-                                    scope="col"
-                                  >
-                                    Address
-                                  </th>
-                                </tr>
-                              </thead>
-                              <tbody
-                                class="sue-table-tbody"
-                              >
-                                <tr
-                                  class="sue-table-row sue-table-row-level-0"
-                                  data-row-key="1"
-                                >
-                                  <td
-                                    class="sue-table-cell"
-                                  >
-                                    John Brown
-                                  </td>
-                                  <td
-                                    class="sue-table-cell"
-                                  >
-                                    32
-                                  </td>
-                                  <td
-                                    class="sue-table-cell"
-                                  >
-                                    No. 1 Lake Park
-                                  </td>
-                                </tr>
-                                <tr
-                                  class="sue-table-row sue-table-row-level-0"
-                                  data-row-key="2"
-                                >
-                                  <td
-                                    class="sue-table-cell"
-                                  >
-                                    Jim Green
-                                  </td>
-                                  <td
-                                    class="sue-table-cell"
-                                  >
-                                    42
-                                  </td>
-                                  <td
-                                    class="sue-table-cell"
-                                  >
-                                    No. 1 Lake Park
-                                  </td>
-                                </tr>
-                              </tbody>
-                            </table>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </span>
-            </div>
-          </td>
-        </tr>
-      </tbody>
-    </table>
   </div>
 </div>
 `;

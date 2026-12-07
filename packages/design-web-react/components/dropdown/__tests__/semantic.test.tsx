@@ -53,16 +53,16 @@ describe('Dropdown.Semantic', () => {
       itemContent: { color: 'rgb(255, 255, 0)' },
       itemIcon: { fontSize: '20px' },
     };
-    const { container } = render(
+    const { baseElement } = render(
       <Dropdown menu={{ items }} open classNames={testClassNames} styles={testStyles}>
         <button type="button">button</button>
       </Dropdown>,
     );
-    const root = container.querySelector('.sue-dropdown');
-    const item = container.querySelector('.sue-dropdown-menu-item');
-    const itemIcon = container.querySelector('.sue-dropdown-menu-item-icon');
-    const itemContent = container.querySelector('.sue-dropdown-menu-title-content');
-    const itemTitle = container.querySelector('.sue-dropdown-menu-item-group-title');
+    const root = baseElement.querySelector('.sue-dropdown');
+    const item = baseElement.querySelector('.sue-dropdown-menu-item');
+    const itemIcon = baseElement.querySelector('.sue-dropdown-menu-item-icon');
+    const itemContent = baseElement.querySelector('.sue-dropdown-menu-title-content');
+    const itemTitle = baseElement.querySelector('.sue-dropdown-menu-item-group-title');
 
     expect(root).toHaveClass(testClassNames.root);
     expect(root).toHaveStyle(testStyles.root);

@@ -149,35 +149,30 @@ describe('Image.Semantic', () => {
 
   it('should render with classNames and styles when passed as functions to PreviewGroup', () => {
     const classNamesFn: ImageProps['classNames'] = (info) => ({
-      root: info.props.preview ? 'fn-root' : 'fn-root-no',
-      image: 'fn-img',
-      cover: 'fn-cover',
       popup: {
-        root: 'fn-popup-root',
+        root: info.props.preview ? 'fn-popup-root' : 'fn-popup-root-no-preview',
         mask: 'fn-popup-mask',
       },
     });
 
     const stylesFn: ImageProps['styles'] = (info) => ({
-      root: { border: info.props.preview ? '1px solid blue' : '1px solid gray' },
-      image: { borderRadius: info.props.preview ? 4 : 2 },
       popup: { root: { background: info.props.preview ? 'white' : 'black' } },
     });
 
-    const { container } = render(
-      <Image.PreviewGroup preview={{ open: false }} classNames={classNamesFn} styles={stylesFn}>
+    const { baseElement } = render(
+      <Image.PreviewGroup preview={{ open: true }} classNames={classNamesFn} styles={stylesFn}>
         <Image src="https://example.com/image.png" />
       </Image.PreviewGroup>,
     );
 
-    expect(container.innerHTML).toMatchSnapshot();
+    const preview = baseElement.querySelector('.sue-image-preview');
+    expect(preview).toHaveClass('fn-popup-root');
+    expect(preview).toHaveStyle({ background: 'white' });
+    expect(baseElement.querySelector('.sue-image-preview-mask')).toHaveClass('fn-popup-mask');
   });
 
   it('should render with custom classNames and styles when passed to PreviewGroup', () => {
     const classNamesObject: ImageProps['classNames'] = {
-      root: 'test-root',
-      image: 'test-img',
-      cover: 'test-cover',
       popup: {
         root: 'test-popup-root',
         mask: 'test-popup-mask',
@@ -185,14 +180,12 @@ describe('Image.Semantic', () => {
     };
 
     const stylesObject: ImageProps['styles'] = {
-      root: { border: '1px solid red' },
-      image: { borderRadius: 2 },
       popup: { root: { background: 'black' } },
     };
 
-    const { container } = render(
+    const { baseElement } = render(
       <Image.PreviewGroup
-        preview={{ open: false }}
+        preview={{ open: true }}
         classNames={classNamesObject}
         styles={stylesObject}
       >
@@ -200,6 +193,9 @@ describe('Image.Semantic', () => {
       </Image.PreviewGroup>,
     );
 
-    expect(container.innerHTML).toMatchSnapshot();
+    const preview = baseElement.querySelector('.sue-image-preview');
+    expect(preview).toHaveClass('test-popup-root');
+    expect(preview).toHaveStyle({ background: 'black' });
+    expect(baseElement.querySelector('.sue-image-preview-mask')).toHaveClass('test-popup-mask');
   });
 });

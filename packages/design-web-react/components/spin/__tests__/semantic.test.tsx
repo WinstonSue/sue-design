@@ -82,14 +82,14 @@ describe('Spin.Semantic', () => {
       description: { fontSize: '20px' },
     } as const;
 
-    const { container } = render(
+    const { baseElement } = render(
       <Spin spinning fullscreen classNames={classNames} styles={styles} description="Loading" />,
     );
 
-    const root = container.querySelector(`.${classNames.root}`)!;
-    const section = container.querySelector(`.${classNames.section}`)!;
-    const indicator = container.querySelector(`.${classNames.indicator}`)!;
-    const description = container.querySelector(`.${classNames.description}`)!;
+    const root = baseElement.querySelector(`.${classNames.root}`)!;
+    const section = baseElement.querySelector(`.${classNames.section}`)!;
+    const indicator = baseElement.querySelector(`.${classNames.indicator}`)!;
+    const description = baseElement.querySelector(`.${classNames.description}`)!;
 
     expect(root).toHaveClass('sue-spin');
     expect(root).toHaveClass('sue-spin-fullscreen');
@@ -120,7 +120,7 @@ describe('Spin.Semantic', () => {
       description: { fontSize: '20px' },
     });
 
-    const { container, rerender } = render(
+    const { baseElement, container, rerender } = render(
       <Spin spinning size="small" classNames={classNamesFn} styles={stylesFn} />,
     );
     expect(container.querySelector('.fn-root')).toBeTruthy();
@@ -136,10 +136,10 @@ describe('Spin.Semantic', () => {
         description="Loading"
       />,
     );
-    expect(container.querySelector('.fn-root-full')).toBeTruthy();
-    expect(container.querySelector('.fn-section-full')).toBeTruthy();
-    expect(container.querySelector('.fn-desc-full')).toBeTruthy();
-    expect(container.querySelector('.sue-spin-dot')).toHaveStyle({ color: 'rgb(255, 0, 0)' });
+    expect(baseElement.querySelector('.fn-root-full')).toBeTruthy();
+    expect(baseElement.querySelector('.fn-section-full')).toBeTruthy();
+    expect(baseElement.querySelector('.fn-desc-full')).toBeTruthy();
+    expect(baseElement.querySelector('.sue-spin-dot')).toHaveStyle({ color: 'rgb(255, 0, 0)' });
   });
 
   it('classNames.root and styles.root apply on fullscreen spin', () => {
@@ -154,7 +154,7 @@ describe('Spin.Semantic', () => {
       indicator: { color: 'rgb(0, 0, 255)' },
     } as const;
 
-    const { container } = render(
+    const { baseElement } = render(
       <Spin
         spinning
         fullscreen
@@ -164,14 +164,14 @@ describe('Spin.Semantic', () => {
       />,
     );
 
-    const root = container.querySelector('.sue-spin')!;
-    const indicator = container.querySelector(`.${classNames.indicator}`)!;
+    const root = baseElement.querySelector('.sue-spin')!;
+    const indicator = baseElement.querySelector(`.${classNames.indicator}`)!;
 
     expect(root).toHaveClass('custom-root');
     expect(root).toHaveStyle(styles.root);
     expect(root).toHaveClass('sue-spin-fullscreen');
-    expect(container.querySelector('.sue-spin-description')).toHaveClass('custom-description');
-    expect(container.querySelector('.sue-spin-description')).toHaveStyle(styles.description);
+    expect(baseElement.querySelector('.sue-spin-description')).toHaveClass('custom-description');
+    expect(baseElement.querySelector('.sue-spin-description')).toHaveStyle(styles.description);
     expect(indicator).toHaveStyle(styles.indicator);
   });
 });

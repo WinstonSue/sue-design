@@ -14,7 +14,10 @@ export function reactProject(options: {
     root: r('.'),
     plugins: [react()],
     resolve: {
+      mainFields: ['module', 'main'],
       alias: [
+        { find: '@', replacement: r('../../apps/docs-react/src') },
+        { find: /^antd$/, replacement: r('../../apps/docs-react/src/antd-compat.ts') },
         { find: /^@w-sue\/design-web-react$/, replacement: r('components/index.ts') },
         { find: /^@w-sue\/design-web-react\/(.*)$/, replacement: r('components/$1') },
         { find: /^@w-sue\/cssinjs$/, replacement: r('../cssinjs/src/index.ts') },
@@ -22,6 +25,7 @@ export function reactProject(options: {
         { find: /\.(css|less)$/, replacement: 'identity-obj-proxy' },
       ],
     },
+    ssr: { resolve: { mainFields: ['module', 'main'] } },
     test: {
       name: options.name,
       globals: true,
@@ -34,7 +38,9 @@ export function reactProject(options: {
       },
       server: {
         deps: {
-          inline: [/@rc-component/, /rc-/, /@ant-design/],
+          // Vendored Mentions and its CommonJS menu both use the native context.
+          inline: [/^(?!.*\/@rc-component\/mentions\/lib\/).*(?:@rc-component|rc-|@ant-design)/],
+          external: [/@rc-component\/mentions\/lib\//],
         },
       },
     },

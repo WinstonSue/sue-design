@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/cascader/demo/basic.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
@@ -30,25 +30,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -80,25 +78,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -118,25 +114,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -149,7 +143,7 @@ Array [
 exports[`renders components/cascader/demo/basic.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/change-on-select.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
@@ -176,25 +170,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -224,25 +216,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -260,25 +250,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -291,7 +279,7 @@ Array [
 exports[`renders components/cascader/demo/change-on-select.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/component-token.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
@@ -320,25 +308,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -368,25 +354,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -404,25 +388,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -435,7 +417,7 @@ Array [
 exports[`renders components/cascader/demo/component-token.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/custom-dropdown.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
@@ -464,25 +446,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -513,25 +493,23 @@ Array [
               <div
                 class="sue-cascader-menu-item-expand-icon"
               >
-                <span
-                  aria-label="right"
-                  class="sue-icon sue-icon-right"
-                  role="img"
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-chevron-right sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
                 >
-                  <svg
-                    aria-hidden="true"
-                    data-icon="right"
-                    fill="currentColor"
-                    focusable="false"
-                    height="1em"
-                    viewBox="64 64 896 896"
-                    width="1em"
-                  >
-                    <path
-                      d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                    />
-                  </svg>
-                </span>
+                  <path
+                    d="m9 18 6-6-6-6"
+                  />
+                </svg>
               </div>
             </li>
             <li
@@ -549,25 +527,23 @@ Array [
               <div
                 class="sue-cascader-menu-item-expand-icon"
               >
-                <span
-                  aria-label="right"
-                  class="sue-icon sue-icon-right"
-                  role="img"
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-chevron-right sue-icon"
+                  fill="none"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
                 >
-                  <svg
-                    aria-hidden="true"
-                    data-icon="right"
-                    fill="currentColor"
-                    focusable="false"
-                    height="1em"
-                    viewBox="64 64 896 896"
-                    width="1em"
-                  >
-                    <path
-                      d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                    />
-                  </svg>
-                </span>
+                  <path
+                    d="m9 18 6-6-6-6"
+                  />
+                </svg>
               </div>
             </li>
           </ul>
@@ -591,7 +567,7 @@ Array [
 exports[`renders components/cascader/demo/custom-dropdown.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/custom-render.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-allow-clear sue-select-show-arrow"
     style="width: 100%;"
@@ -600,13 +576,16 @@ Array [
       class="sue-select-content sue-select-content-has-value"
     >
       <span>
-        Zhejiang / 
+        Zhejiang
+         / 
       </span>
       <span>
-        Hangzhou / 
+        Hangzhou
+         / 
       </span>
       <span>
-        West Lake (
+        West Lake
+         (
         <a>
           752100
         </a>
@@ -628,49 +607,52 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
     <div
       class="sue-select-clear"
     >
-      <span
-        aria-label="close-circle"
-        class="sue-icon sue-icon-close-circle"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="close-circle"
-          fill="currentColor"
-          fill-rule="evenodd"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -695,30 +677,31 @@ Array [
             <div
               class="sue-cascader-menu-item-content"
             >
-              Zhejiang (zhejiang)
+              Zhejiang
+               (
+              zhejiang
+              )
             </div>
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -731,30 +714,31 @@ Array [
             <div
               class="sue-cascader-menu-item-content"
             >
-              Jiangsu (jiangsu)
+              Jiangsu
+               (
+              jiangsu
+              )
             </div>
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -772,30 +756,31 @@ Array [
             <div
               class="sue-cascader-menu-item-content"
             >
-              Hangzhou (hangzhou)
+              Hangzhou
+               (
+              hangzhou
+              )
             </div>
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -813,7 +798,10 @@ Array [
             <div
               class="sue-cascader-menu-item-content"
             >
-              West Lake (xihu)
+              West Lake
+               (
+              xihu
+              )
             </div>
           </li>
         </ul>
@@ -827,7 +815,8 @@ exports[`renders components/cascader/demo/custom-render.tsx extend context corre
 
 exports[`renders components/cascader/demo/custom-trigger.tsx extend context correctly 1`] = `
 <span>
-  Unselect 
+  Unselect
+   
   <a>
     Change city
   </a>
@@ -858,25 +847,23 @@ exports[`renders components/cascader/demo/custom-trigger.tsx extend context corr
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -894,25 +881,23 @@ exports[`renders components/cascader/demo/custom-trigger.tsx extend context corr
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -925,7 +910,7 @@ exports[`renders components/cascader/demo/custom-trigger.tsx extend context corr
 exports[`renders components/cascader/demo/custom-trigger.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/default-value.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-allow-clear sue-select-show-arrow"
   >
@@ -950,49 +935,52 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
     <div
       class="sue-select-clear"
     >
-      <span
-        aria-label="close-circle"
-        class="sue-icon sue-icon-close-circle"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="close-circle"
-          fill="currentColor"
-          fill-rule="evenodd"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -1022,25 +1010,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -1058,25 +1044,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -1099,25 +1083,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -1148,7 +1130,7 @@ Array [
 exports[`renders components/cascader/demo/default-value.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/disabled-option.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
@@ -1175,25 +1157,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -1223,25 +1203,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -1259,25 +1237,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -1289,102 +1265,8 @@ Array [
 
 exports[`renders components/cascader/demo/disabled-option.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/cascader/demo/ellipsis-debug.tsx extend context correctly 1`] = `
-<div
-  class="sue-cascader-panel css-var-test-id sue-cascader-css-var"
->
-  <div
-    class="sue-cascader-menus"
-  >
-    <ul
-      class="sue-cascader-menu"
-      role="menu"
-    >
-      <li
-        aria-checked="false"
-        aria-label="Zhejiang"
-        class="sue-cascader-menu-item sue-cascader-menu-item-expand"
-        data-path-key="zhejiang"
-        data-title="Zhejiang"
-        role="menuitemcheckbox"
-        title="ZhejiangZhejiangZhejiangZhejiangZhejiangZhejiangZhejiangZhejiangZhejiang"
-      >
-        <div
-          class="sue-cascader-menu-item-content"
-        >
-          ZhejiangZhejiangZhejiangZhejiangZhejiangZhejiangZhejiangZhejiangZhejiang
-        </div>
-        <div
-          class="sue-cascader-menu-item-expand-icon"
-        >
-          <span
-            aria-label="right"
-            class="sue-icon sue-icon-right"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="right"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-              />
-            </svg>
-          </span>
-        </div>
-      </li>
-      <li
-        aria-checked="false"
-        aria-label="Jiangsu"
-        class="sue-cascader-menu-item sue-cascader-menu-item-expand"
-        data-path-key="jiangsu"
-        data-title="Jiangsu"
-        role="menuitemcheckbox"
-        title="JiangsuJiangsuJiangsuJiangsuJiangsuJiangsuJiangsu"
-      >
-        <div
-          class="sue-cascader-menu-item-content"
-        >
-          JiangsuJiangsuJiangsuJiangsuJiangsuJiangsuJiangsu
-        </div>
-        <div
-          class="sue-cascader-menu-item-expand-icon"
-        >
-          <span
-            aria-label="right"
-            class="sue-icon sue-icon-right"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="right"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-              />
-            </svg>
-          </span>
-        </div>
-      </li>
-    </ul>
-  </div>
-</div>
-`;
-
-exports[`renders components/cascader/demo/ellipsis-debug.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/cascader/demo/fields-name.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
@@ -1413,25 +1295,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -1461,25 +1341,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -1497,25 +1375,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -1528,7 +1404,7 @@ Array [
 exports[`renders components/cascader/demo/fields-name.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/hover.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
@@ -1555,25 +1431,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -1603,25 +1477,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -1639,25 +1511,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -1670,7 +1540,7 @@ Array [
 exports[`renders components/cascader/demo/hover.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/lazy.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
@@ -1697,25 +1567,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -1745,25 +1613,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -1781,25 +1647,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -1812,7 +1676,7 @@ Array [
 exports[`renders components/cascader/demo/lazy.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/multiple.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-multiple sue-select-show-arrow"
     style="width: 100%;"
@@ -1851,25 +1715,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -1906,25 +1768,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -1949,25 +1809,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -2033,25 +1891,23 @@ exports[`renders components/cascader/demo/panel.tsx extend context correctly 1`]
           <div
             class="sue-cascader-menu-item-expand-icon"
           >
-            <span
-              aria-label="right"
-              class="sue-icon sue-icon-right"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-right sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="right"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m9 18 6-6-6-6"
+              />
+            </svg>
           </div>
         </li>
         <li
@@ -2069,25 +1925,23 @@ exports[`renders components/cascader/demo/panel.tsx extend context correctly 1`]
           <div
             class="sue-cascader-menu-item-expand-icon"
           >
-            <span
-              aria-label="right"
-              class="sue-icon sue-icon-right"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-right sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="right"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m9 18 6-6-6-6"
+              />
+            </svg>
           </div>
         </li>
       </ul>
@@ -2125,25 +1979,23 @@ exports[`renders components/cascader/demo/panel.tsx extend context correctly 1`]
           <div
             class="sue-cascader-menu-item-expand-icon"
           >
-            <span
-              aria-label="right"
-              class="sue-icon sue-icon-right"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-right sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="right"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m9 18 6-6-6-6"
+              />
+            </svg>
           </div>
         </li>
         <li
@@ -2168,25 +2020,23 @@ exports[`renders components/cascader/demo/panel.tsx extend context correctly 1`]
           <div
             class="sue-cascader-menu-item-expand-icon"
           >
-            <span
-              aria-label="right"
-              class="sue-icon sue-icon-right"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-right sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="right"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                />
-              </svg>
-            </span>
+              <path
+                d="m9 18 6-6-6-6"
+              />
+            </svg>
           </div>
         </li>
       </ul>
@@ -2202,39 +2052,27 @@ exports[`renders components/cascader/demo/panel.tsx extend context correctly 1`]
         class="sue-empty-image"
       >
         <svg
-          height="41"
-          viewBox="0 0 64 41"
-          width="64"
+          aria-hidden="false"
+          aria-label="No data"
+          class="lucide lucide-inbox sue-icon"
+          fill="none"
+          height="40"
+          role="img"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.5"
+          style="width: 40px; height: 40px;"
+          viewBox="0 0 24 24"
+          width="40"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <title>
-            No data
-          </title>
-          <g
-            fill="none"
-            fill-rule="evenodd"
-            transform="translate(0 1)"
-          >
-            <ellipse
-              cx="32"
-              cy="33"
-              fill="#f5f5f5"
-              rx="32"
-              ry="7"
-            />
-            <g
-              fill-rule="nonzero"
-              stroke="#d9d9d9"
-            >
-              <path
-                d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-              />
-              <path
-                d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                fill="#fafafa"
-              />
-            </g>
-          </g>
+          <polyline
+            points="22 12 16 12 14 15 10 15 8 12 2 12"
+          />
+          <path
+            d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+          />
         </svg>
       </div>
       <div
@@ -2250,7 +2088,7 @@ exports[`renders components/cascader/demo/panel.tsx extend context correctly 1`]
 exports[`renders components/cascader/demo/panel.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/placement.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
     role="radiogroup"
@@ -2363,25 +2201,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -2411,25 +2247,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -2447,25 +2281,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -2512,25 +2344,23 @@ exports[`renders components/cascader/demo/render-panel.tsx extend context correc
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
@@ -2560,25 +2390,23 @@ exports[`renders components/cascader/demo/render-panel.tsx extend context correc
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -2596,25 +2424,23 @@ exports[`renders components/cascader/demo/render-panel.tsx extend context correc
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -2627,7 +2453,7 @@ exports[`renders components/cascader/demo/render-panel.tsx extend context correc
 exports[`renders components/cascader/demo/render-panel.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/search.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow sue-select-show-search"
   >
@@ -2655,25 +2481,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -2703,25 +2527,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -2739,25 +2561,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -2770,7 +2590,7 @@ Array [
 exports[`renders components/cascader/demo/search.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/showCheckedStrategy.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-multiple sue-select-allow-clear sue-select-show-arrow"
     style="width: 100%;"
@@ -2816,49 +2636,52 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
     <div
       class="sue-select-clear"
     >
-      <span
-        aria-label="close-circle"
-        class="sue-icon sue-icon-close-circle"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="close-circle"
-          fill="currentColor"
-          fill-rule="evenodd"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -2895,25 +2718,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -2938,25 +2759,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -3010,49 +2829,52 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
     <div
       class="sue-select-clear"
     >
-      <span
-        aria-label="close-circle"
-        class="sue-icon sue-icon-close-circle"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="close-circle"
-          fill="currentColor"
-          fill-rule="evenodd"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -3089,25 +2911,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -3132,25 +2952,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -3163,7 +2981,7 @@ Array [
 exports[`renders components/cascader/demo/showCheckedStrategy.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/size.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-lg sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
@@ -3190,25 +3008,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -3238,25 +3054,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -3274,25 +3088,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -3327,25 +3139,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -3375,25 +3185,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -3411,25 +3219,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -3464,25 +3270,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -3512,25 +3316,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -3548,25 +3350,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -3615,25 +3415,23 @@ exports[`renders components/cascader/demo/status.tsx extend context correctly 1`
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
     <div
@@ -3664,39 +3462,27 @@ exports[`renders components/cascader/demo/status.tsx extend context correctly 1`
                     class="sue-empty-image"
                   >
                     <svg
-                      height="41"
-                      viewBox="0 0 64 41"
-                      width="64"
+                      aria-hidden="false"
+                      aria-label="No data"
+                      class="lucide lucide-inbox sue-icon"
+                      fill="none"
+                      height="40"
+                      role="img"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                      style="width: 40px; height: 40px;"
+                      viewBox="0 0 24 24"
+                      width="40"
                       xmlns="http://www.w3.org/2000/svg"
                     >
-                      <title>
-                        No data
-                      </title>
-                      <g
-                        fill="none"
-                        fill-rule="evenodd"
-                        transform="translate(0 1)"
-                      >
-                        <ellipse
-                          cx="32"
-                          cy="33"
-                          fill="#f5f5f5"
-                          rx="32"
-                          ry="7"
-                        />
-                        <g
-                          fill-rule="nonzero"
-                          stroke="#d9d9d9"
-                        >
-                          <path
-                            d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                          />
-                          <path
-                            d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                            fill="#fafafa"
-                          />
-                        </g>
-                      </g>
+                      <polyline
+                        points="22 12 16 12 14 15 10 15 8 12 2 12"
+                      />
+                      <path
+                        d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+                      />
                     </svg>
                   </div>
                   <div
@@ -3754,25 +3540,23 @@ exports[`renders components/cascader/demo/status.tsx extend context correctly 1`
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
     <div
@@ -3803,39 +3587,27 @@ exports[`renders components/cascader/demo/status.tsx extend context correctly 1`
                     class="sue-empty-image"
                   >
                     <svg
-                      height="41"
-                      viewBox="0 0 64 41"
-                      width="64"
+                      aria-hidden="false"
+                      aria-label="No data"
+                      class="lucide lucide-inbox sue-icon"
+                      fill="none"
+                      height="40"
+                      role="img"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                      style="width: 40px; height: 40px;"
+                      viewBox="0 0 24 24"
+                      width="40"
                       xmlns="http://www.w3.org/2000/svg"
                     >
-                      <title>
-                        No data
-                      </title>
-                      <g
-                        fill="none"
-                        fill-rule="evenodd"
-                        transform="translate(0 1)"
-                      >
-                        <ellipse
-                          cx="32"
-                          cy="33"
-                          fill="#f5f5f5"
-                          rx="32"
-                          ry="7"
-                        />
-                        <g
-                          fill-rule="nonzero"
-                          stroke="#d9d9d9"
-                        >
-                          <path
-                            d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                          />
-                          <path
-                            d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                            fill="#fafafa"
-                          />
-                        </g>
-                      </g>
+                      <polyline
+                        points="22 12 16 12 14 15 10 15 8 12 2 12"
+                      />
+                      <path
+                        d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+                      />
                     </svg>
                   </div>
                   <div
@@ -3861,7 +3633,7 @@ exports[`renders components/cascader/demo/style-class.tsx extend context correct
   class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-medium sue-flex-vertical"
 >
   <div
-    class="sue-select sue-cascader sue-select-outlined acss-rl6otz sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
+    class="sue-select sue-cascader sue-select-outlined acss-qqv389 sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
       class="sue-select-prefix"
@@ -3895,25 +3667,23 @@ exports[`renders components/cascader/demo/style-class.tsx extend context correct
       class="sue-select-suffix"
       style="color: rgb(204, 204, 204);"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
@@ -3943,25 +3713,23 @@ exports[`renders components/cascader/demo/style-class.tsx extend context correct
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -3979,25 +3747,23 @@ exports[`renders components/cascader/demo/style-class.tsx extend context correct
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -4005,7 +3771,7 @@ exports[`renders components/cascader/demo/style-class.tsx extend context correct
     </div>
   </div>
   <div
-    class="sue-select sue-cascader sue-select-filled acss-rl6otz sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
+    class="sue-select sue-cascader sue-select-filled acss-qqv389 sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
     <div
       class="sue-select-prefix"
@@ -4039,25 +3805,23 @@ exports[`renders components/cascader/demo/style-class.tsx extend context correct
       class="sue-select-suffix"
       style="color: rgb(24, 144, 255);"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
@@ -4088,25 +3852,23 @@ exports[`renders components/cascader/demo/style-class.tsx extend context correct
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -4125,25 +3887,23 @@ exports[`renders components/cascader/demo/style-class.tsx extend context correct
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -4156,7 +3916,7 @@ exports[`renders components/cascader/demo/style-class.tsx extend context correct
 exports[`renders components/cascader/demo/style-class.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/cascader/demo/suffix.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-cascader sue-select-outlined sue-select-css-var sue-cascader-css-var css-var-test-id sue-select-single sue-select-show-arrow"
   >
@@ -4185,25 +3945,34 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="smile"
-        class="sue-icon sue-icon-smile"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-face-slightly-smiling lucide-smile"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="smile"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM664 533h-48.1c-4.2 0-7.8 3.2-8.1 7.4C604 589.9 562.5 629 512 629s-92.1-39.1-95.8-88.6c-.3-4.2-3.9-7.4-8.1-7.4H360a8 8 0 00-8 8.4c4.4 84.3 74.5 151.6 160 151.6s155.6-67.3 160-151.6a8 8 0 00-8-8.4z"
-          />
-        </svg>
-      </span>
+        <path
+          d="M15 10V9"
+        />
+        <path
+          d="M16.472 15a6 6 0 01-8.943 0"
+        />
+        <path
+          d="M9 10V9"
+        />
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -4233,25 +4002,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -4269,25 +4036,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -4354,25 +4119,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -4390,25 +4153,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -4445,25 +4206,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -4493,25 +4252,34 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="smile"
-                class="sue-icon sue-icon-smile"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-face-slightly-smiling lucide-smile"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="smile"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM664 533h-48.1c-4.2 0-7.8 3.2-8.1 7.4C604 589.9 562.5 629 512 629s-92.1-39.1-95.8-88.6c-.3-4.2-3.9-7.4-8.1-7.4H360a8 8 0 00-8 8.4c4.4 84.3 74.5 151.6 160 151.6s155.6-67.3 160-151.6a8 8 0 00-8-8.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M15 10V9"
+                />
+                <path
+                  d="M16.472 15a6 6 0 01-8.943 0"
+                />
+                <path
+                  d="M9 10V9"
+                />
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="10"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -4529,25 +4297,34 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="smile"
-                class="sue-icon sue-icon-smile"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-face-slightly-smiling lucide-smile"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="smile"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM664 533h-48.1c-4.2 0-7.8 3.2-8.1 7.4C604 589.9 562.5 629 512 629s-92.1-39.1-95.8-88.6c-.3-4.2-3.9-7.4-8.1-7.4H360a8 8 0 00-8 8.4c4.4 84.3 74.5 151.6 160 151.6s155.6-67.3 160-151.6a8 8 0 00-8-8.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="M15 10V9"
+                />
+                <path
+                  d="M16.472 15a6 6 0 01-8.943 0"
+                />
+                <path
+                  d="M9 10V9"
+                />
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="10"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -4584,25 +4361,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -4665,25 +4440,34 @@ Array [
     <div
       class="sue-select-prefix"
     >
-      <span
-        aria-label="smile"
-        class="sue-icon sue-icon-smile"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-face-slightly-smiling lucide-smile"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="smile"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM664 533h-48.1c-4.2 0-7.8 3.2-8.1 7.4C604 589.9 562.5 629 512 629s-92.1-39.1-95.8-88.6c-.3-4.2-3.9-7.4-8.1-7.4H360a8 8 0 00-8 8.4c4.4 84.3 74.5 151.6 160 151.6s155.6-67.3 160-151.6a8 8 0 00-8-8.4z"
-          />
-        </svg>
-      </span>
+        <path
+          d="M15 10V9"
+        />
+        <path
+          d="M16.472 15a6 6 0 01-8.943 0"
+        />
+        <path
+          d="M9 10V9"
+        />
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+      </svg>
     </div>
     <div
       class="sue-select-content"
@@ -4710,25 +4494,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -4758,25 +4540,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
           <li
@@ -4794,25 +4574,23 @@ Array [
             <div
               class="sue-cascader-menu-item-expand-icon"
             >
-              <span
-                aria-label="right"
-                class="sue-icon sue-icon-right"
-                role="img"
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chevron-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                <svg
-                  aria-hidden="true"
-                  data-icon="right"
-                  fill="currentColor"
-                  focusable="false"
-                  height="1em"
-                  viewBox="64 64 896 896"
-                  width="1em"
-                >
-                  <path
-                    d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                  />
-                </svg>
-              </span>
+                <path
+                  d="m9 18 6-6-6-6"
+                />
+              </svg>
             </div>
           </li>
         </ul>
@@ -4856,25 +4634,23 @@ exports[`renders components/cascader/demo/variant.tsx extend context correctly 1
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
@@ -4905,39 +4681,27 @@ exports[`renders components/cascader/demo/variant.tsx extend context correctly 1
                   class="sue-empty-image"
                 >
                   <svg
-                    height="41"
-                    viewBox="0 0 64 41"
-                    width="64"
+                    aria-hidden="false"
+                    aria-label="No data"
+                    class="lucide lucide-inbox sue-icon"
+                    fill="none"
+                    height="40"
+                    role="img"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    style="width: 40px; height: 40px;"
+                    viewBox="0 0 24 24"
+                    width="40"
                     xmlns="http://www.w3.org/2000/svg"
                   >
-                    <title>
-                      No data
-                    </title>
-                    <g
-                      fill="none"
-                      fill-rule="evenodd"
-                      transform="translate(0 1)"
-                    >
-                      <ellipse
-                        cx="32"
-                        cy="33"
-                        fill="#f5f5f5"
-                        rx="32"
-                        ry="7"
-                      />
-                      <g
-                        fill-rule="nonzero"
-                        stroke="#d9d9d9"
-                      >
-                        <path
-                          d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                        />
-                        <path
-                          d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                          fill="#fafafa"
-                        />
-                      </g>
-                    </g>
+                    <polyline
+                      points="22 12 16 12 14 15 10 15 8 12 2 12"
+                    />
+                    <path
+                      d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+                    />
                   </svg>
                 </div>
                 <div
@@ -4980,25 +4744,23 @@ exports[`renders components/cascader/demo/variant.tsx extend context correctly 1
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
@@ -5029,39 +4791,27 @@ exports[`renders components/cascader/demo/variant.tsx extend context correctly 1
                   class="sue-empty-image"
                 >
                   <svg
-                    height="41"
-                    viewBox="0 0 64 41"
-                    width="64"
+                    aria-hidden="false"
+                    aria-label="No data"
+                    class="lucide lucide-inbox sue-icon"
+                    fill="none"
+                    height="40"
+                    role="img"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    style="width: 40px; height: 40px;"
+                    viewBox="0 0 24 24"
+                    width="40"
                     xmlns="http://www.w3.org/2000/svg"
                   >
-                    <title>
-                      No data
-                    </title>
-                    <g
-                      fill="none"
-                      fill-rule="evenodd"
-                      transform="translate(0 1)"
-                    >
-                      <ellipse
-                        cx="32"
-                        cy="33"
-                        fill="#f5f5f5"
-                        rx="32"
-                        ry="7"
-                      />
-                      <g
-                        fill-rule="nonzero"
-                        stroke="#d9d9d9"
-                      >
-                        <path
-                          d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                        />
-                        <path
-                          d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                          fill="#fafafa"
-                        />
-                      </g>
-                    </g>
+                    <polyline
+                      points="22 12 16 12 14 15 10 15 8 12 2 12"
+                    />
+                    <path
+                      d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+                    />
                   </svg>
                 </div>
                 <div
@@ -5104,25 +4854,23 @@ exports[`renders components/cascader/demo/variant.tsx extend context correctly 1
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
@@ -5153,39 +4901,27 @@ exports[`renders components/cascader/demo/variant.tsx extend context correctly 1
                   class="sue-empty-image"
                 >
                   <svg
-                    height="41"
-                    viewBox="0 0 64 41"
-                    width="64"
+                    aria-hidden="false"
+                    aria-label="No data"
+                    class="lucide lucide-inbox sue-icon"
+                    fill="none"
+                    height="40"
+                    role="img"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    style="width: 40px; height: 40px;"
+                    viewBox="0 0 24 24"
+                    width="40"
                     xmlns="http://www.w3.org/2000/svg"
                   >
-                    <title>
-                      No data
-                    </title>
-                    <g
-                      fill="none"
-                      fill-rule="evenodd"
-                      transform="translate(0 1)"
-                    >
-                      <ellipse
-                        cx="32"
-                        cy="33"
-                        fill="#f5f5f5"
-                        rx="32"
-                        ry="7"
-                      />
-                      <g
-                        fill-rule="nonzero"
-                        stroke="#d9d9d9"
-                      >
-                        <path
-                          d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                        />
-                        <path
-                          d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                          fill="#fafafa"
-                        />
-                      </g>
-                    </g>
+                    <polyline
+                      points="22 12 16 12 14 15 10 15 8 12 2 12"
+                    />
+                    <path
+                      d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+                    />
                   </svg>
                 </div>
                 <div
@@ -5228,25 +4964,23 @@ exports[`renders components/cascader/demo/variant.tsx extend context correctly 1
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
@@ -5277,39 +5011,27 @@ exports[`renders components/cascader/demo/variant.tsx extend context correctly 1
                   class="sue-empty-image"
                 >
                   <svg
-                    height="41"
-                    viewBox="0 0 64 41"
-                    width="64"
+                    aria-hidden="false"
+                    aria-label="No data"
+                    class="lucide lucide-inbox sue-icon"
+                    fill="none"
+                    height="40"
+                    role="img"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    style="width: 40px; height: 40px;"
+                    viewBox="0 0 24 24"
+                    width="40"
                     xmlns="http://www.w3.org/2000/svg"
                   >
-                    <title>
-                      No data
-                    </title>
-                    <g
-                      fill="none"
-                      fill-rule="evenodd"
-                      transform="translate(0 1)"
-                    >
-                      <ellipse
-                        cx="32"
-                        cy="33"
-                        fill="#f5f5f5"
-                        rx="32"
-                        ry="7"
-                      />
-                      <g
-                        fill-rule="nonzero"
-                        stroke="#d9d9d9"
-                      >
-                        <path
-                          d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                        />
-                        <path
-                          d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                          fill="#fafafa"
-                        />
-                      </g>
-                    </g>
+                    <polyline
+                      points="22 12 16 12 14 15 10 15 8 12 2 12"
+                    />
+                    <path
+                      d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+                    />
                   </svg>
                 </div>
                 <div

@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/divider/demo/component-token.tsx extend context correctly 1`] = `
-Array [
+[
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>,
@@ -108,7 +108,7 @@ Array [
 exports[`renders components/divider/demo/component-token.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/divider/demo/customize-style.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-rail"
     role="separator"
@@ -173,7 +173,7 @@ Array [
 exports[`renders components/divider/demo/customize-style.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/divider/demo/horizontal.tsx extend context correctly 1`] = `
-Array [
+[
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>,
@@ -197,7 +197,7 @@ Array [
 exports[`renders components/divider/demo/horizontal.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/divider/demo/plain.tsx extend context correctly 1`] = `
-Array [
+[
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>,
@@ -264,7 +264,7 @@ Array [
 exports[`renders components/divider/demo/plain.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/divider/demo/size.tsx extend context correctly 1`] = `
-Array [
+[
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>,
@@ -294,7 +294,7 @@ Array [
 
 exports[`renders components/divider/demo/size.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/divider/demo/style-class.tsx extend context correctly 1`] = `
+exports[`renders components/divider/demo/style-calss.tsx extend context correctly 1`] = `
 <div>
   <div
     class="sue-divider css-var-test-id sue-divider-horizontal sue-divider-with-text sue-divider-with-text-center demo-divider-root"
@@ -368,10 +368,10 @@ exports[`renders components/divider/demo/style-class.tsx extend context correctl
 </div>
 `;
 
-exports[`renders components/divider/demo/style-class.tsx extend context correctly 2`] = `[]`;
+exports[`renders components/divider/demo/style-calss.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/divider/demo/variant.tsx extend context correctly 1`] = `
-Array [
+[
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>,
@@ -441,14 +441,14 @@ Array [
 exports[`renders components/divider/demo/variant.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/divider/demo/vertical.tsx extend context correctly 1`] = `
-Array [
+[
   Text,
   <div
     class="sue-divider css-var-test-id sue-divider-vertical sue-divider-rail"
     role="separator"
   />,
   <a
-    aria-label="Ant Design component examples"
+    aria-label="Sue Design component examples"
     href="#"
   >
     Link
@@ -458,7 +458,7 @@ Array [
     role="separator"
   />,
   <a
-    aria-label="Ant Design component examples"
+    aria-label="Sue Design component examples"
     href="#"
   >
     Link
@@ -469,7 +469,7 @@ Array [
 exports[`renders components/divider/demo/vertical.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/divider/demo/with-text.tsx extend context correctly 1`] = `
-Array [
+[
   <p>
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonne merninisti licere mihi ista probare, quae sunt a te dicta? Refert tamen, quo modo.
   </p>,

@@ -1,3 +1,9 @@
-import demoTest from '../../../tests/shared/demoTest';
+import demoTest, { rootPropsTest } from '../../../tests/shared/demoTest';
 
-demoTest('image');
+demoTest('image', { testRootProps: false });
+
+rootPropsTest('image', undefined, {
+  afterRender: (container) => {
+    expect(container.querySelector('.sue-image')).toHaveAttribute('id', 'test-id');
+  },
+});

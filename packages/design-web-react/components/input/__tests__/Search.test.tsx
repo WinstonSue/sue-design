@@ -106,12 +106,12 @@ describe('Input.Search', () => {
 
   it('should set custom Button to loading when loading prop is true', () => {
     const onSearch = jest.fn();
-    const { getByLabelText, getByRole } = render(
+    const { getByRole } = render(
       <Search loading enterButton={<Button>ok</Button>} onSearch={onSearch} />,
     );
 
     const button = getByRole('button');
-    expect(getByLabelText('loading')).toBeInTheDocument();
+    expect(button).toHaveClass('sue-btn-loading');
     fireEvent.click(button);
     expect(onSearch).not.toHaveBeenCalled();
   });

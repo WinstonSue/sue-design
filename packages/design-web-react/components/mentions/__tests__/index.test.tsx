@@ -43,11 +43,11 @@ function simulateInput(wrapper: ReturnType<typeof render>, text: string, keyEven
 }
 
 describe('Mentions', () => {
-  beforeAll(() => {
+  beforeEach(() => {
     jest.useFakeTimers();
   });
 
-  afterAll(() => {
+  afterEach(() => {
     jest.useRealTimers();
   });
 
@@ -82,15 +82,17 @@ describe('Mentions', () => {
   it('loading', () => {
     const wrapper = render(<Mentions loading />);
     simulateInput(wrapper, '@');
-    expect(wrapper.container.querySelectorAll('li.sue-mentions-dropdown-menu-item').length).toBe(1);
-    expect(wrapper.container.querySelectorAll('.sue-spin').length).toBeTruthy();
+    const popup = wrapper.baseElement.querySelector('.sue-mentions-dropdown');
+    expect(popup?.querySelectorAll('li.sue-mentions-dropdown-menu-item')).toHaveLength(1);
+    expect(popup?.querySelector('.sue-spin')).toBeInTheDocument();
   });
 
   it('notFoundContent', () => {
     const wrapper = render(<Mentions notFoundContent={<span className="bamboo-light" />} />);
     simulateInput(wrapper, '@');
-    expect(wrapper.container.querySelectorAll('li.sue-mentions-dropdown-menu-item').length).toBe(1);
-    expect(wrapper.container.querySelectorAll('.bamboo-light').length).toBeTruthy();
+    const popup = wrapper.baseElement.querySelector('.sue-mentions-dropdown');
+    expect(popup?.querySelectorAll('li.sue-mentions-dropdown-menu-item')).toHaveLength(1);
+    expect(popup?.querySelector('.bamboo-light')).toBeInTheDocument();
   });
 
   it('allowClear', () => {
@@ -142,14 +144,15 @@ describe('Mentions', () => {
       <Mentions style={{ width: '100%' }} options={defaultOptions} />,
     );
     simulateInput(wrapper, '@');
-    const { container } = wrapper;
-    fireEvent.mouseEnter(container.querySelector('li.sue-mentions-dropdown-menu-item:last-child')!);
+    const { baseElement, container } = wrapper;
+    const popup = baseElement.querySelector('.sue-mentions-dropdown')!;
+    fireEvent.mouseEnter(popup.querySelector('li.sue-mentions-dropdown-menu-item:last-child')!);
     fireEvent.focus(container.querySelector('textarea')!);
     act(() => {
       jest.runAllTimers();
     });
     expect(
-      wrapper.container.querySelector('.sue-mentions-dropdown-menu-item-active')?.textContent,
+      popup.querySelector('.sue-mentions-dropdown-menu-item-active')?.textContent,
     ).toBe('Yesmeck');
   });
 
@@ -189,16 +192,16 @@ describe('Mentions', () => {
         <Mentions styles={styles} classNames={customClassNames} options={defaultOptions} />,
       );
       simulateInput(wrapper, '@');
-      const { container } = wrapper;
+      const { baseElement, container } = wrapper;
+      const popup = baseElement.querySelector('.sue-mentions-dropdown')!;
       fireEvent.mouseEnter(
-        container.querySelector('li.sue-mentions-dropdown-menu-item:last-child')!,
+        popup.querySelector('li.sue-mentions-dropdown-menu-item:last-child')!,
       );
       fireEvent.focus(container.querySelector('textarea')!);
       act(() => {
         jest.runAllTimers();
       });
       const root = container.querySelector('.sue-mentions');
-      const popup = container.querySelector('.sue-mentions-dropdown');
       const textarea = container.querySelector('.rc-textarea');
       expect(root).toHaveClass(customClassNames.root);
       expect(popup).toHaveClass(customClassNames.popup);

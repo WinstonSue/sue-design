@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/tree-select/demo/async.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
     style="width: 100%;"
@@ -31,25 +31,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -81,7 +79,7 @@ Array [
           >
             <div
               class="sue-select-tree-list-holder"
-              style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+              style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
             >
               <div>
                 <div
@@ -104,25 +102,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_close"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-close"
@@ -151,25 +147,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_close"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-close"
@@ -222,7 +216,7 @@ Array [
 exports[`renders components/tree-select/demo/async.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tree-select/demo/basic.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
     style="width: 100%;"
@@ -251,25 +245,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -301,12 +293,14 @@ Array [
           >
             <div
               class="sue-select-tree-list-holder"
-              style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+              style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
             >
-              <div>
+              <div
+                style="height: 320px; position: relative; overflow: hidden;"
+              >
                 <div
                   class="sue-select-tree-list-holder-inner"
-                  style="display: flex; flex-direction: column;"
+                  style="display: flex; flex-direction: column; transform: translateY(0px); margin-left: 0px; position: absolute; left: 0px; right: 0px; top: 0px;"
                 >
                   <div
                     aria-disabled="false"
@@ -324,25 +318,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -375,25 +367,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -624,25 +614,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -695,6 +683,15 @@ Array [
                 </div>
               </div>
             </div>
+            <div
+              class="sue-select-tree-list-scrollbar sue-select-tree-list-scrollbar-vertical sue-select-tree-list-scrollbar-visible"
+              style="position: absolute; width: 8px; top: 0px; bottom: 0px; right: 0px;"
+            >
+              <div
+                class="sue-select-tree-list-scrollbar-thumb"
+                style="position: absolute; border-radius: 99px; background: var(--rc-virtual-list-scrollbar-bg, rgba(0, 0, 0, 0.5)); cursor: pointer; user-select: none; width: 100%; height: 204px; top: 0px;"
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -706,7 +703,7 @@ Array [
 exports[`renders components/tree-select/demo/basic.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tree-select/demo/checkable.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-multiple sue-select-show-arrow"
     style="width: 100%;"
@@ -733,26 +730,26 @@ Array [
             style="user-select: none;"
             unselectable="on"
           >
-            <span
-              aria-label="close"
-              class="sue-icon sue-icon-close"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-x sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="close"
-                fill="currentColor"
-                fill-rule="evenodd"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M18 6 6 18"
+              />
+              <path
+                d="m6 6 12 12"
+              />
+            </svg>
           </span>
         </span>
       </div>
@@ -778,25 +775,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -828,7 +823,7 @@ Array [
           >
             <div
               class="sue-select-tree-list-holder"
-              style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+              style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
             >
               <div>
                 <div
@@ -852,25 +847,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_close"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       aria-checked="true"
@@ -910,25 +903,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_close"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       aria-checked="false"
@@ -965,7 +956,7 @@ Array [
 exports[`renders components/tree-select/demo/checkable.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tree-select/demo/maxCount.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-multiple sue-select-show-arrow"
     style="width: 100%;"
@@ -992,26 +983,26 @@ Array [
             style="user-select: none;"
             unselectable="on"
           >
-            <span
-              aria-label="close"
-              class="sue-icon sue-icon-close"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-x sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="close"
-                fill="currentColor"
-                fill-rule="evenodd"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-                />
-              </svg>
-            </span>
+              <path
+                d="M18 6 6 18"
+              />
+              <path
+                d="m6 6 12 12"
+              />
+            </svg>
           </span>
         </span>
       </div>
@@ -1038,27 +1029,27 @@ Array [
       class="sue-select-suffix"
     >
       <span>
-        1 / 3
+        1
+         / 
+        3
       </span>
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -1090,7 +1081,7 @@ Array [
           >
             <div
               class="sue-select-tree-list-holder"
-              style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+              style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
             >
               <div>
                 <div
@@ -1114,25 +1105,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_close"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       aria-checked="mixed"
@@ -1172,25 +1161,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_close"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       aria-checked="false"
@@ -1227,7 +1214,7 @@ Array [
 exports[`renders components/tree-select/demo/maxCount.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tree-select/demo/maxCountNoEffect.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-multiple sue-select-show-arrow"
     style="width: 100%;"
@@ -1269,27 +1256,27 @@ Array [
       class="sue-select-suffix"
     >
       <span>
-        0 / 2
+        0
+         / 
+        2
       </span>
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -1321,7 +1308,7 @@ Array [
           >
             <div
               class="sue-select-tree-list-holder"
-              style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+              style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
             >
               <div>
                 <div
@@ -1345,25 +1332,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_close"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       aria-checked="false"
@@ -1403,25 +1388,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_close"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       aria-checked="false"
@@ -1458,7 +1441,7 @@ Array [
 exports[`renders components/tree-select/demo/maxCountNoEffect.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tree-select/demo/multiple.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-multiple sue-select-show-arrow sue-select-show-search"
     style="width: 100%;"
@@ -1498,25 +1481,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -1548,7 +1529,7 @@ Array [
           >
             <div
               class="sue-select-tree-list-holder"
-              style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+              style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
             >
               <div>
                 <div
@@ -1571,25 +1552,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -1622,25 +1601,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -1739,25 +1716,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -1821,7 +1796,7 @@ Array [
 exports[`renders components/tree-select/demo/multiple.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tree-select/demo/placement.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-radio-group sue-radio-group-outline css-var-test-id sue-radio-css-var"
     role="radiogroup"
@@ -1933,25 +1908,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -2006,25 +1979,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -2057,25 +2028,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -2174,25 +2143,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -2255,180 +2222,6 @@ Array [
 
 exports[`renders components/tree-select/demo/placement.tsx extend context correctly 2`] = `[]`;
 
-exports[`renders components/tree-select/demo/render-panel.tsx extend context correctly 1`] = `
-<div
-  style="padding-bottom: 0px; position: relative; min-width: 0;"
->
-  <div
-    class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow sue-select-open"
-    style="width: 100%; margin: 0px;"
-  >
-    <div
-      class="sue-select-content sue-select-content-has-value"
-      title="lucy"
-    >
-      lucy
-      <input
-        aria-autocomplete="list"
-        aria-controls="test-id_list"
-        aria-expanded="true"
-        aria-haspopup="listbox"
-        aria-owns="test-id_list"
-        autocomplete="new-password"
-        class="sue-select-input"
-        id="test-id"
-        readonly=""
-        role="combobox"
-        type="text"
-        value=""
-      />
-    </div>
-    <div
-      class="sue-select-suffix"
-    >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
-      >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
-    </div>
-  </div>
-  <div
-    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up sue-tree-select-dropdown css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-dropdown-placement-bottomLeft"
-    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-  >
-    <div>
-      <div>
-        <div
-          class="sue-select-tree"
-        >
-          <div
-            aria-hidden="true"
-            class="sue-select-tree-treenode"
-            style="position: absolute; pointer-events: none; visibility: hidden; height: 0px; overflow: hidden; border: 0px; padding: 0px;"
-          >
-            <div
-              class="sue-select-tree-indent"
-            >
-              <div
-                class="sue-select-tree-indent-unit"
-              />
-            </div>
-          </div>
-          <div
-            class="sue-select-tree-list"
-            role="tree"
-            style="position: relative;"
-          >
-            <div
-              class="sue-select-tree-list-holder"
-              style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
-            >
-              <div>
-                <div
-                  class="sue-select-tree-list-holder-inner"
-                  style="display: flex; flex-direction: column;"
-                >
-                  <div
-                    aria-disabled="false"
-                    aria-expanded="false"
-                    aria-selected="false"
-                    class="sue-select-tree-treenode sue-select-tree-treenode-switcher-close"
-                    draggable="false"
-                    id="test-id-0-0"
-                    role="treeitem"
-                  >
-                    <span
-                      aria-hidden="true"
-                      class="sue-select-tree-indent"
-                    />
-                    <span
-                      class="sue-select-tree-switcher sue-select-tree-switcher_close"
-                    >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
-                      >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
-                    </span>
-                    <span
-                      class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-close"
-                      title="Node1"
-                    >
-                      <span
-                        class="sue-select-tree-title"
-                      >
-                        Node1
-                      </span>
-                    </span>
-                  </div>
-                  <div
-                    aria-disabled="false"
-                    aria-selected="false"
-                    class="sue-select-tree-treenode sue-select-tree-treenode-switcher-close sue-select-tree-treenode-leaf-last sue-select-tree-treenode-leaf"
-                    draggable="false"
-                    id="test-id-0-1"
-                    role="treeitem"
-                  >
-                    <span
-                      aria-hidden="true"
-                      class="sue-select-tree-indent"
-                    />
-                    <span
-                      class="sue-select-tree-switcher sue-select-tree-switcher-noop"
-                    />
-                    <span
-                      class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-normal"
-                      title="Node2"
-                    >
-                      <span
-                        class="sue-select-tree-title"
-                      >
-                        Node2
-                      </span>
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/tree-select/demo/render-panel.tsx extend context correctly 2`] = `[]`;
-
 exports[`renders components/tree-select/demo/status.tsx extend context correctly 1`] = `
 <div
   class="sue-space sue-space-vertical sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
@@ -2466,25 +2259,23 @@ exports[`renders components/tree-select/demo/status.tsx extend context correctly
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
     <div
@@ -2503,39 +2294,27 @@ exports[`renders components/tree-select/demo/status.tsx extend context correctly
               class="sue-empty-image"
             >
               <svg
-                height="41"
-                viewBox="0 0 64 41"
-                width="64"
+                aria-hidden="false"
+                aria-label="No data"
+                class="lucide lucide-inbox sue-icon"
+                fill="none"
+                height="40"
+                role="img"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                style="width: 40px; height: 40px;"
+                viewBox="0 0 24 24"
+                width="40"
                 xmlns="http://www.w3.org/2000/svg"
               >
-                <title>
-                  No data
-                </title>
-                <g
-                  fill="none"
-                  fill-rule="evenodd"
-                  transform="translate(0 1)"
-                >
-                  <ellipse
-                    cx="32"
-                    cy="33"
-                    fill="#f5f5f5"
-                    rx="32"
-                    ry="7"
-                  />
-                  <g
-                    fill-rule="nonzero"
-                    stroke="#d9d9d9"
-                  >
-                    <path
-                      d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                    />
-                    <path
-                      d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                      fill="#fafafa"
-                    />
-                  </g>
-                </g>
+                <polyline
+                  points="22 12 16 12 14 15 10 15 8 12 2 12"
+                />
+                <path
+                  d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+                />
               </svg>
             </div>
             <div
@@ -2591,25 +2370,23 @@ exports[`renders components/tree-select/demo/status.tsx extend context correctly
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
     <div
@@ -2628,39 +2405,27 @@ exports[`renders components/tree-select/demo/status.tsx extend context correctly
               class="sue-empty-image"
             >
               <svg
-                height="41"
-                viewBox="0 0 64 41"
-                width="64"
+                aria-hidden="false"
+                aria-label="No data"
+                class="lucide lucide-inbox sue-icon"
+                fill="none"
+                height="40"
+                role="img"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                style="width: 40px; height: 40px;"
+                viewBox="0 0 24 24"
+                width="40"
                 xmlns="http://www.w3.org/2000/svg"
               >
-                <title>
-                  No data
-                </title>
-                <g
-                  fill="none"
-                  fill-rule="evenodd"
-                  transform="translate(0 1)"
-                >
-                  <ellipse
-                    cx="32"
-                    cy="33"
-                    fill="#f5f5f5"
-                    rx="32"
-                    ry="7"
-                  />
-                  <g
-                    fill-rule="nonzero"
-                    stroke="#d9d9d9"
-                  >
-                    <path
-                      d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                    />
-                    <path
-                      d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                      fill="#fafafa"
-                    />
-                  </g>
-                </g>
+                <polyline
+                  points="22 12 16 12 14 15 10 15 8 12 2 12"
+                />
+                <path
+                  d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+                />
               </svg>
             </div>
             <div
@@ -2683,7 +2448,7 @@ exports[`renders components/tree-select/demo/style-class.tsx extend context corr
   class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-gap-large sue-flex-vertical"
 >
   <div
-    class="sue-select sue-tree-select sue-select-outlined acss-aylixc css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
+    class="sue-select sue-tree-select sue-select-outlined acss-15xpa4c css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
   >
     <div
       class="sue-select-content"
@@ -2712,29 +2477,27 @@ exports[`renders components/tree-select/demo/style-class.tsx extend context corr
       class="sue-select-suffix"
       style="color: rgb(24, 144, 255);"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
-    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up sue-tree-select-dropdown acss-aylixc css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up sue-tree-select-dropdown acss-15xpa4c css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; border: 1px solid rgb(24, 144, 255);"
   >
     <div>
@@ -2762,7 +2525,7 @@ exports[`renders components/tree-select/demo/style-class.tsx extend context corr
           >
             <div
               class="sue-select-tree-list-holder"
-              style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+              style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
             >
               <div>
                 <div
@@ -2785,25 +2548,23 @@ exports[`renders components/tree-select/demo/style-class.tsx extend context corr
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_close"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-close"
@@ -2825,7 +2586,7 @@ exports[`renders components/tree-select/demo/style-class.tsx extend context corr
     </div>
   </div>
   <div
-    class="sue-select sue-tree-select sue-select-outlined acss-aylixc css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
+    class="sue-select sue-tree-select sue-select-outlined acss-15xpa4c css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
   >
     <div
       class="sue-select-content"
@@ -2853,29 +2614,27 @@ exports[`renders components/tree-select/demo/style-class.tsx extend context corr
       class="sue-select-suffix"
       style="color: rgb(114, 46, 209);"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
-    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up sue-tree-select-dropdown acss-aylixc css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-dropdown-placement-bottomLeft"
+    class="sue-select-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up sue-tree-select-dropdown acss-15xpa4c css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-dropdown-placement-bottomLeft"
     style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
   >
     <div>
@@ -2903,7 +2662,7 @@ exports[`renders components/tree-select/demo/style-class.tsx extend context corr
           >
             <div
               class="sue-select-tree-list-holder"
-              style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+              style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
             >
               <div>
                 <div
@@ -2927,25 +2686,23 @@ exports[`renders components/tree-select/demo/style-class.tsx extend context corr
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_close"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-close"
@@ -2972,7 +2729,7 @@ exports[`renders components/tree-select/demo/style-class.tsx extend context corr
 exports[`renders components/tree-select/demo/style-class.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tree-select/demo/suffix.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow sue-select-show-search"
     style="width: 100%;"
@@ -3001,25 +2758,34 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="smile"
-        class="sue-icon sue-icon-smile"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-face-slightly-smiling lucide-smile"
+        fill="none"
+        height="24"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="smile"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM664 533h-48.1c-4.2 0-7.8 3.2-8.1 7.4C604 589.9 562.5 629 512 629s-92.1-39.1-95.8-88.6c-.3-4.2-3.9-7.4-8.1-7.4H360a8 8 0 00-8 8.4c4.4 84.3 74.5 151.6 160 151.6s155.6-67.3 160-151.6a8 8 0 00-8-8.4z"
-          />
-        </svg>
-      </span>
+        <path
+          d="M15 10V9"
+        />
+        <path
+          d="M16.472 15a6 6 0 01-8.943 0"
+        />
+        <path
+          d="M9 10V9"
+        />
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -3051,7 +2817,7 @@ Array [
           >
             <div
               class="sue-select-tree-list-holder"
-              style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+              style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
             >
               <div>
                 <div
@@ -3074,25 +2840,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -3125,25 +2889,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -3242,25 +3004,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -3353,25 +3113,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -3403,7 +3161,7 @@ Array [
           >
             <div
               class="sue-select-tree-list-holder"
-              style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+              style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
             >
               <div>
                 <div
@@ -3426,25 +3184,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -3477,25 +3233,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -3594,25 +3348,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -3676,7 +3428,7 @@ Array [
 exports[`renders components/tree-select/demo/suffix.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/tree-select/demo/treeData.tsx extend context correctly 1`] = `
-Array [
+[
   <div
     class="sue-select sue-tree-select sue-select-outlined css-var-test-id sue-select-css-var sue-tree-select-css-var sue-select-single sue-select-show-arrow"
     style="width: 100%;"
@@ -3706,25 +3458,23 @@ Array [
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>,
   <div
@@ -3756,7 +3506,7 @@ Array [
           >
             <div
               class="sue-select-tree-list-holder"
-              style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+              style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
             >
               <div>
                 <div
@@ -3779,25 +3529,23 @@ Array [
                     <span
                       class="sue-select-tree-switcher sue-select-tree-switcher_open"
                     >
-                      <span
-                        aria-label="caret-down"
-                        class="sue-icon sue-icon-caret-down sue-select-tree-switcher-icon"
-                        role="img"
+                      <svg
+                        aria-hidden="true"
+                        class="lucide lucide-chevron-down sue-icon sue-select-tree-switcher-icon"
+                        fill="none"
+                        height="1em"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        viewBox="0 0 24 24"
+                        width="1em"
+                        xmlns="http://www.w3.org/2000/svg"
                       >
-                        <svg
-                          aria-hidden="true"
-                          data-icon="caret-down"
-                          fill="currentColor"
-                          focusable="false"
-                          height="1em"
-                          viewBox="0 0 1024 1024"
-                          width="1em"
-                        >
-                          <path
-                            d="M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35z"
-                          />
-                        </svg>
-                      </span>
+                        <path
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
                     </span>
                     <span
                       class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-open"
@@ -4027,25 +3775,23 @@ exports[`renders components/tree-select/demo/treeLine.tsx extend context correct
       <div
         class="sue-select-suffix"
       >
-        <span
-          aria-label="down"
-          class="sue-icon sue-icon-down"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-down sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="down"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-            />
-          </svg>
-        </span>
+          <path
+            d="m6 9 6 6 6-6"
+          />
+        </svg>
       </div>
     </div>
     <div
@@ -4077,7 +3823,7 @@ exports[`renders components/tree-select/demo/treeLine.tsx extend context correct
             >
               <div
                 class="sue-select-tree-list-holder"
-                style="max-height: 256px; overflow-y: auto; overflow-anchor: none;"
+                style="max-height: 256px; overflow-y: hidden; overflow-anchor: none;"
               >
                 <div>
                   <div
@@ -4100,28 +3846,33 @@ exports[`renders components/tree-select/demo/treeLine.tsx extend context correct
                       <span
                         class="sue-select-tree-switcher sue-select-tree-switcher_close"
                       >
-                        <span
-                          aria-label="plus-square"
-                          class="sue-icon sue-icon-plus-square sue-select-tree-switcher-line-icon"
-                          role="img"
+                        <svg
+                          aria-hidden="true"
+                          class="lucide lucide-square-plus lucide-plus-square sue-icon sue-select-tree-switcher-line-icon"
+                          fill="none"
+                          height="1em"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          viewBox="0 0 24 24"
+                          width="1em"
+                          xmlns="http://www.w3.org/2000/svg"
                         >
-                          <svg
-                            aria-hidden="true"
-                            data-icon="plus-square"
-                            fill="currentColor"
-                            focusable="false"
-                            height="1em"
-                            viewBox="64 64 896 896"
-                            width="1em"
-                          >
-                            <path
-                              d="M328 544h152v152c0 4.4 3.6 8 8 8h48c4.4 0 8-3.6 8-8V544h152c4.4 0 8-3.6 8-8v-48c0-4.4-3.6-8-8-8H544V328c0-4.4-3.6-8-8-8h-48c-4.4 0-8 3.6-8 8v152H328c-4.4 0-8 3.6-8 8v48c0 4.4 3.6 8 8 8z"
-                            />
-                            <path
-                              d="M880 112H144c-17.7 0-32 14.3-32 32v736c0 17.7 14.3 32 32 32h736c17.7 0 32-14.3 32-32V144c0-17.7-14.3-32-32-32zm-40 728H184V184h656v656z"
-                            />
-                          </svg>
-                        </span>
+                          <rect
+                            height="18"
+                            rx="2"
+                            width="18"
+                            x="3"
+                            y="3"
+                          />
+                          <path
+                            d="M8 12h8"
+                          />
+                          <path
+                            d="M12 8v8"
+                          />
+                        </svg>
                       </span>
                       <span
                         class="sue-select-tree-node-content-wrapper sue-select-tree-node-content-wrapper-close"
@@ -4181,25 +3932,23 @@ exports[`renders components/tree-select/demo/variant.tsx extend context correctl
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
@@ -4218,39 +3967,27 @@ exports[`renders components/tree-select/demo/variant.tsx extend context correctl
             class="sue-empty-image"
           >
             <svg
-              height="41"
-              viewBox="0 0 64 41"
-              width="64"
+              aria-hidden="false"
+              aria-label="No data"
+              class="lucide lucide-inbox sue-icon"
+              fill="none"
+              height="40"
+              role="img"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              style="width: 40px; height: 40px;"
+              viewBox="0 0 24 24"
+              width="40"
               xmlns="http://www.w3.org/2000/svg"
             >
-              <title>
-                No data
-              </title>
-              <g
-                fill="none"
-                fill-rule="evenodd"
-                transform="translate(0 1)"
-              >
-                <ellipse
-                  cx="32"
-                  cy="33"
-                  fill="#f5f5f5"
-                  rx="32"
-                  ry="7"
-                />
-                <g
-                  fill-rule="nonzero"
-                  stroke="#d9d9d9"
-                >
-                  <path
-                    d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                  />
-                  <path
-                    d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                    fill="#fafafa"
-                  />
-                </g>
-              </g>
+              <polyline
+                points="22 12 16 12 14 15 10 15 8 12 2 12"
+              />
+              <path
+                d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+              />
             </svg>
           </div>
           <div
@@ -4291,25 +4028,23 @@ exports[`renders components/tree-select/demo/variant.tsx extend context correctl
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
@@ -4328,39 +4063,27 @@ exports[`renders components/tree-select/demo/variant.tsx extend context correctl
             class="sue-empty-image"
           >
             <svg
-              height="41"
-              viewBox="0 0 64 41"
-              width="64"
+              aria-hidden="false"
+              aria-label="No data"
+              class="lucide lucide-inbox sue-icon"
+              fill="none"
+              height="40"
+              role="img"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              style="width: 40px; height: 40px;"
+              viewBox="0 0 24 24"
+              width="40"
               xmlns="http://www.w3.org/2000/svg"
             >
-              <title>
-                No data
-              </title>
-              <g
-                fill="none"
-                fill-rule="evenodd"
-                transform="translate(0 1)"
-              >
-                <ellipse
-                  cx="32"
-                  cy="33"
-                  fill="#f5f5f5"
-                  rx="32"
-                  ry="7"
-                />
-                <g
-                  fill-rule="nonzero"
-                  stroke="#d9d9d9"
-                >
-                  <path
-                    d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                  />
-                  <path
-                    d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                    fill="#fafafa"
-                  />
-                </g>
-              </g>
+              <polyline
+                points="22 12 16 12 14 15 10 15 8 12 2 12"
+              />
+              <path
+                d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+              />
             </svg>
           </div>
           <div
@@ -4401,25 +4124,23 @@ exports[`renders components/tree-select/demo/variant.tsx extend context correctl
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
@@ -4438,39 +4159,27 @@ exports[`renders components/tree-select/demo/variant.tsx extend context correctl
             class="sue-empty-image"
           >
             <svg
-              height="41"
-              viewBox="0 0 64 41"
-              width="64"
+              aria-hidden="false"
+              aria-label="No data"
+              class="lucide lucide-inbox sue-icon"
+              fill="none"
+              height="40"
+              role="img"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              style="width: 40px; height: 40px;"
+              viewBox="0 0 24 24"
+              width="40"
               xmlns="http://www.w3.org/2000/svg"
             >
-              <title>
-                No data
-              </title>
-              <g
-                fill="none"
-                fill-rule="evenodd"
-                transform="translate(0 1)"
-              >
-                <ellipse
-                  cx="32"
-                  cy="33"
-                  fill="#f5f5f5"
-                  rx="32"
-                  ry="7"
-                />
-                <g
-                  fill-rule="nonzero"
-                  stroke="#d9d9d9"
-                >
-                  <path
-                    d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                  />
-                  <path
-                    d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                    fill="#fafafa"
-                  />
-                </g>
-              </g>
+              <polyline
+                points="22 12 16 12 14 15 10 15 8 12 2 12"
+              />
+              <path
+                d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+              />
             </svg>
           </div>
           <div
@@ -4511,25 +4220,23 @@ exports[`renders components/tree-select/demo/variant.tsx extend context correctl
     <div
       class="sue-select-suffix"
     >
-      <span
-        aria-label="down"
-        class="sue-icon sue-icon-down"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-chevron-down sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="down"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-          />
-        </svg>
-      </span>
+        <path
+          d="m6 9 6 6 6-6"
+        />
+      </svg>
     </div>
   </div>
   <div
@@ -4548,39 +4255,27 @@ exports[`renders components/tree-select/demo/variant.tsx extend context correctl
             class="sue-empty-image"
           >
             <svg
-              height="41"
-              viewBox="0 0 64 41"
-              width="64"
+              aria-hidden="false"
+              aria-label="No data"
+              class="lucide lucide-inbox sue-icon"
+              fill="none"
+              height="40"
+              role="img"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              style="width: 40px; height: 40px;"
+              viewBox="0 0 24 24"
+              width="40"
               xmlns="http://www.w3.org/2000/svg"
             >
-              <title>
-                No data
-              </title>
-              <g
-                fill="none"
-                fill-rule="evenodd"
-                transform="translate(0 1)"
-              >
-                <ellipse
-                  cx="32"
-                  cy="33"
-                  fill="#f5f5f5"
-                  rx="32"
-                  ry="7"
-                />
-                <g
-                  fill-rule="nonzero"
-                  stroke="#d9d9d9"
-                >
-                  <path
-                    d="M55 12.8 44.9 1.3Q44 0 42.9 0H21.1q-1.2 0-2 1.3L9 12.8V22h46z"
-                  />
-                  <path
-                    d="M41.6 16c0-1.7 1-3 2.2-3H55v18.1c0 2.2-1.3 3.9-3 3.9H12c-1.7 0-3-1.7-3-3.9V13h11.2c1.2 0 2.2 1.3 2.2 3s1 2.9 2.2 2.9h14.8c1.2 0 2.2-1.4 2.2-3"
-                    fill="#fafafa"
-                  />
-                </g>
-              </g>
+              <polyline
+                points="22 12 16 12 14 15 10 15 8 12 2 12"
+              />
+              <path
+                d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+              />
             </svg>
           </div>
           <div

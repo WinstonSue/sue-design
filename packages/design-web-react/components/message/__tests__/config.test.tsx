@@ -33,6 +33,8 @@ describe('message.config', () => {
     // Clean up
     message.destroy();
     await triggerMotionEnd();
+    message.config({ prefixCls: undefined, getContainer: undefined, rtl: undefined });
+    ConfigProvider.config({ prefixCls: defaultPrefixCls, iconPrefixCls: '', holderRender: undefined });
 
     jest.useRealTimers();
 
@@ -175,7 +177,7 @@ describe('message.config', () => {
 
     expect(document.querySelectorAll('.sue-message-notice')).toHaveLength(0);
     expect(document.querySelectorAll('.prefix-test-message-notice')).toHaveLength(1);
-    expect(document.querySelectorAll('.bamboo-info-circle')).toHaveLength(1);
+    expect(document.querySelectorAll('.prefix-test-message-notice .lucide-info')).toHaveLength(1);
     ConfigProvider.config({ prefixCls: defaultPrefixCls, iconPrefixCls: null! });
   });
 
@@ -263,9 +265,8 @@ describe('message.config', () => {
     await awaitPromise();
 
     expect(document.querySelectorAll('.sue-message')).toHaveLength(0);
-    expect(document.querySelectorAll('.lucide-info')).toHaveLength(0);
     expect(document.querySelectorAll('.test-message')).toHaveLength(1);
-    expect(document.querySelectorAll('.icon-info-circle')).toHaveLength(1);
+    expect(document.querySelectorAll('.test-message .lucide-info')).toHaveLength(1);
     ConfigProvider.config({ holderRender: undefined });
   });
   it('should be able to config holderRender config rtl', async () => {

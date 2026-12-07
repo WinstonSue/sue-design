@@ -89,6 +89,7 @@ const Descriptions: React.FC<DescriptionsProps> & CompoundedComponent = (props) 
     size: customizeSize,
     styles,
     items,
+    children,
     classNames,
     ...restProps
   } = props;
@@ -117,7 +118,7 @@ const Descriptions: React.FC<DescriptionsProps> & CompoundedComponent = (props) 
   }, [screens, column]);
 
   // Items with responsive
-  const mergedItems = useItems(screens, items);
+  const mergedItems = useItems(screens, items, children);
 
   const mergedSize = useSize(customizeSize);
   const rows = useRow(mergedColumn, mergedItems);

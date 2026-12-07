@@ -250,7 +250,7 @@ describe('Tag', () => {
 
     it('should render icon', () => {
       const { container } = render(<Tag.CheckableTag icon={<Share2  />} checked />);
-      expect(container.querySelector('.sue-icon')).toBeInTheDocument();
+      expect(container.querySelector('.lucide-share-2')).toBeInTheDocument();
     });
 
     it('should render custom icon', () => {

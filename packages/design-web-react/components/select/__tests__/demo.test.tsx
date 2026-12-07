@@ -6,7 +6,9 @@ demoTest('select', {
   testRootProps: false,
 });
 
-rootPropsTest('select', (Select, props) => <Select {...props} />, {
+rootPropsTest('select', (Select, props) => (
+  <Select {...props} open options={[{ value: 'bamboo', label: 'Bamboo' }]} />
+), {
   findRootElements: () => document.querySelectorAll('.sue-select, .sue-select-dropdown'),
   expectCount: 2,
 });

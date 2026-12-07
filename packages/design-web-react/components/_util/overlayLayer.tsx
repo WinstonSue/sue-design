@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { getNodeRef, supportNodeRef, useComposeRef } from '@rc-component/util';
 import { OverlaySession } from '../../../design-web-shared/src/overlayRegistry';
 import type { OverlayKind } from '../../../design-web-shared/src/overlayRegistry';
 import useToken from '../theme/useToken';
@@ -56,16 +57,25 @@ export function usePopupState(open: boolean | undefined, defaultOpen = false, on
   return [value, change] as const;
 }
 
-function OverlayPopupContent({ session, children }: React.PropsWithChildren<{ session: OverlaySession }>) {
-  const snapshot = React.useSyncExternalStore(session.subscribe, session.getSnapshot, session.getServerSnapshot);
-  useCommitEffect(() => {
-    if (snapshot.zIndex === undefined || session.element?.isConnected) return;
-    const doc = session.options.document;
-    const candidates = doc?.querySelectorAll<HTMLElement>('[style]');
-    if (candidates) session.element = Array.from(candidates).find(node => node.style.zIndex === String(snapshot.zIndex));
-  }, [snapshot.zIndex, session]);
-  return <OverlayLayerProvider session={session}>{children}</OverlayLayerProvider>;
-}
+const OverlayPopupContent = React.forwardRef<HTMLElement, React.PropsWithChildren<{ session: OverlaySession }>>(
+  ({ session, children }, ref) => {
+    const snapshot = React.useSyncExternalStore(session.subscribe, session.getSnapshot, session.getServerSnapshot);
+    useCommitEffect(() => {
+      if (snapshot.zIndex === undefined || session.element?.isConnected) return;
+      const doc = session.options.document;
+      const candidates = doc?.querySelectorAll<HTMLElement>('[style]');
+      if (candidates) session.element = Array.from(candidates).find(node => node.style.zIndex === String(snapshot.zIndex));
+    }, [snapshot.zIndex, session]);
+
+    // Trigger uses the popup ref for keyboard focus and must reach the original child.
+    const canForwardRef = supportNodeRef(children);
+    const mergedRef = useComposeRef(ref, canForwardRef ? getNodeRef(children) : null);
+    const content = ref && canForwardRef
+      ? React.cloneElement(children as React.ReactElement<{ ref?: React.Ref<HTMLElement> }>, { ref: mergedRef })
+      : children;
+    return <OverlayLayerProvider session={session}>{content}</OverlayLayerProvider>;
+  },
+);
 
 export function OverlayFeedbackList({ node }: { node: React.ReactElement<any> }) {
   const props = node.props;

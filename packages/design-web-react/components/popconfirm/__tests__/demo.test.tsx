@@ -9,7 +9,13 @@ demoTest('popconfirm', {
 rootPropsTest(
   'popconfirm',
   (Popconfirm, props) => (
-    <Popconfirm {...props}>
+    <Popconfirm
+      {...props}
+      open
+      title="Confirm action"
+      classNames={{ root: props.className }}
+      styles={{ root: props.style }}
+    >
       <span />
     </Popconfirm>
   ),

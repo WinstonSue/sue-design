@@ -19,7 +19,7 @@ const siderStyle: React.CSSProperties = {
 const items: MenuProps['items'] = [
   User,
   Video,
-  Upload,
+  UploadIcon,
   ChartColumn,
   Cloud,
   LayoutGrid,

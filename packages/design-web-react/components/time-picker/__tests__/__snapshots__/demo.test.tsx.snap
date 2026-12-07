@@ -1,9 +1,9 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/time-picker/demo/12hours.tsx correctly 1`] = `
 <div
   class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-  style="flex-wrap:wrap"
+  style="flex-wrap: wrap;"
 >
   <div
     class="sue-space-item"
@@ -24,29 +24,28 @@ exports[`renders components/time-picker/demo/12hours.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
+          <svg
             aria-hidden="true"
-            aria-label="clock-circle"
-            class="sue-icon sue-icon-clock-circle"
-            role="img"
+            class="lucide lucide-clock sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="clock-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-              />
-              <path
-                d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 6v6l4 2"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -70,29 +69,28 @@ exports[`renders components/time-picker/demo/12hours.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
+          <svg
             aria-hidden="true"
-            aria-label="clock-circle"
-            class="sue-icon sue-icon-clock-circle"
-            role="img"
+            class="lucide lucide-clock sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="clock-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-              />
-              <path
-                d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 6v6l4 2"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -116,29 +114,28 @@ exports[`renders components/time-picker/demo/12hours.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
+          <svg
             aria-hidden="true"
-            aria-label="clock-circle"
-            class="sue-icon sue-icon-clock-circle"
-            role="img"
+            class="lucide lucide-clock sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="clock-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-              />
-              <path
-                d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 6v6l4 2"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -163,29 +160,28 @@ exports[`renders components/time-picker/demo/addon.tsx correctly 1`] = `
     <span
       class="sue-picker-suffix"
     >
-      <span
+      <svg
         aria-hidden="true"
-        aria-label="clock-circle"
-        class="sue-icon sue-icon-clock-circle"
-        role="img"
+        class="lucide lucide-clock sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="clock-circle"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-          />
-          <path
-            d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="M12 6v6l4 2"
+        />
+      </svg>
     </span>
   </div>
 </div>
@@ -208,29 +204,28 @@ exports[`renders components/time-picker/demo/basic.tsx correctly 1`] = `
     <span
       class="sue-picker-suffix"
     >
-      <span
+      <svg
         aria-hidden="true"
-        aria-label="clock-circle"
-        class="sue-icon sue-icon-clock-circle"
-        role="img"
+        class="lucide lucide-clock sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="clock-circle"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-          />
-          <path
-            d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="M12 6v6l4 2"
+        />
+      </svg>
     </span>
   </div>
 </div>
@@ -253,29 +248,28 @@ exports[`renders components/time-picker/demo/change-on-scroll.tsx correctly 1`] 
     <span
       class="sue-picker-suffix"
     >
-      <span
+      <svg
         aria-hidden="true"
-        aria-label="clock-circle"
-        class="sue-icon sue-icon-clock-circle"
-        role="img"
+        class="lucide lucide-clock sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="clock-circle"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-          />
-          <path
-            d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="M12 6v6l4 2"
+        />
+      </svg>
     </span>
   </div>
 </div>
@@ -298,29 +292,28 @@ exports[`renders components/time-picker/demo/colored-popup.tsx correctly 1`] = `
     <span
       class="sue-picker-suffix"
     >
-      <span
+      <svg
         aria-hidden="true"
-        aria-label="clock-circle"
-        class="sue-icon sue-icon-clock-circle"
-        role="img"
+        class="lucide lucide-clock sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="clock-circle"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-          />
-          <path
-            d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="M12 6v6l4 2"
+        />
+      </svg>
     </span>
   </div>
 </div>
@@ -344,29 +337,28 @@ exports[`renders components/time-picker/demo/disabled.tsx correctly 1`] = `
     <span
       class="sue-picker-suffix"
     >
-      <span
+      <svg
         aria-hidden="true"
-        aria-label="clock-circle"
-        class="sue-icon sue-icon-clock-circle"
-        role="img"
+        class="lucide lucide-clock sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="clock-circle"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-          />
-          <path
-            d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="M12 6v6l4 2"
+        />
+      </svg>
     </span>
   </div>
 </div>
@@ -389,55 +381,59 @@ exports[`renders components/time-picker/demo/hide-column.tsx correctly 1`] = `
     <span
       class="sue-picker-suffix"
     >
-      <span
+      <svg
         aria-hidden="true"
-        aria-label="clock-circle"
-        class="sue-icon sue-icon-clock-circle"
-        role="img"
+        class="lucide lucide-clock sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="clock-circle"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-          />
-          <path
-            d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="M12 6v6l4 2"
+        />
+      </svg>
     </span>
     <button
       aria-label="Clear"
       class="sue-picker-clear"
       type="button"
     >
-      <span
-        aria-label="close-circle"
-        class="sue-icon sue-icon-close-circle"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-circle-x lucide-x-circle sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="close-circle"
-          fill="currentColor"
-          fill-rule="evenodd"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="m15 9-6 6"
+        />
+        <path
+          d="m9 9 6 6"
+        />
+      </svg>
     </button>
   </div>
 </div>
@@ -460,29 +456,28 @@ exports[`renders components/time-picker/demo/interval-options.tsx correctly 1`] 
     <span
       class="sue-picker-suffix"
     >
-      <span
+      <svg
         aria-hidden="true"
-        aria-label="clock-circle"
-        class="sue-icon sue-icon-clock-circle"
-        role="img"
+        class="lucide lucide-clock sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="clock-circle"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-          />
-          <path
-            d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="M12 6v6l4 2"
+        />
+      </svg>
     </span>
   </div>
 </div>
@@ -505,29 +500,28 @@ exports[`renders components/time-picker/demo/need-confirm.tsx correctly 1`] = `
     <span
       class="sue-picker-suffix"
     >
-      <span
+      <svg
         aria-hidden="true"
-        aria-label="clock-circle"
-        class="sue-icon sue-icon-clock-circle"
-        role="img"
+        class="lucide lucide-clock sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="clock-circle"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-          />
-          <path
-            d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="M12 6v6l4 2"
+        />
+      </svg>
     </span>
   </div>
 </div>
@@ -556,25 +550,26 @@ exports[`renders components/time-picker/demo/range-picker.tsx correctly 1`] = `
       aria-label="to"
       class="sue-picker-separator"
     >
-      <span
-        aria-label="swap-right"
-        class="sue-icon sue-icon-swap-right"
-        role="img"
+      <svg
+        aria-hidden="true"
+        class="lucide lucide-arrow-right sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="swap-right"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="0 0 1024 1024"
-          width="1em"
-        >
-          <path
-            d="M873.1 596.2l-164-208A32 32 0 00684 376h-64.8c-6.7 0-10.4 7.7-6.3 13l144.3 183H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h695.9c26.8 0 41.7-30.8 25.2-51.8z"
-          />
-        </svg>
-      </span>
+        <path
+          d="M5 12h14"
+        />
+        <path
+          d="m12 5 7 7-7 7"
+        />
+      </svg>
     </span>
   </div>
   <div
@@ -591,71 +586,75 @@ exports[`renders components/time-picker/demo/range-picker.tsx correctly 1`] = `
   </div>
   <div
     class="sue-picker-active-bar"
-    style="position:absolute;width:0"
+    style="position: absolute; width: 0px;"
   />
   <span
     class="sue-picker-suffix"
   >
-    <span
+    <svg
       aria-hidden="true"
-      aria-label="clock-circle"
-      class="sue-icon sue-icon-clock-circle"
-      role="img"
+      class="lucide lucide-clock sue-icon"
+      fill="none"
+      height="1em"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
     >
-      <svg
-        aria-hidden="true"
-        data-icon="clock-circle"
-        fill="currentColor"
-        focusable="false"
-        height="1em"
-        viewBox="64 64 896 896"
-        width="1em"
-      >
-        <path
-          d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-        />
-        <path
-          d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-        />
-      </svg>
-    </span>
+      <circle
+        cx="12"
+        cy="12"
+        r="10"
+      />
+      <path
+        d="M12 6v6l4 2"
+      />
+    </svg>
   </span>
   <button
     aria-label="Clear"
     class="sue-picker-clear"
     type="button"
   >
-    <span
-      aria-label="close-circle"
-      class="sue-icon sue-icon-close-circle"
-      role="img"
+    <svg
+      aria-hidden="true"
+      class="lucide lucide-circle-x lucide-x-circle sue-icon"
+      fill="none"
+      height="1em"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
     >
-      <svg
-        aria-hidden="true"
-        data-icon="close-circle"
-        fill="currentColor"
-        fill-rule="evenodd"
-        focusable="false"
-        height="1em"
-        viewBox="64 64 896 896"
-        width="1em"
-      >
-        <path
-          d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-        />
-      </svg>
-    </span>
+      <circle
+        cx="12"
+        cy="12"
+        r="10"
+      />
+      <path
+        d="m15 9-6 6"
+      />
+      <path
+        d="m9 9 6 6"
+      />
+    </svg>
   </button>
 </div>
 `;
 
 exports[`renders components/time-picker/demo/render-panel.tsx correctly 1`] = `
 <div
-  style="padding-bottom:0;position:relative;min-width:0"
+  style="padding-bottom: 0px; position: relative; min-width: 0;"
 >
   <div
     class="sue-picker sue-picker-outlined css-var-test-id sue-picker-css-var"
-    style="margin:0"
+    style="margin: 0px;"
   >
     <div
       class="sue-picker-input"
@@ -670,30 +669,1545 @@ exports[`renders components/time-picker/demo/render-panel.tsx correctly 1`] = `
       <span
         class="sue-picker-suffix"
       >
-        <span
+        <svg
           aria-hidden="true"
-          aria-label="clock-circle"
-          class="sue-icon sue-icon-clock-circle"
-          role="img"
+          class="lucide lucide-clock sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="clock-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-            />
-            <path
-              d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
       </span>
+    </div>
+  </div>
+  <div
+    class="sue-picker-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-test-id sue-picker-css-var sue-picker-dropdown-placement-bottomLeft"
+    style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
+  >
+    <div
+      class="sue-picker-panel-container sue-picker-time-panel-container"
+      style="margin-left: 0px; margin-right: auto;"
+      tabindex="-1"
+    >
+      <div
+        class="sue-picker-panel-layout"
+      >
+        <div>
+          <div
+            class="sue-picker-panel"
+            tabindex="0"
+          >
+            <div
+              class="sue-picker-time-panel"
+            >
+              <div
+                class="sue-picker-content"
+              >
+                <ul
+                  class="sue-picker-time-panel-column"
+                  data-type="hour"
+                >
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="0"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      00
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="1"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      01
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="2"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      02
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="3"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      03
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="4"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      04
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="5"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      05
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="6"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      06
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="7"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      07
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="8"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      08
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="9"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      09
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="10"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      10
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="11"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      11
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="12"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      12
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="13"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      13
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="14"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      14
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="15"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      15
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="16"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      16
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="17"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      17
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="18"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      18
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="19"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      19
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="20"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      20
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="21"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      21
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="22"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      22
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="23"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      23
+                    </div>
+                  </li>
+                </ul>
+                <ul
+                  class="sue-picker-time-panel-column"
+                  data-type="minute"
+                >
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="0"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      00
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="1"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      01
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="2"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      02
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="3"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      03
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="4"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      04
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="5"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      05
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="6"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      06
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="7"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      07
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="8"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      08
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="9"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      09
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="10"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      10
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="11"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      11
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="12"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      12
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="13"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      13
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="14"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      14
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="15"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      15
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="16"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      16
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="17"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      17
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="18"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      18
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="19"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      19
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="20"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      20
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="21"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      21
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="22"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      22
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="23"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      23
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="24"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      24
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="25"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      25
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="26"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      26
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="27"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      27
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="28"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      28
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="29"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      29
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="30"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      30
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="31"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      31
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="32"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      32
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="33"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      33
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="34"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      34
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="35"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      35
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="36"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      36
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="37"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      37
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="38"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      38
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="39"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      39
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="40"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      40
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="41"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      41
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="42"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      42
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="43"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      43
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="44"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      44
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="45"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      45
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="46"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      46
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="47"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      47
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="48"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      48
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="49"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      49
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="50"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      50
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="51"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      51
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="52"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      52
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="53"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      53
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="54"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      54
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="55"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      55
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="56"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      56
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="57"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      57
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="58"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      58
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="59"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      59
+                    </div>
+                  </li>
+                </ul>
+                <ul
+                  class="sue-picker-time-panel-column"
+                  data-type="second"
+                >
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="0"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      00
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="1"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      01
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="2"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      02
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="3"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      03
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="4"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      04
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="5"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      05
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="6"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      06
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="7"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      07
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="8"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      08
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="9"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      09
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="10"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      10
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="11"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      11
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="12"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      12
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="13"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      13
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="14"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      14
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="15"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      15
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="16"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      16
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="17"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      17
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="18"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      18
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="19"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      19
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="20"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      20
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="21"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      21
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="22"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      22
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="23"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      23
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="24"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      24
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="25"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      25
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="26"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      26
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="27"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      27
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="28"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      28
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="29"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      29
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="30"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      30
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="31"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      31
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="32"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      32
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="33"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      33
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="34"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      34
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="35"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      35
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="36"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      36
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="37"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      37
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="38"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      38
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="39"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      39
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="40"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      40
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="41"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      41
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="42"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      42
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="43"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      43
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="44"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      44
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="45"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      45
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="46"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      46
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="47"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      47
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="48"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      48
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="49"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      49
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="50"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      50
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="51"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      51
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="52"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      52
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="53"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      53
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="54"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      54
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="55"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      55
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="56"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      56
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="57"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      57
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="58"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      58
+                    </div>
+                  </li>
+                  <li
+                    class="sue-picker-time-panel-cell"
+                    data-value="59"
+                  >
+                    <div
+                      class="sue-picker-time-panel-cell-inner"
+                    >
+                      59
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div
+            class="sue-picker-footer"
+          >
+            <ul
+              class="sue-picker-ranges"
+            >
+              <li
+                class="sue-picker-now"
+              >
+                <a
+                  aria-disabled="false"
+                  class="sue-picker-now-btn"
+                >
+                  Now
+                </a>
+              </li>
+              <li
+                class="sue-picker-ok"
+              >
+                <button
+                  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid sue-btn-sm"
+                  disabled=""
+                  type="button"
+                >
+                  <span>
+                    OK
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </div>
@@ -702,7 +2216,7 @@ exports[`renders components/time-picker/demo/render-panel.tsx correctly 1`] = `
 exports[`renders components/time-picker/demo/size.tsx correctly 1`] = `
 <div
   class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
-  style="flex-wrap:wrap"
+  style="flex-wrap: wrap;"
 >
   <div
     class="sue-space-item"
@@ -723,55 +2237,59 @@ exports[`renders components/time-picker/demo/size.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
+          <svg
             aria-hidden="true"
-            aria-label="clock-circle"
-            class="sue-icon sue-icon-clock-circle"
-            role="img"
+            class="lucide lucide-clock sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="clock-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-              />
-              <path
-                d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 6v6l4 2"
+            />
+          </svg>
         </span>
         <button
           aria-label="Clear"
           class="sue-picker-clear"
           type="button"
         >
-          <span
-            aria-label="close-circle"
-            class="sue-icon sue-icon-close-circle"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-circle-x lucide-x-circle sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="close-circle"
-              fill="currentColor"
-              fill-rule="evenodd"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="m15 9-6 6"
+            />
+            <path
+              d="m9 9 6 6"
+            />
+          </svg>
         </button>
       </div>
     </div>
@@ -795,55 +2313,59 @@ exports[`renders components/time-picker/demo/size.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
+          <svg
             aria-hidden="true"
-            aria-label="clock-circle"
-            class="sue-icon sue-icon-clock-circle"
-            role="img"
+            class="lucide lucide-clock sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="clock-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-              />
-              <path
-                d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 6v6l4 2"
+            />
+          </svg>
         </span>
         <button
           aria-label="Clear"
           class="sue-picker-clear"
           type="button"
         >
-          <span
-            aria-label="close-circle"
-            class="sue-icon sue-icon-close-circle"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-circle-x lucide-x-circle sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="close-circle"
-              fill="currentColor"
-              fill-rule="evenodd"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="m15 9-6 6"
+            />
+            <path
+              d="m9 9 6 6"
+            />
+          </svg>
         </button>
       </div>
     </div>
@@ -867,55 +2389,59 @@ exports[`renders components/time-picker/demo/size.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
+          <svg
             aria-hidden="true"
-            aria-label="clock-circle"
-            class="sue-icon sue-icon-clock-circle"
-            role="img"
+            class="lucide lucide-clock sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="clock-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-              />
-              <path
-                d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 6v6l4 2"
+            />
+          </svg>
         </span>
         <button
           aria-label="Clear"
           class="sue-picker-clear"
           type="button"
         >
-          <span
-            aria-label="close-circle"
-            class="sue-icon sue-icon-close-circle"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-circle-x lucide-x-circle sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="close-circle"
-              fill="currentColor"
-              fill-rule="evenodd"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="m15 9-6 6"
+            />
+            <path
+              d="m9 9 6 6"
+            />
+          </svg>
         </button>
       </div>
     </div>
@@ -946,29 +2472,28 @@ exports[`renders components/time-picker/demo/status.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
+          <svg
             aria-hidden="true"
-            aria-label="clock-circle"
-            class="sue-icon sue-icon-clock-circle"
-            role="img"
+            class="lucide lucide-clock sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="clock-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-              />
-              <path
-                d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 6v6l4 2"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -992,29 +2517,28 @@ exports[`renders components/time-picker/demo/status.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
+          <svg
             aria-hidden="true"
-            aria-label="clock-circle"
-            class="sue-icon sue-icon-clock-circle"
-            role="img"
+            class="lucide lucide-clock sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="clock-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-              />
-              <path
-                d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 6v6l4 2"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -1044,25 +2568,26 @@ exports[`renders components/time-picker/demo/status.tsx correctly 1`] = `
           aria-label="to"
           class="sue-picker-separator"
         >
-          <span
-            aria-label="swap-right"
-            class="sue-icon sue-icon-swap-right"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-right sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="swap-right"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="0 0 1024 1024"
-              width="1em"
-            >
-              <path
-                d="M873.1 596.2l-164-208A32 32 0 00684 376h-64.8c-6.7 0-10.4 7.7-6.3 13l144.3 183H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h695.9c26.8 0 41.7-30.8 25.2-51.8z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M5 12h14"
+            />
+            <path
+              d="m12 5 7 7-7 7"
+            />
+          </svg>
         </span>
       </div>
       <div
@@ -1079,34 +2604,33 @@ exports[`renders components/time-picker/demo/status.tsx correctly 1`] = `
       </div>
       <div
         class="sue-picker-active-bar"
-        style="position:absolute;width:0"
+        style="position: absolute; width: 0px;"
       />
       <span
         class="sue-picker-suffix"
       >
-        <span
+        <svg
           aria-hidden="true"
-          aria-label="clock-circle"
-          class="sue-icon sue-icon-clock-circle"
-          role="img"
+          class="lucide lucide-clock sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="clock-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-            />
-            <path
-              d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -1135,25 +2659,26 @@ exports[`renders components/time-picker/demo/status.tsx correctly 1`] = `
           aria-label="to"
           class="sue-picker-separator"
         >
-          <span
-            aria-label="swap-right"
-            class="sue-icon sue-icon-swap-right"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-right sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="swap-right"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="0 0 1024 1024"
-              width="1em"
-            >
-              <path
-                d="M873.1 596.2l-164-208A32 32 0 00684 376h-64.8c-6.7 0-10.4 7.7-6.3 13l144.3 183H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h695.9c26.8 0 41.7-30.8 25.2-51.8z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M5 12h14"
+            />
+            <path
+              d="m12 5 7 7-7 7"
+            />
+          </svg>
         </span>
       </div>
       <div
@@ -1170,34 +2695,33 @@ exports[`renders components/time-picker/demo/status.tsx correctly 1`] = `
       </div>
       <div
         class="sue-picker-active-bar"
-        style="position:absolute;width:0"
+        style="position: absolute; width: 0px;"
       />
       <span
         class="sue-picker-suffix"
       >
-        <span
+        <svg
           aria-hidden="true"
-          aria-label="clock-circle"
-          class="sue-icon sue-icon-clock-circle"
-          role="img"
+          class="lucide lucide-clock sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="clock-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-            />
-            <path
-              d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -1210,7 +2734,7 @@ exports[`renders components/time-picker/demo/style-class.tsx correctly 1`] = `
 >
   <div
     class="sue-picker sue-picker-outlined css-var-test-id sue-picker-css-var acss-syjkhv"
-    style="border-color:#d9d9d9"
+    style="border-color: rgb(217, 217, 217);"
   >
     <div
       class="sue-picker-input"
@@ -1225,35 +2749,34 @@ exports[`renders components/time-picker/demo/style-class.tsx correctly 1`] = `
       <span
         class="sue-picker-suffix"
       >
-        <span
+        <svg
           aria-hidden="true"
-          aria-label="clock-circle"
-          class="sue-icon sue-icon-clock-circle"
-          role="img"
+          class="lucide lucide-clock sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="clock-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-            />
-            <path
-              d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
       </span>
     </div>
   </div>
   <div
     class="sue-picker sue-picker-large sue-picker-outlined css-var-test-id sue-picker-css-var acss-syjkhv"
-    style="border-color:#722ed1"
+    style="border-color: rgb(114, 46, 209);"
   >
     <div
       class="sue-picker-input"
@@ -1267,31 +2790,30 @@ exports[`renders components/time-picker/demo/style-class.tsx correctly 1`] = `
       />
       <span
         class="sue-picker-suffix"
-        style="color:#722ed1"
+        style="color: rgb(114, 46, 209);"
       >
-        <span
+        <svg
           aria-hidden="true"
-          aria-label="clock-circle"
-          class="sue-icon sue-icon-clock-circle"
-          role="img"
+          class="lucide lucide-clock sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="clock-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-            />
-            <path
-              d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -1301,7 +2823,7 @@ exports[`renders components/time-picker/demo/style-class.tsx correctly 1`] = `
 exports[`renders components/time-picker/demo/suffix.tsx correctly 1`] = `
 <div
   class="sue-space sue-space-vertical css-var-test-id"
-  style="column-gap:12px;row-gap:12px"
+  style="column-gap: 12px; row-gap: 12px;"
 >
   <div
     class="sue-space-item"
@@ -1322,25 +2844,34 @@ exports[`renders components/time-picker/demo/suffix.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
-            aria-label="smile"
-            class="sue-icon sue-icon-smile"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-face-slightly-smiling lucide-smile"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="smile"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM664 533h-48.1c-4.2 0-7.8 3.2-8.1 7.4C604 589.9 562.5 629 512 629s-92.1-39.1-95.8-88.6c-.3-4.2-3.9-7.4-8.1-7.4H360a8 8 0 00-8 8.4c4.4 84.3 74.5 151.6 160 151.6s155.6-67.3 160-151.6a8 8 0 00-8-8.4z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M15 10V9"
+            />
+            <path
+              d="M16.472 15a6 6 0 01-8.943 0"
+            />
+            <path
+              d="M9 10V9"
+            />
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -1354,25 +2885,34 @@ exports[`renders components/time-picker/demo/suffix.tsx correctly 1`] = `
       <div
         class="sue-picker-prefix"
       >
-        <span
-          aria-label="smile"
-          class="sue-icon sue-icon-smile"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-face-slightly-smiling lucide-smile"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="smile"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM664 533h-48.1c-4.2 0-7.8 3.2-8.1 7.4C604 589.9 562.5 629 512 629s-92.1-39.1-95.8-88.6c-.3-4.2-3.9-7.4-8.1-7.4H360a8 8 0 00-8 8.4c4.4 84.3 74.5 151.6 160 151.6s155.6-67.3 160-151.6a8 8 0 00-8-8.4z"
-            />
-          </svg>
-        </span>
+          <path
+            d="M15 10V9"
+          />
+          <path
+            d="M16.472 15a6 6 0 01-8.943 0"
+          />
+          <path
+            d="M9 10V9"
+          />
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+        </svg>
       </div>
       <div
         class="sue-picker-input"
@@ -1387,29 +2927,28 @@ exports[`renders components/time-picker/demo/suffix.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
+          <svg
             aria-hidden="true"
-            aria-label="clock-circle"
-            class="sue-icon sue-icon-clock-circle"
-            role="img"
+            class="lucide lucide-clock sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="clock-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-              />
-              <path
-                d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 6v6l4 2"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -1423,25 +2962,34 @@ exports[`renders components/time-picker/demo/suffix.tsx correctly 1`] = `
       <div
         class="sue-picker-prefix"
       >
-        <span
-          aria-label="smile"
-          class="sue-icon sue-icon-smile"
-          role="img"
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-face-slightly-smiling lucide-smile"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="smile"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M288 421a48 48 0 1096 0 48 48 0 10-96 0zm352 0a48 48 0 1096 0 48 48 0 10-96 0zM512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm263 711c-34.2 34.2-74 61-118.3 79.8C611 874.2 562.3 884 512 884c-50.3 0-99-9.8-144.8-29.2A370.4 370.4 0 01248.9 775c-34.2-34.2-61-74-79.8-118.3C149.8 611 140 562.3 140 512s9.8-99 29.2-144.8A370.4 370.4 0 01249 248.9c34.2-34.2 74-61 118.3-79.8C413 149.8 461.7 140 512 140c50.3 0 99 9.8 144.8 29.2A370.4 370.4 0 01775.1 249c34.2 34.2 61 74 79.8 118.3C874.2 413 884 461.7 884 512s-9.8 99-29.2 144.8A368.89 368.89 0 01775 775zM664 533h-48.1c-4.2 0-7.8 3.2-8.1 7.4C604 589.9 562.5 629 512 629s-92.1-39.1-95.8-88.6c-.3-4.2-3.9-7.4-8.1-7.4H360a8 8 0 00-8 8.4c4.4 84.3 74.5 151.6 160 151.6s155.6-67.3 160-151.6a8 8 0 00-8-8.4z"
-            />
-          </svg>
-        </span>
+          <path
+            d="M15 10V9"
+          />
+          <path
+            d="M16.472 15a6 6 0 01-8.943 0"
+          />
+          <path
+            d="M9 10V9"
+          />
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+        </svg>
       </div>
       <div
         class="sue-picker-input sue-picker-input-start"
@@ -1462,25 +3010,26 @@ exports[`renders components/time-picker/demo/suffix.tsx correctly 1`] = `
           aria-label="to"
           class="sue-picker-separator"
         >
-          <span
-            aria-label="swap-right"
-            class="sue-icon sue-icon-swap-right"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-right sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="swap-right"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="0 0 1024 1024"
-              width="1em"
-            >
-              <path
-                d="M873.1 596.2l-164-208A32 32 0 00684 376h-64.8c-6.7 0-10.4 7.7-6.3 13l144.3 183H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h695.9c26.8 0 41.7-30.8 25.2-51.8z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M5 12h14"
+            />
+            <path
+              d="m12 5 7 7-7 7"
+            />
+          </svg>
         </span>
       </div>
       <div
@@ -1497,34 +3046,33 @@ exports[`renders components/time-picker/demo/suffix.tsx correctly 1`] = `
       </div>
       <div
         class="sue-picker-active-bar"
-        style="position:absolute;width:0"
+        style="position: absolute; width: 0px;"
       />
       <span
         class="sue-picker-suffix"
       >
-        <span
+        <svg
           aria-hidden="true"
-          aria-label="clock-circle"
-          class="sue-icon sue-icon-clock-circle"
-          role="img"
+          class="lucide lucide-clock sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="clock-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-            />
-            <path
-              d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
       </span>
     </div>
   </div>
@@ -1548,30 +3096,268 @@ exports[`renders components/time-picker/demo/value.tsx correctly 1`] = `
     <span
       class="sue-picker-suffix"
     >
-      <span
+      <svg
         aria-hidden="true"
-        aria-label="clock-circle"
-        class="sue-icon sue-icon-clock-circle"
-        role="img"
+        class="lucide lucide-clock sue-icon"
+        fill="none"
+        height="1em"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <svg
-          aria-hidden="true"
-          data-icon="clock-circle"
-          fill="currentColor"
-          focusable="false"
-          height="1em"
-          viewBox="64 64 896 896"
-          width="1em"
-        >
-          <path
-            d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-          />
-          <path
-            d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-          />
-        </svg>
-      </span>
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+        <path
+          d="M12 6v6l4 2"
+        />
+      </svg>
     </span>
+  </div>
+</div>
+`;
+
+exports[`renders components/time-picker/demo/value-format.tsx correctly 1`] = `
+<div
+  class="sue-space sue-space-vertical css-var-test-id"
+  style="column-gap: 12px; row-gap: 12px;"
+>
+  <div
+    class="sue-space-item"
+  >
+    <div
+      class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
+    >
+      <div
+        class="sue-space-item"
+      >
+        <div
+          class="sue-picker sue-picker-outlined css-var-test-id sue-picker-css-var"
+        >
+          <div
+            class="sue-picker-input"
+          >
+            <input
+              aria-invalid="false"
+              autocomplete="off"
+              placeholder="Select time"
+              size="10"
+              value="12:08:23"
+            />
+            <span
+              class="sue-picker-suffix"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-clock sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="10"
+                />
+                <path
+                  d="M12 6v6l4 2"
+                />
+              </svg>
+            </span>
+            <button
+              aria-label="Clear"
+              class="sue-picker-clear"
+              type="button"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-circle-x lucide-x-circle sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="10"
+                />
+                <path
+                  d="m15 9-6 6"
+                />
+                <path
+                  d="m9 9 6 6"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="sue-space-item"
+      >
+        <span>
+          value: 
+          12:08:23
+        </span>
+      </div>
+    </div>
+  </div>
+  <div
+    class="sue-space-item"
+  >
+    <div
+      class="sue-space sue-space-horizontal sue-space-align-center sue-space-gap-row-small sue-space-gap-col-small css-var-test-id"
+    >
+      <div
+        class="sue-space-item"
+      >
+        <div
+          class="sue-picker sue-picker-range sue-picker-outlined css-var-test-id sue-picker-css-var"
+        >
+          <div
+            class="sue-picker-input sue-picker-input-start"
+          >
+            <input
+              aria-invalid="false"
+              autocomplete="off"
+              date-range="start"
+              placeholder="Start time"
+              size="10"
+              value="09:30:00"
+            />
+          </div>
+          <div
+            class="sue-picker-range-separator"
+          >
+            <span
+              aria-label="to"
+              class="sue-picker-separator"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-arrow-right sue-icon"
+                fill="none"
+                height="1em"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5 12h14"
+                />
+                <path
+                  d="m12 5 7 7-7 7"
+                />
+              </svg>
+            </span>
+          </div>
+          <div
+            class="sue-picker-input sue-picker-input-end"
+          >
+            <input
+              aria-invalid="false"
+              autocomplete="off"
+              date-range="end"
+              placeholder="End time"
+              size="10"
+              value="18:00:00"
+            />
+          </div>
+          <div
+            class="sue-picker-active-bar"
+            style="position: absolute; width: 0px;"
+          />
+          <span
+            class="sue-picker-suffix"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-clock sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle
+                cx="12"
+                cy="12"
+                r="10"
+              />
+              <path
+                d="M12 6v6l4 2"
+              />
+            </svg>
+          </span>
+          <button
+            aria-label="Clear"
+            class="sue-picker-clear"
+            type="button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-circle-x lucide-x-circle sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle
+                cx="12"
+                cy="12"
+                r="10"
+              />
+              <path
+                d="m15 9-6 6"
+              />
+              <path
+                d="m9 9 6 6"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div
+        class="sue-space-item"
+      >
+        <span>
+          value:
+           
+          09:30:00 ~ 18:00:00
+        </span>
+      </div>
+    </div>
   </div>
 </div>
 `;
@@ -1579,11 +3365,11 @@ exports[`renders components/time-picker/demo/value.tsx correctly 1`] = `
 exports[`renders components/time-picker/demo/variant.tsx correctly 1`] = `
 <div
   class="sue-flex css-var-test-id sue-flex-align-stretch sue-flex-vertical"
-  style="gap:12px"
+  style="gap: 12px;"
 >
   <div
     class="sue-flex css-var-test-id"
-    style="gap:8px"
+    style="gap: 8px;"
   >
     <div
       class="sue-picker sue-picker-outlined css-var-test-id sue-picker-css-var"
@@ -1601,29 +3387,28 @@ exports[`renders components/time-picker/demo/variant.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
+          <svg
             aria-hidden="true"
-            aria-label="clock-circle"
-            class="sue-icon sue-icon-clock-circle"
-            role="img"
+            class="lucide lucide-clock sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="clock-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-              />
-              <path
-                d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 6v6l4 2"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -1649,25 +3434,26 @@ exports[`renders components/time-picker/demo/variant.tsx correctly 1`] = `
           aria-label="to"
           class="sue-picker-separator"
         >
-          <span
-            aria-label="swap-right"
-            class="sue-icon sue-icon-swap-right"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-right sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="swap-right"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="0 0 1024 1024"
-              width="1em"
-            >
-              <path
-                d="M873.1 596.2l-164-208A32 32 0 00684 376h-64.8c-6.7 0-10.4 7.7-6.3 13l144.3 183H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h695.9c26.8 0 41.7-30.8 25.2-51.8z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M5 12h14"
+            />
+            <path
+              d="m12 5 7 7-7 7"
+            />
+          </svg>
         </span>
       </div>
       <div
@@ -1684,40 +3470,39 @@ exports[`renders components/time-picker/demo/variant.tsx correctly 1`] = `
       </div>
       <div
         class="sue-picker-active-bar"
-        style="position:absolute;width:0"
+        style="position: absolute; width: 0px;"
       />
       <span
         class="sue-picker-suffix"
       >
-        <span
+        <svg
           aria-hidden="true"
-          aria-label="clock-circle"
-          class="sue-icon sue-icon-clock-circle"
-          role="img"
+          class="lucide lucide-clock sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="clock-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-            />
-            <path
-              d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
       </span>
     </div>
   </div>
   <div
     class="sue-flex css-var-test-id"
-    style="gap:8px"
+    style="gap: 8px;"
   >
     <div
       class="sue-picker sue-picker-filled css-var-test-id sue-picker-css-var"
@@ -1735,29 +3520,28 @@ exports[`renders components/time-picker/demo/variant.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
+          <svg
             aria-hidden="true"
-            aria-label="clock-circle"
-            class="sue-icon sue-icon-clock-circle"
-            role="img"
+            class="lucide lucide-clock sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="clock-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-              />
-              <path
-                d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 6v6l4 2"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -1783,25 +3567,26 @@ exports[`renders components/time-picker/demo/variant.tsx correctly 1`] = `
           aria-label="to"
           class="sue-picker-separator"
         >
-          <span
-            aria-label="swap-right"
-            class="sue-icon sue-icon-swap-right"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-right sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="swap-right"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="0 0 1024 1024"
-              width="1em"
-            >
-              <path
-                d="M873.1 596.2l-164-208A32 32 0 00684 376h-64.8c-6.7 0-10.4 7.7-6.3 13l144.3 183H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h695.9c26.8 0 41.7-30.8 25.2-51.8z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M5 12h14"
+            />
+            <path
+              d="m12 5 7 7-7 7"
+            />
+          </svg>
         </span>
       </div>
       <div
@@ -1818,40 +3603,39 @@ exports[`renders components/time-picker/demo/variant.tsx correctly 1`] = `
       </div>
       <div
         class="sue-picker-active-bar"
-        style="position:absolute;width:0"
+        style="position: absolute; width: 0px;"
       />
       <span
         class="sue-picker-suffix"
       >
-        <span
+        <svg
           aria-hidden="true"
-          aria-label="clock-circle"
-          class="sue-icon sue-icon-clock-circle"
-          role="img"
+          class="lucide lucide-clock sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="clock-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-            />
-            <path
-              d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
       </span>
     </div>
   </div>
   <div
     class="sue-flex css-var-test-id"
-    style="gap:8px"
+    style="gap: 8px;"
   >
     <div
       class="sue-picker sue-picker-borderless css-var-test-id sue-picker-css-var"
@@ -1869,29 +3653,28 @@ exports[`renders components/time-picker/demo/variant.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
+          <svg
             aria-hidden="true"
-            aria-label="clock-circle"
-            class="sue-icon sue-icon-clock-circle"
-            role="img"
+            class="lucide lucide-clock sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="clock-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-              />
-              <path
-                d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 6v6l4 2"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -1917,25 +3700,26 @@ exports[`renders components/time-picker/demo/variant.tsx correctly 1`] = `
           aria-label="to"
           class="sue-picker-separator"
         >
-          <span
-            aria-label="swap-right"
-            class="sue-icon sue-icon-swap-right"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-right sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="swap-right"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="0 0 1024 1024"
-              width="1em"
-            >
-              <path
-                d="M873.1 596.2l-164-208A32 32 0 00684 376h-64.8c-6.7 0-10.4 7.7-6.3 13l144.3 183H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h695.9c26.8 0 41.7-30.8 25.2-51.8z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M5 12h14"
+            />
+            <path
+              d="m12 5 7 7-7 7"
+            />
+          </svg>
         </span>
       </div>
       <div
@@ -1952,40 +3736,39 @@ exports[`renders components/time-picker/demo/variant.tsx correctly 1`] = `
       </div>
       <div
         class="sue-picker-active-bar"
-        style="position:absolute;width:0"
+        style="position: absolute; width: 0px;"
       />
       <span
         class="sue-picker-suffix"
       >
-        <span
+        <svg
           aria-hidden="true"
-          aria-label="clock-circle"
-          class="sue-icon sue-icon-clock-circle"
-          role="img"
+          class="lucide lucide-clock sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="clock-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-            />
-            <path
-              d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
       </span>
     </div>
   </div>
   <div
     class="sue-flex css-var-test-id"
-    style="gap:8px"
+    style="gap: 8px;"
   >
     <div
       class="sue-picker sue-picker-underlined css-var-test-id sue-picker-css-var"
@@ -2003,29 +3786,28 @@ exports[`renders components/time-picker/demo/variant.tsx correctly 1`] = `
         <span
           class="sue-picker-suffix"
         >
-          <span
+          <svg
             aria-hidden="true"
-            aria-label="clock-circle"
-            class="sue-icon sue-icon-clock-circle"
-            role="img"
+            class="lucide lucide-clock sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="clock-circle"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-              />
-              <path
-                d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-              />
-            </svg>
-          </span>
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+            />
+            <path
+              d="M12 6v6l4 2"
+            />
+          </svg>
         </span>
       </div>
     </div>
@@ -2051,25 +3833,26 @@ exports[`renders components/time-picker/demo/variant.tsx correctly 1`] = `
           aria-label="to"
           class="sue-picker-separator"
         >
-          <span
-            aria-label="swap-right"
-            class="sue-icon sue-icon-swap-right"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-right sue-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="swap-right"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="0 0 1024 1024"
-              width="1em"
-            >
-              <path
-                d="M873.1 596.2l-164-208A32 32 0 00684 376h-64.8c-6.7 0-10.4 7.7-6.3 13l144.3 183H152c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h695.9c26.8 0 41.7-30.8 25.2-51.8z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M5 12h14"
+            />
+            <path
+              d="m12 5 7 7-7 7"
+            />
+          </svg>
         </span>
       </div>
       <div
@@ -2086,34 +3869,33 @@ exports[`renders components/time-picker/demo/variant.tsx correctly 1`] = `
       </div>
       <div
         class="sue-picker-active-bar"
-        style="position:absolute;width:0"
+        style="position: absolute; width: 0px;"
       />
       <span
         class="sue-picker-suffix"
       >
-        <span
+        <svg
           aria-hidden="true"
-          aria-label="clock-circle"
-          class="sue-icon sue-icon-clock-circle"
-          role="img"
+          class="lucide lucide-clock sue-icon"
+          fill="none"
+          height="1em"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
         >
-          <svg
-            aria-hidden="true"
-            data-icon="clock-circle"
-            fill="currentColor"
-            focusable="false"
-            height="1em"
-            viewBox="64 64 896 896"
-            width="1em"
-          >
-            <path
-              d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372 372 166.6 372 372-166.6 372-372 372z"
-            />
-            <path
-              d="M686.7 638.6L544.1 535.5V288c0-4.4-3.6-8-8-8H488c-4.4 0-8 3.6-8 8v275.4c0 2.6 1.2 5 3.3 6.5l165.4 120.6c3.6 2.6 8.6 1.8 11.2-1.7l28.6-39c2.6-3.7 1.8-8.7-1.8-11.2z"
-            />
-          </svg>
-        </span>
+          <circle
+            cx="12"
+            cy="12"
+            r="10"
+          />
+          <path
+            d="M12 6v6l4 2"
+          />
+        </svg>
       </span>
     </div>
   </div>

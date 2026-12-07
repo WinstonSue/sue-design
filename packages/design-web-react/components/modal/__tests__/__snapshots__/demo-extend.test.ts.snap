@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`renders components/modal/demo/async.tsx extend context correctly 1`] = `
 <button
@@ -25,321 +25,6 @@ exports[`renders components/modal/demo/basic.tsx extend context correctly 1`] = 
 `;
 
 exports[`renders components/modal/demo/basic.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/modal/demo/button-props.tsx extend context correctly 1`] = `
-<button
-  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-  type="button"
->
-  <span>
-    Open Modal with customized button props
-  </span>
-</button>
-`;
-
-exports[`renders components/modal/demo/button-props.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/modal/demo/component-token.tsx extend context correctly 1`] = `
-<div
-  style="display: flex; flex-direction: column; row-gap: 16px;"
->
-  <div
-    aria-modal="true"
-    class="sue-modal sue-modal-pure-panel css-var-test-id sue-css-var"
-    role="dialog"
-    style="width: 100%;"
-    tabindex="-1"
-  >
-    <div
-      class="sue-modal-container"
-    >
-      <button
-        aria-label="Close"
-        class="sue-modal-close"
-        type="button"
-      >
-        <span
-          class="sue-modal-close-x"
-        >
-          <span
-            aria-label="close"
-            class="sue-icon sue-icon-close sue-modal-close-icon"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="close"
-              fill="currentColor"
-              fill-rule="evenodd"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-              />
-            </svg>
-          </span>
-        </span>
-      </button>
-      <div
-        class="sue-modal-header"
-      >
-        <div
-          class="sue-modal-title"
-        >
-          Hello World!
-        </div>
-      </div>
-      <div
-        class="sue-modal-body"
-      >
-        Hello World?!
-      </div>
-      <div
-        class="sue-modal-footer"
-      >
-        <button
-          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-          type="button"
-        >
-          <span>
-            Cancel
-          </span>
-        </button>
-        <button
-          class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-          type="button"
-        >
-          <span>
-            OK
-          </span>
-        </button>
-      </div>
-    </div>
-  </div>
-  <div
-    aria-modal="true"
-    class="sue-modal sue-modal-pure-panel css-var-test-id sue-css-var"
-    role="dialog"
-    style="width: 100%;"
-    tabindex="-1"
-  >
-    <div
-      class="sue-modal-container"
-    >
-      <button
-        aria-label="Close"
-        class="sue-modal-close"
-        type="button"
-      >
-        <span
-          class="sue-modal-close-x"
-        >
-          <span
-            aria-label="close"
-            class="sue-icon sue-icon-close sue-modal-close-icon"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="close"
-              fill="currentColor"
-              fill-rule="evenodd"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-              />
-            </svg>
-          </span>
-        </span>
-      </button>
-      <div
-        class="sue-modal-header"
-      >
-        <div
-          class="sue-modal-title"
-        >
-          Hello World!
-        </div>
-      </div>
-      <div
-        class="sue-modal-body"
-      >
-        Hello World?!
-      </div>
-      <div
-        class="sue-modal-footer"
-      >
-        <button
-          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-          type="button"
-        >
-          <span>
-            Cancel
-          </span>
-        </button>
-        <button
-          class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-          type="button"
-        >
-          <span>
-            OK
-          </span>
-        </button>
-      </div>
-    </div>
-  </div>
-  <div
-    aria-modal="true"
-    class="sue-modal sue-modal-pure-panel sue-modal-confirm sue-modal-confirm-success css-var-test-id sue-css-var"
-    role="dialog"
-    style="width: 200px;"
-    tabindex="-1"
-  >
-    <div
-      class="sue-modal-container"
-    >
-      <div
-        class="sue-modal-body"
-      >
-        <div
-          class="sue-modal-confirm-body-wrapper"
-        >
-          <div
-            class="sue-modal-confirm-body"
-          >
-            <span
-              aria-label="check-circle"
-              class="sue-icon sue-icon-check-circle"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="check-circle"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm193.5 301.7l-210.6 292a31.8 31.8 0 01-51.7 0L318.5 484.9c-3.8-5.3 0-12.7 6.5-12.7h46.9c10.2 0 19.9 4.9 25.9 13.3l71.2 98.8 157.2-218c6-8.3 15.6-13.3 25.9-13.3H699c6.5 0 10.3 7.4 6.5 12.7z"
-                />
-              </svg>
-            </span>
-            <div
-              class="sue-modal-confirm-paragraph"
-            >
-              <div
-                class="sue-modal-confirm-content"
-              >
-                A good news!
-              </div>
-            </div>
-          </div>
-          <div
-            class="sue-modal-confirm-btns"
-          >
-            <button
-              class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-              type="button"
-            >
-              <span>
-                OK
-              </span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    aria-modal="true"
-    class="sue-modal sue-modal-pure-panel sue-modal-confirm sue-modal-confirm-confirm css-var-test-id sue-css-var"
-    role="dialog"
-    style="width: 300px;"
-    tabindex="-1"
-  >
-    <div
-      class="sue-modal-container"
-    >
-      <div
-        class="sue-modal-body"
-      >
-        <div
-          class="sue-modal-confirm-body-wrapper"
-        >
-          <div
-            class="sue-modal-confirm-body sue-modal-confirm-body-has-title"
-          >
-            <span
-              aria-label="exclamation-circle"
-              class="sue-icon sue-icon-exclamation-circle"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="exclamation-circle"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm-32 232c0-4.4 3.6-8 8-8h48c4.4 0 8 3.6 8 8v272c0 4.4-3.6 8-8 8h-48c-4.4 0-8-3.6-8-8V296zm32 440a48.01 48.01 0 010-96 48.01 48.01 0 010 96z"
-                />
-              </svg>
-            </span>
-            <div
-              class="sue-modal-confirm-paragraph"
-            >
-              <span
-                class="sue-modal-confirm-title"
-              >
-                Confirm This?
-              </span>
-              <div
-                class="sue-modal-confirm-content"
-              >
-                Some descriptions.
-              </div>
-            </div>
-          </div>
-          <div
-            class="sue-modal-confirm-btns"
-          >
-            <button
-              class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-              type="button"
-            >
-              <span>
-                Cancel
-              </span>
-            </button>
-            <button
-              class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-              type="button"
-            >
-              <span>
-                OK
-              </span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/modal/demo/component-token.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/modal/demo/confirm.tsx extend context correctly 1`] = `
 <div
@@ -411,45 +96,6 @@ exports[`renders components/modal/demo/confirm-router.tsx extend context correct
 `;
 
 exports[`renders components/modal/demo/confirm-router.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/modal/demo/custom-mouse-position.tsx extend context correctly 1`] = `
-<button
-  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-  type="button"
->
-  <span>
-    Open Modal
-  </span>
-</button>
-`;
-
-exports[`renders components/modal/demo/custom-mouse-position.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/modal/demo/dark.tsx extend context correctly 1`] = `
-<button
-  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-  type="button"
->
-  <span>
-    Open Modal
-  </span>
-</button>
-`;
-
-exports[`renders components/modal/demo/dark.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/modal/demo/footer.tsx extend context correctly 1`] = `
-<button
-  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-  type="button"
->
-  <span>
-    Open Modal with customized footer
-  </span>
-</button>
-`;
-
-exports[`renders components/modal/demo/footer.tsx extend context correctly 2`] = `[]`;
 
 exports[`renders components/modal/demo/footer-render.tsx extend context correctly 1`] = `
 <div
@@ -717,8 +363,21 @@ exports[`renders components/modal/demo/nested.tsx extend context correctly 1`] =
 
 exports[`renders components/modal/demo/nested.tsx extend context correctly 2`] = `[]`;
 
+exports[`renders components/modal/demo/open.tsx extend context correctly 1`] = `
+<button
+  class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
+  type="button"
+>
+  <span>
+    Open with Modal.open
+  </span>
+</button>
+`;
+
+exports[`renders components/modal/demo/open.tsx extend context correctly 2`] = `[]`;
+
 exports[`renders components/modal/demo/position.tsx extend context correctly 1`] = `
-Array [
+[
   <button
     class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
     type="button"
@@ -764,26 +423,26 @@ exports[`renders components/modal/demo/render-panel.tsx extend context correctly
         <span
           class="sue-modal-close-x"
         >
-          <span
-            aria-label="close"
-            class="sue-icon sue-icon-close sue-modal-close-icon"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-x sue-icon sue-modal-close-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="close"
-              fill="currentColor"
-              fill-rule="evenodd"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M18 6 6 18"
+            />
+            <path
+              d="m6 6 12 12"
+            />
+          </svg>
         </span>
       </button>
       <div
@@ -841,25 +500,28 @@ exports[`renders components/modal/demo/render-panel.tsx extend context correctly
           <div
             class="sue-modal-confirm-body"
           >
-            <span
-              aria-label="check-circle"
-              class="sue-icon sue-icon-check-circle"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-circle-check lucide-check-circle-2 sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="check-circle"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm193.5 301.7l-210.6 292a31.8 31.8 0 01-51.7 0L318.5 484.9c-3.8-5.3 0-12.7 6.5-12.7h46.9c10.2 0 19.9 4.9 25.9 13.3l71.2 98.8 157.2-218c6-8.3 15.6-13.3 25.9-13.3H699c6.5 0 10.3 7.4 6.5 12.7z"
-                />
-              </svg>
-            </span>
+              <circle
+                cx="12"
+                cy="12"
+                r="10"
+              />
+              <path
+                d="m16 9-5.5 5.5L8 12"
+              />
+            </svg>
             <div
               class="sue-modal-confirm-paragraph"
             >
@@ -905,25 +567,37 @@ exports[`renders components/modal/demo/render-panel.tsx extend context correctly
           <div
             class="sue-modal-confirm-body sue-modal-confirm-body-has-title"
           >
-            <span
-              aria-label="exclamation-circle"
-              class="sue-icon sue-icon-exclamation-circle"
-              role="img"
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-circle-alert lucide-alert-circle sue-icon"
+              fill="none"
+              height="1em"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              <svg
-                aria-hidden="true"
-                data-icon="exclamation-circle"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm-32 232c0-4.4 3.6-8 8-8h48c4.4 0 8 3.6 8 8v272c0 4.4-3.6 8-8 8h-48c-4.4 0-8-3.6-8-8V296zm32 440a48.01 48.01 0 010-96 48.01 48.01 0 010 96z"
-                />
-              </svg>
-            </span>
+              <circle
+                cx="12"
+                cy="12"
+                r="10"
+              />
+              <line
+                x1="12"
+                x2="12"
+                y1="8"
+                y2="12"
+              />
+              <line
+                x1="12"
+                x2="12.01"
+                y1="16"
+                y2="16"
+              />
+            </svg>
             <div
               class="sue-modal-confirm-paragraph"
             >
@@ -981,26 +655,26 @@ exports[`renders components/modal/demo/render-panel.tsx extend context correctly
         <span
           class="sue-modal-close-x"
         >
-          <span
-            aria-label="close"
-            class="sue-icon sue-icon-close sue-modal-close-icon"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-x sue-icon sue-modal-close-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="close"
-              fill="currentColor"
-              fill-rule="evenodd"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-              />
-            </svg>
-          </span>
+            <path
+              d="M18 6 6 18"
+            />
+            <path
+              d="m6 6 12 12"
+            />
+          </svg>
         </span>
       </button>
       <div
@@ -1015,16 +689,14 @@ exports[`renders components/modal/demo/render-panel.tsx extend context correctly
       <div
         class="sue-modal-body"
       >
-        <div
-          class="sue-typography css-var-test-id"
-        >
+        <p>
           <a
-            class="sue-typography sue-typography-link css-var-test-id"
-            href="https://github.com/ant-design/ant-design/pull/44318"
+            href="#"
+            style="color: var(--sue-color-link, #1677ff);"
           >
             Feature #44318
           </a>
-        </div>
+        </p>
       </div>
       <div
         class="sue-modal-footer"
@@ -1224,229 +896,3 @@ exports[`renders components/modal/demo/width.tsx extend context correctly 1`] = 
 `;
 
 exports[`renders components/modal/demo/width.tsx extend context correctly 2`] = `[]`;
-
-exports[`renders components/modal/demo/wireframe.tsx extend context correctly 1`] = `
-<div
-  style="display: flex; flex-direction: column; row-gap: 16px;"
->
-  <div
-    aria-modal="true"
-    class="sue-modal sue-modal-pure-panel css-var-test-id sue-css-var"
-    role="dialog"
-    style="width: 100%;"
-    tabindex="-1"
-  >
-    <div
-      class="sue-modal-container"
-    >
-      <button
-        aria-label="Close"
-        class="sue-modal-close"
-        type="button"
-      >
-        <span
-          class="sue-modal-close-x"
-        >
-          <span
-            aria-label="close"
-            class="sue-icon sue-icon-close sue-modal-close-icon"
-            role="img"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon="close"
-              fill="currentColor"
-              fill-rule="evenodd"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
-              />
-            </svg>
-          </span>
-        </span>
-      </button>
-      <div
-        class="sue-modal-header"
-      >
-        <div
-          class="sue-modal-title"
-        >
-          Hello World!
-        </div>
-      </div>
-      <div
-        class="sue-modal-body"
-      >
-        Hello World?!
-      </div>
-      <div
-        class="sue-modal-footer"
-      >
-        <button
-          class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-          type="button"
-        >
-          <span>
-            Cancel
-          </span>
-        </button>
-        <button
-          class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-          type="button"
-        >
-          <span>
-            OK
-          </span>
-        </button>
-      </div>
-    </div>
-  </div>
-  <div
-    aria-modal="true"
-    class="sue-modal sue-modal-pure-panel sue-modal-confirm sue-modal-confirm-success css-var-test-id sue-css-var"
-    role="dialog"
-    style="width: 200px;"
-    tabindex="-1"
-  >
-    <div
-      class="sue-modal-container"
-    >
-      <div
-        class="sue-modal-body"
-      >
-        <div
-          class="sue-modal-confirm-body-wrapper"
-        >
-          <div
-            class="sue-modal-confirm-body"
-          >
-            <span
-              aria-label="check-circle"
-              class="sue-icon sue-icon-check-circle"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="check-circle"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm193.5 301.7l-210.6 292a31.8 31.8 0 01-51.7 0L318.5 484.9c-3.8-5.3 0-12.7 6.5-12.7h46.9c10.2 0 19.9 4.9 25.9 13.3l71.2 98.8 157.2-218c6-8.3 15.6-13.3 25.9-13.3H699c6.5 0 10.3 7.4 6.5 12.7z"
-                />
-              </svg>
-            </span>
-            <div
-              class="sue-modal-confirm-paragraph"
-            >
-              <div
-                class="sue-modal-confirm-content"
-              >
-                A good news!
-              </div>
-            </div>
-          </div>
-          <div
-            class="sue-modal-confirm-btns"
-          >
-            <button
-              class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-              type="button"
-            >
-              <span>
-                OK
-              </span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div
-    aria-modal="true"
-    class="sue-modal sue-modal-pure-panel sue-modal-confirm sue-modal-confirm-confirm css-var-test-id sue-css-var"
-    role="dialog"
-    style="width: 300px;"
-    tabindex="-1"
-  >
-    <div
-      class="sue-modal-container"
-    >
-      <div
-        class="sue-modal-body"
-      >
-        <div
-          class="sue-modal-confirm-body-wrapper"
-        >
-          <div
-            class="sue-modal-confirm-body sue-modal-confirm-body-has-title"
-          >
-            <span
-              aria-label="exclamation-circle"
-              class="sue-icon sue-icon-exclamation-circle"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="exclamation-circle"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448 448-200.6 448-448S759.4 64 512 64zm-32 232c0-4.4 3.6-8 8-8h48c4.4 0 8 3.6 8 8v272c0 4.4-3.6 8-8 8h-48c-4.4 0-8-3.6-8-8V296zm32 440a48.01 48.01 0 010-96 48.01 48.01 0 010 96z"
-                />
-              </svg>
-            </span>
-            <div
-              class="sue-modal-confirm-paragraph"
-            >
-              <span
-                class="sue-modal-confirm-title"
-              >
-                Confirm This?
-              </span>
-              <div
-                class="sue-modal-confirm-content"
-              >
-                Some descriptions.
-              </div>
-            </div>
-          </div>
-          <div
-            class="sue-modal-confirm-btns"
-          >
-            <button
-              class="sue-btn css-var-test-id sue-btn-default sue-btn-color-default sue-btn-variant-outlined"
-              type="button"
-            >
-              <span>
-                Cancel
-              </span>
-            </button>
-            <button
-              class="sue-btn css-var-test-id sue-btn-primary sue-btn-color-primary sue-btn-variant-solid"
-              type="button"
-            >
-              <span>
-                OK
-              </span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`renders components/modal/demo/wireframe.tsx extend context correctly 2`] = `[]`;
