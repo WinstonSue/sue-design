@@ -1,10 +1,101 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Table.filter > clearFilters should support params 1`] = `null`;
+exports[`Table.filter > clearFilters should support params 1`] = `
+<div
+  class="sue-dropdown-custom-view"
+  id="customFilter"
+>
+  <button
+    id="setNoParams"
+    type="button"
+  >
+    setSelectedKeys
+  </button>
+  <button
+    id="resetNoParams"
+    type="button"
+  >
+    Reset
+  </button>
+  <button
+    id="setConfirm"
+    type="button"
+  >
+    setSelectedKeys
+  </button>
+  <button
+    id="resetConfirm"
+    type="button"
+  >
+    Reset
+  </button>
+  <button
+    id="setClose"
+    type="button"
+  >
+    setSelectedKeys
+  </button>
+  <button
+    id="resetClose"
+    type="button"
+  >
+    Reset
+  </button>
+  <button
+    id="setParams"
+    type="button"
+  >
+    setSelectedKeys
+  </button>
+  <button
+    id="resetParams"
+    type="button"
+  >
+    Reset
+  </button>
+</div>
+`;
 
-exports[`Table.filter > override custom filter correctly 1`] = `null`;
+exports[`Table.filter > override custom filter correctly 1`] = `
+<div
+  class="sue-dropdown-custom-view"
+  id="customFilter"
+>
+  <span
+    id="setSelectedKeys"
+  >
+    setSelectedKeys
+  </span>
+  <span
+    id="confirm"
+  >
+    Confirm
+  </span>
+  <span
+    id="reset"
+  >
+    Reset
+  </span>
+  <span
+    id="simulateOnSelect"
+  >
+    SimulateOnSelect
+  </span>
+</div>
+`;
 
-exports[`Table.filter > renders custom content correctly 1`] = `null`;
+exports[`Table.filter > renders custom content correctly 1`] = `
+<div
+  class="sue-table-filter-dropdown"
+  role="presentation"
+>
+  <div
+    class="custom-filter-dropdown"
+  >
+    custom filter
+  </div>
+</div>
+`;
 
 exports[`Table.filter > renders custom filter icon as ReactNode 1`] = `
 <div
@@ -216,6 +307,14 @@ exports[`Table.filter > renders custom filter icon as string correctly 1`] = `
 </div>
 `;
 
+exports[`Table.filter > renders custom filter icon correctly 1`] = `
+<span
+  class="customize-icon"
+>
+  filtered
+</span>
+`;
+
 exports[`Table.filter > renders custom filter icon with right Tooltip title 1`] = `
 <div
   class="css-var-root sue-table-css-var sue-table-wrapper"
@@ -267,6 +366,26 @@ exports[`Table.filter > renders custom filter icon with right Tooltip title 1`] 
                         >
                           Tooltip
                         </span>
+                        <div
+                          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-root sue-tooltip-placement-top"
+                          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1100;"
+                        >
+                          <div
+                            class="sue-tooltip-arrow"
+                            style="position: absolute; bottom: 0px; left: 0px;"
+                          >
+                            <span
+                              class="sue-tooltip-arrow-content"
+                            />
+                          </div>
+                          <div
+                            class="sue-tooltip-container"
+                            id="test-id"
+                            role="tooltip"
+                          >
+                            title
+                          </div>
+                        </div>
                       </span>
                     </div>
                   </th>
@@ -445,577 +564,7 @@ exports[`Table.filter > renders filter correctly 1`] = `
 </div>
 `;
 
-exports[`Table.filter > renders menu correctly 1`] = `null`;
-
-exports[`Table.filter > renders radio filter correctly 1`] = `null`;
-
-exports[`Table.filter clearFilters should support params 1`] = `
-<div
-  class="sue-dropdown-custom-view"
-  id="customFilter"
->
-  <button
-    id="setNoParams"
-    type="button"
-  >
-    setSelectedKeys
-  </button>
-  <button
-    id="resetNoParams"
-    type="button"
-  >
-    Reset
-  </button>
-  <button
-    id="setConfirm"
-    type="button"
-  >
-    setSelectedKeys
-  </button>
-  <button
-    id="resetConfirm"
-    type="button"
-  >
-    Reset
-  </button>
-  <button
-    id="setClose"
-    type="button"
-  >
-    setSelectedKeys
-  </button>
-  <button
-    id="resetClose"
-    type="button"
-  >
-    Reset
-  </button>
-  <button
-    id="setParams"
-    type="button"
-  >
-    setSelectedKeys
-  </button>
-  <button
-    id="resetParams"
-    type="button"
-  >
-    Reset
-  </button>
-</div>
-`;
-
-exports[`Table.filter override custom filter correctly 1`] = `
-<div
-  class="sue-dropdown-custom-view"
-  id="customFilter"
->
-  <span
-    id="setSelectedKeys"
-  >
-    setSelectedKeys
-  </span>
-  <span
-    id="confirm"
-  >
-    Confirm
-  </span>
-  <span
-    id="reset"
-  >
-    Reset
-  </span>
-  <span
-    id="simulateOnSelect"
-  >
-    SimulateOnSelect
-  </span>
-</div>
-`;
-
-exports[`Table.filter renders custom content correctly 1`] = `
-<div
-  class="sue-table-filter-dropdown"
-  role="presentation"
->
-  <div
-    class="custom-filter-dropdown"
-  >
-    custom filter
-  </div>
-</div>
-`;
-
-exports[`Table.filter renders custom filter icon as ReactNode 1`] = `
-<div
-  class="css-var-root sue-table-css-var sue-table-wrapper"
->
-  <div
-    aria-busy="false"
-    aria-live="polite"
-    class="sue-spin css-var-root"
-  >
-    <div
-      class="sue-spin-container"
-    >
-      <div
-        class="sue-table css-var-root sue-table-css-var"
-      >
-        <div
-          class="sue-table-container"
-        >
-          <div
-            class="sue-table-content"
-          >
-            <table
-              style="table-layout: auto;"
-            >
-              <thead
-                class="sue-table-thead"
-              >
-                <tr>
-                  <th
-                    class="sue-table-cell"
-                    scope="col"
-                  >
-                    <div
-                      class="sue-table-filter-column"
-                    >
-                      <span
-                        class="sue-table-column-title"
-                      >
-                        Name
-                      </span>
-                      <span
-                        class="sue-dropdown-trigger sue-table-filter-trigger"
-                        role="button"
-                        tabindex="-1"
-                      >
-                        <span
-                          class="customize-icon"
-                        />
-                      </span>
-                    </div>
-                  </th>
-                </tr>
-              </thead>
-              <tbody
-                class="sue-table-tbody"
-              >
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="0"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jack
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="1"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Lucy
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="2"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Tom
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="3"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jerry
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`Table.filter renders custom filter icon as string correctly 1`] = `
-<div
-  class="css-var-root sue-table-css-var sue-table-wrapper"
->
-  <div
-    aria-busy="false"
-    aria-live="polite"
-    class="sue-spin css-var-root"
-  >
-    <div
-      class="sue-spin-container"
-    >
-      <div
-        class="sue-table css-var-root sue-table-css-var"
-      >
-        <div
-          class="sue-table-container"
-        >
-          <div
-            class="sue-table-content"
-          >
-            <table
-              style="table-layout: auto;"
-            >
-              <thead
-                class="sue-table-thead"
-              >
-                <tr>
-                  <th
-                    class="sue-table-cell"
-                    scope="col"
-                  >
-                    <div
-                      class="sue-table-filter-column"
-                    >
-                      <span
-                        class="sue-table-column-title"
-                      >
-                        Name
-                      </span>
-                      <span
-                        class="sue-dropdown-trigger sue-table-filter-trigger"
-                        role="button"
-                        tabindex="-1"
-                      >
-                        string
-                      </span>
-                    </div>
-                  </th>
-                </tr>
-              </thead>
-              <tbody
-                class="sue-table-tbody"
-              >
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="0"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jack
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="1"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Lucy
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="2"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Tom
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="3"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jerry
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`Table.filter renders custom filter icon correctly 1`] = `
-<span
-  class="customize-icon"
->
-  filtered
-</span>
-`;
-
-exports[`Table.filter renders custom filter icon with right Tooltip title 1`] = `
-<div
-  class="css-var-root sue-table-css-var sue-table-wrapper"
->
-  <div
-    aria-busy="false"
-    aria-live="polite"
-    class="sue-spin css-var-root"
-  >
-    <div
-      class="sue-spin-container"
-    >
-      <div
-        class="sue-table css-var-root sue-table-css-var"
-      >
-        <div
-          class="sue-table-container"
-        >
-          <div
-            class="sue-table-content"
-          >
-            <table
-              style="table-layout: auto;"
-            >
-              <thead
-                class="sue-table-thead"
-              >
-                <tr>
-                  <th
-                    class="sue-table-cell"
-                    scope="col"
-                  >
-                    <div
-                      class="sue-table-filter-column"
-                    >
-                      <span
-                        class="sue-table-column-title"
-                      >
-                        Name
-                      </span>
-                      <span
-                        class="sue-dropdown-trigger sue-table-filter-trigger"
-                        role="button"
-                        tabindex="-1"
-                      >
-                        <span
-                          aria-describedby="test-id"
-                          class="sue-tooltip-open"
-                        >
-                          Tooltip
-                        </span>
-                        <div
-                          class="sue-tooltip sue-zoom-big-fast-appear sue-zoom-big-fast-appear-prepare sue-zoom-big-fast sue-tooltip-css-var css-var-root sue-tooltip-placement-top"
-                          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-                        >
-                          <div
-                            class="sue-tooltip-arrow"
-                            style="position: absolute; bottom: 0px; left: 0px;"
-                          >
-                            <span
-                              class="sue-tooltip-arrow-content"
-                            />
-                          </div>
-                          <div
-                            class="sue-tooltip-container"
-                            id="test-id"
-                            role="tooltip"
-                          >
-                            title
-                          </div>
-                        </div>
-                      </span>
-                    </div>
-                  </th>
-                </tr>
-              </thead>
-              <tbody
-                class="sue-table-tbody"
-              >
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="0"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jack
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="1"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Lucy
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="2"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Tom
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="3"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jerry
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`Table.filter renders filter correctly 1`] = `
-<div
-  class="css-var-root sue-table-css-var sue-table-wrapper"
->
-  <div
-    aria-busy="false"
-    aria-live="polite"
-    class="sue-spin css-var-root"
-  >
-    <div
-      class="sue-spin-container"
-    >
-      <div
-        class="sue-table css-var-root sue-table-css-var"
-      >
-        <div
-          class="sue-table-container"
-        >
-          <div
-            class="sue-table-content"
-          >
-            <table
-              style="table-layout: auto;"
-            >
-              <thead
-                class="sue-table-thead"
-              >
-                <tr>
-                  <th
-                    class="sue-table-cell"
-                    scope="col"
-                  >
-                    <div
-                      class="sue-table-filter-column"
-                    >
-                      <span
-                        class="sue-table-column-title"
-                      >
-                        Name
-                      </span>
-                      <span
-                        class="sue-dropdown-trigger sue-table-filter-trigger"
-                        role="button"
-                        tabindex="-1"
-                      >
-                        <span
-                          aria-label="filter"
-                          class="sue-icon sue-icon-filter"
-                          role="img"
-                        >
-                          <svg
-                            aria-hidden="true"
-                            data-icon="filter"
-                            fill="currentColor"
-                            focusable="false"
-                            height="1em"
-                            viewBox="64 64 896 896"
-                            width="1em"
-                          >
-                            <path
-                              d="M349 838c0 17.7 14.2 32 31.8 32h262.4c17.6 0 31.8-14.3 31.8-32V642H349v196zm531.1-684H143.9c-24.5 0-39.8 26.7-27.5 48l221.3 376h348.8l221.3-376c12.1-21.3-3.2-48-27.7-48z"
-                            />
-                          </svg>
-                        </span>
-                      </span>
-                    </div>
-                  </th>
-                </tr>
-              </thead>
-              <tbody
-                class="sue-table-tbody"
-              >
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="0"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jack
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="1"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Lucy
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="2"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Tom
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="3"
-                >
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jerry
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`Table.filter renders menu correctly 1`] = `
+exports[`Table.filter > renders menu correctly 1`] = `
 <div
   class="sue-table-filter-dropdown"
   role="presentation"
@@ -1044,6 +593,7 @@ exports[`Table.filter renders menu correctly 1`] = `
             <input
               class="sue-checkbox-input"
               type="checkbox"
+              value=""
             />
           </span>
         </label>
@@ -1070,6 +620,7 @@ exports[`Table.filter renders menu correctly 1`] = `
             <input
               class="sue-checkbox-input"
               type="checkbox"
+              value=""
             />
           </span>
         </label>
@@ -1099,25 +650,23 @@ exports[`Table.filter renders menu correctly 1`] = `
         <span
           class="sue-dropdown-menu-submenu-expand-icon sue-dropdown-menu-submenu-arrow"
         >
-          <span
-            aria-label="right"
-            class="sue-icon sue-icon-right sue-dropdown-menu-submenu-arrow-icon"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-right sue-icon sue-dropdown-menu-submenu-arrow-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="right"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m9 18 6-6-6-6"
+            />
+          </svg>
         </span>
       </div>
     </li>
@@ -1150,7 +699,7 @@ exports[`Table.filter renders menu correctly 1`] = `
 </div>
 `;
 
-exports[`Table.filter renders radio filter correctly 1`] = `
+exports[`Table.filter > renders radio filter correctly 1`] = `
 <div
   class="sue-table-filter-dropdown"
   role="presentation"
@@ -1234,25 +783,23 @@ exports[`Table.filter renders radio filter correctly 1`] = `
         <span
           class="sue-dropdown-menu-submenu-expand-icon sue-dropdown-menu-submenu-arrow"
         >
-          <span
-            aria-label="right"
-            class="sue-icon sue-icon-right sue-dropdown-menu-submenu-arrow-icon"
-            role="img"
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-chevron-right sue-icon sue-dropdown-menu-submenu-arrow-icon"
+            fill="none"
+            height="1em"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
           >
-            <svg
-              aria-hidden="true"
-              data-icon="right"
-              fill="currentColor"
-              focusable="false"
-              height="1em"
-              viewBox="64 64 896 896"
-              width="1em"
-            >
-              <path
-                d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-              />
-            </svg>
-          </span>
+            <path
+              d="m9 18 6-6-6-6"
+            />
+          </svg>
         </span>
       </div>
     </li>

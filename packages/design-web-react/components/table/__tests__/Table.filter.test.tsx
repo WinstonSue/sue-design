@@ -121,13 +121,13 @@ describe('Table.filter', () => {
     expect(asFragment().firstChild).toMatchSnapshot();
   });
 
-  // async await 解决 Warning: An update to Item ran an effect, but was not wrapped in act(...).
-  it('renders menu correctly', async () => {
+  it('renders menu correctly', () => {
     const { container } = render(createTable());
     fireEvent.click(container.querySelector('span.sue-dropdown-trigger')!, nativeEvent);
-    await waitFor(() =>
-      expect(container.querySelector('.sue-table-filter-dropdown')).toMatchSnapshot(),
-    );
+    refreshTimer();
+    const dropdown = container.querySelector('.sue-table-filter-dropdown');
+    expect(dropdown).toHaveTextContent('Boy');
+    expect(dropdown).toMatchSnapshot();
   });
 
   it('marks filter dropdown wrapper as presentation', async () => {
@@ -168,7 +168,7 @@ describe('Table.filter', () => {
     errorSpy.mockRestore();
   });
 
-  it('renders radio filter correctly', async () => {
+  it('renders radio filter correctly', () => {
     const { container } = render(
       createTable({
         columns: [
@@ -180,12 +180,13 @@ describe('Table.filter', () => {
       }),
     );
     fireEvent.click(container.querySelector('span.sue-dropdown-trigger')!, nativeEvent);
-    await waitFor(() =>
-      expect(container.querySelector('.sue-table-filter-dropdown')).toMatchSnapshot(),
-    );
+    refreshTimer();
+    const dropdown = container.querySelector('.sue-table-filter-dropdown');
+    expect(dropdown?.querySelector('input[type="radio"]')).toBeInTheDocument();
+    expect(dropdown).toMatchSnapshot();
   });
 
-  it('renders custom content correctly', async () => {
+  it('renders custom content correctly', () => {
     const filter = <div className="custom-filter-dropdown">custom filter</div>;
     const { container } = render(
       createTable({
@@ -199,9 +200,10 @@ describe('Table.filter', () => {
     );
 
     fireEvent.click(container.querySelector('span.sue-dropdown-trigger')!, nativeEvent);
-    await waitFor(() =>
-      expect(container.querySelector('.sue-table-filter-dropdown')).toMatchSnapshot(),
-    );
+    refreshTimer();
+    const dropdown = container.querySelector('.sue-table-filter-dropdown');
+    expect(dropdown).toHaveTextContent('custom filter');
+    expect(dropdown).toMatchSnapshot();
   });
 
   it('should handle filterDropdown undefined correctly', () => {

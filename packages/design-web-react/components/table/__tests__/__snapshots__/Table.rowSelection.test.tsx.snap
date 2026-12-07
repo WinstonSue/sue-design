@@ -1,6 +1,59 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`Table.rowSelection > render with default selection correctly 1`] = `null`;
+exports[`Table.rowSelection > render with default selection correctly 1`] = `
+<div
+  class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-root sue-dropdown-css-var sue-dropdown-placement-bottomLeft"
+  style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1100;"
+>
+  <ul
+    class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-root sue-dropdown-css-var css-var-root sue-dropdown-menu-css-var"
+    data-menu-list="true"
+    role="menu"
+    tabindex="0"
+  >
+    <li
+      class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
+      data-menu-id="rc-menu-uuid-all"
+      role="menuitem"
+      tabindex="-1"
+    >
+      <span
+        class="sue-dropdown-menu-title-content"
+      >
+        Select all data
+      </span>
+    </li>
+    <li
+      class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
+      data-menu-id="rc-menu-uuid-invert"
+      role="menuitem"
+      tabindex="-1"
+    >
+      <span
+        class="sue-dropdown-menu-title-content"
+      >
+        Invert current page
+      </span>
+    </li>
+    <li
+      class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
+      data-menu-id="rc-menu-uuid-none"
+      role="menuitem"
+      tabindex="-1"
+    >
+      <span
+        class="sue-dropdown-menu-title-content"
+      >
+        Clear all data
+      </span>
+    </li>
+  </ul>
+  <div
+    aria-hidden="true"
+    style="display: none;"
+  />
+</div>
+`;
 
 exports[`Table.rowSelection > should support getPopupContainer 1`] = `
 <div
@@ -79,59 +132,59 @@ exports[`Table.rowSelection > should support getPopupContainer 1`] = `
                               d="m6 9 6 6 6-6"
                             />
                           </svg>
-                          <div
-                            class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-root sue-dropdown-css-var sue-dropdown-placement-bottomLeft"
-                            style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-                          >
-                            <ul
-                              class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-root sue-dropdown-css-var css-var-root sue-dropdown-menu-css-var"
-                              data-menu-list="true"
-                              role="menu"
-                              tabindex="0"
-                            >
-                              <li
-                                class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                                data-menu-id="rc-menu-uuid-all"
-                                role="menuitem"
-                                tabindex="-1"
-                              >
-                                <span
-                                  class="sue-dropdown-menu-title-content"
-                                >
-                                  Select all data
-                                </span>
-                              </li>
-                              <li
-                                class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                                data-menu-id="rc-menu-uuid-invert"
-                                role="menuitem"
-                                tabindex="-1"
-                              >
-                                <span
-                                  class="sue-dropdown-menu-title-content"
-                                >
-                                  Invert current page
-                                </span>
-                              </li>
-                              <li
-                                class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                                data-menu-id="rc-menu-uuid-none"
-                                role="menuitem"
-                                tabindex="-1"
-                              >
-                                <span
-                                  class="sue-dropdown-menu-title-content"
-                                >
-                                  Clear all data
-                                </span>
-                              </li>
-                            </ul>
-                            <div
-                              aria-hidden="true"
-                              style="display: none;"
-                            />
-                          </div>
                         </span>
+                        <div
+                          class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-root sue-dropdown-css-var sue-dropdown-placement-bottomLeft"
+                          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1100;"
+                        >
+                          <ul
+                            class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-root sue-dropdown-css-var css-var-root sue-dropdown-menu-css-var"
+                            data-menu-list="true"
+                            role="menu"
+                            tabindex="0"
+                          >
+                            <li
+                              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
+                              data-menu-id="rc-menu-uuid-all"
+                              role="menuitem"
+                              tabindex="-1"
+                            >
+                              <span
+                                class="sue-dropdown-menu-title-content"
+                              >
+                                Select all data
+                              </span>
+                            </li>
+                            <li
+                              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
+                              data-menu-id="rc-menu-uuid-invert"
+                              role="menuitem"
+                              tabindex="-1"
+                            >
+                              <span
+                                class="sue-dropdown-menu-title-content"
+                              >
+                                Invert current page
+                              </span>
+                            </li>
+                            <li
+                              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
+                              data-menu-id="rc-menu-uuid-none"
+                              role="menuitem"
+                              tabindex="-1"
+                            >
+                              <span
+                                class="sue-dropdown-menu-title-content"
+                              >
+                                Clear all data
+                              </span>
+                            </li>
+                          </ul>
+                          <div
+                            aria-hidden="true"
+                            style="display: none;"
+                          />
+                        </div>
                       </div>
                     </div>
                   </th>
@@ -423,7 +476,7 @@ exports[`Table.rowSelection > should support getPopupContainer from ConfigProvid
                         </span>
                         <div
                           class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-root sue-dropdown-css-var sue-dropdown-placement-bottomLeft"
-                          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
+                          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box; z-index: 1100;"
                         >
                           <ul
                             class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-root sue-dropdown-css-var css-var-root sue-dropdown-menu-css-var"
@@ -940,1008 +993,6 @@ exports[`Table.rowSelection > use column as selection column when key is \`selec
                 d="m9 18 6-6-6-6"
               />
             </svg>
-          </button>
-        </li>
-      </ul>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`Table.rowSelection render with default selection correctly 1`] = `
-<div
-  class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-root sue-dropdown-css-var sue-dropdown-placement-bottomLeft"
-  style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
->
-  <ul
-    class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-root sue-dropdown-css-var css-var-root sue-dropdown-menu-css-var"
-    data-menu-list="true"
-    role="menu"
-    tabindex="0"
-  >
-    <li
-      class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-      data-menu-id="rc-menu-uuid-all"
-      role="menuitem"
-      tabindex="-1"
-    >
-      <span
-        class="sue-dropdown-menu-title-content"
-      >
-        Select all data
-      </span>
-    </li>
-    <li
-      class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-      data-menu-id="rc-menu-uuid-invert"
-      role="menuitem"
-      tabindex="-1"
-    >
-      <span
-        class="sue-dropdown-menu-title-content"
-      >
-        Invert current page
-      </span>
-    </li>
-    <li
-      class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-      data-menu-id="rc-menu-uuid-none"
-      role="menuitem"
-      tabindex="-1"
-    >
-      <span
-        class="sue-dropdown-menu-title-content"
-      >
-        Clear all data
-      </span>
-    </li>
-  </ul>
-  <div
-    aria-hidden="true"
-    style="display: none;"
-  />
-</div>
-`;
-
-exports[`Table.rowSelection should support getPopupContainer 1`] = `
-<div
-  class="css-var-root sue-table-css-var sue-table-wrapper"
->
-  <div
-    aria-busy="false"
-    aria-live="polite"
-    class="sue-spin css-var-root"
-  >
-    <div
-      class="sue-spin-container"
-    >
-      <div
-        class="sue-table css-var-root sue-table-css-var"
-      >
-        <div
-          class="sue-table-container"
-        >
-          <div
-            class="sue-table-content"
-          >
-            <table
-              style="table-layout: auto;"
-            >
-              <colgroup>
-                <col
-                  class="sue-table-selection-col"
-                />
-              </colgroup>
-              <thead
-                class="sue-table-thead"
-              >
-                <tr>
-                  <th
-                    class="sue-table-cell sue-table-selection-column"
-                    scope="col"
-                  >
-                    <div
-                      class="sue-table-selection"
-                    >
-                      <label
-                        class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                      >
-                        <span
-                          class="sue-checkbox sue-wave-target"
-                        >
-                          <input
-                            aria-label="Custom selection"
-                            class="sue-checkbox-input"
-                            type="checkbox"
-                          />
-                        </span>
-                      </label>
-                      <div
-                        class="sue-table-selection-extra"
-                      >
-                        <span
-                          class="sue-dropdown-trigger sue-dropdown-open"
-                        >
-                          <span
-                            aria-label="down"
-                            class="sue-icon sue-icon-down"
-                            role="img"
-                          >
-                            <svg
-                              aria-hidden="true"
-                              data-icon="down"
-                              fill="currentColor"
-                              focusable="false"
-                              height="1em"
-                              viewBox="64 64 896 896"
-                              width="1em"
-                            >
-                              <path
-                                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                              />
-                            </svg>
-                          </span>
-                        </span>
-                        <div
-                          class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-root sue-dropdown-css-var sue-dropdown-placement-bottomLeft"
-                          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-                        >
-                          <ul
-                            class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-root sue-dropdown-css-var css-var-root sue-dropdown-menu-css-var"
-                            data-menu-list="true"
-                            role="menu"
-                            tabindex="0"
-                          >
-                            <li
-                              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                              data-menu-id="rc-menu-uuid-all"
-                              role="menuitem"
-                              tabindex="-1"
-                            >
-                              <span
-                                class="sue-dropdown-menu-title-content"
-                              >
-                                Select all data
-                              </span>
-                            </li>
-                            <li
-                              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                              data-menu-id="rc-menu-uuid-invert"
-                              role="menuitem"
-                              tabindex="-1"
-                            >
-                              <span
-                                class="sue-dropdown-menu-title-content"
-                              >
-                                Invert current page
-                              </span>
-                            </li>
-                            <li
-                              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                              data-menu-id="rc-menu-uuid-none"
-                              role="menuitem"
-                              tabindex="-1"
-                            >
-                              <span
-                                class="sue-dropdown-menu-title-content"
-                              >
-                                Clear all data
-                              </span>
-                            </li>
-                          </ul>
-                          <div
-                            aria-hidden="true"
-                            style="display: none;"
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </th>
-                  <th
-                    class="sue-table-cell"
-                    scope="col"
-                  >
-                    Name
-                  </th>
-                </tr>
-              </thead>
-              <tbody
-                class="sue-table-tbody"
-              >
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="0"
-                >
-                  <td
-                    class="sue-table-cell sue-table-selection-column"
-                  >
-                    <label
-                      class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                    >
-                      <span
-                        class="sue-checkbox sue-wave-target"
-                      >
-                        <input
-                          aria-label="Select row 1"
-                          class="sue-checkbox-input"
-                          type="checkbox"
-                        />
-                      </span>
-                    </label>
-                  </td>
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jack
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="1"
-                >
-                  <td
-                    class="sue-table-cell sue-table-selection-column"
-                  >
-                    <label
-                      class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                    >
-                      <span
-                        class="sue-checkbox sue-wave-target"
-                      >
-                        <input
-                          aria-label="Select row 2"
-                          class="sue-checkbox-input"
-                          type="checkbox"
-                        />
-                      </span>
-                    </label>
-                  </td>
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Lucy
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="2"
-                >
-                  <td
-                    class="sue-table-cell sue-table-selection-column"
-                  >
-                    <label
-                      class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                    >
-                      <span
-                        class="sue-checkbox sue-wave-target"
-                      >
-                        <input
-                          aria-label="Select row 3"
-                          class="sue-checkbox-input"
-                          type="checkbox"
-                        />
-                      </span>
-                    </label>
-                  </td>
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Tom
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="3"
-                >
-                  <td
-                    class="sue-table-cell sue-table-selection-column"
-                  >
-                    <label
-                      class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                    >
-                      <span
-                        class="sue-checkbox sue-wave-target"
-                      >
-                        <input
-                          aria-label="Select row 4"
-                          class="sue-checkbox-input"
-                          type="checkbox"
-                        />
-                      </span>
-                    </label>
-                  </td>
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jerry
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-      <ul
-        class="sue-pagination sue-table-pagination sue-table-pagination-end css-var-root"
-      >
-        <li
-          aria-disabled="true"
-          class="sue-pagination-prev sue-pagination-disabled"
-          title="Previous Page"
-        >
-          <button
-            class="sue-pagination-item-link"
-            disabled=""
-            tabindex="-1"
-            type="button"
-          >
-            <span
-              aria-label="left"
-              class="sue-icon sue-icon-left"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="left"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M724 218.3V141c0-6.7-7.7-10.4-12.9-6.3L260.3 486.8a31.86 31.86 0 000 50.3l450.8 352.1c5.3 4.1 12.9.4 12.9-6.3v-77.3c0-4.9-2.3-9.6-6.1-12.6l-360-281 360-281.1c3.8-3 6.1-7.7 6.1-12.6z"
-                />
-              </svg>
-            </span>
-          </button>
-        </li>
-        <li
-          class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
-          tabindex="0"
-          title="1"
-        >
-          <a
-            rel="nofollow"
-          >
-            1
-          </a>
-        </li>
-        <li
-          aria-disabled="true"
-          class="sue-pagination-next sue-pagination-disabled"
-          title="Next Page"
-        >
-          <button
-            class="sue-pagination-item-link"
-            disabled=""
-            tabindex="-1"
-            type="button"
-          >
-            <span
-              aria-label="right"
-              class="sue-icon sue-icon-right"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="right"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                />
-              </svg>
-            </span>
-          </button>
-        </li>
-      </ul>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`Table.rowSelection should support getPopupContainer from ConfigProvider 1`] = `
-<div
-  class="css-var-root sue-table-css-var sue-table-wrapper"
->
-  <div
-    aria-busy="false"
-    aria-live="polite"
-    class="sue-spin css-var-root"
-  >
-    <div
-      class="sue-spin-container"
-    >
-      <div
-        class="sue-table css-var-root sue-table-css-var"
-      >
-        <div
-          class="sue-table-container"
-        >
-          <div
-            class="sue-table-content"
-          >
-            <table
-              style="table-layout: auto;"
-            >
-              <colgroup>
-                <col
-                  class="sue-table-selection-col"
-                />
-              </colgroup>
-              <thead
-                class="sue-table-thead"
-              >
-                <tr>
-                  <th
-                    class="sue-table-cell sue-table-selection-column"
-                    scope="col"
-                  >
-                    <div
-                      class="sue-table-selection"
-                    >
-                      <label
-                        class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                      >
-                        <span
-                          class="sue-checkbox sue-wave-target"
-                        >
-                          <input
-                            aria-label="Custom selection"
-                            class="sue-checkbox-input"
-                            type="checkbox"
-                          />
-                        </span>
-                      </label>
-                      <div
-                        class="sue-table-selection-extra"
-                      >
-                        <span
-                          class="sue-dropdown-trigger sue-dropdown-open"
-                        >
-                          <span
-                            aria-label="down"
-                            class="sue-icon sue-icon-down"
-                            role="img"
-                          >
-                            <svg
-                              aria-hidden="true"
-                              data-icon="down"
-                              fill="currentColor"
-                              focusable="false"
-                              height="1em"
-                              viewBox="64 64 896 896"
-                              width="1em"
-                            >
-                              <path
-                                d="M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"
-                              />
-                            </svg>
-                          </span>
-                        </span>
-                        <div
-                          class="sue-dropdown sue-slide-up-appear sue-slide-up-appear-prepare sue-slide-up css-var-root sue-dropdown-css-var sue-dropdown-placement-bottomLeft"
-                          style="--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"
-                        >
-                          <ul
-                            class="sue-dropdown-menu sue-dropdown-menu-root sue-dropdown-menu-vertical sue-dropdown-menu-light css-var-root sue-dropdown-css-var css-var-root sue-dropdown-menu-css-var"
-                            data-menu-list="true"
-                            role="menu"
-                            tabindex="0"
-                          >
-                            <li
-                              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                              data-menu-id="rc-menu-uuid-all"
-                              role="menuitem"
-                              tabindex="-1"
-                            >
-                              <span
-                                class="sue-dropdown-menu-title-content"
-                              >
-                                Select all data
-                              </span>
-                            </li>
-                            <li
-                              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                              data-menu-id="rc-menu-uuid-invert"
-                              role="menuitem"
-                              tabindex="-1"
-                            >
-                              <span
-                                class="sue-dropdown-menu-title-content"
-                              >
-                                Invert current page
-                              </span>
-                            </li>
-                            <li
-                              class="sue-dropdown-menu-item sue-dropdown-menu-item-only-child"
-                              data-menu-id="rc-menu-uuid-none"
-                              role="menuitem"
-                              tabindex="-1"
-                            >
-                              <span
-                                class="sue-dropdown-menu-title-content"
-                              >
-                                Clear all data
-                              </span>
-                            </li>
-                          </ul>
-                          <div
-                            aria-hidden="true"
-                            style="display: none;"
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </th>
-                  <th
-                    class="sue-table-cell"
-                    scope="col"
-                  >
-                    Name
-                  </th>
-                </tr>
-              </thead>
-              <tbody
-                class="sue-table-tbody"
-              >
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="0"
-                >
-                  <td
-                    class="sue-table-cell sue-table-selection-column"
-                  >
-                    <label
-                      class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                    >
-                      <span
-                        class="sue-checkbox sue-wave-target"
-                      >
-                        <input
-                          aria-label="Select row 1"
-                          class="sue-checkbox-input"
-                          type="checkbox"
-                        />
-                      </span>
-                    </label>
-                  </td>
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jack
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="1"
-                >
-                  <td
-                    class="sue-table-cell sue-table-selection-column"
-                  >
-                    <label
-                      class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                    >
-                      <span
-                        class="sue-checkbox sue-wave-target"
-                      >
-                        <input
-                          aria-label="Select row 2"
-                          class="sue-checkbox-input"
-                          type="checkbox"
-                        />
-                      </span>
-                    </label>
-                  </td>
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Lucy
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="2"
-                >
-                  <td
-                    class="sue-table-cell sue-table-selection-column"
-                  >
-                    <label
-                      class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                    >
-                      <span
-                        class="sue-checkbox sue-wave-target"
-                      >
-                        <input
-                          aria-label="Select row 3"
-                          class="sue-checkbox-input"
-                          type="checkbox"
-                        />
-                      </span>
-                    </label>
-                  </td>
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Tom
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="3"
-                >
-                  <td
-                    class="sue-table-cell sue-table-selection-column"
-                  >
-                    <label
-                      class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                    >
-                      <span
-                        class="sue-checkbox sue-wave-target"
-                      >
-                        <input
-                          aria-label="Select row 4"
-                          class="sue-checkbox-input"
-                          type="checkbox"
-                        />
-                      </span>
-                    </label>
-                  </td>
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jerry
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-      <ul
-        class="sue-pagination sue-table-pagination sue-table-pagination-end css-var-root"
-      >
-        <li
-          aria-disabled="true"
-          class="sue-pagination-prev sue-pagination-disabled"
-          title="Previous Page"
-        >
-          <button
-            class="sue-pagination-item-link"
-            disabled=""
-            tabindex="-1"
-            type="button"
-          >
-            <span
-              aria-label="left"
-              class="sue-icon sue-icon-left"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="left"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M724 218.3V141c0-6.7-7.7-10.4-12.9-6.3L260.3 486.8a31.86 31.86 0 000 50.3l450.8 352.1c5.3 4.1 12.9.4 12.9-6.3v-77.3c0-4.9-2.3-9.6-6.1-12.6l-360-281 360-281.1c3.8-3 6.1-7.7 6.1-12.6z"
-                />
-              </svg>
-            </span>
-          </button>
-        </li>
-        <li
-          class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
-          tabindex="0"
-          title="1"
-        >
-          <a
-            rel="nofollow"
-          >
-            1
-          </a>
-        </li>
-        <li
-          aria-disabled="true"
-          class="sue-pagination-next sue-pagination-disabled"
-          title="Next Page"
-        >
-          <button
-            class="sue-pagination-item-link"
-            disabled=""
-            tabindex="-1"
-            type="button"
-          >
-            <span
-              aria-label="right"
-              class="sue-icon sue-icon-right"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="right"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                />
-              </svg>
-            </span>
-          </button>
-        </li>
-      </ul>
-    </div>
-  </div>
-</div>
-`;
-
-exports[`Table.rowSelection use column as selection column when key is \`selection-column\` 1`] = `
-<div
-  class="css-var-root sue-table-css-var sue-table-wrapper"
->
-  <div
-    aria-busy="false"
-    aria-live="polite"
-    class="sue-spin css-var-root"
-  >
-    <div
-      class="sue-spin-container"
-    >
-      <div
-        class="sue-table css-var-root sue-table-css-var"
-      >
-        <div
-          class="sue-table-container"
-        >
-          <div
-            class="sue-table-content"
-          >
-            <table
-              style="table-layout: auto;"
-            >
-              <colgroup>
-                <col
-                  class="sue-table-selection-col"
-                />
-              </colgroup>
-              <thead
-                class="sue-table-thead"
-              >
-                <tr>
-                  <th
-                    class="sue-table-cell sue-table-selection-column"
-                    scope="col"
-                  >
-                    <div
-                      class="sue-table-selection"
-                    >
-                      <label
-                        class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                      >
-                        <span
-                          class="sue-checkbox sue-wave-target"
-                        >
-                          <input
-                            aria-label="Select all"
-                            class="sue-checkbox-input"
-                            type="checkbox"
-                          />
-                        </span>
-                      </label>
-                    </div>
-                  </th>
-                  <th
-                    class="sue-table-cell"
-                    scope="col"
-                  >
-                    Name
-                  </th>
-                </tr>
-              </thead>
-              <tbody
-                class="sue-table-tbody"
-              >
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="0"
-                >
-                  <td
-                    class="sue-table-cell sue-table-selection-column"
-                  >
-                    <label
-                      class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                    >
-                      <span
-                        class="sue-checkbox sue-wave-target"
-                      >
-                        <input
-                          aria-label="Select row 1"
-                          class="sue-checkbox-input"
-                          type="checkbox"
-                        />
-                      </span>
-                    </label>
-                  </td>
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jack
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="1"
-                >
-                  <td
-                    class="sue-table-cell sue-table-selection-column"
-                  >
-                    <label
-                      class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                    >
-                      <span
-                        class="sue-checkbox sue-wave-target"
-                      >
-                        <input
-                          aria-label="Select row 2"
-                          class="sue-checkbox-input"
-                          type="checkbox"
-                        />
-                      </span>
-                    </label>
-                  </td>
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Lucy
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="2"
-                >
-                  <td
-                    class="sue-table-cell sue-table-selection-column"
-                  >
-                    <label
-                      class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                    >
-                      <span
-                        class="sue-checkbox sue-wave-target"
-                      >
-                        <input
-                          aria-label="Select row 3"
-                          class="sue-checkbox-input"
-                          type="checkbox"
-                        />
-                      </span>
-                    </label>
-                  </td>
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Tom
-                  </td>
-                </tr>
-                <tr
-                  class="sue-table-row sue-table-row-level-0"
-                  data-row-key="3"
-                >
-                  <td
-                    class="sue-table-cell sue-table-selection-column"
-                  >
-                    <label
-                      class="sue-checkbox-wrapper css-var-root sue-checkbox-css-var"
-                    >
-                      <span
-                        class="sue-checkbox sue-wave-target"
-                      >
-                        <input
-                          aria-label="Select row 4"
-                          class="sue-checkbox-input"
-                          type="checkbox"
-                        />
-                      </span>
-                    </label>
-                  </td>
-                  <td
-                    class="sue-table-cell"
-                  >
-                    Jerry
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-      <ul
-        class="sue-pagination sue-table-pagination sue-table-pagination-end css-var-root"
-      >
-        <li
-          aria-disabled="true"
-          class="sue-pagination-prev sue-pagination-disabled"
-          title="Previous Page"
-        >
-          <button
-            class="sue-pagination-item-link"
-            disabled=""
-            tabindex="-1"
-            type="button"
-          >
-            <span
-              aria-label="left"
-              class="sue-icon sue-icon-left"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="left"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M724 218.3V141c0-6.7-7.7-10.4-12.9-6.3L260.3 486.8a31.86 31.86 0 000 50.3l450.8 352.1c5.3 4.1 12.9.4 12.9-6.3v-77.3c0-4.9-2.3-9.6-6.1-12.6l-360-281 360-281.1c3.8-3 6.1-7.7 6.1-12.6z"
-                />
-              </svg>
-            </span>
-          </button>
-        </li>
-        <li
-          class="sue-pagination-item sue-pagination-item-1 sue-pagination-item-active"
-          tabindex="0"
-          title="1"
-        >
-          <a
-            rel="nofollow"
-          >
-            1
-          </a>
-        </li>
-        <li
-          aria-disabled="true"
-          class="sue-pagination-next sue-pagination-disabled"
-          title="Next Page"
-        >
-          <button
-            class="sue-pagination-item-link"
-            disabled=""
-            tabindex="-1"
-            type="button"
-          >
-            <span
-              aria-label="right"
-              class="sue-icon sue-icon-right"
-              role="img"
-            >
-              <svg
-                aria-hidden="true"
-                data-icon="right"
-                fill="currentColor"
-                focusable="false"
-                height="1em"
-                viewBox="64 64 896 896"
-                width="1em"
-              >
-                <path
-                  d="M765.7 486.8L314.9 134.7A7.97 7.97 0 00302 141v77.3c0 4.9 2.3 9.6 6.1 12.6l360 281.1-360 281.1c-3.9 3-6.1 7.7-6.1 12.6V883c0 6.7 7.7 10.4 12.9 6.3l450.8-352.1a31.96 31.96 0 000-50.4z"
-                />
-              </svg>
-            </span>
           </button>
         </li>
       </ul>

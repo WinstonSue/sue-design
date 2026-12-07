@@ -1,22 +1,22 @@
-import React from 'react';
+import { createProxyImperativeHandle } from '../../_util/hooks/useProxyImperativeHandle';
 
-import type { TableRef } from '..';
-import Table from '..';
-import { render } from '../../../tests/utils';
+describe('Table reference fallback', () => {
+  it('attaches the imperative methods to the DOM when Proxy is unavailable', () => {
+    const nativeElement = document.createElement('div');
+    const scrollTo = vi.fn();
+    const handle = { nativeElement, scrollTo };
+    let reference: HTMLElement;
 
-describe('Table.IE', () => {
-  beforeAll(() => {
-    window.Proxy = undefined as any;
-    global.Proxy = undefined as any;
-  });
+    // JSDOM itself needs Proxy to create elements and DOM collections.
+    vi.stubGlobal('Proxy', undefined);
+    try {
+      reference = createProxyImperativeHandle(handle);
+    } finally {
+      vi.unstubAllGlobals();
+    }
 
-  it('support reference', () => {
-    const tblRef = React.createRef<TableRef>();
-    const { container } = render(<Table ref={tblRef} />);
-
-    const wrapDom = container.querySelector('.sue-table-wrapper')!;
-
-    expect(tblRef.current).toBe(wrapDom);
-    expect(tblRef.current?.nativeElement).toBe(wrapDom);
+    expect(reference).toBe(nativeElement);
+    expect(reference).toHaveProperty('nativeElement', nativeElement);
+    expect(reference).toHaveProperty('scrollTo', scrollTo);
   });
 });

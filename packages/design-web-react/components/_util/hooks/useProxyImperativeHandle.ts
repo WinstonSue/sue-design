@@ -27,24 +27,23 @@ export const useProxyImperativeHandle = <
 >(
   ref: Ref<any> | undefined,
   init: () => ReturnRefType,
-) => {
-  return useImperativeHandle(ref, () => {
-    const refObj = init();
-    const { nativeElement } = refObj;
+) => useImperativeHandle(ref, () => createProxyImperativeHandle(init()));
 
-    if (typeof Proxy !== 'undefined') {
-      return new Proxy(nativeElement, {
-        get(obj: any, prop: any) {
-          if ((refObj as any)[prop]) {
-            return (refObj as any)[prop];
-          }
+export function createProxyImperativeHandle(refObj: { nativeElement: HTMLElement }) {
+  const { nativeElement } = refObj;
 
-          return Reflect.get(obj, prop);
-        },
-      });
-    }
+  if (typeof Proxy !== 'undefined') {
+    return new Proxy(nativeElement, {
+      get(obj: any, prop: any) {
+        if ((refObj as any)[prop]) {
+          return (refObj as any)[prop];
+        }
 
-    // Fallback of IE
-    return fillProxy(nativeElement, refObj);
-  });
-};
+        return Reflect.get(obj, prop);
+      },
+    });
+  }
+
+  // Fallback for runtimes without Proxy.
+  return fillProxy(nativeElement, refObj);
+}

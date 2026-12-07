@@ -145,7 +145,7 @@ describe('Sorter.value.test.tsx', () => {
     fireEvent.click(changeButton!);
     const getNameColumn = () => container.querySelector('th');
     expect(
-      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.classList.contains('active'),
     ).toBeTruthy();
     fireEvent.click(container.querySelector('.sue-table-column-sorters')!);
     expect(onChange).toHaveBeenLastCalledWith(
@@ -164,7 +164,7 @@ describe('Sorter.value.test.tsx', () => {
       expect.anything(),
     );
     expect(
-      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.classList.contains('active'),
     ).toBeTruthy();
   });
 

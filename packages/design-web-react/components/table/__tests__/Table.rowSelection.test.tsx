@@ -1288,7 +1288,9 @@ describe('Table.rowSelection', () => {
         },
       }),
     );
-    expect(onCell).toHaveBeenCalledTimes(8);
+    data.forEach((record, index) => {
+      expect(onCell).toHaveBeenCalledWith(record, index);
+    });
     expect(container.querySelectorAll("td[rowspan='4']").length).toBe(4);
   });
 

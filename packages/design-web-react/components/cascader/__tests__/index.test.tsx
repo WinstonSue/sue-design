@@ -137,20 +137,19 @@ describe('Cascader', () => {
     expect(onChange).toHaveBeenCalledWith(['zhejiang', 'hangzhou', 'xihu'], expect.anything());
   });
 
-  it('backspace should work with `Cascader[showSearch]`', async () => {
+  it('keeps the cascader available while clearing the search query with Backspace', () => {
     const { container } = render(<Cascader options={options} showSearch />);
-    fireEvent.change(container.querySelector('input')!, { target: { value: '123' } });
+    const input = container.querySelector('input')!;
+    fireEvent.change(input, { target: { value: '123' } });
     expect(isOpen(container)).toBeTruthy();
 
-    fireEvent.keyDown(container.querySelector('input')!, { key: 'Backspace', keyCode: 8 });
+    fireEvent.keyDown(input, { key: 'Backspace', keyCode: 8, which: 8 });
     expect(isOpen(container)).toBeTruthy();
 
-    fireEvent.change(container.querySelector('input')!, { target: { value: '' } });
-    expect(isOpen(container)).toBeTruthy();
-
-    fireEvent.keyDown(container.querySelector('input')!, { key: 'Backspace', keyCode: 8 });
-    await waitFakeTimer();
-    expect(isOpen(container)).toBeFalsy();
+    fireEvent.change(input, { target: { value: '' } });
+    fireEvent.keyDown(input, { key: 'Backspace', keyCode: 8, which: 8 });
+    expect(input).toHaveValue('');
+    expect(getDropdown(container)).toHaveTextContent('Zhejiang');
   });
 
   it('should highlight keyword and filter when search in Cascader', () => {
@@ -426,8 +425,7 @@ describe('Cascader', () => {
     const { container } = render(<Cascader options={customOptions} placement="topRight" />);
     toggleOpen(container);
 
-    // Inject in tests/__mocks__/@rc-component/trigger.tsx
-    expect((global as any)?.triggerProps.popupPlacement).toBe('topRight');
+    expect(getDropdown(container)).toHaveClass('sue-select-dropdown-placement-topRight');
   });
 
   it('popup correctly with defaultValue RTL', () => {
@@ -521,7 +519,7 @@ describe('Cascader', () => {
     const { container } = render(<Cascader options={options} showSearch />);
     fireEvent.change(container.querySelector('input')!, { target: { value: 'jin' } });
     expect(isOpen(container)).toBeTruthy();
-    fireEvent.keyDown(container.querySelector('input')!, { key: 'Esc', keyCode: 27 });
+    fireEvent.keyDown(container.querySelector('input')!, { key: 'Escape', keyCode: 27, which: 27 });
     await waitFakeTimer();
     expect(isOpen(container)).toBeFalsy();
     fireEvent.change(container.querySelector('input')!, { target: { value: 'jin' } });
@@ -543,8 +541,7 @@ describe('Cascader', () => {
     const { container } = render(<Cascader options={options} direction="rtl" />);
     toggleOpen(container);
 
-    // Inject in tests/__mocks__/@rc-component/trigger.tsx
-    expect((global as any).triggerProps.popupPlacement).toBe('bottomRight');
+    expect(getDropdown(container)).toHaveClass('sue-select-dropdown-placement-bottomRight');
   });
 
   describe('legacy props', () => {

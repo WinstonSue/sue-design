@@ -64,10 +64,7 @@ describe('Table.sorter', () => {
   });
 
   it('defaultSortOrder still applies when column is hidden by responsive', () => {
-    // jsdom matchMedia mock only matches `max-width` queries (i.e. `xs`),
-    // so a column with `responsive: ['md']` is filtered out of `mergedColumns`.
-    // The default sort should still apply because base columns are used to
-    // collect default sort states.
+    // An md column is hidden on this viewport, but its default sort still applies.
     const columns: ColumnType<any>[] = [
       // Always-visible column we can read to assert row order.
       { title: 'Name', dataIndex: 'name', key: 'name' },
@@ -80,11 +77,15 @@ describe('Table.sorter', () => {
         responsive: ['md'],
       },
     ];
-    const { container } = render(<Table columns={columns} dataSource={data} pagination={false} />);
-    // The responsive sorter column should not render a header.
-    expect(container.querySelectorAll('thead th')).toHaveLength(1);
-    // But the data should still be sorted by the hidden column's defaultSortOrder.
-    expect(renderedNames(container)).toEqual(['Tom', 'Lucy', 'Jack', 'Jerry']);
+    const { innerWidth, innerHeight } = window;
+    window.resizeTo(600, innerHeight);
+    try {
+      const { container } = render(<Table columns={columns} dataSource={data} pagination={false} />);
+      expect(container.querySelectorAll('thead th')).toHaveLength(1);
+      expect(renderedNames(container)).toEqual(['Tom', 'Lucy', 'Jack', 'Jerry']);
+    } finally {
+      window.resizeTo(innerWidth, innerHeight);
+    }
   });
 
   it('sort will work when column with children', () => {
@@ -691,16 +692,16 @@ describe('Table.sorter', () => {
 
     // sort name
     fireEvent.click(getNameColumn()!);
-    expect(getNameIcon('up')?.className.includes('active')).toBeTruthy();
+    expect(getNameIcon('up')?.classList.contains('active')).toBeTruthy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('ascending');
-    expect(getAgeIcon('up')?.className.includes('active')).toBeFalsy();
+    expect(getAgeIcon('up')?.classList.contains('active')).toBeFalsy();
     expect(getAgeColumn().getAttribute('aria-sort')).toBe(null);
 
     // sort age
     fireEvent.click(getAgeColumn());
-    expect(getNameIcon('up')?.className.includes('active')).toBeFalsy();
+    expect(getNameIcon('up')?.classList.contains('active')).toBeFalsy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe(null);
-    expect(getAgeIcon('up')?.className.includes('active')).toBeTruthy();
+    expect(getAgeIcon('up')?.classList.contains('active')).toBeTruthy();
     expect(getAgeColumn().getAttribute('aria-sort')).toBe('ascending');
   });
 
@@ -733,25 +734,25 @@ describe('Table.sorter', () => {
     const getIcon = (name: string) =>
       getNameColumn()?.querySelector(`.sue-table-column-sorter-${name}`);
 
-    expect(getIcon('up')?.className.includes('active')).toBeFalsy();
-    expect(getIcon('down')?.className.includes('active')).toBeFalsy();
+    expect(getIcon('up')?.classList.contains('active')).toBeFalsy();
+    expect(getIcon('down')?.classList.contains('active')).toBeFalsy();
 
     // sort name
     fireEvent.click(getNameColumn()!);
-    expect(getIcon('up')?.className.includes('active')).toBeTruthy();
-    expect(getIcon('down')?.className.includes('active')).toBeFalsy();
+    expect(getIcon('up')?.classList.contains('active')).toBeTruthy();
+    expect(getIcon('down')?.classList.contains('active')).toBeFalsy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('ascending');
 
     // sort name
     fireEvent.click(getNameColumn()!);
-    expect(getIcon('up')?.className.includes('active')).toBeFalsy();
-    expect(getIcon('down')?.className.includes('active')).toBeTruthy();
+    expect(getIcon('up')?.classList.contains('active')).toBeFalsy();
+    expect(getIcon('down')?.classList.contains('active')).toBeTruthy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('descending');
 
     // sort name
     fireEvent.click(getNameColumn()!);
-    expect(getIcon('up')?.className.includes('active')).toBeFalsy();
-    expect(getIcon('down')?.className.includes('active')).toBeFalsy();
+    expect(getIcon('up')?.classList.contains('active')).toBeFalsy();
+    expect(getIcon('down')?.classList.contains('active')).toBeFalsy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe(null);
   });
 
@@ -793,25 +794,25 @@ describe('Table.sorter', () => {
     const getIcon = (name: string) =>
       getNameColumn()?.querySelector(`.sue-table-column-sorter-${name}`);
 
-    expect(getIcon('up')?.className.includes('active')).toBeFalsy();
-    expect(getIcon('down')?.className.includes('active')).toBeFalsy();
+    expect(getIcon('up')?.classList.contains('active')).toBeFalsy();
+    expect(getIcon('down')?.classList.contains('active')).toBeFalsy();
 
     // sort name
     fireEvent.click(getNameColumn()!);
-    expect(getIcon('up')?.className.includes('active')).toBeTruthy();
-    expect(getIcon('down')?.className.includes('active')).toBeFalsy();
+    expect(getIcon('up')?.classList.contains('active')).toBeTruthy();
+    expect(getIcon('down')?.classList.contains('active')).toBeFalsy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('ascending');
 
     // sort name
     fireEvent.click(getNameColumn()!);
-    expect(getIcon('up')?.className.includes('active')).toBeFalsy();
-    expect(getIcon('down')?.className.includes('active')).toBeTruthy();
+    expect(getIcon('up')?.classList.contains('active')).toBeFalsy();
+    expect(getIcon('down')?.classList.contains('active')).toBeTruthy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('descending');
 
     // sort name
     fireEvent.click(getNameColumn()!);
-    expect(getIcon('up')?.className.includes('active')).toBeFalsy();
-    expect(getIcon('down')?.className.includes('active')).toBeFalsy();
+    expect(getIcon('up')?.classList.contains('active')).toBeFalsy();
+    expect(getIcon('down')?.classList.contains('active')).toBeFalsy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe(null);
   });
 
@@ -850,40 +851,40 @@ describe('Table.sorter', () => {
     const { container } = render(<TableTest />);
     const getNameColumn = () => container.querySelector('th');
     expect(
-      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.classList.contains('active'),
     ).toBeFalsy();
     expect(
-      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.classList.contains('active'),
     ).toBeFalsy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe(null);
 
     // sort name
     fireEvent.click(getNameColumn()!);
     expect(
-      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.classList.contains('active'),
     ).toBeTruthy();
     expect(
-      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.classList.contains('active'),
     ).toBeFalsy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('ascending');
 
     // sort name
     fireEvent.click(getNameColumn()!);
     expect(
-      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.classList.contains('active'),
     ).toBeFalsy();
     expect(
-      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.classList.contains('active'),
     ).toBeTruthy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe('descending');
 
     // sort name
     fireEvent.click(getNameColumn()!);
     expect(
-      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-up')?.classList.contains('active'),
     ).toBeFalsy();
     expect(
-      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.className.includes('active'),
+      getNameColumn()?.querySelector('.sue-table-column-sorter-down')?.classList.contains('active'),
     ).toBeFalsy();
     expect(getNameColumn()?.getAttribute('aria-sort')).toBe(null);
   });
@@ -1118,10 +1119,10 @@ describe('Table.sorter', () => {
     );
 
     expect(
-      container.querySelector('.sue-table-column-sorter-up')?.className.includes('active'),
+      container.querySelector('.sue-table-column-sorter-up')?.classList.contains('active'),
     ).toBeTruthy();
     expect(
-      container.querySelector('.sue-table-column-sorter-down')?.className.includes('active'),
+      container.querySelector('.sue-table-column-sorter-down')?.classList.contains('active'),
     ).toBeFalsy();
   });
 
@@ -1163,13 +1164,13 @@ describe('Table.sorter', () => {
       container
         ?.querySelectorAll('.sue-table-column-sorter-full')?.[0]
         ?.querySelector('.sue-table-column-sorter-up')
-        ?.className.includes('active'),
+        ?.classList.contains('active'),
     ).toBeTruthy();
     expect(
       container
         ?.querySelectorAll('.sue-table-column-sorter-full')?.[1]
         ?.querySelector('.sue-table-column-sorter-down')
-        ?.className.includes('active'),
+        ?.classList.contains('active'),
     ).toBeTruthy();
   });
 
