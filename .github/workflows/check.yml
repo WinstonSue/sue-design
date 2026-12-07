@@ -35,7 +35,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec playwright install --with-deps chromium firefox webkit
         working-directory: packages/design-web-react
-      - run: pnpm run build
+      - run: bash scripts/ci/build-packages.sh
         id: build
         timeout-minutes: 10
       # Report all independent checks after a successful build, even when another check fails.
@@ -91,7 +91,7 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm run build
+      - run: bash scripts/ci/build-packages.sh
         timeout-minutes: 10
       - uses: actions/setup-node@v7
         with:
