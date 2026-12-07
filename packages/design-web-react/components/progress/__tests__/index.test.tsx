@@ -263,7 +263,7 @@ describe('Progress', () => {
     });
   });
 
-  describe('progress size', () => {
+  it('applies numeric and tuple sizes across progress types', () => {
     const App = (props: { size: ProgressProps['size'] }) => (
       <>
         <Progress size={props.size} />
