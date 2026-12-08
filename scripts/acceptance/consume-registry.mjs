@@ -1,7 +1,8 @@
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import { execFileSync } from 'node:child_process'
+import { execFileSync, spawnSync } from 'node:child_process'
+import { setTimeout as delay } from 'node:timers/promises'
 import { npmRegistryConfig, packageManager, readReleasePackages } from '../release-packages.mjs'
 
 // Test the original tarballs before release and install from npm when no archive directory is supplied.
@@ -27,7 +28,32 @@ fs.writeFileSync(path.join(dir, 'package.json'), JSON.stringify({
 fs.writeFileSync(path.join(dir, 'pnpm-workspace.yaml'), 'packages: []\n')
 fs.writeFileSync(path.join(dir, '.npmrc'), npmRegistryConfig)
 const env = { ...process.env, npm_config_cache: path.join(os.tmpdir(), 'schema-release-npm-cache'), npm_config_store_dir: path.join(os.tmpdir(), 'sue-registry-store') }
-execFileSync('pnpm', ['install', '--ignore-workspace', '--ignore-scripts'], { cwd: dir, env, stdio: 'inherit' })
+const installArgs = ['install', '--ignore-workspace', '--ignore-scripts']
+if (archiveDir) {
+  execFileSync('pnpm', installArgs, { cwd: dir, env, stdio: 'inherit' })
+} else {
+  const maxAttempts = 12
+  for (let attempt = 1; ; attempt++) {
+    const install = spawnSync('pnpm', installArgs, { cwd: dir, env, encoding: 'utf8' })
+    if (install.error) throw install.error
+    const { stdout = '', stderr = '' } = install
+    process.stdout.write(stdout)
+    process.stderr.write(stderr)
+    if (install.status === 0) break
+
+    const missingRelease = `${stdout}\n${stderr}`.split('\n').some((line) =>
+      releases.some(({ name, version }) =>
+        (line.includes('ERR_PNPM_NO_MATCHING_VERSION') && line.includes(`${name}@${version}`)) ||
+        (line.includes('ERR_PNPM_FETCH_404') && line.includes(`/${name}/-/${name.split('/')[1]}-${version}.tgz`)),
+      ),
+    )
+    if (!missingRelease || attempt === maxAttempts) {
+      throw new Error(`Registry consumer installation failed with ${install.signal ?? `exit code ${install.status}`}`)
+    }
+    console.log(`Waiting for npm registry propagation (attempt ${attempt}/${maxAttempts})`)
+    await delay(30_000)
+  }
+}
 fs.writeFileSync(path.join(dir, 'probe.mjs'), `
 import { createElement } from 'react';
 import { renderToString } from 'react-dom/server';
