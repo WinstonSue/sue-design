@@ -32,7 +32,7 @@ const installArgs = ['install', '--ignore-workspace', '--ignore-scripts']
 if (archiveDir) {
   execFileSync('pnpm', installArgs, { cwd: dir, env, stdio: 'inherit' })
 } else {
-  const maxAttempts = 24
+  const maxAttempts = 30
   for (let attempt = 1; ; attempt++) {
     const install = spawnSync('pnpm', installArgs, { cwd: dir, env, encoding: 'utf8' })
     if (install.error) throw install.error
