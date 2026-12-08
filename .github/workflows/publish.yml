@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   validate-tag:
-    if: github.repository == 'w-sue/sue-design' && !github.event.deleted
+    if: github.repository == 'WinstonSue/sue-design' && !github.event.deleted
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -52,6 +52,9 @@ jobs:
   publish:
     needs: check
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
     concurrency:
       group: npm-publish
       queue: max
@@ -71,12 +74,8 @@ jobs:
           name: npm-release-tarballs
           path: ${{ runner.temp }}/npm-release
       - name: Publish verified tarballs
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPMJS_TOKEN }}
         run: |
-          : "${NODE_AUTH_TOKEN:?The organization secret NPMJS_TOKEN is required.}"
-          export NPM_CONFIG_USERCONFIG="$RUNNER_TEMP/npm-release.npmrc"
-          printf '%s\n' '//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}' > "$NPM_CONFIG_USERCONFIG"
+          npm --version
           node scripts/release-schema-dependencies.mjs "$RUNNER_TEMP/npm-release" --publish-validated
       - name: Verify packages from npm
         run: node scripts/acceptance/consume-registry.mjs

@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import {createHash} from 'node:crypto';
-import { npmRegistryConfig, readReleasePackages } from '../release-packages.mjs';
+import { npmRegistryConfig, readReleasePackages, validatePackedReleaseManifest } from '../release-packages.mjs';
 const root = path.resolve(import.meta.dirname, '../..');
 const temporary = process.env.SUE_ACCEPTANCE_WORKSPACE ?? mkdtempSync(path.join(os.tmpdir(), 'sue-v2-acceptance-'));
 const artifacts = path.resolve(process.env.SUE_ACCEPTANCE_ARTIFACTS ?? path.join(root, 'artifacts/agent-cli'));
@@ -171,10 +171,12 @@ async function verifyComponentGeometry(page) {
 
 try {
     const tarballs = {};
-    for (const { name, directory, filename } of readReleasePackages()) {
+    for (const release of readReleasePackages()) {
+        const { name, directory, filename } = release;
         command('pnpm', ['pack', '--pack-destination', artifacts], directory);
         tarballs[name] = path.join(artifacts, filename);
-        assert.ok(readFileSync(tarballs[name]).length);
+        const manifest = JSON.parse(command('tar', ['-xOf', tarballs[name], 'package/package.json']));
+        validatePackedReleaseManifest(manifest, release);
         console.log('Packed ' + name);
     }
     for (const name of ['@w-sue/design-cli', '@w-sue/design-web-skill']) {
