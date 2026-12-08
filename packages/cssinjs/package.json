@@ -1,7 +1,12 @@
 {
   "name": "@w-sue/cssinjs",
   "type": "module",
-  "version": "0.3.0",
+  "version": "0.3.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WinstonSue/sue-design.git",
+    "directory": "packages/cssinjs"
+  },
   "description": "cssinjs solution for @w-sue/design-web-vue",
   "exports": {
     ".": {

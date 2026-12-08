@@ -1,6 +1,11 @@
 {
   "name": "@w-sue/design-web-scenarios",
-  "version": "0.3.0",
+  "version": "0.3.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WinstonSue/sue-design.git",
+    "directory": "packages/design-web-scenarios"
+  },
   "description": "Sue Design Web 场景实现 skill：指导使用 @w-sue/design-web-vue 或 @w-sue/design-web-react 编写企业级页面",
   "type": "module",
   "bin": {

@@ -1,7 +1,12 @@
 {
   "name": "@w-sue/design-web-react",
   "type": "module",
-  "version": "0.3.0",
+  "version": "0.3.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WinstonSue/sue-design.git",
+    "directory": "packages/design-web-react"
+  },
   "description": "Sue Design React Component Library",
   "license": "UNLICENSED",
   "sideEffects": [

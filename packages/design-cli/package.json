@@ -1,6 +1,11 @@
 {
   "name": "@w-sue/design-cli",
-  "version": "0.3.0",
+  "version": "0.3.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WinstonSue/sue-design.git",
+    "directory": "packages/design-cli"
+  },
   "description": "Sue Design 离线组件查询 CLI，面向开发者与第三方 agent",
   "type": "module",
   "license": "UNLICENSED",

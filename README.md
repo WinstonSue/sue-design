@@ -90,12 +90,12 @@ pnpm test:cli:pack  # 验证 CLI 独立打包消费
 
 外部项目使用固定版本的 `@w-sue/design-cli` 查询。需要 Node ≥22.12，可从 npm 官方 registry 安装。安装后查询可离线运行，默认输出 `schemaVersion: 2` 的 JSON。需要 Agent 工作流指引时再安装轻量 skills。
 
-在宿主项目中可运行以下命令。用 `npx --package /absolute/path/w-sue-design-cli-0.3.0.tgz sue-design schema cli` 验证本地 tarball。
+在宿主项目中可运行以下命令。用 `npx --package /absolute/path/w-sue-design-cli-0.3.1.tgz sue-design schema cli` 验证本地 tarball。
 
 ```bash
-npx --package @w-sue/design-cli@0.3.0 sue-design component show Button --framework react --section API
-npx --package @w-sue/design-cli@0.3.0 sue-design example list button --framework vue
-npx --package @w-sue/design-cli@0.3.0 sue-design skills install --target web --agent codex --dry-run
+npx --package @w-sue/design-cli@0.3.1 sue-design component show Button --framework react --section API
+npx --package @w-sue/design-cli@0.3.1 sue-design example list button --framework vue
+npx --package @w-sue/design-cli@0.3.1 sue-design skills install --target web --agent codex --dry-run
 ```
 
 在本仓库中用 `pnpm --silent design` 调用本地构建。
@@ -116,7 +116,15 @@ pnpm --silent design skills install --target all --agent codex --dry-run
 
 ### 发布 npm 包
 
-在 `main` 上统一更新 `code-task.json` 中 `sue-design` 发布组的八个包版本，同时更新引用 CLI 版本的 skill 文档并重新构建。向 GitHub 推送对应的 `vX.Y.Z` 标签后，Actions 会完成 CI、发布已验收的 tarball，并从 npm 安装精确版本复核。发布步骤使用组织密钥 `NPMJS_TOKEN`。遇到部分包已发布的情况，在同一次 Actions 运行中重试失败的发布任务即可复用原始 tarball。
+在 `main` 上统一更新 `code-task.json` 中 `sue-design` 发布组的八个包版本，同时更新引用 CLI 版本的 skill 文档并重新构建。确认 `main` 的检查通过后，向 GitHub 推送对应的 `vX.Y.Z` 标签。Actions 会再次运行完整 CI，通过 npm Trusted Publishing 发布已验收的 tarball，并从 npm 安装精确版本复核。
+
+首次配置时，由 npm 包管理员为发布组中的每个现有包绑定 `WinstonSue/sue-design` 的 `publish.yml`，授予发布权限。以下以 CLI 包为例。完成绑定后在 npm 的两天确认期内完成首发。
+
+```sh
+npm trust github @w-sue/design-cli --repo WinstonSue/sue-design --file publish.yml --allow-publish
+```
+
+遇到部分包已发布的情况，在同一次 Actions 运行中重试失败的发布任务即可复用原始 tarball。脚本会跳过完整性一致的已发布版本，发现同版本内容冲突时会停止。
 
 发布前可指定临时目录保存候选包，并核对包的版本、完整性与 npm 发布配置。
 

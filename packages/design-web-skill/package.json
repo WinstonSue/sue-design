@@ -1,6 +1,11 @@
 {
   "name": "@w-sue/design-web-skill",
-  "version": "0.3.0",
+  "version": "0.3.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WinstonSue/sue-design.git",
+    "directory": "packages/design-web-skill"
+  },
   "description": "Sue Design Web skills：Vue3 TSX 与 React 实现策略及 CLI 查询指引",
   "type": "module",
   "bin": {

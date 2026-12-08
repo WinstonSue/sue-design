@@ -11,15 +11,15 @@ description: Sue Design Web 实现策略。用于Web 实现策略相关任务，
 
 实现后用宿主内容和状态在浏览器检查适用的布局。业务 Drawer 先查 `rule show component.drawer --section semantic-dom`，打开后核对正文内边距。分页列表核对集合两侧与宿主工作区网格对齐。概览在一张卡片出现提示或长内容时，检查桌面同排卡片上下边缘对齐，以及窄屏堆叠时各卡按内容取高。
 
-CLI 版本：0.3.0；Node >=22.12。首次公开发布后，从 npm 官方 registry 调用：
+CLI 版本：0.3.1；Node >=22.12。从 npm 官方 registry 调用：
 
 ```bash
-npx --package @w-sue/design-cli@0.3.0 sue-design schema cli
-npx --package @w-sue/design-cli@0.3.0 sue-design template list --target web
+npx --package @w-sue/design-cli@0.3.1 sue-design schema cli
+npx --package @w-sue/design-cli@0.3.1 sue-design template list --target web
 ```
 
 CLI 默认输出 JSON。先发现资源，再按资源 ID 或名称读取详情。生成与安装先用 --dry-run，冲突时核对清单后使用 --force。依赖安装、宿主接入与 Figma 实际执行由调用方完成。
 
 ```bash
-npx --package @w-sue/design-cli@0.3.0 sue-design generate page --template layout-flex --framework react --out ./pages/list --dry-run
+npx --package @w-sue/design-cli@0.3.1 sue-design generate page --template layout-flex --framework react --out ./pages/list --dry-run
 ```

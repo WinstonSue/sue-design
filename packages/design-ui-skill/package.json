@@ -1,6 +1,11 @@
 {
   "name": "@w-sue/design-ui-skill",
-  "version": "0.3.0",
+  "version": "0.3.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WinstonSue/sue-design.git",
+    "directory": "packages/design-ui-skill"
+  },
   "description": "Design document, semantic component and token skills",
   "type": "module",
   "bin": {

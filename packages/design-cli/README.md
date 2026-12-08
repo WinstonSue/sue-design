@@ -1,13 +1,13 @@
 # @w-sue/design-cli 0.2
 
-外部 Agent 默认通过 `sue-design` 查询设计和 Web 资料。CLI 也提供双框架模板、设计交接校验和六个可按需安装的轻量 skills。需要 Node ≥22.12。`0.3.0` 待发布。
+外部 Agent 默认通过 `sue-design` 查询设计和 Web 资料。CLI 也提供双框架模板、设计交接校验和六个可按需安装的轻量 skills。需要 Node ≥22.12。
 
 ## 使用
 
 发布后从宿主项目通过 npm 官方 registry 运行固定版本。资料随 CLI 分发，安装后查询可离线运行。
 
 ```bash
-npx --package @w-sue/design-cli@0.3.0 sue-design component show Button --framework react --section API
+npx --package @w-sue/design-cli@0.3.1 sue-design component show Button --framework react --section API
 ```
 
 在本仓库中使用以下命令。
@@ -33,9 +33,9 @@ pnpm --silent design validate design /path/to/design/design.json
 pnpm --silent design skills install --target all --agent codex --dry-run
 ```
 
-发布前运行 `pnpm --dir packages/design-cli pack --pack-destination /private/tmp/sue-cli` 生成本地包，再用 `npx --package /private/tmp/sue-cli/w-sue-design-cli-0.3.0.tgz sue-design schema cli` 验证。
+发布前运行 `pnpm --dir packages/design-cli pack --pack-destination /private/tmp/sue-cli` 生成本地包，再用 `npx --package /private/tmp/sue-cli/w-sue-design-cli-0.3.1.tgz sue-design schema cli` 验证。
 
-需要工作流指引时，发布后用 `npx --package @w-sue/design-cli@0.3.0 sue-design skills install --target web --agent codex --dry-run` 预览安装，再移除 `--dry-run` 执行。更新旧 Skill 时预览和执行均加 `--force`，它会替换选中的同名 skill 目录。批量语义 DOM 可从对应框架的文档站读取 `/llms-semantic.json`。
+需要工作流指引时，用 `npx --package @w-sue/design-cli@0.3.1 sue-design skills install --target web --agent codex --dry-run` 预览安装，再移除 `--dry-run` 执行。更新旧 Skill 时预览和执行均加 `--force`，它会替换选中的同名 skill 目录。批量语义 DOM 可从对应框架的文档站读取 `/llms-semantic.json`。
 
 ## 命令协议
 

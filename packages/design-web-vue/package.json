@@ -1,7 +1,12 @@
 {
   "name": "@w-sue/design-web-vue",
   "type": "module",
-  "version": "0.3.0",
+  "version": "0.3.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WinstonSue/sue-design.git",
+    "directory": "packages/design-web-vue"
+  },
   "description": "Sue Design Vue3 Component Library",
   "author": {
     "email": "aibayanyu@gamil.com",

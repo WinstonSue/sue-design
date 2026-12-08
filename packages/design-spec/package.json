@@ -1,6 +1,11 @@
 {
   "name": "@w-sue/design-spec",
-  "version": "0.3.0",
+  "version": "0.3.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WinstonSue/sue-design.git",
+    "directory": "packages/design-spec"
+  },
   "description": "Sue Design 规范资产包：中立设计规范、语义组件与 token 资产",
   "type": "module",
   "exports": {
